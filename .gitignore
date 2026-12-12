@@ -9,3 +9,4 @@ boyd-cowork/explore/f345_code/search/runs/*.jsonl
 boyd-cowork/explore/f345_code/search/runs/*.state.json
 boyd-cowork/explore/unified/cache/
 boyd-cowork/explore/unified/certs/
+boyd-cowork/explore/f345_code/certs/fc_cache_*.json
