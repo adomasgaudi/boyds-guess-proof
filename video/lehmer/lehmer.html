@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Lehmer's question (render page)</title>
+<link href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,600;1,400&display=block" rel="stylesheet">
+<style>html,body{margin:0;background:#222}canvas{display:block}</style></head>
+<body><canvas id="c" width="1920" height="1080"></canvas>
+<script>
+// Board style from "System - style - Maths Video" (deck/maths-video-system/project/tokens.json, board theme).
+// Stateless: draw(t) paints the frame at time t from scratch, so any frame can be rendered alone.
+const C = { board:"#222222", plane:"#11171d", chalk:"#ece9e2", chalk2:"#a9a59c", axis:"#8c8a84", grid:"#30363d",
+  input:"#b4d8f0", inside:"#d8b4f0", on:"#7ee07e", out:"#fc9c90", offset:"#d8cc90", index:"#e48ce8",
+  house:"#5cc8c0", hl:"#cfc48a", main:"#24e4e4", err:"#e07c22", region:"#0b4a06", no:"#f0a050" };
+const FONT = '"STIX Two Text", Cambria, "Times New Roman", serif';
+const cv = document.getElementById("c"), g = cv.getContext("2d");
+const W = 1920, H = 1080;
+let SC = {}, ORDER = [], TOTAL = 0;
+
+// ---------- maths ----------
+const cm = (a, b) => [a[0]*b[0]-a[1]*b[1], a[0]*b[1]+a[1]*b[0]];
+const cdiv = (a, b) => { const d = b[0]*b[0]+b[1]*b[1]; return [(a[0]*b[0]+a[1]*b[1])/d, (a[1]*b[0]-a[0]*b[1])/d]; };
+const cabs = (a) => Math.hypot(a[0], a[1]);
+function roots(co) { // co: high -> low, monic assumed after normalising
+  const n = co.length - 1, a = co.map(x => x / co[0]);
+  let z = Array.from({length: n}, (_, k) => { const r = 1.1, th = 2*Math.PI*k/n + 0.4; return [r*Math.cos(th), r*Math.sin(th)]; });
+  const ev = (x) => a.reduce((acc, c) => { const m = cm(acc, x); return [m[0]+c, m[1]]; }, [0, 0]);
+  for (let it = 0; it < 800; it++) {
+    z = z.map((zi, i) => { let d = [1, 0]; z.forEach((zj, j) => { if (j !== i) d = cm(d, [zi[0]-zj[0], zi[1]-zj[1]]); });
+      const q = cdiv(ev(zi), d); return [zi[0]-q[0], zi[1]-q[1]]; });
+  }
+  return z;
+}
+const mahler = (co) => Math.abs(co[0]) * roots(co).reduce((p, z) => p * Math.max(1, cabs(z)), 1);
+const LEHMER = [1, 1, 0, -1, -1, -1, -1, -1, 0, 1, 1];
+const RL = roots(LEHMER), ML = mahler(LEHMER);
+const RPLASTIC = roots([1, 0, -1, -1]);
+const R12 = Array.from({length: 12}, (_, k) => [Math.cos(2*Math.PI*k/12), Math.sin(2*Math.PI*k/12)]);
+const RA = roots([1, -3, 1]), RB = roots([1, 0, -2]);
+window.FACTS = { lehmerM: ML, lehmerRoots: RL.map(z => [+z[0].toFixed(6), +z[1].toFixed(6), +cabs(z).toFixed(6)]),
+  plastic: Math.max(...RPLASTIC.map(cabs)), mA: mahler([1, -3, 1]), mB: mahler([1, 0, -2]),
+  onCircle: RL.filter(z => Math.abs(cabs(z) - 1) < 1e-6).length };
+
+// ---------- timing helpers ----------
+const clamp = (x) => Math.max(0, Math.min(1, x));
+const ease = (x) => { x = clamp(x); return x < 0.5 ? 2*x*x : 1 - (-2*x+2)**2/2; };
+const fade = (t, t0, d = 0.7) => ease((t - t0) / d);
+let T = 0, A = 1; // current time and scene alpha
+const L = (s, i) => SC[s].l[i], E = (s, i) => SC[s].e[i];
+
+// ---------- drawing helpers ----------
+function txt(s, x, y, o = {}) {
+  const a = (o.a ?? 1) * A; if (a <= 0.003) return 0;
+  g.save(); g.globalAlpha = a; g.fillStyle = o.color || C.chalk;
+  g.font = `${o.italic ? "italic " : ""}${o.bold ? "600 " : ""}${o.size || 34}px ${FONT}`;
+  g.textAlign = o.align || "left"; g.textBaseline = o.base || "alphabetic";
+  const rise = o.rise === false ? 0 : (1 - (o.a ?? 1)) * 10;
+  g.fillText(s, x, y + rise); const w = g.measureText(s).width; g.restore(); return w;
+}
+function wrap(s, x, y, maxW, o = {}) { // simple word wrap
+  g.save(); g.font = `${o.italic ? "italic " : ""}${o.size || 34}px ${FONT}`;
+  const words = s.split(" "); let line = "", yy = y; const lh = (o.size || 34) * (o.lh || 1.3);
+  const lines = []; for (const w of words) { const tst = line ? line + " " + w : w; if (g.measureText(tst).width > maxW && line) { lines.push(line); line = w; } else line = tst; }
+  lines.push(line); g.restore(); lines.forEach((ln) => { txt(ln, x, yy, o); yy += lh; }); return yy;
+}
+// write a sequence of terms one after another starting at t0 (F5)
+function terms(parts, x, y, t0, step, o = {}) {
+  let xx = x; g.save(); g.font = `${o.size || 40}px ${FONT}`;
+  parts.forEach((p, i) => { const s = typeof p === "string" ? p : p[0], col = typeof p === "string" ? o.color : p[1];
+    txt(s, xx, y, { ...o, color: col, a: (o.a ?? 1) * fade(T, t0 + i * step, 0.45) }); xx += g.measureText(s).width; });
+  g.restore(); return xx;
+}
+function box(x, y, w, h, o = {}) {
+  const a = (o.a ?? 1) * A; if (a <= 0.003) return;
+  g.save(); g.globalAlpha = a; g.beginPath(); g.roundRect(x, y, w, h, o.r ?? 8);
+  if (o.fill) { g.fillStyle = o.fill; g.fill(); }
+  if (o.stroke !== false) { g.strokeStyle = o.color || C.hl; g.lineWidth = o.lw || 3; if (o.dash) g.setLineDash(o.dash); g.stroke(); }
+  g.restore();
+}
+function tag(s, x, y, o = {}) { // honesty tag
+  g.save(); g.font = `600 24px ${FONT}`; const w = g.measureText(s).width; g.restore();
+  box(x, y - 30, w + 28, 42, { a: o.a, color: o.color || C.chalk2, lw: 2, r: 6, fill: "rgba(0,0,0,.25)" });
+  txt(s, x + 14, y, { size: 24, bold: true, color: o.color || C.chalk2, a: o.a, rise: false });
+}
+function line(x1, y1, x2, y2, o = {}) {
+  const a = (o.a ?? 1) * A; if (a <= 0.003) return; const p = o.p ?? 1;
+  g.save(); g.globalAlpha = a; g.strokeStyle = o.color || C.chalk; g.lineWidth = o.lw || 3; if (o.dash) g.setLineDash(o.dash);
+  g.beginPath(); g.moveTo(x1, y1); g.lineTo(x1 + (x2 - x1) * p, y1 + (y2 - y1) * p); g.stroke(); g.restore();
+}
+function dot(x, y, r, color, a = 1, glow = 0) {
+  a *= A; if (a <= 0.003) return; g.save(); g.globalAlpha = a; g.fillStyle = color;
+  if (glow) { g.shadowColor = color; g.shadowBlur = glow; }
+  g.beginPath(); g.arc(x, y, r, 0, 2*Math.PI); g.fill(); g.restore();
+}
+function circle(x, y, r, o = {}) {
+  const a = (o.a ?? 1) * A; if (a <= 0.003) return; g.save(); g.globalAlpha = a; g.strokeStyle = o.color || C.axis; g.lineWidth = o.lw || 3;
+  if (o.dash) g.setLineDash(o.dash); g.beginPath(); g.arc(x, y, r, -Math.PI/2, -Math.PI/2 + 2*Math.PI*(o.p ?? 1)); g.stroke(); g.restore();
+}
+// complex-plane panel (F12): returns mapping
+function plane(cx, cy, u, half, o = {}) {
+  const a = o.a ?? 1, x0 = cx - half, y0 = cy - half, s = 2 * half;
+  box(x0, y0, s, s, { a, fill: C.plane, color: C.chalk2, lw: 1.5, r: 2 });
+  if (A * a > 0.003) {
+    g.save(); g.globalAlpha = A * a; g.beginPath(); g.rect(x0, y0, s, s); g.clip(); g.strokeStyle = C.grid; g.lineWidth = 1;
+    for (let k = -8; k <= 8; k++) { const d = k * u * 0.5; if (Math.abs(d) > half) continue;
+      g.beginPath(); g.moveTo(cx + d, y0); g.lineTo(cx + d, y0 + s); g.stroke(); g.beginPath(); g.moveTo(x0, cy + d); g.lineTo(x0 + s, cy + d); g.stroke(); }
+    g.restore();
+  }
+  line(x0, cy, x0 + s, cy, { color: C.axis, lw: 1.5, a }); line(cx, y0, cx, y0 + s, { color: C.axis, lw: 1.5, a });
+  circle(cx, cy, u, { color: C.chalk2, lw: 2.5, a: a * (o.circleA ?? 1), p: o.circleP ?? 1 });
+  if (o.label !== false) txt("unit circle", cx + u * 0.72 + 8, cy - u * 0.72 - 8, { size: 22, color: C.chalk2, a: a * (o.circleA ?? 1) });
+  txt("Re", x0 + s - 40, cy - 10, { size: 20, color: C.axis, a, italic: true }); txt("Im", cx + 8, y0 + 26, { size: 20, color: C.axis, a, italic: true });
+  return (z) => [cx + z[0] * u, cy - z[1] * u];
+}
+const rootColor = (z) => { const r = cabs(z); return Math.abs(r - 1) < 1e-5 ? C.on : r > 1 ? C.out : C.inside; };
+function plotRoots(map, rs, t0, step = 0.12, o = {}) {
+  rs.forEach((z, i) => { const [x, y] = map(z); const a = (o.a ?? 1) * fade(T, t0 + i * step, 0.4);
+    const col = o.color || rootColor(z); dot(x, y, o.r || 11, col, a * (o.dim && cabs(z) < 1 - 1e-5 ? 0.35 : 1), o.glow && cabs(z) > 1 + 1e-5 ? o.glow : 0); });
+}
+function heading(s) { txt(s, 64, 70, { size: 26, color: C.chalk2, a: 1, rise: false }); }
+// graph panel: x in [xa,xb] (maybe log10), y in [ya,yb]
+function graph(x0, y0, w, h, xa, xb, ya, yb) {
+  return { X: (x) => x0 + (x - xa) / (xb - xa) * w, Y: (y) => y0 + h - (y - ya) / (yb - ya) * h, x0, y0, w, h };
+}
+function curve(G, f, xa, xb, o = {}) {
+  const a = (o.a ?? 1) * A; if (a <= 0.003) return; const p = o.p ?? 1; const N = 300;
+  g.save(); g.globalAlpha = a; g.strokeStyle = o.color || C.chalk; g.lineWidth = o.lw || 4; if (o.dash) g.setLineDash(o.dash);
+  g.beginPath(); g.rect(G.x0, G.y0 - 4, G.w, G.h + 8); g.clip(); g.beginPath();
+  for (let i = 0; i <= N * p; i++) { const x = xa + (xb - xa) * i / N, X = G.X(x), Y = G.Y(f(x)); i ? g.lineTo(X, Y) : g.moveTo(X, Y); }
+  g.stroke(); g.restore();
+}
+function questionCard(s, s2, a) { // QuestionHook (S1): centred, nothing else
+  g.save(); g.globalAlpha = A * a; g.fillStyle = "rgba(10,12,16,.82)"; g.fillRect(0, 0, W, H); g.restore();
+  wrap(s, W / 2, 470, 1400, { size: 60, align: "center", a, lh: 1.25 });
+  if (s2) txt(s2, W / 2, 700, { size: 32, color: C.chalk2, align: "center", a, italic: true });
+}
+
+// ---------- scenes (version 2: words, pictures, motion; almost no symbols) ----------
+// extra maths for v2
+const traces = (rs, N) => Array.from({length: N + 1}, (_, n) => Math.round(rs.reduce((s, z) => { let w = [1, 0]; for (let k = 0; k < n; k++) w = cm(w, z); return s + w[0]; }, 0)));
+const TRL = traces(RL, 30);
+const SEQ2 = [1, 2, 5, 13, 34, 89, 233, 610];
+const PADOVAN = [1, 1, 1, 2, 2, 3, 4, 5, 7, 9, 12, 16, 21, 28, 37, 49, 65, 86];
+// Arnold's map on the unit square: (x, y) -> (2x + y, x + y) mod 1
+const BLOB = []; for (let i = 0; i < 150; i++) for (let j = 0; j < 150; j++) { const x = (i + 0.5) / 150, y = (j + 0.5) / 150, dx = x - 0.5, dy = y - 0.5;
+  if (dx * dx + dy * dy < 0.0196 * 1.0) BLOB.push([0.32 + dx * 0.9, 0.36 + dy * 0.9, dx < 0 ? 0 : 1]); }
+const catIter = (p, k) => { let [x, y] = p; for (let i = 0; i < k; i++) { const nx = (2 * x + y) % 1, ny = (x + y) % 1; x = nx; y = ny; } return [x, y]; };
+FACTS.lehmerTraces = TRL; FACTS.e3794 = Math.exp(0.3794); FACTS.e3723 = Math.exp(0.3723); FACTS.e629 = Math.exp(0.629); FACTS.fourthRoot2 = 2 ** 0.25;
+FACTS.padovanRatio = PADOVAN[17] / PADOVAN[16];
+const sup = (n) => String(n).split("").map(c => "⁰¹²³⁴⁵⁶⁷⁸⁹"[+c]).join("");
+function card(x, y, w, h, a) { box(x, y, w, h, { a, color: C.chalk2, lw: 1.5, fill: "rgba(255,255,255,.035)" }); }
+function seqPlot(G, vals, t0, dur, o = {}) { // dots and line of an integer sequence, drawn in time order
+  const a = (o.a ?? 1); const k = Math.floor(clamp((T - t0) / dur) * (vals.length - 1));
+  for (let i = 1; i <= k; i++) line(G.X(i - 1), G.Y(vals[i - 1]), G.X(i), G.Y(vals[i]), { color: o.color || C.out, lw: 3, a: a * 0.7 });
+  for (let i = 0; i <= k; i++) dot(G.X(i), G.Y(vals[i]), 5, o.color || C.out, a);
+  return k;
+}
+function panel(G, a) { box(G.x0, G.y0, G.w, G.h, { a, fill: C.plane, color: C.chalk2, lw: 1.5, r: 2 }); }
+
+const SCENES = {
+ s01(t) {
+  const s = "s01", q = fade(t, L(s, 1));
+  const G = graph(160, 200, 1600, 700, 0, 30, -15, 150);
+  const a = fade(t, L(s, 0)) * (1 - 0.8 * q);
+  panel(G, a); line(G.x0, G.Y(0), G.x0 + G.w, G.Y(0), { color: C.axis, lw: 1.5, a });
+  txt("ticks of the clock →", G.x0 + G.w - 10, G.y0 + G.h + 40, { size: 26, color: C.axis, align: "right", a });
+  txt("the quantity the rule produces", G.x0 + 10, G.y0 - 20, { size: 28, color: C.chalk2, a });
+  seqPlot(G, TRL, L(s, 0) + 1, E(s, 0) - L(s, 0) + 2, { a });
+  if (q > 0) questionCard("How slowly can a whole-number rule grow, without standing still?", "D. H. Lehmer, 1933 · still open", q);
+ },
+ s02(t) {
+  heading("A rule that grows");
+  const s = "s02";
+  txt("the rule:", 64, 180, { size: 34, color: C.chalk2, a: fade(t, L(s, 0)) });
+  txt("next number  =  3 times this one  −  the one before", 220, 180, { size: 44, color: C.input, a: fade(t, L(s, 0) + 1) });
+  const base = 900, x0 = 160, bw = 150, sc = 470 / 610;
+  const k = Math.floor(clamp((t - L(s, 1)) / Math.max(2, E(s, 1) - L(s, 1) + 1)) * SEQ2.length);
+  for (let i = 0; i < Math.min(k + (t > L(s, 1) ? 1 : 0), SEQ2.length); i++) {
+    const h = Math.max(3, SEQ2[i] * sc), x = x0 + i * (bw + 40), a = fade(t, L(s, 1) + i * 0.6, 0.5);
+    box(x, base - h, bw, h, { a, fill: C.out, stroke: false, r: 3 });
+    txt(String(SEQ2[i]), x + bw / 2, base - h - 14, { size: 34, align: "center", a });
+  }
+  line(x0 - 20, base, x0 + 8 * (bw + 40), base, { color: C.axis, lw: 2, a: fade(t, L(s, 1)) });
+  const rat = [2.5, 2.6, 2.6154, 2.6176, 2.618];
+  rat.forEach((r, i) => { const x = x0 + (i + 3) * (bw + 40) - 20, a = fade(t, L(s, 2) + 1 + i * 0.8, 0.5);
+    txt("× " + r, x, base + 60, { size: 30, color: C.offset, align: "center", a }); });
+  txt("each step stretches by the same factor:  2.618…", x0, base + 130, { size: 40, color: C.offset, a: fade(t, L(s, 2) + 5.5) });
+  const ra = fade(t, L(s, 3));
+  card(1180, 215, 680, 170, ra);
+  txt("this stretch factor is a root", 1210, 265, { size: 36, a: ra });
+  txt("of the rule's polynomial", 1210, 310, { size: 36, a: ra });
+  txt("(the rule as one line of algebra)", 1210, 360, { size: 26, color: C.chalk2, a: fade(t, L(s, 3) + 2) });
+ },
+ s03(t) {
+  heading("Roots as motions in a plane");
+  const s = "s03";
+  const m = plane(1300, 560, 170, 430, { a: fade(t, L(s, 0)) });
+  card(64, 160, 720, 150, fade(t, L(s, 0) + 1));
+  txt("Caspar Wessel, surveyor, 1799", 90, 215, { size: 32, a: fade(t, L(s, 0) + 1) });
+  txt("Jean-Robert Argand, bookkeeper, 1806", 90, 270, { size: 32, a: fade(t, L(s, 0) + 2) });
+  const mot = [{ z: [1.08 * Math.cos(0.45), 1.08 * Math.sin(0.45)], c: C.out, w: "spirals outward: grows" },
+               { z: [0.88 * Math.cos(-0.5), 0.88 * Math.sin(-0.5)], c: C.inside, w: "spirals inward: fades" },
+               { z: [Math.cos(2 * Math.PI / 9 + 0), Math.sin(2 * Math.PI / 9)], c: C.on, w: "on the circle: only turns" }];
+  const one = fade(t, L(s, 1)), three = fade(t, L(s, 2));
+  mot.forEach((M, idx) => {
+    const t0 = idx === 0 ? L(s, 1) + 1 : L(s, 2) + 0.5 + idx * 0.8, a = idx === 0 ? one : three;
+    if (a <= 0) return;
+    const k = Math.min(12, Math.floor(Math.max(0, t - t0) / 0.9));
+    let w = [1, 0]; const pts = [];
+    for (let i = 0; i <= k; i++) { pts.push(w); w = cm(w, M.z); }
+    pts.forEach((p, i) => { const [x, y] = m(p); dot(x, y, i === k ? 11 : 6, M.c, a * (i === k ? 1 : 0.55)); if (i) { const [px, py] = m(pts[i - 1]); line(px, py, x, y, { color: M.c, lw: 2, a: a * 0.5 }); } });
+    const [lx, ly] = m(pts[k]); line(...m([0, 0]), lx, ly, { color: M.c, lw: 3, a: a * 0.8 });
+    txt(M.w, 90, 560 + idx * 70, { size: 34, color: M.c, a: idx === 0 ? fade(t, L(s, 2)) : fade(t, L(s, 2) + 1 + idx * 1.5) });
+  });
+  txt("distance from the centre = stretch per tick", 90, 400, { size: 30, a: fade(t, L(s, 1) + 3) });
+  txt("angle = turn per tick", 90, 450, { size: 30, a: fade(t, L(s, 1) + 5) });
+ },
+ s04(t) {
+  heading("Stretching a square of space");
+  const s = "s04";
+  const S0 = { x: 1120, y: 170, s: 700 }, a = fade(t, L(s, 0));
+  box(S0.x, S0.y, S0.s, S0.s, { a, fill: C.plane, color: C.chalk2, lw: 2, r: 2 });
+  const ticks = [L(s, 1) + 3, L(s, 2) + 0.5, L(s, 2) + 2.8, L(s, 2) + 5.1, L(s, 2) + 7.4];
+  let k = 0; ticks.forEach((tt) => { if (t >= tt) k++; });
+  const since = k ? t - ticks[k - 1] : 99, fl = k ? clamp(since / 0.5) : 1;
+  if (a > 0) { g.save(); g.beginPath(); g.rect(S0.x, S0.y, S0.s, S0.s); g.clip();
+    for (const p of BLOB) { const q = catIter(p, k), x = S0.x + q[0] * S0.s, y = S0.y + (1 - q[1]) * S0.s;
+      dot(x, y, 2.4, p[2] ? C.out : C.input, a * fade(t, L(s, 0) + 1.5) * (0.35 + 0.65 * fl)); }
+    g.restore(); }
+  txt("tick " + k, S0.x + S0.s - 10, S0.y + S0.s + 44, { size: 30, color: C.chalk2, align: "right", a: fade(t, L(s, 1)) });
+  txt("the recipe, each tick:", 64, 190, { size: 32, color: C.chalk2, a: fade(t, L(s, 0) + 2) });
+  txt("new across  =  2 × across  +  up", 64, 245, { size: 38, a: fade(t, L(s, 0) + 3) });
+  txt("new up  =  across  +  up", 64, 300, { size: 38, a: fade(t, L(s, 0) + 4) });
+  txt("then wrap around the edges", 64, 350, { size: 30, color: C.chalk2, a: fade(t, L(s, 0) + 5) });
+  txt("Arnold & Avez, Ergodic Problems of Classical Mechanics, 1968", 64, 410, { size: 24, color: C.chalk2, italic: true, a: fade(t, L(s, 0) + 7) });
+  // stretch / squeeze arrows (before mixing)
+  const ar = fade(t, L(s, 1)) * (1 - fade(t, L(s, 2) + 2)), cx = S0.x + S0.s / 2, cy = S0.y + S0.s / 2;
+  const v = [1, 0.618], u = [-0.618, 1], nv = Math.hypot(...v);
+  line(cx - 250 * v[0] / nv, cy + 250 * v[1] / nv, cx + 250 * v[0] / nv, cy - 250 * v[1] / nv, { color: C.offset, lw: 5, a: ar });
+  line(cx - 120 * u[0] / nv, cy + 120 * u[1] / nv, cx + 120 * u[0] / nv, cy - 120 * u[1] / nv, { color: C.inside, lw: 5, a: ar });
+  txt("stretches × 2.618 each tick", 64, 520, { size: 36, color: C.offset, a: fade(t, L(s, 1) + 1) });
+  txt("squeezes × 0.382 each tick", 64, 580, { size: 36, color: C.inside, a: fade(t, L(s, 1) + 3) });
+  txt("area stays the same", 64, 640, { size: 30, color: C.chalk2, a: fade(t, L(s, 1) + 5) });
+  const mm = fade(t, L(s, 3));
+  card(64, 730, 960, 250, mm);
+  txt("Mahler measure", 90, 790, { size: 44, color: C.offset, a: mm });
+  txt("= stretch factors of all outward directions, multiplied", 90, 845, { size: 30, a: fade(t, L(s, 3) + 2) });
+  txt("here: 2.618   (the squeezing direction is left out)", 90, 895, { size: 28, color: C.chalk2, a: fade(t, L(s, 3) + 4) });
+  txt("used by D. H. Lehmer, 1933 · named after Kurt Mahler, who studied it from 1960", 90, 950, { size: 24, color: C.chalk2, italic: true, a: fade(t, L(s, 3) + 7) });
+ },
+ s05(t) {
+  heading("Clocks: when nothing stretches");
+  const s = "s05";
+  const m = plane(1400, 540, 280, 400, { a: fade(t, L(s, 0)) });
+  const t0 = L(s, 0) + 2, k = Math.min(12, Math.floor(Math.max(0, t - t0) / 0.8)), fa = fade(t, t0) * (1 - fade(t, L(s, 2) + 1));
+  for (let j = 0; j <= k; j++) { const [x, y] = m(R12[j % 12]); dot(x, y, 10, C.on, fa); if (j) line(...m(R12[j - 1]), x, y, { color: C.on, lw: 3, a: fa * 0.7 }); }
+  if (fa > 0) { const [x, y] = m(R12[k % 12]); line(...m([0, 0]), x, y, { color: C.on, lw: 5, a: fa }); }
+  txt(k < 12 ? "tick " + k : "tick 12: back to the start", 1400, 1000, { size: 30, color: C.on, align: "center", a: fa });
+  txt("every root on the circle: nothing stretches, everything turns", 64, 190, { size: 32, a: fade(t, L(s, 0) + 1) });
+  tag("PROVED · Leopold Kronecker, 1857", 64, 300, { a: fade(t, L(s, 1)), color: C.chalk });
+  wrap("A whole-number rule in which nothing stretches is made of exact clocks: each motion returns to its start after a whole number of ticks.", 64, 370, 880, { size: 36, a: fade(t, L(s, 1) + 2) });
+  // 17-gon (Gauss)
+  const ga = fade(t, L(s, 2) + 1);
+  if (ga > 0) { const N = 17; for (let j = 0; j < N; j++) { const z1 = [Math.cos(2 * Math.PI * j / N + Math.PI / 2), Math.sin(2 * Math.PI * j / N + Math.PI / 2)], z2 = [Math.cos(2 * Math.PI * (j + 1) / N + Math.PI / 2), Math.sin(2 * Math.PI * (j + 1) / N + Math.PI / 2)];
+      line(...m(z1), ...m(z2), { color: C.offset, lw: 3, a: ga, p: fade(t, L(s, 2) + 1 + j * 0.25, 0.3) }); dot(...m(z1), 7, C.offset, ga); } }
+  txt("cyclotomic: Greek kyklos (circle) + tomē (cutting)", 64, 620, { size: 34, color: C.offset, a: fade(t, L(s, 2)) });
+  txt("Gauss, 1796: the regular 17-sided polygon, by ruler and compass", 64, 675, { size: 28, color: C.chalk2, a: fade(t, L(s, 2) + 4) });
+  const nl = fade(t, L(s, 3)), x0 = 100, X = (v) => x0 + (v - 1) * 1300, y = 860;
+  line(x0, y, X(1.62), y, { color: C.axis, lw: 3, a: nl });
+  [1, 1.2, 1.4, 1.6].forEach((v) => { line(X(v), y - 10, X(v), y + 10, { color: C.axis, lw: 2, a: nl }); txt(v.toFixed(1), X(v), y + 44, { size: 24, color: C.axis, align: "center", a: nl }); });
+  txt("stretch per tick →", X(1.62), y - 24, { size: 24, color: C.axis, align: "right", a: nl });
+  dot(X(1), y, 12, C.on, nl); txt("exact clocks", X(1) - 10, y - 30, { size: 26, color: C.on, a: nl });
+  txt("every other rule: how much more?", X(1.12), y - 70, { size: 34, color: C.hl, a: fade(t, L(s, 3) + 2) });
+ },
+ s06(t) {
+  heading("Lehmer's machines and his question");
+  const s = "s06";
+  const top = 1 - fade(t, L(s, 3) - 0.3);
+  card(64, 140, 960, 160, fade(t, L(s, 0)) * top);
+  txt("Derrick Henry Lehmer (1905–1991)", 90, 200, { size: 40, a: fade(t, L(s, 0)) * top });
+  txt("built prime-hunting sieves: bicycle chains, then light and a photo-electric cell (1932)", 90, 260, { size: 24, color: C.chalk2, a: fade(t, L(s, 0) + 2) * top });
+  // a moving bicycle-chain loop
+  const ca = fade(t, L(s, 0) + 1) * top;
+  if (ca > 0) { const cx = 1450, cy = 330, rx = 330, ry = 120, N = 48, ph = t * 0.6;
+    for (let i = 0; i < N; i++) { const th = 2 * Math.PI * i / N + ph; dot(cx + rx * Math.cos(th), cy + ry * Math.sin(th), 9, i % 6 === 0 ? C.out : C.chalk2, ca); }
+    txt("a sieve: chains of different lengths turning together", cx, cy + ry + 60, { size: 24, color: C.chalk2, align: "center", a: ca }); }
+  // distance from home after n ticks
+  const m = plane(560, 720, 170, 220, { a: fade(t, L(s, 1)) * top, label: false });
+  const tick = Math.min(9, Math.floor(Math.max(0, t - L(s, 1) - 1.5) / 0.9)), zz = [Math.cos(0.9), Math.sin(0.9)];
+  let w = [1, 0]; for (let i = 0; i < tick; i++) w = cm(w, zz);
+  const [hx, hy] = m([1, 0]), [wx, wy] = m(w), da = fade(t, L(s, 1) + 1.5) * top;
+  dot(hx, hy, 9, C.chalk, da); txt("start", hx + 14, hy + 30, { size: 22, color: C.chalk2, a: da });
+  dot(wx, wy, 11, C.on, da); line(hx, hy, wx, wy, { color: C.index, lw: 4, a: da });
+  wrap("after many ticks, how far is each motion from its start? multiply those distances: a whole number", 900, 560, 900, { size: 32, a: fade(t, L(s, 1) + 3) * top });
+  wrap("these numbers grow like the Mahler measure, tick after tick", 900, 720, 900, { size: 32, color: C.offset, a: fade(t, L(s, 2)) * top });
+  wrap("small stretch → slow growth → Lehmer hoped for more primes", 900, 860, 900, { size: 30, color: C.chalk2, a: fade(t, L(s, 2) + 5) * top });
+  const q = fade(t, L(s, 3));
+  if (q > 0) questionCard("Can the stretch be as close to none as we like?  Or is there a smallest stretch?", "Lehmer, Annals of Mathematics, 1933", q);
+ },
+ s07(t) {
+  heading("Lehmer's polynomial");
+  const s = "s07";
+  const part = 1 - fade(t, L(s, 2) - 0.5);
+  txt("the rule looks back 10 values, with these whole-number weights:", 64, 180, { size: 32, color: C.chalk2, a: fade(t, L(s, 0)) });
+  LEHMER.forEach((c, i) => { const x = 64 + i * 80, a = fade(t, L(s, 0) + 1 + i * 0.25, 0.4);
+    box(x, 214, 70, 70, { a, fill: c > 0 ? "rgba(252,156,144,.25)" : c < 0 ? "rgba(216,180,240,.25)" : "rgba(255,255,255,.05)", color: c > 0 ? C.out : c < 0 ? C.inside : C.grid, lw: 2 });
+    txt(c > 0 ? "+1" : c < 0 ? "−1" : "0", x + 35, 262, { size: 30, align: "center", a }); });
+  txt("found by hand, 1933", 64, 345, { size: 26, color: C.chalk2, italic: true, a: fade(t, L(s, 0) + 4) });
+  const G = graph(160, 420, 1600, 500, 0, 30, -15, 150), ga = fade(t, L(s, 1)) * part;
+  panel(G, ga); line(G.x0, G.Y(0), G.x0 + G.w, G.Y(0), { color: C.axis, lw: 1.5, a: ga });
+  txt("ticks →", G.x0 + G.w - 10, G.y0 + G.h + 40, { size: 26, color: C.axis, align: "right", a: ga });
+  seqPlot(G, TRL, L(s, 1) + 0.5, E(s, 1) - L(s, 1) + 1.5, { a: ga });
+  const m = plane(1420, 640, 300, 400, { a: fade(t, L(s, 2) - 0.5) });
+  plotRoots(m, RL, L(s, 2) + 0.5, 0.3, { glow: 22 });
+  const out = RL.find(z => cabs(z) > 1.01), [px, py] = m(out);
+  txt("8 roots on the circle: pure turning", 1100, 1068, { size: 24, color: C.on, a: fade(t, L(s, 2) + 3), rise: false });
+  txt("1 just outside, 1 just inside", 64, 470, { size: 32, color: C.out, a: fade(t, L(s, 2) + 5) });
+  txt("stretch per tick:", 64, 600, { size: 36, a: fade(t, L(s, 3)) });
+  txt("1.17628…", 64, 700, { size: 90, color: C.offset, a: fade(t, L(s, 3) + 0.8) });
+  txt("the smallest known stretch above none", 64, 760, { size: 28, color: C.chalk2, a: fade(t, L(s, 3) + 3) });
+  dot(px, py, 16, C.out, fade(t, L(s, 3) + 0.8) * (0.5 + 0.5 * Math.sin(t * 4)), 30);
+  const sa = fade(t, L(s, 4));
+  card(64, 830, 960, 190, sa);
+  txt("a Salem number", 90, 885, { size: 40, color: C.out, a: sa });
+  txt("one stretching direction; every partner on or inside the circle", 90, 935, { size: 28, a: fade(t, L(s, 4) + 1.5) });
+  txt("after Raphaël Salem (1898–1963)", 90, 985, { size: 24, color: C.chalk2, italic: true, a: fade(t, L(s, 4) + 3) });
+ },
+ s08(t) {
+  heading("Why it is still open");
+  const s = "s08";
+  const top = 1 - fade(t, L(s, 2) - 0.3);
+  tag("CONJECTURE · Lehmer's question, 1933", 64, 190, { a: fade(t, L(s, 0)) * top, color: C.hl });
+  wrap("There is a smallest stretch above none. Most expect it to be Lehmer's own: 1.17628…", 64, 280, 1500, { size: 42, a: fade(t, L(s, 0) + 2) * top });
+  wrap("Checked by computer: no rule with up to 54 directions stretches less.", 64, 470, 1500, { size: 38, color: C.no, a: fade(t, L(s, 1)) * top });
+  txt("Mossinghoff, Rhin & Wu, 2008", 64, 525, { size: 26, color: C.chalk2, italic: true, a: fade(t, L(s, 1) + 2) * top });
+  const fa = fade(t, L(s, 2) - 0.2);
+  const sweepStart = L(s, 2) + 3, sweepEnd = E(s, 3);
+  const nf = 1 + 29 * ease((t - sweepStart) / Math.max(1, sweepEnd - sweepStart)), n = Math.max(1, Math.round(nf));
+  const m = plane(1380, 560, 300, 420, { a: fa }); const r = Math.pow(2, 1 / n);
+  if (fa > 0) { circle(1380, 560, r * 300, { color: C.house, lw: 2, dash: [8, 8], a: fa * 0.8 });
+    for (let k = 0; k < n; k++) { const th = 2 * Math.PI * k / n; const [x, y] = m([r * Math.cos(th), r * Math.sin(th)]); dot(x, y, n > 20 ? 8 : 10, C.out, fa); } }
+  txt("a family of rules", 64, 200, { size: 40, color: C.input, a: fa });
+  const sx = 64, sy = 300, sw = 600;
+  line(sx, sy, sx + sw, sy, { color: C.out, lw: 6, a: fa * 0.5 }); dot(sx + sw * (nf - 1) / 29, sy, 14, C.out, fa);
+  txt("stretching directions: " + n, sx, sy + 60, { size: 38, color: C.out, a: fa });
+  txt("each stretches × " + r.toFixed(4) + " per tick", 64, 470, { size: 36, a: fa });
+  txt("all together:  × 2 per tick", 64, 600, { size: 48, color: C.offset, a: fade(t, L(s, 3)) });
+  box(50, 550, 600, 72, { a: fade(t, L(s, 3) + 1, 0.4) });
+  wrap("A tiny total would need a far cleverer sharing-out. None found; none ruled out.", 64, 800, 760, { size: 32, color: C.hl, a: fade(t, L(s, 4)) });
+ },
+ s09(t) {
+  heading("Paired motions: Smyth's theorem");
+  const s = "s09";
+  const p1 = 1 - fade(t, L(s, 1) - 0.4), p2 = fade(t, L(s, 1)) * (1 - fade(t, L(s, 2) - 0.4)), p3 = fade(t, L(s, 2));
+  // pairs
+  const m = plane(1380, 560, 300, 420, { a: fade(t, L(s, 0)) * p1 });
+  plotRoots(m, RL, L(s, 0) + 0.3, 0.08, { a: p1 });
+  const out = RL.find(z => cabs(z) > 1.01), inn = RL.find(z => cabs(z) < 0.99), [a1, b1] = m(out), [a2, b2] = m(inn);
+  line(a1, b1 + 26, a2, b2 + 26, { color: C.index, lw: 3, a: fade(t, L(s, 0) + 3) * p1 });
+  txt("stretch × 1.176   ↔   squeeze × 0.850", (a1 + a2) / 2 - 200, b1 + 70, { size: 26, color: C.index, a: fade(t, L(s, 0) + 3.5) * p1 });
+  wrap("every stretching direction has a partner that squeezes by the same factor", 64, 220, 900, { size: 38, a: fade(t, L(s, 0) + 1) * p1 });
+  // phase plane: a square of states under a saddle flow (area kept)
+  if (p2 > 0) {
+    const cx = 1300, cy = 560, sc = 160, tt = clamp((t - L(s, 1) - 2) / 10) * 1.6, ex = Math.exp(tt);
+    box(cx - 450, cy - 400, 900, 800, { a: p2, fill: C.plane, color: C.chalk2, lw: 1.5, r: 2 });
+    line(cx - 440, cy, cx + 440, cy, { color: C.axis, lw: 1.5, a: p2 }); line(cx, cy - 390, cx, cy + 390, { color: C.axis, lw: 1.5, a: p2 });
+    txt("position", cx + 300, cy + 36, { size: 24, color: C.axis, a: p2 }); txt("momentum", cx + 12, cy - 360, { size: 24, color: C.axis, a: p2 });
+    // square with corners (±0.5, ±0.5) in stretch/squeeze coordinates rotated 45°
+    const corner = (u, v) => { const U = u * ex, V = v / ex; return [cx + sc * (U - V) / Math.SQRT2, cy - sc * (U + V) / Math.SQRT2]; };
+    g.save(); g.globalAlpha = A * p2 * 0.6; g.fillStyle = C.out; g.beginPath();
+    [[-.5, -.5], [.5, -.5], [.5, .5], [-.5, .5]].forEach(([u, v], i) => { const [x, y] = corner(u, v); i ? g.lineTo(x, y) : g.moveTo(x, y); }); g.closePath(); g.fill(); g.restore();
+    txt("a patch of possible states: stretched one way, squeezed the other, same area", cx, cy + 370, { size: 24, color: C.chalk2, align: "center", a: p2 });
+  }
+  wrap("Frictionless mechanics: position and momentum come in pairs, and the area they span is kept.", 64, 220, 760, { size: 36, a: fade(t, L(s, 1) + 1) * p2 });
+  wrap("For linear motions this forces stretch factors into partner pairs (Lyapunov, Poincaré).", 64, 420, 760, { size: 30, color: C.chalk2, a: fade(t, L(s, 1) + 8) * p2 });
+  // Smyth + plastic
+  tag("PROVED · Chris Smyth, 1971", 64, 190, { a: p3, color: C.chalk });
+  wrap("Every unpaired whole-number rule stretches by at least 1.3247… per tick: the plastic number.", 64, 270, 1700, { size: 40, a: fade(t, L(s, 2) + 1) });
+  const pa = fade(t, L(s, 3));
+  txt("its rule: next value = the value two back + the value three back", 64, 440, { size: 34, color: C.input, a: pa });
+  const k = Math.floor(clamp((t - L(s, 3) - 1.5) / 6) * PADOVAN.length);
+  for (let i = 0; i < k; i++) { const h = PADOVAN[i] * 4, x = 64 + i * 66; box(x, 860 - h, 48, h, { a: pa, fill: C.out, stroke: false, r: 2 }); txt(String(PADOVAN[i]), x + 24, 900, { size: 22, align: "center", a: pa }); }
+  txt("each bar ≈ 1.3247 × the one before", 1300, 760, { size: 30, color: C.offset, a: fade(t, L(s, 3) + 8) });
+  card(1300, 480, 590, 170, fade(t, L(s, 3) + 9));
+  txt("“plastic”: Greek plastikos, able to be shaped", 1320, 540, { size: 26, a: fade(t, L(s, 3) + 9) });
+  txt("named by Dom Hans van der Laan, architect and monk, 1928", 1320, 590, { size: 21, color: C.chalk2, italic: true, a: fade(t, L(s, 3) + 10) });
+  txt("so the mystery is about paired rules", 64, 1010, { size: 34, color: C.hl, a: fade(t, L(s, 4)) });
+ },
+ s10(t) {
+  heading("How close we can get: Dobrowolski");
+  const s = "s10";
+  tag("PROVED · Edward Dobrowolski, 1979 (explicit form: Paul Voutier, 1996)", 64, 170, { a: fade(t, L(s, 0)), color: C.chalk });
+  const G = graph(200, 280, 1500, 600, 1, 12, 1, 1.2), ga = fade(t, L(s, 1) - 0.3);
+  panel(G, ga);
+  [1, 1.05, 1.1, 1.15, 1.2].forEach((v) => { line(G.x0, G.Y(v), G.x0 + G.w, G.Y(v), { color: C.grid, lw: 1, a: ga }); txt(v.toFixed(2), G.x0 - 14, G.Y(v) + 8, { size: 22, color: C.axis, align: "right", a: ga }); });
+  [1, 2, 4, 6, 8, 10, 12].forEach((e) => txt("10" + sup(e), G.X(e), G.y0 + G.h + 36, { size: 24, color: C.axis, align: "center", a: ga }));
+  txt("number of directions (degree) →", G.x0 + G.w - 10, G.y0 + G.h + 76, { size: 24, color: C.axis, align: "right", a: ga });
+  txt("stretch per tick", G.x0 + 10, G.y0 - 18, { size: 26, color: C.chalk2, a: ga });
+  txt("none (exact clocks)", G.x0 + 12, G.Y(1) - 12, { size: 22, color: C.on, a: ga });
+  const vout = (e) => { const d = 10 ** e, r = Math.log(Math.log(d)) / Math.log(d); return 1 + r ** 3 / 4; };
+  curve(G, vout, 1, 12, { color: C.err, lw: 5, p: clamp((t - L(s, 1) - 0.5) / 3), a: ga });
+  txt("guaranteed minimum (proved): sinks slowly", G.X(4.4), G.Y(1.026), { size: 28, color: C.err, a: fade(t, L(s, 1) + 3) });
+  const la = fade(t, L(s, 2));
+  line(G.x0, G.Y(ML), G.x0 + G.w * fade(t, L(s, 2), 1.6), G.Y(ML), { color: C.main, lw: 5, a: la });
+  txt("Lehmer's conjecture: never below 1.17628…?", G.X(4.4), G.Y(ML) - 16, { size: 28, color: C.main, a: fade(t, L(s, 2) + 1) });
+  if (la > 0) { g.save(); g.globalAlpha = A * 0.25 * fade(t, L(s, 2) + 2); g.fillStyle = C.hl; g.beginPath(); g.moveTo(G.X(1), G.Y(ML));
+    for (let i = 0; i <= 200; i++) g.lineTo(G.X(1 + 11 * i / 200), G.Y(ML)); for (let i = 200; i >= 0; i--) { const e = 1 + 11 * i / 200; g.lineTo(G.X(e), G.Y(vout(e))); } g.fill(); g.restore();
+    txt("open", G.X(9), G.Y(1.1), { size: 44, color: C.hl, a: fade(t, L(s, 2) + 3) }); }
+ },
+ s11(t) {
+  heading("The fastest direction, and the wall");
+  const s = "s11";
+  const p1 = 1 - fade(t, L(s, 3) - 0.4);
+  const m = plane(1420, 470, 240, 340, { a: fade(t, L(s, 0)) * p1 });
+  plotRoots(m, RL, L(s, 0) + 0.3, 0.05, { a: p1 });
+  const out = RL.find(z => cabs(z) > 1.01);
+  circle(1420, 470, cabs(out) * 240, { color: C.house, lw: 3, dash: [10, 8], a: fade(t, L(s, 0) + 4) * p1 });
+  txt("the house: stretch of the single fastest direction", 64, 190, { size: 36, color: C.house, a: fade(t, L(s, 0) + 4) * p1 });
+  tag("GUESS · Schinzel & Zassenhaus, 1965", 64, 290, { a: fade(t, L(s, 1)) * p1, color: C.hl });
+  wrap("Run the fastest direction for as many ticks as there are directions: it grows by at least a fixed factor.", 64, 360, 960, { size: 34, a: fade(t, L(s, 1) + 2) * p1 });
+  tag("PROVED · Vesselin Dimitrov, 2019", 64, 560, { a: fade(t, L(s, 2)) * p1, color: C.chalk });
+  txt("that factor is at least 1.189   (the fourth root of 2)", 64, 630, { size: 34, color: C.err, a: fade(t, L(s, 2) + 2) * p1 });
+  txt("roots → their squares and fourth powers → a hedgehog of spikes", 64, 690, { size: 26, color: C.chalk2, a: fade(t, L(s, 2) + 4) * p1 });
+  if (p1 > 0) { const hx = 1420, hy = 930, hu = 70, ha = fade(t, L(s, 2) + 4) * p1;
+    RL.forEach((z, i) => { [2, 4].forEach((k) => { let w = [1, 0]; for (let j = 0; j < k; j++) w = cm(w, z);
+      line(hx, hy, hx + w[0] * hu, hy - w[1] * hu, { color: k === 2 ? C.out : C.index, lw: 3, a: ha, p: fade(t, L(s, 2) + 4 + i * 0.15, 0.4) }); }); }); }
+  // the wall: growth over d ticks, log scale
+  const wa = fade(t, L(s, 3));
+  const G = graph(200, 220, 1500, 640, 2, 60, 0, 5);
+  panel(G, wa);
+  [1, 10, 100, 1000, 10000].forEach((v, i) => txt(v === 1 ? "× 1" : "× " + v, G.x0 - 14, G.Y(i) + 8, { size: 22, color: C.axis, align: "right", a: wa }));
+  [2, 10, 20, 30, 40, 50, 60].forEach((d) => txt(String(d), G.X(d), G.y0 + G.h + 36, { size: 24, color: C.axis, align: "center", a: wa }));
+  txt("number of directions d, for a rule with one stretching direction", G.x0 + G.w, G.y0 + G.h + 76, { size: 24, color: C.axis, align: "right", a: wa });
+  txt("growth of the fastest direction over d ticks (log scale)", G.x0 + 10, G.y0 - 18, { size: 26, color: C.chalk2, a: wa });
+  curve(G, (d) => Math.log10(ML) * d, 2, 60, { color: C.main, lw: 5, p: clamp((t - L(s, 3) - 4) / 2.4), a: wa });
+  txt("Lehmer's conjecture: at least 1.176 every tick", G.X(4), G.Y(3.6), { size: 28, color: C.main, a: fade(t, L(s, 3) + 5) });
+  curve(G, () => Math.log10(2 ** 0.25), 2, 60, { color: C.err, lw: 5, p: clamp((t - L(s, 3) - 9) / 2), a: wa });
+  txt("Dimitrov: at least 1.189 in total", G.X(30), G.Y(Math.log10(2 ** 0.25)) - 16, { size: 28, color: C.err, a: fade(t, L(s, 3) + 10) });
+  const fx = G.X(50), wl = fade(t, L(s, 4));
+  line(fx, G.Y(Math.log10(2 ** 0.25)) - 8, fx, G.Y(Math.log10(ML) * 50) + 8, { color: C.hl, lw: 4, a: wl, p: fade(t, L(s, 4), 1.2) });
+  txt("the wall", fx + 16, G.Y(1.6), { size: 40, color: C.hl, italic: true, a: fade(t, L(s, 4) + 1.5) });
+ },
+ s12(t) {
+  heading("Where our project touches it (no human mathematician has checked our work)");
+  const s = "s12";
+  txt("Each row: proof level and closeness to known work, as in board/METRICS.md", 64, 125, { size: 24, color: C.chalk2, a: fade(t, L(s, 0)) });
+  const rows = [
+   { at: L(s, 1), h: "Liar sentences are stretching motions on a circle", st: "the entropy of their revision = the logarithm of the Mahler measure (entropy: Clausius, 1865, Greek for transformation)",
+     lv: "Proved on paper · a restatement", cl: "Same theorem known: Douglas Lind (toral maps); framing in Chervonyi, Gukov & Luong, 2026", ours: "ours: only the language of sentences · Lehmer's rule appears as 10 sentences (that identity checked in Lean)", known: true },
+   { at: L(s, 3), h: "Paired rules: fastest direction grows at least 1.461-fold over d ticks", st: "Dimitrov: 1.189-fold · shou's preprint (Nov 2026, unrefereed): 1.451-fold",
+     lv: "Proved on paper, given our Theorem J · AI-refereed only (Theorem J itself: Lean, single kernel)", cl: "Close prior work: shou's preprint; ours slightly higher, by a different method", ours: "" },
+   { at: L(s, 4), h: "Theorem K: if only a tenth of the directions stretch, at least 1.876-fold", st: "the fewer the stretching directions, the larger the guarantee",
+     lv: "Proved on paper, given Theorem J · no AI referee", cl: "Nothing found (web search only)", ours: "Salem numbers (one stretching direction): adds nothing new" },
+   { at: L(s, 5), h: "Every rule: fastest direction grows at least 1.414-fold (√2), double Dimitrov's exponent", st: "all whole-number rules that are not exact clocks",
+     lv: "Proved on paper (AI-refereed) · Lean assembly unfinished", cl: "Same theorem known: He and shou, Nov 2026 preprints (unrefereed)", ours: "not ours first: a second route · our Lean check of He's half passes (single kernel)", known: true }
+  ];
+  rows.forEach((r, i) => { const y = 160 + i * 205, a = fade(t, r.at);
+    box(64, y, 1792, 198, { a, color: r.known ? C.no : C.input, lw: 2, dash: r.known ? [10, 6] : null, fill: "rgba(255,255,255,.03)" });
+    txt(r.h, 90, y + 42, { size: 32, a, color: r.known ? C.no : C.input });
+    txt(r.st, 90, y + 78, { size: 23, a: fade(t, r.at + 0.8) });
+    txt("Proof level: " + r.lv, 90, y + 111, { size: 23, color: C.chalk, a: fade(t, r.at + 2) });
+    txt("Closeness: " + r.cl, 90, y + 143, { size: 23, color: C.chalk2, a: fade(t, r.at + 3) });
+    if (r.ours) txt(r.ours, 90, y + 178, { size: 22, color: C.hl, italic: true, a: fade(t, r.at + 4.5) });
+  });
+  const b = fade(t, L(s, 6));
+  box(64, 990, 1792, 64, { a: b, color: C.hl, lw: 3, fill: "rgba(20,20,10,.9)" });
+  txt("None of this is progress on Lehmer's conjecture.  No human mathematician has checked our work.", 960, 1033, { size: 30, color: C.hl, align: "center", a: b });
+ },
+ s13(t) {
+  heading("Where things stand");
+  const s = "s13", dim = 1 - 0.6 * fade(t, L(s, 2));
+  const items = [["✓ fastest direction (Schinzel–Zassenhaus): proved, Dimitrov 2019", C.on, 0.5], ["✓ unpaired rules: at least 1.3247 (Smyth 1971)", C.on, 3], ["~ paired rules: guarantees that sink slowly", C.err, 5.5]];
+  items.forEach(([s2, c, d], i) => txt(s2, 64, 200 + i * 70, { size: 32, color: c, a: fade(t, L(s, 0) + d) * dim }));
+  const m = plane(1480, 640, 300, 360, { a: fade(t, L(s, 1) - 0.4) * dim });
+  plotRoots(m, RL, L(s, 1), 0.05, { glow: 14 + 12 * Math.sin(t * 3), a: dim });
+  const out = RL.find(z => cabs(z) > 1.01), [x, y] = m(out);
+  txt("1.17628…", x - 130, y + 56, { size: 32, color: C.out, a: fade(t, L(s, 1) + 2) * dim });
+  txt("Lehmer's rule, found by hand in 1933", 64, 640, { size: 30, color: C.chalk2, a: fade(t, L(s, 1) + 1) * (1 - fade(t, L(s, 2))) });
+  const q = fade(t, L(s, 2));
+  if (q > 0) questionCard("Is there a whole-number rule that stretches less than 1.17628… per tick, without standing still?", "Open since 1933.", q);
+ },
+ end(t) {
+  const a = fade(t, SC.end.start);
+  g.save(); g.globalAlpha = a; g.fillStyle = C.board; g.fillRect(0, 0, W, H); g.restore();
+  txt("Lehmer's question", 64, 120, { size: 52, a });
+  txt("Colours: salmon = stretching (root outside the circle) · green = pure turning (on the circle) · lavender = fading (inside) · khaki = Mahler measure · cyan = Lehmer's conjectured floor · orange = a proved guarantee", 64, 175, { size: 20, color: C.chalk2, a });
+  const src = [
+   "Wessel (1799), Argand (1806) · Gauss, Disquisitiones Arithmeticae (1801) · Kronecker, J. reine angew. Math. 53 (1857)",
+   "Lehmer, Ann. of Math. 34 (1933) 461–479 · Mahler, J. London Math. Soc. 37 (1962) · Salem, Duke Math. J. (1944–45)",
+   "Arnold & Avez, Ergodic Problems of Classical Mechanics (1968) · Schinzel & Zassenhaus, Michigan Math. J. 12 (1965)",
+   "Smyth, Bull. London Math. Soc. 3 (1971) · Dobrowolski, Acta Arith. 34 (1979) · Voutier, Acta Arith. 74 (1996)",
+   "Mossinghoff, Rhin & Wu, Exp. Math. 17 (2008) · Dimitrov, arXiv (2019) · Smyth, Mahler measure survey, arXiv math/0701397",
+   "Lind, Lehmer's problem for compact abelian groups (2005) · Chervonyi, Gukov & Luong, arXiv (Oct 2026) · He; shou: Zenodo (Nov 2026)",
+   "Our results: RESULTS.md rows 1–3, 6–7; explore/KAPPA-BOUND.md; explore/EXPLORE-1.md §3; FINDINGS F180, F214. Levels: board/METRICS.md",
+  ];
+  src.forEach((s2, i) => txt(s2, 64, 260 + i * 54, { size: 25, a }));
+  txt("No human mathematician has checked the project's own results. Every claim is listed in video/LEHMER-CHECK.md.", 64, 690, { size: 28, color: C.hl, a });
+  txt("Narration: neural text-to-speech (Kokoro, voice af_heart). Roots, sequences and the square map computed in the page.", 64, 750, { size: 24, color: C.chalk2, a });
+ }
+};
+
+
+function draw(t) {
+  T = t; g.globalAlpha = 1; g.fillStyle = C.board; g.fillRect(0, 0, W, H);
+  ORDER.forEach((id, i) => {
+    const sc = SC[id], next = ORDER[i + 1] ? SC[ORDER[i + 1]].start : Infinity;
+    if (t < sc.start - 0.01 || t > next + 0.7) return;
+    A = (i === 0 ? 1 : fade(t, sc.start, 0.5)) * (1 - clamp((t - next + 0.1) / 0.6));
+    if (A > 0.003) SCENES[id](t);
+  });
+  A = 1;
+}
+window.build = (D) => {
+  const tl = D.timeline; SC = {}; ORDER = tl.scenes.map(s => s.id);
+  tl.scenes.forEach((s) => SC[s.id] = { start: s.start, l: [], e: [] });
+  tl.lines.forEach((l) => { SC[l.scene].l.push(l.start); SC[l.scene].e.push(l.end); });
+  TOTAL = tl.total; return { scenes: ORDER.length, facts: window.FACTS };
+};
+window.seek = (t) => { draw(t); return true; };
+window.frame = (t, q) => { draw(t); return cv.toDataURL("image/jpeg", q || 0.9); };
+</script></body></html>

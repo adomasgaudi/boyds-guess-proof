@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Explainer quality map</title>
+<meta name="claude:search" content="An interactive scatterplot that compares science and maths explainer videos from eight YouTube channels with our own narrated decks. Pick any two rubric criteria as the X and Y axes, and a third for colour or dot size, then hover a dot to see its scores, techniques and failures. Below the chart are the scoring rubric with its sources, a full table, and a box for adding new items as JSON.">
+<style>
+/* layout: one column; controls row, chart + detail side by side, then rubric / table / add-items sections */
+:root{
+  color-scheme:light;
+  --plane:#f9f9f9; --surface:#ffffff; --ink:#191919; --ink2:#666666; --grid:#e7e7e7; --axis:#c2c2c2;
+  --border:rgba(11,11,11,.10); --wash:rgba(11,11,11,.05); --accent:#257de0; --warn-bg:#fff4d6; --warn-ink:#6b4a00;
+  --s1:#257de0; --s2:#f47230; --s3:#00b894; --s4:#f2a600; --s5:#ee7fac; --s6:#008a17; --s7:#6a4ce2; --s8:#ec4647;
+  --seq-lo:#b6d5f8; --seq-hi:#0e3d7e; --other:#8a8a8a;
+  --font:system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --plane:#0b0b0b; --surface:#191919; --ink:#efefef; --ink2:#9c9c9c; --grid:#303030; --axis:#474747;
+    --border:rgba(255,255,255,.10); --wash:rgba(255,255,255,.07); --accent:#338ced; --warn-bg:#3a2e08; --warn-ink:#f5d98a;
+    --s1:#338ced; --s2:#e76624; --s3:#00a888; --s4:#d28e05; --s5:#e24d8b; --s6:#0aac23; --s7:#9887ef; --s8:#eb6263;
+    --seq-lo:#1757ac; --seq-hi:#cce3fd; --other:#8a8a8a;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --plane:#0b0b0b; --surface:#191919; --ink:#efefef; --ink2:#9c9c9c; --grid:#303030; --axis:#474747;
+  --border:rgba(255,255,255,.10); --wash:rgba(255,255,255,.07); --accent:#338ced; --warn-bg:#3a2e08; --warn-ink:#f5d98a;
+  --s1:#338ced; --s2:#e76624; --s3:#00a888; --s4:#d28e05; --s5:#e24d8b; --s6:#0aac23; --s7:#9887ef; --s8:#eb6263;
+  --seq-lo:#1757ac; --seq-hi:#cce3fd; --other:#8a8a8a;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--plane);color:var(--ink);font:15px/1.5 var(--font)}
+main{max-width:1280px;margin:0 auto;padding:20px 16px 64px;display:flex;flex-direction:column;gap:20px}
+h1{font-size:26px;line-height:1.2;margin:0;text-wrap:balance}
+h2{font-size:18px;margin:0 0 8px;text-wrap:balance}
+h3{font-size:14px;margin:0 0 4px}
+p{margin:0 0 8px;max-width:72ch}
+a{color:var(--accent)}
+.sub{color:var(--ink2)}
+.banner{background:var(--warn-bg);color:var(--warn-ink);border:1px dashed currentColor;border-radius:8px;padding:10px 14px}
+.banner strong{margin-right:6px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:16px}
+.controls{display:flex;flex-wrap:wrap;gap:12px 16px;align-items:end}
+.controls label{display:flex;flex-direction:column;gap:4px;font-size:12px;color:var(--ink2)}
+select,button,textarea{font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--axis);border-radius:6px}
+select{padding:6px 8px;max-width:260px}
+button{padding:6px 10px;cursor:pointer}
+button:hover{background:var(--wash)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.check{flex-direction:row!important;align-items:center;gap:6px!important;font-size:13px!important;color:var(--ink)!important}
+.presets{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.presets span{font-size:12px;color:var(--ink2)}
+.presets button{font-size:13px;border-radius:999px;padding:4px 12px}
+.plotrow{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:16px;align-items:start}
+@media (max-width:900px){.plotrow{grid-template-columns:minmax(0,1fr)}}
+.plotwrap{position:relative;min-width:0}
+svg{display:block;width:100%;height:auto;touch-action:manipulation}
+.tick{font-size:11px;fill:var(--ink2);font-variant-numeric:tabular-nums}
+.axt{font-size:12px;fill:var(--ink2)}
+.cl{font-size:11px;fill:var(--ink);paint-order:stroke;stroke:var(--surface);stroke-width:3px}
+.pl{font-size:9.5px;fill:var(--ink2);paint-order:stroke;stroke:var(--surface);stroke-width:2.5px}
+.pt{stroke:var(--surface);stroke-width:2;cursor:pointer}
+.pt.dim{opacity:.25}
+.pt:focus{outline:none}
+.hl{fill:none;stroke:var(--ink);stroke-width:2;pointer-events:none}
+#tip{position:absolute;pointer-events:none;background:var(--surface);border:1px solid var(--border);box-shadow:0 4px 16px rgba(0,0,0,.18);border-radius:8px;padding:8px 10px;font-size:12px;max-width:280px;display:none;z-index:5}
+#tip b{display:block;font-size:13px}
+#tip .v{font-variant-numeric:tabular-nums}
+.legend{display:flex;flex-wrap:wrap;gap:6px 8px;margin-top:10px}
+.legend button{display:flex;align-items:center;gap:6px;font-size:12px;padding:3px 8px;border-radius:999px;border-color:var(--border)}
+.legend button[aria-pressed="false"]{opacity:.4}
+.sw{width:10px;height:10px;border-radius:50%;flex:none}
+.sw.dia{border-radius:0;transform:rotate(45deg);width:9px;height:9px}
+.sw.sq{border-radius:2px}
+.seqleg{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--ink2);margin-top:8px}
+.seqleg i{display:block;width:160px;height:8px;border-radius:4px;background:linear-gradient(90deg,var(--seq-lo),var(--seq-hi))}
+.note{font-size:12px;color:var(--ink2);margin-top:6px}
+#detail h3{font-size:16px;margin-bottom:2px}
+#detail .meta{font-size:12px;color:var(--ink2);margin-bottom:10px}
+#detail ul{margin:4px 0 12px;padding-left:18px}
+#detail li{margin-bottom:4px;font-size:13px}
+.bars{display:grid;grid-template-columns:minmax(0,1fr) 84px 34px;gap:3px 8px;align-items:center;font-size:12px;margin-bottom:12px}
+.bars .bar{height:6px;background:var(--wash);border-radius:3px;overflow:hidden}
+.bars .bar i{display:block;height:100%;background:var(--accent);border-radius:3px}
+.bars .n{text-align:right;font-variant-numeric:tabular-nums}
+.kv{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;font-size:12px;margin-bottom:12px}
+.kv .n{text-align:right;font-variant-numeric:tabular-nums}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;font-size:12.5px;width:100%}
+th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--grid);vertical-align:top}
+th{color:var(--ink2);font-weight:600;white-space:nowrap}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.pill{display:inline-block;font-size:11px;border:1px solid var(--axis);border-radius:999px;padding:0 7px;white-space:nowrap}
+.pill.obj{border-style:solid}
+.pill.subj{border-style:dashed}
+details>summary{cursor:pointer;font-weight:600;font-size:16px}
+details[open]>summary{margin-bottom:12px}
+textarea{width:100%;min-height:150px;padding:8px;font:12px/1.4 ui-monospace,Consolas,monospace}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:8px}
+#addmsg{font-size:13px}
+ol.src{padding-left:20px;font-size:13px;max-width:90ch}
+ol.src li{margin-bottom:4px}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Explainer quality map</h1>
+    <p class="sub" id="lede">Why the best maths and physics channels are clear and ours are not: every video and deck scored on one rubric. Pick the axes.</p>
+  </header>
+  <div class="banner" id="banner" hidden></div>
+
+  <section class="card">
+    <div class="controls">
+      <label>X axis<select id="sx"></select></label>
+      <label>Y axis<select id="sy"></select></label>
+      <label>Dot size<select id="ss"></select></label>
+      <label>Colour<select id="sc"></select></label>
+      <label class="check"><input type="checkbox" id="cmean" checked> Channel averages</label>
+      <label class="check"><input type="checkbox" id="clab"> Label every dot</label>
+    </div>
+    <div class="presets" id="presets" style="margin-top:12px"></div>
+  </section>
+
+  <section class="plotrow">
+    <div class="card plotwrap">
+      <svg id="plot" role="img" aria-label="Scatterplot of videos and decks on the two chosen criteria"></svg>
+      <div id="tip"></div>
+      <div class="legend" id="legend"></div>
+      <div class="seqleg" id="seqleg" hidden></div>
+      <div class="note" id="plotnote"></div>
+    </div>
+    <aside class="card" id="detail"><h3>Pick a dot</h3><p class="sub">Hover to preview, click to keep it here. Circles are YouTube videos, diamonds are our decks and videos.</p></aside>
+  </section>
+
+  <section class="card"><details open><summary>The rubric</summary>
+    <p class="sub">Objective criteria are counted by script from the transcript or narration file. Subjective criteria are scored 0 to 5 against written anchors.</p>
+    <div class="scroll"><table id="rubric"></table></div>
+  </details></section>
+
+  <section class="card"><details><summary>All items and scores</summary>
+    <div class="scroll"><table id="alltable"></table></div>
+  </details></section>
+
+  <section class="card"><details><summary>Add items</summary>
+    <p>Permanent: add an object to <code>items</code> in <code>deck/video-quality/data.json</code> and republish. Quick: paste one item or an array below. Pasted items stay in this browser only.</p>
+    <textarea id="addbox" spellcheck="false" aria-label="JSON for new items"></textarea>
+    <div class="row"><button id="addbtn">Add to chart</button><button id="tplbtn">Insert a template</button><button id="clrbtn">Remove pasted items</button><button id="cpybtn">Copy merged items JSON</button><span id="addmsg" class="sub"></span></div>
+  </details></section>
+
+  <section class="card"><details><summary>Sources</summary><ol class="src" id="sources"></ol></details></section>
+</main>
+
+<script>
+(function(){
+const $=id=>document.getElementById(id);
+const NS='http://www.w3.org/2000/svg';
+const LS='vq-extra-items-v1';
+let D=null, extra=[], hidden=new Set(), pinned=null, hover=null;
+const SERIES=['--s1','--s2','--s3','--s4','--s5','--s6','--s7','--s8'];
+
+function el(tag,attrs,text){const e=document.createElementNS(NS,tag);for(const k in attrs)e.setAttribute(k,attrs[k]);if(text!=null)e.textContent=text;return e}
+function h(tag,cls,text){const e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e}
+function css(v){return getComputedStyle(document.documentElement).getPropertyValue(v).trim()}
+function fmt(v,c){if(v==null||isNaN(v))return '–';const a=Math.abs(v);let s=a>=100?v.toFixed(0):a>=10?v.toFixed(1):v.toFixed(2);s=s.replace(/\.0+$/,'').replace(/(\.\d*[1-9])0+$/,'$1');return s+(c&&c.unit?' '+c.unit:'')}
+function crit(id){return D.criteria.find(c=>c.id===id)}
+function group(id){return D.groups.find(g=>g.id===id)||{id:id,name:id,kind:'other'}}
+function items(){return D.items.concat(extra)}
+function val(it,id){const v=it.m?it.m[id]:null;return (typeof v==='number'&&isFinite(v))?v:null}
+function gcolor(g){if(g.kind==='ours')return css('--ink');if(g.kind!=='channel')return css('--other');const i=D.groups.filter(x=>x.kind==='channel').indexOf(g);return css(SERIES[i%8])}
+function mix(a,b,t){const p=s=>[1,3,5].map(i=>parseInt(s.substr(i,2),16));const A=p(a),B=p(b);return 'rgb('+A.map((x,i)=>Math.round(x+(B[i]-x)*t)).join(',')+')'}
+function nice(lo,hi,n){if(lo===hi){lo-=1;hi+=1}const span=hi-lo,step0=span/n,mag=Math.pow(10,Math.floor(Math.log10(step0))),r=step0/mag;const step=(r>=5?10:r>=2?5:r>=1?2:1)*mag;const a=Math.floor(lo/step)*step,b=Math.ceil(hi/step)*step;const t=[];for(let v=a;v<=b+step*1e-9;v+=step)t.push(+v.toFixed(10));return t}
+function better(c){return c.better==='high'?'higher is better':c.better==='low'?'lower is better':c.better==='mid'?'middle is better':''}
+
+function fillSelect(sel,first){
+  sel.textContent='';
+  if(first){const o=h('option',null,first[1]);o.value=first[0];sel.appendChild(o)}
+  for(const t of ['objective','subjective']){
+    const og=document.createElement('optgroup');og.label=t==='objective'?'Objective (measured)':'Subjective (scored 0–5)';
+    D.criteria.filter(c=>c.type===t).forEach(c=>{const o=h('option',null,c.name);o.value=c.id;og.appendChild(o)});
+    sel.appendChild(og);
+  }
+}
+
+function shape(it,x,y,r,fill){
+  const k=group(it.group).kind;let e;
+  if(k==='channel')e=el('circle',{cx:x,cy:y,r:r});
+  else if(k==='ours'){const d=r*1.25;e=el('path',{d:`M${x} ${y-d}L${x+d} ${y}L${x} ${y+d}L${x-d} ${y}Z`})}
+  else e=el('rect',{x:x-r,y:y-r,width:2*r,height:2*r,rx:2});
+  e.setAttribute('fill',fill);e.setAttribute('class','pt');return e;
+}
+
+let geom=[];
+function draw(){
+  const svg=$('plot');svg.textContent='';geom=[];
+  const X=crit($('sx').value),Y=crit($('sy').value),S=$('ss').value?crit($('ss').value):null,C=$('sc').value!=='group'?crit($('sc').value):null;
+  const W=Math.max(320,svg.parentNode.clientWidth-32),H=Math.round(Math.min(560,Math.max(360,W*0.62)));
+  svg.setAttribute('viewBox',`0 0 ${W} ${H}`);
+  const m={l:56,r:20,t:14,b:46},pw=W-m.l-m.r,ph=H-m.t-m.b;
+  const all=items(),vis=all.filter(it=>!hidden.has(it.group));
+  const pts=vis.filter(it=>val(it,X.id)!=null&&val(it,Y.id)!=null);
+  const missing=vis.length-pts.length;
+  const xs=pts.map(it=>val(it,X.id)),ys=pts.map(it=>val(it,Y.id));
+  const pad=(a,c)=>{if(!a.length)return[0,1];let lo=Math.min(...a),hi=Math.max(...a);if(c.type==='subjective'){return[0,5]}const p=(hi-lo||1)*0.08;lo-=p;hi+=p;if(Math.min(...a)>=0&&lo<0)lo=0;return[lo,hi]};
+  const xr=pad(xs,X),yr=pad(ys,Y);
+  const xt=nice(xr[0],xr[1],Math.max(3,Math.floor(pw/90))),yt=nice(yr[0],yr[1],6);
+  const x0=xt[0],x1=xt[xt.length-1],y0=yt[0],y1=yt[yt.length-1];
+  const sx=v=>m.l+(v-x0)/(x1-x0)*pw,sy=v=>m.t+ph-(v-y0)/(y1-y0)*ph;
+  xt.forEach(v=>{svg.appendChild(el('line',{x1:sx(v),x2:sx(v),y1:m.t,y2:m.t+ph,stroke:css('--grid')}));svg.appendChild(el('text',{x:sx(v),y:m.t+ph+16,'text-anchor':'middle',class:'tick'},fmt(v)))});
+  yt.forEach(v=>{svg.appendChild(el('line',{x1:m.l,x2:m.l+pw,y1:sy(v),y2:sy(v),stroke:css('--grid')}));svg.appendChild(el('text',{x:m.l-8,y:sy(v)+4,'text-anchor':'end',class:'tick'},fmt(v)))});
+  svg.appendChild(el('line',{x1:m.l,x2:m.l+pw,y1:m.t+ph,y2:m.t+ph,stroke:css('--axis')}));
+  svg.appendChild(el('line',{x1:m.l,x2:m.l,y1:m.t,y2:m.t+ph,stroke:css('--axis')}));
+  const xlab=X.name+(X.unit?' ('+X.unit+')':'')+(better(X)?' · '+better(X):'');
+  const ylab=Y.name+(Y.unit?' ('+Y.unit+')':'')+(better(Y)?' · '+better(Y):'');
+  svg.appendChild(el('text',{x:m.l+pw/2,y:H-8,'text-anchor':'middle',class:'axt'},xlab));
+  svg.appendChild(el('text',{x:14,y:m.t+ph/2,'text-anchor':'middle',class:'axt',transform:`rotate(-90 14 ${m.t+ph/2})`},ylab));
+  let sr=null,cr=null;
+  if(S){const a=pts.map(it=>val(it,S.id)).filter(v=>v!=null);if(a.length)sr=[Math.min(...a),Math.max(...a)]}
+  if(C){const a=pts.map(it=>val(it,C.id)).filter(v=>v!=null);if(a.length)cr=[Math.min(...a),Math.max(...a)]}
+  const lo=css('--seq-lo'),hi=css('--seq-hi');
+  // channel averages
+  const placed=[],labels=[];
+  if($('cmean').checked){
+    const by={};pts.forEach(it=>{(by[it.group]=by[it.group]||[]).push(it)});
+    Object.keys(by).forEach(gid=>{const g=group(gid),a=by[gid];if(a.length<2&&g.kind==='channel'&&pts.length>12)return;
+      const mx=a.reduce((s,it)=>s+val(it,X.id),0)/a.length,my=a.reduce((s,it)=>s+val(it,Y.id),0)/a.length;
+      const col=gcolor(g);
+      a.forEach(it=>svg.appendChild(el('line',{x1:sx(mx),y1:sy(my),x2:sx(val(it,X.id)),y2:sy(val(it,Y.id)),stroke:col,'stroke-width':1,opacity:.35})));
+      svg.appendChild(el('circle',{cx:sx(mx),cy:sy(my),r:3,fill:col}));
+      const right=sx(mx)<m.l+pw*0.8,txt=g.short||g.name,tw=txt.length*6.2;
+      let lx=sx(mx)+(right?7:-7-tw),ly=sy(my)-7,tries=0;
+      while(tries<8&&placed.some(p=>lx<p.x+p.w&&lx+tw>p.x&&Math.abs(ly-p.y)<12)){ly+=(tries%2?-1:1)*12*(tries+1);tries++}
+      placed.push({x:lx,y:ly,w:tw});
+      labels.push(el('text',{x:lx,y:ly,class:'cl'},txt));
+    });
+  }
+  const jit=(it,c,salt)=>{if(c.type!=='subjective'||c.id==='overall')return 0;let hsh=salt;for(const ch of it.id)hsh=(hsh*31+ch.charCodeAt(0))%9973;return (hsh/9973-0.5)*0.36};
+  pts.forEach(it=>{
+    const g=group(it.group),px=sx(val(it,X.id)+jit(it,X,7)),py=sy(val(it,Y.id)+jit(it,Y,13));
+    let r=6;if(S&&sr){const v=val(it,S.id);r=v==null?4:5+9*Math.sqrt((v-sr[0])/((sr[1]-sr[0])||1))}
+    let fill=gcolor(g);if(C&&cr){const v=val(it,C.id);fill=v==null?css('--other'):mix(lo,hi,(v-cr[0])/((cr[1]-cr[0])||1))}
+    const e=shape(it,px,py,r,fill);e.setAttribute('tabindex','0');e.setAttribute('aria-label',it.title+', '+g.name+': '+X.name+' '+fmt(val(it,X.id),X)+', '+Y.name+' '+fmt(val(it,Y.id),Y));
+    e.addEventListener('focus',()=>{setHover(it)});e.addEventListener('blur',()=>{setHover(null)});
+    e.addEventListener('keydown',ev=>{if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();pin(it)}});
+    svg.appendChild(e);geom.push({it,px,py,r});
+    if($('clab').checked)svg.appendChild(el('text',{x:px+r+3,y:py+3,class:'pl'},it.short||it.title.slice(0,22)));
+  });
+  labels.forEach(t=>svg.appendChild(t));
+  const ring=el('circle',{class:'hl',r:0,id:'ring'});svg.appendChild(ring);
+  if(!pts.length)svg.appendChild(el('text',{x:m.l+pw/2,y:m.t+ph/2,'text-anchor':'middle',class:'axt'},'No scored items yet for this pair of criteria.'));
+  $('plotnote').textContent=pts.length+' of '+vis.length+' items shown'+(missing?'; '+missing+' have no value for one of these criteria':'')+'. Lines join each dot to its channel average.'+((X.type==='subjective'&&X.id!=='overall')||(Y.type==='subjective'&&Y.id!=='overall')?' Scores are whole numbers; dots are nudged a little so they do not hide each other.':'');
+  const sl=$('seqleg');if(C&&cr){sl.hidden=false;sl.textContent='';sl.appendChild(h('span',null,C.name+': '+fmt(cr[0],C)));sl.appendChild(h('i'));sl.appendChild(h('span',null,fmt(cr[1],C)))}else sl.hidden=true;
+  drawLegend();showRing();
+}
+function drawLegend(){
+  const L=$('legend');L.textContent='';const all=items();
+  D.groups.forEach(g=>{const n=all.filter(it=>it.group===g.id).length;if(!n)return;
+    const b=h('button');b.type='button';b.setAttribute('aria-pressed',hidden.has(g.id)?'false':'true');b.title='Show or hide '+g.name;
+    const s=h('span','sw'+(g.kind==='ours'?' dia':g.kind==='channel'?'':' sq'));s.style.background=gcolor(g);b.appendChild(s);b.appendChild(h('span',null,g.name+' · '+n));
+    b.addEventListener('click',()=>{hidden.has(g.id)?hidden.delete(g.id):hidden.add(g.id);draw()});L.appendChild(b)});
+}
+function showRing(){const ring=$('ring');if(!ring)return;const it=hover||pinned;const g=it&&geom.find(q=>q.it===it);if(g){ring.setAttribute('cx',g.px);ring.setAttribute('cy',g.py);ring.setAttribute('r',g.r+5)}else ring.setAttribute('r',0)}
+function setHover(it,ev){
+  hover=it;showRing();const tip=$('tip');
+  if(!it){tip.style.display='none';return}
+  const X=crit($('sx').value),Y=crit($('sy').value),g=geom.find(q=>q.it===it);
+  tip.textContent='';tip.appendChild(h('b',null,it.title));tip.appendChild(h('div','sub',group(it.group).name));
+  [X,Y].concat($('ss').value?[crit($('ss').value)]:[]).concat($('sc').value!=='group'?[crit($('sc').value)]:[]).forEach(c=>{const d=h('div');const v=h('span','v',fmt(val(it,c.id),c));v.style.fontWeight='600';d.appendChild(v);d.appendChild(document.createTextNode('  '+c.name));tip.appendChild(d)});
+  tip.style.display='block';
+  const svg=$('plot'),bb=svg.getBoundingClientRect(),vb=svg.viewBox.baseVal,k=bb.width/vb.width;
+  let lx=g.px*k+16+14,ly=g.py*k+16-10;const tw=tip.offsetWidth;if(lx+tw>bb.width+16)lx=g.px*k+16-tw-14;if(lx<4)lx=4;
+  tip.style.left=lx+'px';tip.style.top=ly+'px';
+}
+function pin(it){pinned=it;showRing();renderDetail(it)}
+function renderDetail(it){
+  const d=$('detail');d.textContent='';const g=group(it.group);
+  d.appendChild(h('h3',null,it.title));
+  const meta=h('div','meta');meta.appendChild(document.createTextNode(g.name+(it.duration_s?' · '+Math.round(it.duration_s/60*10)/10+' min':'')+(it.source?' · '+it.source:'')));
+  if(it.url&&/^https?:\/\//.test(it.url)){meta.appendChild(document.createTextNode(' · '));const a=h('a',null,'open');a.href=it.url;a.target='_blank';a.rel='noopener';meta.appendChild(a)}
+  d.appendChild(meta);
+  if(it.summary)d.appendChild(h('p',null,it.summary));
+  const list=(title,arr)=>{if(!arr||!arr.length)return;d.appendChild(h('h3',null,title));const ul=h('ul');arr.forEach(t=>ul.appendChild(h('li',null,t)));d.appendChild(ul)};
+  list('What it does well',it.techniques);list('Where it fails',it.failures);
+  const subj=D.criteria.filter(c=>c.type==='subjective'&&val(it,c.id)!=null);
+  if(subj.length){d.appendChild(h('h3',null,'Scored 0–5'));const b=h('div','bars');subj.forEach(c=>{const v=val(it,c.id);const nm=h('span',null,c.name);if(it.why&&it.why[c.id])nm.title=it.why[c.id];b.appendChild(nm);const bar=h('span','bar');const i=h('i');i.style.width=(v/5*100)+'%';bar.appendChild(i);b.appendChild(bar);b.appendChild(h('span','n',fmt(v)))});d.appendChild(b)}
+  const obj=D.criteria.filter(c=>c.type==='objective'&&val(it,c.id)!=null);
+  if(obj.length){d.appendChild(h('h3',null,'Measured'));const k=h('div','kv');obj.forEach(c=>{k.appendChild(h('span',null,c.name));k.appendChild(h('span','n',fmt(val(it,c.id),c)))});d.appendChild(k)}
+  if(!subj.length&&!obj.length)d.appendChild(h('p','sub','Not scored yet.'));
+}
+function renderRubric(){
+  const t=$('rubric');t.textContent='';const hr=h('tr');['Criterion','Kind','How it is measured or anchored','Better','Why it matters (source)'].forEach(x=>hr.appendChild(h('th',null,x)));t.appendChild(hr);
+  D.criteria.forEach(c=>{const r=h('tr');r.appendChild(h('td',null,c.name));const k=h('td');k.appendChild(h('span','pill '+(c.type==='objective'?'obj':'subj'),c.type));r.appendChild(k);r.appendChild(h('td',null,c.how||''));r.appendChild(h('td',null,c.better==='high'?'higher':c.better==='low'?'lower':c.better==='mid'?(c.target||'middle'):'–'));r.appendChild(h('td',null,c.why||''));t.appendChild(r)});
+}
+function renderTable(){
+  const t=$('alltable');t.textContent='';const hr=h('tr');hr.appendChild(h('th',null,'Item'));hr.appendChild(h('th',null,'Group'));D.criteria.forEach(c=>{const th=h('th',null,c.short||c.name);th.title=c.name;hr.appendChild(th)});t.appendChild(hr);
+  items().forEach(it=>{const r=h('tr');r.appendChild(h('td',null,it.title));r.appendChild(h('td',null,group(it.group).name));D.criteria.forEach(c=>r.appendChild(h('td','n',fmt(val(it,c.id)))));t.appendChild(r)});
+}
+function renderSources(){const o=$('sources');o.textContent='';(D.sources||[]).forEach(s=>{const li=h('li');if(s.url&&/^https?:\/\//.test(s.url)){const a=h('a',null,s.title);a.href=s.url;a.target='_blank';a.rel='noopener';li.appendChild(a)}else li.appendChild(document.createTextNode(s.title));if(s.note)li.appendChild(document.createTextNode(' — '+s.note));o.appendChild(li)})}
+function renderPresets(){const p=$('presets');p.textContent='';p.appendChild(h('span',null,'Views:'));(D.presets||[]).forEach(v=>{if(!crit(v.x)||!crit(v.y))return;const b=h('button',null,v.name);b.type='button';b.title=v.note||'';b.addEventListener('click',()=>{$('sx').value=v.x;$('sy').value=v.y;$('ss').value=v.size||'';$('sc').value=v.color||'group';draw()});p.appendChild(b)})}
+function loadExtra(){try{extra=JSON.parse(localStorage.getItem(LS)||'[]');if(!Array.isArray(extra))extra=[]}catch(e){extra=[]}}
+function saveExtra(){try{localStorage.setItem(LS,JSON.stringify(extra))}catch(e){}}
+function init(){
+  if(D.status){const b=$('banner');b.hidden=false;b.textContent='';b.appendChild(h('strong',null,D.status.label||'Under construction'));b.appendChild(document.createTextNode(D.status.text||''))}
+  if(D.lede)$('lede').textContent=D.lede;
+  fillSelect($('sx'));fillSelect($('sy'));fillSelect($('ss'),['','Same size']);fillSelect($('sc'),['group','Channel']);
+  const p0=(D.presets||[])[0];$('sx').value=p0?p0.x:D.criteria[0].id;$('sy').value=p0?p0.y:D.criteria[1].id;$('ss').value='';$('sc').value='group';
+  ['sx','sy','ss','sc','cmean','clab'].forEach(id=>$(id).addEventListener('change',draw));
+  loadExtra();renderPresets();renderRubric();renderTable();renderSources();draw();
+  const svg=$('plot');
+  svg.addEventListener('pointermove',ev=>{const bb=svg.getBoundingClientRect(),vb=svg.viewBox.baseVal,k=vb.width/bb.width,mx=(ev.clientX-bb.left)*k,my=(ev.clientY-bb.top)*k;let best=null,bd=1e9;geom.forEach(g=>{const d=Math.hypot(g.px-mx,g.py-my);if(d<bd){bd=d;best=g}});if(best&&bd<Math.max(28,best.r+12)){if(hover!==best.it)setHover(best.it)}else if(hover)setHover(null)});
+  svg.addEventListener('pointerleave',()=>setHover(null));
+  svg.addEventListener('click',()=>{if(hover)pin(hover)});
+  let rt;window.addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(draw,120)});
+  const mq=window.matchMedia('(prefers-color-scheme: dark)');if(mq.addEventListener)mq.addEventListener('change',draw);
+  new MutationObserver(draw).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+  $('tplbtn').addEventListener('click',()=>{const m={};D.criteria.forEach(c=>m[c.id]=null);$('addbox').value=JSON.stringify({id:'my-item',title:'Title',short:'Short label',group:(D.groups.find(g=>g.kind==='bad')||D.groups[0]).id,url:'',duration_s:0,summary:'',techniques:[],failures:[],m:m},null,1)});
+  $('addbtn').addEventListener('click',()=>{const msg=$('addmsg');try{let v=JSON.parse($('addbox').value);if(!Array.isArray(v))v=[v];v.forEach(it=>{if(!it||typeof it.title!=='string'||typeof it.group!=='string')throw new Error('each item needs "title" and "group"');if(!it.m||typeof it.m!=='object')it.m={}});extra=extra.concat(v);saveExtra();renderTable();draw();msg.textContent='Added '+v.length+'. Groups: '+D.groups.map(g=>g.id).join(', ')+'.'}catch(e){msg.textContent='Not added: '+e.message+'. Paste one JSON object or an array of them.'}});
+  $('clrbtn').addEventListener('click',()=>{extra=[];saveExtra();renderTable();draw();$('addmsg').textContent='Pasted items removed.'});
+  $('cpybtn').addEventListener('click',()=>{const txt=JSON.stringify(items(),null,1);navigator.clipboard.writeText(txt).then(()=>{$('addmsg').textContent='Copied. Paste it over "items" in data.json.'}).catch(()=>{$('addbox').value=txt;$('addmsg').textContent='Copy was blocked; the JSON is in the box.'})});
+}
+fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(j=>{D=j;init()}).catch(e=>{const b=$('banner');b.hidden=false;b.textContent='Could not load data.json ('+e.message+'). Open this page through a local server, not as a file.'});
+})();
+</script>
+</body>
+</html>

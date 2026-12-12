@@ -1,0 +1,1 @@
+The Shor-Ziegel-Smith trace problem, Pezo and Salem numbers. The transfinite diameter, polarisation, equidistribution, the resultant, the Vronskian and Tykmuller space.

@@ -1,0 +1,26 @@
+<!-- @dsCard group="Functions" height=300 subtitle="Real data first, then the estimate laid over it in full chalk" -->
+<div class="mv-stage" id="s">
+  <svg viewBox="0 0 960 540" role="img" aria-label="Number of ways to write each even number as a sum of two primes, with an estimate curve over it">
+    <text x="480" y="44" text-anchor="middle" font-size="28" class="mv-chalk">Ways to write an even number as a sum of two primes</text>
+    <line x1="90" y1="460" x2="900" y2="460" class="mv-axis"/><line x1="90" y1="70" x2="90" y2="460" class="mv-axis"/>
+    <text x="900" y="484" text-anchor="end" font-size="16" class="mv-chalk2">even number up to 6000</text>
+    <text x="80" y="80" text-anchor="end" font-size="14" class="mv-chalk2" id="ymax"></text>
+    <g id="dots"></g>
+    <path id="est" d="" stroke="var(--chalk)" stroke-width="3" fill="none" class="mv-hide"/>
+    <text id="estl" x="905" y="400" text-anchor="end" font-size="18" class="mv-chalk mv-hide">estimate for the lowest band</text>
+    <text x="24" y="520" font-size="13" class="mv-chalk2" style="font-family:var(--font-mono)">ref 38:13–38:38 · counted here live; estimate = Hardy–Littlewood integral for n a power of two</text>
+  </svg>
+</div>
+<script>
+  var M = window.MathsVideo, s = document.getElementById('s'), NS='http://www.w3.org/2000/svg', MAX = 6000;
+  var sieve = new Uint8Array(MAX+1).fill(1); sieve[0]=sieve[1]=0; for (var i=2;i*i<=MAX;i++) if (sieve[i]) for (var j=i*i;j<=MAX;j+=i) sieve[j]=0;
+  var data = [], yTop = 0; for (var n=4;n<=MAX;n+=2){ var c=0; for (var p=2;p<=n/2;p++) if (sieve[p]&&sieve[n-p]) c++; data.push([n,c]); if (c>yTop) yTop=c; }
+  yTop = Math.ceil(yTop/50)*50; document.getElementById("ymax").textContent = yTop;
+  function X(n){ return 90 + 810*n/MAX; } function Y(c){ return 460 - 390*c/yTop; }
+  function est(n){ var sum=0, h=Math.max(1,(n/2-2)/200); for (var t=2;t<n/2;t+=h) sum += h/(Math.log(t)*Math.log(n-t)); return 1.3203236*sum; }
+  var d=''; for (var k=0;k<=120;k++){ var n=Math.max(16, MAX*k/120); d += (k?'L':'M') + X(n).toFixed(1)+' '+Y(est(n)).toFixed(1); }
+  document.getElementById('est').setAttribute('d', d);
+  function drawDots(){ var g=document.getElementById('dots'); g.innerHTML=''; var i=0, step=60;
+    (function f(){ var frag=document.createDocumentFragment(); for (var k=0;k<step && i<data.length;k++,i++){ var c=document.createElementNS(NS,'circle'); c.setAttribute('cx',X(data[i][0]).toFixed(1)); c.setAttribute('cy',Y(data[i][1]).toFixed(1)); c.setAttribute('r',1.6); c.setAttribute('fill','var(--data)'); c.setAttribute('fill-opacity','.8'); frag.appendChild(c);} g.appendChild(frag); if (i<data.length) setTimeout(f, M.reduced?0:40); })(); }
+  M.timeline(s, [[300, drawDots], [M.ms('t-draw-curve',2400)+M.ms('hold',1200), function(){ M.show('#est,#estl'); }]], function(){ M.hide('#est,#estl'); document.getElementById('dots').innerHTML=''; });
+</script>

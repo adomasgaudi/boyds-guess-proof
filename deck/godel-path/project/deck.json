@@ -1,0 +1,61 @@
+{
+ "v": 5,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-09T18:24:44Z"
+ },
+ "lists": "css",
+ "format": {
+  "v": 1,
+  "shared": [
+   "project/deck.css"
+  ]
+ },
+ "title": "From Gödel to theorems: the path",
+ "cover": "cover",
+ "order": [
+  "cover",
+  "question",
+  "godel",
+  "iterate",
+  "plane",
+  "poly",
+  "lehmer",
+  "search",
+  "sz",
+  "hedgehog",
+  "theoremj",
+  "preprints",
+  "path",
+  "status"
+ ],
+ "sections": {
+  "s1": {
+   "description": "The starting question, and the no on the Gödel side.",
+   "start": "cover"
+  },
+  "s2": {
+   "description": "The liar as a rule you repeat leads to polynomials, Kronecker and Lehmer.",
+   "start": "iterate"
+  },
+  "s3": {
+   "description": "A search lands on Schinzel–Zassenhaus; capacity leads to Theorem J.",
+   "start": "search"
+  },
+  "s4": {
+   "description": "The whole path and the honest status.",
+   "start": "path"
+  }
+ },
+ "faces": {
+  "inter": {
+   "family": "Inter",
+   "href": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+  },
+  "ibm-plex-mono": {
+   "family": "IBM Plex Mono",
+   "href": "https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap"
+  }
+ },
+ "designSystems": []
+}

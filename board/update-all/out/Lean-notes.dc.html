@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Notes · TECHNICAL · Lean code and tooling</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;family=Geist+Mono:wght@400;500;600&amp;display=swap">
+<style>
+body{margin:0}
+.n p{margin:0}
+.n a{color:#60a5fa}
+.n ul,.n ol{margin:0;padding-left:18px}
+.n *{max-width:100%}
+
+/* notes style dark-1 */
+.nx, .nx *{scrollbar-color:#3a3a40 #0f0f10}
+.nx a{color:#60a5fa}
+.nx b, .nx strong{color:#f2f2f2}
+.nx code, .nx .mono{color:#f2f2f2}
+</style>
+</helmet>
+<div data-ds="lima-mc-1" data-notes-style="dark-1" class="nx" style="width: 100%; min-height: 870px; box-sizing: border-box; padding: 24px 28px; background: #0f0f10; font-family: Geist, 'Helvetica Neue', system-ui, sans-serif; color: #b5b5ba; display: flex; flex-direction: column; gap: 20px; background-image: repeating-linear-gradient(135deg, #3a3a40 0 2px, transparent 2px 9px); background-size: 100% 16px; background-repeat: no-repeat; padding-top: 40px; box-shadow: inset 0 0 0 1px #26262a">
+<div style="display: flex; flex-direction: column; gap: 4px; border-bottom: 1px solid #26262a; padding-bottom: 10px">
+<div style="font-family: 'Geist Mono', monospace; font-size: 12px; line-height: 16px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: #b5b5ba">◀ Notes for the frame on the left</div>
+<div style="font-size: 16px; line-height: 22px; font-weight: 600; color: #f2f2f2">TECHNICAL · Lean code and tooling</div>
+<div style="font-size: 11px; line-height: 15px; color: #b5b5ba">Explanations moved here from that frame at 18:49 Vilnius time, 8 Dec 2026, so the frame shows only the tool. Nothing was rewritten.</div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="font-size: 11px; line-height: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; font-family: 'Geist Mono', monospace; color: #b5b5ba">What it says</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba">Headline tonight: <b style="color: #f2f2f2">Theorem J</b> (ours) and <b style="color: #f2f2f2">He’s inequality</b> (not ours, our check) are checked in Lean. First-phase headline: the liar inside the Mandelbrot family, checked in Lean. It is the project's best finished result, but known in other words (<a href="https://pgrim.org/articles/self-referenceandchaosinfuzzylogic.pdf" target="_blank" rel="noopener" style="color: #60a5fa; font-weight: 600; text-decoration: underline; text-underline-offset: 2px">Grim 1993</a>).</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba"><b>Lean and the live lead (Dimitrov's constant): in use since 20:20.</b> Dimitrov's theorem is already <a href="https://github.com/mlgraham/lean-eval-dimitrov-submission" target="_blank" rel="noopener" style="color: #60a5fa; font-weight: 600; text-decoration: underline; text-underline-offset: 2px">proved in Lean by others</a> (<a href="https://github.com/leanprover/lean-eval-submissions/tree/main/results" target="_blank" rel="noopener" style="color: #60a5fa; font-weight: 600; text-decoration: underline; text-underline-offset: 2px">solved on lean-eval</a>). We vendor 10 of its 86 files (Apache-2.0, credited in each file) and built Theorem J on top of them. The doubled constant still needs Theorem R and the reciprocal leg in Lean (lean/THEOREM-J-LEG.md closing plan). Orange dashed marks in the frame = not ours.</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba">In words: below p = 3/4 the doubled liar settles on one value; above it, it ends on a genuine 2-cycle; at p = 1 it becomes the classical true/false oscillation. Every affine paradox hides a liar, so it has no odd revision cycle.</div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="font-size: 11px; line-height: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; font-family: 'Geist Mono', monospace; color: #b5b5ba">How to read it</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba">Statements are shown as written; proofs omitted.</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba">bar ticks = theorems (blue) and definitions (grey)</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba">Black = compiles. Frozen challenge files (lean/Challenge/) hold the 13 statements the comparator checks; their proofs are sorry on purpose.</div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="font-size: 11px; line-height: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; font-family: 'Geist Mono', monospace; color: #b5b5ba">Sources and method</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba">Updated 23:27 Vilnius time, 8 Dec 2026 by “Board - Update All” (sources: board/update-all/FACTS.md). Lean files changed at 20:54 (He leg) and 22:06 (Theorem J leg).</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba"><span style="font-family: 'Geist Mono', monospace; font-size: 0.9em; color: #b5b5ba">lean/RUNLOG.md</span> (17:56, unchanged since)</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba"><span style="font-family: 'Geist Mono', monospace; font-size: 0.9em; color: #b5b5ba">lean/GodelMonodromy/*.lean</span> (unchanged since 16:59)</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba">Project files are local, so they are named, not linked.</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":440,"height":870}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

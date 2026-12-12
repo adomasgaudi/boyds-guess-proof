@@ -1,0 +1,42 @@
+{
+ "mode": "min",
+ "n": 17,
+ "G": "1925799/1000000",
+ "survivors": 5517,
+ "irreducible_noncyclotomic_degree_n_survivors": [
+  {
+   "coeffs_high_to_low": [
+    1,
+    1,
+    0,
+    -1,
+    -1,
+    0,
+    1,
+    1,
+    0,
+    -1,
+    -1,
+    0,
+    1,
+    1,
+    0,
+    -1,
+    -1,
+    -1
+   ],
+   "house": [
+    1.0393021163328802,
+    1.0393021163328802
+   ],
+   "house_pow_n": [
+    1.9257982951895027,
+    1.9257982951895027
+   ],
+   "certified_le_G": true,
+   "certified_gt_G": false
+  }
+ ],
+ "num_certified_le_G": 1,
+ "num_undecided_vs_G": 0
+}

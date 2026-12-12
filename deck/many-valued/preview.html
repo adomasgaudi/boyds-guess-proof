@@ -1,0 +1,342 @@
+<!doctype html><html><head><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet"><style>*{margin:0;padding:0} html{zoom:0.5} /* Colours follow the Marks & Channels palette used by the project's other decks (light theme). */
+:root {
+  --surface: #fbfaf7; --ink: #1b1c20; --ink-muted: #575a63; --rule: #d8d6cf;
+  --blue: #0072b2; --blue-dark: #0b4a86; --blue-light: #e3eef8; --verm: #d55e00; --verm-light: #fdf1e6;
+  --dark-surface: #141519; --dark-ink: #ecebe6; --dark-muted: #a2a4ac;
+}
+body { font-family: 'Inter', Arial, sans-serif; color: #1b1c20; }
+section { counter-increment: page; }
+section.std, section.cover { box-sizing: border-box; padding: 128px 128px 160px; display: flex; flex-direction: column; gap: 24px; background: #fbfaf7; }
+section.std::after { content: counter(page); position: absolute; right: 128px; bottom: 64px; font: 400 24px 'IBM Plex Mono', 'Courier New', monospace; color: #575a63; }
+
+.eyebrow { font: 500 24px 'IBM Plex Mono', 'Courier New', monospace; color: #575a63; letter-spacing: 1px; text-transform: uppercase; }
+h1 { font: 700 84px/1.05 'Inter', Arial, sans-serif; color: #1b1c20; letter-spacing: -2px; }
+h2 { font: 600 56px/1.1 'Inter', Arial, sans-serif; color: #1b1c20; letter-spacing: -1px; margin-top: -8px; }
+.body { font: 400 30px/1.4 'Inter', Arial, sans-serif; color: #3a3c43; }
+.body b { color: #1b1c20; }
+.math { font: 500 32px/1.4 'IBM Plex Mono', 'Courier New', monospace; color: #0b4a86; }
+.lede { font: 400 34px/1.4 'Inter', Arial, sans-serif; color: #3a3c43; }
+.meta { font: 400 24px 'IBM Plex Mono', 'Courier New', monospace; color: #575a63; }
+
+/* ours vs outside work: two clearly different label styles */
+.labels { display: flex; gap: 16px; }
+.lab-ours { font: 600 24px 'IBM Plex Mono', 'Courier New', monospace; color: #ffffff; background: #d55e00; padding: 6px 16px; }
+.lab-out { font: 500 24px 'IBM Plex Mono', 'Courier New', monospace; color: #3a3c43; border: 2px dashed #575a63; padding: 4px 14px; }
+
+/* history and etymology notes */
+.ety { font: 400 26px/1.35 'Inter', Arial, sans-serif; color: #1b1c20; border-left: 6px solid #0072b2; padding: 4px 18px; }
+.ety b { font-family: 'IBM Plex Mono', 'Courier New', monospace; font-weight: 500; color: #0b4a86; }
+
+/* layouts */
+.split { display: grid; grid-template-columns: 620px 1fr; gap: 64px; align-items: start; }
+.col { display: flex; flex-direction: column; gap: 22px; }
+.fig { position: relative; }
+.ann { position: absolute; font: 500 26px/1.2 'Inter', Arial, sans-serif; color: #1b1c20; }
+.ann.m { font-family: 'IBM Plex Mono', 'Courier New', monospace; }
+.ann.mut { color: #575a63; }
+.ann.blue { color: #0b4a86; }
+.ann.verm { color: #a84a00; }
+.c { text-align: center; }
+.rt { text-align: right; }
+.trio { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 40px; }
+.panel { display: flex; flex-direction: column; gap: 10px; }
+.ph { font: 600 30px 'Inter', Arial, sans-serif; color: #1b1c20; }
+.pc { font: 400 26px/1.35 'Inter', Arial, sans-serif; color: #3a3c43; }
+
+/* sources footer and table */
+.foot { position: absolute; left: 128px; top: 952px; width: 1240px; font: 400 24px/1.3 'Inter', Arial, sans-serif; color: #575a63; }
+.foot a { color: #0b4a86; }
+.tbl { font: 400 26px/1.3 'Inter', Arial, sans-serif; color: #1b1c20; width: 1664px; border-collapse: collapse; }
+.tbl th { font: 600 24px 'IBM Plex Mono', 'Courier New', monospace; color: #575a63; text-align: left; padding: 10px 14px; border-bottom: 2px solid #1b1c20; }
+.tbl td { padding: 14px; border-bottom: 1px solid #d8d6cf; vertical-align: top; }
+.tbl a { color: #0b4a86; }
+
+/* cover */
+.cover-text { width: 760px; display: flex; flex-direction: column; gap: 30px; }
+.cover-fig { position: absolute; left: 960px; top: 150px; width: 820px; height: 700px; }
+
+/* arrival */
+@keyframes rise { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0px); } }
+.fig, .trio, .cover-fig { animation: rise 600ms ease-out 250ms both; }
+
+/* voiceover tile: starts by itself in Present mode, sound on, no loop */
+.vo { position: absolute; left: 1424px; top: 932px; width: 192px; height: 108px; object-fit: cover; border-radius: 6px; }
+ .vo{background:#333}</style></head><body><section style="position:relative;width:1920px;height:1080px;overflow:hidden;margin:0 0 40px 0;outline:2px solid #999" id="cover" class="cover">
+<div class="cover-text">
+<p class="eyebrow">godel-monodromy · five findings</p>
+<h1>Truth with more than two values</h1>
+<p class="lede">More truth values change the liar. They do not change incompleteness.</p>
+<p class="ety"><b>paradox</b> = Greek <i>para</i> (against) + <i>doxa</i> (opinion)</p>
+<p class="meta">Narrated · formulas on the slides only · updated 2026-12-09</p>
+</div>
+<div class="cover-fig"><svg aria-label="The liar sentence as a loop: from the box TRUE an arrow leads to the box FALSE (if it is true, it is false), and another arrow leads back (if it is false, it is true)" width="820" height="700" viewBox="0 0 820 700" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1b1c20"/></marker></defs>
+<text x="410" y="70" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="44" font-weight="600" fill="#1b1c20">“This sentence is false.”</text>
+<text x="410" y="116" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="24" fill="#575a63">Eubulides of Miletus · 4th century BC</text>
+<rect x="40" y="270" width="300" height="160" fill="#0072b2"/>
+<text x="190" y="368" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="52" font-weight="700" fill="#ffffff">TRUE</text>
+<rect x="480" y="270" width="300" height="160" fill="#e3eef8" stroke="#0072b2" stroke-width="3"/>
+<text x="630" y="368" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="52" font-weight="700" fill="#1b1c20">FALSE</text>
+<path d="M190,262 C250,170 570,170 630,262" fill="none" stroke="#1b1c20" stroke-width="5" marker-end="url(#ah)"/>
+<path d="M630,438 C570,530 250,530 190,438" fill="none" stroke="#1b1c20" stroke-width="5" marker-end="url(#ah)"/>
+<text x="410" y="185" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="28" fill="#1b1c20">if it is true, it is false</text>
+<text x="410" y="545" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="28" fill="#1b1c20">if it is false, it is true</text>
+<text x="410" y="640" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="28" fill="#0b4a86">no stable answer</text>
+</svg></div>
+<p class="foot">Background: <a href="https://plato.stanford.edu/entries/liar-paradox/">Stanford Encyclopedia, “Liar Paradox”</a></p>
+<img class="vo" src="/_blob/7fcc48b73b8c195e446cc0dde50668b3" data-video="/_blob/3af4ff897279d00db3cc001be24bb165" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+
+</section>
+
+<section style="position:relative;width:1920px;height:1080px;overflow:hidden;margin:0 0 40px 0;outline:2px solid #999" id="tarski" class="std">
+<p class="eyebrow">Background · 1933</p>
+<h2>Two values cannot define their own truth</h2>
+<div class="labels"><span class="lab-out">known · Tarski 1933</span></div>
+<div class="split">
+<div class="col">
+<p class="body">Tarski: a language that contains <b>arithmetic</b> cannot define its own truth, if truth has only the values <b>true</b> and <b>false</b>.</p>
+<p class="math">liar L: v(L) = not v(L)</p>
+<p class="body">Neither value satisfies it. The liar is exactly the obstacle.</p>
+</div>
+<div class="fig" style="width:900px;height:560px;"><svg aria-label="The two truth values as two points, T and F. Negation swaps them, drawn as two arrows. The liar asks for a point that equals its own negation; neither point does, so both are crossed out" width="900" height="560" viewBox="0 0 900 560" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="a2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#575a63"/></marker></defs>
+<circle cx="230" cy="260" r="80" fill="#0072b2"/>
+<circle cx="670" cy="260" r="80" fill="#e3eef8" stroke="#0072b2" stroke-width="4"/>
+<text x="230" y="278" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="56" font-weight="700" fill="#ffffff">T</text>
+<text x="670" y="278" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="56" font-weight="700" fill="#1b1c20">F</text>
+<path d="M290,200 C380,120 520,120 610,200" fill="none" stroke="#575a63" stroke-width="4" marker-end="url(#a2)"/>
+<path d="M610,320 C520,400 380,400 290,320" fill="none" stroke="#575a63" stroke-width="4" marker-end="url(#a2)"/>
+<text x="450" y="112" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="28" fill="#575a63">not</text>
+<text x="450" y="432" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="28" fill="#575a63">not</text>
+<g stroke="#d55e00" stroke-width="8" stroke-linecap="round"><line x1="170" y1="200" x2="290" y2="320"/><line x1="290" y1="200" x2="170" y2="320"/><line x1="610" y1="200" x2="730" y2="320"/><line x1="730" y1="200" x2="610" y2="320"/></g>
+<text x="450" y="520" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="30" fill="#a84a00">no point equals its own negation</text>
+</svg></div>
+</div>
+<p class="foot">Source: <a href="https://plato.stanford.edu/entries/tarski-truth/">Stanford Encyclopedia, “Tarski’s Truth Definitions”</a></p>
+<img class="vo" src="/_blob/d27ae3c7cb7be0eef7f887c6cc81bcd8" data-video="/_blob/9c6416a355c9f0648be9de891a684e34" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+
+</section>
+
+<section style="position:relative;width:1920px;height:1080px;overflow:hidden;margin:0 0 40px 0;outline:2px solid #999" id="values" class="std">
+<p class="eyebrow">Background · 1920–1921</p>
+<h2>More values: a range, then a cycle</h2>
+<div class="labels"><span class="lab-out">known · Łukasiewicz 1920 · Post 1921</span></div>
+<div class="trio">
+<div class="panel"><div class="fig" style="width:500px;height:300px;"><svg aria-label="Two values: two points, F and T" width="500" height="300" viewBox="0 0 500 300" xmlns="http://www.w3.org/2000/svg">
+<line x1="60" y1="150" x2="440" y2="150" stroke="#d8d6cf" stroke-width="4"/>
+<circle cx="60" cy="150" r="22" fill="#e3eef8" stroke="#0072b2" stroke-width="4"/><circle cx="440" cy="150" r="22" fill="#0072b2"/>
+<text x="60" y="220" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="28" fill="#1b1c20">F = 0</text>
+<text x="440" y="220" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="28" fill="#1b1c20">T = 1</text>
+</svg></div><p class="ph">Classical: {0, 1}</p><p class="pc">Two values only.</p></div>
+<div class="panel"><div class="fig" style="width:500px;height:300px;"><svg aria-label="Lukasiewicz: a middle value one half between F and T, then the whole segment from 0 to 1 filled in" width="500" height="300" viewBox="0 0 500 300" xmlns="http://www.w3.org/2000/svg">
+<line x1="60" y1="100" x2="440" y2="100" stroke="#d8d6cf" stroke-width="4"/>
+<circle cx="60" cy="100" r="18" fill="#e3eef8" stroke="#0072b2" stroke-width="4"/><circle cx="250" cy="100" r="18" fill="#6aa8d3"/><circle cx="440" cy="100" r="18" fill="#0072b2"/>
+<text x="250" y="60" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="26" fill="#1b1c20">½</text>
+<rect x="60" y="190" width="380" height="16" fill="#0072b2"/>
+<text x="60" y="250" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="26" fill="#1b1c20">0</text>
+<text x="440" y="250" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="26" fill="#1b1c20">1</text>
+<text x="250" y="250" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="26" fill="#1b1c20">[0, 1]</text>
+</svg></div><p class="ph">Łukasiewicz: {0, ½, 1}, then [0, 1]</p><p class="pc">A middle value, later the whole range.</p></div>
+<div class="panel"><div class="fig" style="width:500px;height:300px;"><svg aria-label="Post: six values on a cycle; negation steps each value one place on, and after six steps returns to the start" width="500" height="300" viewBox="0 0 500 300" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="a3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#575a63"/></marker></defs>
+<circle cx="250" cy="150" r="110" fill="none" stroke="#d8d6cf" stroke-width="4"/>
+<path d="M330,74 A110,110 0 0 1 360,150" fill="none" stroke="#575a63" stroke-width="4" marker-end="url(#a3)"/>
+<circle cx="250" cy="40" r="16" fill="#0072b2"/><circle cx="345" cy="95" r="16" fill="#6aa8d3"/><circle cx="345" cy="205" r="16" fill="#6aa8d3"/>
+<circle cx="250" cy="260" r="16" fill="#e3eef8" stroke="#0072b2" stroke-width="4"/><circle cx="155" cy="205" r="16" fill="#6aa8d3"/><circle cx="155" cy="95" r="16" fill="#6aa8d3"/>
+<text x="250" y="160" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="26" fill="#575a63">not = +1</text>
+</svg></div><p class="ph">Post: n values in a cycle</p><p class="pc">Negating n times returns to the start.</p></div>
+</div>
+<p class="ety"><b>valuation</b> — Latin <i>valere</i>, to be worth: a rule v giving every sentence a value.</p>
+<p class="foot">Sources: <a href="https://plato.stanford.edu/entries/logic-manyvalued/">Stanford Encyclopedia, “Many-Valued Logic”</a> · <a href="https://doi.org/10.2307/2370324">Post 1921</a></p>
+<img class="vo" src="/_blob/6a2c594346e7cc602c0deaaa750094bc" data-video="/_blob/58dd2278678dd2d22cdacce6ca460fed" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+
+</section>
+
+<section style="position:relative;width:1920px;height:1080px;overflow:hidden;margin:0 0 40px 0;outline:2px solid #999" id="godel" class="std">
+<p class="eyebrow">Finding 1 · the Gödel question</p>
+<h2>No choice of truth values escapes incompleteness</h2>
+<div class="labels"><span class="lab-out">known · Kleene 1936/1943 · Post 1944</span><span class="lab-out">proved on paper</span></div>
+<div class="split" style="grid-template-columns: 1fr 900px;">
+<div class="col">
+<p class="body">If a machine lists every theorem, and no theorem wrongly says “this program runs forever”,</p>
+<p class="body">then some <b>true</b> claim of that kind is <b>missing</b>.</p>
+<p class="body">The proof never looks at truth values.</p>
+<p class="ety"><b>incomplete</b> — Latin <i>in</i> (not) + <i>completus</i> (filled up)</p>
+</div>
+<div class="fig" style="width:900px;height:580px;"><svg aria-label="Four value spaces on the left: two points, the range from 0 to 1, a cycle, a circle. Arrows from each lead to one box: some true claim is not provable. The box is the same for all four" width="900" height="580" viewBox="0 0 900 580" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#575a63"/></marker></defs>
+<g font-family="IBM Plex Mono, monospace" font-size="24" fill="#575a63">
+<circle cx="70" cy="70" r="16" fill="#e3eef8" stroke="#0072b2" stroke-width="4"/><circle cx="190" cy="70" r="16" fill="#0072b2"/>
+<text x="130" y="125" text-anchor="middle">{0, 1}</text>
+<line x1="60" y1="210" x2="200" y2="210" stroke="#0072b2" stroke-width="10"/>
+<text x="130" y="255" text-anchor="middle">[0, 1]</text>
+<circle cx="130" cy="350" r="40" fill="none" stroke="#d8d6cf" stroke-width="4"/>
+<circle cx="130" cy="310" r="10" fill="#0072b2"/><circle cx="165" cy="370" r="10" fill="#6aa8d3"/><circle cx="95" cy="370" r="10" fill="#6aa8d3"/>
+<text x="130" y="420" text-anchor="middle">ℤ/n</text>
+<circle cx="130" cy="500" r="42" fill="none" stroke="#0072b2" stroke-width="5"/>
+<text x="130" y="572" text-anchor="middle">circle</text>
+</g>
+<g stroke="#575a63" stroke-width="3" fill="none" marker-end="url(#ag)">
+<path d="M230,75 C400,90 460,240 530,270"/><path d="M230,212 C380,220 450,270 530,285"/>
+<path d="M190,350 C380,345 450,310 530,300"/><path d="M190,495 C400,480 460,340 530,315"/>
+</g>
+<rect x="540" y="200" width="340" height="190" fill="#ffffff" stroke="#1b1c20" stroke-width="3"/>
+<text x="710" y="268" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="600" fill="#1b1c20">some true claim</text>
+<text x="710" y="308" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="600" fill="#1b1c20">is not provable</text>
+<text x="710" y="355" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="22" fill="#575a63">same for every scheme</text>
+</svg></div>
+</div>
+<p class="foot">Restatement: <span class="meta">math/CORE.md</span> Thm 6.1. Outside: <a href="https://plato.stanford.edu/entries/goedel-incompleteness/">Stanford Encyclopedia, “Gödel’s Incompleteness Theorems”</a></p>
+<img class="vo" src="/_blob/2b02498c63afe978b7d92047180c3227" data-video="/_blob/199efb5ee34d8f875937ed7f0472113d" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+
+</section>
+
+<section style="position:relative;width:1920px;height:1080px;overflow:hidden;margin:0 0 40px 0;outline:2px solid #999" id="stretch" class="std">
+<p class="eyebrow">Finding 2 · values in [0, 1]</p>
+<h2>Keeping distances is the exact threshold</h2>
+<div class="labels"><span class="lab-ours">ours · proved on paper · novelty unchecked</span></div>
+<div class="split">
+<div class="col">
+<p class="body">Naive truth: “A is true” has the value of A, a fixed point <span class="math" style="font-size:28px">v = F(v)</span>.</p>
+<p class="math" style="font-size:26px">|F(x) − F(y)| ≤ |x − y| ⇒ v exists</p>
+<p class="math" style="color:#a84a00;font-size:26px">stretch by any λ &gt; 1 ⇒ v can fail</p>
+<p class="ety"><b>Lipschitz</b> condition, Rudolf Lipschitz 1876</p>
+<p class="meta">First search: the stretching argument is Restall’s (1993); the threshold itself was not found.</p>
+</div>
+<div class="fig" style="width:834px;height:580px;"><svg aria-label="Two panels on the segment from 0 to 1. Top: two points x and y map to F(x) and F(y), which are no further apart; a fixed point always exists. Bottom: two close points are mapped further apart, by a factor lambda greater than one; a fixed point can fail to exist" width="834" height="580" viewBox="0 0 920 640" xmlns="http://www.w3.org/2000/svg">
+<g font-family="IBM Plex Mono, monospace" font-size="26">
+<text x="40" y="40" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="600" fill="#0b4a86">keeps or shrinks distances</text>
+<line x1="80" y1="100" x2="840" y2="100" stroke="#d8d6cf" stroke-width="6"/><line x1="80" y1="230" x2="840" y2="230" stroke="#d8d6cf" stroke-width="6"/>
+<text x="30" y="110" fill="#575a63">x,y</text><text x="20" y="240" fill="#575a63">F(·)</text>
+<line x1="300" y1="100" x2="400" y2="230" stroke="#0072b2" stroke-width="3"/><line x1="620" y1="100" x2="530" y2="230" stroke="#0072b2" stroke-width="3"/>
+<circle cx="300" cy="100" r="12" fill="#0072b2"/><circle cx="620" cy="100" r="12" fill="#0072b2"/><circle cx="400" cy="230" r="12" fill="#0072b2"/><circle cx="530" cy="230" r="12" fill="#0072b2"/>
+<text x="460" y="80" text-anchor="middle" fill="#1b1c20">d</text><text x="465" y="275" text-anchor="middle" fill="#1b1c20">≤ d</text>
+<text x="80" y="140" text-anchor="middle" fill="#575a63">0</text><text x="840" y="140" text-anchor="middle" fill="#575a63">1</text>
+<text x="40" y="370" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="600" fill="#a84a00">stretches by λ &gt; 1</text>
+<line x1="80" y1="430" x2="840" y2="430" stroke="#d8d6cf" stroke-width="6"/><line x1="80" y1="560" x2="840" y2="560" stroke="#d8d6cf" stroke-width="6"/>
+<text x="30" y="440" fill="#575a63">x,y</text><text x="20" y="570" fill="#575a63">F(·)</text>
+<line x1="420" y1="430" x2="250" y2="560" stroke="#d55e00" stroke-width="3"/><line x1="500" y1="430" x2="670" y2="560" stroke="#d55e00" stroke-width="3"/>
+<circle cx="420" cy="430" r="12" fill="#d55e00"/><circle cx="500" cy="430" r="12" fill="#d55e00"/><circle cx="250" cy="560" r="12" fill="#d55e00"/><circle cx="670" cy="560" r="12" fill="#d55e00"/>
+<text x="460" y="410" text-anchor="middle" fill="#1b1c20">d</text><text x="460" y="605" text-anchor="middle" fill="#1b1c20">λ·d</text>
+<text x="80" y="470" text-anchor="middle" fill="#575a63">0</text><text x="840" y="470" text-anchor="middle" fill="#575a63">1</text>
+</g></svg></div>
+</div>
+<p class="foot">Ours: <span class="meta">math/O4.md</span> Thm 5, Rem 5.2, Thm 6(a) · <span class="meta">explore/PRIOR-ART-STRETCH.md</span>. Outside: <a href="https://doi.org/10.2307/2024634">Kripke 1975</a> · <a href="https://consequently.org/writing/arithluk/">Restall</a></p>
+<img class="vo" src="/_blob/18feb51844034a12e7305e10ad2a78e9" data-video="/_blob/b329feed8e1087a00dad5cc21490264e" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+
+</section>
+
+<section style="position:relative;width:1920px;height:1080px;overflow:hidden;margin:0 0 40px 0;outline:2px solid #999" id="circle" class="std">
+<p class="eyebrow">Finding 3 · values on a circle</p>
+<h2>On the circle, only division matters</h2>
+<div class="labels"><span class="lab-ours">ours · proved on paper · minor</span><span class="lab-out">builds on Post’s cyclic negation, 1921</span></div>
+<div class="split" style="grid-template-columns: 1fr 634px;">
+<div class="col">
+<p class="body">Value = fraction of a turn. <b>0 true</b>, <b>½ false</b>, negation adds ½.</p>
+<table class="tbl" style="width:880px;">
+<tr><th>sentence</th><th>equation</th><th>answers</th></tr>
+<tr><td>liar</td><td class="code">x = x + ½</td><td>none</td></tr>
+<tr><td>reflected liar</td><td class="code">x = ½ − x</td><td><span style="color:#0b4a86;font-weight:600">¼ or ¾</span></td></tr>
+<tr><td>triple liar</td><td class="code">x = ½ − 3x</td><td><span style="color:#a84a00;font-weight:600">odd eighths</span></td></tr>
+</table>
+<p class="body">Answers exist ⇔ the maps cannot compose to <b>x ↦ x + ½</b>. Only division is used, not the shape.</p>
+</div>
+<div class="fig" style="width:634px;height:580px;"><svg aria-label="A circle of truth values. True at the top, false at the bottom, joined by a dashed line for negation, a half turn. Two blue points on the left and right mark the quarter answers of the reflected liar; four orange points on the diagonals mark the odd eighths needed by the triple liar" width="634" height="580" viewBox="0 0 700 640" xmlns="http://www.w3.org/2000/svg">
+<g font-family="IBM Plex Mono, monospace" font-size="26">
+<circle cx="350" cy="320" r="250" fill="none" stroke="#1b1c20" stroke-width="4"/>
+<line x1="350" y1="70" x2="350" y2="570" stroke="#575a63" stroke-width="3" stroke-dasharray="12 10"/>
+<text x="362" y="330" fill="#575a63">+ ½</text>
+<circle cx="350" cy="70" r="20" fill="#0072b2"/><circle cx="350" cy="570" r="20" fill="#e3eef8" stroke="#0072b2" stroke-width="4"/>
+<text x="350" y="36" text-anchor="middle" fill="#1b1c20">true · 0</text><text x="350" y="625" text-anchor="middle" fill="#1b1c20">false · ½</text>
+<circle cx="600" cy="320" r="16" fill="#0b4a86"/><circle cx="100" cy="320" r="16" fill="#0b4a86"/>
+<text x="630" y="330" fill="#0b4a86">¼</text><text x="50" y="330" fill="#0b4a86">¾</text>
+<circle cx="527" cy="143" r="14" fill="#d55e00"/><circle cx="527" cy="497" r="14" fill="#d55e00"/><circle cx="173" cy="497" r="14" fill="#d55e00"/><circle cx="173" cy="143" r="14" fill="#d55e00"/>
+<text x="550" y="130" fill="#a84a00">⅛</text><text x="550" y="530" fill="#a84a00">⅜</text><text x="120" y="530" fill="#a84a00">⅝</text><text x="120" y="130" fill="#a84a00">⅞</text>
+</g></svg></div>
+</div>
+<p class="foot">Ours: <span class="meta">math/CORE.md</span> Thm 3.3, Thm 3.4. Outside: <a href="https://doi.org/10.2307/2370324">Post 1921</a></p>
+<img class="vo" src="/_blob/9a43b6fc58512bf4db4faab783e437d1" data-video="/_blob/4c4e228cac1241119e7835a05793efa2" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+
+</section>
+
+<section style="position:relative;width:1920px;height:1080px;overflow:hidden;margin:0 0 40px 0;outline:2px solid #999" id="iterate" class="std">
+<p class="eyebrow">Finding 4 · paradox as a process</p>
+<h2>Iterate the doubled liar and you get z² + c</h2>
+<div class="labels"><span class="lab-out">known · Grim 1993 · Mandelbrot 1980</span><span class="lab-ours">our check in Lean</span></div>
+<div class="split" style="grid-template-columns: 1fr 820px;">
+<div class="col">
+<p class="body">Revision (Herzberger, Gupta, 1982): guess, re-evaluate, repeat.</p>
+<div class="fig" style="width:700px;height:70px;"><svg aria-label="The plain liar under revision: true, false, true, false, true, false, alternating forever" width="700" height="70" viewBox="0 0 700 70" xmlns="http://www.w3.org/2000/svg"><g font-family="Inter, Arial, sans-serif" font-size="28" font-weight="700" text-anchor="middle">
+<rect x="0" y="5" width="100" height="60" fill="#0072b2"/><text x="50" y="45" fill="#fff">T</text><rect x="116" y="5" width="100" height="60" fill="#e3eef8"/><text x="166" y="45" fill="#1b1c20">F</text>
+<rect x="232" y="5" width="100" height="60" fill="#0072b2"/><text x="282" y="45" fill="#fff">T</text><rect x="348" y="5" width="100" height="60" fill="#e3eef8"/><text x="398" y="45" fill="#1b1c20">F</text>
+<rect x="464" y="5" width="100" height="60" fill="#0072b2"/><text x="514" y="45" fill="#fff">T</text><rect x="580" y="5" width="100" height="60" fill="#e3eef8"/><text x="630" y="45" fill="#1b1c20">F</text></g></svg></div>
+<p class="math">liar: x ↦ 1 − x &nbsp;(period 2)</p>
+<p class="math">doubled: x ↦ 1 − p·x²<br>z = −p·x ⇒ z ↦ z² + c, c = −p</p>
+<p class="body">c from 0 to −1: settles, then cycles. Further on: never repeats (Li–Yorke 1975).</p>
+<p class="ety"><b>iterate</b> — Latin <i>iterare</i>, to repeat</p>
+</div>
+<div class="fig" style="width:773px;height:580px;">
+<img src="/_blob/526f0e6bd594777a25f4860bef0418da" alt="The Mandelbrot set, computed by escape time, real part from minus 2.2 to 0.8" style="position:absolute;left:0px;top:0px;width:773px;height:580px;object-fit:contain;">
+<svg aria-label="On the Mandelbrot set, the real segment from c = 0 to c = −1 is drawn in orange: from 0 to −3/4 the revision settles, from −3/4 to −1 it cycles; c = −1, the classical liar, is the centre of the period-2 bulb" width="773" height="580" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg" style="position:absolute;left:0px;top:0px;">
+<line x1="587" y1="300" x2="320" y2="300" stroke="#d55e00" stroke-width="8"/>
+<circle cx="587" cy="300" r="10" fill="#fbfaf7" stroke="#d55e00" stroke-width="4"/><circle cx="387" cy="300" r="10" fill="#fbfaf7" stroke="#d55e00" stroke-width="4"/><circle cx="320" cy="300" r="10" fill="#fbfaf7" stroke="#d55e00" stroke-width="4"/>
+<g font-family="IBM Plex Mono, monospace" font-size="24" font-weight="500">
+<rect x="520" y="322" width="180" height="64" fill="#fbfaf7"/><text x="530" y="348" fill="#1b1c20">c = 0, p = 0</text><text x="530" y="376" fill="#0b4a86">settles</text>
+<rect x="340" y="190" width="200" height="64" fill="#fbfaf7"/><text x="350" y="216" fill="#1b1c20">c = −¾</text><text x="350" y="244" fill="#a84a00">then cycles</text>
+<rect x="20" y="430" width="330" height="64" fill="#fbfaf7"/><text x="30" y="456" fill="#1b1c20">c = −1: classical liar,</text><text x="30" y="484" fill="#1b1c20">centre of period-2 bulb</text>
+<line x1="320" y1="312" x2="200" y2="428" stroke="#1b1c20" stroke-width="2"/>
+</g></svg>
+</div>
+</div>
+<p class="foot">Ours: <span class="meta">lean/GodelMonodromy/ProductLiar.lean</span>, <span class="meta">explore/MANDELBROT-LIAR.md</span>. Outside: <a href="https://doi.org/10.1109/91.251925">Grim 1993</a> · <a href="https://doi.org/10.1111/j.1749-6632.1980.tb29690.x">Mandelbrot 1980</a> · <a href="https://plato.stanford.edu/entries/truth-revision/">revision theory</a> · <a href="https://doi.org/10.1080/00029890.1975.11994008">Li–Yorke 1975</a></p>
+<img class="vo" src="/_blob/be4418dbdfb604bcc9ae41b3efd07021" data-video="/_blob/056b0774abd0b1097aa723cca8bc1bee" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+
+</section>
+
+<section style="position:relative;width:1920px;height:1080px;overflow:hidden;margin:0 0 40px 0;outline:2px solid #999" id="sphere" class="std">
+<p class="eyebrow">Finding 5 · not topology</p>
+<h2>The liar is not caused by the loop</h2>
+<div class="labels"><span class="lab-ours">ours · correcting our own starting idea</span><span class="lab-out">known · Lawvere 1969 · Cantor 1891</span></div>
+<div class="trio">
+<div class="panel"><div class="fig" style="width:500px;height:260px;"><svg aria-label="Two values T and F; the swap has no fixed point" width="500" height="260" viewBox="0 0 500 260" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="b1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#d55e00"/></marker></defs>
+<circle cx="140" cy="130" r="30" fill="#0072b2"/><circle cx="360" cy="130" r="30" fill="#e3eef8" stroke="#0072b2" stroke-width="4"/>
+<path d="M175,110 C230,70 270,70 325,110" fill="none" stroke="#d55e00" stroke-width="4" marker-end="url(#b1)"/><path d="M325,150 C270,190 230,190 175,150" fill="none" stroke="#d55e00" stroke-width="4" marker-end="url(#b1)"/>
+</svg></div><p class="ph">Two points</p><p class="pc">No loop. Swap: no fixed point.</p></div>
+<div class="panel"><div class="fig" style="width:500px;height:260px;"><svg aria-label="A circle; every point is sent to the opposite point; no fixed point" width="500" height="260" viewBox="0 0 500 260" xmlns="http://www.w3.org/2000/svg">
+<circle cx="250" cy="130" r="110" fill="none" stroke="#1b1c20" stroke-width="4"/>
+<line x1="172" y1="52" x2="328" y2="208" stroke="#d55e00" stroke-width="3" stroke-dasharray="10 8"/><line x1="140" y1="130" x2="360" y2="130" stroke="#d55e00" stroke-width="3" stroke-dasharray="10 8"/>
+<circle cx="172" cy="52" r="10" fill="#d55e00"/><circle cx="328" cy="208" r="10" fill="#d55e00"/><circle cx="140" cy="130" r="10" fill="#0072b2"/><circle cx="360" cy="130" r="10" fill="#0072b2"/>
+</svg></div><p class="ph">Circle</p><p class="pc">Has a loop. Opposite point: no fixed point.</p></div>
+<div class="panel"><div class="fig" style="width:500px;height:260px;"><svg aria-label="A sphere; every point is sent to the opposite point through the centre; no fixed point, although the sphere has no loop that cannot be shrunk" width="500" height="260" viewBox="0 0 500 260" xmlns="http://www.w3.org/2000/svg">
+<defs><radialGradient id="sg" cx="40%" cy="35%" r="70%"><stop offset="0%" stop-color="#ffffff"/><stop offset="100%" stop-color="#a9cde6"/></radialGradient></defs>
+<circle cx="250" cy="130" r="115" fill="url(#sg)" stroke="#1b1c20" stroke-width="4"/>
+<ellipse cx="250" cy="130" rx="115" ry="32" fill="none" stroke="#575a63" stroke-width="2" stroke-dasharray="8 6"/>
+<line x1="190" y1="50" x2="310" y2="210" stroke="#d55e00" stroke-width="3" stroke-dasharray="10 8"/>
+<circle cx="190" cy="50" r="10" fill="#d55e00"/><circle cx="310" cy="210" r="10" fill="#d55e00"/>
+</svg></div><p class="ph">Sphere</p><p class="pc">No such loop. Opposite point: still no fixed point.</p></div>
+</div>
+<p class="body"><b>Lawvere 1969</b> (after Cantor): self-reference forces every definable map on values to have a fixed point. Negation has none ⇒ contradiction, whatever the shape.</p>
+<p class="ety"><b>monodromy</b> — Greek <i>monos</i> (single) + <i>dromos</i> (a run): what changes after one run around a loop.</p>
+<p class="foot">Ours: <span class="meta">math/LAWVERE.md</span> Prop 2.1, <span class="meta">math/CORE.md</span> §3. Outside: <a href="http://www.tac.mta.ca/tac/reprints/articles/15/tr15abs.html">Lawvere 1969 (reprint)</a></p>
+<img class="vo" src="/_blob/ea5045df38c307fbafba98e7a99f0559" data-video="/_blob/74ca6542ea957f65235c43db42fc9616" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+
+</section>
+
+<section style="position:relative;width:1920px;height:1080px;overflow:hidden;margin:0 0 40px 0;outline:2px solid #999" id="ours" class="std">
+<p class="eyebrow">Summary · sources</p>
+<h2>What is ours, what is outside work</h2>
+<table class="tbl">
+<tr><th>finding</th><th>whose</th><th>checking</th><th>where</th></tr>
+<tr><td>1 · incompleteness survives every value scheme</td><td><span class="lab-out">known</span> Kleene, Post</td><td>proved on paper</td><td class="meta">math/CORE.md Thm 6.1</td></tr>
+<tr><td>2 · distance threshold on [0, 1]</td><td><span class="lab-ours">ours</span> novelty unchecked</td><td>proved on paper</td><td class="meta">math/O4.md §5–6</td></tr>
+<tr><td>3 · circle: only division</td><td><span class="lab-ours">ours</span> minor</td><td>proved on paper</td><td class="meta">math/CORE.md Thm 3.3–3.4</td></tr>
+<tr><td>4 · doubled liar = z² + c</td><td><span class="lab-out">known</span> Grim 1993</td><td>Lean</td><td class="meta">lean/…/ProductLiar.lean</td></tr>
+<tr><td>5 · not the loop</td><td><span class="lab-out">known</span> Lawvere; our correction</td><td>proved on paper</td><td class="meta">math/LAWVERE.md</td></tr>
+</table>
+<p class="body" style="font-size:26px;"><b>No outside expert has reviewed any of this.</b></p>
+<p class="body" style="font-size:26px;">Sources: <a href="https://plato.stanford.edu/entries/goedel-incompleteness/">Gödel incompleteness</a> · <a href="https://plato.stanford.edu/entries/liar-paradox/">Liar paradox</a> · <a href="https://plato.stanford.edu/entries/tarski-truth/">Tarski 1933</a> · <a href="https://plato.stanford.edu/entries/logic-manyvalued/">Łukasiewicz 1920</a> · <a href="https://doi.org/10.2307/2370324">Post 1921</a> · <a href="https://doi.org/10.2307/2024634">Kripke 1975</a> · <a href="https://consequently.org/writing/arithluk/">Restall</a> · <a href="https://plato.stanford.edu/entries/truth-revision/">Herzberger, Gupta 1982</a> · <a href="https://doi.org/10.1111/j.1749-6632.1980.tb29690.x">Mandelbrot 1980</a> · <a href="https://doi.org/10.1080/00029890.1975.11994008">Li–Yorke 1975</a></p>
+<img class="vo" src="/_blob/cab6107172139a86d8213037f9e57725" data-video="/_blob/67ed2962d694adca85c00d98d506eef7" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+
+</section>
+</body></html>

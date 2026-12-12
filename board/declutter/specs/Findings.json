@@ -1,0 +1,41 @@
+{
+ "for": "Findings.dc.html",
+ "forTitle": "RESULTS · All findings",
+ "moved": "18:52",
+ "sections": [
+  {
+   "h": "What it says",
+   "items": [
+    "<b>Where we stand (ours only):</b> our rows top out at W = 3: F227 (S1 I2), F271 (S1 I2), F273 (S1 I2); then W = 2: F159 (S1 I1), F160 (S1 I1), F269 (S1 I1), F270 (S1 I1), F272 (S1 I1), F201 (S1 I1, restatement). The RH proof (not ours) is W = 8, about 5 log steps (10^5 times) above. No row of ours is S2 or higher. F227 counts other people’s Lean proofs yet is rated as ours at I2; the summary at the top of FINDINGS.md is also out of date. Both are flagged for re-rating in F281. Row numbers F265, F266, F267, F268 are used twice in FINDINGS.md; both rows are shown. <i>(as computed in the 18:45 build)</i>"
+   ]
+  },
+  {
+   "h": "How to read it",
+   "items": [
+    "Both scales are base-10 logarithms, so one step is about ten times more. <b style=\"color: #1b1c20\">S</b> = odds against it, as an expert would have put them the day before. <b style=\"color: #1b1c20\">I</b> = how many mathematicians should change what they believe or do. Click a cell, an S row or an I column to list just those findings below; “All cells” resets. The list scrolls inside its box.",
+    "Blue square = number of our own findings in the cell · grey outlined square = our restatements of known work · orange dashed text = outside news or facts in that cell, never counted as ours.",
+    "scroll inside this box"
+   ]
+  },
+  {
+   "h": "Sources and method",
+   "items": [
+    "(saved 18:44 Vilnius, 285 rows, absolute log scales S and I; “ours” and “outside” from each row's Kind cell)"
+   ]
+  },
+  {
+   "h": "Links",
+   "items": [
+    "<span style=\"font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: 0.06em; color: #8a4b00\">NOT OURS · OUTSIDE NEWS ON THE SAME SCALE, FOR COMPARISON · sources from FINDINGS.md, click to open</span>",
+    "<div style=\"display: grid; grid-template-columns: 64px minmax(0, 1fr); column-gap: 8px; align-items: baseline\"><span style=\"font-family: 'IBM Plex Mono', monospace; font-size: 12px; font-weight: 600; color: #8a4b00\">S3 I5</span><span style=\"font-size: 13px; line-height: 18px\"><a href=\"https://leanprover-community.github.io/blog/posts/riemann-hypothesis/\" target=\"_blank\" rel=\"noopener\">Riemann Hypothesis proved in Lean (Alpöge–Claude)</a> <span style=\"color: #575a63\">· Nov 2026, certified by Lean FRO and Mathlib Initiative</span></span></div>",
+    "<div style=\"display: grid; grid-template-columns: 64px minmax(0, 1fr); column-gap: 8px; align-items: baseline\"><span style=\"font-family: 'IBM Plex Mono', monospace; font-size: 12px; font-weight: 600; color: #8a4b00\">S3 I4</span><span style=\"font-size: 13px; line-height: 18px\"><a href=\"https://thenextweb.com/news/openai-smooth-4d-poincare-conjecture-disproof\" target=\"_blank\" rel=\"noopener\">Smooth 4D Poincaré disproof (claim)</a> <span style=\"color: #575a63\">· Dec 2026, existence part passed an outside Lean build</span></span></div>",
+    "<div style=\"display: grid; grid-template-columns: 64px minmax(0, 1fr); column-gap: 8px; align-items: baseline\"><span style=\"font-family: 'IBM Plex Mono', monospace; font-size: 12px; font-weight: 600; color: #8a4b00\">S2 I3</span><span style=\"font-size: 13px; line-height: 18px\"><a href=\"https://xenaproject.wordpress.com/2026/09/04/flt-anthropic-has-beaten-me-to-it/\" target=\"_blank\" rel=\"noopener\">Fermat's Last Theorem formalized by an AI lab</a> <span style=\"color: #575a63\">· Sep 2026, ~13 M lines of Lean</span></span></div>",
+    "<div style=\"display: grid; grid-template-columns: 64px minmax(0, 1fr); column-gap: 8px; align-items: baseline\"><span style=\"font-family: 'IBM Plex Mono', monospace; font-size: 12px; font-weight: 600; color: #8a4b00\">S2 I3</span><span style=\"font-size: 13px; line-height: 18px\"><a href=\"https://retractionwatch.com/2026/10/08/openai-withdraws-preprints-722-manuscripts-unsolved-math-problems/\" target=\"_blank\" rel=\"noopener\">OpenAI's 722-manuscript release</a> <span style=\"color: #575a63\">· Oct 2026, 3 withdrawn, boycott call</span></span></div>",
+    "<div style=\"display: grid; grid-template-columns: 64px minmax(0, 1fr); column-gap: 8px; align-items: baseline\"><span style=\"font-family: 'IBM Plex Mono', monospace; font-size: 12px; font-weight: 600; color: #8a4b00\">S1 I2</span><span style=\"font-size: 13px; line-height: 18px\"><a href=\"https://arxiv.org/abs/2601.07421\" target=\"_blank\" rel=\"noopener\">Easy Erdős problems solved by AI</a> <span style=\"color: #575a63\">· Tao: “lowest hanging fruit”</span></span></div>",
+    "<div style=\"display: grid; grid-template-columns: 64px minmax(0, 1fr); column-gap: 8px; align-items: baseline\"><span style=\"font-family: 'IBM Plex Mono', monospace; font-size: 12px; font-weight: 600; color: #8a4b00\">S1 I2</span><span style=\"font-size: 13px; line-height: 18px\"><a href=\"https://arxiv.org/abs/1502.03097\" target=\"_blank\" rel=\"noopener\">Abramsky et al. 2015: liar cycles as cohomology</a> <span style=\"color: #575a63\">· row F108</span></span></div>",
+    "<div style=\"display: grid; grid-template-columns: 64px minmax(0, 1fr); column-gap: 8px; align-items: baseline\"><span style=\"font-family: 'IBM Plex Mono', monospace; font-size: 12px; font-weight: 600; color: #8a4b00\">S1 I2</span><span style=\"font-size: 13px; line-height: 18px\"><a href=\"https://github.com/leanprover/lean4/issues/14576\" target=\"_blank\" rel=\"noopener\">Lean kernel bug accepting False (lean4#14576)</a> <span style=\"color: #575a63\">· row F128</span></span></div>",
+    "<div style=\"display: grid; grid-template-columns: 64px minmax(0, 1fr); column-gap: 8px; align-items: baseline\"><span style=\"font-family: 'IBM Plex Mono', monospace; font-size: 12px; font-weight: 600; color: #8a4b00\">S0 I1</span><span style=\"font-size: 13px; line-height: 18px\"><a href=\"https://pgrim.org/articles/self-referenceandchaosinfuzzylogic.pdf\" target=\"_blank\" rel=\"noopener\">Grim's Emphatic Liar</a> <span style=\"color: #575a63\">· Grim 1993, row F136</span></span></div>"
+   ]
+  }
+ ]
+}

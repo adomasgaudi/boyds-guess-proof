@@ -1,0 +1,1 @@
+This deck is about revision theory. It treats truth as a rule that you apply again and again. You guess which sentences are true. You apply the rule for truth. Then you repeat. Most sentences settle down. The liar never does. We will draw each rule as a function, and watch what happens when it is iterated.

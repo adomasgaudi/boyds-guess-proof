@@ -1,0 +1,1 @@
+If α is a reciprocal algebraic integer of degree n, not a root of unity, and a share κ of its conjugates lies off the unit circle, then n·log house(α) ≥ c(κ), where c(κ) = ¼·log((π − 2)/κ) + o(1) as κ → 0. For comparison, Dimitrov's constant is (log 2)/4 ≈ 0.1733, and the trivial bound on the house is 2^{1/(2n)}.

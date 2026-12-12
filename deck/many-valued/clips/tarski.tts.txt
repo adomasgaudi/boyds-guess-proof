@@ -1,0 +1,1 @@
+For a long time this was treated as a curiosity. Then, much later, the Polish logician Tarski proved something serious. A language rich enough to do arithmetic cannot define its own truth, as long as truth has only the values true and false. The liar sentence is exactly what gets in the way.

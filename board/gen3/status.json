@@ -1,0 +1,417 @@
+{
+ "_about": "Status of our own results for the Findings frame (board/FINDINGS-AUDIT.md, 2026-12-08). novelty ok = true: a prior-art search was made and did not find it, and no prior-art file or review calls it known or superseded -> label NEW · OUR DISCOVERY. novelty ok = false -> label OURS · NOVELTY NOT YET CHECKED. The top box ranks the NEW rows by corrected S + I, then by checks done, then row number, and shows five.",
+ "F269": {
+  "title": "Theorem J: a multi-length form of Dubinin's hedgehog capacity inequality",
+  "proof": [
+   "proved on paper by an AI agent",
+   true,
+   "explore/SN-ATTEMPT.md §3.1–3.2"
+  ],
+  "check": [
+   "checked in Lean 22:06 (no sorry, standard axioms; statement frozen by its own prover); AI-refereed twice, no error; numerical stress test passed",
+   true,
+   "lean/THEOREM-J-LEG.md; explore/REFEREE-SN.md; explore/STRESS-SN.md"
+  ],
+  "novelty": [
+   "searched: not in the literature found, not in the Nov 2026 preprints, not in the readable pages of Dubinin’s 2014 book or 2018 chapter; its Lemma L is in a public Lean proof (credited)",
+   true,
+   "explore/PREPRINTS-CHECK.md Verdict 3; explore/PRIOR-ART-3.md; explore/REFEREE-SN.md §5; explore/DUBININ-SOURCES.md; explore/DUBININ-SOURCES-2.md"
+  ]
+ },
+ "F160": {
+  "title": "Sharp threshold: naive truth with an expanding quantifier (Lipschitz constant above 1) has no ω-model, though every finite part has one",
+  "proof": [
+   "proved on paper",
+   true,
+   "math/O4.md §6 Thm 6(a)"
+  ],
+  "check": [
+   "no independent review, no Lean",
+   false,
+   "paper/main.tex Limitations (F222)"
+  ],
+  "novelty": [
+   "not checked: two web queries only",
+   false,
+   "math/O4.md §8 G-O4.5"
+  ]
+ },
+ "F272": {
+  "title": "Reciprocal Schinzel–Zassenhaus bound: n·log house(α) ≥ 0.3794 for every reciprocal non-cyclotomic α (0.378 in the first proof)",
+  "proof": [
+   "proved on paper by AI agents, given Theorem J",
+   true,
+   "explore/SN-ATTEMPT.md §3.5 Thm R; explore/KAPPA-BOUND.md §3 (F306)"
+  ],
+  "check": [
+   "AI-refereed, no error; certificates recomputed",
+   true,
+   "explore/REFEREE-SN.md; explore/KAPPA-BOUND.md §6"
+  ],
+  "novelty": [
+   "checked against the Nov 2026 preprints: about 2% above shou's unrefereed 0.3723, by an unrelated method",
+   true,
+   "explore/PREPRINTS-CHECK.md Verdict 3"
+  ]
+ },
+ "F282": {
+  "title": "The log capacity of a hedgehog with fixed directions is convex in the logs of its spike lengths",
+  "proof": [
+   "proved on paper (short corollary of Renggli 1961)",
+   true,
+   "explore/PROVABLE-GAIN.md §2 Thm 2.2"
+  ],
+  "check": [
+   "fresh AI referee, no error",
+   true,
+   "explore/PROVABLE-GAIN.md §8"
+  ],
+  "novelty": [
+   "searched, not found in print; a specialist may know it",
+   true,
+   "explore/PROVABLE-GAIN.md §7"
+  ]
+ },
+ "F305": {
+  "title": "Theorem K: if only a share κ of the conjugates leave the unit circle, the reciprocal bound grows like ¼·log(1/κ)",
+  "proof": [
+   "proved on paper, given Theorem J",
+   true,
+   "explore/KAPPA-BOUND.md §2–3"
+  ],
+  "check": [
+   "independent numerical checks, no error; no AI referee",
+   true,
+   "explore/KAPPA-BOUND.md §6 (F310)"
+  ],
+  "novelty": [
+   "searched the web: no such bound found; zbMATH, MathSciNet and Smyth's surveys not reached",
+   true,
+   "explore/KAPPA-BOUND.md §5 (F309)"
+  ]
+ },
+ "F270": {
+  "title": "Two-length Dubinin inequality: n spikes ≤ a and n ≤ b give an explicit capacity bound, sharp at equal lengths (a corollary of Theorem J)",
+  "proof": [
+   "proved on paper by an AI agent",
+   true,
+   "explore/SN-ATTEMPT.md §3.3"
+  ],
+  "check": [
+   "AI-refereed with Theorem J; adversarial numerics, no violation",
+   true,
+   "explore/REFEREE-SN.md; explore/STRESS-SN.md §2"
+  ],
+  "novelty": [
+   "searched with Theorem J: not in the literature found nor in the Nov 2026 preprints",
+   true,
+   "explore/PREPRINTS-CHECK.md Verdict 3; explore/PRIOR-ART-2.md"
+  ]
+ },
+ "F245": {
+  "title": "Conjecture A: the two-length hedgehog bound capacity ≤ ((aⁿ+bⁿ)/4)^{1/n}; it would lift Dimitrov's constant to 0.2229",
+  "proof": [
+   "conjecture, not proved (special cases proved)",
+   false,
+   "explore/DIMITROV-CONSTANT.md §2; explore/TWO-LENGTH-PROOF.md Verdict"
+  ],
+  "check": [
+   "no counterexample in numerical searches, n ≤ 4",
+   true,
+   "explore/DIMITROV-CONSTANT-CHECK.md"
+  ],
+  "novelty": [
+   "searched: not stated or refuted anywhere found; about 25 Dubinin pages unread",
+   true,
+   "explore/PRIOR-ART-2.md Verdict; explore/DUBININ-SOURCES.md Verdict"
+  ]
+ },
+ "F246": {
+  "title": "If multi-length hedgehog capacities were sharp, every reciprocal α would get c ≈ 0.4457",
+  "proof": [
+   "computed only, conditional on an unproved inequality",
+   false,
+   "explore/DIMITROV-CONSTANT.md Verdict 3, §3"
+  ],
+  "check": [
+   "no independent check",
+   false,
+   "explore/DIMITROV-CONSTANT.md"
+  ],
+  "novelty": [
+   "searched with Conjecture A: the needed inequality is not in the literature found",
+   true,
+   "explore/PRIOR-ART-2.md Verdict"
+  ]
+ },
+ "F199": {
+  "title": "Branch-point criterion: when a coin-weighted monotone paradox loses its stable truth value inside the probability range",
+  "proof": [
+   "proved on paper",
+   true,
+   "explore/MANDELBROT-LIAR.md §4 Prop D"
+  ],
+  "check": [
+   "no independent review",
+   false,
+   "explore/MANDELBROT-LIAR.md"
+  ],
+  "novelty": [
+   "searched: applying branch points to paradoxes is unpublished, the mathematics is classical (partly new)",
+   true,
+   "explore/PRIOR-ART-1.md Direction 2"
+  ]
+ },
+ "F035": {
+  "title": "McGee's ω-inconsistency proof uses contraction exactly once, so it transfers to quantifiers whose universal formulas are contractible",
+  "proof": [
+   "proved on paper",
+   true,
+   "math/CORE.md §4 Thm 4.4"
+  ],
+  "check": [
+   "reviewed with CORE (mostly correct; McGee's hypotheses do not fit the affine connectives)",
+   true,
+   "review/REVIEW-1-lit-core.md F13"
+  ],
+  "novelty": [
+   "not checked",
+   false,
+   "math/CORE.md §4"
+  ]
+ },
+ "F150": {
+  "title": "Winding collapse: every continuous symmetric circle quantifier is real-valued in disguise",
+  "proof": [
+   "proved on paper",
+   true,
+   "math/O4.md §2 Thm 2"
+  ],
+  "check": [
+   "no independent review, no Lean",
+   false,
+   "paper/main.tex Limitations (F222)"
+  ],
+  "novelty": [
+   "two web queries only; a special case is very likely known in social choice",
+   false,
+   "math/O4.md §8 G-O4.5"
+  ]
+ },
+ "F157": {
+  "title": "Every symmetric nonexpansive circle quantifier gives an ω-model of naive truth",
+  "proof": [
+   "proved, citing Sine–Soardi (not read)",
+   true,
+   "math/O4.md §5 Thm 5"
+  ],
+  "check": [
+   "no independent review, no Lean",
+   false,
+   "paper/main.tex Limitations (F222)"
+  ],
+  "novelty": [
+   "not checked",
+   false,
+   "math/O4.md §8"
+  ]
+ },
+ "F159": {
+  "title": "On [0,1], naive truth with any sup-nonexpansive connectives and quantifiers has an ω-model",
+  "proof": [
+   "proved, citing Sine–Soardi (not read)",
+   true,
+   "math/O4.md §5 Remark 5.2"
+  ],
+  "check": [
+   "no independent review",
+   false,
+   "paper/main.tex Limitations (F222)"
+  ],
+  "novelty": [
+   "not checked; Bacon uses a related fixed-point method",
+   false,
+   "math/O4.md §5 Remark 5.2"
+  ]
+ },
+ "F210": {
+  "title": "Hidden liar: a finite affine paradox has no static value exactly when it has no odd revision cycle",
+  "proof": [
+   "proved on paper; one direction checked in Lean",
+   true,
+   "explore/LEHMER-PARADOX.md Verdict; lean/GodelMonodromy/LehmerParadox.lean"
+  ],
+  "check": [
+   "Lean check of the ⇐ directions, clean axioms",
+   true,
+   "explore/LEHMER-PARADOX.md §3"
+  ],
+  "novelty": [
+   "not searched on its own; the surrounding dictionary is known",
+   false,
+   "explore/LEHMER-PARADOX.md §3; explore/PRIOR-ART-1.md Direction 3"
+  ]
+ },
+ "F261": {
+  "title": "Obstruction: dissymmetrizing the alternating star can never reach configurations near it, so that proof route to Conjecture A is closed",
+  "proof": [
+   "proved on paper",
+   true,
+   "explore/TWO-LENGTH-PROOF.md §5 Thm 5"
+  ],
+  "check": [
+   "no independent review",
+   false,
+   "explore/TWO-LENGTH-PROOF.md"
+  ],
+  "novelty": [
+   "not checked",
+   false,
+   "explore/TWO-LENGTH-PROOF.md"
+  ]
+ },
+ "F342": {
+  "title": "Theorem J checked in Lean 4: no sorry, standard axioms, comparator PASS (no-sandbox)",
+  "proof": [
+   "machine-checked proof",
+   true,
+   "lean/THEOREM-J-LEG.md"
+  ],
+  "check": [
+   "Lean kernel; statement frozen by the prover itself, no independent statement referee yet",
+   false,
+   "lean/THEOREM-J-LEG.md; board/QUEUE.md"
+  ],
+  "novelty": [
+   "Theorem J itself searched, not found (see F269)",
+   true,
+   "explore/PREPRINTS-CHECK.md; explore/DUBININ-SOURCES-2.md"
+  ]
+ },
+ "F334": {
+  "title": "Corollary RZ: Theorem J extends Delaygue’s 2026 partial case of Ruzsa’s conjecture",
+  "proof": [
+   "proved on paper, given Theorem J",
+   true,
+   "explore/THEOREM-J-USES.md"
+  ],
+  "check": [
+   "AI-refereed, numbers reproduced independently",
+   true,
+   "explore/REFEREE-RUZSA.md"
+  ],
+  "novelty": [
+   "prior art searched by the referee: none found",
+   true,
+   "explore/REFEREE-RUZSA.md"
+  ]
+ },
+ "F341": {
+  "title": "Referee of Corollary RZ: correct given Theorem J, every number reproduced",
+  "proof": [
+   "referee report",
+   true,
+   "explore/REFEREE-RUZSA.md"
+  ],
+  "check": [
+   "independent script",
+   true,
+   "explore/REFEREE-RUZSA.md"
+  ],
+  "novelty": [
+   "no prior art found",
+   true,
+   "explore/REFEREE-RUZSA.md"
+  ]
+ },
+ "F337": {
+  "title": "He’s Theorem 1.1 (his result, not ours) checked in Lean by us",
+  "proof": [
+   "machine-checked; the theorem is He’s",
+   true,
+   "lean/HE-LEG.md"
+  ],
+  "check": [
+   "Lean kernel, comparator PASS with a scratch config",
+   true,
+   "lean/HE-LEG.md; lean/RUNLOG.md"
+  ],
+  "novelty": [
+   "first Lean check of it, as far as we know; not searched",
+   false,
+   "lean/HE-LEG.md"
+  ]
+ },
+ "F338": {
+  "title": "He’s Corollary 4.3 (his result, not ours) checked in Lean by us",
+  "proof": [
+   "machine-checked; the result is He’s",
+   true,
+   "lean/HE-LEG.md"
+  ],
+  "check": [
+   "Lean kernel",
+   true,
+   "lean/HE-LEG.md"
+  ],
+  "novelty": [
+   "not searched",
+   false,
+   "lean/HE-LEG.md"
+  ]
+ },
+ "F345": {
+  "title": "Dubinin’s Exercise 4.4(7) reduces to a length-free “Claim E” about charges on four rays",
+  "proof": [
+   "proved on paper (reduction only; the exercise stays open)",
+   true,
+   "explore/DUBININ-EXERCISE-FABLE.md §2–3"
+  ],
+  "check": [
+   "no referee yet",
+   false,
+   "board/QUEUE.md (Referee - Dubinin Exercise waits)"
+  ],
+  "novelty": [
+   "not searched",
+   false,
+   "explore/DUBININ-EXERCISE-FABLE.md"
+  ]
+ },
+ "F347": {
+  "title": "Claim E is degenerate to second order at the perpendicular cross (exact identity)",
+  "proof": [
+   "proved on paper",
+   true,
+   "explore/DUBININ-EXERCISE-FABLE.md §5"
+  ],
+  "check": [
+   "no referee yet",
+   false,
+   "explore/DUBININ-EXERCISE-FABLE.md"
+  ],
+  "novelty": [
+   "not searched",
+   false,
+   "explore/DUBININ-EXERCISE-FABLE.md"
+  ]
+ },
+ "F354": {
+  "title": "Exercise 4.4(7): each log spike length is convex in the angles for fixed harmonic measures, with an exact dual certificate",
+  "proof": [
+   "proved on paper",
+   true,
+   "explore/DUBININ-EXERCISE.md §3"
+  ],
+  "check": [
+   "no referee yet",
+   false,
+   "explore/DUBININ-EXERCISE.md"
+  ],
+  "novelty": [
+   "not searched",
+   false,
+   "explore/DUBININ-EXERCISE.md"
+  ]
+ }
+}

@@ -1,0 +1,9 @@
+theta0^(3/2) = 1.524703
+x^3-x-1: n=3 gamma=1.32471796 roots outside=1 (Pisot: true) unit=true  need log gamma >= 0.28120, have 0.28120 -> OK;  direct n*log house(alpha) = 0.421799 (bound via M: 0.421799)
+x^4-x^3-1: n=4 gamma=1.38027757 roots outside=1 (Pisot: true) unit=true  need log gamma >= 0.31635, have 0.32228 -> OK;  direct n*log house(alpha) = 0.797842 (bound via M: 0.429713)
+x^5-x^4-x^3+x^2-1: n=5 gamma=1.44326879 roots outside=1 (Pisot: true) unit=true  need log gamma >= 0.33744, have 0.36691 -> OK;  direct n*log house(alpha) = 0.573983 (bound via M: 0.458638)
+x^3-x^2-1: n=3 gamma=1.46557123 roots outside=1 (Pisot: true) unit=true  need log gamma >= 0.28120, have 0.38225 -> OK;  direct n*log house(alpha) = 0.573368 (bound via M: 0.573368)
+x^6-x^5-x^4+x^2-1: n=6 gamma=1.50159480 roots outside=1 (Pisot: true) unit=true  need log gamma >= 0.35150, have 0.40653 -> OK;  direct n*log house(alpha) = 1.008957 (bound via M: 0.487833)
+x^5-x^3-x^2-x-1 (6th, above the cut): n=5 gamma=1.53415774 roots outside=1 (Pisot: true) unit=true  need log gamma >= 0.33744, have 0.42798 -> OK;  direct n*log house(alpha) = 0.817984 (bound via M: 0.534977)
+x^3+x^2-1: |Res(P,P*)| = 1.000000; He's bound prod|1-|a|^6| = 1.430160; ratio 1.4302 (He's route has slack at the extremal)
+  Smyth + house^k >= M at the cubic: k=2, M=theta0 -> (n/k) log M = 0.421799 = BOYD: both steps are equalities

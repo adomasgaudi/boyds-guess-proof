@@ -1,0 +1,33 @@
+<section id="two-curry" data-transition="fade">
+<p class="eyebrow">STATIC TRUTH · 3</p>
+<h2>Two reflections make a rotation</h2>
+<div class="body">
+<div class="col rise">
+<p class="stmt"><b>Thm 3.2.</b> s₁ ≡ T⌜s₂⌝ ⊸ (0=1) and s₂ ≡ T⌜s₁⌝ ⊸ (0=0) give x₁ = ½ − x₂ and x₂ = −x₁, so x₁ = x₁ + ½. No solution.</p>
+<div class="chips"><p class="chip c-res">known</p><p class="chip s-pr">proved on paper</p></div>
+<p class="who">Composition in the dihedral group O(2).</p>
+</div>
+<div class="viz rise2">
+<svg aria-label="A point P is reflected across the horizontal axis, then across the vertical axis, and lands on the point opposite P: two reflections equal a half-turn rotation" width="800" height="560" viewBox="0 0 800 560">
+<circle cx="400" cy="260" r="200" fill="none" stroke="#1b1c20" stroke-width="3"/>
+<line x1="160" y1="260" x2="640" y2="260" stroke="#0072b2" stroke-width="3" stroke-dasharray="10 8"/>
+<line x1="400" y1="20" x2="400" y2="500" stroke="#009e73" stroke-width="3" stroke-dasharray="10 8"/>
+<line x1="573" y1="160" x2="573" y2="360" stroke="#575a63" stroke-width="2"/>
+<line x1="573" y1="360" x2="227" y2="360" stroke="#575a63" stroke-width="2"/>
+<line x1="573" y1="160" x2="227" y2="360" stroke="#d55e00" stroke-width="4"/>
+<circle cx="573" cy="160" r="13" fill="#1b1c20"/>
+<circle cx="573" cy="360" r="11" fill="#fbfaf7" stroke="#1b1c20" stroke-width="3"/>
+<circle cx="227" cy="360" r="13" fill="#d55e00"/>
+</svg>
+<p class="lab" style="left:596px; top:130px;">x</p>
+<p class="lab m" style="left:596px; top:362px;">−x</p>
+<p class="lab o" style="left:70px; top:376px;">½ + x</p>
+<p class="lab b" style="left:650px; top:244px;">mirror 1</p>
+<p class="lab" style="left:420px; top:20px; color:#00775a;">mirror 2</p>
+<p class="lab o" style="left:250px; top:510px;">net effect: a half turn</p>
+</div>
+</div>
+<div class="foot"><p>Source: math/CORE.md Thm 3.2, Curry check · review F12</p></div>
+<img class="vo" src="/_blob/dd341ec7752c21f695687e82ded7ec20" data-video="/_blob/169a990f07ae953898dcb1e20ec2304f" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+<aside>Haskell Curry found a paradox that uses if, then, instead of not. On the circle a single Curry sentence is harmless. But two of them can point at each other. Each one is a reflection, about a different mirror line. Reflect in one mirror, then in the other, and the result is the rotation. So the rotation liar returns, and the language collapses. This is the symmetry group of the circle at work. Known.</aside>
+</section>

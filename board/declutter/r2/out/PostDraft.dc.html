@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Post draft</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="width: 100%; min-height: 4800px; box-sizing: border-box; padding: 40px 48px 56px; background: #fbfaf7; font-family: Inter, 'Helvetica Neue', system-ui, sans-serif; color: #1b1c20; display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<span style="font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: 0.06em; color: #575a63">POST DRAFT 1 · post/POST-DRAFT-1.md · 2026-12-08 · <b style="color: #1b1c20">notes ▶</b></span>
+<h1 style="margin: 0; font-size: 28px; line-height: 34px; font-weight: 600">LinkedIn post draft: the liar paradox in the Mandelbrot set</h1>
+<div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; border: 2px solid #d55e00; border-radius: 6px">
+<div style="padding: 12px 16px; display: flex; flex-direction: column; gap: 2px"><span style="font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: 0.06em; color: #575a63">STATUS</span><span style="font-size: 16px; line-height: 22px; font-weight: 600; color: #c45a0c">Complete draft, version 3</span></div>
+<div style="padding: 12px 16px; border-left: 1px solid #d8d6cf; display: flex; flex-direction: column; gap: 2px"><span style="font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: 0.06em; color: #575a63">POSTED?</span><span style="font-size: 16px; line-height: 22px; font-weight: 600">No, not posted anywhere</span></div>
+<div style="padding: 12px 16px; border-left: 1px solid #d8d6cf; display: flex; flex-direction: column; gap: 2px"><span style="font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: 0.06em; color: #575a63">LAST UPDATED</span><span style="font-size: 16px; line-height: 22px; font-weight: 600">2026-12-08</span></div>
+<div style="padding: 12px 16px; border-left: 1px solid #d8d6cf; display: flex; flex-direction: column; gap: 2px"><span style="font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: 0.06em; color: #575a63">STILL OPEN</span><span style="font-size: 16px; line-height: 22px; font-weight: 600">Cost; 1998 book check</span></div>
+</div>
+</div>
+<div style="display: grid; grid-template-columns: 600px minmax(0, 1fr); gap: 40px; align-items: start">
+<div style="border: 1px solid #d8d6cf; border-radius: 8px; background: #ffffff; display: flex; flex-direction: column">
+<div style="display: flex; align-items: center; gap: 12px; padding: 16px 24px">
+<span style="width: 44px; height: 44px; border-radius: 22px; background: #c4c2bb"></span>
+<div style="display: flex; flex-direction: column"><span style="font-size: 15px; line-height: 20px; font-weight: 600">[Your name]</span><span style="font-size: 13px; line-height: 18px; color: #575a63">draft · not posted</span></div>
+</div>
+<div style="padding: 0 24px 20px; display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0; font-size: 16px; line-height: 24px; color: #1b1c20; font-size: 18px; line-height: 26px"><strong>The liar paradox sits at the exact centre of the Mandelbrot set’s period-2 bulb.</strong></p>
+<p style="margin: 0; font-size: 16px; line-height: 24px; color: #1b1c20">This started with a wrong idea. My first prompt to Claude, typos and all: “lets try to prove that godel incompleteness theorem is false by showing that godels coded mathematics is missing the looping, rotational aspect of imaginary numbers”.</p>
+<p style="margin: 0; font-size: 16px; line-height: 24px; color: #1b1c20">Claude pushed back: incompleteness is a proven theorem, and the serious version of my hunch asks what a “rotational” notion of truth gives up. I added two demands: check everything in Lean 4, and stay sceptical of proofs, including our own. That became a project run by a team of Claude agents: what happens to self-referential sentences like the liar (“This sentence is false”: if it is true it is false, and if it is false it is true) when truth values live on a circle or in the complex plane instead of being just true/false?</p>
+<p style="margin: 0; font-size: 16px; line-height: 24px; color: #1b1c20">Where it led. The Gödel side is a clear no: the Gödel sentence never mentions truth, so changing what truth values are cannot touch it. Most of the circle results turned out to be known work in new words. But following the “imaginary numbers” thread off the circle and into the complex plane turned up one thing worth showing:</p>
+<p style="margin: 0; font-size: 16px; line-height: 24px; color: #1b1c20">Give the liar a degree of truth x between 0 and 1, and read “and” as multiplication (product fuzzy logic, so “A and A” has value x², not x). Let σ say “it is not the case that (c and σ is true and σ is true)”, where the constant c has value p. Revising σ’s value step by step gives x ↦ 1 − p·x². Substitute z = −p·x and this becomes z ↦ z² + c with c = −p, the map that defines the Mandelbrot set.</p>
+<p style="margin: 0; font-size: 16px; line-height: 24px; color: #1b1c20">So the values p from 0 to 1 are the real segment c from 0 to −1 of the Mandelbrot set, and the story of the liar can be read straight off it:<br>→ For p below ¾ there is one stable, consistent “degree of truth”.<br>→ At p = ¾ (c = −¾, where the main cardioid meets the period-2 bulb) that value loses stability and the sentence starts to flip.<br>→ At p = 1, the classical liar, the flip true → false → true is the cycle &#123;0, −1&#125; of z² − 1: the superattracting centre of the period-2 bulb, the most stable kind of cycle there is. Its unstable “consistent” value is 1/φ ≈ 0.618.<br>→ The truth-teller (“σ is true and σ is true”) is z ↦ z², and its Julia set is exactly the unit circle, the circle of truth values the project started from.</p>
+<p style="margin: 0; font-size: 16px; line-height: 24px; color: #1b1c20">What is checked, and how:<br>• Machine-checked in Lean 4 with Mathlib (no sorry; one file, ProductLiar.lean): the change of variables, and, for every p from 0 to 1 and every starting value from 0 to 1, where the revision goes. For p ≤ ¾ it converges to the one consistent value. For ¾ &lt; p ≤ 1 it ends in a 2-cycle, unless it starts exactly on the consistent value. At p = 1 that cycle is 0, 1, 0, 1, …: false, true, false, true; which phase you land in depends only on whether you start below or above 1/φ.<br>• Proved on paper: that the p = 1 cycle is superattracting (its derivative is 0), and that the truth-teller is z ↦ z².<br>• Computed: 200 starting values × 13 values of p, no disagreement with the theorems. Bisection puts the next doubling at p ≈ 1.2496 (theory 1.25), where values have left [0, 1]. For z ↦ z², 20,000 random starting points: 10,022 fall to 0 (“false”), 9,978 escape, none stay off the circle.</p>
+<p style="margin: 0; font-size: 16px; line-height: 24px; color: #1b1c20">The honest caveat: this is not new mathematics. Our own prior-art check found that the p = 1 map is, after flipping x to 1 − x, exactly Patrick Grim’s “Emphatic Liar” (1993), golden-ratio point included (he credits Hellerstein). Mar &amp; Grim drew escape-time fractals of paradoxes in 1991, and everything about z² + c is textbook. What we did not find written down is the arrangement: the doubled-liar family as the real slice of the Mandelbrot set, and the circle as the truth-teller’s Julia set. Our search was not exhaustive, and Grim’s 1998 book was not read. And the picture comes from a modelling choice, not from the liar itself: if “A and A” means just “A” (ordinary probability, or min/max fuzzy logic), the doubled liar is the plain liar again, and there is no Mandelbrot set.</p>
+<p style="margin: 0; font-size: 16px; line-height: 24px; color: #1b1c20">Why it matters to me: the idea I started with was wrong, and taking it seriously, with a machine checking the steps, still led somewhere worth showing. A paradox stops looking like a dead end and starts looking like dynamics; the classical liar is the most stable oscillation in its family.</p>
+<p style="margin: 0; font-size: 16px; line-height: 24px; color: #1b1c20">Total cost of the project so far: <span style="color: #c45a0c; font-weight: 600">[COST: to fill in]</span></p>
+</div>
+<div role="img" aria-label="The Mandelbrot set with the doubled-liar segment c from 0 to minus 1 marked, Julia-set insets for z squared minus 1 and z squared, and the orbit diagram of z squared plus c below" style="position: relative; width: 100%; background: #fbfaf7"><img src="./liar-mandelbrot.png" alt="" style="position: absolute; left: 0; top: 12.6582%; width: 100%; height: 82.7004%; display: block"><svg aria-hidden="true" viewBox="0 0 1600 2370" style="position: relative; display: block; width: 100%; height: auto" font-family="Inter, Helvetica Neue, Arial, sans-serif"><text x="48" y="70" font-size="28" fill="#575a63" font-weight="600" text-anchor="start" >THE LIAR PARADOX, INSIDE THE MANDELBROT SET</text>
+<text x="48" y="140" font-size="58" fill="#1b1c20" font-weight="600" text-anchor="start" >“This sentence is false”, with product truth,</text>
+<text x="48" y="208" font-size="58" fill="#1b1c20" font-weight="600" text-anchor="start" >is the map z ↦ z² + c</text>
+<text x="48" y="262" font-size="28" fill="#575a63" font-weight="400" text-anchor="start" >Doubled liar σ ≡ ¬(c_p ⊗ Tσ ⊗ Tσ), ⊗ = product, v(c_p) = p: x ↦ 1 − p·x². With z = −p·x: z ↦ z² + c, c = −p.</text>
+<text x="492" y="368" font-size="32" fill="#1b1c20" font-weight="600" text-anchor="start" >Inset: Julia set of z² − 1</text>
+<text x="492" y="408" font-size="28" fill="#1b1c20" font-weight="400" text-anchor="start" >the classical liar (p = 1). Squares:</text>
+<text x="492" y="444" font-size="28" fill="#1b1c20" font-weight="400" text-anchor="start" >its cycle 0 → −1 → 0, which is</text>
+<text x="492" y="480" font-size="28" fill="#1b1c20" font-weight="600" text-anchor="start" >false → true → false</text>
+<text x="268" y="1634" font-size="32" fill="#1b1c20" font-weight="600" text-anchor="start" >Inset: the truth-teller τ ≡ Tτ ∧ Tτ is z ↦ z²</text>
+<text x="268" y="1674" font-size="28" fill="#1b1c20" font-weight="400" text-anchor="start" >its Julia set is exactly the unit circle,</text>
+<text x="268" y="1710" font-size="28" fill="#1b1c20" font-weight="400" text-anchor="start" >the circle of truth values this project started from</text>
+<line x1="640" y1="1050" x2="640" y2="1272" stroke="#d55e00" stroke-width="3"></line>
+<text x="626" y="1306" font-size="32" fill="#1b1c20" font-weight="600" text-anchor="end" >c = −1, p = 1: the classical liar</text>
+<text x="626" y="1344" font-size="28" fill="#1b1c20" font-weight="400" text-anchor="end" >centre of the period-2 bulb</text>
+<line x1="800" y1="1022" x2="800" y2="736" stroke="#d55e00" stroke-width="3"></line>
+<text x="786" y="718" font-size="32" fill="#1b1c20" font-weight="600" text-anchor="end" >c = −¾, p = ¾:</text>
+<text x="786" y="756" font-size="28" fill="#1b1c20" font-weight="400" text-anchor="end" >the liar starts to oscillate</text>
+<text x="960" y="1084" font-size="30" fill="#ecebe6" font-weight="600" text-anchor="middle" >p from 1 to 0</text>
+<text x="48" y="1806" font-size="26" fill="#575a63" font-weight="600" text-anchor="start" >BELOW: WHERE THE REVISION SETTLES (attractor of z ↦ z² + c, same c axis)</text>
+<text x="960" y="1848" font-size="26" fill="#0b4a86" font-weight="600" text-anchor="middle" >shaded: p in [0, 1], values stay truth values</text>
+<text x="656" y="2186" font-size="28" fill="#c45a0c" font-weight="600" text-anchor="start" >−1 = true</text>
+<text x="656" y="2026" font-size="28" fill="#c45a0c" font-weight="600" text-anchor="start" >0 = false</text>
+<text x="352" y="1869" font-size="26" fill="#575a63" font-weight="400" text-anchor="middle" >p > 1: values leave [0, 1]</text>
+<text x="352" y="1903" font-size="26" fill="#575a63" font-weight="400" text-anchor="middle" >(period doubling, then chaos)</text>
+<text x="24" y="2298" font-size="24" fill="#575a63" font-weight="400" text-anchor="start" font-family="IBM Plex Mono, Menlo, monospace">−2</text>
+<text x="320" y="2298" font-size="24" fill="#575a63" font-weight="400" text-anchor="middle" font-family="IBM Plex Mono, Menlo, monospace">−1.5</text>
+<text x="640" y="2298" font-size="24" fill="#575a63" font-weight="400" text-anchor="middle" font-family="IBM Plex Mono, Menlo, monospace">−1</text>
+<text x="960" y="2298" font-size="24" fill="#575a63" font-weight="400" text-anchor="middle" font-family="IBM Plex Mono, Menlo, monospace">−0.5</text>
+<text x="1280" y="2298" font-size="24" fill="#575a63" font-weight="400" text-anchor="middle" font-family="IBM Plex Mono, Menlo, monospace">0</text>
+<text x="1576" y="2298" font-size="24" fill="#575a63" font-weight="400" text-anchor="end" font-family="IBM Plex Mono, Menlo, monospace">0.5</text>
+<text x="1440" y="2298" font-size="24" fill="#575a63" font-weight="400" text-anchor="middle" font-family="IBM Plex Mono, Menlo, monospace">c</text>
+<text x="48" y="2348" font-size="24" fill="#575a63" font-weight="400" text-anchor="start" font-family="IBM Plex Mono, Menlo, monospace">2026-12-08</text>
+<text x="1552" y="2348" font-size="24" fill="#575a63" font-weight="400" text-anchor="end" font-family="IBM Plex Mono, Menlo, monospace">1,110,150,175 iterations · 1,728,000 orbit points</text></svg></div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 32px">
+
+<div style="display: flex; flex-direction: column; gap: 12px">
+<span style="font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: 0.06em; color: #575a63">HOW SURE EACH PART IS</span>
+<div style="display: grid; grid-template-columns: 22px minmax(0, 1fr); column-gap: 10px; align-items: start"><span style="width: 14px; height: 14px; box-sizing: border-box; background: #1b1c20; ; margin-top: 4px"></span><div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 15px; line-height: 21px; font-weight: 600">Machine-checked in Lean</span></div></div>
+<div style="display: grid; grid-template-columns: 22px minmax(0, 1fr); column-gap: 10px; align-items: start"><span style="width: 14px; height: 14px; box-sizing: border-box;  border: 2px solid #1b1c20;; margin-top: 4px"></span><div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 15px; line-height: 21px; font-weight: 600">Proved on paper</span></div></div>
+<div style="display: grid; grid-template-columns: 22px minmax(0, 1fr); column-gap: 10px; align-items: start"><span style="width: 14px; height: 14px; box-sizing: border-box; background: #0072b2; ; margin-top: 4px"></span><div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 15px; line-height: 21px; font-weight: 600">Computed</span></div></div>
+<div style="display: grid; grid-template-columns: 22px minmax(0, 1fr); column-gap: 10px; align-items: start"><span style="width: 14px; height: 14px; box-sizing: border-box; background: #c4c2bb; ; margin-top: 4px"></span><div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 15px; line-height: 21px; font-weight: 600">Known mathematics, new words</span></div></div>
+</div>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<span style="font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: 0.06em; color: #575a63">THE VISUAL AT FULL SIZE</span>
+<div role="img" aria-label="Full-size version of the same figure" style="position: relative; width: 100%; background: #fbfaf7"><img src="./liar-mandelbrot.png" alt="" style="position: absolute; left: 0; top: 12.6582%; width: 100%; height: 82.7004%; display: block"><svg aria-hidden="true" viewBox="0 0 1600 2370" style="position: relative; display: block; width: 100%; height: auto" font-family="Inter, Helvetica Neue, Arial, sans-serif"><text x="48" y="70" font-size="28" fill="#575a63" font-weight="600" text-anchor="start" >THE LIAR PARADOX, INSIDE THE MANDELBROT SET</text>
+<text x="48" y="140" font-size="58" fill="#1b1c20" font-weight="600" text-anchor="start" >“This sentence is false”, with product truth,</text>
+<text x="48" y="208" font-size="58" fill="#1b1c20" font-weight="600" text-anchor="start" >is the map z ↦ z² + c</text>
+<text x="48" y="262" font-size="28" fill="#575a63" font-weight="400" text-anchor="start" >Doubled liar σ ≡ ¬(c_p ⊗ Tσ ⊗ Tσ), ⊗ = product, v(c_p) = p: x ↦ 1 − p·x². With z = −p·x: z ↦ z² + c, c = −p.</text>
+<text x="492" y="368" font-size="32" fill="#1b1c20" font-weight="600" text-anchor="start" >Inset: Julia set of z² − 1</text>
+<text x="492" y="408" font-size="28" fill="#1b1c20" font-weight="400" text-anchor="start" >the classical liar (p = 1). Squares:</text>
+<text x="492" y="444" font-size="28" fill="#1b1c20" font-weight="400" text-anchor="start" >its cycle 0 → −1 → 0, which is</text>
+<text x="492" y="480" font-size="28" fill="#1b1c20" font-weight="600" text-anchor="start" >false → true → false</text>
+<text x="268" y="1634" font-size="32" fill="#1b1c20" font-weight="600" text-anchor="start" >Inset: the truth-teller τ ≡ Tτ ∧ Tτ is z ↦ z²</text>
+<text x="268" y="1674" font-size="28" fill="#1b1c20" font-weight="400" text-anchor="start" >its Julia set is exactly the unit circle,</text>
+<text x="268" y="1710" font-size="28" fill="#1b1c20" font-weight="400" text-anchor="start" >the circle of truth values this project started from</text>
+<line x1="640" y1="1050" x2="640" y2="1272" stroke="#d55e00" stroke-width="3"></line>
+<text x="626" y="1306" font-size="32" fill="#1b1c20" font-weight="600" text-anchor="end" >c = −1, p = 1: the classical liar</text>
+<text x="626" y="1344" font-size="28" fill="#1b1c20" font-weight="400" text-anchor="end" >centre of the period-2 bulb</text>
+<line x1="800" y1="1022" x2="800" y2="736" stroke="#d55e00" stroke-width="3"></line>
+<text x="786" y="718" font-size="32" fill="#1b1c20" font-weight="600" text-anchor="end" >c = −¾, p = ¾:</text>
+<text x="786" y="756" font-size="28" fill="#1b1c20" font-weight="400" text-anchor="end" >the liar starts to oscillate</text>
+<text x="960" y="1084" font-size="30" fill="#ecebe6" font-weight="600" text-anchor="middle" >p from 1 to 0</text>
+<text x="48" y="1806" font-size="26" fill="#575a63" font-weight="600" text-anchor="start" >BELOW: WHERE THE REVISION SETTLES (attractor of z ↦ z² + c, same c axis)</text>
+<text x="960" y="1848" font-size="26" fill="#0b4a86" font-weight="600" text-anchor="middle" >shaded: p in [0, 1], values stay truth values</text>
+<text x="656" y="2186" font-size="28" fill="#c45a0c" font-weight="600" text-anchor="start" >−1 = true</text>
+<text x="656" y="2026" font-size="28" fill="#c45a0c" font-weight="600" text-anchor="start" >0 = false</text>
+<text x="352" y="1869" font-size="26" fill="#575a63" font-weight="400" text-anchor="middle" >p > 1: values leave [0, 1]</text>
+<text x="352" y="1903" font-size="26" fill="#575a63" font-weight="400" text-anchor="middle" >(period doubling, then chaos)</text>
+<text x="24" y="2298" font-size="24" fill="#575a63" font-weight="400" text-anchor="start" font-family="IBM Plex Mono, Menlo, monospace">−2</text>
+<text x="320" y="2298" font-size="24" fill="#575a63" font-weight="400" text-anchor="middle" font-family="IBM Plex Mono, Menlo, monospace">−1.5</text>
+<text x="640" y="2298" font-size="24" fill="#575a63" font-weight="400" text-anchor="middle" font-family="IBM Plex Mono, Menlo, monospace">−1</text>
+<text x="960" y="2298" font-size="24" fill="#575a63" font-weight="400" text-anchor="middle" font-family="IBM Plex Mono, Menlo, monospace">−0.5</text>
+<text x="1280" y="2298" font-size="24" fill="#575a63" font-weight="400" text-anchor="middle" font-family="IBM Plex Mono, Menlo, monospace">0</text>
+<text x="1576" y="2298" font-size="24" fill="#575a63" font-weight="400" text-anchor="end" font-family="IBM Plex Mono, Menlo, monospace">0.5</text>
+<text x="1440" y="2298" font-size="24" fill="#575a63" font-weight="400" text-anchor="middle" font-family="IBM Plex Mono, Menlo, monospace">c</text>
+<text x="48" y="2348" font-size="24" fill="#575a63" font-weight="400" text-anchor="start" font-family="IBM Plex Mono, Menlo, monospace">2026-12-08</text>
+<text x="1552" y="2348" font-size="24" fill="#575a63" font-weight="400" text-anchor="end" font-family="IBM Plex Mono, Menlo, monospace">1,110,150,175 iterations · 1,728,000 orbit points</text></svg></div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1200,"height":4800}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

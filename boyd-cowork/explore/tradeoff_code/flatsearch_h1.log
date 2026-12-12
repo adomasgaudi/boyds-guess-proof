@@ -1,0 +1,14 @@
+d=10 H=1: 14 wedge-side polynomials with M < B (reducible ones included); irreducible with largest flatness:
+   0.7990  M=1.44327 G=1.7753 k=2  [1, 0, 1, 0, -1, 0, -1, 0, 0, 0, 1]
+   0.7990  M=1.44327 G=1.7753 k=2  [-1, 0, 1, 0, 1, 0, -1, 0, 0, 0, 1]
+d=11 H=1: 24 wedge-side polynomials with M < B (reducible ones included); irreducible with largest flatness:
+   0.8432  M=1.45460 G=1.8424 k=3  [1, 0, -1, 0, 1, 0, -1, 1, 0, 0, -1, 1]
+   0.8432  M=1.45460 G=1.8424 k=3  [-1, 0, 1, 0, -1, 0, 1, 1, 0, 0, 1, 1]
+   0.7206  M=1.49299 G=2.1484 k=3  [1, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1]
+   0.7206  M=1.49299 G=2.1484 k=3  [-1, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]
+   0.7146  M=1.46637 G=2.0887 k=3  [1, 0, 0, 0, 0, 0, -1, 1, -1, 1, -1, 1]
+   0.7146  M=1.46637 G=2.0887 k=3  [-1, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1]
+d=12 H=1: 8 wedge-side polynomials with M < B (reducible ones included); irreducible with largest flatness:
+d=13 H=1: 56 wedge-side polynomials with M < B (reducible ones included); irreducible with largest flatness:
+   0.7308  M=1.46584 G=1.9744 k=3  [1, 1, -1, -1, 1, 1, -1, -1, 0, 1, 0, -1, 0, 1]
+   0.7308  M=1.46584 G=1.9744 k=3  [-1, 1, 1, -1, -1, 1, 1, -1, 0, 1, 0, -1, 0, 1]

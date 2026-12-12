@@ -1,0 +1,928 @@
+[
+ {
+  "f": "AgentTimelineV2-notes.dc.html",
+  "marked": true,
+  "stray": [],
+  "oldFonts": false,
+  "stamp": true,
+  "hues": 1,
+  "hueNames": [
+   "blue"
+  ],
+  "deco": 0,
+  "darkOk": true,
+  "textSame": true,
+  "enc": "no chart",
+  "pass": true
+ },
+ {
+  "f": "AgentTimelineV2.dc.html",
+  "marked": true,
+  "stray": [],
+  "oldFonts": false,
+  "stamp": true,
+  "hues": 3,
+  "hueNames": [
+   "blue",
+   "orange",
+   "red"
+  ],
+  "deco": 0,
+  "darkOk": true,
+  "textSame": true,
+  "enc": "spec",
+  "pass": true
+ },
+ {
+  "f": "Findings-notes.dc.html",
+  "marked": true,
+  "stray": [],
+  "oldFonts": false,
+  "stamp": true,
+  "hues": 2,
+  "hueNames": [
+   "blue",
+   "orange"
+  ],
+  "deco": 0,
+  "darkOk": true,
+  "textSame": true,
+  "enc": "no chart",
+  "pass": true
+ },
+ {
+  "f": "Findings.dc.html",
+  "marked": true,
+  "stray": [],
+  "oldFonts": false,
+  "stamp": true,
+  "hues": 1,
+  "hueNames": [
+   "orange"
+  ],
+  "deco": 0,
+  "darkOk": true,
+  "textSame": true,
+  "enc": "spec",
+  "pass": true
+ },
+ {
+  "f": "Goal-notes.dc.html",
+  "marked": true,
+  "stray": [],
+  "oldFonts": false,
+  "stamp": true,
+  "hues": 1,
+  "hueNames": [
+   "blue"
+  ],
+  "deco": 0,
+  "darkOk": true,
+  "textSame": true,
+  "enc": "no chart",
+  "pass": true
+ },
+ {
+  "f": "Goal.dc.html",
+  "marked": true,
+  "stray": [],
+  "oldFonts": false,
+  "stamp": true,
+  "hues": 2,
+  "hueNames": [
+   "blue",
+   "red"
+  ],
+  "deco": 0,
+  "darkOk": true,
+  "textSame": true,
+  "enc": "spec",
+  "pass": true
+ },
+ {
+  "f": "GoalSrc-POST-DRAFT-3.dc.html",
+  "marked": true,
+  "stray": [],
+  "oldFonts": false,
+  "stamp": true,
+  "hues": 0,
+  "hueNames": [],
+  "deco": 0,
+  "darkOk": true,
+  "textSame": true,
+  "enc": "no chart",
+  "pass": true
+ },
+ {
+  "f": "GoalSrc-PREPRINTS-CHECK.dc.html",
+  "marked": true,
+  "stray": [],
+  "oldFonts": false,
+  "stamp": true,
+  "hues": 0,
+  "hueNames": [],
+  "deco": 0,
+  "darkOk": true,
+  "textSame": true,
+  "enc": "no chart",
+  "pass": true
+ },
+ {
+  "f": "GoalSrc-PRIOR-ART-3.dc.html",
+  "marked": true,
+  "stray": [],
+  "oldFonts": false,
+  "stamp": true,
+  "hues": 0,
+  "hueNames": [],
+  "deco": 0,
+  "darkOk": true,
+  "textSame": true,
+  "enc": "no chart",
+  "pass": true
+ },
+ {
+  "f": "GoalSrc-REFEREE-SN.dc.html",
+  "marked": true,
+  "stray": [],
+  "oldFonts": false,
+  "stamp": true,
+  "hues": 0,
+  "hueNames": [],
+  "deco": 0,
+  "darkOk": true,
+  "textSame": true,
+  "enc": "no chart",
+  "pass": true
+ },
+ {
+  "f": "KnowCritique-rc69-notes.dc.html",
+  "marked": true,
+  "stray": [],
+  "oldFonts": false,
+  "stamp": true,
+  "hues": 1,
+  "hueNames": [
+   "blue"
+  ],
+  "deco": 0,
+  "darkOk": true,
+  "textSame": true,
+  "enc": "no chart",
+  "pass": true
+ },
+ {
+  "f": "KnowCritique-rc69.dc.html",
+  "marked": true,
+  "stray": [],
+  "oldFonts": false,
+  "stamp": true,
+  "hues": 2,
+  "hueNames": [
+   "blue",
+   "red"
+  ],
+  "deco": 0,
+  "darkOk": true,
+  "textSame": true,
+  "enc": "spec",
+  "pass": true
+ },
+ {
+  "f": "KnowExplore-notes.dc.html",
+  "marked": true,
+  "stray": [],
+  "oldFonts": false,
+  "stamp": true,
+  "hues": 1,
+  "hueNames": [
+   "blue"
+  ],
+  "deco": 0,
+  "darkOk": true,
+  "textSame": true,
+  "enc": "no chart",
+  "pass": true
+ },
+ {
+  "f": "KnowExplore.dc.html",
+  "marked": true,
+  "stray": [],
+  "oldFonts": false,
+  "stamp": true,
+  "hues": 2,
+  "hueNames": [
+   "blue",
+   "red"
+  ],
+  "deco": 0,
+  "darkOk": true,
+  "textSame": true,
+  "enc": "no chart",
+  "pass": true
+ },
+ {
+  "f": "KnowLit-5zxt-notes.dc.html",
+  "marked": true,
+  "stray": [],
+  "oldFonts": false,
+  "stamp": true,
+  "hues": 1,
+  "hueNames": [
+   "blue"
+  ],
+  "deco": 0,
+  "darkOk": true,
+  "textSame": true,
+  "enc": "no chart",
+  "pass": true
+ },
+ {
+  "f": "KnowLit-5zxt.dc.html",
+  "marked": true,
+  "stray": [],
+  "oldFonts": false,
+  "stamp": true,
+  "hues": 1,
+  "hueNames": [
+   "blue"
+  ],
+  "deco": 0,
+  "darkOk": true,
+  "textSame": true,
+  "enc": "spec",
+  "pass": true
+ },
+ {
+  "f": "KnowMath-aqvo-notes.dc.html",
+  "marked": true,
+  "stray": [],
+  "oldFonts": false,
+  "stamp": true,
+  "hues": 1,
+  "hueNames": [
+   "blue"
+  ],
+  "deco": 0,
+  "darkOk": true,
+  "textSame": true,
+  "enc": "no chart",
+  "pass": true
+ },
+ {
+  "f": "KnowMath-aqvo.dc.html",
+  "marked": true,
+  "stray": [],
+  "oldFonts": false,
+  "stamp": true,
+  "hues": 2,
+  "hueNames": [
+   "blue",
+   "red"
+  ],
+  "deco": 0,
+  "darkOk": true,
+  "textSame": true,
+  "enc": "spec",
+  "pass": true
+ },
+ {
+  "f": "Lean-notes.dc.html",
+  "marked": true,
+  "stray": [],
+  "oldFonts": false,
+  "stamp": true,
+  "hues": 1,
+  "hueNames": [
+   "blue"
+  ],
+  "deco": 0,
+  "darkOk": true,
+  "textSame": true,
+  "enc": "no chart",
+  "pass": true
+ },
+ {
+  "f": "Lean.dc.html",
+  "marked": true,
+  "stray": [],
+  "oldFonts": false,
+  "stamp": true,
+  "hues": 2,
+  "hueNames": [
+   "blue",
+   "red"
+  ],
+  "deco": 0,
+  "darkOk": true,
+  "textSame": true,
+  "enc": "no chart",
+  "pass": true
+ },
+ {
+  "f": "Links-archive.dc.html",
+  "marked": true,
+  "stray": [],
+  "oldFonts": false,
+  "stamp": true,
+  "hues": 0,
+  "hueNames": [],
+  "deco": 0,
+  "darkOk": true,
+  "textSame": true,
+  "enc": "no chart",
+  "pass": true
+ },
+ {
+  "f": "Links-now.dc.html",
+  "marked": true,
+  "stray": [],
+  "oldFonts": false,
+  "stamp": true,
+  "hues": 0,
+  "hueNames": [],
+  "deco": 0,
+  "darkOk": true,
+  "textSame": true,
+  "enc": "no chart",
+  "pass": true
+ },
+ {
+  "f": "Links-research.dc.html",
+  "marked": true,
+  "stray": [],
+  "oldFonts": false,
+  "stamp": true,
+  "hues": 0,
+  "hueNames": [],
+  "deco": 0,
+  "darkOk": true,
+  "textSame": true,
+  "enc": "no chart",
+  "pass": true
+ },
+ {
+  "f": "Links-science-team.dc.html",
+  "marked": true,
+  "stray": [],
+  "oldFonts": false,
+  "stamp": true,
+  "hues": 1,
+  "hueNames": [
+   "orange"
+  ],
+  "deco": 0,
+  "darkOk": true,
+  "textSame": true,
+  "enc": "no chart",
+  "pass": true
+ },
+ {
+  "f": "Links-science.dc.html",
+  "marked": true,
+  "stray": [],
+  "oldFonts": false,
+  "stamp": true,
+  "hues": 1,
+  "hueNames": [
+   "orange"
+  ],
+  "deco": 0,
+  "darkOk": true,
+  "textSame": true,
+  "enc": "no chart",
+  "pass": true
+ },
+ {
+  "f": "Links-team.dc.html",
+  "marked": true,
+  "stray": [],
+  "oldFonts": false,
+  "stamp": true,
+  "hues": 0,
+  "hueNames": [],
+  "deco": 0,
+  "darkOk": true,
+  "textSame": true,
+  "enc": "no chart",
+  "pass": true
+ },
+ {
+  "f": "Links-thmJ-goal.dc.html",
+  "marked": true,
+  "stray": [],
+  "oldFonts": false,
+  "stamp": true,
+  "hues": 1,
+  "hueNames": [
+   "blue"
+  ],
+  "deco": 0,
+  "darkOk": true,
+  "textSame": true,
+  "enc": "no chart",
+  "pass": true
+ },
+ {
+  "f": "Links-thmJ-paper.dc.html",
+  "marked": true,
+  "stray": [],
+  "oldFonts": false,
+  "stamp": true,
+  "hues": 1,
+  "hueNames": [
+   "blue"
+  ],
+  "deco": 0,
+  "darkOk": true,
+  "textSame": true,
+  "enc": "no chart",
+  "pass": true
+ },
+ {
+  "f": "Links-thmJ-src.dc.html",
+  "marked": true,
+  "stray": [],
+  "oldFonts": false,
+  "stamp": true,
+  "hues": 1,
+  "hueNames": [
+   "blue"
+  ],
+  "deco": 0,
+  "darkOk": true,
+  "textSame": true,
+  "enc": "no chart",
+  "pass": true
+ },
+ {
+  "f": "Map-notes.dc.html",
+  "marked": true,
+  "stray": [],
+  "oldFonts": false,
+  "stamp": true,
+  "hues": 1,
+  "hueNames": [
+   "blue"
+  ],
+  "deco": 0,
+  "darkOk": true,
+  "textSame": true,
+  "enc": "no chart",
+  "pass": true
+ },
+ {
+  "f": "Map.dc.html",
+  "marked": true,
+  "stray": [],
+  "oldFonts": false,
+  "stamp": true,
+  "hues": 2,
+  "hueNames": [
+   "blue",
+   "red"
+  ],
+  "deco": 0,
+  "darkOk": true,
+  "textSame": true,
+  "enc": "spec",
+  "pass": true
+ },
+ {
+  "f": "Paper-notes.dc.html",
+  "marked": true,
+  "stray": [],
+  "oldFonts": false,
+  "stamp": true,
+  "hues": 2,
+  "hueNames": [
+   "blue",
+   "red"
+  ],
+  "deco": 0,
+  "darkOk": true,
+  "textSame": true,
+  "enc": "no chart",
+  "pass": true
+ },
+ {
+  "f": "Paper-part2.dc.html",
+  "marked": true,
+  "stray": [],
+  "oldFonts": false,
+  "stamp": true,
+  "hues": 2,
+  "hueNames": [
+   "blue",
+   "red"
+  ],
+  "deco": 0,
+  "darkOk": true,
+  "textSame": true,
+  "enc": "no chart",
+  "pass": true
+ },
+ {
+  "f": "Paper-part3.dc.html",
+  "marked": true,
+  "stray": [],
+  "oldFonts": false,
+  "stamp": true,
+  "hues": 2,
+  "hueNames": [
+   "blue",
+   "red"
+  ],
+  "deco": 0,
+  "darkOk": true,
+  "textSame": true,
+  "enc": "no chart",
+  "pass": true
+ },
+ {
+  "f": "Paper-part4.dc.html",
+  "marked": true,
+  "stray": [],
+  "oldFonts": false,
+  "stamp": true,
+  "hues": 2,
+  "hueNames": [
+   "blue",
+   "red"
+  ],
+  "deco": 0,
+  "darkOk": true,
+  "textSame": true,
+  "enc": "no chart",
+  "pass": true
+ },
+ {
+  "f": "Paper.dc.html",
+  "marked": true,
+  "stray": [],
+  "oldFonts": false,
+  "stamp": true,
+  "hues": 2,
+  "hueNames": [
+   "blue",
+   "red"
+  ],
+  "deco": 0,
+  "darkOk": true,
+  "textSame": true,
+  "enc": "no chart",
+  "pass": true
+ },
+ {
+  "f": "PostDraft-notes.dc.html",
+  "marked": true,
+  "stray": [],
+  "oldFonts": false,
+  "stamp": true,
+  "hues": 1,
+  "hueNames": [
+   "blue"
+  ],
+  "deco": 0,
+  "darkOk": true,
+  "textSame": true,
+  "enc": "no chart",
+  "pass": true
+ },
+ {
+  "f": "PostDraft.dc.html",
+  "marked": true,
+  "stray": [],
+  "oldFonts": false,
+  "stamp": true,
+  "hues": 2,
+  "hueNames": [
+   "blue",
+   "red"
+  ],
+  "deco": 0,
+  "darkOk": true,
+  "textSame": true,
+  "enc": "no chart",
+  "pass": true
+ },
+ {
+  "f": "PostDraft2-notes.dc.html",
+  "marked": true,
+  "stray": [],
+  "oldFonts": false,
+  "stamp": true,
+  "hues": 1,
+  "hueNames": [
+   "blue"
+  ],
+  "deco": 0,
+  "darkOk": true,
+  "textSame": true,
+  "enc": "no chart",
+  "pass": true
+ },
+ {
+  "f": "PostDraft2.dc.html",
+  "marked": true,
+  "stray": [],
+  "oldFonts": false,
+  "stamp": true,
+  "hues": 2,
+  "hueNames": [
+   "blue",
+   "red"
+  ],
+  "deco": 0,
+  "darkOk": true,
+  "textSame": true,
+  "enc": "no chart",
+  "pass": true
+ },
+ {
+  "f": "Record-notes.dc.html",
+  "marked": true,
+  "stray": [],
+  "oldFonts": false,
+  "stamp": true,
+  "hues": 1,
+  "hueNames": [
+   "blue"
+  ],
+  "deco": 0,
+  "darkOk": true,
+  "textSame": true,
+  "enc": "no chart",
+  "pass": true
+ },
+ {
+  "f": "Record.dc.html",
+  "marked": true,
+  "stray": [],
+  "oldFonts": false,
+  "stamp": true,
+  "hues": 5,
+  "hueNames": [
+   "blue",
+   "orange",
+   "green",
+   "violet",
+   "pink"
+  ],
+  "deco": 0,
+  "darkOk": true,
+  "textSame": true,
+  "enc": "spec",
+  "pass": true
+ },
+ {
+  "f": "RecordTopics-notes.dc.html",
+  "marked": true,
+  "stray": [],
+  "oldFonts": false,
+  "stamp": true,
+  "hues": 1,
+  "hueNames": [
+   "blue"
+  ],
+  "deco": 0,
+  "darkOk": true,
+  "textSame": true,
+  "enc": "no chart",
+  "pass": true
+ },
+ {
+  "f": "RecordTopics.dc.html",
+  "marked": true,
+  "stray": [],
+  "oldFonts": false,
+  "stamp": true,
+  "hues": 5,
+  "hueNames": [
+   "blue",
+   "red",
+   "green",
+   "violet",
+   "pink"
+  ],
+  "deco": 0,
+  "darkOk": true,
+  "textSame": true,
+  "enc": "spec",
+  "pass": true
+ },
+ {
+  "f": "ResAlpoge-notes.dc.html",
+  "marked": true,
+  "stray": [],
+  "oldFonts": false,
+  "stamp": true,
+  "hues": 1,
+  "hueNames": [
+   "blue"
+  ],
+  "deco": 0,
+  "darkOk": true,
+  "textSame": true,
+  "enc": "no chart",
+  "pass": true
+ },
+ {
+  "f": "ResAlpoge.dc.html",
+  "marked": true,
+  "stray": [],
+  "oldFonts": false,
+  "stamp": true,
+  "hues": 2,
+  "hueNames": [
+   "blue",
+   "red"
+  ],
+  "deco": 0,
+  "darkOk": true,
+  "textSame": true,
+  "enc": "spec",
+  "pass": true
+ },
+ {
+  "f": "ResMathpoc-notes.dc.html",
+  "marked": true,
+  "stray": [],
+  "oldFonts": false,
+  "stamp": true,
+  "hues": 1,
+  "hueNames": [
+   "blue"
+  ],
+  "deco": 0,
+  "darkOk": true,
+  "textSame": true,
+  "enc": "no chart",
+  "pass": true
+ },
+ {
+  "f": "ResMathpoc.dc.html",
+  "marked": true,
+  "stray": [],
+  "oldFonts": false,
+  "stamp": true,
+  "hues": 1,
+  "hueNames": [
+   "red"
+  ],
+  "deco": 0,
+  "darkOk": true,
+  "textSame": true,
+  "enc": "spec",
+  "pass": true
+ },
+ {
+  "f": "ResTools-notes.dc.html",
+  "marked": true,
+  "stray": [],
+  "oldFonts": false,
+  "stamp": true,
+  "hues": 1,
+  "hueNames": [
+   "blue"
+  ],
+  "deco": 0,
+  "darkOk": true,
+  "textSame": true,
+  "enc": "no chart",
+  "pass": true
+ },
+ {
+  "f": "ResTools.dc.html",
+  "marked": true,
+  "stray": [],
+  "oldFonts": false,
+  "stamp": true,
+  "hues": 2,
+  "hueNames": [
+   "blue",
+   "red"
+  ],
+  "deco": 0,
+  "darkOk": true,
+  "textSame": true,
+  "enc": "spec",
+  "pass": true
+ },
+ {
+  "f": "Rules.dc.html",
+  "marked": true,
+  "stray": [],
+  "oldFonts": false,
+  "stamp": true,
+  "hues": 2,
+  "hueNames": [
+   "blue",
+   "red"
+  ],
+  "deco": 0,
+  "darkOk": true,
+  "textSame": true,
+  "enc": "spec",
+  "pass": true
+ },
+ {
+  "f": "Strategy-notes.dc.html",
+  "marked": true,
+  "stray": [],
+  "oldFonts": false,
+  "stamp": true,
+  "hues": 1,
+  "hueNames": [
+   "blue"
+  ],
+  "deco": 0,
+  "darkOk": true,
+  "textSame": true,
+  "enc": "no chart",
+  "pass": true
+ },
+ {
+  "f": "Strategy.dc.html",
+  "marked": true,
+  "stray": [],
+  "oldFonts": false,
+  "stamp": true,
+  "hues": 2,
+  "hueNames": [
+   "blue",
+   "orange"
+  ],
+  "deco": 0,
+  "darkOk": true,
+  "textSame": true,
+  "enc": "spec",
+  "pass": true
+ },
+ {
+  "f": "Timeline-notes.dc.html",
+  "marked": true,
+  "stray": [],
+  "oldFonts": false,
+  "stamp": true,
+  "hues": 1,
+  "hueNames": [
+   "blue"
+  ],
+  "deco": 0,
+  "darkOk": true,
+  "textSame": true,
+  "enc": "no chart",
+  "pass": true
+ },
+ {
+  "f": "Timeline.dc.html",
+  "marked": true,
+  "stray": [],
+  "oldFonts": false,
+  "stamp": true,
+  "hues": 2,
+  "hueNames": [
+   "blue",
+   "red"
+  ],
+  "deco": 0,
+  "darkOk": true,
+  "textSame": true,
+  "enc": "spec",
+  "pass": true
+ },
+ {
+  "f": "ValueSpaces-notes.dc.html",
+  "marked": true,
+  "stray": [],
+  "oldFonts": false,
+  "stamp": true,
+  "hues": 1,
+  "hueNames": [
+   "blue"
+  ],
+  "deco": 0,
+  "darkOk": true,
+  "textSame": true,
+  "enc": "no chart",
+  "pass": true
+ },
+ {
+  "f": "ValueSpaces.dc.html",
+  "marked": true,
+  "stray": [],
+  "oldFonts": false,
+  "stamp": true,
+  "hues": 2,
+  "hueNames": [
+   "blue",
+   "orange"
+  ],
+  "deco": 0,
+  "darkOk": true,
+  "textSame": true,
+  "enc": "spec",
+  "pass": true
+ }
+]

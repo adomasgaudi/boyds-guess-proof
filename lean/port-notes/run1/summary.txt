@@ -1,0 +1,54 @@
+PASS ArmWeights 63s
+PASS CotIndep 350s
+PASS Descent 91s
+PASS DetLimit 12s
+PASS FaberSum 343s
+PASS Hadamard 28s
+PASS HankelTransform 349s
+PASS Helpers 4s
+PASS HoloInverse 69s
+PASS HoloLog 91s
+PASS Kronecker 18s
+PASS MaxMin 72s
+PASS NegClosed 54s
+PASS P2Irreducible 23s
+PASS RationalSquare 27s
+PASS RootOfUnity 22s
+PASS SegmentImage 23s
+PASS SpikeCount 22s
+PASS SqrtIntegrality 3s
+PASS SquaringLemma 4s
+PASS Starlike 8s
+FAIL SymmetricIntegrality 9s errors=1
+PASS TaylorRemainder 8s
+PASS TransfiniteDiameter 8s
+PASS AlphaSeries 96s
+FAIL AnalyticFormal 89s errors=2
+PASS ArgHalving 28s
+PASS CotRows 44s
+PASS DetDecay 24s
+PASS DiscInverse 21s
+PASS Endgame 22s
+PASS ExtBoundary 23s
+FAIL Faber 34s errors=4
+FAIL Hedgehog 35s errors=1
+PASS HoloRoot 513s
+PASS IntegerHankel 155s
+BLOCKED ModFourCongruence by SymmetricIntegrality
+PASS Pairing 382s
+PASS ResidueTransfer 120s
+PASS Univalent 64s
+BLOCKED AlphaPolys by SymmetricIntegrality ModFourCongruence
+PASS CoeffResidue 23s
+PASS DescentBranch 27s
+PASS Equalize 76s
+PASS ExtImage 56s
+BLOCKED FaberGeneral by Faber
+BLOCKED FaberPole by Faber
+BLOCKED HedgehogOf by Hedgehog
+BLOCKED InvertedComplement by Hedgehog
+PASS PolyaEndgame 23s
+BLOCKED ArithContradiction by AlphaPolys
+BLOCKED EquilateralReduction by Hedgehog InvertedComplement
+PASS ExtProper 24s
+BLOCKED FaberBound by Faber InvertedComplement

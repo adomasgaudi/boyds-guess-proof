@@ -1,0 +1,1 @@
+polynomials 166 by k {2: 80, 3: 74, 4: 12} | certificate inequalities tested 7968 | violations 0 | smallest slack 0.52974 at (d,k,cert,n,sig,x,L) (129, 3, 7, 1, 1, 0.7537, np.float64(1.1007)) | smallest Schur slack -2.45e-13 | smallest L = d log H by k {2: 0.792, 3: 0.8149, 4: 1.2518}

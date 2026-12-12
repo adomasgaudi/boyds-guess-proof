@@ -1,0 +1,10 @@
+[
+  {"id":"L1","focus":"Schinzel, Zassenhaus","text":"The Schinzel–Zassenhaus conjecture says that the house of alpha stays a fixed distance above one."},
+  {"id":"L2","focus":"Mahler measure","text":"The Mahler measure of a polynomial multiplies together its roots that lie outside the unit circle."},
+  {"id":"L3","focus":"Dimitrov, log of the house of alpha","text":"Dimitrov proved that n, times the log of the house of alpha, is at least one quarter of log two."},
+  {"id":"L4","focus":"Gödel, Lean","text":"Gödel showed that some truths cannot be proved, yet we checked this proof in Lean."},
+  {"id":"L5","focus":"Dubinin's hedgehog, conjugates","text":"Dubinin's hedgehog sends its spikes out to the squares of the conjugates."},
+  {"id":"L6","focus":"Kronecker, root of unity","text":"Kronecker showed that if every conjugate lies on the unit circle, then alpha is a root of unity."},
+  {"id":"L7","focus":"arcsine","text":"The angle is the arcsine of one over the square root of lambda."},
+  {"id":"L8","focus":"lambda over lambda minus one","text":"The ratio is lambda, over lambda minus one, and it tends to one as lambda grows."}
+]

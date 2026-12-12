@@ -1,0 +1,17 @@
+{
+ "mode": "boyd",
+ "n": 4,
+ "G": null,
+ "survivors": 15,
+ "in_disc": 15,
+ "family_factors": [],
+ "other_factors": 0,
+ "other_factors_all_certified_outside": true,
+ "generated_cyclotomic_family_products_a1_ge_0": 15,
+ "in_disc_equals_generated": true,
+ "generated_all_found_by_search": true,
+ "others": [],
+ "float_search_survivors": 15,
+ "float_search_same_set": true,
+ "in_disc_subset_of_float_search": true
+}

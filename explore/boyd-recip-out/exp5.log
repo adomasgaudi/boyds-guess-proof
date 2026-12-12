@@ -1,0 +1,7 @@
+n=20 u=0 kappa=0.500  blocks: -0.1086  alt 4,2 then units: -0.0768  even interleave: -0.0768  all long (Dimitrov worst): 0.3009
+n=20 u=2 kappa=0.450  blocks: -0.1920  alt 4,2 then units: -0.1617  even interleave: -0.1379  all long (Dimitrov worst): 0.4269
+n=20 u=4 kappa=0.400  blocks: -0.2744  alt 4,2 then units: -0.2476  even interleave: -0.1878  all long (Dimitrov worst): 0.5319
+n=40 u=0 kappa=0.500  blocks: -0.1135  alt 4,2 then units: -0.0767  even interleave: -0.0767  all long (Dimitrov worst): 0.3009
+n=40 u=4 kappa=0.450  blocks: -0.2046  alt 4,2 then units: -0.1703  even interleave: -0.1379  all long (Dimitrov worst): 0.4269
+n=40 u=8 kappa=0.400  blocks: -0.2892  alt 4,2 then units: -0.2589  even interleave: -0.1878  all long (Dimitrov worst): 0.5320
+n=40 u=12 kappa=0.350  blocks: -0.3619  alt 4,2 then units: -0.3356  even interleave: -0.2362  all long (Dimitrov worst): 0.6208

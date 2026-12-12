@@ -1,0 +1,29 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "GodelMonodromy",
+  "theorem_names": [
+    "GodelMonodromy.no_bool_liar",
+    "GodelMonodromy.no_static_liar",
+    "GodelMonodromy.no_static_liar_circle",
+    "GodelMonodromy.liar_revision_step",
+    "GodelMonodromy.ProductLiar.conj",
+    "GodelMonodromy.ProductLiar.two_step",
+    "GodelMonodromy.ProductLiar.f_fixed_iff",
+    "GodelMonodromy.ProductLiar.boolean_cycle",
+    "GodelMonodromy.ProductLiar.even_converge",
+    "GodelMonodromy.ProductLiar.below_threshold",
+    "GodelMonodromy.ProductLiar.above_threshold",
+    "GodelMonodromy.ProductLiar.classical_liar_low",
+    "GodelMonodromy.ProductLiar.classical_liar_high",
+    "GodelMonodromy.TheoremJ.theorem_J",
+    "GodelMonodromy.SchinzelZassenhaus.he_product_ineq",
+    "GodelMonodromy.SchinzelZassenhaus.house_ge_of_not_reciprocal",
+    "GodelMonodromy.SchinzelZassenhaus.house_ge_of_not_unit"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

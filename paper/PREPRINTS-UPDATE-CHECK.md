@@ -1,0 +1,40 @@
+# PREPRINTS-UPDATE-CHECK: the paper brought in line with `explore/PREPRINTS-CHECK.md`
+
+> 2026-12-08, about 20:10 Vilnius time. Brief: re-centre `paper/main.tex` on Theorem J and its reciprocal consequence, cite and credit the two November 2026 Zenodo preprints, label the old all-α constants as superseded, rebuild the HTML, and loop until every check passes.
+> Sources: `explore/PREPRINTS-CHECK.md` (Verdict, §3, §4, §5), `explore/KAPPA-BOUND.md` (Verdict, §2–§5), `explore/NEXT-TARGET.md` (Verdict, for the Lean plan).
+
+## What changed in `main.tex` and `refs.bib`
+
+- **Title:** "A multi-length hedgehog inequality and the Schinzel–Zassenhaus constant for reciprocal algebraic integers".
+- **Note for the authors:** new paragraphs "What changed … and what is superseded" and "Who has checked what" (no human has refereed anything); new items (d) keep up with the preprints and (f) Lean plan, work in progress.
+- **Abstract:** rewritten. Centred on Theorem J → 0.379 for reciprocal α and ¼·log(1/κ); credits He (0.3466, non-reciprocal) and shou (0.3723, reciprocal, largely AI-generated) for the doubling to (log 2)/2; says He + ours is a second route; says plainly that no human has refereed any of it.
+- **Introduction:** new paragraph "The constant for all α is no longer ours to improve"; main Claimed result is now reciprocal only: (i) 0.378071, (ii) 0.379 and ¼·log(1/κ). The 62% sentence and the old part (iii) (0.2812 via Smyth) are gone. Contributions list rewritten, each item with a status label.
+- **Status labels:** added [Claimed], [Superseded], [Open question], plus "no result here and neither preprint has been refereed by a human".
+- **Section 5 (Theorem J):** status now "checked by one AI referee and by numerical stress tests, not by any human". Claimed result 5.4 (0.2114, hedgehog alone) restated in full and labelled [Superseded]. New Remark 5.6 (κ-dependent bound, from KAPPA-BOUND, with proof sketch and status). New Remark 5.7 (He + shou or Theorem R gives (log 2)/2; historical note on the superseded 0.2812). Remark 5.8 (thresholds) updated, with a status label.
+- **New Section 6, "The November 2026 preprints, compared":** both preprints described with record numbers, dates, method and AI statement; comparison table; "what is different".
+- **Later sections:** conditional-constants paragraph, prior-work search paragraph, last open question, acknowledgements (credit, no human referee, Lean work in progress) and data list updated.
+- **refs.bib:** new entries `he2026` (Zenodo 24225091) and `shou2026` (Zenodo 24143384), each noting unrefereed status and what the project read.
+
+## Check loop (final pass: all rows pass)
+
+The grep counts are for `main.tex` (comment lines excluded) and for `paper.html` with the maths turned back into its TeX source (the SVG `aria-label`), so the numbers inside formulas are counted too.
+
+| # | Check | Method | Result | Pass |
+|---|---|---|---|---|
+| 1 | Every `0.2812` is labelled superseded or historical | scratchpad script greps tex and HTML, prints context | tex 6, HTML 6. Each one: "previous version … headline … superseded" (note), "previously claimed … superseded … historical" (intro), "(historical: superseded for non-reciprocal α by He's preprint)" (Smyth, Remark 3.2), "our earlier 0.2812 superseded" and "Smyth (historical, superseded)" (Table 1). Remark 5.7's "claimed 0.2812 for all α" sits under "Historical note" with [Superseded] | ✔ |
+| 2 | Every `0.2114` / `0.21143` / `0.211427` is labelled | same | tex 7, HTML 7: the note ("superseded"), the intro paragraph ("superseded … historical"), Claimed result 5.4 ([Superseded] status), Remark 5.7 ("superseded"; fixed in the second pass, it had no label), Remark 5.8 ("superseded as an all-α constant"), (N1) ("the superseded all-α constant"), last open question ("superseded") | ✔ (after one fix) |
+| 3 | `+62` / `62%` | grep | 0 in tex, 0 in HTML. The old "improves Dimitrov's constant by 62%" sentence is deleted | ✔ |
+| 4 | "every α" / "all α" (tex: `every $\alpha`, `all $\alpha`, `all-$\alpha`) | Grep with context | 20 hits in tex. Each one either attributes the all-α constant to the preprints ("doubled … for all α: He … shou"), labels our old all-α constants superseded, sits in Lemma 3.1 (a generic statement about any class 𝒞, not a constant), or is the "all α" row of Table 1, whose "this paper" cell says "He with Claimed result 5.5; our earlier 0.2812 superseded". No hit states an all-α constant of ours as current | ✔ |
+| 5 | Every theorem-like statement has a status label | script over all 35 `theorem/proposition/corollary/lemma/conjecture/claim/remark/question/definition` environments, plus the 7 contribution items | 35 of 35 carry `\status{…}`; 7 of 7 contribution items do. The old draft had none on the 4 open questions, Remark 5.8 and Conjecture 1.2; they were added in this rewrite | ✔ |
+| 6 | Both preprints in `refs.bib` with correct records | read the entries; compare with PREPRINTS-CHECK §1–§2 and PRIOR-ART-3 | `he2026`: He Qijun, title as in PRIOR-ART-3, Zenodo record 24225091, 14 Nov 2026, url zenodo.org/records/24225091. `shou2026`: "shou", record 24143384, v2 of 12 Nov 2026, url zenodo.org/records/24143384. Both cited in the text and listed in the built bibliography (record numbers appear twice in `paper.html`) | ✔ |
+| 7 | Numbers match PREPRINTS-CHECK or KAPPA-BOUND | each number in the new text compared by hand with its source line | (log 2)/4 = 0.1733 / 0.17329, (log 2)/2 = 0.3466 / 0.34657, √(log 2/5) = 0.37233, 0.37807 / 0.378071, ratio 1.0154 (+1.5%), Pritsker 0.4407 / 0.44069, 0.4457, Dubickas 0.3096 (cited second-hand, marked †), Boyd 0.4218 for x³ + x² − 1: PREPRINTS-CHECK §3–§5 ✔. 0.379 with X = 4.554, λ = 5.13, slack 2.2·10⁻³; c(0.1) ≥ 0.629, c(0.01) ≥ 1.170, c(0.02) ≥ 0.996; X ≥ 2.5616; κ·X → π − 2; ¼·log(1/κ); Salem worse than Voutier for n ≥ 40: KAPPA-BOUND Verdict, §2, §3 table, §4 ✔. Record numbers, dates (12 and 14 Nov 2026), page counts (18, 5): PREPRINTS-CHECK §1–§2 ✔. One deliberate change: Remark 5.8 now says 0.996 at κ = 0.02 (KAPPA-BOUND's rounded-down certified value) where the old draft said 0.997 (the unrounded 0.9968) | ✔ |
+| 8 | HTML build runs without errors | `node paper/build-html.js <mathjax-full node_modules>` with the 4-part split | exit 0; no `UNHANDLED` warning; no maths errors; 21 citations, 1059 maths fragments | ✔ |
+| 9 | Built HTML contains the new abstract | grep `paper.html` and `Paper.dc.html` for three phrases of it | "Keeping one maximum per arc in a Jensen-formula proof", "That doubling is their work", "No human has refereed Theorem J" each found once in both | ✔ |
+| 10 | Re-read of the built result | the remark on κ, the comparison table and the abstract read back as plain text from `paper.html` | reads correctly; references resolve (Remark 3.2, Claimed results 5.2–5.5, Remarks 5.6–5.8, Section 6) | ✔ |
+
+## What this did not do, and things for other sessions
+
+- **No LaTeX/PDF build.** LaTeX is not installed (onboarding §4). Only the HTML was built. The new `table` with long cells may need `p{}` columns for a PDF.
+- **Frame heights not measured.** The built-in browser pane refused to open the local HTML files (too large or not allowed), so I could not measure. The board frames were rebuilt as **four** parts again, but **the cut points moved**: `PAPER_SPLIT=sec:dimitrov,sec:preprints,sec:obstruction` (was `sec:dimitrov,sec:conj,sec:obstruction`), so part 2 now ends before the new Section 6 and part 3 starts with it. Heights were set by estimate to 7800 / 7300 / 7000 / 5840 px (`PAPER_HEIGHTS`), all under the 8000 px cap. **The board session should measure with real fonts, update the frame titles of parts 2 and 3, and publish**; I published nothing (no artifacts, per the brief).
+- **Novelty of He's matrix inequality, and any newer preprint versions:** not checked here (PREPRINTS-CHECK lists them as open).
+- **No FINDINGS row added.** The superseding is already recorded (F328 and the rows it lists); this was a document change, not a new finding.

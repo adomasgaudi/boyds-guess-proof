@@ -1,0 +1,82 @@
+{
+ "cover": {
+  "mp4": "efe26f184db13cc658f5d253f142e7cb",
+  "png": "a93e2b0d73b6eb0e2fd9dcf33c59cb6a"
+ },
+ "origin": {
+  "mp4": "dcf60b181a4f80fd2b4ebe7d6218697a",
+  "png": "2ad0904186a455659a3c3d393f7bfdcf"
+ },
+ "liar": {
+  "mp4": "467d5cae005ca7ba72abdae2fd60b459",
+  "png": "dcce67c32c9f8c8e1c6fba95defe4247"
+ },
+ "degrees": {
+  "mp4": "7ea7aae9b4f855ca0006ff9412f6ea84",
+  "png": "36d7bad069cefd826a0ed40370909b16"
+ },
+ "map": {
+  "mp4": "aa0530fbe1da1b9b719cebf1deb09cdd",
+  "png": "a7d79517cb776571f5b8f2649d8ee159"
+ },
+ "fixed": {
+  "mp4": "0cb9321c481a81b2b0078e0d7ef61330",
+  "png": "66a3a53fee515c7229ba4fb24f465d83"
+ },
+ "settle": {
+  "mp4": "4c963d1f2dc408622fda8bb957743ddf",
+  "png": "a152731c15792a3b1092f4f55625310b"
+ },
+ "threshold": {
+  "mp4": "e37ffe4462e89236d2f376af42af7f4e",
+  "png": "9322922ac0d0dbf594ae3411dc3b9e18"
+ },
+ "flip": {
+  "mp4": "bb4b96b3bc4d4b1ef32d4ec4dce70b58",
+  "png": "128d6eabeccc87aca838c77683c564a5"
+ },
+ "classical": {
+  "mp4": "c2b56540dfe3dcdaa97d26323e625ac3",
+  "png": "5f3c8291b7433ff4b81cba2098f0923d"
+ },
+ "conj": {
+  "mp4": "3a7626df52976c4736ec7ad56a24c120",
+  "png": "5e729ceebcbd95cae2c63fbf517632e0"
+ },
+ "mandel": {
+  "mp4": "c54dfaf322962869e96be8c6c05ab0c9",
+  "png": "d2cfcb4f74d65ca1971438e6463d2842"
+ },
+ "segment": {
+  "mp4": "68efb04034ce36a7c0e3fded4b4c8ffb",
+  "png": "aa0d8c84b9b3543c2bbc0b5270251079"
+ },
+ "centre": {
+  "mp4": "36b4620c65877736911593ea97d9d9b4",
+  "png": "fff84d02e9ab62503d8a641d3d92c753"
+ },
+ "teller": {
+  "mp4": "8e33a4777397c8726a9191ef99e3bb93",
+  "png": "72310ab25f2765b8d7ba9c0808e2d318"
+ },
+ "identity": {
+  "mp4": "c5ad15443dbf33a627c58166f5f474c1",
+  "png": "0f878a13324e4f921be3df6b348cc356"
+ },
+ "proved": {
+  "mp4": "1e41e05dde63bf03623b68ba37d5e71c",
+  "png": "6824cbb5b908c04dd750aaca02a0ab92"
+ },
+ "prior": {
+  "mp4": "5282ceb9085e42bbf7b2cae5a8aa5d43",
+  "png": "65c98a43e7d67b50636fdc0897a30f54"
+ },
+ "choice": {
+  "mp4": "a85dea436ede0937c1bee724d9a13a7d",
+  "png": "da82df0f094fbcb4e6d2b67ade14652b"
+ },
+ "takeaway": {
+  "mp4": "00ac8b3b7190a1c806e7733185b8c1a6",
+  "png": "08d99822f830197184c3687ac1079548"
+ }
+}

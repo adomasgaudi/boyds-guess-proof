@@ -1,0 +1,1 @@
+Boyd's guess is one number. For every equation that does not cut the circle, the total growth is at least this much. And the small equation we started with grows by exactly this much. So the guess, if true, is sharp. It is the sharpest form of a question Schinzel and Zassenhaus asked long before.

@@ -1,0 +1,18 @@
+const fs=require("fs");let s=fs.readFileSync("build.js","utf8");
+const R=(a,b)=>{if(!s.includes(a))throw new Error("missing: "+a.slice(0,70));s=s.replace(a,b)};
+// legend: the outside worker's wording
+R('<span style="display: inline-flex; align-items: center; gap: 6px">${sw(OUTSIDE)}outside example, not ours (hidden unless turned on)</span>',
+  '<!--outside-examples-patch--><span style="display: inline-flex; align-items: center; gap: 6px">${sw(OUTSIDE)}<span><span style="color: #9a3412; font-style: italic">outside example, not ours</span> (for scale; hidden until you press “Outside examples”)</span></span>');
+// toggle button: the outside worker's labels and look
+R('<button type="button" onClick="{{toggleOut}}" style="{{outBtn}}">{{outLabel}}</button>','<button type="button" onClick="{{toggleOut}}" style="{{outBtnStyle}}" aria-label="{{outBtnAria}}">{{outBtnLabel}}</button>');
+// cell: outside examples as labelled chips with a tooltip (outside worker's markup)
+R('<span style="display: flex; flex-wrap: wrap; gap: 3px; justify-content: center; max-width: 100%"><sc-for list="{{k.sq}}" as="q" hint-placeholder-count="3"><span style="{{q}}"></span></sc-for></span>\n<span style="{{k.nStyle}}">{{k.nTxt}}</span>\n<span style="{{k.outStyle}}">{{k.outTxt}}</span>',
+  '<span style="display: flex; flex-wrap: wrap; gap: 3px; justify-content: center; max-width: 100%"><sc-for list="{{k.sq}}" as="q" hint-placeholder-count="3"><span style="{{q}}"></span></sc-for></span>\n<span style="{{k.nStyle}}">{{k.nTxt}}</span>\n<span style="{{k.outStyle}}"><sc-for list="{{k.ox}}" as="o" hint-placeholder-count="1"><span style="{{o.style}}" title="{{o.tip}}"><span style="${OUTSIDE.replace("display: block;", "display: inline-block; flex: 0 0 auto;")}"></span><span>{{o.t}}</span></span></sc-for></span>');
+R("const st = this.state;\n","const st = this.state;\nconst showO = st.ox || st.view === 'out';\n");
+R("const an = st.ox && y > 0 ?","const an = showO && y > 0 ?");
+R("const sq = rs.slice(0, CAP).map(mark).concat(an.map(() => OUTSIDE));","const sq = rs.slice(0, CAP).map(mark);");
+R("outTxt: an.length ? 'outside: ' + an.map(a => a[0]).join(' · ') : '',\n      outStyle: an.length ? 'font-size: 10px; line-height: 12px; color: #9a3412; font-style: italic; text-align: center;' : 'display: none;' };",
+  "ox: an.map(a => ({ t: a[0], tip: 'Not ours, outside example for scale: ' + a[0] + ' · ' + a[4], style: 'display: inline-flex; align-items: center; gap: 4px; padding: 1px 5px 1px 3px; border: 1px dashed #c2410c; background: #fff7ed; border-radius: 2px; font-size: 10px; line-height: 13px; color: #9a3412; font-style: italic; text-align: left; max-width: 100%;' })),\n      outStyle: an.length ? 'display: flex; flex-direction: column; align-items: center; gap: 2px; max-width: 100%;' : 'display: none;' };");
+R("  outLabel: (st.ox ? '● Hide' : 'Show') + ' outside examples on the grid (' + AN.length + ')',\n  outBtn: btn + 'border: 1.5px dashed #c2410c; background: ' + (st.ox ? '#fff7ed' : '#ffffff') + '; color: #9a3412;' + (st.ox ? ' font-weight: 600; box-shadow: 0 0 0 2px #0b0b0c;' : ''),",
+  "  outBtnAria: showO ? 'Hide outside examples' : 'Show outside examples (not ours) in the grid',\n  outBtnLabel: st.view === 'out' ? '◉ Outside examples (' + AN.length + ') shown in this view' : st.ox ? '◉ Outside examples (' + AN.length + ') shown · hide' : '○ Outside examples (' + AN.length + ')',\n  outBtnStyle: 'padding: 7px 12px; border-radius: 2px; font-size: 13px; line-height: 18px; margin-left: 8px; color: #9a3412; background: ' + (showO ? '#fff7ed' : '#ffffff') + '; border: 1.5px dashed #c2410c;' + (st.ox ? ' font-weight: 600; box-shadow: 0 0 0 2px #c2410c;' : ''),");
+fs.writeFileSync("build.js",s);

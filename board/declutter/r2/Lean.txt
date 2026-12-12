@@ -1,0 +1,39 @@
+[234] Updated 18:35 Vilnius time, 8 Dec 2026 · from lean/RUNLOG.md, lean/README.md, lean/STATEMENTS.md, lean/comparator.json, tooling/ADOPTION.md, lean/GodelMonodromy/*.lean, explore/DIMITROV-CONSTANT-CHECK.md §4, board/STATUS.md. · notes ▶
+[33] TECHNICAL · Lean code and tooling
+[64] 13 frozen statements pass the comparator · 3 proof files compile
+[72] VERIFICATION · lean/README.md, tooling/ADOPTION.md, lean/comparator.json
+[99] Statements frozen in lean/Challenge/ (4 starter + 9 ProductLiar), each with a plain-words docstring
+[98] lake comparator: PASS 13/13 · a negative control is rejected · no-sandbox only: this PC has no WSL
+[68] FROZEN.sha256 check: a one-line edit to a frozen statement is caught
+[75] Axioms of every declaration checked automatically: only the 3 standard ones
+[63] STATEMENTS.md generated from the compiled code: 29 declarations
+[55] One command runs it all: bash lean/scripts/check_all.sh
+[72] LehmerParadox.lean compiles on its own but is not yet imported or frozen
+[116] lake check: PASS in 49 min, only the 3 standard axioms (no-sandbox) · the --paranoid run has no result in RUNLOG yet
+[5] FILES
+[27] GodelMonodromy/Starter.lean
+[32] GodelMonodromy/Defs/Starter.lean
+[36] GodelMonodromy/Defs/ProductLiar.lean
+[31] GodelMonodromy/ProductLiar.lean
+[33] GodelMonodromy/LehmerParadox.lean
+[22] Challenge/Starter.lean
+[26] Challenge/ProductLiar.lean
+[10] Smoke.lean
+[37] HEADLINE STATEMENTS · as in the files
+[1025] -- lean/GodelMonodromy/ProductLiar.lean · one revision step: f p x = 1 - p * x ^ 2 theorem conj (p x : ℝ) : -p * f p x = (-p * x) ^ 2 + (-p) theorem below_threshold {p x₀ : ℝ} (hp0 : 0 ≤ p) (hp : p ≤ 3/4) (hx : x₀ ∈ Icc (0:ℝ) 1) : ∃ L ∈ Icc (0:ℝ) 1, Tendsto (ev p x₀) atTop (𝓝 L) ∧ f p L = L theorem above_threshold {p x₀ : ℝ} (hp : 3/4 < p) (hp1 : p ≤ 1) (hx : x₀ ∈ Icc (0:ℝ) 1) (hx₀ : A p x₀ ≠ 0) : ∃ L ∈ Icc (0:ℝ) 1, Tendsto (ev p x₀) atTop (𝓝 L) ∧ B p L = 0 ∧ A p L ≠ 0 ∧ f p L ≠ L ∧ f p (f p L) = L theorem classical_liar_low {x₀ : ℝ} (hx : x₀ ∈ Icc (0:ℝ) 1) (hlow : x₀ ^ 2 + x₀ < 1) : Tendsto (ev 1 x₀) atTop (𝓝 0) ∧ Tendsto (f 1 ∘ ev 1 x₀) atTop (𝓝 1) -- lean/GodelMonodromy/LehmerParadox.lean · the hidden liar theorem no_odd_period (K : Matrix (Fin n) (Fin n) ℤ) (c : Fin n → G) (y : Fin n → ℤ) (hy : ∀ j, ∑ i, y i * K i j = y j) (hne : comb y c ≠ 0) (h2 : 2 • comb y c = 0) (x : Fin n → G) (p : ℕ) (hp : Odd p) : (rev K c)^[p] x ≠ x theorem lehmer_identity : lehmer = (X + 1) * (X ^ 3 - 1) * (X ^ 6 - 1) - X ^ 5
+[37] TOOLING UPGRADE · tooling/ADOPTION.md
+[24] donepartlywaiting on you
+[100] 1 · lake comparator: PASS 13/13 · lake check: PASS (both no-sandbox) · --paranoid: pending in RUNLOG
+[56] 2 · Challenge files + comparator.json, statements frozen
+[48] 3 · lean-lsp-mcp for Lean agents: waiting on you
+[35] 4 · Statement graph (STATEMENTS.md)
+[37] 5 · Mechanical frozen-statement check
+[62] 6 · Human audit card for statements and definitions: needs you
+[32] 7 · lean4-skills: waiting on you
+[59] 8 · Blueprint linking paper math to Lean names: partly done
+[54] 9 · External provers (Aristotle, Gauss): your decision
+[49] A · Known vs own split with a GUIDE (as a column)
+[30] B · Axiom print for every file
+[21] C · One-command check
+[59] D · Root file imports all proofs: done except LehmerParadox
+[47] WSL or Docker for sandboxed runs: your decision

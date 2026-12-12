@@ -1,0 +1,83 @@
+[
+{
+"id": "Current",
+"letter": "Current",
+"file": "LiveStatus-Current.dc.html",
+"w": 1000,
+"h": 1100,
+"title": "CURRENT · Live Agent Status as it is now",
+"sh": "Shows: one growing bar per session in a fork tree, newest first, with play, scrub, speed and zoom. Hides: your prompts' words, artifacts, needs-you items, topics."
+},
+{
+"id": "A",
+"letter": "A",
+"file": "LiveStatus-A.dc.html",
+"w": 1000,
+"h": 1260,
+"title": "A · Swimlanes by topic, prompts and artifacts on each lane",
+"sh": "Shows: each agent's lane by topic with your prompt marks, artifacts made and what it does now. Hides: who started whom (fork tree)."
+},
+{
+"id": "B",
+"letter": "B",
+"file": "LiveStatus-B.dc.html",
+"w": 1000,
+"h": 1500,
+"title": "B · Prompts → agents → artifacts, unrolled in time",
+"sh": "Shows: AE's prompt → agent → artifact chain on a time axis; click a prompt to follow it. Hides: what agents are doing right now."
+},
+{
+"id": "C",
+"letter": "C",
+"file": "LiveStatus-C.dc.html",
+"w": 1000,
+"h": 700,
+"title": "C · Now board: one card per agent, by state",
+"sh": "Shows: what each agent is doing now (last step), for how long, last 60 min, topic filter. Hides: the day's history and order of prompts."
+},
+{
+"id": "D",
+"letter": "D",
+"file": "LiveStatus-D.dc.html",
+"w": 1000,
+"h": 900,
+"title": "D · Forks as branches, now at the top",
+"sh": "Shows: lineage as git-like branches (dashed = fork), work and asks on each branch, prompts and artifacts as marks. Hides: artifact names until hover."
+},
+{
+"id": "E",
+"letter": "E",
+"file": "LiveStatus-E.dc.html",
+"w": 1000,
+"h": 760,
+"title": "E · Artifact lanes: outputs first",
+"sh": "Shows: every artifact as a lane by kind, who touched it when, in-progress spans, needs-you and unseen. Hides: agents that made nothing, idle vs working."
+},
+{
+"id": "F",
+"letter": "F",
+"file": "LiveStatus-F.dc.html",
+"w": 1000,
+"h": 1080,
+"title": "F · Time ledger with topic and state filters",
+"sh": "Shows: worked / asked-you / quiet time, turns, prompts, artifacts per agent, sortable and filtered. Hides: when things happened; token cost (not in the logs yet)."
+},
+{
+"id": "G",
+"letter": "G",
+"file": "LiveStatus-G.dc.html",
+"w": 1000,
+"h": 760,
+"title": "G · Triage inbox: needs you, unseen, working, stuck",
+"sh": "Shows: only what to act on, in order, each opening to prompt → agent → artifact; 'seen' clears. Hides: time axis and idle detail."
+},
+{
+"id": "H",
+"letter": "H",
+"file": "LiveStatus-H.dc.html",
+"w": 1000,
+"h": 420,
+"title": "H · Compact now strip (always-on-top size)",
+"sh": "Shows: a one-line now strip (counts, live agents ringed by state, unseen dots), last hour mini-lanes, details on click. Hides: everything idle and older than an hour."
+}
+]

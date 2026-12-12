@@ -1,0 +1,28 @@
+{
+ "for": "KnowMath-aqvo.dc.html",
+ "forTitle": "KNOWLEDGE ARCHIVE · MATH RECORD",
+ "moved": "18:49",
+ "sections": [
+  {
+   "h": "What it says",
+   "items": [
+    "All 23 review findings were answered in `review/REVIEW-1-response.md` (16:39): 21 fixed, 2 already fixed.",
+    "Conj 4.3 holds in a corrected, sharper form. One residual unknown (U-1). New to this project, not a positive theorem about truth."
+   ]
+  },
+  {
+   "h": "How to read it",
+   "items": [
+    "Mark = how sure we are. Tag on the core results = what the outside review said of it.",
+    "Lower bounds for n·log(house α), α a non-root-of-unity algebraic integer. Filled = proved; ring = conditional."
+   ]
+  },
+  {
+   "h": "Sources and method",
+   "items": [
+    "<span style=\"font-family: 'IBM Plex Mono', monospace; font-size: 0.9em\">math/CORE.md</span>, <span style=\"font-family: 'IBM Plex Mono', monospace; font-size: 0.9em\">LAWVERE.md</span>, <span style=\"font-family: 'IBM Plex Mono', monospace; font-size: 0.9em\">COVER.md</span>, <span style=\"font-family: 'IBM Plex Mono', monospace; font-size: 0.9em\">O4.md</span> (all 16:38, unchanged since)",
+    "one line per result, condensed"
+   ]
+  }
+ ]
+}

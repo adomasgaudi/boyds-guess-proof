@@ -1,0 +1,9 @@
+x_c > theta0^6 (so the certificate gives Boyd): True
+exact: theta0 < 1.3247179573, x_c = 5.40432, (1/4) log x_c = 0.421800, h2^2 = 5.40469504 >= x_c
+basis scale xb = 5.404320; Re G(1) = -1.000000000079 (margin 1e-11)
+piece 0-1     M in [1.953748, 1.953952]
+piece 1-h2    M in [2.481436, 2.481800]
+piece h2-xc   M in [5.273041, 5.278381]
+M(1) <= 1.953952, M(h2) <= 4.435751, M(x_c) <= 9.714132
+C_up = 6.251512   vs  -2 pi Re G(1) >= 6.283185   ->  CERTIFIED (slack 0.031673)
+kappa-coefficient M(x)+M(h2)-4M(1) >= 6.327602  -> monotone OK

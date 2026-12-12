@@ -1,0 +1,20 @@
+<!-- @dsCard group="Cadence" height=300 subtitle="Before a new method, bring back the earlier results small, in their own colours, one line each" -->
+<div class="mv-stage" id="s">
+  <svg viewBox="0 0 960 540" role="img" aria-label="Recap of the steps so far">
+    <text x="480" y="70" text-anchor="middle" font-size="30" class="mv-chalk">So far</text>
+    <g font-size="26">
+      <text id="r1" x="200" y="150" class="mv-chalk mv-hide">The question:  <tspan class="mv-i mv-in">N</tspan> = <tspan class="mv-i">p</tspan>₁ + <tspan class="mv-i">p</tspan>₂ + <tspan class="mv-i">p</tspan>₃ ?</text>
+      <text id="r2" x="200" y="220" class="mv-chalk mv-hide">The count:  <tspan class="mv-i">h</tspan>(<tspan class="mv-i mv-in">N</tspan>) = number of such triples</text>
+      <text id="r3" x="200" y="290" class="mv-chalk mv-hide">The test:  ∫₀¹ <tspan class="mv-i">e</tspan><tspan dy="-12" font-size="17"><tspan class="mv-i">i</tspan>2π<tspan class="mv-m mv-i">m</tspan><tspan class="mv-p mv-i">α</tspan></tspan><tspan dy="12"> d</tspan><tspan class="mv-p mv-i">α</tspan> is <tspan class="mv-yes">1</tspan> or <tspan class="mv-no">0</tspan></text>
+      <text id="r4" x="200" y="360" class="mv-chalk mv-hide">Still open:  <tspan class="mv-i">h</tspan>(<tspan class="mv-i mv-in">N</tspan>) ≥ 1 for every large odd <tspan class="mv-i mv-in">N</tspan></text>
+    </g>
+    <g id="dots"><circle cx="170" cy="141" r="6" fill="var(--var-input)" class="mv-hide" id="d1"/><circle cx="170" cy="211" r="6" fill="var(--var-input)" class="mv-hide" id="d2"/><circle cx="170" cy="281" r="6" fill="var(--param)" class="mv-hide" id="d3"/><circle cx="170" cy="351" r="6" fill="none" stroke="var(--highlight)" stroke-width="2" class="mv-hide" id="d4"/></g>
+    <text x="24" y="520" font-size="13" class="mv-chalk2" style="font-family:var(--font-mono)">ref 15:16 'let's remind ourselves of the problem' · 20:02–20:12 · 40:41 closing recap</text>
+  </svg>
+</div>
+<script>
+  var M = window.MathsVideo, s = document.getElementById('s'), H = M.ms('hold',1200), W = M.ms('t-write-term',700);
+  var st = [[300,function(){}]]; [1,2,3,4].forEach(function(i){ st.push([i===1?W:W+H, function(){ M.show('#r'+i+',#d'+i); }]); });
+  st.push([H, function(){ M.dim('#r1,#r2,#r3,#d1,#d2,#d3'); }]);
+  M.timeline(s, st, function(){ M.hide('#r1,#r2,#r3,#r4,#d1,#d2,#d3,#d4'); });
+</script>

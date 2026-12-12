@@ -1,0 +1,52 @@
+{
+ "v": 5,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-08T21:30:00Z"
+ },
+ "lists": "css",
+ "format": {
+  "v": 1,
+  "shared": [
+   "project/deck.css"
+  ]
+ },
+ "title": "Truth with more than two values",
+ "cover": "cover",
+ "order": [
+  "cover",
+  "tarski",
+  "values",
+  "godel",
+  "stretch",
+  "circle",
+  "iterate",
+  "sphere",
+  "ours"
+ ],
+ "sections": {
+  "s1": {
+   "description": "The liar, Tarski, and the first logics with more than two values.",
+   "start": "cover"
+  },
+  "s2": {
+   "description": "Five findings, one picture each.",
+   "start": "godel"
+  },
+  "s3": {
+   "description": "What is ours and what is outside work, with sources.",
+   "start": "ours"
+  }
+ },
+ "faces": {
+  "inter": {
+   "family": "Inter",
+   "href": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+  },
+  "ibm-plex-mono": {
+   "family": "IBM Plex Mono",
+   "href": "https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap"
+  }
+ },
+ "designSystems": []
+}

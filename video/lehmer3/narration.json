@@ -1,0 +1,125 @@
+{
+ "_note": "Version 3 (12 Dec 2026). Remake of video/lehmer (v2) in the visual language of video/spacetime ('How hard do the roots push back?'): dark field, glowing computed roots, one image (the root cloud) opened, read again and closed on. Fixes the rubric failures logged for v2: a concrete picture in the first sentence, the viewer addressed as 'you', and an ending on a payoff picture (the dark band in the spectrum of measures) instead of status sentences. Claims carried over from v2 are checked in ../LEHMER-CHECK.md; new computed claims in CHECK.md here. Voice: Kokoro af_heart via tts.mjs.",
+ "scenes": [
+  {
+   "id": "s01", "title": "The cloud",
+   "lines": [
+    { "cap": "cloud", "say": "Look at this glowing ring. Every point in it is a root of a polynomial, and every polynomial is as plain as they come: each coefficient is minus one, zero, or one." },
+    { "cap": "crowding", "say": "You can see where the roots like to be. They crowd onto this dashed circle, the circle of radius one. And around a few spots on it, there are dark holes." },
+    { "cap": "question", "say": "Here's the question. How little can a polynomial's roots stick out past this circle, all together, without every one of them sitting on it?" },
+    { "cap": "open", "say": "Derrick [Lehmer](/lˈeɪmɚ/) asked that with pencil and paper, almost a century ago. Nobody knows the answer. By the end, you'll see the exact place where the answer would have to be." }
+   ]
+  },
+  {
+   "id": "s02", "title": "A rule that grows",
+   "lines": [
+    { "cap": "rule", "say": "First, why roots? Because a polynomial is a rule in disguise. Take this one: the next number is three times the current one, minus the one before." },
+    { "cap": "run", "say": "Run it, and you get one, two, five, thirteen, thirty-four. The numbers climb fast." },
+    { "cap": "ratio", "say": "Now divide each number by the one before it. You'd expect the ratio to keep changing. It doesn't. It settles on one value, so every step stretches the whole sequence by the same factor." },
+    { "cap": "root", "say": "That factor is a root of the rule's polynomial. Write the rule as one line of algebra, and its roots tell you how the rule behaves forever." }
+   ]
+  },
+  {
+   "id": "s03", "title": "Roots as motions",
+   "lines": [
+    { "cap": "plane", "say": "Most roots aren't ordinary numbers. Two outsiders, a surveyor called Caspar Wessel and a bookkeeper called Jean-Robert Argand, showed how to draw them as points in a plane." },
+    { "cap": "motion", "say": "So read each point as a motion that repeats every tick of a clock. Its distance from the centre is how much it stretches per tick. Its angle is how far it turns." },
+    { "cap": "three", "say": "A point outside the circle spirals outward. A point inside spirals in, and fades. A point right on the circle only turns, like the hand of a clock, and never grows." }
+   ]
+  },
+  {
+   "id": "s04", "title": "Stretching a square of space",
+   "lines": [
+    { "cap": "cat map", "say": "Here's our first rule acting on real space. Every point of this square moves by the same whole-number recipe each tick, and wraps around the edges. Vladimir Arnold made this example famous." },
+    { "cap": "stretch", "say": "Watch the blob. One direction stretches by exactly the factor we found. The other squeezes by the same factor, so no area is lost." },
+    { "cap": "mix", "say": "After a few ticks, your neat blob is smeared across the whole square. The stretch factor is how fast the rule mixes space." },
+    { "cap": "measure", "say": "Multiply together the stretch of every outward direction, and ignore the ones that squeeze. That product is the [Mahler](/mˈɑːlɚ/) measure. In the picture of roots, it's how far the roots stick out past the circle, all together." }
+   ]
+  },
+  {
+   "id": "s05", "title": "Clocks: the amber points",
+   "lines": [
+    { "cap": "floor", "say": "Now the other extreme. What if nothing stretches at all? Then every root sits on the circle, and every direction only turns." },
+    { "cap": "Kronecker", "say": "Leopold [Kronecker](/kɹˈoʊnɛkɚ/) proved something striking. If the rule uses whole numbers and nothing stretches, then every motion is an exact clock. It comes back to where it started after a whole number of ticks." },
+    { "cap": "amber", "say": "Back to our cloud. These amber points are the roots of every polynomial in it that doesn't stretch at all. They don't fill the circle. They sit only at the hours of exact clocks." },
+    { "cap": "cyclotomic", "say": "That's why these polynomials are called cyclotomic, Greek for circle cutting. A young Gauss used them to build, with ruler and compass, a regular seventeen-sided polygon, something the ancient Greeks never managed." },
+    { "cap": "gap", "say": "So a whole-number rule is either an exact clock, or it stretches. And the question becomes: how small can the stretch be?" }
+   ]
+  },
+  {
+   "id": "s06", "title": "Lehmer's machines and his question",
+   "lines": [
+    { "cap": "Lehmer", "say": "Derrick [Lehmer](/lˈeɪmɚ/) spent his life hunting prime numbers, and he built machines to do it: a sieve made of bicycle chains, and later one that used light and a photo-electric cell." },
+    { "cap": "numbers", "say": "In his paper on this question, he built large whole numbers from rules like ours, by asking how far each motion is from returning to its start after many ticks." },
+    { "cap": "growth", "say": "Those numbers grow at the rate of the [Mahler](/mˈɑːlɚ/) measure. A rule that barely stretches gives numbers that grow slowly, and he hoped slowly growing numbers would turn up primes more often." },
+    { "cap": "asked", "say": "So he asked: can the stretch be made as close to nothing as you like? Or is there a smallest stretch?" }
+   ]
+  },
+  {
+   "id": "s07", "title": "Lehmer's polynomial",
+   "lines": [
+    { "cap": "rule", "say": "And by hand, he found this rule. It looks back over ten earlier values, with these whole-number weights. It's one of the polynomials in our cloud." },
+    { "cap": "roots", "say": "Here are its ten roots, lit up inside the cloud. Eight sit exactly on the circle: pure turning, like clocks that never quite line up." },
+    { "cap": "outside", "say": "One sits just outside, and its partner just inside. Zoom in, and you can see how small the gap is." },
+    { "cap": "measure", "say": "So the whole rule stretches by the factor of that single outside point, only a tiny amount each tick. In all the years since, nobody has found a rule that stretches less, without standing still." },
+    { "cap": "Salem", "say": "A stretch factor like this, with every partner on or inside the circle, is called a [Salem](/səlˈɛm/) number, after Raphaël [Salem](/səlˈɛm/). [Lehmer's](/lˈeɪmɚz/) is the smallest one known." }
+   ]
+  },
+  {
+   "id": "s08", "title": "Why it is still open",
+   "lines": [
+    { "cap": "conjecture", "say": "[Lehmer's](/lˈeɪmɚz/) conjecture says there is a smallest stretch above none. Most people suspect it's his own." },
+    { "cap": "danger", "say": "So why is it hard? Watch this family. Each rule takes a number, and returns twice the value from many ticks back. As you add directions, its roots form a ring that shrinks towards the circle." },
+    { "cap": "total", "say": "Each direction stretches less and less. Yet the total stays exactly doubling. The pieces get smaller, but there are more of them." },
+    { "cap": "spread", "say": "A rule with a tiny total would have to hide its stretch far more cleverly than this. Nobody has found one. Nobody has ruled one out." }
+   ]
+  },
+  {
+   "id": "s09", "title": "Paired motions: Smyth's theorem",
+   "lines": [
+    { "cap": "pairs", "say": "In some rules, every stretching direction has a partner that squeezes by exactly the same factor. The roots come in pairs, mirrored through the circle." },
+    { "cap": "physics", "say": "Physics is full of these. In frictionless mechanics, every position comes with a momentum, and the motion keeps the area they span together. For linear motions, that forces the stretch factors into exactly such pairs." },
+    { "cap": "Smyth", "say": "[Lehmer's](/lˈeɪmɚz/) rule is paired like this, and that's no accident. Chris [Smyth](/smˈɪθ/) proved that every unpaired rule stretches by at least a definite amount: the plastic number." },
+    { "cap": "plastic", "say": "It's the growth rate of this simple rule, where each value is the sum of two earlier values, skipping the one just before. The architect and monk Hans van der Laan named it plastic, from the Greek for something that can be shaped." },
+    { "cap": "consequence", "say": "So if a smaller stretch exists, it lives among the paired rules: the ones that look like frictionless physics." }
+   ]
+  },
+  {
+   "id": "s10", "title": "How close we can get: Dobrowolski",
+   "lines": [
+    { "cap": "Dobrowolski", "say": "For paired rules, the best guarantee has a shape first found by Edward [Dobrowolski](/dˌɑːbɹəvˈɔːlski/)." },
+    { "cap": "curve", "say": "It promises a minimum stretch that depends on how many directions the rule has. Add directions, and the promise gets weaker, very slowly, but it never stops sinking." },
+    { "cap": "gap", "say": "[Lehmer's](/lˈeɪmɚz/) conjecture asks for a floor that never sinks. Between this curve and that line is the open question." }
+   ]
+  },
+  {
+   "id": "s11", "title": "The hedgehog and the wall",
+   "lines": [
+    { "cap": "house", "say": "There's an easier cousin. Forget the total. Look only at the single fastest direction, the root that sticks out furthest. Mathematicians call its size the house of the number." },
+    { "cap": "SZ", "say": "[Andrzej](/ˈɑːndʒeɪ/) Schinzel and Hans Zassenhaus guessed that if you run the fastest direction for as many ticks as the rule has directions, it must grow by at least some fixed amount." },
+    { "cap": "hedgehog", "say": "Vesselin Dimitrov proved it. He took the roots, their squares and their fourth powers, and drew a spike to each one: a hedgehog. If the spikes were too short, the hedgehog would be too small, and an old theorem of Pólya would force every root to be a clock." },
+    { "cap": "wall", "say": "But it doesn't settle [Lehmer](/lˈeɪmɚ/). For a rule with one stretching direction, [Lehmer](/lˈeɪmɚ/) wants a fixed stretch every single tick. Dimitrov guarantees that much only across all the ticks together." },
+    { "cap": "factor", "say": "The gap between the two grows with the number of directions. That's the wall." }
+   ]
+  },
+  {
+   "id": "s12", "title": "Where our project touches it",
+   "lines": [
+    { "cap": "honest", "say": "Our own project runs into this in three places. Each is labelled with how well it's checked." },
+    { "cap": "liar", "say": "First, we studied sentences like the liar, whose truth values are points on a circle, revised each tick by a whole-number rule. Their chaos is measured by the [Mahler](/mˈɑːlɚ/) measure. So [Lehmer's](/lˈeɪmɚz/) question becomes: can a paradox be chaotic, yet arbitrarily calm? That translation is known mathematics, from Douglas Lind. Only the language is ours." },
+    { "cap": "bounds", "say": "Second, for paired rules, our own hedgehog inequality pushes the fastest direction a little past what a recent preprint showed. Third, doubling Dimitrov's guarantee for every rule: two recent preprints got there first, and ours is a second route." },
+    { "cap": "no human", "say": "None of this touches [Lehmer's](/lˈeɪmɚz/) conjecture itself, and no human mathematician has checked our work yet." }
+   ]
+  },
+  {
+   "id": "s13", "title": "The dark band",
+   "lines": [
+    { "cap": "spectrum", "say": "Now let's go back to the cloud, one last time. Take every polynomial in it, and place it on this line at its total stretch." },
+    { "cap": "clocks", "say": "A huge pile lands at exactly one. Those are the clocks, the amber points." },
+    { "cap": "band", "say": "Then look. Right after one, there's a dark band, where not a single polynomial lands. The first light after it is [Lehmer's](/lˈeɪmɚz/) rule, found by hand." },
+    { "cap": "search", "say": "Computers have searched far beyond this cloud, through rules with more than fifty directions, and the band has stayed dark." },
+    { "cap": "payoff", "say": "That's all [Lehmer's](/lˈeɪmɚz/) question is. Does this band stay dark forever? If you ever find a whole-number rule that lands inside it, you'll have answered him." }
+   ]
+  }
+ ]
+}

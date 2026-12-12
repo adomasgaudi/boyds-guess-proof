@@ -1,0 +1,39 @@
+HDR d=30 B=2.1 units=1 K=90 prefix=5
+SUB -29 DONE nodes=1 leaves=0 cyc=0 surv=0
+SUB -27 DONE nodes=41 leaves=0 cyc=0 surv=0
+SUB -25 DONE nodes=372 leaves=1 cyc=1 surv=0
+SUB -23 DONE nodes=2807 leaves=3 cyc=3 surv=0
+SUB -21 DONE nodes=17394 leaves=10 cyc=10 surv=0
+SUB -19 DONE nodes=90262 leaves=26 cyc=26 surv=0
+SUB -17 DONE nodes=395810 leaves=64 cyc=64 surv=0
+SUB -15 DONE nodes=1471796 leaves=143 cyc=143 surv=0
+SUB -13 DONE nodes=4665556 leaves=306 cyc=306 surv=0
+SUB -11 DONE nodes=12624754 leaves=607 cyc=607 surv=0
+SUB -9 DONE nodes=29194776 leaves=1121 cyc=1121 surv=0
+P -5 16 -35 60 -81 91 -86 76 -70 76 -86 91 -81 60 -35 16 -5 0 5 -16 35 -60 81 -90 81 -60 35 -16 5 -1
+P -5 16 -35 60 -81 89 -76 44 0 -44 76 -89 81 -60 35 -16 5 0 -5 16 -35 60 -81 90 -81 60 -35 16 -5 1
+SUB -7 DONE nodes=57743458 leaves=1860 cyc=1858 surv=2
+P -5 15 -31 50 -65 72 -70 65 -62 65 -70 72 -65 50 -31 15 -5 0 5 -15 31 -50 65 -71 65 -50 31 -15 5 -1
+P -5 15 -31 50 -65 70 -60 35 0 -35 60 -70 65 -50 31 -15 5 0 -5 15 -31 50 -65 71 -65 50 -31 15 -5 1
+P -5 15 -32 53 -71 79 -76 68 -64 68 -76 79 -71 53 -32 15 -5 0 5 -15 32 -53 71 -78 71 -53 32 -15 5 -1
+P -5 15 -32 53 -71 77 -66 38 0 -38 66 -77 71 -53 32 -15 5 0 -5 15 -32 53 -71 78 -71 53 -32 15 -5 1
+SUB -5 DONE nodes=97778364 leaves=2698 cyc=2694 surv=4
+SUB -3 PENDING
+SUB -1 PENDING
+SUB 1 PENDING
+SUB 3 PENDING
+SUB 5 PENDING
+SUB 7 PENDING
+SUB 9 PENDING
+SUB 11 PENDING
+SUB 13 PENDING
+SUB 15 PENDING
+SUB 17 PENDING
+SUB 19 PENDING
+SUB 21 PENDING
+SUB 23 PENDING
+SUB 25 PENDING
+SUB 27 PENDING
+SUB 29 PENDING
+SUB 31 PENDING
+END status=SPLIT nodes=203985392 leaves=6839 cyc=6833 surv=6 maxslack=2.61e-08 maxel=2.25e-11 time=45.00

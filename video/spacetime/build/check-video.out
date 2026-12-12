@@ -1,0 +1,9 @@
+PASS	video stream	h264 1920x1080 30/1 yuv420p
+PASS	audio stream	aac 48000 Hz 1 ch
+PASS	durations match narration	video 428.533 s, audio 428.523 s, container 428.533 s, narration 428.523 s
+PASS	length 6-8 min	7.14 min
+PASS	full decode to the end, no errors	0 decode errors
+PASS	frame count	12856 frames (expected 12856)
+PASS	sound present, not clipped	mean -19.3 dB, max -0.3 dB
+PASS	speech onsets match timeline (sync)	39/39 line starts found within 0.35 s of a speech onset; worst offset 50 ms
+ALL PASS

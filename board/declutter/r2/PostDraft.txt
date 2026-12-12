@@ -1,0 +1,95 @@
+[48] POST DRAFT 1 · post/POST-DRAFT-1.md · 2026-12-08
+[59] LinkedIn post draft: the liar paradox in the Mandelbrot set
+[77] ▶ Presentation: The liar in the Mandelbrot set (slides; still being finished)
+[76] STATUSComplete draft, version 3nothing on this page is loading or unfinished
+[50] POSTED?No, not posted anywherefor your review only
+[61] LAST UPDATED2026-12-08v3: origin story added (post/ORIGIN.md)
+[64] STILL OPENCost; 1998 book checksee “What would make it stronger”
+[29] [Your name]draft · not posted
+[80] The liar paradox sits at the exact centre of the Mandelbrot set’s period-2 bulb.
+[241] This started with a wrong idea. My first prompt to Claude, typos and all: “lets try to prove that godel incompleteness theorem is false by showing that godels coded mathematics is missing the looping, rotational aspect of imaginary numbers”.
+[529] Claude pushed back: incompleteness is a proven theorem, and the serious version of my hunch asks what a “rotational” notion of truth gives up. I added two demands: check everything in Lean 4, and stay sceptical of proofs, including our own. That became a project run by a team of Claude agents: what happens to self-referential sentences like the liar (“This sentence is false”: if it is true it is false, and if it is false it is true) when truth values live on a circle or in the complex plane instead of being just true/false?
+[326] Where it led. The Gödel side is a clear no: the Gödel sentence never mentions truth, so changing what truth values are cannot touch it. Most of the circle results turned out to be known work in new words. But following the “imaginary numbers” thread off the circle and into the complex plane turned up one thing worth showing:
+[397] Give the liar a degree of truth x between 0 and 1, and read “and” as multiplication (product fuzzy logic, so “A and A” has value x², not x). Let σ say “it is not the case that (c and σ is true and σ is true)”, where the constant c has value p. Revising σ’s value step by step gives x ↦ 1 − p·x². Substitute z = −p·x and this becomes z ↦ z² + c with c = −p, the map that defines the Mandelbrot set.
+[720] So the values p from 0 to 1 are the real segment c from 0 to −1 of the Mandelbrot set, and the story of the liar can be read straight off it:→ For p below ¾ there is one stable, consistent “degree of truth”.→ At p = ¾ (c = −¾, where the main cardioid meets the period-2 bulb) that value loses stability and the sentence starts to flip.→ At p = 1, the classical liar, the flip true → false → true is the cycle {0, −1} of z² − 1: the superattracting centre of the period-2 bulb, the most stable kind of cycle there is. Its unstable “consistent” value is 1/φ ≈ 0.618.→ The truth-teller (“σ is true and σ is true”) is z ↦ z², and its Julia set is exactly the unit circle, the circle of truth values the project started from.
+[908] What is checked, and how:• Machine-checked in Lean 4 with Mathlib (no sorry; one file, ProductLiar.lean): the change of variables, and, for every p from 0 to 1 and every starting value from 0 to 1, where the revision goes. For p ≤ ¾ it converges to the one consistent value. For ¾ < p ≤ 1 it ends in a 2-cycle, unless it starts exactly on the consistent value. At p = 1 that cycle is 0, 1, 0, 1, …: false, true, false, true; which phase you land in depends only on whether you start below or above 1/φ.• Proved on paper: that the p = 1 cycle is superattracting (its derivative is 0), and that the truth-teller is z ↦ z².• Computed: 200 starting values × 13 values of p, no disagreement with the theorems. Bisection puts the next doubling at p ≈ 1.2496 (theory 1.25), where values have left [0, 1]. For z ↦ z², 20,000 random starting points: 10,022 fall to 0 (“false”), 9,978 escape, none stay off the circle.
+[784] The honest caveat: this is not new mathematics. Our own prior-art check found that the p = 1 map is, after flipping x to 1 − x, exactly Patrick Grim’s “Emphatic Liar” (1993), golden-ratio point included (he credits Hellerstein). Mar & Grim drew escape-time fractals of paradoxes in 1991, and everything about z² + c is textbook. What we did not find written down is the arrangement: the doubled-liar family as the real slice of the Mandelbrot set, and the circle as the truth-teller’s Julia set. Our search was not exhaustive, and Grim’s 1998 book was not read. And the picture comes from a modelling choice, not from the liar itself: if “A and A” means just “A” (ordinary probability, or min/max fuzzy logic), the doubled liar is the plain liar again, and there is no Mandelbrot set.
+[290] Why it matters to me: the idea I started with was wrong, and taking it seriously, with a machine checking the steps, still led somewhere worth showing. A paradox stops looking like a dead end and starts looking like dynamics; the classical liar is the most stable oscillation in its family.
+[52] Total cost of the project so far: [COST: to fill in]
+[43] THE LIAR PARADOX, INSIDE THE MANDELBROT SET
+[45] “This sentence is false”, with product truth,
+[21] is the map z ↦ z² + c
+[108] Doubled liar σ ≡ ¬(c_p ⊗ Tσ ⊗ Tσ), ⊗ = product, v(c_p) = p: x ↦ 1 − p·x². With z = −p·x: z ↦ z² + c, c = −p.
+[26] Inset: Julia set of z² − 1
+[36] the classical liar (p = 1). Squares:
+[30] its cycle 0 → −1 → 0, which is
+[20] false → true → false
+[45] Inset: the truth-teller τ ≡ Tτ ∧ Tτ is z ↦ z²
+[41] its Julia set is exactly the unit circle,
+[52] the circle of truth values this project started from
+[33] c = −1, p = 1: the classical liar
+[27] centre of the period-2 bulb
+[14] c = −¾, p = ¾:
+[28] the liar starts to oscillate
+[13] p from 1 to 0
+[72] BELOW: WHERE THE REVISION SETTLES (attractor of z ↦ z² + c, same c axis)
+[45] shaded: p in [0, 1], values stay truth values
+[9] −1 = true
+[9] 0 = false
+[26] p > 1: values leave [0, 1]
+[29] (period doubling, then chaos)
+[2] −2
+[4] −1.5
+[2] −1
+[4] −0.5
+[1] 0
+[3] 0.5
+[1] c
+[10] 2026-12-08
+[49] 1,110,150,175 iterations · 1,728,000 orbit points
+[402] WHY THIS DISCOVERY It is the one a non-specialist can see and a mathematician can check in three lines, and its prior-art status is now known exactly, so the caveat can be precise. Runners-up: branch points with S₃ monodromy (most likely partly new, but no picture); the winding-collapse theorem in math/O4.md (strongest proof, but negative and abstract); the Lehmer link (a relabelling of known work).
+[21] HOW SURE EACH PART IS
+[338] Machine-checked in Leanlean/GodelMonodromy/ProductLiar.lean, no sorry: conj, two_step, boolean_cycle, even_converge, below_threshold, above_threshold, classical_liar_low/high. Statements: explore/MANDELBROT-LIAR.md, Verdict. Build reported green (exit 0) by the orchestrator; not yet through the frozen-statement and second-kernel checks.
+[106] Proved on paperSuperattraction at p = 1; truth-teller = z². explore/EXPLORE-1.md §1, MANDELBROT-LIAR.md §1
+[118] Computed200 seeds × 13 values of p; doubling at 1.2496; 20,000-seed count; the whole figure (post/liar-mandelbrot.js).
+[111] Known mathematics, new wordsGrim 1993 (Emphatic Liar), Mar & Grim 1991, textbook z² + c. explore/PRIOR-ART-1.md
+[238] WEAKEST CLAIM “What we did not find written down is the arrangement…” Rests on a non-exhaustive search. The likeliest source, Grim, Mar & St Denis, The Philosophical Computer (1998), chapter “The Chaotic and Logistic Liars”, was not read.
+[27] WHAT WOULD MAKE IT STRONGER
+[70] Read the 1998 chapter; keep or drop the “not found written down” line.
+[158] Run ProductLiar.lean through the project’s verification standard (statement frozen by someone else, second kernel), so “machine-checked” means the full check.
+[86] A real expert’s caveat, asked for and quoted with permission, instead of only our own.
+[35] Fill in the cost from real records.
+[132] Swap the headline when a newer result beats it: the in-range branch point (“truth dies at a branch point”, a = 8/9) is next in line.
+[128] FILES post/POST-DRAFT-1.mdpost/ORIGIN.md (how the idea began)post/liar-mandelbrot.js → .png, .svgpost/liar-mandelbrot.facts.json
+[73] THE VISUAL AT FULL SIZE · every pixel computed by post/liar-mandelbrot.js
+[43] THE LIAR PARADOX, INSIDE THE MANDELBROT SET
+[45] “This sentence is false”, with product truth,
+[21] is the map z ↦ z² + c
+[108] Doubled liar σ ≡ ¬(c_p ⊗ Tσ ⊗ Tσ), ⊗ = product, v(c_p) = p: x ↦ 1 − p·x². With z = −p·x: z ↦ z² + c, c = −p.
+[26] Inset: Julia set of z² − 1
+[36] the classical liar (p = 1). Squares:
+[30] its cycle 0 → −1 → 0, which is
+[20] false → true → false
+[45] Inset: the truth-teller τ ≡ Tτ ∧ Tτ is z ↦ z²
+[41] its Julia set is exactly the unit circle,
+[52] the circle of truth values this project started from
+[33] c = −1, p = 1: the classical liar
+[27] centre of the period-2 bulb
+[14] c = −¾, p = ¾:
+[28] the liar starts to oscillate
+[13] p from 1 to 0
+[72] BELOW: WHERE THE REVISION SETTLES (attractor of z ↦ z² + c, same c axis)
+[45] shaded: p in [0, 1], values stay truth values
+[9] −1 = true
+[9] 0 = false
+[26] p > 1: values leave [0, 1]
+[29] (period doubling, then chaos)
+[2] −2
+[4] −1.5
+[2] −1
+[4] −0.5
+[1] 0
+[3] 0.5
+[1] c
+[10] 2026-12-08
+[49] 1,110,150,175 iterations · 1,728,000 orbit points

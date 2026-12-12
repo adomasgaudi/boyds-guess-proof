@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>videos</title>
+<meta name="claude:search" content="A video page holding eight narrated explainer videos on number theory: the Schinzel–Zassenhaus conjecture and Dimitrov's proof, three takes on Dimitrov's constant and Dubinin's hedgehogs (hand-drawn, animated and a short summary), Lehmer's conjecture on Ramanujan's tau function, a plain-language history of the tau function, and Lehmer's Mahler-measure question in two versions, the newer one built on a glowing cloud of computed polynomial roots. One large player sits at the top with a clickable chapter list beneath it and a playlist. Dark ink and amber styling, like a seminar programme or course video library.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm seminar programme, the videos do the talking
+   IDEA: a lecture-hall programme card with a projector screen
+   PICTURE: the playing video, large, at the top
+   COLOUR/TYPE: the videos' own night ink, amber and sky blue; Fraunces titles, Inter text
+   LAYOUT: player + chapters left, playlist right; stacks on phones */
+:root{color-scheme:light dark;--bg:light-dark(#f4f1ea,#0b111c);--panel:light-dark(#ffffff,#141e30);--ink:light-dark(#141a26,#eef1f6);--muted:light-dark(#5b6576,#98a3b6);--line:light-dark(#e2ddd2,#243149);--acc:light-dark(#b8790b,#f5b942);--sky:light-dark(#1f7fb8,#5cc8ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.08;text-wrap:balance;margin:0}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible{outline:3px solid var(--sky);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.top{padding:clamp(22px,3.5vw,44px) max(5vw,16px) 8px;max-width:1300px;margin:0 auto}
+.top h1{font-size:clamp(32px,4.4vw,50px)}
+.top p{color:var(--muted);margin:10px 0 0;max-width:62ch}
+.wrap{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:28px;padding:20px max(5vw,16px) 56px;max-width:1300px;margin:0 auto}
+.screen{position:relative;background:#000;border-radius:14px;overflow:hidden;aspect-ratio:16/9;box-shadow:0 18px 40px -22px rgba(0,0,0,.55)}
+.screen video{width:100%;height:100%;display:block}
+.pv{position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;background:#000;display:block}
+.pv img{width:100%;height:100%;object-fit:contain;display:block}
+.pv i{position:absolute;left:50%;top:50%;width:76px;height:76px;margin:-38px 0 0 -38px;border-radius:50%;background:rgba(11,17,28,.72);box-shadow:0 0 0 2px rgba(245,185,66,.9)}
+.pv i::after{content:"";position:absolute;left:30px;top:22px;border-left:26px solid #f5b942;border-top:16px solid transparent;border-bottom:16px solid transparent}
+.pv[hidden]{display:none}
+.now h2{font-size:clamp(24px,2.6vw,32px);margin:20px 0 6px}
+.now .meta{color:var(--muted);font-size:15px}
+.now .desc{margin:12px 0 0;max-width:70ch}
+.chap{margin-top:22px;border-top:1px solid var(--line)}
+.chap button{display:grid;grid-template-columns:4.2em minmax(0,1fr);gap:10px;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:11px 4px;min-height:44px;align-items:center}
+.chap button:hover{background:var(--panel)}
+.chap .t{font-variant-numeric:tabular-nums;color:var(--sky);font-weight:500;white-space:nowrap}
+.chap button.on{background:var(--panel)}.chap button.on .n{font-weight:600}
+.list h3{font-family:Inter,sans-serif;font-size:13px;font-weight:600;color:var(--muted);margin:0 0 12px}
+.card{display:grid;grid-template-columns:132px minmax(0,1fr);gap:12px;width:100%;text-align:left;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px;margin-bottom:12px;align-items:center}
+.card img{width:132px;aspect-ratio:16/9;object-fit:cover;border-radius:7px;display:block;background:#000}
+.card b{display:block;font-size:15px;line-height:1.3}
+.card span{color:var(--muted);font-size:13px}
+.card.on{border-color:var(--acc);box-shadow:inset 0 0 0 1px var(--acc)}
+.note{color:var(--muted);font-size:13px;margin-top:6px}
+@media(max-width:900px){.wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:420px){.card{grid-template-columns:104px minmax(0,1fr)}.card img{width:104px}}
+</style>
+<header class="top">
+  <h1>Number theory, explained out loud</h1>
+  <p>Eight narrated explainers: two clearer retellings of lectures on matsciencechannel, three takes on Dimitrov's constant and Dubinin's hedgehogs (hand-drawn, animated, and a short summary), a plain-language guide to Ramanujan's tau function, and Lehmer's other question, on the Mahler measure, in two versions. Tap a chapter to jump straight to it.</p>
+</header>
+<main class="wrap">
+  <section class="now">
+    <div class="screen"><video id="v" controls playsinline preload="metadata"></video><button class="pv" id="pv" aria-label="Play video"><img id="pvi" alt=""><i></i></button></div>
+    <h2 id="title"></h2>
+    <div class="meta" id="meta"></div>
+    <p class="desc" id="desc"></p>
+    <div class="chap" id="chap"></div>
+  </section>
+  <aside class="list">
+    <h3>All eight videos</h3>
+    <div id="list"></div>
+    <p class="note">Voiceover is generated by a neural text-to-speech voice. Narration was written from the published mathematics, not transcribed from the original talks.</p>
+  </aside>
+</main>
+<script>
+{
+const V=[
+ {id:"schinzel",title:"The Schinzel–Zassenhaus conjecture",by:"After Yuri Bilu's lecture on Dimitrov's proof",len:306,
+  desc:"How close to 1 can the largest conjugate of an algebraic integer be? Dimitrov's 2019 proof, built from a congruence mod 4, Pólya's rationality theorem and Dubinin's hedgehog bound.",
+  ch:[["Introduction",0],["The house of an algebraic integer",21.5],["How close to 1 can the house get?",53],["Dimitrov's theorem (2019)",75.1],["The plan: proof by contradiction",96.9],["Step 1 · An integer power series",120.2],["Step 2 · Pólya's rationality theorem",161.5],["Step 3 · The hedgehog",197],["Putting the numbers together",234.6],["The whole proof in three ideas",276.6]]},
+ {id:"chalk",title:"The hedgehog and the quarter",by:"Hand-drawn, in brown-paper marker style",len:351.2,
+  desc:"Why Dimitrov's constant is ¼ · log 2: the house, Kronecker's theorem, the hedgehog of squares and fourth powers, and Dubinin's capacity bound. Then Conjecture A, which would raise the constant to 0.2228: computer evidence only, not a proof, and Dubinin's book poses its simplest case as an exercise with no answer.",
+  ch:[["The house of a polynomial",0],["Kronecker, and how far above 1?",30.6],["Schinzel–Zassenhaus and Dimitrov",77.5],["Conjugates make a hedgehog",102],["Capacity and Dubinin's bound",142.5],["Half the spikes are short",179.6],["Conjecture A",192.7],["The computer search (not a proof)",234.4],["Plugging in: 0.2228",255.9],["Is it known?",285.6],["Two preprints",315.1],["Dubinin's question stands",332.4]]},
+ {id:"hedgehog",title:"How hard do the roots push back?",by:"Animated graphics: root clouds, hedgehogs and capacity",len:428.5,
+  desc:"The same story told with computed pictures: the root cloud of polynomials with coefficients −1, 0 and 1, the house, Dimitrov's proof as a contest between arithmetic and analysis, capacity as electrical size, Conjecture A and its alternating star, what is known, and two unrefereed November 2026 preprints that claim ½ · log 2.",
+  ch:[["The root cloud",0],["The house",52],["Schinzel–Zassenhaus and Dimitrov",93.8],["The proof: arithmetic against analysis",130.4],["Capacity: electrical size",188.5],["Conjecture A: two spike lengths",247.5],["Is it known?",324.3],["What a proof would mean",379.8]]},
+ {id:"doubled",title:"Dimitrov's constant, doubled?",by:"A 76-second summary with captions",len:75.9,
+  desc:"Dimitrov's 2019 theorem, where ¼ · log 2 comes from, and two unrefereed November 2026 preprints (He Qijun; shou) that claim to double it. It also states the project's own line-by-line check of both, which is not a referee report, and Theorem J: a claim whose Lean proof is unfinished and which no specialist has checked.",
+  ch:[["Dimitrov's theorem",0],["Where ¼ · log 2 comes from",14.2],["Two preprints double it",24.2],["A line-by-line check, and Theorem J",40.6],["What Lean has verified, and what not",59.3]]},
+ {id:"lehmer",title:"From Ramanujan to Rota: Lehmer's conjecture",by:"After Bernhard Heim's lecture",len:396,
+  desc:"Is Ramanujan's tau(n) ever zero? Turning the question into one about where the roots of the D'Arcais polynomials lie, with a plot of real computed roots.",
+  ch:[["Introduction",0],["Ramanujan's tau function",22],["Lehmer's conjecture (1947)",63.1],["Zoom out: all powers at once",95.8],["Rota's vision",145.2],["The D'Arcais polynomials",179.8],["Lehmer's conjecture, restated",228.2],["Where the roots live",256.3],["Inequalities, polynomized",315.3],["Where things stand",355.4]]},
+ {id:"tau",title:"Ramanujan's tau function, without the jargon",by:"Words, history, pictures and physics",len:519,
+  desc:"From planetary orbits and pendulums to crystal-like patterns, the discriminant, a hand count of tau(3), Deligne's bound, string vibrations and sphere packing in 24 dimensions.",
+  ch:[["Introduction",0],["First, the words",23.1],["It starts in the sky and on a string",68.1],["Patterns that repeat two ways",110.3],["The discriminant: a shape detector",160.3],["The recipe, as vibrations",205.6],["Counting tau(3), with no formulas",253.7],["How big can tau get?",313.6],["Where tau meets the physical world",368.1],["A timeline of understanding",437.8],["The whole idea in one picture",476.3]]},
+ {id:"mahler",title:"Lehmer's question: how slowly can a whole-number rule grow?",by:"Stretching, turning and clocks: the Mahler measure in pictures",len:585,
+  desc:"Lehmer's other conjecture (1933), told as motion: roots as points that stretch or turn each tick, a square of space being stretched, Kronecker's clocks, Lehmer's prime-hunting machines, paired motions from frictionless mechanics, Dimitrov's hedgehog and the wall. Ends on where this project touches it, each piece labelled by proof level. No human mathematician has checked the project's own results.",
+  ch:[["The question",0],["A rule that grows",24.3],["Roots as motions in a plane",57.8],["Stretching a square of space",93.1],["Clocks: when nothing stretches",140.5],["Lehmer's machines and his question",190.2],["Lehmer's polynomial",232.7],["Why it is still open",284.2],["Paired motions: Smyth's theorem",323.6],["How close we can get: Dobrowolski",385.6],["The fastest direction, and the wall",410.1],["Where our project touches it",470.6],["Where things stand",553.7]]},
+ {id:"mahler3",title:"Lehmer's question, remade: the dark band",by:"Computed pictures: the roots and Mahler measures of 531,440 polynomials",len:505.2,
+  desc:"The same question as the video above, retold on one computed picture: the roots of every polynomial with leading coefficient 1 and other coefficients −1, 0 or 1, up to degree 12, glowing round the unit circle. You guess, then see: why a ratio settles, why longer polynomials don't make the total stretch shrink, Kronecker's clocks as amber points in the cloud, Lehmer's polynomial lit up inside it, the same polynomial hiding in a mirror group (E10) and a pretzel knot, then what has been proved (Smyth, Dobrowolski) and what computers have checked. It ends with the cloud's own polynomials flying onto the line of Mahler measures: a pile at exactly 1, a dark band where none lands, then Lehmer's rule. No human mathematician has checked the project's own results.",
+  ch:[["The cloud",0],["A rule that grows",41.2],["Roots as motions",92.3],["Stretching a square of space",125.8],["Clocks: the amber points",173.2],["The tempting answer",215.9],["Lehmer's polynomial",263.4],["Why anyone cares",327.1],["What has been proved",375.3],["Where the answer has to be",431.5]]}
+];
+const fmt=s=>{s=Math.floor(s);return Math.floor(s/60)+":"+String(s%60).padStart(2,"0")};
+const v=document.getElementById("v"),chap=document.getElementById("chap"),list=document.getElementById("list"),pv=document.getElementById("pv"),pvi=document.getElementById("pvi");
+let cur=0;
+function show(i,play){
+  cur=i;const d=V[i];
+  v.poster=d.id+".jpg";pvi.src=d.id+".jpg";pv.hidden=false;
+  v.src=d.id+".mp4";v.load();
+  document.getElementById("title").textContent=d.title;
+  document.getElementById("meta").textContent=d.by+" · "+fmt(d.len)+" · "+d.ch.length+" chapters";
+  document.getElementById("desc").textContent=d.desc;
+  chap.innerHTML=d.ch.map((c,k)=>`<button data-k="${k}"><span class="t">${fmt(c[1])}</span><span class="n"></span></button>`).join("");
+  chap.querySelectorAll(".n").forEach((n,k)=>n.textContent=d.ch[k][0]);
+  list.querySelectorAll(".card").forEach((c,k)=>c.classList.toggle("on",k===i));
+  try{history.replaceState(null,"","#"+d.id)}catch(e){}
+  if(play){v.play().catch(()=>{})}
+}
+list.innerHTML=V.map((d,i)=>`<button class="card" data-i="${i}"><img src="${d.id}.jpg" alt=""><div><b></b><span>${fmt(d.len)}</span></div></button>`).join("");
+list.querySelectorAll(".card b").forEach((b,i)=>b.textContent=V[i].title);
+list.addEventListener("click",e=>{const c=e.target.closest(".card");if(c)show(+c.dataset.i,true)});
+pv.addEventListener("click",()=>{pv.hidden=true;v.play().catch(()=>{})});
+v.addEventListener("play",()=>{pv.hidden=true});
+chap.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;pv.hidden=true;v.currentTime=V[cur].ch[+b.dataset.k][1];v.play().catch(()=>{})});
+v.addEventListener("timeupdate",()=>{const t=v.currentTime,ch=V[cur].ch;let k=0;ch.forEach((c,j)=>{if(t>=c[1])k=j});chap.querySelectorAll("button").forEach((b,j)=>b.classList.toggle("on",j===k))});
+const start=V.findIndex(d=>"#"+d.id===location.hash);
+show(start<0?0:start,false);
+window.addEventListener("hashchange",()=>{const j=V.findIndex(d=>"#"+d.id===location.hash);if(j>=0&&j!==cur)show(j,false)});
+}
+</script>
+</body>
+</html>

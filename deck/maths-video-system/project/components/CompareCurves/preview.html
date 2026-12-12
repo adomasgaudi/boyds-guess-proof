@@ -1,0 +1,27 @@
+<!-- @dsCard group="Functions" height=300 subtitle="Two functions on one axis: the winner in cyan, the loser in orange, shade where the claim holds" -->
+<div class="mv-stage" id="s">
+  <svg viewBox="0 0 960 540" role="img" aria-label="Main term and error term plotted together; beyond K the main term stays above">
+    <rect id="reg" x="560" y="40" width="360" height="400" fill="var(--fill-region)" class="mv-hide"/>
+    <line x1="80" y1="440" x2="920" y2="440" class="mv-axis"/><line x1="80" y1="40" x2="80" y2="440" class="mv-axis"/>
+    <text x="910" y="466" text-anchor="end" font-size="20" class="mv-i mv-in">N</text>
+    <path id="f" class="mv-curve" style="stroke:var(--main-term)" d=""/>
+    <path id="e" class="mv-curve" style="stroke:var(--error-term)" d=""/>
+    <line id="kl" x1="560" y1="40" x2="560" y2="440" stroke="var(--chalk-2)" stroke-dasharray="5 5" class="mv-hide"/>
+    <text id="kt" x="575" y="80" font-size="26" class="mv-i mv-chalk mv-hide">K</text>
+    <text id="claim" x="580" y="470" font-size="18" class="mv-chalk mv-hide"><tspan class="mv-i">h</tspan>(<tspan class="mv-i mv-in">N</tspan>) ≥ 1</text>
+    <g font-size="18"><line x1="700" y1="370" x2="730" y2="370" stroke="var(--main-term)" stroke-width="3"/><text x="740" y="376" class="mv-chalk">Main term <tspan class="mv-i">f</tspan>(<tspan class="mv-i">N</tspan>)</text>
+      <line x1="700" y1="400" x2="730" y2="400" stroke="var(--error-term)" stroke-width="3"/><text x="740" y="406" class="mv-chalk">Error term <tspan class="mv-i">e</tspan>(<tspan class="mv-i">N</tspan>)</text></g>
+    <text x="24" y="520" font-size="13" class="mv-chalk2" style="font-family:var(--font-mono)">ref 27:15–27:31 · legend sits inside the plot, labels say what each curve is</text>
+  </svg>
+</div>
+<script>
+  var M = window.MathsVideo, s = document.getElementById('s');
+  function path(fn){ var d=''; for (var i=0;i<=200;i++){ var x=i/200, y=fn(x); d += (i?'L':'M') + (90+820*x).toFixed(1) + ' ' + (440 - 390*Math.min(1,y)).toFixed(1); } return d; }
+  var f = document.getElementById('f'), e = document.getElementById('e');
+  f.setAttribute('d', path(function(x){ return .03 + .95*x*x*1.05; })); e.setAttribute('d', path(function(x){ return .12 + .55*x*x + .2*x; }));
+  [f,e].forEach(function(p){ var L=p.getTotalLength(); p.style.strokeDasharray=L; p.dataset.l=L; });
+  function draw(p){ p.getBoundingClientRect(); p.style.transition='stroke-dashoffset '+M.ms('t-draw-curve',2400)+'ms ease-in-out'; p.style.strokeDashoffset=0; }
+  M.timeline(s, [[300, function(){ draw(f); }], [M.ms('t-draw-curve',2400)+M.ms('beat',600), function(){ draw(e); }],
+    [M.ms('t-draw-curve',2400)+M.ms('hold',1200), function(){ M.show('#kl,#kt'); }], [M.ms('beat',600)*2, function(){ M.show('#reg,#claim'); }]],
+    function(){ [f,e].forEach(function(p){ p.style.transition='none'; p.style.strokeDashoffset=p.dataset.l; }); M.hide('#reg,#kl,#kt,#claim'); });
+</script>

@@ -1,0 +1,2 @@
+const http=require('http'),fs=require('fs'),path=require('path');const root=__dirname,port=+process.argv[2]||8798;
+http.createServer((q,r)=>{let p=decodeURIComponent(q.url.split('?')[0]);if(p==='/')p='/index.html';const f=path.join(root,p);if(!f.startsWith(root)||!fs.existsSync(f)){r.writeHead(404);return r.end('nf')}r.writeHead(200,{'Content-Type':f.endsWith('.html')?'text/html; charset=utf-8':f.endsWith('.mp4')?'video/mp4':'application/octet-stream'});fs.createReadStream(f).pipe(r)}).listen(port,()=>console.log('serving',port));

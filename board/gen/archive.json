@@ -1,0 +1,728 @@
+{
+ "math": [
+  {
+   "id": "Obs 1.1",
+   "text": "On ℤ/2 rotation and reflection negation coincide; on S¹ only reflection has fixed points ±i.",
+   "status": "proved",
+   "track": "truth",
+   "reviewVerdict": "substantive",
+   "source": "math/CORE.md §1.2"
+  },
+  {
+   "id": "Obs 1.2",
+   "text": "Group connectives give only integer-affine maps; no lattice, so no ∧, ∨, ∀ on T-formulas.",
+   "status": "proved",
+   "track": "truth",
+   "reviewVerdict": "unknown",
+   "source": "math/CORE.md §1.2"
+  },
+  {
+   "id": "Thm 1.3",
+   "text": "Monodromic system is sound from stage 1 + NEC count; consistent for every value space.",
+   "status": "proved",
+   "track": "truth",
+   "reviewVerdict": "unknown",
+   "source": "math/CORE.md §1.4"
+  },
+  {
+   "id": "Thm 2.1",
+   "text": "Static transparent S¹ or ℤ/2 truth with rotation negation has no model; proves ⊥.",
+   "status": "proved",
+   "track": "truth",
+   "reviewVerdict": "trivial",
+   "source": "math/CORE.md §2"
+  },
+  {
+   "id": "Thm 2.2",
+   "text": "Łukasiewicz [0,1] naive truth over PA is consistent but has no standard model.",
+   "status": "cited",
+   "track": "truth",
+   "reviewVerdict": "mis-specified",
+   "source": "math/CORE.md §2"
+  },
+  {
+   "id": "Thm 2.3",
+   "text": "Unary reflection-only S¹ fragment has an ℕ-model; liar gets value i (Kripke-style).",
+   "status": "proved",
+   "track": "truth",
+   "reviewVerdict": "restatement",
+   "source": "math/CORE.md §2"
+  },
+  {
+   "id": "Thm 2.4",
+   "text": "Affine sentence system solvable iff no integer certificate y with yM=0 and y·c≠0.",
+   "status": "proved",
+   "track": "truth",
+   "reviewVerdict": "restatement",
+   "source": "math/CORE.md §2"
+  },
+  {
+   "id": "Thm 2.5",
+   "text": "Monodromic system consistent, but the rotation liar's T-biconditional is never designated.",
+   "status": "proved",
+   "track": "truth",
+   "reviewVerdict": "unknown",
+   "source": "math/CORE.md §2"
+  },
+  {
+   "id": "Prop 3.1",
+   "text": "S¹ group logic is MLL-like: exchange holds, contraction and weakening fail internally.",
+   "status": "proved",
+   "track": "truth",
+   "reviewVerdict": "unknown",
+   "source": "math/CORE.md §3"
+  },
+  {
+   "id": "Prop 3.1a",
+   "text": "S¹ tautologies equal abelian logic plus an order-2 constant; circle invisible in tautologies.",
+   "status": "proved",
+   "track": "truth",
+   "reviewVerdict": "unknown",
+   "source": "math/CORE.md §3"
+  },
+  {
+   "id": "Thm 3.2",
+   "text": "Two Curry sentences compose two reflections into a rotation; static Curry fragment is trivial.",
+   "status": "proved",
+   "track": "truth",
+   "reviewVerdict": "trivial",
+   "source": "math/CORE.md §3"
+  },
+  {
+   "id": "Conj 3.3",
+   "text": "Consistent static S¹ fragments only need the four values of FOUR.",
+   "status": "refuted",
+   "track": "truth",
+   "reviewVerdict": "mis-specified",
+   "source": "math/CORE.md §3"
+  },
+  {
+   "id": "Thm 3.3",
+   "text": "The g-liar needs primitive 8th roots of unity, so no FOUR-valued model exists.",
+   "status": "proved",
+   "track": "truth",
+   "reviewVerdict": "unknown",
+   "source": "math/CORE.md §3"
+  },
+  {
+   "id": "Thm 3.4",
+   "text": "Unary affine fragment has static model iff rotation not derivable; ℚ/ℤ values suffice.",
+   "status": "proved",
+   "track": "truth",
+   "reviewVerdict": "unknown",
+   "source": "math/CORE.md §3"
+  },
+  {
+   "id": "Conj 3.5",
+   "text": "For any affine clone, static model exists iff no rotation among derived unary maps.",
+   "status": "conjecture",
+   "track": "truth",
+   "reviewVerdict": "unknown",
+   "source": "math/CORE.md §3"
+  },
+  {
+   "id": "Prop 4.1",
+   "text": "A Boolean-output quantifier gives a revenge sentence with no static value.",
+   "status": "proved",
+   "track": "truth",
+   "reviewVerdict": "trivial",
+   "source": "math/CORE.md §4"
+  },
+  {
+   "id": "Prop 4.2",
+   "text": "Quantifiers over the single axis give FOUR-valued Kripke truth; no circle structure used.",
+   "status": "sketch",
+   "track": "truth",
+   "reviewVerdict": "restatement",
+   "source": "math/CORE.md §4"
+  },
+  {
+   "id": "Prop 4.2a",
+   "text": "FOUR is the only lattice order on {±1, ±i} compatible with reflection.",
+   "status": "proved",
+   "track": "truth",
+   "reviewVerdict": "unknown",
+   "source": "math/CORE.md §4"
+  },
+  {
+   "id": "Conj 4.3",
+   "text": "Any continuous circle quantifier admits revenge or reduces to a lattice shadow.",
+   "status": "conjecture",
+   "track": "truth",
+   "reviewVerdict": "mis-specified",
+   "source": "math/CORE.md §4"
+  },
+  {
+   "id": "Thm 4.4",
+   "text": "McGee's ω-inconsistency proof uses contraction exactly once; transfer needs contractible quantifiers.",
+   "status": "proved",
+   "track": "truth",
+   "reviewVerdict": "unknown",
+   "source": "math/CORE.md §4"
+  },
+  {
+   "id": "Thm 5.1",
+   "text": "Monodromic rotation liar equals period-2 revision plus a free phase θ.",
+   "status": "proved",
+   "track": "truth",
+   "reviewVerdict": "trivial",
+   "source": "math/CORE.md §5.2"
+  },
+  {
+   "id": "Prop 5.2",
+   "text": "Reflection liar has static S¹ value ±i but no ℤ/2 value.",
+   "status": "proved",
+   "track": "truth",
+   "reviewVerdict": "restatement",
+   "source": "math/CORE.md §5.3"
+  },
+  {
+   "id": "Prop 5.3",
+   "text": "Doubled truth-teller revises by the doubling map: chaos, every period, entropy log 2.",
+   "status": "proved",
+   "track": "truth",
+   "reviewVerdict": "mis-specified",
+   "source": "math/CORE.md §5.3"
+  },
+  {
+   "id": "Prop 5.3a",
+   "text": "Doubling on S¹ is a 2-to-1 lift of Grim's Chaotic Liar tent map.",
+   "status": "proved",
+   "track": "truth",
+   "reviewVerdict": "unknown",
+   "source": "math/CORE.md §5.3"
+  },
+  {
+   "id": "Thm 6.1",
+   "text": "Any r.e., Π₁-sound system in any logic misses a true Π₁ sentence.",
+   "status": "proved",
+   "track": "provability",
+   "reviewVerdict": "restatement",
+   "source": "math/CORE.md §6"
+  },
+  {
+   "id": "Cor 6.2",
+   "text": "Changing values or logic cannot remove incompleteness; only r.e. or soundness can go.",
+   "status": "proved",
+   "track": "provability",
+   "reviewVerdict": "unknown",
+   "source": "math/CORE.md §6"
+  },
+  {
+   "id": "Thm 6.3",
+   "text": "Syntactic incompleteness holds for any computable negation, given two-sided Π₁-soundness.",
+   "status": "proved",
+   "track": "provability",
+   "reviewVerdict": "unknown",
+   "source": "math/CORE.md §6"
+  },
+  {
+   "id": "Cor 6.4",
+   "text": "Łukasiewicz naive truth is Π₁-sound, hence incomplete despite ω-inconsistency.",
+   "status": "proved",
+   "track": "provability",
+   "reviewVerdict": "unknown",
+   "source": "math/CORE.md §6"
+  },
+  {
+   "id": "Lemma L",
+   "text": "Lawvere fixed-point lemma in product form; needs only finite products, not exponentials.",
+   "status": "proved",
+   "track": "both",
+   "reviewVerdict": "unknown",
+   "source": "math/LAWVERE.md §1"
+  },
+  {
+   "id": "LAWVERE Prop 2.1",
+   "text": "Lawvere applies to static S¹; its contrapositive is exactly CORE Thm 2.1.",
+   "status": "proved",
+   "track": "truth",
+   "reviewVerdict": "unknown",
+   "source": "math/LAWVERE.md §2"
+  },
+  {
+   "id": "LAWVERE Prop 3.1",
+   "text": "Monodromic S¹: Lawvere holds; its unique fixed points are revision sequences.",
+   "status": "proved",
+   "track": "truth",
+   "reviewVerdict": "unknown",
+   "source": "math/LAWVERE.md §3"
+  },
+  {
+   "id": "LAWVERE Prop 4.1",
+   "text": "Gödel's diagonal lemma is Lawvere in the syntax category; no truth-value object involved.",
+   "status": "proved",
+   "track": "provability",
+   "reviewVerdict": "unknown",
+   "source": "math/LAWVERE.md §4"
+  },
+  {
+   "id": "COVER Ex 1.3",
+   "text": "Liar over a truth-teller is a connected double cover: z² = w.",
+   "status": "proved",
+   "track": "truth",
+   "reviewVerdict": "unknown",
+   "source": "math/COVER.md §1"
+  },
+  {
+   "id": "COVER Lemma 2.1",
+   "text": "Affine solution spaces are never branched; projection is a fibre bundle.",
+   "status": "proved",
+   "track": "truth",
+   "reviewVerdict": "unknown",
+   "source": "math/COVER.md §2"
+  },
+  {
+   "id": "COVER Thm 2.2",
+   "text": "Reflection liar with a parameter is √z; its deck transformation is rotation negation.",
+   "status": "proved",
+   "track": "truth",
+   "reviewVerdict": "unknown",
+   "source": "math/COVER.md §2"
+  },
+  {
+   "id": "COVER Thm 2.3",
+   "text": "Dial systems are products of power maps; every finite abelian monodromy group occurs.",
+   "status": "proved",
+   "track": "truth",
+   "reviewVerdict": "unknown",
+   "source": "math/COVER.md §2"
+  },
+  {
+   "id": "COVER Thm 2.4",
+   "text": "Monodromy acts through the torsion of the cokernel of I−K.",
+   "status": "sketch",
+   "track": "truth",
+   "reviewVerdict": "unknown",
+   "source": "math/COVER.md §2"
+  },
+  {
+   "id": "COVER Cor 2.5",
+   "text": "The proposal's rotation liar has no monodromy at all.",
+   "status": "proved",
+   "track": "truth",
+   "reviewVerdict": "unknown",
+   "source": "math/COVER.md §2"
+  },
+  {
+   "id": "COVER Prop 2.6",
+   "text": "Consistent unary fragment has no monodromy; it needs a binary connective with two T-arguments.",
+   "status": "proved",
+   "track": "truth",
+   "reviewVerdict": "unknown",
+   "source": "math/COVER.md §2"
+  },
+  {
+   "id": "COVER Thm 3.1",
+   "text": "Free part of cokernel is paradox, torsion part is monodromy; orthogonal.",
+   "status": "proved",
+   "track": "truth",
+   "reviewVerdict": "unknown",
+   "source": "math/COVER.md §3"
+  },
+  {
+   "id": "COVER Cor 3.2",
+   "text": "Monodromy never replaces inconsistency; for single sentences they are mutually exclusive.",
+   "status": "proved",
+   "track": "truth",
+   "reviewVerdict": "unknown",
+   "source": "math/COVER.md §3"
+  },
+  {
+   "id": "COVER Thm 4.1",
+   "text": "Robust solvability is the Lefschetz number; covering dictionary is Nielsen–Reidemeister theory on tori.",
+   "status": "cited",
+   "track": "truth",
+   "reviewVerdict": "unknown",
+   "source": "math/COVER.md §4"
+  },
+  {
+   "id": "COVER Remark 4.2",
+   "text": "Non-affine families branch only by real folds and cusps, not complex branch points.",
+   "status": "sketch",
+   "track": "truth",
+   "reviewVerdict": "unknown",
+   "source": "math/COVER.md §4"
+  },
+  {
+   "id": "COVER Conj 4.3",
+   "text": "No continuous circle-valued sentence family has a stable complex-type branch point.",
+   "status": "conjecture",
+   "track": "truth",
+   "reviewVerdict": "unknown",
+   "source": "math/COVER.md §4"
+  }
+ ],
+ "o4": {
+  "verdict": "Draft in progress, do not cite yet.",
+  "status": "Skeleton only; working notes, no labelled results yet.",
+  "source": "math/O4.md"
+ },
+ "openProblems": [
+  {
+   "id": "G-1.1",
+   "text": "User to confirm whether the covering reading is the intended geometric picture.",
+   "source": "math/CORE.md §8; math/COVER.md §7"
+  },
+  {
+   "id": "O-4 / Conj 4.3",
+   "text": "Find a continuous circle quantifier that keeps diagonal sentences solvable; review calls it ill-posed.",
+   "source": "math/CORE.md §4; review/REVIEW-1-lit-core.md F1"
+  },
+  {
+   "id": "Conj 3.5",
+   "text": "Static model criterion for arbitrary integer-affine clones; open, not load-bearing.",
+   "source": "math/CORE.md §3"
+  },
+  {
+   "id": "Thm 4.4 gap",
+   "text": "Calculus mixing internal and external steps for Boolean quantifiers is not written down.",
+   "source": "math/CORE.md §4"
+  },
+  {
+   "id": "G-2.2",
+   "text": "How Hájek–Paris–Shepherdson build their model is unread; Restall venue conflict noted.",
+   "source": "math/CORE.md §8"
+  },
+  {
+   "id": "Cor 6.4 extra",
+   "text": "Σ₁-soundness or conservativity of Łukasiewicz naive truth over PA; open, not needed.",
+   "source": "math/CORE.md §6"
+  },
+  {
+   "id": "Roberts 2023",
+   "text": "Do copy-map-free Lawvere versions matter for T-formulas?",
+   "source": "math/LAWVERE.md §5"
+  },
+  {
+   "id": "ℤ/2 class vs H1",
+   "text": "Identify the double-cover ℤ/2 class with Abramsky et al.'s Čech class.",
+   "source": "math/LAWVERE.md §5; math/COVER.md §3"
+  },
+  {
+   "id": "COVER Conj 4.3",
+   "text": "No stable complex-type branching for continuous circle-valued sentence families.",
+   "source": "math/COVER.md §7"
+  },
+  {
+   "id": "F4 proof system",
+   "text": "No explicit sequent calculus; arithmetic-to-T bridge rules unspecified.",
+   "source": "review/REVIEW-1-lit-core.md F4"
+  },
+  {
+   "id": "Lit Q1",
+   "text": "An S¹ semantics sound for an explicit proof system over Q is still open.",
+   "source": "lit/LITMAP.md verdicts"
+  }
+ ],
+ "lit": {
+  "verdicts": [
+   {
+    "q": "Q1",
+    "verdict": "partly",
+    "text": "Static values known (Kripke, Priest, Łukasiewicz, Field); monodromic version restates revision theory."
+   },
+   {
+    "q": "Q2",
+    "verdict": "partly",
+    "text": "Lawvere/Yanofsky give the generic answer; no paper treats a covering-space truth object."
+   },
+   {
+    "q": "Q3",
+    "verdict": "partly",
+    "text": "Known cases drop consistency, Q-content, ω-consistency or LEM; open until S defined."
+   },
+   {
+    "q": "Q4",
+    "verdict": "answered",
+    "text": "Spencer-Brown, Kauffman and revision theory already say liar equals oscillation equals imaginary value."
+   }
+  ],
+  "mustReads": [
+   {
+    "work": "Hájek, Paris & Shepherdson 2000 (with Restall 1993)",
+    "why": "The ω-inconsistency wall for Łukasiewicz naive truth."
+   },
+   {
+    "work": "Bacon 2013",
+    "why": "Proof-theoretic ω-inconsistency; may apply to S regardless of S¹."
+   },
+   {
+    "work": "Field 2008",
+    "why": "Existing ω-consistent naive-truth benchmark S must beat."
+   },
+   {
+    "work": "Gupta & Belnap 1993, with Kauffman–Varela 1980 / Kauffman 2017",
+    "why": "The restatement baseline for the monodromic liar."
+   },
+   {
+    "work": "Abramsky et al. 2015",
+    "why": "Liar as cohomological obstruction; closest to liar equals monodromy."
+   }
+  ],
+  "clusters": [
+   {
+    "name": "Revision theory and dynamical semantics",
+    "relation": "Period-2 oscillation baseline; monodromic liar restates it.",
+    "rows": "A1–A12"
+   },
+   {
+    "name": "Kripke-style fixed-point and grounded truth",
+    "relation": "Static gap value already answers Q1.",
+    "rows": "B1–B8"
+   },
+   {
+    "name": "Imaginary values and cyclic negation",
+    "relation": "Liar as i, Post's cyclic negation equals rotation negation.",
+    "rows": "C1–C8"
+   },
+   {
+    "name": "Paraconsistent and relevant arithmetic",
+    "relation": "Arithmetic on cycles ℤ/n; Gödel escapes by changing logic.",
+    "rows": "D1–D8"
+   },
+   {
+    "name": "Łukasiewicz and probabilistic naive truth",
+    "relation": "Consistent but ω-inconsistent; the bar for new content.",
+    "rows": "E1–E10"
+   },
+   {
+    "name": "Contraction-free substructural naive truth",
+    "relation": "Dropping contraction alone is not enough over arithmetic.",
+    "rows": "F1–F13"
+   },
+   {
+    "name": "Diagonal arguments and Lawvere",
+    "relation": "Generic answer to Q2; substructural versions exist.",
+    "rows": "G1–G5"
+   },
+   {
+    "name": "Quantum, sheaf and complex-valued self-reference",
+    "relation": "Liar as obstruction to a global section; rotation in ℂ.",
+    "rows": "H1–H5"
+   },
+   {
+    "name": "Formalization of incompleteness",
+    "relation": "Lean library and abstract-logic Gödel for the bridge.",
+    "rows": "I1–I3"
+   },
+   {
+    "name": "Proof-assistant trust",
+    "relation": "Kernel bugs, verified kernels, statement-fidelity risks.",
+    "rows": "J1–J4"
+   }
+  ]
+ },
+ "review": {
+  "verdictLine": "1 fatal, 7 serious, 15 minor; most CORE theorems are restatements or trivial.",
+  "counts": {
+   "fatal": 1,
+   "serious": 7,
+   "minor": 15
+  },
+  "findings": [
+   {
+    "id": "F1",
+    "severity": "fatal",
+    "text": "O-4 is ill-posed: Boolean ∀ is discontinuous on Cantor space, so no continuous Q."
+   },
+   {
+    "id": "F2",
+    "severity": "serious",
+    "text": "Static S¹ results use no circle; ℤ/4 or ℚ/ℤ give the same theorems."
+   },
+   {
+    "id": "F3",
+    "severity": "serious",
+    "text": "G1 verdict attacks the static foil, not the intended monodromic system."
+   },
+   {
+    "id": "F4",
+    "severity": "serious",
+    "text": "No proof system actually specified; arithmetic-to-T-part interface missing."
+   },
+   {
+    "id": "F5",
+    "severity": "serious",
+    "text": "Thm 2.3 has hidden restrictions and is nearly empty; a Kripke restatement."
+   },
+   {
+    "id": "F6",
+    "severity": "serious",
+    "text": "Thm 2.2 contradicts itself; S¹ versus [0,1] comparison uses two standards."
+   },
+   {
+    "id": "F7",
+    "severity": "serious",
+    "text": "Dynamic S¹ separations come from arbitrary real seeds, not from sentences."
+   },
+   {
+    "id": "F8",
+    "severity": "serious",
+    "text": "Thm 6.1 swaps consistency for Π₁-soundness, so it does not fully answer Q3."
+   }
+  ]
+ },
+ "rethink": {
+  "verdict": "Skepticism right, but plan lost the covering picture, overinvests in provability, and over-processes.",
+  "proposals": [
+   {
+    "n": 1,
+    "text": "Restore the geometric reading: solutions of affine systems as a covering over parameters."
+   },
+   {
+    "n": 2,
+    "text": "Close the provability track now, start the write-up, time-box O-4 with a Bacon kill test."
+   },
+   {
+    "n": 3,
+    "text": "Proportional verification: full cards only for key theorems, plus computational checks."
+   },
+   {
+    "n": 4,
+    "text": "Use GL's unique fixed points to explain why Gödel sentences have no monodromy."
+   },
+   {
+    "n": 5,
+    "text": "Fill missing neighbours: half-negation, Yablo, Deutsch's closed-timelike-curve fixed points."
+   },
+   {
+    "n": 6,
+    "text": "Cut process overhead: one status source, board at gates, fewer concurrent sessions."
+   },
+   {
+    "n": 7,
+    "text": "Re-pick Lean targets: Thm 2.1, cover theorem, Prop 5.3 before the Foundation bridge."
+   },
+   {
+    "n": 8,
+    "text": "Get one external human read of a two-page summary."
+   }
+  ]
+ },
+ "ledger": {
+  "rows": 40,
+  "byKind": [
+   {
+    "kind": "framing",
+    "count": 13
+   },
+   {
+    "kind": "definition",
+    "count": 9
+   },
+   {
+    "kind": "trusted code",
+    "count": 5
+   },
+   {
+    "kind": "policy",
+    "count": 4
+   },
+   {
+    "kind": "metatheory",
+    "count": 3
+   },
+   {
+    "kind": "axiom",
+    "count": 3
+   },
+   {
+    "kind": "trusted code + definition",
+    "count": 2
+   },
+   {
+    "kind": "definition / framing",
+    "count": 1
+   }
+  ],
+  "loadBearing": [
+   {
+    "id": "W5",
+    "text": "Escaping incompleteness needs a change of logic, not of semantics."
+   },
+   {
+    "id": "D5",
+    "text": "Connectives on S¹ decide S's logic; fixed by CORE §1, quantifiers still open."
+   },
+   {
+    "id": "D1",
+    "text": "Truth values are points of S¹; the only possible separation from ℤ/2 revision."
+   },
+   {
+    "id": "S1",
+    "text": "S¹ earns its place only if some theorem uses winding or continuity."
+   },
+   {
+    "id": "W8",
+    "text": "Proving S fails a Gödel hypothesis in Lean risks a type mismatch."
+   },
+   {
+    "id": "T4",
+    "text": "Foundation library's Gödel formalization must match the standard theorems."
+   }
+  ]
+ },
+ "explore": [
+  {
+   "file": "explore/berry.js",
+   "what": "Quantum truth object: Berry phase of the liar's fixed ray transported round a loop.",
+   "result": "Compares discrete Berry phase with predicted π(1 − cos θ); no result stated beyond the prediction."
+  },
+  {
+   "file": "explore/monodromy.js",
+   "what": "Polynomial semantics: tripled liar px³+x−1=0, roots tracked round branch points.",
+   "result": "Branch point at p = −4/27; biased majority truth-teller branches at a = 8/9."
+  },
+  {
+   "file": "explore/poly.js",
+   "what": "Shared helper: complex arithmetic and polynomial root finder.",
+   "result": "No result; utility module."
+  },
+  {
+   "file": "explore/quadratic.js",
+   "what": "Product semantics x ↦ 1 − p x²: period doubling, Boolean liar cycle, truth-teller on ℂ.",
+   "result": "Predicted doublings at p = 0.75, 1.25; z ↦ z² Julia set is the unit circle."
+  },
+  {
+   "file": "explore/spectral.js",
+   "what": "Affine circle systems: count periodic solutions, revision entropy, least chaotic paradox.",
+   "result": "Static solutions = |det(I−K)|; entropy = log Mahler measure, checked on the Fibonacci liar."
+  }
+ ],
+ "methods": [
+  {
+   "text": "Builds passing is the weakest check; only comparator against an independent Challenge file caught all fakes.",
+   "source": "insights/VIDEO-vthcxnTMSe4.md #1"
+  },
+  {
+   "text": "The statement author must not be the prover; freeze Challenge statements before proving.",
+   "source": "insights/VIDEO-vthcxnTMSe4.md #5"
+  },
+  {
+   "text": "Ban custom notation and macro overrides in statement files; add plain-words docstrings.",
+   "source": "insights/VIDEO-vthcxnTMSe4.md #3"
+  },
+  {
+   "text": "Use built-in lake comparator and lake check --paranoid as the second-kernel step.",
+   "source": "research/TOOLS.md §5"
+  },
+  {
+   "text": "Give Lean agents lean-lsp-mcp for goals and search instead of slow builds (needs user OK).",
+   "source": "research/TOOLS.md §5"
+  },
+  {
+   "text": "Turn the ledger into a statement graph with plain-language statements, kept apart from proofs.",
+   "source": "research/TOOLS.md §5"
+  },
+  {
+   "text": "Statements first; split known library results from new argument; keep a readable write-up.",
+   "source": "research/ALPOGE.md §4"
+  },
+  {
+   "text": "Compiling is not enough; report exactly what Lean covers and check novelty before claiming.",
+   "source": "research/MATHPOCALYPSE.md"
+  }
+ ],
+ "findingsLog": null
+}

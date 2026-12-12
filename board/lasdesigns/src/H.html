@@ -1,0 +1,39 @@
+<style>
+.strip{display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:6px 8px;border:1px solid var(--border-strong);border-radius:12px;background:var(--surface-2)}
+.clk{font-size:20px;font-weight:600}
+.cnts{display:flex;gap:4px}
+.cp{position:relative;display:inline-flex;align-items:center;gap:4px;padding:3px 7px 3px 3px;border-radius:999px;border:2px solid transparent;background:#fff;cursor:pointer;font-size:11px}
+.cp.working{border-color:#2563eb}.cp.needs{border-color:#b91c1c;background:#fff6f6}.cp.quiet{border:2px dashed #2563eb}.cp.failed{border-color:#3f3f46}.cp.idle{opacity:.6}
+.cp.sel{box-shadow:0 0 0 2px #1f1e1d33}
+.cp .ud{position:absolute;top:-2px;right:-2px}
+.mini{margin-top:8px}
+.mr{display:grid;grid-template-columns:48px minmax(0,1fr);gap:6px;align-items:center;height:12px}
+.mr .trk{height:12px}.mr .b-w,.mr .b-a,.mr .b-q{top:2px;height:8px}.mr .b-base{top:5px}.mr .b-pr{top:-3px;border-width:4px;border-top-width:6px;margin-left:-4px}
+.det{margin-top:8px;border-top:0.5px solid var(--border);padding-top:8px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr);gap:10px;font-size:12px}
+.det>div{min-width:0}
+.det .h{font-size:11px;color:var(--text-muted);margin-bottom:2px}
+</style>
+<div class="strip" id="st"></div>
+<div class="tb" style="margin-top:8px"><button id="lgb"><i class="ti ti-info-circle"></i> Legend</button><button id="mb" class="on"><i class="ti ti-history"></i> Last hour</button><button id="ib">Show idle</button><span class="sp"></span></div>
+<div class="lg" id="lg"></div>
+<div class="mini" id="mini"></div>
+<div id="det"></div>
+<script>
+let SEL = null, MINI = true, IDLE = false;
+const live = (u) => SES.filter((s) => s.first <= u && (stateAt(s, u) !== "idle" || IDLE && u - s.last < 3600e3)).sort((p, q) => { const o = { needs: 0, working: 1, quiet: 2, failed: 3, idle: 4 }; return o[stateAt(p, u)] - o[stateAt(q, u)] || q.first - p.first; });
+function draw() {
+  const u = Date.now(), L = live(u);
+  const n = (k) => SES.filter((s) => stateAt(s, u) === k).length, uns = DATA.artifacts.filter((A) => A.unseen).length;
+  $("st").innerHTML = `<span class="clk mono">${hm(u)}</span><span class="cnts">${n("needs") ? `<span class="pill p-needs"><i class="ti ti-hand-stop"></i>${n("needs") + DATA.artifacts.filter((A) => A.need).length}</span>` : ""}<span class="pill p-working">${n("working")} working</span>${n("quiet") ? `<span class="pill p-quiet">${n("quiet")} quiet</span>` : ""}${n("failed") ? `<span class="pill p-failed">${n("failed")} stopped</span>` : ""}<span class="pill" style="color:var(--text-accent)"><span class="ud"></span>${uns}</span></span>` +
+    L.map((s) => { const k = stateAt(s, u); return `<span class="cp ${k}${SEL === s.code ? " sel" : ""}" data-c="${s.code}" title="${esc(s.title)} · ${STN[k]} · ${esc(doingOf(s, u))}">${rob(s, 20)}<b style="color:${tc(s.topic)}">${esc(s.word)}</b><span class="mono code">${s.code}</span>${eventsOf(s, u).some((e) => AR[e.artifact].unseen) ? '<span class="ud"></span>' : ""}</span>`; }).join("");
+  $("st").querySelectorAll(".cp").forEach((e) => (e.onclick = () => { SEL = SEL === e.dataset.c ? null : e.dataset.c; draw(); }));
+  const a = u - 3600e3, b = u + 60e3;
+  $("mini").innerHTML = MINI ? L.map((s) => `<div class="mr"><span class="mono code" style="color:${tc(s.topic)}">${s.code}</span><div class="trk">${bars(s, a, b, u)}</div></div>`).join("") + `<div class="mr"><span></span><div class="ax mono">${axis(a, b)}</div></div>` : "";
+  const s = SEL && BY[SEL];
+  $("det").innerHTML = s ? (() => { const p = promptsOf(s, u).pop(), ev = eventsOf(s, u).slice(-3); return `<div class="det"><div><div class="h">doing now</div>${agName(s)} ${pill(stateAt(s, u))}<div style="margin-top:3px">${esc(doingOf(s, u))}</div></div><div><div class="h">from your prompt</div>${p ? `${hm(p.t)} “${esc(p.text)}”` : "–"}</div><div><div class="h">artifacts</div>${ev.map((e) => `<div><i class="ti ${KK[AR[e.artifact].kind][0]}"></i> ${esc(AR[e.artifact].name)} <span style="color:${SS[e.status][1]}">${SS[e.status][2]}</span></div>`).join("") || "none yet"}</div></div>`; })() : "";
+}
+$("mb").onclick = () => { MINI = !MINI; $("mb").classList.toggle("on", MINI); draw(); };
+$("ib").onclick = () => { IDLE = !IDLE; $("ib").classList.toggle("on", IDLE); draw(); };
+legend("lgb", "lg", () => [`<span>ring: <b style="color:#2563eb">working</b> · <b style="color:#b91c1c">needs you</b> · dashed: quiet · dark: stopped</span>`, `<span><span class="ud"></span> new result not seen</span>`, `<span>click an agent: what it does, your prompt, its artifacts</span>`, ...LEG_TOPIC()]);
+setInterval(draw, 1000); draw();
+</script>

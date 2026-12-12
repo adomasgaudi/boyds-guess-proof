@@ -1,0 +1,31 @@
+{
+ "for": "AgentTimeline-dvew.dc.html",
+ "forTitle": "Agent timeline",
+ "moved": "18:47",
+ "sections": [
+  {
+   "h": "What it says",
+   "items": [
+    "TEAM &amp; PROCESS · every agent so far · Vilnius time (UTC+2)"
+   ]
+  },
+  {
+   "h": "How to read it",
+   "items": [
+    "all times Vilnius"
+   ]
+  },
+  {
+   "h": "Sources and method",
+   "items": [
+    "Start = when the orchestrator launched the session · end = when its file was written or its result was reported · value from FINDINGS.md ratings"
+   ]
+  },
+  {
+   "h": "Caveats",
+   "items": [
+    "difficulty: not measured"
+   ]
+  }
+ ]
+}

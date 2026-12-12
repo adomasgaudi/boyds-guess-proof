@@ -1,0 +1,42 @@
+// Real data: start = session start in orchestrator transcript (UTC); end = deliverable written (file mtime) or orchestrator "done" message.
+// approx:true where the end is an upper bound or the start is inferred from the orchestrator message.
+const T=s=>{const [h,m,sec]=s.split(":").map(Number);return (h*60+m+(sec||0)/60);};
+module.exports={
+ now:"15:12:00",
+ axisFrom:"13:40:00", axisTo:"15:20:00",
+ agents:[
+ {name:"Plan",model:"Opus",start:"13:41:52",end:"13:45:20",src:["PLAN.md"],phase:"P0"},
+ {name:"Literature",model:"Opus",start:"13:48:18",end:"13:56:44",approx:true,src:["lit/LITMAP.md"],phase:"P0",ws:"A"},
+ {name:"Lean Setup",model:"Opus",start:"13:48:24",end:"14:29:56",src:["lean/README.md"],phase:"P0",ws:"B",note:"includes waiting for the install"},
+ {name:"Core Math (draft)",model:"Opus",start:"13:48:30",end:"13:56:31",src:["math/CORE.md"],shared:true,phase:"P0",ws:"H"},
+ {name:"Ledger seed",model:"Sonnet",start:"13:48:36",end:"13:56:44",approx:true,src:["ledger/LEDGER.md"],shared:true,phase:"P0",ws:"F"},
+ {name:"Board",model:"Opus",start:"13:56:30",end:null,src:[],phase:"ops"},
+ {name:"Strategy",model:"Opus",start:"13:57:13",end:"14:00:44",src:[],phase:"P0"},
+ {name:"Video Insights",model:"Opus",start:"14:00:31",end:"14:03:19",src:["insights/VIDEO-vthcxnTMSe4.md"],phase:"P0"},
+ {name:"Handoff",model:"Opus",start:"14:11:59",end:"14:14:07",src:["HANDOFF.md"],phase:"ops"},
+ {name:"Core Final",model:"Opus",start:"14:16:38",end:"14:28:10",approx:true,src:["math/CORE.md"],shared:true,phase:"P1",ws:"H"},
+ {name:"Lawvere Paper",model:"Opus",start:"14:16:38",end:"14:18:57",src:["math/LAWVERE.md"],phase:"P1",ws:"D"},
+ {name:"Review One",model:"Opus",start:"14:16:38",end:"14:30:37",src:["review/REVIEW-1-lit-core.md"],phase:"P1",ws:"G"},
+ {name:"Citation Check",model:"Opus",start:"14:16:38",end:"14:20:46",src:["lit/LITMAP.md"],shared:true,phase:"P1"},
+ {name:"Rethink One",model:"Opus",start:"14:17:08",end:"14:19:24",src:["rethink/RETHINK-1.md"],phase:"P1"},
+ {name:"Cover Geometry",model:"Opus",start:"14:21:52",end:"14:27:14",src:["math/COVER.md"],phase:"P1"},
+ {name:"O-4 Attempt",model:"Fable",start:"14:23:54",end:"14:38:42",src:["math/O4.md"],phase:"P1"},
+ {name:"Write-up Draft",model:"Opus",start:"14:24:02",end:"14:26:44",src:["WRITEUP.md"],phase:"P4"},
+ {name:"Research · Alpöge",model:"Opus",start:"14:27:56",end:"14:32:06",src:["research/ALPOGE.md"],phase:"research"},
+ {name:"Research · Mathpocalypse",model:"Opus",start:"14:27:56",end:"14:31:51",src:["research/MATHPOCALYPSE.md"],phase:"research"},
+ {name:"Research · Tools",model:"Opus",start:"14:27:56",end:"14:31:47",src:["research/TOOLS.md"],phase:"research"},
+ {name:"Review Fixes",model:"Opus",start:"14:32:32",end:"14:39:04",src:["review/REVIEW-1-response.md"],phase:"P1"},
+ {name:"Idea Explorer",model:"Opus",start:"14:32:42",end:"14:38:44",src:["explore/EXPLORE-1.md"],phase:"P1"},
+ {name:"Ledger Update",model:"Sonnet",start:"14:32:45",end:"14:33:32",src:["ledger/LEDGER.md"],shared:true,phase:"P1"},
+ {name:"Findings Log",model:"Opus",start:"14:34:17",end:"14:38:12",src:["FINDINGS.md"]},
+ {name:"Advice Audit",model:"Opus",start:"14:38:49",end:"14:42:30",src:["audit/ADVICE-AUDIT-1.md"]},
+ {name:"Prior Art Check",model:"Opus",start:"14:39:36",end:"14:45:43",src:["explore/PRIOR-ART-1.md"],note:"later redesigned the rating scale"},
+ {name:"Mandelbrot Liar",model:"Opus",start:"14:39:46",end:"15:01:00",src:["explore/MANDELBROT-LIAR.md"],note:"then the Lean tooling, from 16:53"},
+ {name:"Lehmer Paradox",model:"Opus",start:"14:39:56",end:null,src:["explore/LEHMER-PARADOX.md"],note:"report 16:54, now the Dimitrov constant test"},
+ {name:"Target Scout",model:"Opus",start:"14:41:14",end:null,src:["explore/TARGETS-1.md","explore/TARGETS-2.md"],note:"two shortlists, now the Weyl feasibility check"},
+ {name:"Post Draft",model:"Opus",start:"14:45:58",end:"14:57:07",src:["post/POST-DRAFT-1.md"]},
+ {name:"Docs Refresh",model:"Opus",start:"14:46:07",end:null,src:["HANDOFF.md","STRATEGY.md"],note:"docs, then the paper draft"},
+ {name:"Plan Explainer Deck",model:"Opus",start:"15:04:05",end:null,src:[]},
+ {name:"Math Record Deck",model:"Opus",start:"15:05:10",end:null,src:[]},
+ {name:"Mandelbrot Liar Deck",model:"Opus",start:"15:07:41",end:null,src:[]}
+ ],T};

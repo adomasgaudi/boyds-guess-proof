@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Notes · Findings PCA map</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;family=Geist+Mono:wght@400;500;600&amp;display=swap">
+<style>
+body{margin:0}
+.n p{margin:0}
+.n a{color:#60a5fa}
+.n ul,.n ol{margin:0;padding-left:18px}
+.n *{max-width:100%}
+/* notes style dark-1 */
+.nx, .nx *{scrollbar-color:#3a3a40 #0f0f10}
+.nx a{color:#60a5fa}
+.nx b, .nx strong{color:#f2f2f2}
+.nx code, .nx .mono{color:#f2f2f2}
+</style>
+</helmet>
+<div data-ds="lima-mc-1" data-notes-style="dark-1" class="nx" style="width: 100%; min-height: 1800px; box-sizing: border-box; padding: 24px 28px; background: #0f0f10; font-family: Geist, 'Helvetica Neue', system-ui, sans-serif; color: #b5b5ba; display: flex; flex-direction: column; gap: 20px; background-image: repeating-linear-gradient(135deg, #3a3a40 0 2px, transparent 2px 9px); background-size: 100% 16px; background-repeat: no-repeat; padding-top: 40px; box-shadow: inset 0 0 0 1px #26262a">
+<div style="display: flex; flex-direction: column; gap: 4px; border-bottom: 1px solid #26262a; padding-bottom: 10px">
+<div style="font-family: 'Geist Mono', monospace; font-size: 12px; line-height: 16px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: #b5b5ba">◀ Notes for the frame on the left</div>
+<div style="font-size: 16px; line-height: 22px; font-weight: 600; color: #f2f2f2">RESULTS · Findings PCA map</div>
+<div style="font-size: 11px; line-height: 15px; color: #b5b5ba">Built 02:35 Vilnius time, 10 Dec. The user, looking at the Findings grid, asked: "create a pca analysis map of all of these".</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px"><div style="font-size: 11px; line-height: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; font-family: 'Geist Mono', monospace; color: #b5b5ba">What it shows</div><div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba">One dot per row of the Findings grid: the <b>376 rows</b> it reads from <span class="mono">FINDINGS.md</span> plus its <b>8 outside examples</b> (RH in Lean, FLT in Lean, Grim 1993 …), <b>384 in all</b>. Shown by default: the 207 results of ours, as in the grid. Two toggles add our 93 records, checks and opinions (surprise "Not a result") and the 84 outside facts and examples. The map itself is computed once from all 384; toggles only hide dots.</div></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><div style="font-size: 11px; line-height: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; font-family: 'Geist Mono', monospace; color: #b5b5ba">Features (30 columns, 8 groups)</div><div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba"><ul><li><b>surprise</b>: METRICS.md level 0 (not a result) … 7 (Fields), as an ordinal number</li><li><b>proof level</b>: 1 Idea … 6 Lean multi-kernel</li><li><b>closeness</b>: 0 same theorem known … 3 nothing found; "not searched" and "not ours" get the mean of ours plus a not-searched flag</li><li><b>expert review</b>: none for any row, so this column drops out</li><li><b>ours vs outside</b>: 1 for outside facts and examples</li><li><b>area</b>: top folder of the source (explore, math, review, board, lean, lit, paper, other, outside)</li><li><b>kind</b>: FINDINGS.md kind column (proved, observed, external, negative, opinion, lean, restatement)</li><li><b>order found</b>: the finding number stands in for the date, which has only two values (8 and 9 Dec)</li><li><b>text</b>: TF-IDF of the finding text (631 words in 3+ rows and at most half of them, sublinear counts, rows scaled to length 1), reduced to 8 latent dimensions by SVD, so findings on similar topics sit near each other</li></ul></div></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><div style="font-size: 11px; line-height: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; font-family: 'Geist Mono', monospace; color: #b5b5ba">Method</div><div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba">Every column standardised (mean 0, sd 1); then each group scaled so it carries the same total variance, so nine area columns or eight text dimensions do not outweigh one ordinal scale. PCA by Jacobi eigen-decomposition of the covariance matrix. Signs fixed so right = higher proof level, up = higher surprise loading. Script: <span class="mono">board/pca/pca.js</span> → <span class="mono">pca.json</span>; frame: <span class="mono">board/pca/build.js</span>.</div></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><div style="font-size: 11px; line-height: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; font-family: 'Geist Mono', monospace; color: #b5b5ba">How much it explains</div><div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba"><b>PC1 23.8%</b>, <b>PC2 15.6%</b>, together 39.4%; then PC3 14.4%, PC4 7.7%. Baseline: each group's columns shuffled across rows independently, 20 times: PC1 mean 14.1% (best 15.0%), PC2 mean 13.2% (best 13.6%). So PC1 is real structure; PC2 is only a little above chance and should be read loosely.<br><br>What each axis is made of (share of its weight by group): PC1 proof level 40%, surprise 37%, kind 7%, order found 5%; PC2 order found 45%, ours vs outside 34%, kind 8%, area 6%.</div></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><div style="font-size: 11px; line-height: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; font-family: 'Geist Mono', monospace; color: #b5b5ba">Axis names</div><div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba"><b>Across</b>: proof level (r = 0.87) and surprise (r = 0.84) go together, against opinions and observations: "looser ↔ more formal and more surprising". <b>Up</b>: finding number (r = 0.75) against outside/external/literature rows and liar-logic wording: "earlier, liar logic and the literature ↔ later, our Dimitrov-constant work".</div></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><div style="font-size: 11px; line-height: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; font-family: 'Geist Mono', monospace; color: #b5b5ba">Groups</div><div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba">k-means with 6 groups on the two axes (30 restarts), named by reading the members and checked by their most common kind or area: <b>Outside literature and prior art</b> 37 (external 36, observed 1); <b>Proved: the Dimitrov-constant work</b> 95 (proved 63, lean 13); <b>Numerics, checks and board records</b> 72 (observed 65, negative 6); <b>Opinions, plans and verdicts</b> 43 (opinion 24, external 14); <b>Dead ends and corrections</b> 56 (negative 25, observed 15); <b>Early liar-logic theorems, mostly known</b> 81 (restatement 36, proved 35).</div></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><div style="font-size: 11px; line-height: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; font-family: 'Geist Mono', monospace; color: #b5b5ba">Headline results</div><div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba">Marked with a black ring and named in the right strip: Theorem J F269, Theorem J in Lean F342, 0.3794 reciprocal bound F306, Theorem K F305, Two-length Dubinin F270, Convexity of hedgehog capacity F282, He's inequality, Lean check F337, Doubled constant (F371) F371. All eight land in the top-right group, "Proved: the Dimitrov-constant work".</div></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><div style="font-size: 11px; line-height: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; font-family: 'Geist Mono', monospace; color: #b5b5ba">Caveats</div><div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba"><ul><li>The grades (surprise, proof level, closeness) are the board's own, made by AI agents; no expert has reviewed any row.</li><li>Two axes keep 39.4% of the variation: dots that look close can differ on what the map drops.</li><li>Weights per group are a choice; equal column weights would let area, kind and text dominate.</li></ul></div></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":440,"height":1800}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

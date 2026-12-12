@@ -1,0 +1,12 @@
+prompts 135 (pca.json 135), words 437 (pca.json 437)
+PC1: share 2.8072% vs 2.8072%  |corr| 1.00000000  PASS
+PC2: share 2.5423% vs 2.5423%  |corr| 1.00000000  PASS
+PC3: share 2.4054% vs 2.4054%  |corr| 1.00000000  PASS
+PC4: share 2.2635% vs 2.2635%  |corr| 1.00000000  PASS
+PC5: share 2.1761% vs 2.1761%  |corr| 1.00000000  PASS
+shuffled PC1: mean 1.83%, max 1.99%  (real 2.81%)
+shuffled PC2: mean 1.70%, max 1.81%  (real 2.54%)
+shuffled PC3: mean 1.61%, max 1.68%  (real 2.41%)
+shuffled PC4: mean 1.54%, max 1.61%  (real 2.26%)
+shuffled PC5: mean 1.49%, max 1.59%  (real 2.18%)
+ALL PASS

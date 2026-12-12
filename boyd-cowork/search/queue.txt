@@ -1,0 +1,14 @@
+# W1b queue (12 Dec): d  B  units.  B tailored: just above the best known G at that degree, so the run certifies the exact minimum.
+31 2.0001 1   # prime: is the minimum exactly 2 ?
+30 2.1 1      # complete list G <= 2.1 (min is theta^(3/2))
+33 1.5248 1   # min = theta^(3/2) expected (x^33 - x^22 + 1): run shows nothing below
+32 1.7918 1   # candidate P8(x^4), G = house(P8)^8 = 1.791729...
+36 1.5248 1
+35 1.7754 1   # candidate P5(x^7), G = 1.775323...
+34 1.9259 1   # candidate P17(x^2), G = 1.925798...
+37 2.0001 1   # prime
+39 1.5248 1
+38 1.9729 1   # candidate P19(x^2), G = 1.972890...
+40 1.7754 1   # candidate P5(x^8)
+41 1.5248 1
+42 1.5248 1

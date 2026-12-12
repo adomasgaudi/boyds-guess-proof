@@ -1,0 +1,197 @@
+{
+ "scenes": [
+  {
+   "id": "title",
+   "start": 0
+  },
+  {
+   "id": "layers",
+   "start": 7.845
+  },
+  {
+   "id": "fresh",
+   "start": 29.434
+  },
+  {
+   "id": "checks",
+   "start": 37.822
+  },
+  {
+   "id": "visible",
+   "start": 47.083
+  },
+  {
+   "id": "wrong1",
+   "start": 55.526
+  },
+  {
+   "id": "wrong2",
+   "start": 72.876
+  },
+  {
+   "id": "limits",
+   "start": 88.723
+  },
+  {
+   "id": "close",
+   "start": 106.204
+  },
+  {
+   "id": "end",
+   "start": 115.016
+  }
+ ],
+ "lines": [
+  {
+   "scene": "title",
+   "start": 0.6,
+   "end": 4.62,
+   "cap": "A way to run a team of AI agents, with one person in charge."
+  },
+  {
+   "scene": "title",
+   "start": 4.94,
+   "end": 7.545,
+   "cap": "Every rule in it came from something that went wrong."
+  },
+  {
+   "scene": "layers",
+   "start": 8.145,
+   "end": 11.227,
+   "cap": "Every agent is a session you can see in the sidebar."
+  },
+  {
+   "scene": "layers",
+   "start": 11.547,
+   "end": 16.925,
+   "cap": "At the top, the executive orchestrator. It talks to the person, and does no task work."
+  },
+  {
+   "scene": "layers",
+   "start": 17.245,
+   "end": 20.782,
+   "cap": "Below it, two general orchestrators. They only delegate."
+  },
+  {
+   "scene": "layers",
+   "start": 21.102,
+   "end": 26.95,
+   "cap": "Senior workers take one task each, and cut long ones into short pieces for junior workers."
+  },
+  {
+   "scene": "layers",
+   "start": 27.27,
+   "end": 29.134,
+   "cap": "Junior workers start nobody."
+  },
+  {
+   "scene": "fresh",
+   "start": 29.734,
+   "end": 33.524,
+   "cap": "One task per agent: every new task goes to a fresh agent."
+  },
+  {
+   "scene": "fresh",
+   "start": 33.844,
+   "end": 37.522,
+   "cap": "When it is done, the agent writes a handoff file, and is archived."
+  },
+  {
+   "scene": "checks",
+   "start": 38.122,
+   "end": 43.402,
+   "cap": "Every brief has a check loop: a pass or fail test, repeated until nothing fails."
+  },
+  {
+   "scene": "checks",
+   "start": 43.722,
+   "end": 46.783,
+   "cap": "And no hidden subagents. Every worker is visible."
+  },
+  {
+   "scene": "visible",
+   "start": 47.383,
+   "end": 50.781,
+   "cap": "Replies are a few short lines, with one widget to click."
+  },
+  {
+   "scene": "visible",
+   "start": 51.101,
+   "end": 55.226,
+   "cap": "The rest lives in files, on a rules board, and on a live timeline."
+  },
+  {
+   "scene": "wrong1",
+   "start": 55.826,
+   "end": 57.971,
+   "cap": "What went wrong, and the rule that fixed it."
+  },
+  {
+   "scene": "wrong1",
+   "start": 58.291,
+   "end": 63.77,
+   "cap": "Agents got task after task, until their context filled up. Fix: fresh agents."
+  },
+  {
+   "scene": "wrong1",
+   "start": 64.09,
+   "end": 68.167,
+   "cap": "Hidden subagents made work invisible. Fix: none, anywhere."
+  },
+  {
+   "scene": "wrong1",
+   "start": 68.487,
+   "end": 72.576,
+   "cap": "An agent reported done with parts untouched. Fix: check loops."
+  },
+  {
+   "scene": "wrong2",
+   "start": 73.176,
+   "end": 77.953,
+   "cap": "Long replies went unread. Fix: short replies, and one clean widget."
+  },
+  {
+   "scene": "wrong2",
+   "start": 78.273,
+   "end": 83.023,
+   "cap": "One orchestrator could not follow a flat list of agents. Fix: the layers."
+  },
+  {
+   "scene": "wrong2",
+   "start": 83.343,
+   "end": 88.423,
+   "cap": "Orchestrators started as many agents as allowed. Fix: one agent per task."
+  },
+  {
+   "scene": "limits",
+   "start": 89.023,
+   "end": 95.689,
+   "cap": "The app has limits too. A session can start others only in its first turn, or in a turn the person begins."
+  },
+  {
+   "scene": "limits",
+   "start": 96.009,
+   "end": 101.08,
+   "cap": "Only about 5 run at once per starter, and a shared page takes about 200 updates a day."
+  },
+  {
+   "scene": "limits",
+   "start": 101.4,
+   "end": 105.904,
+   "cap": "Agents' browsers are not signed in, so only the person sees the live board."
+  },
+  {
+   "scene": "close",
+   "start": 106.504,
+   "end": 110.232,
+   "cap": "None of this is finished. The rules change with each new problem."
+  },
+  {
+   "scene": "close",
+   "start": 110.552,
+   "end": 114.716,
+   "cap": "The rules board, the rules file and the live timeline are linked below."
+  }
+ ],
+ "total": 118.116
+}

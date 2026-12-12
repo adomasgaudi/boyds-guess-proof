@@ -1,0 +1,1 @@
+Here is the general version. Take any proof system, in any logic. Ask only that a computer can list its theorems, and that it never proves a false statement of the simplest universal kind. Then it misses a true one. The true ones cannot be listed, because that would solve the halting problem. The logic plays no role. This is Kleene and Post's work, restated, and proved on paper.

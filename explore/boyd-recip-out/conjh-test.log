@@ -1,0 +1,2 @@
+max |mean-value identity error| = 3.24e-06
+min slack of J_G over random charts = 1.3085 (N, n, max h) = (np.int64(2), 1.0462452303491097, np.float64(2.1047190371330418))

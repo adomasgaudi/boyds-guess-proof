@@ -1,0 +1,41 @@
+<style>
+.sec{margin-bottom:12px}
+.sh{font-size:12px;font-weight:600;display:flex;gap:6px;align-items:center;padding:4px 0;border-bottom:1px solid currentColor;margin-bottom:4px;cursor:pointer}
+.it{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.4fr) auto;gap:10px;align-items:center;padding:6px 4px;border-bottom:0.5px solid var(--border);cursor:pointer}
+.it:hover{background:var(--fill-ghost-hover)}
+.wh{font-size:12px;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tm{font-size:11px;color:var(--text-muted);white-space:nowrap}
+.ch3{grid-column:1/4;display:grid;grid-template-columns:minmax(0,1fr) 18px minmax(0,1fr) 18px minmax(0,1fr);gap:4px;align-items:start;font-size:11px;padding:6px 0 2px}
+.ch3>div{background:var(--surface-2);border-radius:8px;padding:5px 7px;min-width:0}
+.ch3 .ar{color:var(--text-muted);text-align:center;padding-top:6px}
+button.sm{font-size:11px;padding:1px 8px}
+</style>
+<div class="tb"><button id="lgb"><i class="ti ti-info-circle"></i> Legend</button><span class="sp"></span><span id="cnt"></span></div>
+<div class="lg" id="lg"></div>
+<div id="secs"></div>
+<div class="ctl" id="ctl"></div>
+<script>
+const OPEN = new Set(), SEEN = new Set(), FOLD = new Set(["done"]);
+function chain(s, A, u) {
+  const p = promptsOf(s, u).pop(), ev = eventsOf(s, u).filter((e) => !A || e.artifact === A.id).slice(-3);
+  return `<div class="ch3"><div><i class="ti ti-user"></i> ${p ? `${hm(p.t)} <b>${esc(p.title)}</b><br>“${esc(p.text)}”` : "no prompt of yours"}</div><div class="ar"><i class="ti ti-chevron-right"></i></div><div>${agName(s)}<span class="sub" style="display:block;white-space:normal">${esc(doingOf(s, u))}</span></div><div class="ar"><i class="ti ti-chevron-right"></i></div><div>${ev.map((e) => `<div><i class="ti ${SS[e.status][0]}" style="color:${SS[e.status][1]}"></i> ${esc(AR[e.artifact].name)}: ${esc(e.note)}</div>`).join("") || "no artifact yet"}</div></div>`;
+}
+function draw() {
+  const u = U();
+  const items = [];
+  // needs you: questions, then artifacts that wait on you
+  SES.filter((s) => stateAt(s, u) === "needs").forEach((s) => items.push(["needs", s, null, "asks you a question", "since " + hm((s.hist.filter((h) => h[0] <= u).pop() || [u])[0])]));
+  DATA.artifacts.filter((A) => A.need).forEach((A) => { const e = DATA.events.filter((x) => x.artifact === A.id && x.t <= u).pop(); if (e) items.push(["needs", BY[e.agent], A, A.name + ": " + A.need, hm(e.t)]); });
+  DATA.artifacts.filter((A) => A.unseen && !SEEN.has(A.id)).forEach((A) => { const e = DATA.events.filter((x) => x.artifact === A.id && x.t <= u).pop(); if (e) items.push(["new", BY[e.agent], A, A.name + " · " + e.note, hm(e.t)]); });
+  SES.filter((s) => ["working", "quiet"].includes(stateAt(s, u))).forEach((s) => items.push([stateAt(s, u) === "quiet" ? "stuck" : "work", s, null, doingOf(s, u), dur(u - (s.hist.filter((h) => h[0] <= u).pop() || [s.first])[0])]));
+  SES.filter((s) => stateAt(s, u) === "failed").forEach((s) => { const e = eventsOf(s, u).pop(); items.push(["stuck", s, AR[e.artifact], AR[e.artifact].name + ": " + e.note, hm(e.t)]); });
+  SES.filter((s) => stateAt(s, u) === "idle" && u - s.last < 2 * 3600e3).forEach((s) => items.push(["done", s, null, doingOf(s, u), hm(s.last)]));
+  const SEC = [["needs", "Needs you", "ti-hand-stop", "#b91c1c"], ["new", "New results you have not seen", "ti-circle-plus", "#245fb0"], ["work", "Working now", "ti-refresh", "#2563eb"], ["stuck", "Quiet, failed or stopped", "ti-ban", "#3f3f46"], ["done", "Finished, nothing for you (last 2 h)", "ti-check", "#5e5d59"]];
+  $("secs").innerHTML = SEC.map(([k, t, ic, c]) => { const l = items.filter((x) => x[0] === k); return `<div class="sec"><div class="sh" data-s="${k}" style="color:${c}"><i class="ti ${FOLD.has(k) ? "ti-chevron-right" : "ti-chevron-down"}"></i><i class="ti ${ic}"></i>${t} · ${l.length}</div>${FOLD.has(k) ? "" : l.map(([, s, A, w, tm], i) => { const id = k + i; return `<div class="it" data-i="${id}"><div>${agName(s)}</div><div class="wh" title="${esc(w)}">${A ? `<i class="ti ${KK[A.kind][0]}"></i> ` : ""}${esc(w)}</div><div class="tm mono">${tm}${k === "new" ? ` <button class="sm" data-seen="${A.id}">seen</button>` : ""}</div>${OPEN.has(id) ? chain(s, A, u) : ""}</div>`; }).join("") || '<div class="tm" style="padding:4px">none</div>'}</div>`; }).join("");
+  $("secs").querySelectorAll(".sh").forEach((e) => (e.onclick = () => { const k = e.dataset.s; FOLD.has(k) ? FOLD.delete(k) : FOLD.add(k); draw(); }));
+  $("secs").querySelectorAll(".it").forEach((e) => (e.onclick = (ev) => { const sb = ev.target.closest("[data-seen]"); if (sb) { SEEN.add(sb.dataset.seen); draw(); return; } const i = e.dataset.i; OPEN.has(i) ? OPEN.delete(i) : OPEN.add(i); draw(); }));
+  $("cnt").innerHTML = `<span style="color:#b91c1c">${items.filter((x) => x[0] === "needs").length} need you</span> · <span class="ud"></span> ${items.filter((x) => x[0] === "new").length} unseen`;
+}
+legend("lgb", "lg", () => [`<span><i class="ti ti-hand-stop" style="color:#b91c1c"></i> waiting on your answer or decision</span>`, `<span><i class="ti ti-circle-plus" style="color:#245fb0"></i> result you have not opened; “seen” clears it</span>`, `<span>click a row: your prompt → agent → artifact</span>`, ...LEG_KIND(), ...LEG_TOPIC()]);
+ctl("ctl", draw, []); draw();
+</script>

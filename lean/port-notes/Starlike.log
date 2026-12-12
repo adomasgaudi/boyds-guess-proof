@@ -1,0 +1,95 @@
+⚠ [18250/18253] Replayed Vendor.MlgrahamDimitrov.CircleProduct
+warning: Vendor\MlgrahamDimitrov\CircleProduct.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Vendor/MlgrahamDimitrov/CircleProduct.lean:106:19: Variable name `hzs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hzs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Vendor/MlgrahamDimitrov/CircleProduct.lean:128:71: Variable name `hz₀` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hz₀
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Vendor/MlgrahamDimitrov/CircleProduct.lean:275:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Vendor/MlgrahamDimitrov/CircleProduct.lean:286:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Vendor/MlgrahamDimitrov/CircleProduct.lean:332:51: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Vendor/MlgrahamDimitrov/CircleProduct.lean:342:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Vendor/MlgrahamDimitrov/CircleProduct.lean:347:17: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Vendor/MlgrahamDimitrov/CircleProduct.lean:365:13: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Vendor/MlgrahamDimitrov/CircleProduct.lean:389:17: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [18251/18253] Ran Vendor.MlgrahamDimitrov.CircleProduct:irArts
+warning: Vendor\MlgrahamDimitrov\CircleProduct.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✖ [18252/18253] Building Vendor.MlgrahamDimitrov.Starlike (55s)
+warning: Vendor\MlgrahamDimitrov\Starlike.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+trace: .> LEAN_PATH=C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\batteries\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\Qq\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\aesop\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\proofwidgets\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\importGraph\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\LeanSearchClient\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\plausible\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\MD4Lean\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\BibtexQuery\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\UnicodeBasic\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\Cli\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\leansqlite\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\mathlib\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\doc-gen4\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\Foundation\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\build\lib\lean c:\Users\fresh prince\.elan\toolchains\leanprover--lean4---v4.36.0\bin\lean.exe C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\Vendor\MlgrahamDimitrov\Starlike.lean -o C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\build\lib\lean\Vendor\MlgrahamDimitrov\Starlike.olean -i C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\build\lib\lean\Vendor\MlgrahamDimitrov\Starlike.ilean -c C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\build\ir\Vendor\MlgrahamDimitrov\Starlike.c --setup C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\build\ir\Vendor\MlgrahamDimitrov\Starlike.setup.json --json
+error: Vendor/MlgrahamDimitrov/Starlike.lean:74:16: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+error: Vendor/MlgrahamDimitrov/Starlike.lean:78:4: (deterministic) timeout at `«tactic execution»`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+error: Vendor/MlgrahamDimitrov/Starlike.lean:49:0: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+error: Vendor/MlgrahamDimitrov/Starlike.lean:83:8: (kernel) unknown constant 'LeanEval.Starlike.hasDerivAt_logSum'
+info: Vendor/MlgrahamDimitrov/Starlike.lean:250:2: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+warning: Vendor/MlgrahamDimitrov/Starlike.lean:246:29: Variable name `hρ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hρ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+error: Vendor/MlgrahamDimitrov/Starlike.lean:295:8: (kernel) unknown constant 'LeanEval.Starlike.hasDerivAt_logSum'
+warning: Vendor/MlgrahamDimitrov/Starlike.lean:429:21: Variable name `hzs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hzs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+error: Vendor/MlgrahamDimitrov/Starlike.lean:435:8: (kernel) unknown constant 'LeanEval.Starlike.hasDerivAt_logSum'
+Some required targets logged failures:
+- Vendor.MlgrahamDimitrov.Starlike
+error: build failed

@@ -1,0 +1,587 @@
+<!doctype html><html><head><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet"><style>*{margin:0;padding:0} html{zoom:0.5} /* Marks & Channels tokens (light first; dark used for statement slides) */
+:root {
+  --surface: #fbfaf7;
+  --surface-raised: #ffffff;
+  --ink: #1b1c20;
+  --ink-muted: #575a63;
+  --rule: #d8d6cf;
+  --grid: #ebe9e3;
+  --context: #c4c2bb;
+  --cat-1: #0072b2;
+  --cat-2: #e69f00;
+  --cat-3: #009e73;
+  --cat-4: #d55e00;
+  --cat-5: #56b4e9;
+  --seq-1: #e3eef8;
+  --seq-2: #a9cde6;
+  --seq-5: #0b4a86;
+  --dark-surface: #141519;
+  --dark-raised: #1c1d22;
+  --dark-ink: #ecebe6;
+  --dark-muted: #a2a4ac;
+  --dark-rule: #34363d;
+  --dark-cat-1: #4aa8e0;
+  --dark-cat-2: #f0b23a;
+  --font-sans: 'Inter', 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: 'IBM Plex Mono', 'Courier New', monospace;
+}
+
+body { font-family: var(--font-sans); color: var(--ink); }
+
+section {
+  counter-increment: page;
+  background: var(--surface);
+  color: var(--ink);
+  padding: 128px 128px 160px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  font-family: var(--font-sans);
+}
+section.dark { background: var(--dark-surface); color: var(--dark-ink); }
+
+.eyebrow { font-family: var(--font-mono); font-size: 24px; font-weight: 500; color: var(--cat-1); letter-spacing: 2px; text-transform: uppercase; }
+.dark .eyebrow { color: var(--dark-cat-1); }
+h1 { font-size: 96px; font-weight: 700; line-height: 1.05; letter-spacing: -2px; }
+h2 { font-size: 56px; font-weight: 700; line-height: 1.1; letter-spacing: -1px; width: 1664px; }
+h3 { font-size: 36px; font-weight: 600; line-height: 1.2; }
+p { font-size: 28px; line-height: 1.4; }
+.lead { font-size: 36px; line-height: 1.35; color: var(--ink-muted); width: 1300px; }
+.dark .lead { color: var(--dark-muted); }
+.muted { color: var(--ink-muted); }
+.dark .muted { color: var(--dark-muted); }
+.small { font-size: 24px; line-height: 1.35; color: var(--ink-muted); }
+.dark .small { color: var(--dark-muted); }
+.math { font-family: var(--font-mono); font-size: 32px; font-weight: 500; }
+.big-math { font-family: var(--font-mono); font-size: 56px; font-weight: 500; }
+
+.head { display: flex; flex-direction: column; gap: 16px; }
+.row { display: flex; gap: 48px; align-items: flex-start; }
+.col { display: flex; flex-direction: column; gap: 20px; }
+.grow { flex: 1; }
+
+.card { background: var(--surface-raised); border: 2px solid var(--rule); border-radius: 6px; padding: 32px 36px; display: flex; flex-direction: column; gap: 14px; }
+.dark .card { background: var(--dark-raised); border-color: var(--dark-rule); }
+.card .tag { font-family: var(--font-mono); font-size: 24px; font-weight: 500; color: var(--ink-muted); }
+.dark .card .tag { color: var(--dark-muted); }
+.card.blue { border-top: 10px solid var(--cat-1); }
+.card.orange { border-top: 10px solid var(--cat-2); }
+.card.grey { border-top: 10px solid var(--context); }
+.card.ink { border-top: 10px solid var(--ink); }
+
+.verdict { font-size: 30px; font-weight: 600; line-height: 1.35; padding: 20px 28px; border-left: 8px solid var(--cat-1); background: var(--seq-1); width: 1300px; }
+.verdict.closed { border-left-color: var(--ink-muted); background: var(--grid); }
+
+.footer { position: absolute; left: 128px; bottom: 64px; width: 1300px; font-family: var(--font-mono); font-size: 24px; color: var(--ink-muted); }
+.dark .footer { color: var(--dark-muted); }
+
+.vo { position: absolute; left: 1536px; top: 808px; width: 256px; height: 144px; border-radius: 6px; object-fit: cover; }
+
+.stat { font-family: var(--font-mono); font-size: 72px; font-weight: 500; line-height: 1; }
+.stat-label { font-size: 24px; color: var(--ink-muted); }
+
+table { font-size: 26px; color: var(--ink); }
+.dark table { color: var(--dark-ink); }
+
+.pill { font-family: var(--font-mono); font-size: 24px; font-weight: 500; padding: 6px 16px; border-radius: 6px; background: var(--grid); color: var(--ink); align-self: flex-start; }
+.pill.blue { background: var(--seq-1); color: var(--seq-5); }
+.pill.orange { background: #fbe9c4; color: #6b4700; }
+.pill.dead { background: #f6dccb; color: #7a3300; }
+
+@keyframes rise { from { opacity: 0; transform: translate(0px, 24px); } to { opacity: 1; transform: translate(0px, 0px); } }
+.in { animation: rise 500ms ease-out both; animation-delay: calc(var(--i, 0) * 120ms); }
+
+/* 2026-12-09 update: labels and bars */
+.pill.notours { background: transparent; border: 2px dashed var(--ink-muted); color: var(--ink); }
+.dark .pill { background: var(--dark-rule); color: var(--dark-ink); }
+.dark .pill.dead { background: #5a2a10; color: #f6dccb; }
+.bars { display: flex; flex-direction: column; gap: 14px; }
+.bar-row { display: flex; align-items: center; gap: 20px; }
+.bar-row .who { width: 470px; font-size: 24px; line-height: 1.25; }
+.bar-row .bar { height: 40px; border-radius: 3px; }
+.bar-row .val { font-family: var(--font-mono); font-size: 26px; font-weight: 500; width: 110px; }
+.bar-row .lab { font-size: 24px; color: var(--ink-muted); }
+.bar.ours { background: var(--cat-1); }
+.bar.beaten { background: var(--seq-2); }
+.bar.other { background: transparent; border: 2px dashed var(--ink-muted); }
+.bar.known { background: var(--context); }
+.score td, .score th { padding: 6px 16px 6px 0; text-align: left; vertical-align: top; }
+.score th { font-family: var(--font-mono); font-size: 24px; font-weight: 500; color: var(--ink-muted); border-bottom: 2px solid var(--rule); }
+.score td { border-bottom: 1px solid var(--grid); }
+ .vo{background:#333}</style></head><body><section style="position:relative;width:1920px;height:1080px;overflow:hidden;margin:0 0 40px 0;outline:2px solid #999" id="cover" class="dark" data-transition="fade" style="justify-content:center;">
+<svg aria-label="A circle of truth values: true at the top, false at the bottom, and a half-turn arrow taking one to the other" width="560" height="560" viewBox="0 0 560 560" style="position:absolute; left:1232px; top:180px; width:560px; height:560px;">
+<circle cx="280" cy="280" r="200" fill="none" stroke="#34363d" stroke-width="4"/>
+<path d="M 330 86 A 200 200 0 0 1 330 474" fill="none" stroke="#4aa8e0" stroke-width="6"/>
+<path d="M 330 474 l 26 -4 l -14 24 z" fill="#4aa8e0"/>
+<circle cx="280" cy="80" r="22" fill="#ecebe6"/>
+<circle cx="280" cy="480" r="22" fill="none" stroke="#ecebe6" stroke-width="6"/>
+</svg>
+<p class="small" style="position:absolute; left:1440px; top:170px; width:260px;">true</p>
+<p class="small" style="position:absolute; left:1440px; top:700px; width:260px;">false</p>
+<p class="small" style="position:absolute; left:1400px; top:440px; width:240px; color:#4aa8e0;">“not” = half-turn</p>
+<p id="uc-mark" style="position:absolute; left:128px; top:56px; font-family:var(--font-mono); font-size:24px; color:#f0b23a; border:2px dashed #f0b23a; border-radius:6px; padding:6px 14px;">Under construction: Deck - Update Plan, 19:43 Vilnius</p>
+<div class="head" style="width:1050px;">
+<p class="eyebrow in" style="--i:0;">Gödel × Monodromy · the plan · updated 9 Dec 2026</p>
+<h1 class="in" style="--i:1;">Is Gödel’s theorem an accident of true and false?</h1>
+<p class="lead in" style="--i:2; width:1000px;">Short answer: no. The search moved to number theory and found a new inequality, checked in Lean.</p>
+<p class="pill dead in" style="--i:3;">No human mathematician has checked any of this</p>
+</div>
+<p class="footer">Narration plays by itself in Present mode.</p>
+<img class="vo" src="/_blob/12d211ef84bb657e0de362908cb137bc" data-video="/_blob/d790b4408caef6a9dbc4e43611f6bc17" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+
+</section>
+
+<section style="position:relative;width:1920px;height:1080px;overflow:hidden;margin:0 0 40px 0;outline:2px solid #999" id="question">
+<div class="head">
+<p class="eyebrow">The starting question</p>
+<h2>What if truth were a point on a circle?</h2>
+</div>
+<div class="row" style="gap:64px; align-items:stretch;">
+<div class="card grey grow">
+<p class="tag">usual logic · two values</p>
+<svg aria-label="Two dots, true and false, with arrows showing that not swaps them" width="600" height="220" viewBox="0 0 600 220" style="width:600px; height:220px;">
+<circle cx="120" cy="110" r="34" fill="#1b1c20"/>
+<circle cx="480" cy="110" r="34" fill="none" stroke="#1b1c20" stroke-width="6"/>
+<path d="M 170 80 Q 300 20 430 80" fill="none" stroke="#575a63" stroke-width="4"/>
+<path d="M 430 140 Q 300 200 170 140" fill="none" stroke="#575a63" stroke-width="4"/>
+<path d="M 430 80 l -22 -2 l 12 -16 z" fill="#575a63"/>
+<path d="M 170 140 l 22 2 l -12 16 z" fill="#575a63"/>
+</svg>
+<p>1 or 0. “Not” swaps them: <span style="font-family:'IBM Plex Mono', monospace;">x ↦ 1 − x</span></p>
+</div>
+<div class="card blue grow">
+<p class="tag">the proposal · a circle of values</p>
+<svg aria-label="A circle of truth values; not rotates every point by half a turn" width="600" height="220" viewBox="0 0 600 220" style="width:600px; height:220px;">
+<circle cx="300" cy="110" r="90" fill="none" stroke="#a9cde6" stroke-width="6"/>
+<circle cx="300" cy="20" r="16" fill="#1b1c20"/>
+<circle cx="300" cy="200" r="16" fill="none" stroke="#1b1c20" stroke-width="5"/>
+<circle cx="390" cy="110" r="12" fill="#0072b2"/>
+<circle cx="210" cy="110" r="12" fill="#0072b2"/>
+<path d="M 330 26 A 90 90 0 0 1 330 194" fill="none" stroke="#0072b2" stroke-width="5"/>
+</svg>
+<p>Any angle. “Not” is a half-turn: <span style="font-family:'IBM Plex Mono', monospace;">x ↦ x + ½</span></p>
+</div>
+</div>
+<p class="small" style="width:1350px;">Monodromy (Greek “single course”): what changes after one loop, as √z changes sign. The hope: paradoxes loop instead of breaking.</p>
+<img class="vo" src="/_blob/804f07cf444e2b17ff8782c9b62c20e7" data-video="/_blob/db0c20ed5a59cbefa065f1869daea335" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+
+</section>
+
+<section style="position:relative;width:1920px;height:1080px;overflow:hidden;margin:0 0 40px 0;outline:2px solid #999" id="liar">
+<div class="head">
+<p class="eyebrow">The test case</p>
+<h2>The liar has no fixed value, only a rhythm</h2>
+</div>
+<div class="row" style="gap:72px;">
+<div class="col" style="width:760px;">
+<p class="big-math">L = “L is false”</p>
+<p>A value v for L must satisfy <b>v = not v</b>.</p>
+<div class="card">
+<p class="tag">two values</p>
+<p class="math">v = 1 − v  ⇒  v = ½ ∉ {0, 1}</p>
+<p class="tag" style="margin-top:12px;">circle</p>
+<p class="math">x = x + ½  (mod 1)  ⇒  0 = ½</p>
+<p class="small">No solution either way.</p>
+</div>
+</div>
+<div class="col grow">
+<p class="tag" style="font-family:'IBM Plex Mono', monospace; font-size:24px; color:#575a63;">revision: guess, re-evaluate, repeat</p>
+<svg aria-label="A row of revision stages alternating true, false, true, false" width="760" height="200" viewBox="0 0 760 200" style="width:760px; height:200px;">
+<line x1="40" y1="100" x2="720" y2="100" stroke="#d8d6cf" stroke-width="2"/>
+<circle cx="60" cy="100" r="30" fill="#1b1c20"/>
+<circle cx="200" cy="100" r="30" fill="#fbfaf7" stroke="#1b1c20" stroke-width="6"/>
+<circle cx="340" cy="100" r="30" fill="#1b1c20"/>
+<circle cx="480" cy="100" r="30" fill="#fbfaf7" stroke="#1b1c20" stroke-width="6"/>
+<circle cx="620" cy="100" r="30" fill="#1b1c20"/>
+</svg>
+<p class="math" style="width:760px;">1, 0, 1, 0, 1, …</p>
+<p style="width:760px;">Truth by stages flips forever. Known as <b>revision theory</b> (Gupta, Belnap, Herzberger, 1980s).</p>
+</div>
+</div>
+<img class="vo" src="/_blob/b846129ff10b62d3d4a8a00655911129" data-video="/_blob/d69ee7a4dbe6ffee8d76b39cebca563b" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+
+</section>
+
+<section style="position:relative;width:1920px;height:1080px;overflow:hidden;margin:0 0 40px 0;outline:2px solid #999" id="twoq">
+<div class="head">
+<p class="eyebrow">A distinction the plan kept all the way</p>
+<h2>True and provable are different questions</h2>
+</div>
+<div class="row" style="gap:48px; align-items:stretch;">
+<div class="card blue grow">
+<p class="tag">truth track · Tarski</p>
+<p class="math">L ↔ ¬True(⌜L⌝)</p>
+<p><b>The liar is a paradox.</b> New truth values <i>can</i> help here.</p>
+</div>
+<div class="card orange grow">
+<p class="tag">provability track · Gödel</p>
+<p class="math">G ↔ ¬Prov(⌜G⌝)</p>
+<p><b>Gödel’s sentence is not a paradox.</b> It is true in ℕ, and unprovable. New truth values cannot touch it.</p>
+</div>
+</div>
+<p class="small" style="width:1350px;">⌜L⌝ = the code number of a sentence.</p>
+<img class="vo" src="/_blob/f0d5f475ecc9f305e05c1b62cb27eb7a" data-video="/_blob/c2b5fb6d75bbfd24ff223bc6ebdc61c7" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+
+</section>
+
+<section style="position:relative;width:1920px;height:1080px;overflow:hidden;margin:0 0 40px 0;outline:2px solid #999" id="method">
+<div class="head">
+<p class="eyebrow">How the work was done</p>
+<h2>AI agents, one proof checker, and no human referee yet</h2>
+</div>
+<div class="row" style="gap:40px; align-items:stretch;">
+<div class="card ink grow">
+<x-icon name="Users" style="width:56px; height:56px; color:#1b1c20;"></x-icon>
+<h3>AI agents</h3>
+<p>One job each: reading, maths, Lean, a ledger of assumptions, hostile review.</p>
+</div>
+<div class="card blue grow">
+<x-icon name="Verified" style="width:56px; height:56px; color:#0072b2;"></x-icon>
+<h3>Lean 4</h3>
+<p>A proof is code. If it compiles, a small kernel has checked every step.</p>
+</div>
+<div class="card orange grow">
+<x-icon name="Warning" style="width:56px; height:56px; color:#d55e00;"></x-icon>
+<h3>Checked ≠ reviewed</h3>
+<p>Lean checks the statement as written. No human mathematician has read any result yet.</p>
+</div>
+</div>
+<img class="vo" src="/_blob/47f37699fbfe3f4432557d910c2951d8" data-video="/_blob/f77421716486b87b099d36e467775725" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+
+</section>
+
+<section style="position:relative;width:1920px;height:1080px;overflow:hidden;margin:0 0 40px 0;outline:2px solid #999" id="spine" data-transition="fade">
+<div class="head">
+<p class="eyebrow">The plan at a glance</p>
+<h2>The plan: phases, check-ins, and what became of each</h2>
+</div>
+<div class="col" style="gap:16px;">
+<div style="position:relative; width:1664px; height:48px;">
+<p class="math" style="position:absolute; left:0px; top:0px; width:150px; font-size:28px;">P0</p>
+<p class="math" style="position:absolute; left:195px; top:0px; width:150px; font-size:28px;">G0</p>
+<p class="math" style="position:absolute; left:390px; top:0px; width:150px; font-size:28px;">P1</p>
+<p class="math" style="position:absolute; left:585px; top:0px; width:150px; font-size:28px;">G1</p>
+<p class="math" style="position:absolute; left:780px; top:0px; width:150px; font-size:28px;">P2</p>
+<p class="math" style="position:absolute; left:975px; top:0px; width:150px; font-size:28px;">G2</p>
+<p class="math" style="position:absolute; left:1170px; top:0px; width:150px; font-size:28px;">P3</p>
+<p class="math" style="position:absolute; left:1365px; top:0px; width:150px; font-size:28px;">G3</p>
+<p class="math" style="position:absolute; left:1500px; top:0px; width:150px; font-size:28px;">P4</p>
+</div>
+<div style="position:relative; width:1664px; height:84px;">
+<div style="position:absolute; left:40px; top:40px; width:1500px; height:4px; background:#d8d6cf;"></div>
+<div style="position:absolute; left:0px; top:2px; width:80px; height:80px; background:#1b1c20;"></div>
+<x-shape kind="diamond" style="position:absolute; left:199px; top:6px; width:72px; height:72px; background:#1b1c20;"></x-shape>
+<div style="position:absolute; left:390px; top:2px; width:80px; height:80px; background:#1b1c20;"></div>
+<x-shape kind="diamond" style="position:absolute; left:589px; top:6px; width:72px; height:72px; background:#0072b2;"></x-shape>
+<div style="position:absolute; left:780px; top:2px; width:80px; height:80px; background:#a9cde6;"></div>
+<x-shape kind="diamond" style="position:absolute; left:979px; top:6px; width:72px; height:72px; background:#c4c2bb;"></x-shape>
+<div style="position:absolute; left:1170px; top:2px; width:80px; height:80px; background:#c4c2bb;"></div>
+<x-shape kind="diamond" style="position:absolute; left:1369px; top:6px; width:72px; height:72px; background:#c4c2bb;"></x-shape>
+<div style="position:absolute; left:1500px; top:2px; width:80px; height:80px; background:#0072b2;"></div>
+</div>
+<div style="position:relative; width:1664px; height:110px;">
+<p style="position:absolute; left:0px; top:0px; width:175px; font-size:24px; line-height:1.3;"><b>Setup &amp; reading</b><br>done</p>
+<p style="position:absolute; left:195px; top:0px; width:175px; font-size:24px; line-height:1.3;"><b>Go</b><br>idea not already done</p>
+<p style="position:absolute; left:390px; top:0px; width:175px; font-size:24px; line-height:1.3;"><b>Core maths</b><br>done</p>
+<p style="position:absolute; left:585px; top:0px; width:175px; font-size:24px; line-height:1.3;"><b>Learned</b><br>mostly known maths</p>
+<p style="position:absolute; left:780px; top:0px; width:175px; font-size:24px; line-height:1.3;"><b>Formalize</b><br>re-aimed at Theorem J</p>
+<p style="position:absolute; left:975px; top:0px; width:175px; font-size:24px; line-height:1.3;"><b>Lean check</b><br>J, He pass; one open</p>
+<p style="position:absolute; left:1170px; top:0px; width:175px; font-size:24px; line-height:1.3;"><b>Gödel bridge</b><br>skipped</p>
+<p style="position:absolute; left:1365px; top:0px; width:125px; font-size:24px; line-height:1.3;"><b>Closed</b><br>answered early</p>
+<p style="position:absolute; left:1500px; top:0px; width:164px; font-size:24px; line-height:1.3;"><b>Write-up</b><br>draft</p>
+</div>
+</div>
+<p class="small" style="width:1380px; margin-top:24px;">■ phase   ◆ check-in, with rules written in advance. Dark = done, blue = changed or running, grey = closed or skipped.</p>
+<img class="vo" src="/_blob/d36628ecb0198fe91b25f5b1cca0823c" data-video="/_blob/496da3ef440f06c4e9f167b071031ff8" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+
+</section>
+
+<section style="position:relative;width:1920px;height:1080px;overflow:hidden;margin:0 0 40px 0;outline:2px solid #999" id="p0">
+<div class="head">
+<p class="eyebrow">P0 · Setup and reading → G0</p>
+<h2>First: has someone already done it?</h2>
+</div>
+<div class="row" style="gap:40px; align-items:stretch;">
+<div class="card ink" style="width:500px;">
+<p class="tag">A · literature map</p>
+<p class="stat">76</p>
+<p class="stat-label">works read and placed</p>
+<p>No circle-valued truth. But the core is <b>revision theory</b> and Kauffman’s imaginary values.</p>
+</div>
+<div class="card ink" style="width:500px;">
+<p class="tag">B · Lean set-up</p>
+<x-icon name="CheckCircle" style="width:72px; height:72px; color:#1b1c20;"></x-icon>
+<p class="stat-label">build green, axioms clean</p>
+<p>Lean and a library that already holds Gödel’s theorems.</p>
+</div>
+<div class="card ink grow">
+<p class="tag">H, F · draft maths, ledger</p>
+<p class="stat">40</p>
+<p class="stat-label">assumptions in the ledger</p>
+<p>Each choice written down, e.g. “not = rotation by ½”.</p>
+</div>
+</div>
+<p class="verdict" style="width:1300px;">G0: go. Tools work; the idea is not fully in print.</p>
+<img class="vo" src="/_blob/2aa1d9a66614e0341c019f03ab2cd292" data-video="/_blob/a0fabc325878e48f612e8fd597da8c66" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+
+</section>
+
+<section style="position:relative;width:1920px;height:1080px;overflow:hidden;margin:0 0 40px 0;outline:2px solid #999" id="p1">
+<div class="head">
+<p class="eyebrow">P1 · Core maths → G1</p>
+<h2>The circle adds divisibility, not geometry</h2>
+</div>
+<div class="row" style="gap:64px;">
+<div class="col" style="width:820px; gap:24px;">
+<p>Example: <span style="font-family:'IBM Plex Mono', monospace;">x = ½ − x</span>. Which values solve it?</p>
+<div class="col" style="gap:12px;">
+<div class="row" style="gap:24px; align-items:center;"><div style="width:180px; height:56px; background:#c4c2bb;"></div><p class="math" style="width:200px;">ℤ/2</p><p style="font-size:26px;">{0, ½}: no solution</p></div>
+<div class="row" style="gap:24px; align-items:center;"><div style="width:300px; height:56px; background:#1b1c20;"></div><p class="math" style="width:80px;">ℤ/4</p><p style="font-size:26px;">x = ¼ works</p></div>
+<div class="row" style="gap:24px; align-items:center;"><div style="width:420px; height:56px; background:#1b1c20;"></div><p class="math" style="width:80px;">ℚ/ℤ</p><p style="font-size:26px;">always enough</p></div>
+<div class="row" style="gap:24px; align-items:center;"><div style="width:540px; height:56px; background:#a9cde6;"></div><p class="math" style="width:80px;">ℝ/ℤ</p><p style="font-size:26px;">the circle: adds nothing</p></div>
+</div>
+<p class="small" style="width:800px;">Halving is all it ever needs. The circle’s shape is never used.</p>
+</div>
+<div class="col grow" style="gap:20px;">
+<p class="pill">known · proved on paper</p>
+<p style="font-size:30px;">G1 verdict: mostly a restatement of known work (Post, Lawvere, revision theory), now made precise.</p>
+<p class="small">The plan had named this outcome in advance, and dropped the ambitious Gödel work.</p>
+</div>
+</div>
+<img class="vo" src="/_blob/10dca9573aaea8bf72108b699d9dd75c" data-video="/_blob/47f566d638d114b1cb352010f056c517" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+
+</section>
+
+<section style="position:relative;width:1920px;height:1080px;overflow:hidden;margin:0 0 40px 0;outline:2px solid #999" id="godel">
+<div class="head">
+<p class="eyebrow">P3 · The Gödel bridge, answered early → G3 closed</p>
+<h2>No logic escapes incompleteness</h2>
+</div>
+<div class="row" style="gap:64px;">
+<div style="position:relative; width:640px; height:440px;">
+<div style="position:absolute; left:0px; top:0px; width:620px; height:430px; border-radius:215px; background:#e3eef8;"></div>
+<div style="position:absolute; left:60px; top:90px; width:360px; height:260px; border-radius:130px; background:#0072b2;"></div>
+<p style="position:absolute; left:100px; top:200px; width:300px; color:#fbfaf7; font-size:28px; font-weight:600;">what S proves</p>
+<p style="position:absolute; left:430px; top:40px; width:170px; font-size:26px; color:#0b4a86; font-weight:600;">all true Π₁ sentences</p>
+<x-shape kind="ellipse" style="position:absolute; left:470px; top:300px; width:40px; height:40px; background:#d55e00;"></x-shape>
+<p style="position:absolute; left:430px; top:350px; width:180px; font-size:24px; color:#7a3300; font-weight:600;">always one left out</p>
+</div>
+<div class="col grow" style="gap:24px;">
+<div class="card blue">
+<p class="tag">CORE Thm 6.1</p>
+<p style="font-size:28px;"><b>Any</b> proof system, in <b>any</b> logic, that a computer can list and that proves no false Π₁ sentence, misses some true Π₁ sentence.</p>
+</div>
+<p style="font-size:26px;"><b>Π₁</b> = “for every n, P(n)” with P checkable by computer, e.g. “this program never halts”.</p>
+<p style="font-size:26px;"><b>Why:</b> true Π₁ sentences cannot be listed by computer (halting problem). S’s theorems can.</p>
+</div>
+</div>
+<p class="verdict closed" style="width:1300px;">Closed 8 Dec: no escape. Known (Kleene, Post) · proved on paper.</p>
+<img class="vo" src="/_blob/751987f9d8fc9fb3128d46245e4fb871" data-video="/_blob/50501108c92ce764ee7faa34945035a6" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+
+</section>
+
+<section style="position:relative;width:1920px;height:1080px;overflow:hidden;margin:0 0 40px 0;outline:2px solid #999" id="covering">
+<div class="head">
+<p class="eyebrow">Rethink 1 · a review of the plan itself</p>
+<h2>A real covering, but a thin one</h2>
+</div>
+<div class="row" style="gap:64px;">
+<div style="position:relative; width:600px; height:446px;">
+<svg aria-label="As the constant c goes once round its circle, the two solutions c over 2 and c over 2 plus a half travel half-way round and swap places" width="700" height="520" viewBox="0 0 700 520" style="position:absolute; left:0px; top:0px; width:600px; height:446px;">
+<circle cx="190" cy="260" r="140" fill="none" stroke="#d8d6cf" stroke-width="4"/>
+<path d="M 190 120 A 140 140 0 1 1 189 120" fill="none" stroke="#575a63" stroke-width="4"/>
+<circle cx="190" cy="120" r="14" fill="#1b1c20"/>
+<circle cx="510" cy="260" r="140" fill="none" stroke="#a9cde6" stroke-width="6"/>
+<path d="M 510 120 A 140 140 0 0 1 510 400" fill="none" stroke="#0072b2" stroke-width="6"/>
+<path d="M 510 400 A 140 140 0 0 1 510 120" fill="none" stroke="#e69f00" stroke-width="6"/>
+<circle cx="510" cy="120" r="18" fill="#0072b2"/>
+<circle cx="510" cy="400" r="18" fill="#e69f00"/>
+<path d="M 345 260 L 365 260" stroke="#575a63" stroke-width="4"/>
+</svg>
+<p style="position:absolute; left:70px; top:0px; width:200px; font-size:24px;">c goes once round</p>
+<p style="position:absolute; left:340px; top:0px; width:250px; font-size:24px;">two solutions swap</p>
+<p class="math" style="position:absolute; left:500px; top:70px; width:100px; font-size:24px; color:#0072b2;">c/2</p>
+<p class="math" style="position:absolute; left:460px; top:380px; width:140px; font-size:24px; color:#9a6800;">c/2+½</p>
+</div>
+<div class="col grow" style="gap:24px;">
+<p class="math">x = c − x</p>
+<p>Move c once round: the solutions c/2 and c/2 + ½ trade places, like the branches of √z.</p>
+<p class="small">Monodromy group ℤ/2.</p>
+</div>
+</div>
+<p class="verdict closed" style="width:1300px;">Never branched, always abelian. Known (Nielsen–Reidemeister).</p>
+<img class="vo" src="/_blob/528e1ac25b95362ce729f03140f810eb" data-video="/_blob/d476f33f3e05aa9f9fcae6b16263c7f0" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+
+</section>
+
+<section style="position:relative;width:1920px;height:1080px;overflow:hidden;margin:0 0 40px 0;outline:2px solid #999" id="o4">
+<div class="head">
+<p class="eyebrow">O-4 · one deliberate last try</p>
+<h2>No “for all” that only the circle has</h2>
+</div>
+<div class="row" style="gap:64px;">
+<div style="position:relative; width:700px; height:400px;">
+<svg aria-label="A circle unrolled onto a straight interval: every reasonable circle quantifier is a real-valued one in disguise" width="700" height="440" viewBox="0 0 700 440" style="position:absolute; left:0px; top:0px; width:700px; height:400px;">
+<circle cx="150" cy="200" r="110" fill="none" stroke="#a9cde6" stroke-width="8"/>
+<path d="M 290 200 L 380 200" stroke="#575a63" stroke-width="4"/>
+<path d="M 380 200 l -20 -12 l 0 24 z" fill="#575a63"/>
+<line x1="420" y1="200" x2="680" y2="200" stroke="#1b1c20" stroke-width="8"/>
+<line x1="420" y1="176" x2="420" y2="224" stroke="#1b1c20" stroke-width="4"/>
+<line x1="680" y1="176" x2="680" y2="224" stroke="#1b1c20" stroke-width="4"/>
+</svg>
+<p style="position:absolute; left:60px; top:340px; width:200px; font-size:26px;">circle values</p>
+<p class="math" style="position:absolute; left:500px; top:240px; width:120px; font-size:28px;">[0, 1]</p>
+<p style="position:absolute; left:420px; top:340px; width:270px; font-size:26px;">fuzzy-logic values</p>
+</div>
+<div class="col grow" style="gap:24px;">
+<div class="card ink"><p class="tag">Thm 2 · winding collapse</p><p style="font-size:26px;">Every continuous, symmetric circle quantifier unrolls to an interval.</p></div>
+<div class="card ink"><p class="tag">Thm 4 · rigidity</p><p style="font-size:26px;">With natural axioms it is Łukasiewicz’s.</p></div>
+</div>
+</div>
+<p class="verdict closed" style="width:1300px;">Closed after one try. Side result, ours: a sharp Lipschitz threshold (novelty unchecked, on paper).</p>
+<img class="vo" src="/_blob/ee07c251d21ca83e9f2001c8e0bacc75" data-video="/_blob/cce22102065efc84609ddc8b777dfeac" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+
+</section>
+
+<section style="position:relative;width:1920px;height:1080px;overflow:hidden;margin:0 0 40px 0;outline:2px solid #999" id="mandel" class="dark" data-transition="fade">
+<img src="/_blob/a47c2dbfbebdf7f04cb45c36bb7def8a" alt="The Mandelbrot set with an orange segment from c = 0 to c = −1 marking the doubled liar’s parameter, insets for the classical liar and the truth-teller, and below it the bifurcation diagram of where the revision sequence settles" style="position:absolute; left:128px; top:128px; width:672px; height:824px; object-fit:contain; border-radius:6px;">
+<div class="col" style="margin-left:744px; width:920px; gap:28px;">
+<div class="head">
+<p class="eyebrow">Off the circle · known, checked in Lean</p>
+<h2 style="width:920px;">The doubled liar is the Mandelbrot map</h2>
+</div>
+<p class="math" style="color:#4aa8e0;">x ↦ 1 − p·x²   →   z = −p·x   →   z ↦ z² + c,  c = −p</p>
+<div class="card">
+<p class="tag">Lean · ProductLiar.lean</p>
+<p style="font-size:26px;">p ≤ ¾: one value. p &gt; ¾: a 2-cycle.<br>p = 1, the classical liar: centre of the period-2 bulb.</p>
+</div>
+<p class="small" style="width:640px;">Known: Grim 1993, in other words. Left: orange segment = this family.</p>
+</div>
+<img class="vo" src="/_blob/4674dfc680d6d82e39c5ad1c1d067750" data-video="/_blob/2f4b6ba27ab7320c0d554ef93537bdca" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+
+</section>
+
+<section style="position:relative;width:1920px;height:1080px;overflow:hidden;margin:0 0 40px 0;outline:2px solid #999" id="pivot">
+<div class="head">
+<p class="eyebrow">8 Dec evening · a scout looks outside logic</p>
+<h2>The search moved to a constant in number theory</h2>
+</div>
+<div class="row" style="gap:72px;">
+<div class="col" style="width:900px; gap:28px;">
+<div class="card ink">
+<p class="tag">Dimitrov 2019 · Schinzel–Zassenhaus conjecture, proved</p>
+<p class="big-math" style="font-size:44px;">n · log house(α) ≥ (log 2)/4 ≈ 0.1733</p>
+<p class="small">α: an algebraic integer of degree n, not a root of unity. house(α): the largest |conjugate|.</p>
+</div>
+<p>The constant comes from one inequality: Dubinin’s bound on the <b>capacity</b> of a <b>hedgehog</b>.</p>
+</div>
+<div class="col grow" style="gap:12px;">
+<svg aria-label="A hedgehog: straight segments of different lengths from one centre" width="400" height="400" viewBox="0 0 480 480" style="width:400px; height:400px;">
+<circle cx="240" cy="240" r="100" fill="none" stroke="#d8d6cf" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="240" y1="240" x2="383.3" y2="195.7" stroke="#1b1c20" stroke-width="6" stroke-linecap="round"/>
+<line x1="240" y1="240" x2="291.3" y2="142.7" stroke="#1b1c20" stroke-width="6" stroke-linecap="round"/>
+<line x1="240" y1="240" x2="189.8" y2="77.6" stroke="#1b1c20" stroke-width="6" stroke-linecap="round"/>
+<line x1="240" y1="240" x2="160.4" y2="198.0" stroke="#1b1c20" stroke-width="6" stroke-linecap="round"/>
+<line x1="240" y1="240" x2="106.3" y2="281.4" stroke="#1b1c20" stroke-width="6" stroke-linecap="round"/>
+<line x1="240" y1="240" x2="184.0" y2="346.1" stroke="#1b1c20" stroke-width="6" stroke-linecap="round"/>
+<line x1="240" y1="240" x2="288.8" y2="397.6" stroke="#1b1c20" stroke-width="6" stroke-linecap="round"/>
+<line x1="240" y1="240" x2="328.4" y2="286.7" stroke="#1b1c20" stroke-width="6" stroke-linecap="round"/><circle cx="240" cy="240" r="8" fill="#0072b2"/>
+</svg>
+<p class="small" style="width:400px;">Hedgehog: segments from one centre. Capacity, a term from electrostatics, measures its size.</p>
+</div>
+</div>
+<img class="vo" src="/_blob/4df98127de3ad8482c7350a34ae345b1" data-video="/_blob/37e5b7e83b1421c11f449f62580dd945" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+
+</section>
+
+<section style="position:relative;width:1920px;height:1080px;overflow:hidden;margin:0 0 40px 0;outline:2px solid #999" id="theoremj" class="dark">
+<div class="head">
+<p class="eyebrow">The new result</p>
+<h2>Theorem J: each spike counts at its own length</h2>
+</div>
+<p class="big-math" style="font-size:44px; color:#4aa8e0;">2π · log(λ/(λ−1)) ≤ (1/n) · Σₖ m(Mₖ/λ)</p>
+<p class="small" style="width:1400px;">m(ρ) = ∫₀^ρ (2/s)·arcsin s ds. Mₖ: spike lengths. Dubinin charges every spike at the longest; J refines fedja’s Jensen-formula proof.</p>
+<div class="row" style="gap:32px; align-items:stretch;">
+<div class="card grow"><p class="tag">novelty</p><p class="pill blue">ours, new</p><p style="font-size:26px;">Not in the literature searched, nor in the Nov 2026 preprints. Some Dubinin pages unread.</p></div>
+<div class="card grow"><p class="tag">proof level</p><p class="pill blue">Lean-checked</p><p style="font-size:26px;">Comparator PASS. The same session wrote statement and proof.</p></div>
+<div class="card grow"><p class="tag">surprise · expert review</p><p class="pill">PhD specialist</p><p class="pill dead">no human review</p></div>
+</div>
+<img class="vo" src="/_blob/789835eb63140d724b525246d1a30b01" data-video="/_blob/79ae884799b399c649718afcdaf4ac34" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+
+</section>
+
+<section style="position:relative;width:1920px;height:1080px;overflow:hidden;margin:0 0 40px 0;outline:2px solid #999" id="race">
+<div class="head">
+<p class="eyebrow">Nov 2026 · two preprints</p>
+<h2>The November preprints overtook most of our numbers</h2>
+</div>
+<div class="bars">
+<div class="bar-row"><p class="who">Dimitrov 2019 · all α</p><div style="width:660px;"><div class="bar known" style="width:295px;"></div></div><p class="val">0.1733</p><p class="lab">known</p></div>
+<div class="bar-row"><p class="who">Ours · Theorem J alone · all α</p><div style="width:660px;"><div class="bar beaten" style="width:359px;"></div></div><p class="val">0.2114</p><p class="lab">beaten</p></div>
+<div class="bar-row"><p class="who">Ours · with Smyth · all α</p><div style="width:660px;"><div class="bar beaten" style="width:478px;"></div></div><p class="val">0.2812</p><p class="lab">beaten</p></div>
+<div class="bar-row"><p class="who">Ours · second route · reciprocal</p><div style="width:660px;"><div class="bar beaten" style="width:559px;"></div></div><p class="val">0.329</p><p class="lab">beaten</p></div>
+<div class="bar-row"><p class="who">He Qijun · non-reciprocal</p><div style="width:660px;"><div class="bar other" style="width:589px;"></div></div><p class="val">0.3466</p><p class="lab">not ours · we Lean-checked it</p></div>
+<div class="bar-row"><p class="who">shou · reciprocal</p><div style="width:660px;"><div class="bar other" style="width:633px;"></div></div><p class="val">0.3723</p><p class="lab">not ours · unrefereed</p></div>
+<div class="bar-row"><p class="who"><b>Ours · reciprocal</b></p><div style="width:660px;"><div class="bar ours" style="width:645px;"></div></div><p class="val"><b>0.3794</b></p><p class="lab"><b>ours, new</b> · AI-refereed</p></div>
+</div>
+<p class="verdict" style="width:1300px;">Combined: (log 2)/2 for every α, Dimitrov’s constant doubled. Our Lean assembly stopped part-way: 44 of 76 files build.</p>
+<p class="footer">Value: lower bound on n · log house(α). Bars start at 0. Dashed = not ours.</p>
+<img class="vo" src="/_blob/faf531b8ce70b0a25d11d42302bf8574" data-video="/_blob/7d516cae1932792f196bbd3ef0348747" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+
+</section>
+
+<section style="position:relative;width:1920px;height:1080px;overflow:hidden;margin:0 0 40px 0;outline:2px solid #999" id="scoreboard">
+<div class="head">
+<p class="eyebrow">Honest scoreboard · from RESULTS.md, 9 Dec</p>
+<h2>No human mathematician has checked any row</h2>
+</div>
+<table class="score" style="width:1500px; font-size:25px;">
+<tr><th style="width:46%;">Result</th><th style="width:30%;">Novelty</th><th>Checking</th></tr>
+<tr><td>Theorem J, multi-length hedgehog inequality</td><td style="color:#0072b2;"><b>ours, new</b></td><td>Lean</td></tr>
+<tr><td>Reciprocal bound 0.3794</td><td style="color:#0072b2;">ours, new · 2% over shou</td><td>AI-refereed</td></tr>
+<tr><td>Theorem K: bound grows as κ shrinks</td><td style="color:#0072b2;">ours, new · web search only</td><td>proved given J</td></tr>
+<tr><td>Two-length Dubinin inequality</td><td style="color:#0072b2;">ours, new</td><td>AI-refereed</td></tr>
+<tr><td>Hedgehog log capacity is convex</td><td style="color:#0072b2;">ours, new</td><td>AI-refereed</td></tr>
+<tr><td>Lipschitz threshold, no ω-model</td><td>ours, novelty unchecked</td><td>on paper</td></tr>
+<tr><td>He Qijun’s bound 0.3466</td><td>not ours</td><td>Lean (our check)</td></tr>
+<tr><td>Doubled constant (log 2)/2</td><td>statement frozen</td><td style="color:#7a3300;">Lean unfinished</td></tr>
+<tr><td>Mandelbrot liar</td><td style="color:#575a63;">known (Grim 1993)</td><td>Lean</td></tr>
+<tr><td>No truth values escape Gödel</td><td style="color:#575a63;">known (Kleene, Post)</td><td>on paper</td></tr>
+</table>
+<p class="footer">Lean = compiled, no sorry, standard axioms. Machine checks are not expert review.</p>
+<img class="vo" src="/_blob/8ec67c740670f92fe59c476ba0d33c9a" data-video="/_blob/5db37d483e1f96880fffd22be5b1975a" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+
+</section>
+
+<section style="position:relative;width:1920px;height:1080px;overflow:hidden;margin:0 0 40px 0;outline:2px solid #999" id="changes">
+<div class="head">
+<p class="eyebrow">How and why the plan changed</p>
+<h2>The goal was rewritten by each result</h2>
+</div>
+<div class="row" style="gap:20px; align-items:stretch;">
+<div class="card grey grow" style="width:300px;"><p class="tag">1 · proposal</p><p style="font-size:26px;">Is incompleteness an accident of true and false?</p><p class="small">→ No (Thm 6.1)</p></div>
+<div class="card grey grow" style="width:300px;"><p class="tag">2 · after P0</p><p style="font-size:26px;">What does the circle add?</p><p class="small">→ Divisibility only</p></div>
+<div class="card grey grow" style="width:300px;"><p class="tag">3 · Rethink 1</p><p style="font-size:26px;">What does its topology add?</p><p class="small">→ Very little</p></div>
+<div class="card grey grow" style="width:300px;"><p class="tag">4 · 8 Dec pm</p><p style="font-size:26px;">One small, checkable fact about self-reference</p><p class="small">→ Known (Grim)</p></div>
+<div class="card blue grow" style="width:300px;"><p class="tag">5 · 8 Dec eve</p><p style="font-size:26px;">Raise Dimitrov’s constant</p><p class="small">→ Theorem J</p></div>
+</div>
+<p class="lead" style="width:1350px;">Old goals stay in a dated history, so each change stays visible.</p>
+<img class="vo" src="/_blob/b3c74e0dd0e42e6794939274eb1b6710" data-video="/_blob/50a726080d616c13907bd5e9cfacf6b5" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+
+</section>
+
+<section style="position:relative;width:1920px;height:1080px;overflow:hidden;margin:0 0 40px 0;outline:2px solid #999" id="now" class="dark">
+<div class="head">
+<p class="eyebrow">Where it stands · 9 Dec 2026</p>
+<h2>Machine-checked, not yet expert-reviewed</h2>
+</div>
+<div class="row" style="gap:32px; align-items:stretch;">
+<div class="card grow"><p class="tag">Lean-checked</p><p style="font-size:28px;">Theorem J. He Qijun’s bound.</p></div>
+<div class="card grow"><p class="tag">unfinished · open</p><p style="font-size:28px;">Lean proof of (log 2)/2. Conjecture A (0.2228): open.</p></div>
+<div class="card grow"><p class="tag">expert review</p><p style="font-size:28px;">None yet.</p></div>
+</div>
+<p class="verdict" style="width:1300px; color:#1b1c20;">Next: a specialist (Dubinin, Pritsker or Dimitrov) reads Theorem J before anything is posted.</p>
+<img class="vo" src="/_blob/1eaa583c085ee56198eaa56cef09588c" data-video="/_blob/1a2277e2d38792b429cdfc6faa174786" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+
+</section>
+</body></html>

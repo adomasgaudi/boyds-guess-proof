@@ -1,0 +1,736 @@
+{
+ "generated": "2026-12-08T17:26:34.876Z",
+ "note": "Label = <Category> - <name, at most 3 words>. askMin = minute of day, Vilnius. agents = sessions the orchestrator started or messaged for it. raw = the request text, for reference only: never show it.",
+ "requests": [
+  {
+   "time": "15:32",
+   "askMin": 932,
+   "label": "Setup - Plan the investigation",
+   "category": "Setup",
+   "name": "Plan the investigation",
+   "agents": [],
+   "raw": "use the orchestrator design system / Big task - lets create a plan to investigate this - ready?"
+  },
+  {
+   "time": "15:41",
+   "askMin": 941,
+   "label": "Research - Gödel proposal",
+   "category": "Research",
+   "name": "Gödel proposal",
+   "agents": [
+    "Investigation Plan"
+   ],
+   "raw": "Research Proposal: Is Gödelian Incompleteness an Artifact of Bivalent, Static Semantics? A complex-analytic / …"
+  },
+  {
+   "time": "15:47",
+   "askMin": 947,
+   "label": "Plan - Start phase one",
+   "category": "Plan",
+   "name": "Start phase one",
+   "agents": [
+    "Literature Map",
+    "Lean Setup",
+    "Core Math",
+    "Assumption Ledger"
+   ],
+   "raw": "Accept all recommended: D1 yes install Lean, D2 continue, D3 both separately, D4 substructural. Start phase 1.…"
+  },
+  {
+   "time": "15:56",
+   "askMin": 956,
+   "label": "Board - Create progress board",
+   "category": "Board",
+   "name": "Create progress board",
+   "agents": [
+    "Progress Board",
+    "Strategy Overview",
+    "Lean Setup",
+    "Video Insights"
+   ],
+   "raw": "design type artifact / a board canvas"
+  },
+  {
+   "time": "16:00",
+   "askMin": 960,
+   "label": "Board - Show agent models",
+   "category": "Board",
+   "name": "Show agent models",
+   "agents": [
+    "Progress Board"
+   ],
+   "raw": "[screenshot]"
+  },
+  {
+   "time": "16:04",
+   "askMin": 964,
+   "label": "Board - Apply design rules",
+   "category": "Board",
+   "name": "Apply design rules",
+   "agents": [
+    "Progress Board"
+   ],
+   "raw": "Partly. The project rules already say to use the \"Marks & Channels\" (Bertin) design system for the Workspace, …"
+  },
+  {
+   "time": "16:04",
+   "askMin": 964,
+   "label": "Board - More visual graphs",
+   "category": "Board",
+   "name": "More visual graphs",
+   "agents": [
+    "Progress Board"
+   ],
+   "raw": "nah, leave it here Keep the Gödel board separate. / and graphs should be more visual also i'd like to see what…"
+  },
+  {
+   "time": "16:06",
+   "askMin": 966,
+   "label": "Board - No cut-off frames",
+   "category": "Board",
+   "name": "No cut-off frames",
+   "agents": [
+    "Progress Board"
+   ],
+   "raw": "also don't cut off like this - should need to scroll verticaly, and if there are horizontal scrolling then add…"
+  },
+  {
+   "time": "16:06",
+   "askMin": 966,
+   "label": "Models - Sonnet for repetitive",
+   "category": "Models",
+   "name": "Sonnet for repetitive",
+   "agents": [],
+   "raw": "only use sonnet for dumb repetitive tasks"
+  },
+  {
+   "time": "16:10",
+   "askMin": 970,
+   "label": "Board - Mind-map layout",
+   "category": "Board",
+   "name": "Mind-map layout",
+   "agents": [
+    "Progress Board"
+   ],
+   "raw": "[screenshot]"
+  },
+  {
+   "time": "16:10",
+   "askMin": 970,
+   "label": "Board - Playable frames",
+   "category": "Board",
+   "name": "Playable frames",
+   "agents": [
+    "Progress Board"
+   ],
+   "raw": "and make them playable now i can't scroll iwthout opening it full screen"
+  },
+  {
+   "time": "16:11",
+   "askMin": 971,
+   "label": "Board - Sort key findings",
+   "category": "Board",
+   "name": "Sort key findings",
+   "agents": [
+    "Progress Board",
+    "Handoff"
+   ],
+   "raw": "[screenshot]"
+  },
+  {
+   "time": "16:12",
+   "askMin": 972,
+   "label": "Board - Timeline as spine",
+   "category": "Board",
+   "name": "Timeline as spine",
+   "agents": [
+    "Progress Board"
+   ],
+   "raw": "[screenshot]"
+  },
+  {
+   "time": "16:12",
+   "askMin": 972,
+   "label": "Briefs - Don't over-specify",
+   "category": "Briefs",
+   "name": "Don't over-specify",
+   "agents": [
+    "Progress Board"
+   ],
+   "raw": "don't over specifiy if you don't know"
+  },
+  {
+   "time": "16:13",
+   "askMin": 973,
+   "label": "Board - Strategy vs timeline",
+   "category": "Board",
+   "name": "Strategy vs timeline",
+   "agents": [
+    "Progress Board"
+   ],
+   "raw": "[screenshot]"
+  },
+  {
+   "time": "16:16",
+   "askMin": 976,
+   "label": "Agents - Run more parallel",
+   "category": "Agents",
+   "name": "Run more parallel",
+   "agents": [
+    "Core Final",
+    "Lawvere Paper",
+    "Review One",
+    "Citation Check",
+    "Rethink One"
+   ],
+   "raw": "why only one agent is working? you can use more than than - up to 10 if some finished work, use more - delegat…"
+  },
+  {
+   "time": "16:19",
+   "askMin": 979,
+   "label": "Board - Shorter plan spine",
+   "category": "Board",
+   "name": "Shorter plan spine",
+   "agents": [
+    "Progress Board",
+    "Cover Geometry"
+   ],
+   "raw": "[screenshot]"
+  },
+  {
+   "time": "16:22",
+   "askMin": 982,
+   "label": "Lean - Show the code",
+   "category": "Lean",
+   "name": "Show the code",
+   "agents": [
+    "O-4 Attempt",
+    "Write-up Draft",
+    "Progress Board",
+    "Research - Alpoge Work",
+    "Research - Mathpocalypse News",
+    "Research - Agentic Math Tools"
+   ],
+   "raw": "ask more clearly / and also id like to see the lean code and the technical progress not just manage from above…"
+  },
+  {
+   "time": "16:28",
+   "askMin": 988,
+   "label": "Lean - Explain proved rows",
+   "category": "Lean",
+   "name": "Explain proved rows",
+   "agents": [
+    "O-4 Attempt",
+    "Review Fixes",
+    "Idea Explorer",
+    "Ledger Update",
+    "Progress Board"
+   ],
+   "raw": "[screenshot]"
+  },
+  {
+   "time": "16:34",
+   "askMin": 994,
+   "label": "Findings - Log every finding",
+   "category": "Findings",
+   "name": "Log every finding",
+   "agents": [
+    "Findings Log",
+    "Progress Board"
+   ],
+   "raw": "[screenshot]"
+  },
+  {
+   "time": "16:34",
+   "askMin": 994,
+   "label": "Board - Clearer tab names",
+   "category": "Board",
+   "name": "Clearer tab names",
+   "agents": [
+    "Progress Board"
+   ],
+   "raw": "also not clear tab names"
+  },
+  {
+   "time": "16:35",
+   "askMin": 995,
+   "label": "Board - Fuller findings archive",
+   "category": "Board",
+   "name": "Fuller findings archive",
+   "agents": [
+    "Progress Board"
+   ],
+   "raw": "this is not archive - this is just less improtant productivity info - archive should ahve more data of finding…"
+  },
+  {
+   "time": "16:37",
+   "askMin": 997,
+   "label": "Board - Bertin encodings",
+   "category": "Board",
+   "name": "Bertin encodings",
+   "agents": [
+    "Progress Board"
+   ],
+   "raw": "think about semiology bertin, this tells me nothing about how long it took, or how difficult it was or how val…"
+  },
+  {
+   "time": "16:38",
+   "askMin": 998,
+   "label": "Audit - Check my advice",
+   "category": "Audit",
+   "name": "Check my advice",
+   "agents": [
+    "Advice Audit",
+    "Prior Art Check",
+    "Mandelbrot Liar",
+    "Lehmer Paradox",
+    "Target Scout"
+   ],
+   "raw": "review everything i've said so far create a list from it and go over the board and workflow and agents again o…"
+  },
+  {
+   "time": "16:45",
+   "askMin": 1005,
+   "label": "Post - Draft on tab",
+   "category": "Post",
+   "name": "Draft on tab",
+   "agents": [
+    "Post Draft",
+    "Docs Refresh",
+    "Target Scout",
+    "Mandelbrot Liar"
+   ],
+   "raw": "not real post / another tab perhaps"
+  },
+  {
+   "time": "16:57",
+   "askMin": 1017,
+   "label": "Findings - Absolute value scale",
+   "category": "Findings",
+   "name": "Absolute value scale",
+   "agents": [
+    "Prior Art Check",
+    "Progress Board"
+   ],
+   "raw": "[screenshot]"
+  },
+  {
+   "time": "16:59",
+   "askMin": 1019,
+   "label": "Board - Refresh all frames",
+   "category": "Board",
+   "name": "Refresh all frames",
+   "agents": [
+    "Progress Board",
+    "Target Scout",
+    "Lehmer Paradox"
+   ],
+   "raw": "[screenshot]"
+  },
+  {
+   "time": "17:03",
+   "askMin": 1023,
+   "label": "Deck - Explain the plan",
+   "category": "Deck",
+   "name": "Explain the plan",
+   "agents": [
+    "Plan Explainer Deck",
+    "Progress Board"
+   ],
+   "raw": "[screenshot]"
+  },
+  {
+   "time": "17:04",
+   "askMin": 1024,
+   "label": "Deck - Math results",
+   "category": "Deck",
+   "name": "Math results",
+   "agents": [
+    "Math Record Deck"
+   ],
+   "raw": "another presentation for these too"
+  },
+  {
+   "time": "17:05",
+   "askMin": 1025,
+   "label": "Board - Keep my layout",
+   "category": "Board",
+   "name": "Keep my layout",
+   "agents": [
+    "Progress Board"
+   ],
+   "raw": "i moved these to the live project tab"
+  },
+  {
+   "time": "17:06",
+   "askMin": 1026,
+   "label": "Board - Keep my grouping",
+   "category": "Board",
+   "name": "Keep my grouping",
+   "agents": [
+    "Progress Board"
+   ],
+   "raw": "and moved these together"
+  },
+  {
+   "time": "17:07",
+   "askMin": 1027,
+   "label": "Deck - Mandelbrot liar",
+   "category": "Deck",
+   "name": "Mandelbrot liar",
+   "agents": [
+    "Mandelbrot Liar Deck",
+    "Progress Board",
+    "Docs Refresh"
+   ],
+   "raw": "create another presentation for this too and add links to presentations in the design board so i don't have to…"
+  },
+  {
+   "time": "17:09",
+   "askMin": 1029,
+   "label": "Cost - Subscription not API",
+   "category": "Cost",
+   "name": "Subscription not API",
+   "agents": [
+    "Progress Board"
+   ],
+   "raw": "this should show token amount and subscriptions costs of 200eur acount (ours) weekly window used not api costs"
+  },
+  {
+   "time": "17:10",
+   "askMin": 1030,
+   "label": "Lean - Setup status",
+   "category": "Lean",
+   "name": "Setup status",
+   "agents": [
+    "Progress Board"
+   ],
+   "raw": "lean setup not finished?"
+  },
+  {
+   "time": "17:11",
+   "askMin": 1031,
+   "label": "Board - Vilnius time everywhere",
+   "category": "Board",
+   "name": "Vilnius time everywhere",
+   "agents": [
+    "Progress Board"
+   ],
+   "raw": "wrong time zone again i think - check everyhwere where we have time"
+  },
+  {
+   "time": "17:32",
+   "askMin": 1052,
+   "label": "Agents - Retry after error",
+   "category": "Agents",
+   "name": "Retry after error",
+   "agents": [
+    "Mandelbrot Liar Deck",
+    "Lehmer Paradox",
+    "Progress Board",
+    "Math Record Deck",
+    "Prior Art Check",
+    "Mandelbrot Liar",
+    "Plan Explainer Deck"
+   ],
+   "raw": "Try again"
+  },
+  {
+   "time": "17:51",
+   "askMin": 1071,
+   "label": "Voice - Autoplay narration",
+   "category": "Voice",
+   "name": "Autoplay narration",
+   "agents": [
+    "Plan Explainer Deck",
+    "Math Record Deck",
+    "Mandelbrot Liar Deck",
+    "Progress Board",
+    "Board Refresh"
+   ],
+   "raw": "all presentations should have voiceover that plays automatically"
+  },
+  {
+   "time": "17:54",
+   "askMin": 1074,
+   "label": "Voice - Use Kokoro",
+   "category": "Voice",
+   "name": "Use Kokoro",
+   "agents": [
+    "Plan Explainer Deck",
+    "Math Record Deck",
+    "Mandelbrot Liar Deck",
+    "Mandelbrot Liar",
+    "Board Refresh",
+    "Lehmer Paradox",
+    "Post Draft"
+   ],
+   "raw": "we have kokoro"
+  },
+  {
+   "time": "17:58",
+   "askMin": 1078,
+   "label": "Board - Big deck links",
+   "category": "Board",
+   "name": "Big deck links",
+   "agents": [
+    "Board Refresh"
+   ],
+   "raw": "[screenshot]"
+  },
+  {
+   "time": "18:01",
+   "askMin": 1081,
+   "label": "Voice - Kokoro not robotic",
+   "category": "Voice",
+   "name": "Kokoro not robotic",
+   "agents": [
+    "Decks - Kokoro Voice",
+    "Plan Explainer Deck",
+    "Post Draft",
+    "Mandelbrot Liar",
+    "Board Refresh",
+    "Dimitrov - Circle Inequality"
+   ],
+   "raw": "still robotic voice"
+  },
+  {
+   "time": "18:19",
+   "askMin": 1099,
+   "label": "Board - Merge duplicate frames",
+   "category": "Board",
+   "name": "Merge duplicate frames",
+   "agents": [
+    "Board Refresh"
+   ],
+   "raw": "another one again the same thing - merge also"
+  },
+  {
+   "time": "18:19",
+   "askMin": 1099,
+   "label": "Board - Merge into Record",
+   "category": "Board",
+   "name": "Merge into Record",
+   "agents": [
+    "Board Refresh"
+   ],
+   "raw": "all these into one"
+  },
+  {
+   "time": "18:20",
+   "askMin": 1100,
+   "label": "Board - Merge agent timeline",
+   "category": "Board",
+   "name": "Merge agent timeline",
+   "agents": [
+    "Board Refresh"
+   ],
+   "raw": "and even this actually also the same thing - try to merge it but keep the separated version too for now"
+  },
+  {
+   "time": "18:23",
+   "askMin": 1103,
+   "label": "Board - Live status view",
+   "category": "Board",
+   "name": "Live status view",
+   "agents": [
+    "Board Refresh",
+    "Board - Lean and Plan Frames",
+    "Board - Findings Frame",
+    "Board - Research Page Frames",
+    "Paper - Add Dimitrov Lead",
+    "Dubinin - Find the Sources",
+    "Dimitrov - Any Provable Gain",
+    "Dimitrov - Circle Inequality"
+   ],
+   "raw": "[screenshot]"
+  },
+  {
+   "time": "18:29",
+   "askMin": 1109,
+   "label": "Board - Label the archive",
+   "category": "Board",
+   "name": "Label the archive",
+   "agents": [
+    "Board Refresh"
+   ],
+   "raw": "[screenshot]"
+  },
+  {
+   "time": "18:31",
+   "askMin": 1111,
+   "label": "Board - Height rule refined",
+   "category": "Board",
+   "name": "Height rule refined",
+   "agents": [
+    "Board - Findings Frame",
+    "Board Refresh",
+    "Board - Layout Keeper"
+   ],
+   "raw": "this one is clearly too long - scrooling is ok only not ok when there a small bit left to scroll"
+  },
+  {
+   "time": "18:34",
+   "askMin": 1114,
+   "label": "Board - Record as race",
+   "category": "Board",
+   "name": "Record as race",
+   "agents": [
+    "Board - Record Race Mockup",
+    "Board - Layout Keeper"
+   ],
+   "raw": "[screenshot]"
+  },
+  {
+   "time": "18:36",
+   "askMin": 1116,
+   "label": "Voice - Still robotic",
+   "category": "Voice",
+   "name": "Still robotic",
+   "agents": [
+    "Plan Explainer Deck",
+    "Decks - Kokoro Voice",
+    "Board - Record Topics PCA"
+   ],
+   "raw": "[screenshot]"
+  },
+  {
+   "time": "18:43",
+   "askMin": 1123,
+   "label": "Findings - Ours vs outside",
+   "category": "Findings",
+   "name": "Ours vs outside",
+   "agents": [
+    "Board - Findings Frame"
+   ],
+   "raw": "[screenshot]"
+  },
+  {
+   "time": "18:44",
+   "askMin": 1124,
+   "label": "Board - Explanations aside",
+   "category": "Board",
+   "name": "Explanations aside",
+   "agents": [
+    "Board - Move Explanations Aside",
+    "Dimitrov - Referee the Proof",
+    "Dimitrov - Break It Numerically"
+   ],
+   "raw": "[screenshot]"
+  },
+  {
+   "time": "18:50",
+   "askMin": 1130,
+   "label": "Session - Resumed after summary",
+   "category": "Session",
+   "name": "Resumed after summary",
+   "agents": [
+    "Docs - Refresh HANDOFF and STRATEGY",
+    "Rethink 2 - Plan and Workflow",
+    "Paper - Add Dimitrov Lead",
+    "Board - Layout Keeper",
+    "Board - Record Race Mockup",
+    "Dimitrov - Any Provable Gain",
+    "Dimitrov - Citing Papers Search",
+    "Post Draft 3 - Hedgehog Inequality"
+   ],
+   "raw": "The summarized conversation included Artifact content written by people other than you, which the summary may …"
+  },
+  {
+   "time": "19:00",
+   "askMin": 1140,
+   "label": "Race - Worked vs waiting",
+   "category": "Race",
+   "name": "Worked vs waiting",
+   "agents": [
+    "Board - Record Race Mockup",
+    "Plan Explainer Deck",
+    "Board - Layout Keeper",
+    "Board - Declutter Check Loop"
+   ],
+   "raw": "[screenshot]"
+  },
+  {
+   "time": "19:01",
+   "askMin": 1141,
+   "label": "Replies - 50 words max",
+   "category": "Replies",
+   "name": "50 words max",
+   "agents": [
+    "Board - My Rules Frame"
+   ],
+   "raw": "also i don't like reading you're replying to a void, i read at 50w per minute max / if i don't reply assume i …"
+  },
+  {
+   "time": "19:03",
+   "askMin": 1143,
+   "label": "Post - Start draft three",
+   "category": "Post",
+   "name": "Start draft three",
+   "agents": [
+    "Post Draft 3 - Hedgehog Inequality"
+   ],
+   "raw": "[screenshot]"
+  },
+  {
+   "time": "19:05",
+   "askMin": 1145,
+   "label": "Agents - Decide, delegate all",
+   "category": "Agents",
+   "name": "Decide, delegate all",
+   "agents": [
+    "Board - My Rules Frame"
+   ],
+   "raw": "if i don't react be louder if its important or decide yourself, delegate all tasks don't work yourself you nee…"
+  },
+  {
+   "time": "19:07",
+   "askMin": 1147,
+   "label": "Board - Per-agent timeline",
+   "category": "Board",
+   "name": "Per-agent timeline",
+   "agents": [
+    "Board - Agent Timeline Mockups",
+    "Board - Layout Requests"
+   ],
+   "raw": "[screenshot]"
+  },
+  {
+   "time": "19:09",
+   "askMin": 1149,
+   "label": "Deck - Using Claude Science",
+   "category": "Deck",
+   "name": "Using Claude Science",
+   "agents": [
+    "Deck - Using Claude Science",
+    "Dimitrov - Check the Two Preprints"
+   ],
+   "raw": "[screenshot]"
+  },
+  {
+   "time": "19:10",
+   "askMin": 1150,
+   "label": "Dimitrov - Is it new?",
+   "category": "Dimitrov",
+   "name": "Is it new?",
+   "agents": [],
+   "raw": "[screenshot]"
+  },
+  {
+   "time": "19:12",
+   "askMin": 1152,
+   "label": "Notes - Restyle, no subagents",
+   "category": "Notes",
+   "name": "Restyle, no subagents",
+   "agents": [
+    "Dimitrov - Check the Two Preprints",
+    "Deck - Using Claude Science",
+    "Board - Truly Live Status",
+    "Board - Goal Frame",
+    "Board - Agent Timeline Mockups",
+    "Board - Restyle Notes Frames"
+   ],
+   "raw": "no sub agents!!!"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+== Part A: Garth 2003 Table 2, alpha = 1/w, j = 2 ==
+ |w|(Garth)  n  irr  #out  |w|(ball)      M=|w|^2   S-threshold  S-margin   n*log house(1/w)  Boyd-margin
+ 1.1509    3  True    2  1.1509639253  1.32471796  1.15096393  +0.140600  0.843599  +0.421799
+ 1.1509    6  True    2  1.1509639253  1.32471796  1.32471796  -0.000000  0.421799  +0.000000
+ 1.1617    5  True    2  1.1617728283  1.34971610  1.28798582  +0.046815  0.583280  +0.161481
+ 1.1661    6  True    2  1.1661535702  1.35991415  1.32471796  +0.026222  0.537573  +0.115773
+ 1.1679    5  True    2  1.1679895315  1.36419955  1.28798582  +0.057488  1.061447  +0.639648
+ 1.1744    7  True    2  1.1744646512  1.37936722  1.35159484  +0.020340  0.748003  +0.326203
+ 1.1748    8  True    2  1.1748521478  1.38027757  1.37210975  +0.005935  0.797842  +0.376043
+ 1.1822    6  True    2  1.1822453665  1.39770411  1.32471796  +0.053631  0.712629  +0.290830
+ 1.1837    4  True    2  1.1837518186  1.40126837  1.23478848  +0.126478  0.674756  +0.252956
+ 1.1837    4  True    2  1.1837518186  1.40126837  1.23478848  +0.126478  0.674756  +0.252956
+
+== Part B: families alpha = root of z^n + Q(z) ==
+ Q=1+z-z^3 (zeros: theta0 out, pair 0.869 in): log||Q||_inf in [0.977549, 0.977837], min|Q| on circle ~ 0.3472
+   n=  12 irreducible=True  inside=4 on-circle-undecided=0 n*log house=1.062278
+   n=  24 irreducible=True  inside=8 on-circle-undecided=0 n*log house=1.035595
+   n=  48 irreducible=True  inside=16 on-circle-undecided=0 n*log house=1.007175
+   n=  96 irreducible=True  inside=32 on-circle-undecided=0 n*log house=0.991493
+   n= 160 irreducible=True  inside=54 on-circle-undecided=0 n*log house=0.986176
+ Q=1+z-z^2 (zero -0.618 in): log||Q||_inf in [0.804719, 0.804976], min|Q| on circle ~ 1.0000
+   n=  12 irreducible=False inside=1 on-circle-undecided=1 n*log house=0.846313
+   n=  24 irreducible=False inside=1 on-circle-undecided=1 n*log house=0.832845
+   n=  48 irreducible=False inside=1 on-circle-undecided=1 n*log house=0.820235
+   n=  96 irreducible=False inside=1 on-circle-undecided=1 n*log house=0.812801
+   n= 160 irreducible=False inside=1 on-circle-undecided=1 n*log house=0.809642
+ Q=1-z^2-z^4 (zeros +-0.786 in): log||Q||_inf in [0.804719, 0.805233], min|Q| on circle ~ 1.0000
+   n=  12 irreducible=False inside=2 on-circle-undecided=2 n*log house=0.981581
+   n=  24 irreducible=False inside=2 on-circle-undecided=2 n*log house=0.846313
+   n=  48 irreducible=False inside=2 on-circle-undecided=2 n*log house=0.832845
+   n=  96 irreducible=False inside=2 on-circle-undecided=2 n*log house=0.820235
+   n= 160 irreducible=False inside=2 on-circle-undecided=2 n*log house=0.814342

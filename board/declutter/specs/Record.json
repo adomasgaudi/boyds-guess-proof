@@ -1,0 +1,34 @@
+{
+ "for": "Record.dc.html",
+ "forTitle": "Record",
+ "moved": "18:47",
+ "sections": [
+  {
+   "h": "What it says",
+   "items": [
+    "RECORD · everything you asked and decided, and every agent task · 96 rows"
+   ]
+  },
+  {
+   "h": "How to read it",
+   "items": [
+    "all times Vilnius",
+    "bar = when it ran (15:30–19:00)",
+    "Sort (in Play):",
+    "· the list scrolls inside this frame (in Play) · 96 rows"
+   ]
+  },
+  {
+   "h": "Sources and method",
+   "items": [
+    "board/STATUS.md, written by the orchestrator · a board cannot refresh itself"
+   ]
+  },
+  {
+   "h": "Caveats",
+   "items": [
+    "per-task tokens not measured"
+   ]
+  }
+ ]
+}

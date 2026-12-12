@@ -1,0 +1,327 @@
+{
+ "sr": 24000,
+ "total": 18.388,
+ "words": 55,
+ "wpm_in_paragraphs": 187.6,
+ "settings": {
+  "engine": "kokoro",
+  "voice": "bm_george",
+  "speed": 1.05,
+  "max_pause": 0.4,
+  "para_gap": 0.65,
+  "lead": 0.3,
+  "tail": 0.5,
+  "tempo": 1.0,
+  "exaggeration": 0.5,
+  "cfg": 0.5,
+  "max_wer": 0.05,
+  "tries": 3,
+  "seed": 1234,
+  "device": null
+ },
+ "paragraphs": [
+  {
+   "start": 0.3,
+   "end": 17.888,
+   "text": "Ask anyone how to make a great explainer and you'll hear the same advice: tell a story, bring in some history, open with a question. We measured forty-one maths and physics explainers, twenty-six of YouTube's best and fifteen of ours, and none of those three things told them apart. So which do you think did?",
+   "sentences": [
+    {
+     "text": "Ask anyone how to make a great explainer and you'll hear the same advice: tell a story, bring in some history, open with a question.",
+     "start": 0.3,
+     "end": 7.913,
+     "words": [
+      {
+       "w": "Ask",
+       "start": 0.3,
+       "end": 0.553
+      },
+      {
+       "w": "anyone",
+       "start": 0.553,
+       "end": 0.978
+      },
+      {
+       "w": "how",
+       "start": 0.978,
+       "end": 1.115
+      },
+      {
+       "w": "to",
+       "start": 1.115,
+       "end": 1.19
+      },
+      {
+       "w": "make",
+       "start": 1.19,
+       "end": 1.365
+      },
+      {
+       "w": "a",
+       "start": 1.365,
+       "end": 1.428
+      },
+      {
+       "w": "great",
+       "start": 1.428,
+       "end": 1.678
+      },
+      {
+       "w": "explainer",
+       "start": 1.678,
+       "end": 2.415
+      },
+      {
+       "w": "and",
+       "start": 2.415,
+       "end": 2.54
+      },
+      {
+       "w": "you'll",
+       "start": 2.54,
+       "end": 2.678
+      },
+      {
+       "w": "hear",
+       "start": 2.678,
+       "end": 2.903
+      },
+      {
+       "w": "the",
+       "start": 2.903,
+       "end": 3.04
+      },
+      {
+       "w": "same",
+       "start": 3.04,
+       "end": 3.315
+      },
+      {
+       "w": "advice",
+       "start": 3.315,
+       "end": 4.103
+      },
+      {
+       "w": "tell",
+       "start": 4.203,
+       "end": 4.415
+      },
+      {
+       "w": "a",
+       "start": 4.415,
+       "end": 4.49
+      },
+      {
+       "w": "story",
+       "start": 4.49,
+       "end": 5.103
+      },
+      {
+       "w": "bring",
+       "start": 5.203,
+       "end": 5.44
+      },
+      {
+       "w": "in",
+       "start": 5.44,
+       "end": 5.603
+      },
+      {
+       "w": "some",
+       "start": 5.603,
+       "end": 5.828
+      },
+      {
+       "w": "history",
+       "start": 5.828,
+       "end": 6.453
+      },
+      {
+       "w": "open",
+       "start": 6.578,
+       "end": 6.928
+      },
+      {
+       "w": "with",
+       "start": 6.928,
+       "end": 7.065
+      },
+      {
+       "w": "a",
+       "start": 7.065,
+       "end": 7.128
+      },
+      {
+       "w": "question",
+       "start": 7.128,
+       "end": 7.913
+      }
+     ]
+    },
+    {
+     "text": "We measured forty-one maths and physics explainers, twenty-six of YouTube's best and fifteen of ours, and none of those three things told them apart.",
+     "start": 8.013,
+     "end": 16.563,
+     "words": [
+      {
+       "w": "We",
+       "start": 8.013,
+       "end": 8.163
+      },
+      {
+       "w": "measured",
+       "start": 8.163,
+       "end": 8.525
+      },
+      {
+       "w": "forty-one",
+       "start": 8.525,
+       "end": 9.063
+      },
+      {
+       "w": "maths",
+       "start": 9.063,
+       "end": 9.488
+      },
+      {
+       "w": "and",
+       "start": 9.488,
+       "end": 9.625
+      },
+      {
+       "w": "physics",
+       "start": 9.625,
+       "end": 10.038
+      },
+      {
+       "w": "explainers",
+       "start": 10.038,
+       "end": 10.913
+      },
+      {
+       "w": "twenty-six",
+       "start": 11.013,
+       "end": 11.638
+      },
+      {
+       "w": "of",
+       "start": 11.638,
+       "end": 11.788
+      },
+      {
+       "w": "YouTube's",
+       "start": 11.788,
+       "end": 12.3
+      },
+      {
+       "w": "best",
+       "start": 12.3,
+       "end": 12.713
+      },
+      {
+       "w": "and",
+       "start": 12.713,
+       "end": 12.85
+      },
+      {
+       "w": "fifteen",
+       "start": 12.85,
+       "end": 13.25
+      },
+      {
+       "w": "of",
+       "start": 13.25,
+       "end": 13.363
+      },
+      {
+       "w": "ours",
+       "start": 13.363,
+       "end": 13.988
+      },
+      {
+       "w": "and",
+       "start": 14.088,
+       "end": 14.213
+      },
+      {
+       "w": "none",
+       "start": 14.213,
+       "end": 14.4
+      },
+      {
+       "w": "of",
+       "start": 14.4,
+       "end": 14.475
+      },
+      {
+       "w": "those",
+       "start": 14.475,
+       "end": 14.7
+      },
+      {
+       "w": "three",
+       "start": 14.7,
+       "end": 14.975
+      },
+      {
+       "w": "things",
+       "start": 14.975,
+       "end": 15.375
+      },
+      {
+       "w": "told",
+       "start": 15.375,
+       "end": 15.65
+      },
+      {
+       "w": "them",
+       "start": 15.65,
+       "end": 15.788
+      },
+      {
+       "w": "apart",
+       "start": 15.788,
+       "end": 16.563
+      }
+     ]
+    },
+    {
+     "text": "So which do you think did?",
+     "start": 16.675,
+     "end": 17.888,
+     "words": [
+      {
+       "w": "So",
+       "start": 16.675,
+       "end": 16.863
+      },
+      {
+       "w": "which",
+       "start": 16.863,
+       "end": 17.05
+      },
+      {
+       "w": "do",
+       "start": 17.05,
+       "end": 17.175
+      },
+      {
+       "w": "you",
+       "start": 17.175,
+       "end": 17.3
+      },
+      {
+       "w": "think",
+       "start": 17.3,
+       "end": 17.563
+      },
+      {
+       "w": "did",
+       "start": 17.563,
+       "end": 17.888
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+Torsion comes from the Latin torquere, to twist. Write any system as a whole-number matrix. Its cokernel splits into a free part and a torsion part. Paradox certificates live in the free part. Monodromy lives in the torsion part. So monodromy never replaces a paradox. The rotation liar has paradox and no monodromy at all. This restates fixed point theory on tori. Not reviewed.

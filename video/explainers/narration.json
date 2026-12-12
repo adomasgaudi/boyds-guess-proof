@@ -1,0 +1,110 @@
+{
+ "_note": "Explainer threads, LinkedIn cut, draft F (12 Dec 2026), after the third critique: the thesis is I/we (the clean split), 'you' framed as the near-miss guess, remake disclosed as tuned to the rubric, ending = a count the viewer can do.",
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    {
+     "cap": "l0",
+     "text": "Fifteen of these forty-one maths and physics explainers are ours, and we had an AI draft every one of them. Each line is one script, from start to finish.",
+     "say": "Fifteen of these forty-one maths and physics explainers are ours, and we had an AI draft every one of them. Each line is one script, from start to finish."
+    },
+    {
+     "cap": "l1",
+     "text": "One kind of word gives them away, and I'd like you to guess which.",
+     "say": "One kind of word gives them away, and I'd like you to guess which."
+    }
+   ]
+  },
+  {
+   "id": "tells",
+   "lines": [
+    {
+     "cap": "l0",
+     "text": "It isn't the usual AI tells, like “it's not this, it's that”, because when we counted, ours used those about as often as the channels do.",
+     "say": "It isn't the usual AI tells, like it's not this, it's that, because when we counted, ours used those about as often as the channels do."
+    }
+   ]
+  },
+  {
+   "id": "you",
+   "lines": [
+    {
+     "cap": "l0",
+     "text": "You might guess the word is “you”, and so did I. The channels say it about thirteen times in every thousand words and ours say it about once, but that's not a clean split, because ScienceClic hardly says it either and still scores near the channels' median.",
+     "say": "You might guess the word is you, and so did I. The channels say it about thirteen times in every thousand words and ours say it about once, but that's not a clean split, because Science Click hardly says it either and still scores near the channels' median."
+    }
+   ]
+  },
+  {
+   "id": "me",
+   "lines": [
+    {
+     "cap": "l0",
+     "text": "The clean split, as far as we can tell, is “I” and “we”, the words of a person who's actually there: every one of the twenty-six channel videos says them more often than any of ours.",
+     "say": "The clean split, as far as we can tell, is I and we, the words of a person who's actually there: every one of the twenty-six channel videos says them more often than any of ours."
+    }
+   ]
+  },
+  {
+   "id": "pair",
+   "lines": [
+    {
+     "cap": "l0",
+     "text": "You can see it in a single line. Veritasium asks you to pick a number, then says, “okay, we're gonna apply two rules.”",
+     "say": "You can see it in a single line. Veritasium asks you to pick a number, then says, okay, we're gonna apply two rules."
+    },
+    {
+     "cap": "l1",
+     "text": "Ours says, “solutions of one equation move as a team,” and nobody is in that sentence.",
+     "say": "Ours says, solutions of one equation move as a team, and nobody is in that sentence."
+    }
+   ]
+  },
+  {
+   "id": "cloud",
+   "lines": [
+    {
+     "cap": "l0",
+     "text": "Our pictures were fine. This one plots more than half a million roots, and its pictures scored four and a half out of five, while the video as a whole scored two and a quarter.",
+     "say": "Our pictures were fine. This one plots more than half a million roots, and its pictures scored four and a half out of five, while the video as a whole scored two and a quarter."
+    }
+   ]
+  },
+  {
+   "id": "score",
+   "lines": [
+    {
+     "cap": "l0",
+     "text": "An AI did all the scoring, from transcripts and stills, so I'd treat a one-point gap as noise, and this gap is nearly two points.",
+     "say": "An AI did all the scoring, from transcripts and stills, so I'd treat a one-point gap as noise, and this gap is nearly two points."
+    },
+    {
+     "cap": "l1",
+     "text": "We rebuilt one of ours over ten drafts, against this same rubric, opening with a question for you, and a different AI reviewer scored it 3.65, so I'd take that as a hint, not a result.",
+     "say": "We rebuilt one of ours over ten drafts, against this same rubric, opening with a question for you, and a different AI reviewer scored it three point six five, so I'd take that as a hint, not a result."
+    },
+    {
+     "cap": "l2",
+     "text": "It says “you” fourteen times as often as before, but it still hardly says “I” or “we”, and that's what we're fixing next.",
+     "say": "It says you fourteen times as often as before, but it still hardly says I or we, and that's what we're fixing next."
+    }
+   ]
+  },
+  {
+   "id": "self",
+   "lines": [
+    {
+     "cap": "l0",
+     "text": "This script was drafted by an AI too, but this time we told it who it's talking to, and we asked it to speak as us, so it uses “I” and “we” more often than the channels' median of twenty-eight in every thousand words, where ours used to use them five times.",
+     "say": "This script was drafted by an AI too, but this time we told it who it's talking to, and we asked it to speak as us, so it uses I and we more often than the channels' median of twenty-eight in every thousand words, where ours used to use them five times."
+    },
+    {
+     "cap": "l1",
+     "text": "The voice is synthetic as well, so the words are doing all the work. If an AI drafts for you, count the “I”s and “we”s in what it writes.",
+     "say": "The voice is synthetic as well, so the words are doing all the work. If an AI drafts for you, count the eyes and wees in what it writes."
+    }
+   ]
+  }
+ ]
+}

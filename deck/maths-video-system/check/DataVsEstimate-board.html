@@ -1,0 +1,149 @@
+<!DOCTYPE html><html data-theme="board"><head><meta charset="utf-8"><style>@import url('https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,600;1,400&family=JetBrains+Mono&display=swap');
+
+/* Shared stage for every component preview: a 16:9 board, chalk ink, one serif. */
+html, body { margin: 0; background: var(--board); }
+.mv-stage {
+  position: relative; box-sizing: border-box; width: 100%; aspect-ratio: 16 / 9; max-height: 100vh;
+  background: var(--board); color: var(--chalk); font-family: var(--font-math);
+  overflow: hidden;
+}
+.mv-stage svg { display: block; width: 100%; height: 100%; }
+.mv-stage text { font-family: var(--font-math); }
+.mv-i { font-style: italic; }
+.mv-in { color: var(--var-input); fill: var(--var-input); }
+.mv-a { color: var(--var-a); fill: var(--var-a); }
+.mv-b { color: var(--var-b); fill: var(--var-b); }
+.mv-c { color: var(--var-offset); fill: var(--var-offset); }
+.mv-p { color: var(--param); fill: var(--param); }
+.mv-m { color: var(--index); fill: var(--index); }
+.mv-yes { color: var(--out-true); fill: var(--out-true); }
+.mv-no { color: var(--out-false); fill: var(--out-false); }
+.mv-chalk { fill: var(--chalk); color: var(--chalk); }
+.mv-chalk2 { fill: var(--chalk-2); color: var(--chalk-2); }
+.mv-axis { stroke: var(--axis); stroke-width: 1.5; fill: none; }
+.mv-grid { stroke: var(--fill-grid); stroke-width: 1; fill: none; }
+.mv-panel { fill: var(--plane); stroke: var(--chalk-2); stroke-width: 1; }
+.mv-curve { stroke: var(--curve); stroke-width: 2.5; fill: none; }
+.mv-box { fill: none; stroke: var(--highlight); stroke-width: 2; }
+
+/* Reveal: everything enters by opacity (and a small rise), never by bouncing. */
+.mv-hide { opacity: 0; }
+.mv-show { opacity: 1; transition: opacity var(--t-write-term, 700ms) ease-out; }
+.mv-dim { opacity: .45; transition: opacity var(--t-move, 900ms) ease-out; }
+
+.mv-replay {
+  position: absolute; right: 10px; bottom: 8px; font: 12px/1 var(--font-mono);
+  color: var(--chalk-2); background: transparent; border: 1px solid var(--axis);
+  border-radius: 4px; padding: 5px 8px; cursor: pointer;
+}
+.mv-replay:focus-visible { outline: 2px solid var(--chalk); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) {
+  .mv-show, .mv-dim { transition: none; }
+}
+
+:root{
+--board:#222222;
+--plane:#11171d;
+--chalk:#ece9e2;
+--chalk-2:#a9a59c;
+--axis:#8c8a84;
+--fill-grid:#30363d;
+--var-input:#b4d8f0;
+--var-a:#d8b4f0;
+--var-b:#90f090;
+--var-offset:#d8cc90;
+--param:#fc9c90;
+--index:#e48ce8;
+--out-true:#7ee07e;
+--out-false:#f0a050;
+--curve:#e4a884;
+--highlight:#cfc48a;
+--series-1:#f0a050;
+--series-2:#b89cf0;
+--series-3:#6ed07a;
+--series-4:#f08ab8;
+--series-5:#5cc8c0;
+--main-term:#24e4e4;
+--error-term:#e07c22;
+--fill-region:#0b4a06;
+--data:#f59a3c;
+--space-1:8px;
+--space-2:16px;
+--space-3:32px;
+--space-4:64px;
+--radius-box:8px;
+--radius-panel:2px;
+--radius-dot:50%;
+--pace-story:150;
+--pace-maths:140;
+--t-write-term:700ms;
+--t-move:900ms;
+--t-draw-curve:2400ms;
+--t-sweep:4000ms;
+--t-highlight:400ms;
+--beat:600ms;
+--hold:1200ms;
+--hold-question:2000ms;
+--idea-length:60s;
+--font-math:"STIX Two Text", "Latin Modern Roman", "CMU Serif", "Times New Roman", serif;
+--font-mono:"JetBrains Mono", ui-monospace, Consolas, monospace;
+}</style><script>window.onerror=function(m){document.title="ERR "+m};</script><script>/* @ds-bundle: {"format":4,"namespace":"MathsVideo","components":[]} */
+/* Helpers shared by the component previews: read timing tokens, run a step timeline, add a replay button. */
+window.MathsVideo = (function () {
+  function ms(name, fallback) {
+    var v = getComputedStyle(document.documentElement).getPropertyValue('--' + name).trim();
+    if (!v) return fallback;
+    if (/ms$/.test(v)) return parseFloat(v);
+    if (/s$/.test(v)) return parseFloat(v) * 1000;
+    return parseFloat(v) || fallback;
+  }
+  var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  /* steps: [[waitBeforeMs, fn], ...]. Runs once; reset() is called before a replay. */
+  function timeline(stage, steps, reset) {
+    var timers = [];
+    function run() {
+      timers.forEach(clearTimeout); timers = [];
+      if (reset) reset();
+      if (reduced) { steps.forEach(function (s) { s[1](); }); return; }
+      var t = 0;
+      steps.forEach(function (s) { t += s[0]; timers.push(setTimeout(s[1], t)); });
+    }
+    var b = document.createElement('button');
+    b.className = 'mv-replay'; b.type = 'button'; b.textContent = 'Replay';
+    b.addEventListener('click', run);
+    stage.appendChild(b);
+    run();
+    return run;
+  }
+  function show(el) { if (typeof el === 'string') el = document.querySelectorAll(el); (el.length !== undefined ? Array.prototype.slice.call(el) : [el]).forEach(function (e) { e.classList.remove('mv-hide', 'mv-dim'); e.classList.add('mv-show'); }); }
+  function hide(el) { if (typeof el === 'string') el = document.querySelectorAll(el); (el.length !== undefined ? Array.prototype.slice.call(el) : [el]).forEach(function (e) { e.classList.remove('mv-show', 'mv-dim'); e.classList.add('mv-hide'); }); }
+  function dim(el) { if (typeof el === 'string') el = document.querySelectorAll(el); (el.length !== undefined ? Array.prototype.slice.call(el) : [el]).forEach(function (e) { e.classList.remove('mv-hide', 'mv-show'); e.classList.add('mv-dim'); }); }
+  return { ms: ms, timeline: timeline, show: show, hide: hide, dim: dim, reduced: reduced };
+})();
+</script></head><body><!-- @dsCard group="Functions" height=300 subtitle="Real data first, then the estimate laid over it in full chalk" -->
+<div class="mv-stage" id="s">
+  <svg viewBox="0 0 960 540" role="img" aria-label="Number of ways to write each even number as a sum of two primes, with an estimate curve over it">
+    <text x="480" y="44" text-anchor="middle" font-size="28" class="mv-chalk">Ways to write an even number as a sum of two primes</text>
+    <line x1="90" y1="460" x2="900" y2="460" class="mv-axis"/><line x1="90" y1="70" x2="90" y2="460" class="mv-axis"/>
+    <text x="900" y="484" text-anchor="end" font-size="16" class="mv-chalk2">even number up to 6000</text>
+    <text x="80" y="80" text-anchor="end" font-size="14" class="mv-chalk2" id="ymax"></text>
+    <g id="dots"></g>
+    <path id="est" d="" stroke="var(--chalk)" stroke-width="3" fill="none" class="mv-hide"/>
+    <text id="estl" x="905" y="400" text-anchor="end" font-size="18" class="mv-chalk mv-hide">estimate for the lowest band</text>
+    <text x="24" y="520" font-size="13" class="mv-chalk2" style="font-family:var(--font-mono)">ref 38:13–38:38 · counted here live; estimate = Hardy–Littlewood integral for n a power of two</text>
+  </svg>
+</div>
+<script>
+  var M = window.MathsVideo, s = document.getElementById('s'), NS='http://www.w3.org/2000/svg', MAX = 6000;
+  var sieve = new Uint8Array(MAX+1).fill(1); sieve[0]=sieve[1]=0; for (var i=2;i*i<=MAX;i++) if (sieve[i]) for (var j=i*i;j<=MAX;j+=i) sieve[j]=0;
+  var data = [], yTop = 0; for (var n=4;n<=MAX;n+=2){ var c=0; for (var p=2;p<=n/2;p++) if (sieve[p]&&sieve[n-p]) c++; data.push([n,c]); if (c>yTop) yTop=c; }
+  yTop = Math.ceil(yTop/50)*50; document.getElementById("ymax").textContent = yTop;
+  function X(n){ return 90 + 810*n/MAX; } function Y(c){ return 460 - 390*c/yTop; }
+  function est(n){ var sum=0, h=Math.max(1,(n/2-2)/200); for (var t=2;t<n/2;t+=h) sum += h/(Math.log(t)*Math.log(n-t)); return 1.3203236*sum; }
+  var d=''; for (var k=0;k<=120;k++){ var n=Math.max(16, MAX*k/120); d += (k?'L':'M') + X(n).toFixed(1)+' '+Y(est(n)).toFixed(1); }
+  document.getElementById('est').setAttribute('d', d);
+  function drawDots(){ var g=document.getElementById('dots'); g.innerHTML=''; var i=0, step=60;
+    (function f(){ var frag=document.createDocumentFragment(); for (var k=0;k<step && i<data.length;k++,i++){ var c=document.createElementNS(NS,'circle'); c.setAttribute('cx',X(data[i][0]).toFixed(1)); c.setAttribute('cy',Y(data[i][1]).toFixed(1)); c.setAttribute('r',1.6); c.setAttribute('fill','var(--data)'); c.setAttribute('fill-opacity','.8'); frag.appendChild(c);} g.appendChild(frag); if (i<data.length) setTimeout(f, M.reduced?0:40); })(); }
+  M.timeline(s, [[300, drawDots], [M.ms('t-draw-curve',2400)+M.ms('hold',1200), function(){ M.show('#est,#estl'); }]], function(){ M.hide('#est,#estl'); document.getElementById('dots').innerHTML=''; });
+</script>
+</body></html>

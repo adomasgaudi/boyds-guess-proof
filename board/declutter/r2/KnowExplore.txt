@@ -1,0 +1,38 @@
+[83] Updated 18:22 Vilnius time, 8 Dec · from explore/*.md, dimitrov/STATUS.md · notes ▶
+[38] KNOWLEDGE ARCHIVE · EXPLORATION RECORD
+[43] From the Mandelbrot liar to outside targets
+[19] EXPLORATION RESULTS
+[135] O-4 circle quantifierClosed negatively: any reasonable circle quantifier is the Kleene/Łukasiewicz one.math/O4.md verdict, Thm 2, Thm 4
+[57] O-4 residual unknown U-1Open; one named gap.math/O4.md §7
+[148] Liar in the Mandelbrot setDoubled liar is z² + c; classical liar is period-2 bulb centre.explore/EXPLORE-1.md §1; explore/MANDELBROT-LIAR.md verdict
+[126] Mandelbrot liar prior artKnown in other words (Grim 1993 Emphatic Liar); dictionary framing thin.explore/PRIOR-ART-1.md Dir. 1
+[151] Theorem A (product liar) in LeanAll p, all starts in [0,1]: converge below 3/4, 2-cycle above.explore/MANDELBROT-LIAR.md verdict; lean ProductLiar.lean
+[104] n-fold liar monodromyGroup Sₙ for every n; all branch points outside [0,1].explore/MANDELBROT-LIAR.md §3
+[114] In-range branch pointsSufficient criterion found; natural iff fails at 5 occurrences.explore/MANDELBROT-LIAR.md §4
+[114] Branch-point direction noveltyPartly new as a claim about paradoxes; maths classical.explore/PRIOR-ART-1.md Dir. 2
+[146] Mandelbrot direction honesty rating2/10 for dynamicist, 3/10 for logician; picture comes from a semantic choice.explore/MANDELBROT-LIAR.md verdict
+[150] Hidden liar (affine paradoxes)Every affine paradox hides a liar; no odd-length revision cycles.explore/LEHMER-PARADOX.md Theorem A; LehmerParadox.lean
+[156] Least chaotic paradox and LehmerLehmer system needs 10 sentences, 13 references; relabelling of Lind.explore/LEHMER-PARADOX.md Theorem B; PRIOR-ART-1 Dir. 3
+[89] Berry phase of the liarSpeculative; literature check needed first.explore/EXPLORE-1.md §4
+[109] Killed ideasMultilinear extension, half-negation, Yablo on circle, any P-track escape.explore/EXPLORE-1.md §6
+[96] Dimitrov targetAlready solved in lean-eval (accepted 2026-09-19); not a first.dimitrov/STATUS.md
+[143] Weyl from GRH (Annals item)Dropped 17:07: the hard step is public; about a page of glue left, no news value.explore/WEYL-FEASIBILITY.md verdict
+[203] Dimitrov constant (live lead)Kill test not killed (17:35); independent check (17:56) finds no counterexample to n = 6. Would lift 0.173 to 0.223. Unproved.explore/DIMITROV-CONSTANT.md, -CHECK.md verdicts
+[126] Conjecture A prior artNot found in print (17:54); two Dubinin sources unread; medium confidence.explore/PRIOR-ART-2.md verdict
+[51] TARGETS-1 · 16 candidates (superseded by TARGETS-2)
+[104] Dimitrov / Schinzel–Zassenhaus Lean proofDroppedScout ranked first (25-35%); later found already solved.
+[105] One AnnalsChallenge theoremTried, droppedWeyl item chosen in TARGETS-2, dropped 17:07 (WEYL-FEASIBILITY).
+[107] Dobrowolski bound in LeanProposed, not startedBest general Lehmer bound; odds 50-60%; low notability alone.
+[102] FrontierMath-Erdős problemProposed (lottery ticket)Open problems, labs sweeping them; 5-10% per month.
+[76] Smyth's theoremLow creditExternal Lean proof claimed 2026-11-20, unverified.
+[116] Lehmer–paradox dictionary in LeanPartly doneHidden-liar theorems and Lehmer identity in Lean; count formula not yet.
+[107] Certified Lehmer minimum in degree ≤ 10ProposedNeeds clever certificate; native_decide banned; odds 20-30%.
+[106] Mandelbrot liar as a theoremDone in LeanProductLiar.lean; prior art Grim; write-up and post material only.
+[72] Mandelbrot set connectedRejectedAlready done in Lean by Geoffrey Irving.
+[64] MLC (local connectivity)RejectedFar beyond this setup, under 1%.
+[54] Lehmer's conjecture itselfRejectedLab-scale; under 2%.
+[100] Lehmer for new restricted familiesRejected for nowIncremental; Bilu equidistribution not in Mathlib.
+[69] Formalize Lehmer-number search resultsRejectedNot interesting enough.
+[70] Missing 100-theorems entryRejectedWrong audience: Lean community only.
+[65] Easy Erdős / OEIS problemsRejectedNo news value left in Dec 2026.
+[97] Gödel escape via circle truthRejected as newsAnswered negatively; kept as honest negative result.

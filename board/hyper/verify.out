@@ -1,0 +1,13 @@
+PASS prompts in frame 135 = typed prompts in log 136 minus 1 log note
+PASS each prompt once
+PASS times match the log, in order
+PASS every label is 'Category - Name'
+PASS every prompt has one of the five topics
+PASS five finite scores each
+PASS all marks inside the unit disk in all ten views (largest |z| 0.9975)
+PASS hyperbolic distance from the centre 2·artanh|z| equals s·|w| (max error 1.4e-14)
+PASS ten component pairs
+PASS transition time 1.8 s
+PASS no other scripts
+PASS 107 links, all claude.ai artifact links
+ALL PASS

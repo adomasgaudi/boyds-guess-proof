@@ -1,0 +1,66 @@
+⚠ [18248/18253] Replayed Vendor.MlgrahamDimitrov.Kronecker
+warning: Vendor\MlgrahamDimitrov\Kronecker.lean: imports `Mathlib.LinearAlgebra.Matrix.Block` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Vendor\MlgrahamDimitrov\Kronecker.lean: imports `Mathlib.LinearAlgebra.Matrix.NonsingularInverse` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Vendor\MlgrahamDimitrov\Kronecker.lean: imports `Mathlib.Data.Fin.Rev` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Vendor\MlgrahamDimitrov\Kronecker.lean: imports `Mathlib.Logic.Equiv.Fin.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Vendor\MlgrahamDimitrov\Kronecker.lean: imports `Mathlib.RingTheory.PowerSeries.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Vendor\MlgrahamDimitrov\Kronecker.lean: imports `Mathlib.RingTheory.PowerSeries.Trunc` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Vendor/MlgrahamDimitrov/Kronecker.lean:120:87: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: Vendor/MlgrahamDimitrov/Kronecker.lean:122:52: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: Vendor/MlgrahamDimitrov/Kronecker.lean:158:20: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Vendor/MlgrahamDimitrov/Kronecker.lean:161:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Vendor/MlgrahamDimitrov/Kronecker.lean:165:20: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Vendor/MlgrahamDimitrov/Kronecker.lean:168:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Vendor/MlgrahamDimitrov/Kronecker.lean:259:80: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Vendor/MlgrahamDimitrov/Kronecker.lean:268:35: `Polynomial.coeff_one_zero` has been deprecated: Use `AddMonoidAlgebra.coeff_one_zero` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : Zero M], (AddMonoidAlgebra.coeff 1) 0 = 1
+instead of
+  ∀ {R : Type u} [inst : Semiring R], (AddMonoidAlgebra.coeff 1) 0 = 1
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.coeff_one_zero` to `AddMonoidAlgebra.coeff_one_zero x`).
+warning: Vendor/MlgrahamDimitrov/Kronecker.lean:270:46: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [18249/18253] Ran Vendor.MlgrahamDimitrov.Kronecker:irArts
+warning: Vendor\MlgrahamDimitrov\Kronecker.lean: imports `Mathlib.LinearAlgebra.Matrix.Block` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Vendor\MlgrahamDimitrov\Kronecker.lean: imports `Mathlib.LinearAlgebra.Matrix.NonsingularInverse` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Vendor\MlgrahamDimitrov\Kronecker.lean: imports `Mathlib.Data.Fin.Rev` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Vendor\MlgrahamDimitrov\Kronecker.lean: imports `Mathlib.Logic.Equiv.Fin.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Vendor\MlgrahamDimitrov\Kronecker.lean: imports `Mathlib.RingTheory.PowerSeries.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Vendor\MlgrahamDimitrov\Kronecker.lean: imports `Mathlib.RingTheory.PowerSeries.Trunc` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18252/18253] Built Vendor.MlgrahamDimitrov.IntegerHankel (36s)
+warning: Vendor\MlgrahamDimitrov\IntegerHankel.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Vendor/MlgrahamDimitrov/IntegerHankel.lean:54:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [18253/18253] Ran Vendor.MlgrahamDimitrov.IntegerHankel:irArts
+warning: Vendor\MlgrahamDimitrov\IntegerHankel.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (18253 jobs).

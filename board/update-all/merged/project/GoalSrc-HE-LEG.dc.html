@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>HE-LEG.md</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<!--ds:lima-mc-1--><helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;family=Geist+Mono:wght@400;500;600&amp;display=swap">
+<style>
+body{margin:0}
+a:hover{opacity:.8}
+</style>
+</helmet>
+<div style="width: 100%; height: 1600px; box-sizing: border-box; padding: 20px 32px; background: #ffffff; border: 1px solid #cfcfd3; font-family: Geist, 'Helvetica Neue', system-ui, sans-serif; color: #0b0b0c; display: flex; flex-direction: column; gap: 12px">
+<!--stamp--><div style="font-size: 13px; line-height: 18px; color: #4b4b4f">SOURCE FILE · <span style="font-family: 'Geist Mono', monospace">lean/HE-LEG.md</span> · copy of the file as saved 20:54 Vilnius time · linked from the GOAL frame · scroll inside</div><!--/stamp-->
+<div style="flex: 1 1 auto; min-height: 0; overflow-y: auto; display: flex; flex-direction: column; gap: 8px; font-size: 15px; line-height: 23px; padding-right: 12px">
+<div style="font-size: 28px; line-height: 36px; font-weight: 600; color: #0b0b0c; margin-top: 10px">HE-LEG: He Qijun's inequality and the non-reciprocal Schinzel–Zassenhaus bound, checked in Lean</div>
+<div style="border-left: 3px solid #d9d9dc; padding-left: 10px; color: #4b4b4f">2026-12-08, Vilnius time (evening). Stage 1 of Move 1 in <code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">explore/NEXT-TARGET.md</code>.</div>
+<div style="border-left: 3px solid #d9d9dc; padding-left: 10px; color: #4b4b4f">File: <code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">GodelMonodromy/SchinzelZassenhaus/He.lean</code> (618 lines, one session), imported from <code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">GodelMonodromy.lean</code>.</div>
+<div style="border-left: 3px solid #d9d9dc; padding-left: 10px; color: #4b4b4f">Source being checked: He Qijun (贺祺隽), <i>A strengthened Schur–Cassels product inequality …</i>, <a href="https://zenodo.org/records/24225091" target="_blank" rel="noopener" style="color: #1e3a8a">Zenodo 24225091</a>, 14 Nov 2026, unrefereed. Theorem 1.1, Lemma 2.1, Corollary 4.3. I worked from the referee summary (<code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">he-referee.md</code> in the session notes folder), not from the PDF.</div>
+<div style="border-left: 3px solid #d9d9dc; padding-left: 10px; color: #4b4b4f"><b>Labels:</b> [Lean] compiled with no <code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">sorry</code>, axioms only <code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">propext</code>, <code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">Classical.choice</code>, <code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">Quot.sound</code> · [Not done] · [Opinion].</div>
+<div style="font-size: 22px; line-height: 30px; font-weight: 600; color: #0b0b0c; margin-top: 10px">Result in one paragraph</div>
+<div><b>Everything the brief asked for is proved in Lean, with no <code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">sorry</code> and only the three standard axioms.</b> That covers:</div>
+<ul style="margin: 0; padding-left: 22px">
+<li style="margin-left: 0px">He's Theorem 1.1 in its full form, for <i>any</i> complex z₁…zₙ, with no distinctness or other hypothesis;</li>
+<li style="margin-left: 0px">his determinant Lemma 2.1;</li>
+<li style="margin-left: 0px">Cauchy's determinant, in the Hermitian form He needs;</li>
+<li style="margin-left: 0px">Corollary 4.3, in three forms: a conjugate β with |β|^{2n} ≥ 2; house(α)^{2n} ≥ 2 in a number field; and house(α) ≥ 2^{1/(2n)}.</li>
+</ul>
+<div>The hypotheses of the corollary are exactly He's: α is a nonzero algebraic integer, and its minimal polynomial P over ℤ satisfies P* ≠ P and P* ≠ −P, where P* = xⁿP(1/x). Nothing was assumed beyond Mathlib (Lean 4.36), and nothing was downloaded.</div>
+<div><b>The three frozen statements of <code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">Challenge/DoubledSZ.lean</code> are proved with exactly the frozen types:</b> <code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">he_product_ineq</code>, <code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">house_ge_of_not_reciprocal</code> and <code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">house_ge_of_not_unit</code>, in namespace <code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">GodelMonodromy.SchinzelZassenhaus</code>. Another session froze them (<code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">FREEZE-DOUBLED.md</code>), and <code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">lake comparator</code> accepts all three, in no-sandbox mode. <code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">house_ge_doubled</code> is not proved, because it also needs the reciprocal-unit leg (Stage 2).</div>
+<div style="font-size: 22px; line-height: 30px; font-weight: 600; color: #0b0b0c; margin-top: 10px">The Lean statements, verbatim</div>
+<div>Notation: <code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">conj</code> is complex conjugation, <code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">‖·‖</code> is the complex modulus, <code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">minpoly ℤ α</code> is the monic minimal polynomial of α over ℤ, and <code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">.reverse</code> is the reciprocal polynomial xⁿP(1/x). <code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">(minpoly ℤ α).aroots ℂ</code> is the multiset of complex roots of that polynomial, i.e. the conjugates of α. <code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">NumberField.house α</code> is Mathlib's house: the largest |φ(α)| over the embeddings φ : K → ℂ.</div>
+<div><b>Definitions used in the statements</b> (all in the file):</div>
+<pre style="margin: 0; padding: 8px 12px; background: #f2f0ea; font-family: 'Geist Mono', monospace; font-size: 13px; line-height: 19px; white-space: pre-wrap; overflow-wrap: anywhere">def stein {ι : Type*} (G : Matrix ι ι ℂ) (d : ι → ℂ) : Matrix ι ι ℂ :=
+  Matrix.of fun i j =&gt; G i j - d i * G i j * conj (d j)          -- G − D G Dᴴ, D = diag(d)
+
+noncomputable def cauchyMat {n : ℕ} (z : Fin n → ℂ) : Matrix (Fin n) (Fin n) ℂ :=
+  Matrix.of fun j k =&gt; (1 - z j * conj (z k))⁻¹                   -- (1/(1 − zⱼ z̄ₖ))</pre>
+<div><b>He, Lemma 2.1</b> [Lean]:</div>
+<pre style="margin: 0; padding: 8px 12px; background: #f2f0ea; font-family: 'Geist Mono', monospace; font-size: 13px; line-height: 19px; white-space: pre-wrap; overflow-wrap: anywhere">theorem he_det_lemma : ∀ (n : ℕ) (G : Matrix (Fin n) (Fin n) ℂ) (d : Fin n → ℂ),
+    G.IsHermitian → G.det ≠ 0 → (stein G d).PosSemidef →
+    ‖(stein G d).det‖ ≤ ‖G.det‖ * ∏ i, |1 - ‖d i‖ ^ 2|</pre>
+<div><b>Cauchy's determinant, Hermitian form</b> [Lean]:</div>
+<pre style="margin: 0; padding: 8px 12px; background: #f2f0ea; font-family: 'Geist Mono', monospace; font-size: 13px; line-height: 19px; white-space: pre-wrap; overflow-wrap: anywhere">theorem norm_det_cauchyMat : ∀ (n : ℕ) (z : Fin n → ℂ), (∀ j k, z j * conj (z k) ≠ 1) →
+    ‖(cauchyMat z).det‖ * ∏ j, ∏ k, ‖1 - z j * conj (z k)‖ =
+      ∏ i, ∏ j ∈ Ioi i, ‖z j - z i‖ ^ 2</pre>
+<div><b>He, Theorem 1.1</b> [Lean]. There are no hypotheses. The left product runs over all ordered pairs, the diagonal included:</div>
+<pre style="margin: 0; padding: 8px 12px; background: #f2f0ea; font-family: 'Geist Mono', monospace; font-size: 13px; line-height: 19px; white-space: pre-wrap; overflow-wrap: anywhere">theorem he_inequality {n : ℕ} (z : Fin n → ℂ) :
+    ∏ j, ∏ k, ‖1 - z j * conj (z k)‖ ≤ ∏ j, |1 - ‖z j‖ ^ (2 * n)|
+
+theorem he_inequality_finset (s : Finset ℂ) :
+    ∏ a ∈ s, ∏ b ∈ s, ‖1 - a * conj b‖ ≤ ∏ a ∈ s, |1 - ‖a‖ ^ (2 * s.card)|</pre>
+<div><b>He, Corollary 4.3</b> [Lean], three forms:</div>
+<pre style="margin: 0; padding: 8px 12px; background: #f2f0ea; font-family: 'Geist Mono', monospace; font-size: 13px; line-height: 19px; white-space: pre-wrap; overflow-wrap: anywhere">-- some conjugate β of α has |β|^{2n} ≥ 2
+theorem exists_root_pow_ge_two {α : ℂ} (hα : IsIntegral ℤ α) (h0 : α ≠ 0)
+    (hrec : (minpoly ℤ α).reverse ≠ minpoly ℤ α ∧ (minpoly ℤ α).reverse ≠ -minpoly ℤ α) :
+    ∃ β ∈ (minpoly ℤ α).aroots ℂ, 2 ≤ ‖β‖ ^ (2 * (minpoly ℤ α).natDegree)
+
+-- house form in a number field
+theorem house_pow_ge_two {K : Type*} [Field K] [NumberField K] {α : K} (hα : IsIntegral ℤ α)
+    (h0 : α ≠ 0)
+    (hrec : (minpoly ℤ α).reverse ≠ minpoly ℤ α ∧ (minpoly ℤ α).reverse ≠ -minpoly ℤ α) :
+    2 ≤ NumberField.house α ^ (2 * (minpoly ℤ α).natDegree)
+
+-- house(α) ≥ 2^{1/(2n)}
+theorem house_ge_of_not_reciprocal {K : Type*} [Field K] [NumberField K] {α : K}
+    (hα : IsIntegral ℤ α) (h0 : α ≠ 0)
+    (hrec : (minpoly ℤ α).reverse ≠ minpoly ℤ α ∧ (minpoly ℤ α).reverse ≠ -minpoly ℤ α) :
+    (2 : ℝ) ^ (((2 * (minpoly ℤ α).natDegree : ℕ) : ℝ)⁻¹) ≤ NumberField.house α</pre>
+<div><b>Non-units</b> [Lean]. If the norm of α is not ±1, then P(0) ≠ ±1 and P is automatically non-reciprocal:</div>
+<pre style="margin: 0; padding: 8px 12px; background: #f2f0ea; font-family: 'Geist Mono', monospace; font-size: 13px; line-height: 19px; white-space: pre-wrap; overflow-wrap: anywhere">theorem exists_root_pow_ge_two_of_not_unit {α : ℂ} (hα : IsIntegral ℤ α) (h0 : α ≠ 0)
+    (h1 : (minpoly ℤ α).coeff 0 ≠ 1) (h2 : (minpoly ℤ α).coeff 0 ≠ -1) :
+    ∃ β ∈ (minpoly ℤ α).aroots ℂ, 2 ≤ ‖β‖ ^ (2 * (minpoly ℤ α).natDegree)</pre>
+<div style="font-size: 22px; line-height: 30px; font-weight: 600; color: #0b0b0c; margin-top: 10px">How the proof goes (and where it differs from the preprint)</div>
+<div>1. <b>Schur complements at the (0,0) pivot</b> (<code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">schur</code>, <code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">det_eq_mul_det_schur</code>, <code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">posSemidef_schur</code>, <code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">isHermitian_schur</code>). These come from an explicit LU elimination. Mathlib's block-matrix lemmas are not used.</div>
+<div>2. <b>A rank-one PSD update does not lower the determinant</b> (<code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">norm_det_le_norm_det_add_rankOne</code>). This uses Mathlib's matrix determinant lemma. If det A ≠ 0, then A is positive definite, A⁻¹ is positive definite, and the extra factor 1 + c·v*A⁻¹v is ≥ 1. If det A = 0, there is nothing to prove. This replaces the general Loewner monotonicity of det that the preprint quotes, and that Mathlib lacks; only the rank-one case is needed.</div>
+<div>3. <b>Lemma 2.1</b> by induction, as in the preprint, with one change. The preprint pivots on &quot;some positive diagonal entry&quot;. Here, if det M = 0 the claim is trivial, and otherwise M is positive definite, so the (0,0) entry is already a positive pivot. The key identity G* − D₁G<i>D₁ᴴ = M</i> + vvᴴ/m is checked entrywise with <code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">field_simp; ring</code>.</div>
+<div>4. <b>Cauchy's determinant</b> by the same Schur-complement step. The complement of the Cauchy matrix is diag(u)·C(z₂…zₙ)·diag(ū), with uⱼ = (zⱼ − z₁)/(1 − zⱼz̄₁). This is not the preprint's route: it simply quotes Cauchy's formula, which Mathlib lacks.</div>
+<div>5. <b>Stein identity (8):</b> cauchyMat − diag(zⁿ)·cauchyMat·diag(zⁿ)ᴴ = V Vᴴ, by the geometric sum. With Mathlib's <code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">det_vandermonde</code>, this gives Theorem 1.1 for distinct points with no zⱼz̄ₖ = 1.</div>
+<div>6. <b>All hypotheses removed.</b> If some zⱼz̄ₖ = 1, the left side is 0. Distinctness is removed by the preprint's perturbation idea, done in Lean with zⱼ + ε·j: for all but finitely many ε these are distinct, both sides are continuous in ε, and one takes the limit along ε → 0, ε ≠ 0.</div>
+<div>7. <b>Corollary 4.3.</b></div>
+<ul style="margin: 0; padding-left: 22px">
+<li style="margin-left: 24px">Set r = Res(P, P*) ∈ ℤ (Mathlib's <code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">resultant</code>).</li>
+<li style="margin-left: 24px">r ≠ 0: P is irreducible over ℚ (Gauss), so P ∤ P* unless P* = c·P. Comparing constant terms then forces c = P(0) = ±1, which non-reciprocity excludes.</li>
+<li style="margin-left: 24px">Mathlib's <code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">resultant_eq_prod_eval</code> and the reverse-evaluation lemma give r = ∏_{a,b}(1 − ab) over the n distinct complex roots. They are distinct because P is separable.</li>
+<li style="margin-left: 24px">Conjugation permutes the roots, so |r| equals the left side of He's inequality.</li>
+<li style="margin-left: 24px">If every |β|^{2n} &lt; 2, every factor |1 − |β|^{2n}| is &lt; 1. This uses β ≠ 0, which follows from P(0) ≠ 0. Then 1 ≤ |r| &lt; 1, a contradiction.</li>
+<li style="margin-left: 24px">The number-field forms then follow from Mathlib's <code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">range_eval_eq_rootSet_minpoly</code> (every conjugate is φ(α) for some embedding φ) and <code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">house_eq_sup'</code>.</li>
+</ul>
+<div style="font-size: 22px; line-height: 30px; font-weight: 600; color: #0b0b0c; margin-top: 10px">What this does and does not show</div>
+<ul style="margin: 0; padding-left: 22px">
+<li style="margin-left: 0px"><b>Shows:</b> the mathematics of He's Theorem 1.1, Lemma 2.1 and Corollary 4.3 is correct. It holds as stated, and Theorem 1.1 holds without any hypotheses. The referee note's two &quot;terse but fine&quot; points (the ε-perturbation, and the z = 0 case of Cauchy's formula) are no longer gaps. The second never arises: the Hermitian Cauchy formula here is proved directly, with no division by zⱼ.</li>
+<li style="margin-left: 0px"><b>Does not show (statement fidelity):</b> that these Lean statements say what a number theorist means. A human should read the statements above. Points to check:</li>
+<li style="margin-left: 16px">n is the degree of α (<code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">natDegree</code> of its minimal polynomial), not [K : ℚ];</li>
+<li style="margin-left: 16px">non-reciprocal means P* ≠ ±P, with Mathlib's <code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">Polynomial.reverse</code> (reflection at natDegree; it equals xⁿP(1/x) because P(0) ≠ 0 here);</li>
+<li style="margin-left: 16px">α = 1 and roots of unity are excluded, because their minimal polynomials are reciprocal up to sign: X − 1 has reverse −(X − 1).</li>
+<li style="margin-left: 0px"><b>Frozen statements and comparator.</b></li>
+<li style="margin-left: 16px">A different session froze four statements in <code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">lean/Challenge/DoubledSZ.lean</code>, while this file was being written (F332, <code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">FREEZE-DOUBLED.md</code>). It extracted He.lean's statement lines only after its freeze.</li>
+<li style="margin-left: 16px">The three that this leg covers are proved at the end of He.lean, with the frozen types copied exactly. Each is a short wrapper:</li>
+<li style="margin-left: 32px"><code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">he_product_ineq</code> is <code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">He.he_inequality</code> (its hypotheses <code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">hn</code>, <code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">hz</code>, <code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">hz1</code> go unused);</li>
+<li style="margin-left: 32px"><code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">house_ge_of_not_reciprocal</code> rewrites <code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">1/(2*n)</code> as <code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">((2n : ℕ) : ℝ)⁻¹</code>;</li>
+<li style="margin-left: 32px"><code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">house_ge_of_not_unit</code> uses: not a unit ⇒ constant term ≠ ±1 ⇒ non-reciprocal.</li>
+<li style="margin-left: 16px"><b>No mismatch</b> between the frozen types and what is proved. The general theorems above (<code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">he_inequality</code> with no hypotheses, and the conjugate form) are stronger than the frozen ones.</li>
+<li style="margin-left: 16px"><b>Comparator:</b> <code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">comparator.json</code> itself does not list the new names yet; FREEZE-DOUBLED left that to whoever binds it, and I did not edit frozen files. I ran <code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">lake comparator --config=&lt;scratch copy of comparator.json plus the 3 names&gt; --inadvisably-no-sandbox</code>: <b>&quot;Lean default kernel accepts the solution … Your solution is okay!&quot;</b> for all 16 names. A negative control is in the log below.</li>
+<li style="margin-left: 16px"><b>To do (statement author, not me):</b> add the three names to <code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">comparator.json</code>, rerun <code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">scripts/freeze.sh</code>, and log it.</li>
+<li style="margin-left: 0px"><b>[Not done]</b> <code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">lake check --paranoid</code> (multi-kernel replay) was not run for this file.</li>
+<li style="margin-left: 0px"><b>Not new mathematics by us.</b> This is a machine check of He's preprint. On prior art: <code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">explore/PRIOR-ART-HE.md</code> (F331) finds the mixed-modulus case unpublished before He, and the all-inside-the-disc case equivalent to Oppenheim's 1930 inequality.</li>
+<li style="margin-left: 0px"><b>Not the doubled all-α constant.</b> That needs the reciprocal leg (Stage 2) as well.</li>
+</ul>
+<div style="font-size: 22px; line-height: 30px; font-weight: 600; color: #0b0b0c; margin-top: 10px">Build output and axioms</div>
+<div>All runs on 2026-12-08, Lean 4.36.0, Mathlib v4.36.0 (via Foundation), Windows, no sandbox.</div>
+<table style="border-collapse: collapse; width: 100%; font-size: 14px; line-height: 20px">
+<tr><td style="border-bottom: 1px solid #cfcfd3; padding: 4px 8px; vertical-align: top">#</td><td style="border-bottom: 1px solid #cfcfd3; padding: 4px 8px; vertical-align: top">Command</td><td style="border-bottom: 1px solid #cfcfd3; padding: 4px 8px; vertical-align: top">Result</td></tr>
+<tr><td style="border-bottom: 1px solid #cfcfd3; padding: 4px 8px; vertical-align: top">1</td><td style="border-bottom: 1px solid #cfcfd3; padding: 4px 8px; vertical-align: top"><code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">lake build GodelMonodromy</code> (after adding <code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">import GodelMonodromy.SchinzelZassenhaus.He</code> to <code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">GodelMonodromy.lean</code>)</td><td style="border-bottom: 1px solid #cfcfd3; padding: 4px 8px; vertical-align: top"><b>PASS</b>: &quot;Build completed successfully (18262 jobs)&quot;, 8 min 5 s. The only warnings in He.lean are Mathlib's &quot;consider adding <code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">module</code>&quot; (every file in the project gets it) and three unused hypotheses in the <code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">he_product_ineq</code> wrapper (they are frozen, so they cannot be removed).</td></tr>
+<tr><td style="border-bottom: 1px solid #cfcfd3; padding: 4px 8px; vertical-align: top">2</td><td style="border-bottom: 1px solid #cfcfd3; padding: 4px 8px; vertical-align: top"><code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">#print axioms</code> on each main theorem (scratch file)</td><td style="border-bottom: 1px solid #cfcfd3; padding: 4px 8px; vertical-align: top"><b>PASS</b>: <code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">he_det_lemma</code>, <code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">norm_det_cauchyMat</code>, <code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">stein_cauchyMat_eq</code>, <code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">he_inequality</code>, <code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">he_inequality_finset</code>, <code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">exists_root_pow_ge_two</code>, <code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">exists_root_pow_ge_two_of_not_unit</code>, <code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">house_pow_ge_two</code> and <code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">He.house_ge_of_not_reciprocal</code> all depend on <code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">[propext, Classical.choice, Quot.sound]</code> only</td></tr>
+<tr><td style="border-bottom: 1px solid #cfcfd3; padding: 4px 8px; vertical-align: top">3</td><td style="border-bottom: 1px solid #cfcfd3; padding: 4px 8px; vertical-align: top"><code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">lake env lean scripts/check_axioms.lean</code> (every <code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">GodelMonodromy.*</code> declaration)</td><td style="border-bottom: 1px solid #cfcfd3; padding: 4px 8px; vertical-align: top"><b>PASS</b>: 60 declarations OK, 0 BAD, including the three frozen names</td></tr>
+<tr><td style="border-bottom: 1px solid #cfcfd3; padding: 4px 8px; vertical-align: top">4</td><td style="border-bottom: 1px solid #cfcfd3; padding: 4px 8px; vertical-align: top"><code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">grep sorry He.lean</code></td><td style="border-bottom: 1px solid #cfcfd3; padding: 4px 8px; vertical-align: top">0 hits</td></tr>
+<tr><td style="border-bottom: 1px solid #cfcfd3; padding: 4px 8px; vertical-align: top">5</td><td style="border-bottom: 1px solid #cfcfd3; padding: 4px 8px; vertical-align: top"><code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">lake comparator --config=&lt;comparator.json + 3 names&gt; --inadvisably-no-sandbox</code></td><td style="border-bottom: 1px solid #cfcfd3; padding: 4px 8px; vertical-align: top"><b>PASS</b>: &quot;Lean default kernel accepts the solution&quot;, &quot;Your solution is okay!&quot;, 8 min 32 s, 16 names</td></tr>
+<tr><td style="border-bottom: 1px solid #cfcfd3; padding: 4px 8px; vertical-align: top">6</td><td style="border-bottom: 1px solid #cfcfd3; padding: 4px 8px; vertical-align: top">Negative control: the same, plus the unproved frozen name <code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">house_ge_doubled</code></td><td style="border-bottom: 1px solid #cfcfd3; padding: 4px 8px; vertical-align: top"><b>REJECTED as expected</b>: exit 1, &quot;Constant GodelMonodromy.SchinzelZassenhaus.house_ge_doubled not found in environment&quot;. This is a weak control: it shows that the scratch config is read and that every listed name is checked, but it does not test a type mismatch. The project's earlier negative control in <code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">RUNLOG.md</code>, a weakened hypothesis, covers that case.</td></tr>
+</table>
+<div><b>Not run:</b> <code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">bash scripts/check_all.sh</code>. Its step 4, <code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">statements.mjs</code>, will fail until <code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">statements-meta.json</code> has entries for the new declarations: that file is the statement author's hand-kept classification, and I did not edit it. Also not run: <code style="font-family: 'Geist Mono', monospace; font-size: 0.9em">lake check --paranoid</code>.</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1000,"height":1600}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

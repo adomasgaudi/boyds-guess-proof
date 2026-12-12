@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Orchestration Slides</title>
+<!-- Slide sources for the orchestration post video. 1080 × 1080, rendered frame by frame by capture.mjs (window.renderAt(t)).
+     Look: LiMA Marketing Data tokens (board/ds/lima-tokens.json). Logic: Marks & Channels — one dot = one session (the mark);
+     vertical position = layer, size = layer, hue = role/state (ink orchestrators, blue seniors, violet juniors; red = what went wrong, green = the fix). -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=block" rel="stylesheet">
+<style>
+:root{--bg:#ffffff;--rail:#fafafa;--fg:#0b0b0c;--fg2:#4b4b4f;--fg3:#8a8a90;--line:#e6e6e8;--line2:#cfcfd3;--ink:#0b0b0c;
+  --blue:#2563eb;--green:#15803d;--orange:#c2410c;--violet:#6d28d9;--red:#b91c1c;
+  --sans:"Geist",Inter,"Segoe UI",system-ui,sans-serif;--mono:"Geist Mono","JetBrains Mono",Consolas,monospace}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1080px;overflow:hidden;background:var(--bg);color:var(--fg);font-family:var(--sans)}
+.slide{position:absolute;inset:0;padding:84px 84px 0;opacity:0}
+.kicker{font-family:var(--mono);font-size:30px;letter-spacing:.06em;text-transform:uppercase;color:var(--fg3);margin-bottom:18px}
+h1{font-size:72px;line-height:1.08;font-weight:650;letter-spacing:-.025em;margin-bottom:44px}
+h1.big{font-size:96px}
+.lede{font-size:46px;line-height:1.25;color:var(--fg2);font-weight:450}
+.n{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.q{font-size:34px;line-height:1.3;color:var(--fg2);font-style:italic}
+.q::before{content:"“"}.q::after{content:"”"}
+.foot{position:absolute;left:84px;right:84px;bottom:56px;display:flex;justify-content:space-between;font-family:var(--mono);font-size:30px;color:var(--fg3)}
+.bar{position:absolute;left:0;bottom:0;height:8px;background:var(--ink)}
+/* layers */
+.layers{position:relative;height:720px}
+.layers svg{position:absolute;left:0;top:0}
+.lrow{position:absolute;left:400px;right:0;display:flex;flex-direction:column;gap:6px}
+.lrow b{font-size:44px;font-weight:650;letter-spacing:-.01em}
+.lrow span{font-size:32px;color:var(--fg2);line-height:1.2}
+/* rule cards */
+.flow{display:flex;align-items:center;gap:18px;font-size:40px;margin-bottom:34px}
+.chip{border:2px solid var(--line2);border-radius:14px;padding:14px 22px;background:var(--rail);white-space:nowrap}
+.chip.ink{background:var(--ink);color:#fff;border-color:var(--ink)}
+.chip.blue{border-color:var(--blue);color:var(--blue);background:#fff}
+.chip.gray{color:var(--fg3);border-style:dashed}
+.arr{color:var(--fg3);font-size:40px}
+.big2{font-size:52px;font-weight:650;letter-spacing:-.015em;line-height:1.15;margin:8px 0 18px}
+.sub{font-size:40px;color:var(--fg2);line-height:1.25;margin-bottom:30px}
+/* widget mock */
+.widget{border:2px solid var(--line2);border-radius:16px;padding:26px 30px;width:640px;margin-bottom:34px}
+.widget .cap{font-family:var(--mono);font-size:30px;letter-spacing:.08em;color:var(--fg3)}
+.widget .row{display:flex;justify-content:space-between;align-items:center;font-size:38px;margin:14px 0 18px}
+.widget .btn{background:var(--ink);color:#fff;border-radius:10px;padding:8px 26px;font-size:34px}
+.widget .box{border:2px solid var(--line);border-radius:10px;padding:12px 18px;font-size:32px;color:var(--fg3)}
+.trio{display:flex;flex-direction:column;gap:16px}
+.trio div{font-size:42px;display:flex;align-items:center;gap:20px}
+.dot{width:26px;height:26px;border-radius:50%;flex:none;display:inline-block}
+/* wrong -> fix */
+.wf{display:grid;grid-template-columns:1fr;gap:40px}
+.wfr{border-left:8px solid var(--line);padding-left:30px}
+.wfr .p{font-size:38px;color:var(--fg2);line-height:1.2;display:flex;gap:16px;align-items:baseline}
+.wfr .f{font-size:46px;font-weight:650;color:var(--green);margin:8px 0 8px;letter-spacing:-.01em}
+.wfr .p::before{content:"";width:22px;height:22px;border-radius:50%;background:var(--red);flex:none;transform:translateY(2px)}
+/* limits */
+.lim{display:flex;flex-direction:column;gap:38px}
+.lim div{display:grid;grid-template-columns:200px 1fr;gap:28px;align-items:baseline}
+.lim .k{font-family:var(--mono);font-size:56px;font-weight:500;color:var(--orange);text-align:right}
+.lim .t{font-size:40px;line-height:1.22}
+/* resources */
+.res{display:flex;flex-direction:column;gap:30px;margin-top:10px}
+.res div{display:flex;justify-content:space-between;align-items:baseline;border-bottom:2px solid var(--line);padding-bottom:18px;font-size:44px;font-weight:600}
+.res em{font-style:normal;font-family:var(--mono);font-size:30px;font-weight:500;padding:6px 14px;border-radius:8px}
+.fin{color:var(--green);background:#15803d14}.unf{color:var(--orange);background:#c2410c14}
+</style>
+</head>
+<body>
+
+<section class="slide" id="title">
+  <div class="kicker">Workflow · AI agents</div>
+  <h1 class="big">Running a team of AI agents</h1>
+  <p class="lede" data-l="0">One person in charge.</p>
+  <p class="lede" data-l="1" style="margin-top:36px;color:var(--fg)">Every rule came from a mistake.</p>
+  <div class="foot"><span>8 Dec 2026</span><span>1 / 9</span></div>
+</section>
+
+<section class="slide" id="layers">
+  <div class="kicker">The layers</div>
+  <h1>Every agent is visible</h1>
+  <div class="layers">
+    <svg width="380" height="720" viewBox="0 0 380 720">
+      <g stroke="#cfcfd3" stroke-width="3" fill="none">
+        <g data-l="2"><path d="M180 70 L100 230 M180 70 L260 230"/></g>
+        <g data-l="3"><path d="M100 230 L50 390 M100 230 L100 390 M100 230 L150 390 M260 230 L210 390 M260 230 L260 390 M260 230 L310 390"/></g>
+        <g data-l="4"><path d="M150 390 L125 550 M150 390 L150 550 M150 390 L175 550 M310 390 L285 550 M310 390 L310 550 M310 390 L335 550"/></g>
+      </g>
+      <g data-l="1"><circle cx="180" cy="70" r="30" fill="#0b0b0c"/></g>
+      <g data-l="2" fill="#0b0b0c"><circle cx="100" cy="230" r="22"/><circle cx="260" cy="230" r="22"/></g>
+      <g data-l="3" fill="#2563eb"><circle cx="50" cy="390" r="16"/><circle cx="100" cy="390" r="16"/><circle cx="150" cy="390" r="16"/><circle cx="210" cy="390" r="16"/><circle cx="260" cy="390" r="16"/><circle cx="310" cy="390" r="16"/></g>
+      <g data-l="4" fill="#6d28d9"><circle cx="125" cy="550" r="11"/><circle cx="150" cy="550" r="11"/><circle cx="175" cy="550" r="11"/><circle cx="285" cy="550" r="11"/><circle cx="310" cy="550" r="11"/><circle cx="335" cy="550" r="11"/></g>
+    </svg>
+    <div class="lrow" data-l="1" style="top:22px"><b>Executive orchestrator</b><span>passes messages · no task work</span></div>
+    <div class="lrow" data-l="2" style="top:182px"><b><span class="n" style="font-size:44px;color:var(--fg)">2</span> general orchestrators</b><span>only delegate · <span class="n">≤5</span> seniors each</span></div>
+    <div class="lrow" data-l="3" style="top:342px"><b style="color:var(--blue)">Senior workers</b><span>one task · <span class="n">&gt;5</span> min → juniors</span></div>
+    <div class="lrow" data-l="4" style="top:502px"><b style="color:var(--violet)">Junior workers</b><span><span class="n">≤3</span> at once · start nobody · <span class="n">≤15</span> min</span></div>
+  </div>
+  <div class="foot"><span>One dot = one session</span><span>2 / 9</span></div>
+</section>
+
+<section class="slide" id="fresh">
+  <h1>A fresh agent for every task</h1>
+  <div class="flow" data-l="0"><span class="chip">New task</span><span class="arr">→</span><span class="chip blue">New agent</span></div>
+  <div class="flow" data-l="1"><span class="chip">Handoff file</span><span class="arr">→</span><span class="chip gray">Archived</span></div>
+  <p class="q" data-l="1" style="margin-top:30px">every new task to new agent !!!</p>
+  <div class="foot"><span>The person's words</span><span>3 / 9</span></div>
+</section>
+
+<section class="slide" id="checks">
+  <h1>Check loops, no subagents</h1>
+  <div data-l="0">
+    <div class="flow"><span class="chip">Do</span><span class="arr">→</span><span class="chip">Test the result</span></div>
+    <div class="flow"><span class="chip" style="border-color:var(--red);color:var(--red);background:#fff">Fail → fix</span><span class="chip" style="border-color:var(--green);color:var(--green);background:#fff">Pass → done</span></div>
+  </div>
+  <div data-l="1" style="margin-top:20px">
+    <div class="big2">Every worker is a visible session.</div>
+    <p class="q">no sub agents!!!</p>
+  </div>
+  <div class="foot"><span>The person's words</span><span>4 / 9</span></div>
+</section>
+
+<section class="slide" id="visible">
+  <h1>Under <span class="n">30</span> words, one widget</h1>
+  <div class="widget" data-l="0">
+    <div class="cap">NEEDS YOU</div>
+    <div class="row"><span>Publish the board?</span><span class="btn">Go</span></div>
+    <div class="box">Reply…</div>
+  </div>
+  <div class="trio" data-l="1">
+    <div><span class="dot" style="background:var(--ink)"></span>Rules board</div>
+    <div><span class="dot" style="background:var(--ink)"></span>Rules file</div>
+    <div><span class="dot" style="background:var(--blue)"></span>Live timeline</div>
+  </div>
+  <div class="foot"><span>Widget: an example</span><span>5 / 9</span></div>
+</section>
+
+<section class="slide" id="wrong1">
+  <h1>Problem → fix</h1>
+  <div class="wf">
+    <div class="wfr" data-l="1"><div class="p">Old agents got task after task</div><div class="f">Fresh agent per task</div><div class="q">every new task to new agent</div></div>
+    <div class="wfr" data-l="2"><div class="p">Hidden subagents made work invisible</div><div class="f">No subagents, anywhere</div><div class="q">new sessions not sub agents</div></div>
+    <div class="wfr" data-l="3"><div class="p">An agent reported done, parts untouched</div><div class="f">Check loops</div><div class="q">use more loops/goals for agents</div></div>
+  </div>
+  <div class="foot"><span>The person's words</span><span>6 / 9</span></div>
+</section>
+
+<section class="slide" id="wrong2">
+  <h1>Problem → fix</h1>
+  <div class="wf">
+    <div class="wfr" data-l="0"><div class="p">Long replies went unread</div><div class="f">Short replies, one widget</div><div class="q">i read at 50w per minute</div></div>
+    <div class="wfr" data-l="1"><div class="p">Too many agents for one orchestrator</div><div class="f">The layers</div><div class="q">you can't handle as many agents</div></div>
+    <div class="wfr" data-l="2"><div class="p">Orchestrators filled every slot</div><div class="f">One agent per task</div><div class="q">1 agent per task</div></div>
+  </div>
+  <div class="foot"><span>The person's words</span><span>7 / 9</span></div>
+</section>
+
+<section class="slide" id="limits">
+  <h1>The app sets limits too</h1>
+  <div class="lim">
+    <div data-l="0"><span class="k">1st</span><span class="t">A session starts others only in its first turn, or in a turn the person begins</span></div>
+    <div data-l="1"><span class="k">~5</span><span class="t">sessions running at once per starter</span></div>
+    <div data-l="1"><span class="k">~200</span><span class="t">publishes a day per shared page</span></div>
+    <div data-l="2"><span class="k">0</span><span class="t">agents' browsers signed in: only the person sees the live board</span></div>
+  </div>
+  <div class="foot"><span>8 Dec 2026</span><span>8 / 9</span></div>
+</section>
+
+<section class="slide" id="close">
+  <div class="kicker">Resources</div>
+  <h1>Still changing</h1>
+  <p class="lede" data-l="0" style="margin-bottom:44px">The rules change with each new problem.</p>
+  <div class="res" data-l="1">
+    <div>Rules board <em class="fin">finished</em></div>
+    <div>Rules file <em class="unf">unfinished</em></div>
+    <div>Live timeline <em class="unf">unfinished</em></div>
+  </div>
+  <div class="foot" data-l="1"><span>Links in the post</span><span>9 / 9</span></div>
+</section>
+
+<div class="bar" id="bar"></div>
+
+<script>
+let TL = null;
+window.setTimeline = (t) => { TL = t; };
+const ease = (x) => { x = Math.max(0, Math.min(1, x)); return x * x * (3 - 2 * x); };
+window.renderAt = (t) => {
+  const scenes = TL.scenes; let cur = 0;
+  for (let i = 0; i < scenes.length; i++) if (t >= scenes[i].start) cur = i;
+  let id = scenes[cur].id; let start = scenes[cur].start;
+  if (id === "end") { id = "close"; start = scenes.find((s) => s.id === "close").start; }
+  for (const s of document.querySelectorAll(".slide")) {
+    if (s.id !== id) { s.style.opacity = 0; continue; }
+    s.style.opacity = id === "title" ? 1 : ease((t - start) / 0.35);
+    const lines = TL.lines.filter((l) => l.scene === id);
+    for (const el of s.querySelectorAll("[data-l]")) {
+      const ln = lines[Number(el.dataset.l)]; const a = ln ? ease((t - (ln.start - 0.15)) / 0.45) : 1;
+      el.style.opacity = a; el.style.transform = el.tagName === "g" ? "" : `translateY(${(1 - a) * 14}px)`;
+    }
+  }
+  document.getElementById("bar").style.width = `${Math.min(1, t / TL.total) * 1080}px`;
+};
+</script>
+</body>
+</html>

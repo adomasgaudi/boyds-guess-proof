@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hook analytics</title>
+<meta name="claude:search" content="An analysis of the first sixty seconds of 26 maths and physics explainer videos from eight YouTube channels and 15 of our own decks and videos. Each opening is timed (first concrete object, first question), checked for payoff and clickbait, quoted, and classed natural, weak, bad or none. A timeline chart, paired examples and a full sortable table, in a ruled-table report style.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e7e4df,#171513);--panel:light-dark(#fff,#211e1b);--ink:light-dark(#141210,#eeeae4);--mute:light-dark(#5d5750,#a9a196);--rule:light-dark(#cfcac2,#3a3530);--brick:light-dark(#c8371e,#ef6a4f);
+--nat:light-dark(#1f7a4d,#5cc58f);--weak:light-dark(#b8860b,#e2b545);--bad:light-dark(#c8371e,#ef6a4f);--none:light-dark(#8d877e,#7d766d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font-size:clamp(34px,5vw,52px);line-height:1.05;font-weight:800;margin:0 0 14px;letter-spacing:-.01em}
+h2{font-size:clamp(24px,3vw,32px);line-height:1.1;font-weight:800;margin:0 0 12px}
+h3{font-size:18px;margin:0 0 6px}
+p{max-width:70ch;margin:0 0 12px}
+a{color:var(--brick)}
+.lede{font-size:18px;color:var(--mute);max-width:72ch}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:0;border-top:2px solid var(--ink);margin-top:24px}
+.fig{padding:14px 16px 16px 0;border-bottom:1px solid var(--rule)}
+.fig b{display:block;font-size:clamp(28px,3.4vw,40px);line-height:1.05;font-weight:800}
+.fig b i{font-style:normal;color:var(--mute);font-weight:500;font-size:.55em}
+.fig span{font-size:14.5px;color:var(--mute)}
+.fig.hot b{color:var(--brick)}
+.panel{background:var(--panel)}
+.key{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--mute);margin:8px 0 14px}
+.key span{display:inline-flex;align-items:center;gap:6px}
+.dot{width:10px;height:10px;border-radius:50%;display:inline-block}
+.sq{width:10px;height:10px;display:inline-block;transform:rotate(45deg)}
+.tl{border-top:2px solid var(--ink)}
+.row{display:grid;grid-template-columns:minmax(0,170px) minmax(0,1fr) 64px;align-items:center;border-bottom:1px solid var(--rule);min-height:30px;font-size:14px}
+.row .nm{padding:4px 10px 4px 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.row .nm.o{font-weight:700}
+.track{position:relative;height:28px;background:repeating-linear-gradient(90deg,transparent 0 calc(25% - 1px),var(--rule) calc(25% - 1px) 25%)}
+.track .m{position:absolute;top:50%;transform:translate(-50%,-50%)}
+.track .q{width:12px;height:12px;border-radius:50%;background:var(--ink)}
+.track .w{width:3px;height:18px;background:var(--brick)}
+.track .s{width:9px;height:9px;transform:translate(-50%,-50%) rotate(45deg);border:2px solid var(--mute)}
+.track .late{position:absolute;right:2px;top:50%;transform:translateY(-50%);font-size:12px;color:var(--mute)}
+.cls{font-size:13px;font-weight:700;text-align:right}
+.axis{display:grid;grid-template-columns:minmax(0,170px) minmax(0,1fr) 64px;font-size:13px;color:var(--mute)}
+.axis div:nth-child(2){display:flex;justify-content:space-between}
+.grp{font-size:13px;font-weight:700;padding:10px 0 2px;color:var(--mute)}
+.pairs{display:grid;gap:0;border-top:2px solid var(--ink)}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;padding:20px 0;border-bottom:1px solid var(--rule)}
+.pair h3{grid-column:1/-1;font-size:20px}
+.pair .lab{font-size:13px;font-weight:700;color:var(--mute);margin-bottom:4px}
+.pair q{display:block;font-size:17px;quotes:"“" "”"}
+.pair .src{font-size:13.5px;color:var(--mute);margin-top:6px}
+.pair .them q{border-left:4px solid var(--nat);padding-left:12px}
+.pair .us q{border-left:4px solid var(--brick);padding-left:12px}
+@media(max-width:700px){.pair{grid-template-columns:minmax(0,1fr)}}
+.bars{border-top:2px solid var(--ink)}
+.bar{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:12px;align-items:center;padding:8px 0;border-bottom:1px solid var(--rule);font-size:14.5px}
+.bar .seg{display:flex;height:26px}
+.bar .seg div{display:flex;align-items:center;justify-content:center;color:#fff;font-size:13px;font-weight:700}
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0;border-top:2px solid var(--ink)}
+.rules div{padding:14px 18px 14px 0;border-bottom:1px solid var(--rule)}
+.rules b{font-size:18px}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 14px}
+.ctl button{font:inherit;font-size:15px;min-height:44px;padding:0 14px;border:1px solid var(--rule);background:var(--panel);color:var(--ink);cursor:pointer}
+.ctl button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.ctl button:focus-visible{outline:3px solid var(--brick);outline-offset:2px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th{text-align:left;font-weight:700;border-bottom:2px solid var(--ink);padding:8px 10px 8px 0;vertical-align:bottom;cursor:pointer;white-space:nowrap}
+td{border-bottom:1px solid var(--rule);padding:9px 10px 9px 0;vertical-align:top}
+td.fs{max-width:34ch}
+td .n{color:var(--mute);font-size:13px;display:block;margin-top:3px}
+.tag{font-weight:700}
+.tag.natural{color:var(--nat)}.tag.weak{color:var(--weak)}.tag.bad{color:var(--bad)}.tag.none{color:var(--none)}
+ol.recipe{max-width:72ch;padding-left:1.2em}
+ol.recipe li{margin-bottom:8px}
+.small{font-size:14px;color:var(--mute)}
+details summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}td.fs{max-width:none}
+.row,.axis{grid-template-columns:minmax(0,110px) minmax(0,1fr) 54px}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<section class="band"><div class="wrap">
+<h1>Hook analytics</h1>
+<p class="lede">The first minute of 26 videos from eight YouTube channels and 15 of our own decks and videos. Our openings show a real object sooner than the channels do. They ask about it four times later, usually after giving the answer away, and they talk about the project rather than to the viewer. Neither set has a bad hook. Companion to the <a href="https://claude.ai/artifact/9q5M3XkuYJ8jmQbj1wSfVY">Explainer quality map</a>.</p>
+<div class="figs" id="figs"></div>
+</div></section>
+
+<section class="band panel"><div class="wrap">
+<h2>The first minute, second by second</h2>
+<p>Each row is one opening, 0 to 60 s. Rows are grouped by class and sorted by the time of the first question.</p>
+<div class="key"><span><i class="dot" style="background:var(--ink)"></i>first question</span><span><i class="sq" style="border:2px solid var(--mute)"></i>object on screen</span><span><i style="display:inline-block;width:3px;height:14px;background:var(--brick)"></i>object named in words</span><span>bold name = ours</span></div>
+<div class="axis"><div></div><div><span>0 s</span><span>15</span><span>30</span><span>45</span><span>60</span></div><div></div></div>
+<div class="tl" id="tl"></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2>Classes, by set</h2>
+<div class="bars" id="bars"></div>
+<p class="small" style="margin-top:10px">The user's rule: a bad hook is worse than no hook. By that rule both sets are safe; no opening here is bolted-on clickbait with an unpaid promise. The channels' weak hooks fail by clickbait (a superlative in front of a good puzzle); ours fail by agenda (a good object, then no question, or the answer first).</p>
+<div class="rules" id="rules"></div>
+</div></section>
+
+<section class="band panel"><div class="wrap">
+<h2>What separates their good hooks from ours</h2>
+<div class="pairs" id="pairs"></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2>Every opening</h2>
+<div class="ctl" id="ctl"></div>
+<div class="scroll"><table class="stack" id="tab"><thead><tr><th data-k="short">Item</th><th data-k="cls">Class</th><th data-k="first">First sentence</th><th data-k="obj_words">Object, words</th><th data-k="obj_screen">On screen</th><th data-k="first_q">First question</th><th data-k="payoff">Payoff</th><th data-k="clickbait">Clickbait signals</th><th data-k="source">Source</th></tr></thead><tbody></tbody></table></div>
+<p class="small">Times in seconds from the start of the video. Click a column to sort.</p>
+</div></section>
+
+<section class="band panel"><div class="wrap">
+<h2>The hook chosen for the research video</h2>
+<p><a href="https://claude.ai/artifact/SJ9U88marzFnyB7YbwF6mX">What separates them</a> opens on the 41 scored videos, not on the project, and asks you to predict before it explains.</p>
+<div class="pairs">
+<div class="pair"><div class="them"><div class="lab">0:00, object on screen and in words</div><q>Here are forty-one maths and physics explainers, and every one of them has been scored on the same seventeen questions.</q></div>
+<div class="them"><div class="lab">0:20, the question, then a choice</div><q>So why are they down there? … Are ours too hard to follow? Are they too slow? Or is it something else?</q><div class="src">Paid: "too hard" broken at 1:19, "too slow" at 2:10, the answer ("you") at 2:52, all three restated at 5:30. No superlative, no withheld object, "you" in the first minute. Class: natural.</div></div></div>
+</div>
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2>A natural hook, as a checklist</h2>
+<ol class="recipe">
+<li>Pick the object from the material: a number, a sum, a picture, a claim that sounds false. Not a metaphor ("a wall", "spikes") and not the project.</li>
+<li>Show it and name it in the first sentence. Ours already do this; keep it.</li>
+<li>Ask the viewer one question about it within 15 s, in words they could answer wrongly. "Why is the sky dark at night?" "What does this sum approach?"</li>
+<li>Do not give the answer before the question has had time to work. If you must state the answer early, as the Basel video does at 0:27, move the gap to "why".</li>
+<li>Say "you" at least once in the first minute. Leave out "this deck", "this project", "tonight several sessions".</li>
+<li>No superlatives the video does not prove. If the first sentence can be cut and nothing is lost, cut it (Collatz).</li>
+<li>Pay it off on screen, with a timestamp you can name. For an open problem, say plainly that it is open, as the Lehmer video does.</li>
+<li>If no object in the material passes 1 to 6, open on the first idea with no hook at all.</li>
+</ol>
+</div></section>
+
+<section class="band"><div class="wrap">
+<details><summary>Method and limits</summary>
+<p id="method"></p>
+<p>Clickbait signals counted: superlatives ("most", "of all time"), "you won't believe" phrasing, a question or object withheld for no reason, a promise bigger than the payoff, and melodrama. A joke resolved within the minute was noted but not counted against the class. Source: "material" means the hook object is part of what the video explains; "bolted on" means context or decoration (prize money, hyperbole, a private metaphor); "insider" means the project itself.</p>
+<p>Not measured here: the visual quality of the opening frame, music, title and thumbnail. YouTube on-screen times are from storyboard frames, not playback. The subjective 0–5 hook score in the quality map was set earlier and separately; it is shown in the data for comparison and disagrees in places (Collatz: 5 there, weak here, for its superlative).</p>
+</details>
+</div></section>
+
+<script>
+{
+const H=/*DATA*/null;
+const I=H.items, ours=I.filter(x=>x.g==='ours'), ch=I.filter(x=>x.g!=='ours');
+const CH={ver:'Veritasium',vs:'Vsauce',np:'Numberphile',pbs:'PBS Space Time',mp:'MinutePhysics','3b':'3Blue1Brown',rb:'Richard Behiel',sc:'ScienceClic',ours:'Ours'};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const med=a=>{a=a.filter(x=>x!=null).sort((p,q)=>p-q);return a.length?a[Math.floor((a.length-1)/2)]:null};
+const cnt=(L,f)=>L.filter(f).length;
+const figs=[
+ ['Natural hooks',cnt(ch,x=>x.cls==='natural')+'<i>/26</i>',cnt(ours,x=>x.cls==='natural')+'<i>/15</i>',true],
+ ['First question, median',med(ch.map(x=>x.first_q))+' s',med(ours.map(x=>x.first_q))+' s',true],
+ ['Object named, median',med(ch.map(x=>x.obj_words))+' s',med(ours.map(x=>x.obj_words))+' s',false],
+ ['Say "you" in the first minute',cnt(ch,x=>x.you60>0)+'<i>/26</i>',cnt(ours,x=>x.you60>0)+'<i>/15</i>',true],
+ ['Open on the project itself','0<i>/26</i>',cnt(ours,x=>x.source==='insider')+'<i>/15</i>',true],
+ ['Bad hooks','0','0',false]];
+document.getElementById('figs').innerHTML=figs.map(f=>`<div class="fig${f[3]?' hot':''}"><span>${f[0]}</span><b>${f[2]} <i>ours</i></b><span>channels: ${f[1].replace(/<\/?i>/g,'')}</span></div>`).join('');
+const order={natural:0,weak:1,bad:2,none:3};
+const col=c=>`var(--${c==='natural'?'nat':c})`;
+const pos=t=>Math.min(100,t/60*100);
+const rows=I.slice().sort((a,b)=>order[a.cls]-order[b.cls]||(a.first_q??999)-(b.first_q??999));
+let last='';
+document.getElementById('tl').innerHTML=rows.map(x=>{
+ let g=x.cls!==last?`<div class="grp" style="color:${col(x.cls)}">${x.cls} · ${cnt(ch,y=>y.cls===x.cls)} channel, ${cnt(ours,y=>y.cls===x.cls)} ours</div>`:'';last=x.cls;
+ const m=[];
+ if(x.obj_screen!=null&&x.obj_screen<=60)m.push(`<i class="m s" style="left:${pos(x.obj_screen)}%" title="object on screen ${x.obj_screen} s"></i>`);
+ if(x.obj_words!=null&&x.obj_words<=60)m.push(`<i class="m w" style="left:${pos(x.obj_words)}%" title="object named ${x.obj_words} s"></i>`);
+ if(x.first_q!=null&&x.first_q<=60)m.push(`<i class="m q" style="left:${pos(x.first_q)}%" title="first question ${x.first_q} s"></i>`);
+ else m.push(`<span class="late">${x.first_q!=null?'question at '+x.first_q+' s':'no question'}</span>`);
+ return g+`<div class="row"><div class="nm${x.g==='ours'?' o':''}" title="${esc(x.title)}">${esc(x.short)}</div><div class="track">${m.join('')}</div><div class="cls" style="color:${col(x.cls)}">${x.cls}</div></div>`}).join('');
+const segs=(L)=>['natural','weak','bad','none'].map(c=>{const n=cnt(L,x=>x.cls===c);return n?`<div style="width:${n/L.length*100}%;background:${col(c)}" title="${c}: ${n}">${n}</div>`:''}).join('');
+document.getElementById('bars').innerHTML=[['Channels (26)',ch],['Ours (15)',ours]].map(([l,L])=>`<div class="bar"><div>${l}</div><div class="seg">${segs(L)}</div></div>`).join('')+`<div class="key" style="margin-top:10px">${['natural','weak','bad','none'].map(c=>`<span><i class="dot" style="background:${col(c)}"></i>${c}</span>`).join('')}</div>`;
+document.getElementById('rules').innerHTML=Object.entries(H.rules).map(([k,v])=>`<div><b style="color:${col(k)}">${k}</b><p class="small" style="margin:4px 0 0">${esc(v)}</p></div>`).join('');
+const P=[
+ ['Ask, don’t announce','Eight of the 13 natural channel hooks ask a question by 0:35. Ten of our 15 open with "This deck…" or "This is a story about…", and our median first question is at 46 s against their 12 s.',
+  ['MinutePhysics, 0:00','Why is the sky dark at night?','then breaks the obvious answer ("the sun isn’t up") by 0:06'],
+  ['Revision theory, 0:00','This deck is about revision theory.','the liar arrives at 0:27, the question at 0:49']],
+ ['Don’t answer before you ask','Four of ours give the result before the viewer has a question to hold. The one channel video that states its answer early (Basel, 0:27) moves the gap to "why", which carries 16 minutes.',
+  ['3Blue1Brown, 0:27–0:31','What is pi doing here? And why is it squared?','the answer π²/6 is the start of the gap, not its end'],
+  ['Revision theory, 0:15','Most sentences settle down. The liar never does.','said 34 s before "Which value would you give it?"']],
+ ['The object, not a metaphor for it','Ours name something in 4 s (median), faster than the channels’ 17 s. But it is often a stand-in ("a wall", "spikes") that the viewer cannot try. Theirs is a thing you can do in your head.',
+  ['Numberphile, 0:05','I need your help though, can you think of a number?','7, squared, squared again: the Mandelbrot set is built from this game'],
+  ['Boyd deck, 0:00','This is a story about a wall.','the wall is never named as Mahler measure or Lehmer’s problem']],
+ ['Talk to the viewer, not about the project','16 of 26 channel openings say "you" in the first minute; 5 of 15 of ours do, and one of those is "your question", meaning the user’s. Six of ours open on the project itself.',
+  ['PBS Space Time, 0:00','You are currently hurtling through time at the speed of light.','the claim is proved by the episode (6:14)'],
+  ['Boyd deck, 0:21','Tonight, several sessions of this project attacked it.','an insider line inside the first half minute']],
+ ['Their weak hooks are clickbait; ours are agenda','11 of 26 channel openings carry a clickbait signal, almost always a superlative in front of a good puzzle. Removing the first sentence would make several of them natural.',
+  ['Veritasium Collatz, 0:00 → 0:23','This is the most dangerous problem in mathematics … Pick a number, any number. Seven?','the second half is a perfect natural hook; the first half adds nothing'],
+  ['Mandelbrot and the liar, 0:13–0:20','Then revising its value is the map z goes to z squared plus c … Here are the labels.','our most surprising object, stated and then filed']],
+ ['Our two natural hooks','Both are videos, not decks, and both start from an object.',
+  ['Lehmer video v2, 0:00–0:11','Here is a rule built only from whole numbers. … How slowly can a rule like this grow, without standing perfectly still?','paid at 9:34, "still the smallest anyone has seen. Nobody knows."'],
+  ['Chalk video, 0:00–0:50','Here’s a polynomial. x squared, minus two. … The puzzle is: how much bigger?','slow, but every second is the material; paid by Dimitrov’s bound at 2:03']]];
+document.getElementById('pairs').innerHTML=P.map(([h,t,a,b],i)=>`<div class="pair"><h3>${esc(h)}</h3><p style="grid-column:1/-1;margin:0">${esc(t)}</p><div class="${i===5?'them':'them'}"><div class="lab">${esc(a[0])}</div><q>${esc(a[1])}</q><div class="src">${esc(a[2])}</div></div><div class="${i===5?'them':'us'}"><div class="lab">${esc(b[0])}</div><q>${esc(b[1])}</q><div class="src">${esc(b[2])}</div></div></div>`).join('');
+document.getElementById('method').textContent=H.method;
+let f='all',sk='cls',dir=1;
+const F=[['all','All 41'],['ours','Ours'],['ch','Channels'],['natural','Natural'],['weak','Weak'],['none','None']];
+const ctl=document.getElementById('ctl');
+const draw=()=>{
+ ctl.innerHTML=F.map(([k,l])=>`<button type="button" id="f-${k}" data-f="${k}" aria-pressed="${f===k}">${l}</button>`).join('');
+ let L=I.filter(x=>f==='all'||(f==='ours'?x.g==='ours':f==='ch'?x.g!=='ours':x.cls===f));
+ const v=x=>sk==='cls'?order[x.cls]*1000+(x.first_q??999):sk==='clickbait'?x.clickbait.length:x[sk]??9999;
+ L=L.slice().sort((a,b)=>{const p=v(a),q=v(b);return (typeof p==='string'?p.localeCompare(q):p-q)*dir});
+ const t=s=>s==null?'–':s;
+ document.querySelector('#tab tbody').innerHTML=L.map(x=>`<tr><td><b>${x.url?`<a href="${esc(x.url)}">${esc(x.short)}</a>`:esc(x.short)}</b><span class="n">${esc(CH[x.g])} · ${esc(x.title)}</span></td><td><span class="tag ${x.cls}">${x.cls}</span><span class="n">0–5 score: ${esc(x.hook05)}</span></td><td class="fs">“${esc(x.first)}”<span class="n">${esc(x.note)}</span></td><td>${t(x.obj_words)}<span class="n">${esc(x.obj_words_what)}</span></td><td>${t(x.obj_screen)}<span class="n">${esc(x.obj_screen_what)}</span></td><td>${t(x.first_q)}<span class="n">${esc(x.first_q_text)}</span></td><td>${esc(x.payoff)}<span class="n">${esc(x.payoff_t)}</span></td><td>${x.clickbait.length?x.clickbait.map(esc).join('<br>'):'none'}</td><td>${esc(x.source)}</td></tr>`).join('')};
+ctl.addEventListener('click',e=>{const b=e.target.closest('button');if(b){f=b.dataset.f;draw();document.getElementById('f-'+f).focus()}});
+document.querySelectorAll('#tab th').forEach(th=>th.addEventListener('click',()=>{const k=th.dataset.k;dir=sk===k?-dir:1;sk=k;draw()}));
+draw();
+}
+</script>
+</body>
+</html>

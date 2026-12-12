@@ -1,0 +1,44 @@
+{
+"w1": [
+"A polynomial is a list of whole numbers, called coefficients.",
+"It is a palindrome when the list reads the same from both ends.",
+"Here is Lehmer's famous polynomial. Forwards and backwards, the list is the same.",
+"Every polynomial has roots. They are points on a flat plane. The ring is the unit circle.",
+"The symmetry gives every root outside the circle a mirror partner inside, at the same angle.",
+"The dashed lines join each pair.",
+"A root on the circle is its own mirror.",
+"Try the buttons, or type your own list. Boyd's cubic does not read the same backwards, so its roots do not pair up."
+],
+"w2": [
+"Boyd's guess says the roots of a whole number polynomial cannot all crowd too close to the circle.",
+"Boyd's cubic sits exactly on the limit.",
+"Every polynomial falls into one of two halves. On the left are the palindromes.",
+"Each outside root has a partner inside. So at most half the roots are outside.",
+"But roots may sit right on the circle. That makes this half slippery.",
+"On the right is everything else. There is no mirror rule.",
+"Most roots can be outside. None sit on the circle.",
+"The extreme case, Boyd's cubic, lives here."
+],
+"w3": [
+"Each bar is a guaranteed distance from the circle. A longer bar is a stronger promise.",
+"Boyd's guess needs a bar that reaches the dashed line.",
+"Dimitrov's bound covers all polynomials. It is short.",
+"Last month, a preprint by shou pushed the palindromic bar much further. It is not refereed.",
+"Our first version went a little further.",
+"Our new bound is the longest bar that covers every palindrome. It still stops short of the line.",
+"Pritsker's bar crosses the line. But it only covers palindromes with no roots on the circle.",
+"We also proved Boyd's guess outright for palindromes with only a modest share of roots outside. The open part is the band between that share and half."
+],
+"w4": [
+"The proof starts with a trick of Dimitrov.",
+"Take the roots near the circle.",
+"Raise each one to a power.",
+"Draw a spike from the centre to each result. You get a hedgehog.",
+"Now think of it as a metal star. Its capacity is how much electric charge it can hold. Because the coefficients are whole numbers, the capacity cannot drop below a fixed minimum.",
+"If every root sat close to the circle, every spike would be short. The star would hold too little charge. That is impossible.",
+"Older estimates used only the longest spike.",
+"Our Theorem J uses the length of every spike. It uses a better test function, found by optimisation.",
+"A computer then checks the key inequality with interval arithmetic. It keeps guaranteed upper and lower limits instead of rounded numbers.",
+"None of this is refereed or checked by a human yet. It also leans on two cited steps."
+]
+}

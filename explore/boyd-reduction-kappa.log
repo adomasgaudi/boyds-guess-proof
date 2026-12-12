@@ -1,0 +1,3 @@
+theta0=1.3247179572447458 BOYD=0.4217994 X=exp(4*BOYD)=5.404314
+kappa* (general) ~ 0.351885; certificate at kappa=0.3518: lam=6.1792 slack=1.113e-4
+real variant certifies kappa=1/2

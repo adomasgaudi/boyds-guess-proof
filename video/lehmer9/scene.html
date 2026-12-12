@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Lehmer v3 render</title>
+<style>html,body{margin:0;background:#000}canvas{display:block}</style></head>
+<body><canvas id="c" width="1920" height="1080"></canvas>
+<img id="cloud" src="build/cloud.png" style="display:none">
+<script>
+// Frame renderer for video/lehmer4 (helpers copied from video/spacetime/scene.html). render.mjs loads this page in headless Chrome,
+// (build/timeline.json from tts.mjs) and calls frame(t) for every frame. Every visual is drawn from
+// numbers computed here or quoted from the project's files (see SOURCES.md).
+const W = 1920, H = 1080;
+const cv = document.getElementById('c'), g = cv.getContext('2d');
+const C = { bg: '#06080e', ink: '#eef1f6', mute: '#9aa3b5', dim: '#8089a0', cyan: '#5ec8ff', amber: '#ffb547',
+  rose: '#ff7a9c', green: '#7fe0a6', grid: 'rgba(140,160,200,0.16)', violet: '#b9a2ff' };
+const SANS = '"Segoe UI", "Segoe UI Variable", Arial, sans-serif', MATH = '"Cambria Math", Cambria, "Times New Roman", serif';
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const ease = (x) => { x = clamp(x); return x * x * (3 - 2 * x); };
+const lerp = (a, b, s) => a + (b - a) * s;
+let TL = null;
+const line = (sc, i) => TL.lines.filter((l) => l.scene === sc)[i];
+const ls = (sc, i) => line(sc, i).start, le = (sc, i) => line(sc, i).end;
+const ap = (t, t0, d = 0.7) => ease((t - t0) / d);
+
+// ---------- complex helpers ----------
+const cx = (re, im = 0) => ({ re, im });
+const cmul = (a, b) => cx(a.re * b.re - a.im * b.im, a.re * b.im + a.im * b.re);
+const cabs = (a) => Math.hypot(a.re, a.im), carg = (a) => Math.atan2(a.im, a.re);
+const cpow = (a, k) => { let r = cx(1, 0); for (let i = 0; i < k; i++) r = cmul(r, a); return r; };
+function roots(c) { // monic, c[0]=1, Durand-Kerner
+  const d = c.length - 1; let z = []; for (let k = 0; k < d; k++) { const a = 2 * Math.PI * k / d + 0.4; z.push(cx(1.3 * Math.cos(a), 1.3 * Math.sin(a))); }
+  for (let it = 0; it < 2000; it++) {
+    z = z.map((zk, k) => {
+      let p = cx(1, 0); for (let j = 1; j <= d; j++) p = cx(p.re * zk.re - p.im * zk.im + c[j], p.re * zk.im + p.im * zk.re);
+      let q = cx(1, 0); z.forEach((zj, j) => { if (j !== k) q = cmul(q, cx(zk.re - zj.re, zk.im - zj.im)); });
+      const den = q.re * q.re + q.im * q.im; return cx(zk.re - (p.re * q.re + p.im * q.im) / den, zk.im - (p.im * q.re - p.re * q.im) / den);
+    });
+  }
+  return z;
+}
+// Lehmer's polynomial x^10 + x^9 - x^7 - x^6 - x^5 - x^4 - x^3 + x + 1
+const LEHMER = roots([1, 1, 0, -1, -1, -1, -1, -1, 0, 1, 1]);
+const LEHMER_HOUSE = Math.max(...LEHMER.map(cabs));
+const LEHMER_TOP = LEHMER.reduce((a, b) => (cabs(b) > cabs(a) ? b : a));
+
+// ---------- drawing helpers ----------
+function txt(s, x, y, size, color = C.ink, align = 'left', font = SANS, weight = '400', alpha = 1) {
+  size = Math.max(size, 30); // nothing on screen below 30 px
+  if (alpha <= 0) return; g.save(); g.globalAlpha *= alpha; g.fillStyle = color; g.textAlign = align; g.textBaseline = 'alphabetic';
+  g.font = `${weight} ${size}px ${font}`; g.fillText(s, x, y); g.restore();
+}
+// rich math line: parts [text] or {t, sup} ; returns width
+function mline(parts, x, y, size, color = C.ink, align = 'left', alpha = 1) {
+  if (alpha <= 0) return 0;
+  g.save(); g.globalAlpha *= alpha; g.fillStyle = color; g.textBaseline = 'alphabetic';
+  const segs = parts.map((p) => (typeof p === 'string' ? { t: p } : p));
+  const fs = (s) => (s.sup || s.sub ? size * 0.62 : size);
+  let w = 0; for (const s of segs) { g.font = `400 ${fs(s)}px ${MATH}`; w += g.measureText(s.t).width + (s.sup || s.sub ? 2 : 0); }
+  let px = align === 'center' ? x - w / 2 : align === 'right' ? x - w : x;
+  for (const s of segs) {
+    g.font = `400 ${fs(s)}px ${MATH}`; g.fillStyle = s.color || color;
+    g.fillText(s.t, px + (s.sup || s.sub ? 1 : 0), y + (s.sup ? -size * 0.42 : s.sub ? size * 0.22 : 0));
+    px += g.measureText(s.t).width + (s.sup || s.sub ? 2 : 0);
+  }
+  g.restore(); return w;
+}
+function tag(s, x, y, color, alpha = 1, dashed = false, size = 30) {
+  if (alpha <= 0) return; g.save(); g.globalAlpha *= alpha; g.font = `600 ${size}px ${SANS}`;
+  const w = g.measureText(s).width + 28, h = size + 18;
+  g.strokeStyle = color; g.lineWidth = 2.5; if (dashed) g.setLineDash([9, 6]);
+  g.fillStyle = 'rgba(10,14,24,0.85)'; roundRect(x, y - h + 10, w, h, 10); g.fill(); g.stroke();
+  g.setLineDash([]); g.fillStyle = color; g.fillText(s, x + 14, y - 2); g.restore(); return w;
+}
+function roundRect(x, y, w, h, r) { g.beginPath(); g.moveTo(x + r, y); g.arcTo(x + w, y, x + w, y + h, r); g.arcTo(x + w, y + h, x, y + h, r); g.arcTo(x, y + h, x, y, r); g.arcTo(x, y, x + w, y, r); g.closePath(); }
+function panel(x, y, w, h, alpha, stroke = 'rgba(150,170,210,0.35)', dashed = false) {
+  if (alpha <= 0) return; g.save(); g.globalAlpha *= alpha; g.fillStyle = 'rgba(14,19,32,0.82)'; g.strokeStyle = stroke; g.lineWidth = 2;
+  if (dashed) g.setLineDash([12, 8]); roundRect(x, y, w, h, 18); g.fill(); g.stroke(); g.restore();
+}
+function dot(x, y, r, color, alpha = 1, glow = 0) {
+  if (alpha <= 0) return; g.save(); g.globalAlpha *= alpha; if (glow) { g.shadowColor = color; g.shadowBlur = glow; }
+  g.fillStyle = color; g.beginPath(); g.arc(x, y, r, 0, 2 * Math.PI); g.fill(); g.restore();
+}
+function seg(x1, y1, x2, y2, color, w = 3, alpha = 1, dash = null, glow = 0) {
+  if (alpha <= 0) return; g.save(); g.globalAlpha *= alpha; g.strokeStyle = color; g.lineWidth = w; g.lineCap = 'round';
+  if (dash) g.setLineDash(dash); if (glow) { g.shadowColor = color; g.shadowBlur = glow; }
+  g.beginPath(); g.moveTo(x1, y1); g.lineTo(x2, y2); g.stroke(); g.restore();
+}
+function circle(x, y, r, color, w = 2, alpha = 1, dash = null) {
+  if (alpha <= 0) return; g.save(); g.globalAlpha *= alpha; g.strokeStyle = color; g.lineWidth = w; if (dash) g.setLineDash(dash);
+  g.beginPath(); g.arc(x, y, r, 0, 2 * Math.PI); g.stroke(); g.restore();
+}
+function plane(ox, oy, s, alpha, extent = 2.2, unit = true) {
+  if (alpha <= 0) return; g.save(); g.globalAlpha *= alpha;
+  seg(ox - extent * s, oy, ox + extent * s, oy, C.grid, 2); seg(ox, oy - extent * s, ox, oy + extent * s, C.grid, 2);
+  if (unit) circle(ox, oy, s, 'rgba(200,215,240,0.45)', 2, 1, [6, 7]);
+  g.restore();
+}
+const P = (ox, oy, s, z) => [ox + s * z.re, oy - s * z.im];
+
+// background: deep gradient + fixed faint star field
+const stars = []; { let seed = 7; const rnd = () => ((seed = (seed * 16807) % 2147483647) / 2147483647); for (let i = 0; i < 260; i++) stars.push([rnd() * W, rnd() * H, rnd() * 1.3 + 0.3, rnd()]); }
+function background(t) {
+  const gr = g.createRadialGradient(W * 0.5, H * 0.45, 100, W * 0.5, H * 0.5, W * 0.75);
+  gr.addColorStop(0, '#0d1424'); gr.addColorStop(1, C.bg); g.fillStyle = gr; g.fillRect(0, 0, W, H);
+  for (const [x, y, r, p] of stars) dot(x, y, r, '#cfd8ff', 0.18 + 0.12 * Math.sin(t * 0.6 + p * 20));
+}
+function chapter(n, title, alpha) {
+  if (alpha <= 0) return; txt(String(n).padStart(2, '0'), 64, 84, 34, C.cyan, 'left', SANS, '700', alpha);
+  txt(title.toUpperCase(), 118, 84, 34, C.mute, 'left', SANS, '600', alpha);
+}
+
+// ================= Lehmer v3 scenes =================
+// Every picture is computed here (roots, sequences, the cat map, measures) or loaded from build/ (data.mjs).
+const A = (t, sc, i, off = 0, d = 0.8) => ap(t, ls(sc, i) + off, d);
+const until = (t, sc, i, off = 0, d = 0.6) => 1 - ap(t, ls(sc, i) + off, d);
+const cloudImg = () => document.getElementById('cloud');
+function drawCloud(ox, oy, size, alpha) { if (alpha <= 0) return; g.save(); g.globalAlpha *= alpha; g.drawImage(cloudImg(), ox - size / 2, oy - size / 2, size, size); g.restore(); }
+const cloudScale = (size) => size / 3.5; // image spans [-1.75, 1.75]
+// Roots of unity that are roots of some {-1,0,1} polynomial of degree <= 12 with measure 1: every order n with phi(n) <= 12
+// (all those cyclotomic polynomials have coefficients in {-1,0,1}; the first exception is order 105).
+const phi = (n) => { let r = n, m = n; for (let p = 2; p * p <= m; p++) if (m % p === 0) { while (m % p === 0) m /= p; r -= r / p; } if (m > 1) r -= r / m; return r; };
+const gcd = (a, b) => (b ? gcd(b, a % b) : a);
+const CLOCKS = []; for (let n = 1; n <= 60; n++) if (phi(n) <= 12) for (let k = 0; k < n; k++) if (gcd(k, n) === 1) CLOCKS.push({ n, th: 2 * Math.PI * k / n });
+function clockDots(ox, oy, s, alpha, r = 5) { for (const c of CLOCKS) dot(ox + s * Math.cos(c.th), oy - s * Math.sin(c.th), r, C.amber, alpha, 14); }
+function wrapTxt(s, x, y, maxW, size, color, alpha, weight = '400', lh = 1.3) {
+  if (alpha <= 0) return y; g.save(); g.font = `${weight} ${size}px ${SANS}`; const words = s.split(' '); let l = '', yy = y;
+  for (const w of words) { const tr = l ? l + ' ' + w : w; if (g.measureText(tr).width > maxW && l) { txt(l, x, yy, size, color, 'left', SANS, weight, alpha); l = w; yy += size * lh; } else l = tr; }
+  if (l) txt(l, x, yy, size, color, 'left', SANS, weight, alpha); g.restore(); return yy + size * lh;
+}
+function glowArc(ox, oy, r, color, w, alpha, frac = 1) { if (alpha <= 0) return; g.save(); g.globalAlpha *= alpha; g.strokeStyle = color; g.lineWidth = w; g.shadowColor = color; g.shadowBlur = 16;
+  g.beginPath(); g.arc(ox, oy, r, -Math.PI / 2, -Math.PI / 2 + 2 * Math.PI * frac); g.stroke(); g.restore(); }
+function spikes(ox, oy, s, pts, color, w, alpha, grow = 1, glow = 10) {
+  for (const z of pts) { const [x, y] = P(ox, oy, s, cx(z.re * grow, z.im * grow)); seg(ox, oy, x, y, color, w, alpha, null, glow); dot(x, y, w * 1.3, color, alpha); }
+}
+const LNUM = []; for (let n = 1; n <= 20; n++) LNUM.push(Math.round(Math.abs(LEHMER.reduce((p, z) => { let w = cx(1, 0); for (let k = 0; k < n; k++) w = cmul(w, z); return cmul(p, cx(w.re - 1, w.im)); }, cx(1, 0)).re)));
+const LM = LEHMER.reduce((m, z) => m * Math.max(1, cabs(z)), 1); // Mahler measure of Lehmer's polynomial
+
+// ---------- s03 Roots as motions ----------
+const ZOUT = { r: 1.09, th: 0.42, c: '#ff7a9c' }, ZIN = { r: 0.9, th: 2.5, c: '#5ec8ff' }, ZON = { r: 1, th: 4.25, c: '#ffb547' };
+function spiral(ox, oy, s, z, ticks, alpha) {
+  if (alpha <= 0) return; const n = Math.floor(ticks), f = ticks - n; let prev = null;
+  for (let k = 0; k <= n + 1; k++) {
+    const kk = Math.min(k, ticks), r = Math.pow(z.r, kk), th = z.th * kk, p = [ox + s * r * Math.cos(th), oy - s * r * Math.sin(th)];
+    if (prev) seg(prev[0], prev[1], p[0], p[1], z.c, 2.5, alpha * 0.55);
+    if (k <= n) dot(p[0], p[1], 5, z.c, alpha * (0.35 + 0.65 * (k === n ? 1 : 0.4)), 8);
+    prev = p; if (k > n) dot(p[0], p[1], 10, z.c, alpha, 22);
+  }
+}
+function s03(t) {
+  chapter(3, 'Roots as motions', A(t, 's03', 0, -0.5));
+  const ox = 760, oy = 580, s = 240; plane(ox, oy, s, A(t, 's03', 0, 0), 1.9);
+  panel(1260, 170, 600, 150, A(t, 's03', 0, 1) * until(t, 's03', 1));
+  txt('Caspar Wessel, surveyor, 1799', 1290, 228, 34, C.ink, 'left', SANS, '600', A(t, 's03', 0, 1) * until(t, 's03', 1));
+  txt('Jean-Robert Argand, bookkeeper, 1806', 1290, 282, 34, C.ink, 'left', SANS, '600', A(t, 's03', 0, 2.5) * until(t, 's03', 1));
+  const tick = Math.max(0, (t - ls('s03', 1) - 1) * 1.1);
+  const a1 = A(t, 's03', 1, 0.3);
+  spiral(ox, oy, s, ZOUT, Math.min(tick, 14), a1);
+  txt('distance from centre = stretch per tick', 1260, 300, 36, C.ink, 'left', SANS, '400', a1);
+  txt('angle = turn per tick', 1260, 352, 36, C.ink, 'left', SANS, '400', A(t, 's03', 1, 2));
+  const a2 = A(t, 's03', 2, 0);
+  spiral(ox, oy, s, ZIN, Math.min(Math.max(0, (t - ls('s03', 2)) * 1.2), 16), a2);
+  spiral(ox, oy, s, ZON, Math.min(Math.max(0, (t - ls('s03', 2) - 3) * 1.2), 20), A(t, 's03', 2, 3));
+  txt('outside: spirals out, grows', 1260, 520, 38, ZOUT.c, 'left', SANS, '600', A(t, 's03', 2, 0));
+  txt('inside: spirals in, fades', 1260, 590, 38, ZIN.c, 'left', SANS, '600', A(t, 's03', 2, 1.5));
+  txt('on the circle: only turns', 1260, 660, 38, ZON.c, 'left', SANS, '600', A(t, 's03', 2, 3));
+}
+
+
+// ================= Lehmer v4 scenes (iteration 1) =================
+const SEQ = [1, 2]; while (SEQ.length < 8) SEQ.push(3 * SEQ[SEQ.length - 1] - SEQ[SEQ.length - 2]);
+const PHI2 = (3 + Math.sqrt(5)) / 2;
+const BLOB = []; { let seed = 11; const rnd = () => ((seed = (seed * 16807) % 2147483647) / 2147483647); while (BLOB.length < 2400) { const x = rnd() * 0.16 - 0.08, y = rnd() * 0.16 - 0.08; if (x * x + y * y < 0.0064) BLOB.push([0.28 + x, 0.3 + y]); } }
+const catIter = (p, k) => { let [x, y] = p; for (let i = 0; i < k; i++) { const nx = (2 * x + y) % 1, ny = (x + y) % 1; x = nx; y = ny; } return [x, y]; };
+const PAD = [1, 1, 1]; while (PAD.length < 18) PAD.push(PAD[PAD.length - 2] + PAD[PAD.length - 3]);
+const L2 = LEHMER.map((z) => cmul(z, z)), L4 = L2.map((z) => cmul(z, z));
+const LW = [1, 1, 0, -1, -1, -1, -1, -1, 0, 1, 1];
+function weightTiles(x0, y, a, t0, t, size = 64) {
+  LW.forEach((w, i) => { const aa = a * ap(t, t0 + i * 0.12, 0.4); const x = x0 + i * (size + 14), col = w > 0 ? C.rose : w < 0 ? C.cyan : C.dim;
+    if (aa <= 0) return; g.save(); g.globalAlpha = aa; g.strokeStyle = col; g.lineWidth = 2; g.fillStyle = 'rgba(14,19,32,0.85)'; roundRect(x, y, size, size - 4, 10); g.fill(); g.stroke(); g.restore();
+    txt(w > 0 ? '+1' : w < 0 ? '−1' : '0', x + size / 2, y + size * 0.66, size * 0.47, col, 'center', SANS, '600', aa); });
+}
+
+// ---------- s01 ----------
+function s01(t) {
+  const shift = ease((t - ls('s01', 1) - 1.5) / 1.6);
+  const ox = lerp(W / 2, 640, shift), oy = H / 2 + 10, zoom = 1 + 0.04 * Math.sin(t / 8), size = 1000 * zoom, s = cloudScale(size);
+  drawCloud(ox, oy, size, A(t, 's01', 0, -0.6, 2.2));
+  const a0 = A(t, 's01', 0, 0.8) * until(t, 's01', 1, 1.5);
+  txt('every coefficient is −1, 0 or 1', 70, 170, 42, C.ink, 'left', SANS, '600', a0);
+  txt('531,440 polynomials  ·  6,111,572 roots  ·  computed', 70, 225, 34, C.mute, 'left', SANS, '400', A(t, 's01', 0, 4) * until(t, 's01', 1, 1.5));
+  const ca = A(t, 's01', 1, 0.6);
+  circle(ox, oy, s, C.cyan, 2.5, ca * 0.85, [8, 8]);
+  const qa = A(t, 's01', 1, 3);
+  wrapTxt('How close can a polynomial’s roots get to the circle,', 1180, 340, 680, 54, C.ink, qa * until(t, 's01', 2, 0, 0.8), '300');
+  txt('your guess?', 1180, 640, 44, C.amber, 'left', SANS, '600', A(t, 's01', 1, 7.5) * until(t, 's01', 2, 0, 0.6));
+  txt('a fixed distance away?', 1180, 730, 40, C.ink, 'left', SANS, '300', A(t, 's01', 1, 8.5) * until(t, 's01', 2, 0, 0.6));
+  txt('as close as you like?', 1180, 800, 40, C.ink, 'left', SANS, '300', A(t, 's01', 1, 9.3) * until(t, 's01', 2, 0, 0.6));
+  wrapTxt('without landing on it?', 1180, 490, 680, 54, C.cyan, A(t, 's01', 1, 5) * until(t, 's01', 2, 0, 0.8), '300');
+  const ta = A(t, 's01', 2, 0.3, 1.2);
+  txt('LEHMER’S QUESTION', 1500, 400, 78, C.ink, 'center', SANS, '700', ta);
+  txt('1933  ·  a sharper version', 1500, 475, 40, C.mute, 'center', SANS, '400', ta);
+  txt('still open', 1500, 600, 56, C.rose, 'center', SANS, '300', A(t, 's01', 2, 3.5));
+}
+
+// ---------- s02 ----------
+function s02(t) {
+  chapter(2, 'A rule that grows', A(t, 's02', 0, -0.5));
+  txt('next  =  3 × this  −  the one before', 120, 220, 52, C.cyan, 'left', MATH, '400', A(t, 's02', 0, 0.5));
+  const X0 = 140, Y0 = 820, bw = 80, gap = 26, maxH = 480;
+  SEQ.forEach((v, i) => {
+    const a = A(t, 's02', 0, 3.5 + i * 0.5, 0.5); if (a <= 0) return;
+    const h = maxH * v / SEQ[SEQ.length - 1] * a, x = X0 + i * (bw + gap);
+    g.save(); g.shadowColor = C.amber; g.shadowBlur = 18; g.fillStyle = 'rgba(255,181,71,0.85)'; g.fillRect(x, Y0 - Math.max(3, h), bw, Math.max(3, h)); g.restore();
+    txt(String(v), x + bw / 2, Y0 - Math.max(3, h) - 16, 34, C.ink, 'center', SANS, '600', a);
+    if (i > 0) txt('× ' + (v / SEQ[i - 1]).toFixed(i > 3 ? 3 : 2).replace(/0+$/, '').replace(/\.$/, ''), x + bw / 2 - (bw + gap) / 2, Y0 + 56, 28, C.mute, 'center', SANS, '400', A(t, 's02', 2, 0.3 + i * 0.5));
+  });
+  const pa = A(t, 's02', 1, 0.5) * until(t, 's02', 2, 0.2);
+  txt('keeps growing?', 1300, 420, 60, C.rose, 'center', SANS, '300', pa);
+  txt('or settles?', 1300, 520, 60, C.cyan, 'center', SANS, '300', A(t, 's02', 1, 1.5) * until(t, 's02', 2, 0.2));
+  txt('ratio settles on 2.618…', X0, Y0 + 120, 42, C.amber, 'left', SANS, '600', A(t, 's02', 2, 4));
+  const ra = A(t, 's02', 3, 0.3);
+  mline(['x', { t: '2', sup: true }, '  =  3x  −  1'], 1300, 330, 64, C.ink, 'center', ra);
+  txt('if every step multiplies by x', 1300, 400, 32, C.mute, 'center', SANS, '400', ra);
+  const pb = A(t, 's02', 3, 5), ox = 1180, oy = 660, s = 130;
+  plane(ox, oy, s, pb, 2.85);
+  dot(ox + s * PHI2, oy, 12, C.rose, pb, 22); dot(ox + s / PHI2, oy, 10, C.cyan, pb, 18);
+  txt('2.618…', ox + s * PHI2, oy - 30, 34, C.rose, 'center', SANS, '600', pb);
+  txt('0.382…', ox + s / PHI2 - 10, oy + 52, 30, C.cyan, 'center', SANS, '400', pb);
+  txt('its roots', ox, oy + 230, 34, C.ink, 'center', SANS, '600', pb);
+}
+
+// ---------- s04 ----------
+function s04(t) {
+  chapter(4, 'Stretching a square of space', A(t, 's04', 0, -0.5));
+  const X = 150, Y = 170, S = 760, a = A(t, 's04', 0, 0.3) * until(t, 's04', 3, 0, 1);
+  if (a > 0) { g.save(); g.globalAlpha = a; g.strokeStyle = 'rgba(200,215,240,0.5)'; g.lineWidth = 2; g.strokeRect(X, Y, S, S); g.restore(); }
+  const k = Math.max(0, Math.min(7, Math.floor((t - ls('s04', 1) + 0.5) / 2.2)));
+  const fk = clamp((t - ls('s04', 1) + 0.5 - k * 2.2) / 0.5);
+  g.save(); g.fillStyle = C.cyan; g.shadowColor = C.cyan; g.shadowBlur = 6;
+  for (const p of BLOB) { const q = catIter(p, k); g.globalAlpha = a * (k === 0 ? 1 : 0.4 + 0.6 * fk); g.fillRect(X + q[0] * S - 1.5, Y + (1 - q[1]) * S - 1.5, 3, 3); }
+  g.restore();
+  txt('tick ' + k, X + S, Y + S + 50, 32, C.mute, 'right', SANS, '400', a);
+  const r = A(t, 's04', 0, 1.5) * until(t, 's04', 3, 0);
+  txt('each tick, every point moves:', 1030, 260, 36, C.mute, 'left', SANS, '400', r);
+  txt('across  →  2 × across + up', 1030, 330, 46, C.ink, 'left', MATH, '400', r);
+  txt('up  →  across + up', 1030, 395, 46, C.ink, 'left', MATH, '400', r);
+  txt('then wrap around the edges', 1030, 450, 32, C.mute, 'left', SANS, '400', r);
+  txt('stretches × 2.618 each tick', 1030, 560, 44, C.rose, 'left', SANS, '600', A(t, 's04', 1, 1) * until(t, 's04', 3, 0));
+  mline(['same polynomial:  x', { t: '2', sup: true }, ' − 3x + 1'], 1030, 620, 38, C.mute, 'left', A(t, 's04', 1, 4) * until(t, 's04', 3, 0));
+  txt('squeezes × 0.382  ·  area kept', 1030, 690, 38, C.cyan, 'left', SANS, '600', A(t, 's04', 1, 7) * until(t, 's04', 3, 0));
+  txt('chaos: mixes the whole square', 1030, 800, 46, C.amber, 'left', SANS, '600', A(t, 's04', 2, 2) * until(t, 's04', 3, 0));
+  txt('the stretch is its speed', 1030, 860, 36, C.mute, 'left', SANS, '400', A(t, 's04', 2, 4) * until(t, 's04', 3, 0));
+  // the measure: roots on a plane, outward stretches highlighted
+  const m = A(t, 's04', 3, 0.3), ox = 600, oy = 580, s = 140;
+  plane(ox, oy, s, m, 3.0);
+  dot(ox + s * PHI2, oy, 14, C.rose, m, 24); dot(ox + s / PHI2, oy, 11, C.cyan, m * 0.5, 10);
+  seg(ox + s, oy, ox + s * PHI2, oy, C.amber, 7, A(t, 's04', 3, 2), null, 14);
+  txt('multiply every outward stretch', 1080, 420, 44, C.ink, 'left', SANS, '400', m);
+  txt('ignore the squeezes', 1080, 490, 40, C.mute, 'left', SANS, '400', A(t, 's04', 3, 3));
+  const n = A(t, 's04', 4, 0.2);
+  txt('= the Mahler measure', 1080, 620, 64, C.amber, 'left', SANS, '600', n);
+  txt('how far the roots poke out past the circle, all together', 1080, 690, 32, C.ink, 'left', SANS, '400', A(t, 's04', 4, 2));
+}
+
+// ---------- s05 ----------
+function s05(t) {
+  chapter(5, 'Clocks: the amber points', A(t, 's05', 0, -0.5));
+  const back = A(t, 's05', 2, 0, 1.4);
+  const ox = lerp(700, 760, back), oy = 560, s = lerp(280, 300, back);
+  drawCloud(ox, oy, s * 3.5, back * 0.5);
+  plane(ox, oy, s, A(t, 's05', 0, 0) * (1 - back * 0.6), 1.6);
+  const a0 = A(t, 's05', 0, 0.5) * (1 - back);
+  for (let k = 0; k < 12; k++) dot(ox + s * Math.cos(k * Math.PI / 6), oy - s * Math.sin(k * Math.PI / 6), 11, C.amber, a0 * A(t, 's05', 0, 0.5 + k * 0.12, 0.4), 18);
+  const tick = Math.floor(Math.max(0, t - ls('s05', 0) - 1) / 0.9);
+  const th = Math.PI / 2 - tick * Math.PI / 6; seg(ox, oy, ox + s * 0.92 * Math.cos(th), oy - s * 0.92 * Math.sin(th), C.amber, 4, a0, null, 12);
+  txt('measure = 1', 1240, 300, 56, C.amber, 'left', SANS, '600', A(t, 's05', 0, 1) * until(t, 's05', 1, 0));
+  txt('nothing stretches', 1240, 370, 38, C.ink, 'left', SANS, '400', A(t, 's05', 0, 1) * until(t, 's05', 1, 0));
+  const k1 = A(t, 's05', 1, 0.3) * until(t, 's05', 2, 0);
+  panel(1210, 250, 640, 300, k1); tag('PROVED · Kronecker, 1857', 1240, 320, C.green, k1, false, 30);
+  wrapTxt('Whole numbers, and nothing stretches ⇒ every motion is an exact clock.', 1240, 400, 580, 38, C.ink, k1);
+  const ca = A(t, 's05', 2, 1.2) * until(t, 's05', 3, 0, 1);
+  clockDots(ox, oy, s, A(t, 's05', 2, 1.2), 6);
+  wrapTxt('Every polynomial in the cloud with measure exactly 1:', 1240, 300, 600, 40, C.amber, ca, '600');
+  wrapTxt('576 of 531,440. Their roots sit only on the hours of clocks.', 1240, 450, 600, 38, C.ink, A(t, 's05', 2, 5) * until(t, 's05', 3, 0, 1));
+  const f = A(t, 's05', 3, 0.3);
+  txt('exact clock: 1', 1240, 360, 50, C.amber, 'left', SANS, '600', f);
+  txt('or a real stretch: > 1', 1240, 440, 50, C.rose, 'left', SANS, '600', A(t, 's05', 3, 1.5));
+  txt('How small can a real stretch be?', 1240, 580, 46, C.ink, 'left', SANS, '300', A(t, 's05', 3, 3));
+}
+
+// ---------- s06 The tempting answer ----------
+function s06(t) {
+  chapter(6, 'The tempting answer', A(t, 's06', 0, -0.5));
+  const a0 = A(t, 's06', 0, 0.3) * until(t, 's06', 1, 0);
+  const steps = ['longer polynomial', 'roots closer to the circle', 'stretch shrinks to nothing?'];
+  steps.forEach((s, i) => txt(s, W / 2, 360 + i * 120, 58, i === 2 ? C.rose : C.ink, 'center', SANS, '300', a0 * A(t, 's06', 0, 1 + i * 1.6)));
+  steps.slice(0, 2).forEach((_, i) => txt('↓', W / 2, 420 + i * 120, 40, C.mute, 'center', SANS, '400', a0 * A(t, 's06', 0, 1.8 + i * 1.6)));
+  const ox = 700, oy = 580, s = 230;
+  const n = Math.max(1, Math.min(30, Math.round(1 + (t - ls('s06', 1) - 2.5) * 2.2)));
+  const a1 = A(t, 's06', 1, 0.3) * until(t, 's06', 4, 0.3), r = Math.pow(2, 1 / n), aR = a1;
+  plane(ox, oy, s, a1, 2.2);
+  for (let k = 0; k < n; k++) { const th = 2 * Math.PI * k / n; dot(ox + s * r * Math.cos(th), oy - s * r * Math.sin(th), 7, C.rose, a1, 16); }
+  circle(ox, oy, s * r, C.rose, 1.5, a1 * 0.35);
+  mline(['x', { t: String(n), sup: true }, ' − 2'], 1220, 280, 64, C.ink, 'left', aR);
+  txt('next = 2 × the value ' + n + ' ticks back', 1220, 340, 34, C.mute, 'left', SANS, '400', aR);
+  txt(n + ' directions', 1220, 450, 46, C.ink, 'left', SANS, '600', aR);
+  txt('one direction = one root (the degree)', 1220, 395, 28, C.dim, 'left', SANS, '400', aR);
+  txt('each stretches × ' + r.toFixed(4), 1220, 520, 46, C.rose, 'left', SANS, '600', A(t, 's06', 2, 0) * until(t, 's06', 4, 0.3));
+  const q = A(t, 's06', 2, 1.5) * until(t, 's06', 3, 0, 0.3);
+  txt('all together: ?', 1220, 640, 54, C.ink, 'left', SANS, '300', q);
+  ['× 1?', '× 2?', '× 30?'].forEach((c, i) => txt(c, 1240 + i * 190, 740, 50, C.ink, 'left', SANS, '300', A(t, 's06', 2, 2.5 + i * 0.4) * until(t, 's06', 3, 0, 0.3)));
+  const rv = A(t, 's06', 3, 0, 0.5) * until(t, 's06', 4, 0.3);
+  if (rv > 0) { panel(1200, 580, 600, 110, rv, 'rgba(255,181,71,0.8)'); txt('all together: × 2', 1230, 655, 54, C.amber, 'left', SANS, '600', rv); }
+  wrapTxt('Closer roots, but more of them: the product never moves.', 1220, 790, 620, 38, C.ink, A(t, 's06', 3, 3) * until(t, 's06', 4, 0.3));
+  // the smallest measure at each degree in the cloud (data.mjs): drops, then stalls at Lehmer's
+  const da = A(t, 's06', 4, 0.3) * until(t, 's06', 5, 0, 0.6), MB = window.MEAS.minByDeg;
+  if (da > 0) { const X0 = 260, Y0 = 860, PW = 1400, PH = 560, X = (d) => X0 + PW * (d - 1.5) / 11.5, Y = (m) => Y0 - PH * (m - 1) / 0.7;
+    seg(X0, Y0, X0 + PW, Y0, C.grid, 2, da); seg(X0, Y0, X0, Y0 - PH, C.grid, 2, da);
+    [1, 1.2, 1.4, 1.6].forEach((m) => txt(m.toFixed(1), X0 - 16, Y(m) + 10, 30, C.mute, 'right', SANS, '400', da));
+    txt('smallest total stretch above 1, at each length (degree), whole cloud', X0, Y0 - PH - 24, 32, C.mute, 'left', SANS, '400', da);
+    seg(X0, Y(LM), X0 + PW, Y(LM), C.rose, 2, da * A(t, 's06', 4, 8), [10, 8]);
+    for (let d = 2; d <= 12; d++) { const m = MB[d], a = da * A(t, 's06', 4, 1 + (d - 2) * 0.45, 0.4); if (!m || a <= 0) continue;
+      g.save(); g.globalAlpha = a; g.fillStyle = m < 1.18 ? C.rose : C.amber; g.shadowColor = g.fillStyle; g.shadowBlur = 16; g.fillRect(X(d) - 30, Y(m), 60, Y0 - Y(m)); g.restore();
+      txt(m.toFixed(3), X(d), Y(m) - 14, 30, C.ink, 'center', SANS, '600', a); txt(String(d), X(d), Y0 + 44, 30, C.mute, 'center', SANS, '400', a); }
+    txt('… up to 54: nothing below 1.17628 (computer search)', X0 + PW, Y(1.66), 32, C.rose, 'right', SANS, '600', da * A(t, 's06', 4, 11)); }
+  const rf = A(t, 's06', 5, 0.8);
+  drawCloud(600, 560, 820, 0.8 * rf);
+  if (rf > 0) { panel(1160, 230, 700, 620, rf); txt('the roots:', 1200, 300, 34, C.mute, 'left', SANS, '400', rf);
+    wrapTxt('How close can roots get to the circle?', 1200, 360, 620, 40, C.ink, rf); txt('as close as you like', 1200, 470, 44, C.green, 'left', SANS, '600', A(t, 's06', 5, 2));
+    txt('Lehmer’s question:', 1200, 580, 34, C.mute, 'left', SANS, '400', A(t, 's06', 5, 5)); wrapTxt('How little can they poke out, all together?', 1200, 640, 620, 40, C.ink, A(t, 's06', 5, 5));
+    txt('nobody knows', 1200, 760, 44, C.rose, 'left', SANS, '600', A(t, 's06', 5, 9)); }
+}
+
+// ---------- s07 Lehmer's polynomial ----------
+const CHAINS = [7, 11, 13, 17, 19];
+function s07(t) {
+  chapter(7, 'Lehmer’s polynomial', A(t, 's07', 0, -0.5));
+  const a0 = A(t, 's07', 0, 0.3) * until(t, 's07', 1, 0);
+  panel(110, 200, 800, 150, a0); txt('Derrick Henry Lehmer (1905–1991)', 140, 262, 42, C.ink, 'left', SANS, '600', a0);
+  txt('prime hunter; searched by hand for slow-growing rules', 140, 315, 30, C.mute, 'left', SANS, '400', a0);
+  const tk = Math.max(0, t - ls('s07', 0)) * 1.5, cx0 = 1340, cy0 = 560;
+  CHAINS.forEach((n, i) => { const R = 110 + i * 62; circle(cx0, cy0, R, 'rgba(200,215,240,0.25)', 2, a0);
+    for (let k = 0; k < n; k++) { const ang = 2 * Math.PI * (k + tk) / n - Math.PI / 2; dot(cx0 + R * Math.cos(ang), cy0 + R * Math.sin(ang), k === 0 ? 9 : 5, k === 0 ? C.amber : C.cyan, a0, k === 0 ? 14 : 0); } });
+  txt('his sieve: chains of 7, 11, 13, 17, 19 links turning together', cx0, 1010, 30, C.mute, 'center', SANS, '400', a0);
+  const a1 = A(t, 's07', 1, 0) * until(t, 's07', 4, 0);
+  weightTiles(120, 190, a1, ls('s07', 1) + 0.5, t);
+  txt('11 whole-number weights, found by hand, 1933', 120, 300, 30, C.mute, 'left', SANS, '400', a1);
+  const ox = 620, oy = 680, size = 740, s = cloudScale(size);
+  drawCloud(ox, oy, size, a1 * 0.45);
+  circle(ox, oy, s, C.cyan, 2, a1 * 0.6, [7, 7]);
+  LEHMER.forEach((z, i) => { const m = cabs(z), col = m > 1.001 ? C.rose : m < 0.999 ? C.violet : C.cyan; const [x, y] = P(ox, oy, s, z); dot(x, y, 9, col, a1 * A(t, 's07', 1, 3 + i * 0.2, 0.4), 22); });
+  const zoom = A(t, 's07', 2, 2.5, 1.4) * until(t, 's07', 4, 0);
+  const X0 = 1120, X1 = 1840, Y = 600, lo = 0.8, hi = 1.22, px = (v) => X0 + (X1 - X0) * (v - lo) / (hi - lo);
+  if (zoom > 0) {
+    panel(1080, 420, 800, 330, zoom);
+    const [bx, by] = P(ox, oy, s, cx(1, 0)); circle(bx, by, 40, C.ink, 2, zoom * 0.7);
+    seg(bx + 40, by, 1080, 600, 'rgba(200,215,240,0.4)', 2, zoom, [6, 6]);
+    seg(X0, Y, X1, Y, C.grid, 2, zoom); seg(px(1), Y - 110, px(1), Y + 110, C.cyan, 3, zoom, [8, 8]);
+    txt('the circle', px(1), Y - 125, 30, C.cyan, 'center', SANS, '600', zoom);
+    dot(px(LEHMER_HOUSE), Y, 13, C.rose, zoom, 26); dot(px(1 / LEHMER_HOUSE), Y, 11, C.violet, zoom, 20);
+    txt('1.17628…', px(LEHMER_HOUSE), Y + 60, 36, C.rose, 'center', SANS, '600', zoom);
+    txt('0.85014…', px(1 / LEHMER_HOUSE), Y + 60, 32, C.violet, 'center', SANS, '400', zoom);
+  }
+  txt('8 on the circle', ox, oy + s + 60, 34, C.cyan, 'center', SANS, '600', A(t, 's07', 2, 0) * until(t, 's07', 4, 0));
+  const ma = A(t, 's07', 3, 0.3) * until(t, 's07', 4, 0);
+  txt('whole stretch', 1120, 860, 36, C.mute, 'left', SANS, '400', ma);
+  txt('1.17628…', 1120, 950, 88, C.amber, 'left', MATH, '400', ma);
+  txt('never beaten', 1520, 940, 40, C.rose, 'left', SANS, '600', A(t, 's07', 3, 3) * until(t, 's07', 4, 0));
+  const sl = A(t, 's07', 4, 0.3) * until(t, 's07', 5, 0);
+  if (sl > 0) { const a = (3 + Math.sqrt(5)) / 2; const A20 = [], L20 = LNUM.slice(0, 20);
+    for (let n = 1; n <= 20; n++) A20.push(Math.round(a ** n + a ** -n - 2));
+    txt('Lehmer’s numbers for the first rule:', 140, 300, 34, C.mute, 'left', SANS, '400', sl);
+    wrapTxt(A20.map(String).join('  '), 140, 360, 1640, 34, C.rose, sl);
+    txt('for Lehmer’s own rule:', 140, 620, 34, C.mute, 'left', SANS, '400', A(t, 's07', 4, 3) * until(t, 's07', 5, 0));
+    wrapTxt(L20.map(String).join('  '), 140, 680, 1640, 40, C.cyan, A(t, 's07', 4, 3) * until(t, 's07', 5, 0), '600');
+    txt('his numbers: |(root₁ⁿ − 1)(root₂ⁿ − 1)…|, computed', 140, 860, 30, C.dim, 'left', SANS, '400', sl); }
+  const q = A(t, 's07', 5, 0.3);
+  drawCloud(W / 2, 560, 900, 0.22 * q); LEHMER.forEach((z) => { const [x, y] = P(W / 2, 560, cloudScale(900), z); dot(x, y, 7, cabs(z) > 1.001 ? C.rose : C.cyan, 0.5 * q, 14); });
+  txt('Can a whole-number rule stretch by less,', W / 2, 440, 58, C.ink, 'center', SANS, '300', q);
+  txt('and still stretch at all?', W / 2, 530, 58, C.ink, 'center', SANS, '300', q);
+  txt('Or is there a floor?', W / 2, 660, 64, C.amber, 'center', SANS, '400', A(t, 's07', 5, 3.5));
+}
+
+// ---------- s08 Why anyone cares: E10 and the pretzel knot ----------
+// T(2,3,7): centre 0; arm 1 node (1); arm 2 nodes (2,3); arm 6 nodes (4..9). Coxeter element = product of the 10 reflections.
+const TN = 10, TE = [[0, 1], [0, 2], [2, 3], [0, 4], [4, 5], [5, 6], [6, 7], [7, 8], [8, 9]];
+const TB = [...Array(TN)].map((_, i) => [...Array(TN)].map((_, j) => (i === j ? 2 : 0))); for (const [a, b] of TE) { TB[a][b] = -1; TB[b][a] = -1; }
+function coxApply(v) { v = v.slice(); for (let i = 0; i < TN; i++) { let d = 0; for (let j = 0; j < TN; j++) d += TB[i][j] * v[j]; v[i] -= d; } return v; }
+// apply reflections in reverse order so the composite is s_1 s_2 ... s_10 acting on the vector
+function coxStep(v) { v = v.slice(); for (let i = TN - 1; i >= 0; i--) { let d = 0; for (let j = 0; j < TN; j++) d += TB[i][j] * v[j]; v[i] -= d; } return v; }
+const COXV = [[1, 0, 0, 0, 0, 0, 0, 0, 0, 0]]; for (let k = 0; k < 40; k++) COXV.push(coxStep(COXV[COXV.length - 1]));
+const norm = (v) => Math.hypot(...v);
+// characteristic polynomial of the Coxeter matrix (Faddeev–LeVerrier), checked against Lehmer's weights
+const COXPOLY = (() => { const I = () => [...Array(TN)].map((_, i) => [...Array(TN)].map((_, j) => +(i === j)));
+  const mul = (X, Y) => X.map((r, i) => Y[0].map((_, j) => r.reduce((s, _, k) => s + X[i][k] * Y[k][j], 0)));
+  let Wm = I(); for (let i = 0; i < TN; i++) { const S = I(); for (let j = 0; j < TN; j++) S[i][j] -= TB[i][j]; Wm = mul(Wm, S); }
+  let M = I(); const c = [1]; for (let k = 1; k <= TN; k++) { const AM = mul(Wm, M); const tr = AM.reduce((s, r, i) => s + r[i], 0); const ck = -tr / k; c.push(Math.round(ck)); M = AM.map((r, i) => r.map((v, j) => v + (i === j ? ck : 0))); } return c; })();
+const TPOS = (() => { const p = []; const cx0 = 520, cy0 = 480, d = 140; p[0] = [cx0, cy0]; p[1] = [cx0, cy0 + d]; p[2] = [cx0 - d, cy0]; p[3] = [cx0 - 2 * d, cy0]; for (let i = 4; i < 10; i++) p[i] = [cx0 + (i - 3) * d, cy0]; return p; })();
+function s08(t) {
+  chapter(8, 'Why anyone cares', A(t, 's08', 0, -0.5));
+  const a0 = A(t, 's08', 0, 0.3) * until(t, 's08', 4, 0, 1);
+  const k = Math.max(0, Math.min(40, Math.floor((t - ls('s08', 2)) / 0.45)));
+  const v = COXV[k], vm = Math.max(...v.map(Math.abs)) || 1, glowOn = A(t, 's08', 2, 0);
+  for (const [a, b] of TE) seg(TPOS[a][0], TPOS[a][1], TPOS[b][0], TPOS[b][1], 'rgba(200,215,240,0.55)', 3, a0);
+  TPOS.forEach(([x, y], i) => { const lv = glowOn > 0 ? Math.abs(v[i]) / vm : 0; dot(x, y, 22, C.cyan, a0 * (0.35 + 0.65 * (1 - glowOn)), 0); if (lv > 0) dot(x, y, 10 + 16 * lv, v[i] >= 0 ? C.amber : C.rose, a0 * glowOn * (0.3 + 0.7 * lv), 26); });
+  txt('2', TPOS[1][0] + 34, TPOS[1][1] + 10, 30, C.mute, 'left', SANS, '400', a0); txt('3', TPOS[3][0], TPOS[3][1] - 34, 30, C.mute, 'center', SANS, '400', a0); txt('7', TPOS[9][0], TPOS[9][1] - 34, 30, C.mute, 'center', SANS, '400', a0);
+  txt('ten dots, arms of 2, 3 and 7 (the E₁₀ diagram)', 200, 300, 34, C.mute, 'left', SANS, '400', a0);
+  const md = A(t, 's08', 1, 0.3) * until(t, 's08', 2, 0, 0.8);
+  if (md > 0) { const mx = 1620, my = 470, R = 220, th1 = 0, th2 = Math.PI / 6;
+    seg(mx - R * Math.cos(th1), my + R * Math.sin(th1), mx + R * Math.cos(th1), my - R * Math.sin(th1), C.cyan, 3, md, [10, 8]);
+    seg(mx - R * Math.cos(th2), my + R * Math.sin(th2), mx + R * Math.cos(th2), my - R * Math.sin(th2), C.cyan, 3, md, [10, 8]);
+    const n = Math.floor(Math.max(0, t - ls('s08', 1) - 1.5) / 1.2), ang0 = 0.5 + n * 2 * (th2 - th1);
+    for (let q = 0; q <= Math.min(n, 5); q++) { const a = 0.5 + q * 2 * (th2 - th1), last = q === Math.min(n, 5); seg(mx, my, mx + 180 * Math.cos(a), my - 180 * Math.sin(a), last ? C.amber : 'rgba(255,181,71,0.35)', last ? 6 : 3, md, null, last ? 14 : 0); }
+    txt('two mirrors: the arrow only turns', mx, my + 300, 34, C.amber, 'center', SANS, '600', md * A(t, 's08', 1, 2)); }
+  const ratio = k > 0 ? norm(COXV[k]) / norm(COXV[k - 1]) : 1;
+  txt('symmetry applied ' + k + ' times', 200, 700, 36, C.ink, 'left', SANS, '400', a0 * glowOn);
+  txt('growth this step: × ' + ratio.toFixed(4), 200, 760, 44, C.amber, 'left', SANS, '600', a0 * glowOn);
+  const pa = A(t, 's08', 2, 4) * until(t, 's08', 3, 0, 1);
+  txt('its polynomial, computed:', 1240, 640, 32, C.mute, 'left', SANS, '400', pa);
+  COXPOLY.forEach((w, i) => { const x = 1240 + i * 56, col = w > 0 ? C.rose : w < 0 ? C.cyan : C.dim; txt(w > 0 ? '+1' : w < 0 ? '−1' : '0', x, 700, 30, col, 'left', SANS, '600', pa); });
+  txt(COXPOLY.join() === LW.join() ? '= Lehmer’s weights' : '≠', 1240, 760, 40, C.green, 'left', SANS, '600', A(t, 's08', 2, 6) * until(t, 's08', 3, 0, 1));
+  const a2 = A(t, 's08', 4, 0.3) ;
+  weightTiles(250, 200, a2, ls('s08', 4) + 0.3, t, 70);
+  pretzel(W / 2 + 120, 700, 300, 400, [-2, 3, 7], A(t, 's08', 4, 1.5, 1.5) );
+  txt('the same weights:', 250, 180, 34, C.mute, 'left', SANS, '400', a2);
+  txt('Alexander polynomial of the (−2, 3, 7) pretzel knot', 250, 340, 44, C.ink, 'left', SANS, '400', a2);
+  txt('the slowest-growing of all mirror groups whose arrows grow', 200, 960, 42, C.amber, 'left', SANS, '600', A(t, 's08', 3, 0.5) * until(t, 's08', 4, 0, 0.8));
+  tag('PROVED · Curt McMullen, 2002', 200, 880, C.green, A(t, 's08', 3, 0.3) * until(t, 's08', 4, 0, 0.8), false, 30);
+}
+
+function pretzel(cx0, cy, colW, h, tw, alpha) {
+  if (alpha <= 0) return; const w = colW * 0.26, yT = cy - h / 2, yB = cy + h / 2, cols = tw.map((_, i) => cx0 + (i - (tw.length - 1) / 2) * colW);
+  g.save(); g.globalAlpha *= alpha; g.lineCap = 'round';
+  const stroke = (pts, col, lw, glow) => { g.strokeStyle = col; g.lineWidth = lw; g.shadowColor = col; g.shadowBlur = glow; g.beginPath(); pts.forEach(([x, y], k) => (k ? g.lineTo(x, y) : g.moveTo(x, y))); g.stroke(); };
+  const strand = (c, n, sgn, u0, u1) => { const p = []; for (let k = 0; k <= 40; k++) { const u = u0 + (u1 - u0) * k / 40; p.push([c + sgn * w * Math.cos(Math.PI * n * u), yT + h * u]); } return p; };
+  tw.forEach((t0, i) => { const n = Math.abs(t0), c = cols[i];
+    stroke(strand(c, n, 1, 0, 1), C.amber, 5, 12); stroke(strand(c, n, -1, 0, 1), C.amber, 5, 12);
+    for (let jx = 0; jx < n; jx++) { const uj = (jx + 0.5) / n, du = 0.32 / n;
+      // strand A moves right at this crossing when sin(pi n u) < 0
+      const aRight = Math.sin(Math.PI * n * uj) < 0, over = (t0 > 0) === aRight ? 1 : -1;
+      const seg = strand(c, n, over, uj - du, uj + du); stroke(seg, '#06080e', 15, 0); stroke(seg, C.amber, 5, 12); }
+    txt(String(t0).replace('-', '−'), c, yB + 70, 36, C.mute, 'center', SANS, '600', 1); });
+  const arc = (x1, x2, y, lift) => { g.strokeStyle = C.amber; g.lineWidth = 5; g.shadowColor = C.amber; g.shadowBlur = 12; g.beginPath(); g.moveTo(x1, y); g.bezierCurveTo(x1, y + lift, x2, y + lift, x2, y); g.stroke(); };
+  for (let i = 0; i + 1 < cols.length; i++) { arc(cols[i] + w, cols[i + 1] - w, yT, -60); arc(cols[i] + w, cols[i + 1] - w, yB, 60); }
+  arc(cols[0] - w, cols[cols.length - 1] + w, yT, -170); arc(cols[0] - w, cols[cols.length - 1] + w, yB, 170);
+  g.restore();
+}
+
+// ---------- s09 What has been proved (v9: replaces v8's scenes 9–11) ----------
+function s09(t) {
+  chapter(9, 'What has been proved', A(t, 's09', 0, -0.5));
+  // beat 0: Lehmer's roots come in mirrored pairs
+  const a0 = A(t, 's09', 0, 0.3) * until(t, 's09', 1, 0);
+  const ox = 700, oy = 580, s = 300; plane(ox, oy, s, a0, 1.6);
+  LEHMER.forEach((z) => { const m = cabs(z), col = m > 1.001 ? C.rose : m < 0.999 ? C.violet : C.cyan; const [x, y] = P(ox, oy, s, z); dot(x, y, 10, col, a0, 18); });
+  const [x1] = P(ox, oy, s, cx(LEHMER_HOUSE, 0)), [x2] = P(ox, oy, s, cx(1 / LEHMER_HOUSE, 0));
+  if (a0 > 0) { g.save(); g.globalAlpha = a0 * A(t, 's09', 0, 2.5); g.strokeStyle = C.amber; g.lineWidth = 3; g.setLineDash([6, 6]); g.beginPath(); g.arc((x1 + x2) / 2, oy, (x1 - x2) / 2, Math.PI, 2 * Math.PI); g.stroke(); g.restore(); }
+  txt('stretch × 1.176', 1220, 330, 48, C.rose, 'left', SANS, '600', A(t, 's09', 0, 2.5) * until(t, 's09', 1, 0));
+  txt('squeeze × 1/1.176', 1220, 400, 48, C.violet, 'left', SANS, '600', A(t, 's09', 0, 3.5) * until(t, 's09', 1, 0));
+  txt('a paired rule (like frictionless physics)', 1220, 480, 34, C.mute, 'left', SANS, '400', A(t, 's09', 0, 5) * until(t, 's09', 1, 0));
+  // beat 1: Smyth, read on the chart from scene 6
+  const a1 = A(t, 's09', 1, 0.3) * until(t, 's09', 2, 0), MB = window.MEAS.minByDeg;
+  if (a1 > 0) { const X0 = 260, Y0 = 880, PW = 1400, PH = 520, X = (d) => X0 + PW * (d - 1.5) / 11.5, Y = (m) => Y0 - PH * (m - 1) / 0.7;
+    tag('PROVED · Chris Smyth, 1971', 260, 230, C.green, a1, false, 30);
+    txt('an unpaired rule can never go below 1.3247…', 720, 228, 40, C.ink, 'left', SANS, '400', a1);
+    seg(X0, Y0, X0 + PW, Y0, C.grid, 2, a1);
+    for (let d = 2; d <= 12; d++) { const m = MB[d]; g.save(); g.globalAlpha = a1; g.fillStyle = m < 1.18 ? C.rose : m < 1.3 ? C.cyan : C.amber; g.shadowColor = g.fillStyle; g.shadowBlur = 14; g.fillRect(X(d) - 30, Y(m), 60, Y0 - Y(m)); g.restore();
+      txt(m.toFixed(3), X(d), Y(m) - 14, 30, C.ink, 'center', SANS, '600', a1); txt(String(d), X(d), Y0 + 44, 30, C.mute, 'center', SANS, '400', a1); }
+    const sl = A(t, 's09', 1, 2.5);
+    seg(X0, Y(1.3247), X0 + PW, Y(1.3247), C.green, 3, a1 * sl, [12, 8], 10);
+    txt('Smyth’s floor for unpaired rules', X0 + PW, Y(1.3247) - 18, 32, C.green, 'right', SANS, '600', a1 * sl);
+    txt('below the green line: only paired rules', X0 + PW, Y(1.6), 34, C.rose, 'right', SANS, '600', a1 * A(t, 's09', 1, 6));
+    txt('smallest total stretch at each length, from the cloud', X0, Y0 + 100, 30, C.mute, 'left', SANS, '400', a1); }
+  // beats 2–3: Dobrowolski's promise, the computer-checked lengths, and the unknown
+  const a = A(t, 's09', 2, 0.3);
+  const X0 = 200, Y0 = 900, PW = 1500, PH = 560, d0 = Math.log10(3), d1 = 10;
+  const X = (ld) => X0 + PW * (ld - d0) / (d1 - d0), Y = (m) => Y0 - PH * clamp((Math.log10(Math.max(m - 1, 1e-9)) + 4) / 3.4);
+  if (a > 0) {
+    tag('PROVED · Edward Dobrowolski, 1979', 120, 210, C.green, a, false, 30);
+    seg(X0, Y0, X0 + PW, Y0, C.grid, 2, a); seg(X0, Y0, X0, Y0 - PH, C.grid, 2, a);
+    [1.0001, 1.001, 1.01, 1.1].forEach((m) => txt(String(m), X0 - 16, Y(m) + 10, 30, C.mute, 'right', SANS, '400', a));
+    [1, 2, 4, 6, 8, 10].forEach((e) => txt(e === 1 ? '10' : '10' + String(e).replace(/\d/g, (c) => '⁰¹²³⁴⁵⁶⁷⁸⁹'[c]), X(e), Y0 + 42, 30, C.mute, 'center', SANS, '400', a));
+    txt('length of the rule (degree), log scale', X0 + PW, Y0 + 86, 30, C.mute, 'right', SANS, '400', a);
+    txt('guaranteed total stretch for paired rules (log scale above 1)', X0, Y0 - PH - 20, 30, C.mute, 'left', SANS, '400', a);
+    const f = (ld) => { const d = Math.pow(10, ld), L = Math.log(d); return 1 + 0.25 * Math.pow(Math.log(L) / L, 3); };
+    const prog = clamp((t - ls('s09', 2) - 2) / 5);
+    g.save(); g.globalAlpha = a; g.strokeStyle = C.green; g.lineWidth = 5; g.shadowColor = C.green; g.shadowBlur = 14; g.beginPath();
+    for (let i = 0; i <= 300 * prog; i++) { const ld = d0 + (d1 - d0) * i / 300; const x = X(ld), y = Y(f(ld)); if (i) g.lineTo(x, y); else g.moveTo(x, y); } g.stroke(); g.restore();
+    txt('the promise sinks, slowly, forever', X(4.5), Y(1.004), 38, C.green, 'left', SANS, '600', A(t, 's09', 2, 6));
+    const b = A(t, 's09', 3, 0.3);
+    seg(X0, Y(LM), X0 + PW, Y(LM), C.rose, 3, a, [12, 8], 10);
+    txt('Lehmer’s rule: 1.17628…', X0 + PW, Y(LM) - 18, 34, C.rose, 'right', SANS, '600', a);
+    if (b > 0) { g.save(); g.globalAlpha = b * 0.28; g.fillStyle = C.green; g.fillRect(X0, Y(LM), X(Math.log10(54)) - X0, Y0 - Y(LM)); g.restore();
+      txt('checked by computer', X(Math.log10(7.5)), Y(1.03), 32, C.green, 'center', SANS, '600', b); txt('up to length 54', X(Math.log10(7.5)), Y(1.015), 30, C.green, 'center', SANS, '400', b); }
+    const u = A(t, 's09', 3, 3);
+    if (u > 0) { g.save(); g.globalAlpha = u * 0.22; g.fillStyle = C.rose; g.beginPath(); g.moveTo(X(Math.log10(54)), Y(LM));
+      for (let i = 0; i <= 300; i++) { const ld = Math.log10(54) + (d1 - Math.log10(54)) * i / 300; g.lineTo(X(ld), Y(f(ld))); } g.lineTo(X0 + PW, Y(LM)); g.closePath(); g.fill(); g.restore(); }
+    txt('unknown', X(7), Y(1.03), 72, C.rose, 'center', SANS, '300', u);
+  }
+}
+
+// ---------- s12 Where the answer has to be ----------
+// 700 polynomials drawn (seeded) from the cloud's 531,440: their roots, and each one's Mahler measure
+const SAMPLE = (() => { let seed = 2026; const rnd = () => ((seed = (seed * 48271) % 2147483647) / 2147483647); const out = [];
+  while (out.length < 700) { const d = 2 + Math.floor(rnd() * 11), c = [1]; for (let k = 0; k < d; k++) c.push(Math.floor(rnd() * 3) - 1); if (c[d] === 0) continue;
+    const rs = roots(c); const M = rs.reduce((m, z) => m * Math.max(1, cabs(z)), 1); out.push({ rs, M }); }
+  return out; })();
+function s12(t) {
+  chapter(10, 'Where the answer has to be', A(t, 's12', 0, -0.5));
+  const MS = window.MEAS; const X0 = 180, X1 = 1760, Yb = 820, lo = 0.97, hi = 1.6;
+  const X = (m) => X0 + (X1 - X0) * (m - lo) / (hi - lo);
+  const intro = A(t, 's12', 0, 0, 1.4);
+  const c = ease((t - ls('s12', 0) - 2) / 2.5), fly = ease((t - ls('s12', 0) - 2.5) / 3.5);
+  drawCloud(W / 2, 470, 900, intro * (1 - c));
+  drawCloud(1650, 250, 340, 0.5 * ap(t, ls('s12', 0) + 7, 1) * until(t, 's12', 5, 0, 1));
+  if (fly > 0 && fly < 1) { const sc0 = cloudScale(900); g.save(); g.fillStyle = '#ffe2b0'; g.shadowColor = '#ffe2b0'; g.shadowBlur = 6;
+    SAMPLE.forEach((p, k) => { const tx = X(Math.min(p.M, 1.62)), f = clamp(fly * 1.3 - (k % 7) * 0.04);
+      p.rs.forEach((z) => { const x0 = W / 2 + sc0 * z.re, y0 = 470 - sc0 * z.im; g.globalAlpha = (p.M > 1.62 ? 1 - f : 1) * 0.8; g.fillRect(lerp(x0, tx, f) - 1.5, lerp(y0, Yb, f) - 1.5, 3, 3); }); }); g.restore(); }
+  const a = A(t, 's12', 0, 3.5);
+  seg(X0, Yb, X1, Yb, 'rgba(200,215,240,0.5)', 2, a);
+  [1, 1.1, 1.2, 1.3, 1.4, 1.5, 1.6].forEach((m) => { seg(X(m), Yb, X(m), Yb + 12, 'rgba(200,215,240,0.5)', 2, a); txt(m.toFixed(1), X(m), Yb + 50, 30, C.mute, 'center', SANS, '400', a); });
+  txt('total stretch (Mahler measure) of each polynomial in the cloud', X1, Yb + 100, 32, C.mute, 'right', SANS, '400', a);
+  const hmax = Math.log1p(Math.max(...MS.hist)), hc = 420 * Math.log1p(MS.clocks) / hmax;
+  const ca = A(t, 's12', 1, 0.3);
+  if (ca > 0) { g.save(); g.globalAlpha = ca; g.fillStyle = C.amber; g.shadowColor = C.amber; g.shadowBlur = 24; g.fillRect(X(1) - 4, Yb - hc * ca, 8, hc * ca); g.restore(); }
+  txt('exactly 1: the clocks (' + MS.clocks + ')', X(1) - 10, Yb - hc - 30, 34, C.amber, 'left', SANS, '600', ca);
+  const qa = A(t, 's12', 1, 4) * until(t, 's12', 2, 0, 0.4);
+  txt('?', X(1.06), Yb - 190, 90, C.ink, 'center', SANS, '300', qa);
+  [1.001, 1.05, 1.15].forEach((m, i) => { seg(X(m), Yb - 40, X(m), Yb + 8, C.ink, 3, qa); txt(m + '?', X(m), Yb - 52, 30, C.ink, 'center', SANS, '400', qa * A(t, 's12', 1, 5 + i * 0.5)); });
+  const grow = clamp((t - ls('s12', 2) - 0.3) / 3);
+  if (grow > 0) { g.save(); g.globalAlpha = a; g.shadowColor = '#ffe2b0'; g.shadowBlur = 8;
+    MS.hist.forEach((n, i) => { if (!n) return; const m = 1 + (i + 0.5) * MS.bin; if (m > hi) return; const h = 420 * Math.log1p(n) / hmax * grow;
+      g.fillStyle = 'rgba(255,226,176,0.85)'; g.fillRect(X(m) - 1.5, Yb - h, 3, h); }); g.restore(); }
+  const ba = A(t, 's12', 2, 1.5), pulse = 0.75 + 0.25 * Math.sin((t - ls('s12', 2)) * 2.2);
+  if (ba > 0) { g.save(); g.globalAlpha = ba * 0.9; const gr = g.createLinearGradient(0, Yb - 520, 0, Yb); gr.addColorStop(0, 'rgba(6,8,14,0)'); gr.addColorStop(1, 'rgba(94,200,255,' + (0.12 * pulse) + ')');
+    g.fillStyle = gr; g.fillRect(X(1) + 6, Yb - 520, X(LM) - X(1) - 10, 520); g.restore();
+    seg(X(1) + 6, Yb - 520, X(1) + 6, Yb, C.cyan, 1.5, ba * 0.6, [6, 6]); seg(X(LM) - 4, Yb - 520, X(LM) - 4, Yb, C.cyan, 1.5, ba * 0.6, [6, 6]); }
+  txt('0 of 531,440', (X(1) + X(LM)) / 2, Yb - 560, 34, C.cyan, 'center', SANS, '600', ba);
+  dot(X(LM), Yb, 11, C.rose, A(t, 's12', 2, 4), 26);
+  txt('Lehmer’s rule: 1.17628…', X(LM) - 16, Yb - 200, 36, C.rose, 'right', SANS, '600', A(t, 's12', 2, 4));
+  seg(X(LM), Yb - 190, X(LM), Yb - 14, C.rose, 2, A(t, 's12', 2, 4), [4, 6]);
+  txt('searched by computer: no polynomial of degree up to 54 lands in the band', W / 2, 1010, 32, C.mute, 'center', SANS, '400', A(t, 's12', 3, 0.3));
+  txt('Does the band stay dark forever?', 860, 200, 60, C.ink, 'center', SANS, '300', A(t, 's12', 4, 0.3) * until(t, 's12', 5, 0, 0.8));
+  const tb = A(t, 's12', 5, 0.3);
+  if (tb > 0) { g.save(); g.globalAlpha = tb * 0.85; g.fillStyle = '#06080e'; g.fillRect(0, 120, W, 420); g.restore();
+    drawCloud(420, 330, 400, tb * 0.8);
+    txt('roots: as close to the circle as you like', 720, 290, 48, C.green, 'left', SANS, '600', A(t, 's12', 5, 2));
+    txt('total stretch: a floor?  nobody knows why', 720, 400, 48, C.rose, 'left', SANS, '600', A(t, 's12', 5, 5)); }
+}
+
+function sEnd(t) {
+  const t0 = TL.scenes.find((s) => s.id === 'end').start, a = ap(t, t0, 1);
+  drawCloud(W / 2, 470, 760, 0.22 * a);
+  txt('Does the band stay dark forever?', W / 2, 200, 60, C.ink, 'center', SANS, '300', a);
+  const rows = ['Proved and cited: Kronecker 1857, Smyth 1971, Dobrowolski 1979, McMullen 2002.',
+    'This project touches it in three places (liar sentences and entropy; a bound for paired rules; a second route to doubling Dimitrov),',
+    'none of which settles Lehmer’s question. No human mathematician has checked the project’s own results. Checks: video/lehmer9/CHECK.md'];
+  rows.forEach((r, i) => txt(r, W / 2, 880 + i * 48, 30, i === 2 ? C.rose : C.mute, 'center', SANS, '400', ap(t, t0 + 0.5 + i * 0.3)));
+}
+
+const SCENES = { s01, s02, s03, s04, s05, s06, s07, s08, s09, s12, end: sEnd };
+function frame(t) {
+  g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; background(t);
+  const sc = TL.scenes; let i = 0; while (i + 1 < sc.length && sc[i + 1].start <= t) i++;
+  const start = sc[i].start, next = i + 1 < sc.length ? sc[i + 1].start : TL.total + 1;
+  const fin = clamp((t - start) / 0.5), fout = clamp((next - t) / 0.45);
+  g.save(); g.globalAlpha = Math.min(fin, fout); SCENES[sc[i].id](t); g.restore();
+  const edge = Math.min(clamp(t / 0.8), clamp((TL.total - t) / 1.2));
+  if (edge < 1) { g.fillStyle = `rgba(0,0,0,${1 - edge})`; g.fillRect(0, 0, W, H); }
+}
+window.setup = (tl, meas) => { TL = tl; window.MEAS = meas; };
+window.renderAt = (t) => { frame(t); return cv.toDataURL('image/jpeg', 0.92); };
+window.facts = () => ({ LM, coxPoly: COXPOLY, coxMatchesLehmer: COXPOLY.join() === LW.join(), coxRatio40: norm(COXV[40]) / norm(COXV[39]), clocks: CLOCKS.length });
+</script></body></html>

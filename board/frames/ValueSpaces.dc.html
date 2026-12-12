@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>S¹ vs ℤ/2 vs [0,1]</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="width: 100%; min-height: 760px; box-sizing: border-box; padding: 32px 48px; background: #fbfaf7; font-family: Inter, 'Helvetica Neue', system-ui, sans-serif; color: #1b1c20; display: flex; flex-direction: column; gap: 24px">
+<!--stamp--><div style="font-size: 12px; line-height: 16px; color: #575a63; border-bottom: 1px solid #ebe9e3; padding-bottom: 8px">Updated 18:22 Vilnius time, 8 Dec · from <span style="font-family: 'IBM Plex Mono', monospace">math/CORE.md §5.1, review/REVIEW-1-lit-core.md F2, math/O4.md verdict (O-4 closed 16:38)</span></div><!--/stamp-->
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 12px 24px">
+<div style="display: flex; flex-direction: column; gap: 4px; min-width: 0">
+<h1 style="margin: 0; font-size: 22px; line-height: 28px; font-weight: 600">S¹ beats ℤ/2, but statically not [0,1] · only its dynamics are new</h1>
+<p style="margin: 0; font-size: 14px; line-height: 20px; color: #575a63">Truth-value spaces side by side · CORE §5.1 · Review F2: the static results need only ℤ/4</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px; font-size: 12px; line-height: 16px; color: #575a63">
+<span style="display: flex; align-items: center; gap: 4px"><span style="width: 12px; height: 12px; background: #1b1c20"></span>yes</span>
+<span style="display: flex; align-items: center; gap: 4px"><span style="width: 12px; height: 12px; box-sizing: border-box; border: 2px solid #1b1c20"></span>no</span>
+<span style="display: flex; align-items: center; gap: 4px"><span style="width: 12px; height: 12px; border-radius: 50%; background: #0072b2"></span>open</span>
+<span style="display: flex; align-items: center; gap: 4px"><span style="width: 12px; height: 12px; border-radius: 50%; background: #e69f00; box-sizing: border-box; border: 1px solid #1b1c20"></span>liar's value</span>
+</div>
+</div>
+<div style="display: grid; grid-template-columns: 200px repeat(3, minmax(0, 1fr)); align-items: end; border-bottom: 1px solid #d8d6cf; padding-bottom: 12px">
+<span></span>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 8px">
+<div style="height: 120px; display: flex; align-items: center; gap: 56px">
+<div style="display: flex; flex-direction: column; align-items: center; gap: 4px"><span style="width: 14px; height: 14px; background: #1b1c20"></span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; color: #575a63">1</span></div>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 4px"><span style="width: 14px; height: 14px; background: #1b1c20"></span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; color: #575a63">−1</span></div>
+</div>
+<span style="font-size: 18px; font-weight: 600">ℤ/2</span>
+</div>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 8px">
+<div style="width: 120px; height: 120px; position: relative">
+<div style="position: absolute; left: 10px; top: 10px; width: 100px; height: 100px; box-sizing: border-box; border: 2px solid #1b1c20; border-radius: 50%"></div>
+<span style="position: absolute; left: 103px; top: 53px; width: 14px; height: 14px; background: #1b1c20"></span>
+<span style="position: absolute; left: 3px; top: 53px; width: 14px; height: 14px; background: #1b1c20"></span>
+<span style="position: absolute; left: 53px; top: 3px; width: 14px; height: 14px; border-radius: 50%; background: #e69f00; box-sizing: border-box; border: 1px solid #1b1c20"></span>
+<span style="position: absolute; left: 53px; top: 103px; width: 14px; height: 14px; border-radius: 50%; background: #e69f00; box-sizing: border-box; border: 1px solid #1b1c20"></span>
+<span style="position: absolute; left: 72px; top: 0; font-family: 'IBM Plex Mono', monospace; font-size: 11px; color: #575a63">i</span>
+<span style="position: absolute; left: 72px; top: 106px; font-family: 'IBM Plex Mono', monospace; font-size: 11px; color: #575a63">−i</span>
+</div>
+<span style="font-size: 18px; font-weight: 600">S¹</span>
+</div>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 8px">
+<div style="height: 120px; width: 180px; position: relative">
+<div style="position: absolute; left: 7px; right: 7px; top: 59px; height: 2px; background: #1b1c20"></div>
+<span style="position: absolute; left: 0; top: 53px; width: 14px; height: 14px; background: #1b1c20"></span>
+<span style="position: absolute; right: 0; top: 53px; width: 14px; height: 14px; background: #1b1c20"></span>
+<span style="position: absolute; left: 83px; top: 53px; width: 14px; height: 14px; border-radius: 50%; background: #e69f00; box-sizing: border-box; border: 1px solid #1b1c20"></span>
+<span style="position: absolute; left: 0; top: 74px; font-family: 'IBM Plex Mono', monospace; font-size: 11px; color: #575a63">0</span>
+<span style="position: absolute; left: 84px; top: 74px; font-family: 'IBM Plex Mono', monospace; font-size: 11px; color: #575a63">½</span>
+<span style="position: absolute; right: 2px; top: 74px; font-family: 'IBM Plex Mono', monospace; font-size: 11px; color: #575a63">1</span>
+</div>
+<span style="font-size: 18px; font-weight: 600">[0,1]</span>
+</div>
+</div>
+<div style="display: flex; flex-direction: column">
+<sc-for list="{{rows}}" as="r" hint-placeholder-count="5">
+<div style="display: grid; grid-template-columns: 200px repeat(3, minmax(0, 1fr)); align-items: center; min-height: 48px; border-bottom: 1px solid #ebe9e3">
+<span style="font-size: 13px; line-height: 17px; font-weight: 500; padding-right: 12px">{{r.label}}</span>
+<sc-for list="{{r.cells}}" as="c" hint-placeholder-count="3">
+<div style="display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 6px 8px; text-align: center">
+<span style="{{c.mark}}"></span>
+<span style="font-size: 12px; line-height: 16px; color: #575a63">{{c.note}}</span>
+</div>
+</sc-for>
+</div>
+</sc-for>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1200,"height":760}}'>
+class Component extends DCLogic {
+renderVals() {
+const m = {
+y: 'display: block; width: 14px; height: 14px; background: #1b1c20;',
+n: 'display: block; width: 14px; height: 14px; box-sizing: border-box; border: 2px solid #1b1c20;',
+o: 'display: block; width: 14px; height: 14px; border-radius: 50%; background: #0072b2;',
+x: 'display: block; width: 14px; height: 2px; background: #c4c2bb;'
+};
+const row = (label, cells) => ({ label, cells: cells.map(([k, note]) => ({ mark: m[k], note })) });
+return { rows: [
+row('Fixed-point property', [['n', ''], ['n', 'rotations move every point'], ['y', 'Brouwer']]),
+row('Static liar gets a value', [['n', ''], ['y', '±i (reflection) · Prop 5.2'], ['y', '½']]),
+row('Quantifiers (lattice)', [['y', ''], ['n', 'aggregation gap'], ['y', '']]),
+row('ω-consistent naive truth', [['x', 'inconsistent'], ['y', 'canonical Q only (Kripke fixed point); fails with expanding ops · O4 Thm 5–6'], ['n', 'Restall, HPS']]),
+row('Doubled truth-teller revision', [['x', 'constant 0'], ['y', 'chaotic · Prop 5.3'], ['n', 'converges']])
+] };
+}
+}
+</script>
+</body>
+</html>

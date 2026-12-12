@@ -1,0 +1,18 @@
+Lean.dc.html 2310
+Strategy.dc.html 1970
+Timeline.dc.html 2560
+Timeline-notes.dc.html 840
+Strategy-notes.dc.html 900
+Lean-notes.dc.html 870
+Findings-notes.dc.html 1430
+Record-notes.dc.html 744
+PostDraft5.dc.html 2360
+Videos.dc.html 1720 NEW
+PostDraft.dc.html 4848 ARCHIVE
+PostDraft-notes.dc.html 1490 ARCHIVE
+PostDraft2.dc.html 4948 ARCHIVE
+PostDraft2-notes.dc.html 1438 ARCHIVE
+GoalSrc-PRIOR-ART-3.dc.html 1648 ARCHIVE
+GoalSrc-POST-DRAFT-3.dc.html 1648 ARCHIVE
+Links-archive.dc.html 250
+Paper-notes.dc.html 460

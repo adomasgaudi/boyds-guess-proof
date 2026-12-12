@@ -1,0 +1,6 @@
+godel
+stretch
+circle
+iterate
+sphere
+ours

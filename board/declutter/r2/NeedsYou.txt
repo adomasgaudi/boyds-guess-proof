@@ -1,0 +1,23 @@
+[165] Updated 18:22 Vilnius time, 8 Dec · from HANDOFF.md, tooling/ADOPTION.md, audit/ADVICE-AUDIT-1.md, post/POST-DRAFT-1.md, explore/PRIOR-ART-2.md, rethink/RETHINK-1.md
+[25] NEEDS YOU · 10 open items
+[18] Your call on these
+[1] 1
+[231] Approve or reject posting either LinkedIn draft: 1 Mandelbrot liar, 2 Dimitrov constant (new 18:07). Draft 1 cost line unfilled (numbers in cost/SUBSCRIPTION.md).post/POST-DRAFT-1.md, POST-DRAFT-2.md (both NOT POSTED); board page 5
+[1] 2
+[107] G-1.1: is COVER's parameter-space base the picture you meant?rethink/RETHINK-1.md §5; HANDOFF.md §3 item 12
+[1] 3
+[69] P8: send a short summary to an outside expert?rethink/RETHINK-1.md §5
+[1] 4
+[70] OK to install lean-lsp-mcp (third-party via uv)?tooling/ADOPTION.md #3
+[1] 5
+[49] OK to install lean4-skills?tooling/ADOPTION.md #7
+[1] 6
+[93] Use external provers (Aristotle, Gauss)? Needs sign-up and data upload.tooling/ADOPTION.md #9
+[1] 7
+[113] Human audit card: read Defs and Challenge docstrings against the paper.tooling/ADOPTION.md #6; lean/GUIDE.md §3.5
+[1] 8
+[46] Install check-lean-claim?HANDOFF.md §3 item 12
+[1] 9
+[119] Rule conflicts: DONE/ARCHIVE renaming, live link vs no artifacts, Map frame width.audit/ADVICE-AUDIT-1.md conflicts 7-8
+[2] 10
+[312] Live lead (Dimitrov constant) needs a human with library access: Dubinin 2014 §4.4 and his 2018 chapter (Springer login, or email Dubinin or Solynin), and a Russian reader to confirm the inequality signs in Akhmedzyanova–Dubinin 1999.explore/PRIOR-ART-2.md Recommendation (17:54); explore/DIMITROV-CONSTANT.md §4

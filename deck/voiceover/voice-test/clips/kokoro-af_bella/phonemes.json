@@ -1,0 +1,82 @@
+{
+ "F1": {
+  "lang": "en-us",
+  "phonemes": "dɪmˈiːtɹɔfz bˈaʊnd: ˈɛn, tˈaɪmz ðə lˈɔɡ ʌvðə hˈaʊs ʌv ˈælfə, ɪz ɡɹˈeɪɾɚ ðɐn ɔːɹ ˈiːkwəl tə wˈʌn kwˈɔːɹɾɚɹ ʌv lˈɔɡ tˈuː.",
+  "dropped": []
+ },
+ "F2": {
+  "lang": "en-us",
+  "phonemes": "ðə mˈɑːdʒələs ʌv zˈiː, skwˈɛɹd, ˈiːkwəlz zˈiː tˈaɪmz zˈiː bˈɑːɹ. ænd ˈiː, tə ðə ˈaɪ pˈaɪ, plˈʌs wˌʌn, ˈiːkwəlz zˈiəɹoʊ.",
+  "dropped": []
+ },
+ "F3": {
+  "lang": "en-us",
+  "phonemes": "ðɪ ˈɪntᵻɡɹəl fɹʌm zˈiəɹoʊ tə ɹˈoʊ, ʌv tˈuː ˌoʊvɚɹ ˈɛs, tˈaɪmz ðɪ ˈɑːɹksaɪn ʌv ˈɛs, dˈiː ˈɛs.",
+  "dropped": []
+ },
+ "F4": {
+  "lang": "en-us",
+  "phonemes": "ðə sˈʌm ˌoʊvɚ kˈeɪ, ʌv ˈɛm, ʌv ˈɛm sˈʌb kˈeɪ ˌoʊvɚ lˈæmdə. ænd θˈeɪɾə nˈɔːt, tə ðə pˈaʊɚ θɹˈiː hˈævz.",
+  "dropped": []
+ },
+ "F5": {
+  "lang": "en-us",
+  "phonemes": "ˈɛks kjˈuːbd, plˈʌs ˈɛks skwˈɛɹd, mˈaɪnəs wˌʌn. ɪts ɹˈuːt, ˈælfə, ɪz æt lˈiːst tˈuː, tə ðə pˈaʊɚ wˈʌn ˌoʊvɚ fˈoːɹ ˈɛn.",
+  "dropped": []
+ },
+ "N1": {
+  "lang": "en-us",
+  "phonemes": "ˈɛf mˈæps ðɪ ˈɪntɪdʒɚz, zˈiː, tə ðə kˈɑːmplɛks nˈʌmbɚz, sˈiː. ˈɛf kəmpˈoʊzd wɪð dʒˈiː. ˈɛn fæktˈoːɹɪəl. ˈɛn tʃˈuːz kˈeɪ.",
+  "dropped": []
+ },
+ "N2": {
+  "lang": "en-us",
+  "phonemes": "ðə lˈɪm ˈɪnf əvə sˈʌb ˈɛn, ðə lˈɪm sˈuːp əvə sˈʌb ˈɛn, ðə sˈuːp ʌv ˈɛs, ænd ˈeɪ ɪz kˈɑːŋɡɹuːənt tə bˈiː, mˈɑːd pˈiː.",
+  "dropped": []
+ },
+ "N3": {
+  "lang": "en-us",
+  "phonemes": "zˈiː ɪz ɐ sˈʌbsɛt ʌv kjˈuː, wˌɪtʃ ɪz ɐ sˈʌbsɛt ʌv ˈɑːɹ, wˌɪtʃ ɪz ɐ sˈʌbsɛt ʌv sˈiː. fɔːɹ ˈɛvɹi ˈɛpsɪlɑːn ɡɹˈeɪɾɚ ðɐn zˈiəɹoʊ, ðɛɹ ɛɡzˈɪsts ɐ dˈɛltə ɡɹˈeɪɾɚ ðɐn zˈiəɹoʊ. ˈeɪ ɪz nˌɑːt ˈiːkwəl tə bˈiː, ˈɛks ɪz ɐpɹˈɑːksɪmətli wˈaɪ, ænd ˈɛks ɪz ɐn ˈɛlɪmənt ʌv ˈɛs.",
+  "dropped": []
+ },
+ "N4": {
+  "lang": "en-us",
+  "phonemes": "pˈɑːɹʃəl ˈɛf, baɪ pˈɑːɹʃəl ˈɛks. nˈæblə ˈɛf, ðə ɡɹˈeɪdiənt ʌv ˈɛf. ðə nˈɔːɹm ʌv vˈiː. ænd ˈɛks bˈɑːɹ.",
+  "dropped": []
+ },
+ "G1": {
+  "lang": "en-us",
+  "phonemes": "ˈælfə, bˈeɪɾə, ɡˈæmə, dˈɛltə, ˈɛpsɪlɑːn, zˈeɪɾə, ˈeɪɾə, θˈeɪɾə, kˈæpə, lˈæmdə, mjˈuː, nˈuː, zˈaɪ, pˈaɪ, ɹˈoʊ, sˈɪɡmə, tˈaʊ, fˈaɪ, kˈaɪ, psˈaɪ, oʊmˈeɪɡə.",
+  "dropped": []
+ },
+ "G2": {
+  "lang": "en-us",
+  "phonemes": "kˈæpɪɾəl ɡˈæmə, kˈæpɪɾəl dˈɛltə, kˈæpɪɾəl θˈeɪɾə, kˈæpɪɾəl lˈæmdə, kˈæpɪɾəl zˈaɪ, kˈæpɪɾəl sˈɪɡmə, kˈæpɪɾəl fˈaɪ, kˈæpɪɾəl psˈaɪ, kˈæpɪɾəl oʊmˈeɪɡə, ænd ˈɑːlɛf nˈʌl.",
+  "dropped": []
+ },
+ "W1": {
+  "lang": "en-us",
+  "phonemes": "ðə dɪsˌɪmətɹɪzˈeɪʃən əvə blˈɑːʃkə pɹˈɑːdʌkt, ɐ sˌɛskwɪlˈɪniɚ fˈɔːɹm, ɐ hˌɑːləmˈɔːɹfɪk mˈæp, ɐ sˌaɪklətˈɑːmɪk pˌɑːlɪnˈoʊmɪəl, ænd ðə mənˈɑːdɹəmi.",
+  "dropped": []
+ },
+ "W2": {
+  "lang": "en-us",
+  "phonemes": "ðə ʃˈʊɹ zˈiːɡəl smˈɪθ tɹˈeɪs pɹˈɑːbləm, piːzˈoʊ ænd sˈeɪləm nˈʌmbɚz, ðə tɹænsfˈaɪnaɪt daɪˈæmɪɾɚ, pˌoʊlɚɹᵻzˈeɪʃən, ˌiːkwɪdˌɪstɹɪbjˈuːʃən, ðə ɹɪzˈʌltənt, ðə vɹˈɑːnskiən, ænd tˈaɪkmjuːlɚ spˈeɪs.",
+  "dropped": []
+ },
+ "P1": {
+  "lang": "en-us",
+  "phonemes": "ʃˈɪntsəl, tsˈɑːsənhˌaʊs, dˌoʊbɹoʊvˈoʊlski, dˌuːfɹeɪnwˈɑː ænd ʃɑːmfˈiː, bˈiːluː, miːnjˈɑːt, kənjˈɑːɡɪn, ænd ˌɑːkmɛdzjɑːnˈoʊvə.",
+  "dropped": []
+ },
+ "P2": {
+  "lang": "en-us",
+  "phonemes": "duːbˈiːnɪn, dɪmˈiːtɹɔf, vˈaɪɚstɹˌɑːs, tʃˈɛbɪʃˌɛf, wˌɔɪjɑːʃˈɛvɪtʃ, ˈɛɹdɜːʃ ænd tˈʊɹɑːn, ænd ɹɑːmˈɑːnʊdʒən.",
+  "dropped": []
+ },
+ "P3": {
+  "lang": "en-us",
+  "phonemes": "ɡɹˈoʊtəndˌiːk, nˈɜːtɚ, ɡˈɜːdəl, kɹˈoʊnɛkɚ, mˈɑːlɚ, lˈeɪmɚ, smˈɪθ, pɹˈɪtskɚ, ɹˈæn, stˈɑːŋkɔf, ænd ɡˈɑːɹθ.",
+  "dropped": []
+ }
+}

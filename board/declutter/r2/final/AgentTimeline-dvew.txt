@@ -1,0 +1,114 @@
+[51] ARCHIVE · superseded by the Record frame next to it
+[151] Updated 18:22 Vilnius time, 8 Dec · from orchestrator log to 18:07, linked session list at 18:22, deliverable file times, FINDINGS.md ratings · notes ▶
+[14] TEAM & PROCESS
+[58] 36 agents, 15:41–18:22 · most finished in under 15 minutes
+[152] bar length = time taken shade = top surprise S0→S3 square size = findings that shape a verdict no findings logged still running end only (start unknown)
+[90] 15:4015:5016:0016:1016:2016:3016:4016:5017:0017:1017:2017:3017:4017:5018:0018:1018:2018:30
+[4] Plan
+[4] Opus
+[20] 3.5 min · 1 findings
+[10] Literature
+[4] Opus
+[30] 8.4 min (approx) · 15 findings
+[10] Lean Setup
+[4] Opus
+[56] 41.5 min · 2 findings · includes waiting for the install
+[17] Core Math (draft)
+[4] Opus
+[33] 8 min · 48 findings (shared file)
+[11] Ledger seed
+[6] Sonnet
+[43] 8.1 min (approx) · 8 findings (shared file)
+[5] Board
+[4] Opus
+[42] 119.8 min · handed the board over at 17:56
+[8] Strategy
+[4] Opus
+[7] 3.5 min
+[14] Video Insights
+[4] Opus
+[20] 2.8 min · 1 findings
+[7] Handoff
+[4] Opus
+[20] 2.1 min · 1 findings
+[10] Core Final
+[4] Opus
+[45] 11.5 min (approx) · 48 findings (shared file)
+[13] Lawvere Paper
+[4] Opus
+[20] 2.3 min · 7 findings
+[10] Review One
+[4] Opus
+[20] 14 min · 25 findings
+[14] Citation Check
+[4] Opus
+[35] 4.1 min · 15 findings (shared file)
+[11] Rethink One
+[4] Opus
+[20] 2.3 min · 6 findings
+[14] Cover Geometry
+[4] Opus
+[21] 5.4 min · 13 findings
+[11] O-4 Attempt
+[5] Fable
+[22] 14.8 min · 21 findings
+[14] Write-up Draft
+[4] Opus
+[20] 2.7 min · 1 findings
+[17] Research · Alpöge
+[4] Opus
+[20] 4.2 min · 2 findings
+[24] Research · Mathpocalypse
+[4] Opus
+[20] 3.9 min · 2 findings
+[16] Research · Tools
+[4] Opus
+[20] 3.9 min · 3 findings
+[12] Review Fixes
+[4] Opus
+[7] 6.5 min
+[13] Idea Explorer
+[4] Opus
+[19] 6 min · 22 findings
+[13] Ledger Update
+[6] Sonnet
+[34] 0.8 min · 8 findings (shared file)
+[12] Findings Log
+[4] Opus
+[7] 3.9 min
+[12] Advice Audit
+[4] Opus
+[7] 3.7 min
+[15] Prior Art Check
+[4] Opus
+[80] 75.4 min (approx) · 11 findings · reused: rating scale, then PRIOR-ART-2 (17:54)
+[15] Mandelbrot Liar
+[4] Opus
+[85] running 102 min · 12 findings · reused: Lean tooling, now the Dimitrov-constant check
+[14] Lehmer Paradox
+[4] Opus
+[72] 71.2 min · 23 findings · reused: then the Dimitrov-constant test (17:51)
+[12] Target Scout
+[4] Opus
+[68] 26.7 min · 21 findings · two shortlists, then the Weyl check (17:07)
+[10] Post Draft
+[4] Opus
+[8] 11.1 min
+[12] Docs Refresh
+[4] Opus
+[59] 36.1 min (approx) · 8 findings · docs, then the paper draft
+[19] Plan Explainer Deck
+[4] Opus
+[48] 68.2 min (approx) · deck done; voiceover tooling
+[16] Math Record Deck
+[4] Opus
+[28] 48.3 min · 23 slides, voiced
+[20] Mandelbrot Liar Deck
+[4] Opus
+[40] 62.8 min (approx) · 20 slides, voiceover
+[12] Kokoro Voice
+[4] Opus
+[42] finished 18:09 · start not in exported log
+[13] Board Refresh
+[4] Opus
+[29] running 28 min · this refresh

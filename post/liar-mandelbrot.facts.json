@@ -1,0 +1,10 @@
+{
+  "width": 1600,
+  "height": 1960,
+  "mandelbrotIterations": 1110150175,
+  "orbitPointsPlotted": 1728000,
+  "derivativeAtThreeQuarters": -1,
+  "liarFixedPointAtP1": 0.6180339887498949,
+  "pngBytes": 649352,
+  "date": "2026-12-08"
+}

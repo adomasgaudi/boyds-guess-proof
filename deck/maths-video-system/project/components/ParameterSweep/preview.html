@@ -1,0 +1,40 @@
+<!-- @dsCard group="Functions" height=300 subtitle="Input on a slider, output in a plane: drag the slider, or watch the sweep leave its trace" -->
+<div class="mv-stage" id="s">
+  <svg viewBox="0 0 960 540" role="img" aria-label="Unit circle with a vector at angle two pi m alpha; slider for alpha">
+    <rect x="60" y="50" width="420" height="420" rx="2" class="mv-panel"/>
+    <path d="M60 260H480M270 50V470" class="mv-axis"/>
+    <circle cx="270" cy="260" r="170" class="mv-curve"/>
+    <g id="trace"></g>
+    <line id="vec" x1="270" y1="260" x2="440" y2="260" stroke="var(--highlight)" stroke-width="2.5"/>
+    <circle id="tip" cx="440" cy="260" r="5" fill="var(--highlight)"/>
+    <text x="270" y="495" text-anchor="middle" font-size="16" class="mv-chalk2">Re</text>
+    <text x="620" y="120" font-size="30" class="mv-chalk"><tspan class="mv-m mv-i">m</tspan> = <tspan id="mv" class="mv-m">1</tspan></text>
+    <text x="620" y="200" font-size="44" class="mv-chalk"><tspan class="mv-i">e</tspan><tspan dy="-20" font-size="26"><tspan class="mv-i">i</tspan>2π<tspan class="mv-m mv-i">m</tspan><tspan class="mv-p mv-i">α</tspan></tspan></text>
+    <line x1="600" y1="330" x2="900" y2="330" stroke="var(--param)" stroke-width="4" stroke-linecap="round" id="track"/>
+    <circle id="knob" cx="600" cy="330" r="10" fill="var(--param)" tabindex="0" role="slider" aria-label="alpha" aria-valuemin="0" aria-valuemax="1" aria-valuenow="0" style="cursor:grab"/>
+    <text x="600" y="362" text-anchor="middle" font-size="16" class="mv-chalk2">0</text><text x="900" y="362" text-anchor="middle" font-size="16" class="mv-chalk2">1</text>
+    <text x="750" y="368" text-anchor="middle" font-size="22" class="mv-p mv-i">α</text>
+    <text id="val" x="750" y="305" text-anchor="middle" font-size="16" class="mv-p">0.00</text>
+    <g id="avg" class="mv-hide"><text x="620" y="440" font-size="28" class="mv-chalk">average over all <tspan class="mv-p mv-i">α</tspan> = <tspan class="mv-yes">0</tspan></text></g>
+    <text x="24" y="520" font-size="13" class="mv-chalk2" style="font-family:var(--font-mono)">ref 17:24–18:13 · then m = 0: the vector stays put and the average is 1</text>
+  </svg>
+</div>
+<script>
+  var M = window.MathsVideo, s = document.getElementById('s'), svg = s.querySelector('svg'), m = 1, a = 0, raf;
+  var trace = document.getElementById('trace'), knob = document.getElementById('knob');
+  function set(alpha, leave){ a = Math.max(0, Math.min(1, alpha)); var th = 2*Math.PI*m*a, x = 270+170*Math.cos(th), y = 260-170*Math.sin(th);
+    var v=document.getElementById('vec'); v.setAttribute('x2',x); v.setAttribute('y2',y); var t=document.getElementById('tip'); t.setAttribute('cx',x); t.setAttribute('cy',y);
+    knob.setAttribute('cx', 600+300*a); knob.setAttribute('aria-valuenow', a.toFixed(2)); document.getElementById('val').textContent = a.toFixed(2);
+    if (leave) { var l = document.createElementNS('http://www.w3.org/2000/svg','line'); l.setAttribute('x1',270); l.setAttribute('y1',260); l.setAttribute('x2',x); l.setAttribute('y2',y); l.setAttribute('stroke','var(--highlight)'); l.setAttribute('stroke-opacity','.35'); trace.appendChild(l); } }
+  function sweep(){ var T = M.ms('t-sweep',4000), t0 = performance.now(), last = -1;
+    (function f(t){ var p = Math.min(1,(t-t0)/T), k = Math.floor(p*72); for (var j = last+1; j < k; j++) set(j/72, true); set(p, k!==last); last = k; if (p<1) raf = requestAnimationFrame(f); else M.show('#avg'); })(t0); }
+  function pt(e){ var r = svg.getBoundingClientRect(); return ((e.clientX - r.left) / r.width * 960 - 600) / 300; }
+  var drag = false;
+  knob.addEventListener('pointerdown', function(e){ drag = true; cancelAnimationFrame(raf); knob.setPointerCapture(e.pointerId); });
+  knob.addEventListener('pointermove', function(e){ if (drag) set(pt(e)); });
+  knob.addEventListener('pointerup', function(){ drag = false; });
+  knob.addEventListener('keydown', function(e){ if (e.key==='ArrowRight') set(a+.02); if (e.key==='ArrowLeft') set(a-.02); });
+  M.timeline(s, [
+    [600, function(){ sweep(); }]
+  ], function(){ cancelAnimationFrame(raf); trace.innerHTML=''; M.hide('#avg'); set(0); });
+</script>

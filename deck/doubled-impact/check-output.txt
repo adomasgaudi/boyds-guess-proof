@@ -1,0 +1,149 @@
+PASS cover: narration tile with this slide's clip
+PASS cover: autoplay attributes
+PASS cover: speaker notes = narration
+PASS cover: narration speaks no number
+PASS cover: 36 visible words (limit 60; source line and footer excluded)
+PASS cover: no metaphor words
+PASS cover: clip mp4 exists
+PASS problem: narration tile with this slide's clip
+PASS problem: autoplay attributes
+PASS problem: speaker notes = narration
+PASS problem: narration speaks no number
+PASS problem: 55 visible words (limit 60; source line and footer excluded)
+PASS problem: no metaphor words
+PASS problem: clip mp4 exists
+PASS row7: narration tile with this slide's clip
+PASS row7: autoplay attributes
+PASS row7: speaker notes = narration
+PASS row7: narration speaks no number
+PASS row7: 60 visible words (limit 60; source line and footer excluded)
+PASS row7: no metaphor words
+PASS row7: clip mp4 exists
+PASS before: narration tile with this slide's clip
+PASS before: autoplay attributes
+PASS before: speaker notes = narration
+PASS before: narration speaks no number
+PASS before: 49 visible words (limit 60; source line and footer excluded)
+PASS before: no metaphor words
+PASS before: clip mp4 exists
+PASS evening: narration tile with this slide's clip
+PASS evening: autoplay attributes
+PASS evening: speaker notes = narration
+PASS evening: narration speaks no number
+PASS evening: 49 visible words (limit 60; source line and footer excluded)
+PASS evening: no metaphor words
+PASS evening: clip mp4 exists
+PASS legs: narration tile with this slide's clip
+PASS legs: autoplay attributes
+PASS legs: speaker notes = narration
+PASS legs: narration speaks no number
+PASS legs: 48 visible words (limit 60; source line and footer excluded)
+PASS legs: no metaphor words
+PASS legs: clip mp4 exists
+PASS stopped: narration tile with this slide's clip
+PASS stopped: autoplay attributes
+PASS stopped: speaker notes = narration
+PASS stopped: narration speaks no number
+PASS stopped: 47 visible words (limit 60; source line and footer excluded)
+PASS stopped: no metaphor words
+PASS stopped: clip mp4 exists
+PASS fits: narration tile with this slide's clip
+PASS fits: autoplay attributes
+PASS fits: speaker notes = narration
+PASS fits: narration speaks no number
+PASS fits: 54 visible words (limit 60; source line and footer excluded)
+PASS fits: no metaphor words
+PASS fits: clip mp4 exists
+PASS matches: narration tile with this slide's clip
+PASS matches: autoplay attributes
+PASS matches: speaker notes = narration
+PASS matches: narration speaks no number
+PASS matches: 49 visible words (limit 60; source line and footer excluded)
+PASS matches: no metaphor words
+PASS matches: clip mp4 exists
+PASS impact: narration tile with this slide's clip
+PASS impact: autoplay attributes
+PASS impact: speaker notes = narration
+PASS impact: narration speaks no number
+PASS impact: 56 visible words (limit 60; source line and footer excluded)
+PASS impact: no metaphor words
+PASS impact: clip mp4 exists
+PASS area: narration tile with this slide's clip
+PASS area: autoplay attributes
+PASS area: speaker notes = narration
+PASS area: narration speaks no number
+PASS area: 52 visible words (limit 60; source line and footer excluded)
+PASS area: no metaphor words
+PASS area: clip mp4 exists
+PASS entropy: narration tile with this slide's clip
+PASS entropy: autoplay attributes
+PASS entropy: speaker notes = narration
+PASS entropy: narration speaks no number
+PASS entropy: 58 visible words (limit 60; source line and footer excluded)
+PASS entropy: no metaphor words
+PASS entropy: clip mp4 exists
+PASS othermaths: narration tile with this slide's clip
+PASS othermaths: autoplay attributes
+PASS othermaths: speaker notes = narration
+PASS othermaths: narration speaks no number
+PASS othermaths: 44 visible words (limit 60; source line and footer excluded)
+PASS othermaths: no metaphor words
+PASS othermaths: clip mp4 exists
+PASS factoring: narration tile with this slide's clip
+PASS factoring: autoplay attributes
+PASS factoring: speaker notes = narration
+PASS factoring: narration speaks no number
+PASS factoring: 50 visible words (limit 60; source line and footer excluded)
+PASS factoring: no metaphor words
+PASS factoring: clip mp4 exists
+PASS stability: narration tile with this slide's clip
+PASS stability: autoplay attributes
+PASS stability: speaker notes = narration
+PASS stability: narration speaks no number
+PASS stability: 58 visible words (limit 60; source line and footer excluded)
+PASS stability: no metaphor words
+PASS stability: clip mp4 exists
+PASS sequences: narration tile with this slide's clip
+PASS sequences: autoplay attributes
+PASS sequences: speaker notes = narration
+PASS sequences: narration speaks no number
+PASS sequences: 47 visible words (limit 60; source line and footer excluded)
+PASS sequences: no metaphor words
+PASS sequences: clip mp4 exists
+PASS roots: narration tile with this slide's clip
+PASS roots: autoplay attributes
+PASS roots: speaker notes = narration
+PASS roots: narration speaks no number
+PASS roots: 46 visible words (limit 60; source line and footer excluded)
+PASS roots: no metaphor words
+PASS roots: clip mp4 exists
+PASS capacity: narration tile with this slide's clip
+PASS capacity: autoplay attributes
+PASS capacity: speaker notes = narration
+PASS capacity: narration speaks no number
+PASS capacity: 49 visible words (limit 60; source line and footer excluded)
+PASS capacity: no metaphor words
+PASS capacity: clip mp4 exists
+PASS quasi: narration tile with this slide's clip
+PASS quasi: autoplay attributes
+PASS quasi: speaker notes = narration
+PASS quasi: narration speaks no number
+PASS quasi: 48 visible words (limit 60; source line and footer excluded)
+PASS quasi: no metaphor words
+PASS quasi: clip mp4 exists
+PASS lean: narration tile with this slide's clip
+PASS lean: autoplay attributes
+PASS lean: speaker notes = narration
+PASS lean: narration speaks no number
+PASS lean: 53 visible words (limit 60; source line and footer excluded)
+PASS lean: no metaphor words
+PASS lean: clip mp4 exists
+PASS honest: narration tile with this slide's clip
+PASS honest: autoplay attributes
+PASS honest: speaker notes = narration
+PASS honest: narration speaks no number
+PASS honest: 54 visible words (limit 60; source line and footer excluded)
+PASS honest: no metaphor words
+PASS honest: clip mp4 exists
+PASS construction mark removed
+ALL PASS

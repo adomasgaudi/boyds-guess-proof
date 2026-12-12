@@ -1,0 +1,29 @@
+[126] Updated 18:35 Vilnius time, 8 Dec 2026 · from math/CORE.md §5.1, review/REVIEW-1-lit-core.md F2, math/O4.md verdict. · notes ▶
+[66] S¹ beats ℤ/2, but statically not [0,1] · only its dynamics are new
+[24] yes no open liar's value
+[1] 1
+[2] −1
+[3] ℤ/2
+[1] i
+[2] −i
+[2] S¹
+[1] 0
+[1] ½
+[1] 1
+[5] [0,1]
+[20] Fixed-point property
+[26] rotations move every point
+[7] Brouwer
+[24] Static liar gets a value
+[26] ±i (reflection) · Prop 5.2
+[1] ½
+[21] Quantifiers (lattice)
+[15] aggregation gap
+[24] ω-consistent naive truth
+[12] inconsistent
+[76] canonical Q only (Kripke fixed point); fails with expanding ops · O4 Thm 5–6
+[12] Restall, HPS
+[29] Doubled truth-teller revision
+[10] constant 0
+[18] chaotic · Prop 5.3
+[9] converges

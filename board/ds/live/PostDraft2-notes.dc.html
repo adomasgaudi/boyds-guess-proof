@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Notes · LinkedIn post draft 2: a conjecture that would raise Dimitrov’s constant</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
+<style>
+body{margin:0}
+.n p{margin:0}
+.n a{color:#8acdf2}
+.n ul,.n ol{margin:0;padding-left:18px}
+.n *{max-width:100%}
+
+/* notes style dark-1 */
+.nx, .nx *{scrollbar-color:#4a4c54 #141519}
+.nx a{color:#8acdf2}
+.nx b, .nx strong{color:#ecebe6}
+.nx code, .nx .mono{color:#ecebe6}
+</style>
+</helmet>
+<div data-notes-style="dark-1" class="nx" style="width: 100%; min-height: 1390px; box-sizing: border-box; padding: 24px 28px; background: #141519; font-family: Inter, 'Helvetica Neue', system-ui, sans-serif; color: #a2a4ac; display: flex; flex-direction: column; gap: 20px; background-image: repeating-linear-gradient(135deg, #4a4c54 0 2px, transparent 2px 9px); background-size: 100% 16px; background-repeat: no-repeat; padding-top: 40px; box-shadow: inset 0 0 0 1px #34363d">
+<div style="display: flex; flex-direction: column; gap: 4px; border-bottom: 1px solid #34363d; padding-bottom: 10px">
+<div style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; line-height: 16px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: #a2a4ac">◀ Notes for the frame on the left</div>
+<div style="font-size: 16px; line-height: 22px; font-weight: 600; color: #ecebe6">LinkedIn post draft 2: a conjecture that would raise Dimitrov’s constant</div>
+<div style="font-size: 11px; line-height: 15px; color: #a2a4ac">Explanations moved here from that frame at 19:04 Vilnius time, 8 Dec 2026, so the frame shows only the tool. Nothing was rewritten.</div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="font-size: 11px; line-height: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; font-family: 'IBM Plex Mono', monospace; color: #a2a4ac">What it says</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #a2a4ac">Stamp: POST DRAFT 2 · for mathematicians</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #a2a4ac"><b style="color: #ecebe6">WHY THIS LEAD REPLACES DRAFT 1</b><br><span>Draft 1 (the Mandelbrot liar) is known mathematics in new words. This is a precise conjecture that, if true, improves a recent Annals theorem, and nobody we could read states it.</span><br><span>It is also more fragile: unproved, and the two likeliest sources were not read. Written for mathematicians, not a general audience.</span></div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="font-size: 11px; line-height: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; font-family: 'IBM Plex Mono', monospace; color: #a2a4ac">Sources and method</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #a2a4ac"><b style="color: #ecebe6">Proved:</b> Where (log 2)/4 comes from; equality for the alternating star; Conjecture A ⇒ c = 0.2228 with no other gap (checked against the paper). DIMITROV-CONSTANT-CHECK.md (1), (3)</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #a2a4ac"><b style="color: #ecebe6">Computed:</b> Exact search finished for n = 1–3, all orders: worst ratio 1 + 6.7·10⁻¹³ (n = 4–6 still running). This figure: 36 more maximisations for n = 2, 3, worst ratio 1.000000.</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #a2a4ac"><b style="color: #ecebe6">Proved by one agent, not yet checked:</b> n = 1; any regular 2n-gon of directions; profile-path families; the obstruction (Thm 5): Dubinin’s method cannot reach configurations near the extremal star. explore/TWO-LENGTH-PROOF.md</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #a2a4ac"><b style="color: #ecebe6">Conjecture, unproved:</b> Conjecture A in general, equivalently the circle inequality (S_n), and so any improvement of the constant. Proof attempt’s verdict: stuck.</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #a2a4ac"><b style="color: #ecebe6">Not checked:</b> Whether Dubinin 2014 §4.4 or the 2018 chapter already contains it (login-walled; his 1984 paper, 1994 survey and the 1999 paper were read). Nothing is in Lean.</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #a2a4ac"><b style="color: #ecebe6">FILES</b><br><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; line-height: 19px; color: #a2a4ac">post/POST-DRAFT-2.md<br>post/dimitrov-figure.js → .svg<br>post/dimitrov-figure.facts.json<br>explore/DIMITROV-CONSTANT.md, -CHECK.md<br>explore/PRIOR-ART-2.md<br>explore/TWO-LENGTH-PROOF.md</span></div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #a2a4ac"><b style="color: #ecebe6">THE VISUAL AT FULL SIZE</b> · computed by post/dimitrov-figure.js with the solvers in explore/</div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="font-size: 11px; line-height: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; font-family: 'IBM Plex Mono', monospace; color: #a2a4ac">Caveats</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #a2a4ac">v3: proof attempt’s verdict and (S_n) added</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #a2a4ac">for your review; draft 1 stays beside it</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #a2a4ac">proof attempt stuck; special cases proved, unchecked</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #a2a4ac"><b style="color: #ecebe6">WEAKEST CLAIM</b><br><span>“Nobody we could read states it.”</span><br><span>The two likeliest sources are unread, and Akhmedzyanova–Dubinin 1999 was read with damaged text. The conjecture itself could fail at larger n; the exact search has finished only up to n = 3.</span></div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #a2a4ac"><b style="color: #ecebe6">WHAT WOULD MAKE IT STRONGER</b><br><ol><li>Someone with library access reads Dubinin 2014 §4.4 and the 2018 chapter, or asks Dubinin or Solynin.</li><li>A proof or counterexample of (S_n), and an independent check of the partial proofs.</li><li>The exact search for n = 4 to 6 finishing, and the check file’s worst-ratio number and table filled in.</li><li>Refresh the cost and the weekly-window share just before posting.</li></div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":440,"height":1390}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

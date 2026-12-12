@@ -1,0 +1,327 @@
+{
+ "sr": 24000,
+ "total": 16.711,
+ "words": 55,
+ "wpm_in_paragraphs": 207.4,
+ "settings": {
+  "engine": "kokoro",
+  "voice": "am_fenrir",
+  "speed": 1.05,
+  "max_pause": 0.4,
+  "para_gap": 0.65,
+  "lead": 0.3,
+  "tail": 0.5,
+  "tempo": 1.0,
+  "exaggeration": 0.5,
+  "cfg": 0.5,
+  "max_wer": 0.05,
+  "tries": 3,
+  "seed": 1234,
+  "device": null
+ },
+ "paragraphs": [
+  {
+   "start": 0.3,
+   "end": 16.211,
+   "text": "Ask anyone how to make a great explainer and you'll hear the same advice: tell a story, bring in some history, open with a question. We measured forty-one maths and physics explainers, twenty-six of YouTube's best and fifteen of ours, and none of those three things told them apart. So which do you think did?",
+   "sentences": [
+    {
+     "text": "Ask anyone how to make a great explainer and you'll hear the same advice: tell a story, bring in some history, open with a question.",
+     "start": 0.304,
+     "end": 7.329,
+     "words": [
+      {
+       "w": "Ask",
+       "start": 0.304,
+       "end": 0.579
+      },
+      {
+       "w": "anyone",
+       "start": 0.579,
+       "end": 0.904
+      },
+      {
+       "w": "how",
+       "start": 0.904,
+       "end": 1.042
+      },
+      {
+       "w": "to",
+       "start": 1.042,
+       "end": 1.117
+      },
+      {
+       "w": "make",
+       "start": 1.117,
+       "end": 1.292
+      },
+      {
+       "w": "a",
+       "start": 1.292,
+       "end": 1.354
+      },
+      {
+       "w": "great",
+       "start": 1.354,
+       "end": 1.604
+      },
+      {
+       "w": "explainer",
+       "start": 1.604,
+       "end": 2.204
+      },
+      {
+       "w": "and",
+       "start": 2.204,
+       "end": 2.317
+      },
+      {
+       "w": "you'll",
+       "start": 2.317,
+       "end": 2.479
+      },
+      {
+       "w": "hear",
+       "start": 2.479,
+       "end": 2.704
+      },
+      {
+       "w": "the",
+       "start": 2.704,
+       "end": 2.842
+      },
+      {
+       "w": "same",
+       "start": 2.842,
+       "end": 3.154
+      },
+      {
+       "w": "advice",
+       "start": 3.154,
+       "end": 3.854
+      },
+      {
+       "w": "tell",
+       "start": 3.954,
+       "end": 4.167
+      },
+      {
+       "w": "a",
+       "start": 4.167,
+       "end": 4.242
+      },
+      {
+       "w": "story",
+       "start": 4.242,
+       "end": 4.754
+      },
+      {
+       "w": "bring",
+       "start": 4.829,
+       "end": 5.067
+      },
+      {
+       "w": "in",
+       "start": 5.067,
+       "end": 5.242
+      },
+      {
+       "w": "some",
+       "start": 5.242,
+       "end": 5.479
+      },
+      {
+       "w": "history",
+       "start": 5.479,
+       "end": 5.954
+      },
+      {
+       "w": "open",
+       "start": 6.029,
+       "end": 6.404
+      },
+      {
+       "w": "with",
+       "start": 6.404,
+       "end": 6.542
+      },
+      {
+       "w": "a",
+       "start": 6.542,
+       "end": 6.604
+      },
+      {
+       "w": "question",
+       "start": 6.604,
+       "end": 7.329
+      }
+     ]
+    },
+    {
+     "text": "We measured forty-one maths and physics explainers, twenty-six of YouTube's best and fifteen of ours, and none of those three things told them apart.",
+     "start": 7.429,
+     "end": 14.979,
+     "words": [
+      {
+       "w": "We",
+       "start": 7.429,
+       "end": 7.579
+      },
+      {
+       "w": "measured",
+       "start": 7.579,
+       "end": 7.967
+      },
+      {
+       "w": "forty-one",
+       "start": 7.967,
+       "end": 8.504
+      },
+      {
+       "w": "maths",
+       "start": 8.504,
+       "end": 8.929
+      },
+      {
+       "w": "and",
+       "start": 8.929,
+       "end": 9.067
+      },
+      {
+       "w": "physics",
+       "start": 9.067,
+       "end": 9.479
+      },
+      {
+       "w": "explainers",
+       "start": 9.479,
+       "end": 10.129
+      },
+      {
+       "w": "twenty-six",
+       "start": 10.192,
+       "end": 10.804
+      },
+      {
+       "w": "of",
+       "start": 10.804,
+       "end": 10.904
+      },
+      {
+       "w": "YouTube's",
+       "start": 10.904,
+       "end": 11.417
+      },
+      {
+       "w": "best",
+       "start": 11.417,
+       "end": 11.779
+      },
+      {
+       "w": "and",
+       "start": 11.779,
+       "end": 11.904
+      },
+      {
+       "w": "fifteen",
+       "start": 11.904,
+       "end": 12.317
+      },
+      {
+       "w": "of",
+       "start": 12.317,
+       "end": 12.404
+      },
+      {
+       "w": "ours",
+       "start": 12.404,
+       "end": 12.779
+      },
+      {
+       "w": "and",
+       "start": 12.829,
+       "end": 12.954
+      },
+      {
+       "w": "none",
+       "start": 12.954,
+       "end": 13.142
+      },
+      {
+       "w": "of",
+       "start": 13.142,
+       "end": 13.217
+      },
+      {
+       "w": "those",
+       "start": 13.217,
+       "end": 13.454
+      },
+      {
+       "w": "three",
+       "start": 13.454,
+       "end": 13.692
+      },
+      {
+       "w": "things",
+       "start": 13.692,
+       "end": 14.029
+      },
+      {
+       "w": "told",
+       "start": 14.029,
+       "end": 14.292
+      },
+      {
+       "w": "them",
+       "start": 14.292,
+       "end": 14.429
+      },
+      {
+       "w": "apart",
+       "start": 14.429,
+       "end": 14.979
+      }
+     ]
+    },
+    {
+     "text": "So which do you think did?",
+     "start": 15.092,
+     "end": 16.211,
+     "words": [
+      {
+       "w": "So",
+       "start": 15.092,
+       "end": 15.254
+      },
+      {
+       "w": "which",
+       "start": 15.254,
+       "end": 15.442
+      },
+      {
+       "w": "do",
+       "start": 15.442,
+       "end": 15.542
+      },
+      {
+       "w": "you",
+       "start": 15.542,
+       "end": 15.642
+      },
+      {
+       "w": "think",
+       "start": 15.642,
+       "end": 15.879
+      },
+      {
+       "w": "did",
+       "start": 15.879,
+       "end": 16.211
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

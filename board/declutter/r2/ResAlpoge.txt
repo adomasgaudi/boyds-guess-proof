@@ -1,0 +1,48 @@
+[161] Updated 18:33 Vilnius time, 8 Dec 2026 · from research/ALPOGE.md (16:32), tooling/ADOPTION.md (17:00), lean/RUNLOG.md (17:56), Lean line count (18:30). · notes ▶
+[24] RESEARCH REPORT · 1 of 3
+[75] Levent Alpöge: RH in Lean with Claude · Lean is the only proof he publishes
+[116] CORRECTION TO THE ORIGINAL PROPOSALThe strong-PNT autoformalization is Math Inc.'s work (agent Gauss), not Alpöge's.
+[29] 2026 · mark size = importance
+[45] read in a primary sourcepress onlyunconfirmed
+[10] 2026-07-19
+[108] Jacobian conjecture: explicit 3-variable counterexampleothers checked the arithmetic within days · VnExpress
+[10] 2026-08-12
+[53] Hadamard matrices: 12 open orders below 2000Wikipedia
+[10] 2026-08-15
+[94] Euler blow-up with smooth forcing, with Buckmasterpriority dispute with OpenAI · SciAm profile
+[10] 2026-08-19
+[52] Carathéodory conjecture: C^∞ counterexampleWikipedia
+[10] 2026-08-23
+[56] Hopf S⁶: complex structure claimedunresolved · Wikipedia
+[10] 2026-11-20
+[104] RH and GRH: a 17.4 M-line Lean proof, made with Claudeabout 6 weeks · no human-readable paper · his note
+[10] 2026-11-21
+[102] Lean FRO + Mathlib certify itcomparator · several kernels · 3 standard axioms · Lean blog · Sutherland
+[10] 2026-11-25
+[97] Shrunk to 300k (readable) and 76k (compact) linesLib/ vs New/ split · GUIDE.md · lsernau/grh-lean
+[10] 2026-12-07
+[77] abc, Vojta and more claimedstatements only · every proof is sorry · maccus.fr
+[32] SCALE · lines of Lean, log scale
+[39] RH proof as released (11-20) 17,374,215
+[29] readable edition grh/ 300,000
+[35] compact edition grh-compact/ 76,000
+[41] abc statements-only release (12-07) 7,424
+[34] this project, all Lean (18:30) 556
+[12] HOW HE WORKS
+[59] He picks problem + toy modelthen steers to the real setting
+[1] →
+[42] Many Claude agents250,000+ pages of "slop"
+[1] →
+[31] Lean is the only outputno paper
+[1] →
+[76] External trust pipelinepinned statement · comparator · kernels · axiom audit
+[1] →
+[31] Clean-up pass17.4 M → 76k lines
+[42] WHAT THIS PROJECT COPIED · status at 18:30
+[92] Write Challenge files holding only the target statementsdone13 statements in lean/Challenge/
+[121] Check with lake comparator; allow only 3 axiomsdonecomparator PASS (no sandbox: no WSL on this PC); 29 declarations clean
+[111] Freeze statements before anyone provespartlyfrozen and hash-checked, but written after the proofs by the prover
+[117] Split known results from the new argument, add a GUIDEdonea Side column in STATEMENTS.md + lean/GUIDE.md, not folders
+[90] Keep a readable account next to the Leandoneexplore/MANDELBROT-LIAR.md and the paper draft
+[81] Sandboxed checks, as his RH run hadneeds youWSL + bubblewrap install is your call
+[58] Clean-up pass after provingnot donenot needed at 556 lines

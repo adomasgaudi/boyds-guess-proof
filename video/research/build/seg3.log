@@ -1,0 +1,8 @@
+font STIX: true
+built {"scenes":10,"facts":{"chMin":2.75,"chMax":4.25,"ouMin":1,"ouMax":2.35,"chMed":3.65,"ouMed":1.85,"you":[["Veritasium",12.09,"ver"],["Vsauce",9.99,"vs"],["Numberphile",15.14,"np"],["3Blue1Brown",20.019999999999996,"3b"],["MinutePhysics",7.890000000000001,"mp"],["ScienceClic",0,"sc"],["PBS Space Time",7.63,"pbs"],["Behiel",17.095,"rb"],["Ours",0.94,"ours"]],"youCh":12.965,"youOu":0.94,"visCh":4.5,"visOu":2,"sc":3.375,"hedge":2.25,"HA":{"gradeCh":8.26,"gradeOu":5.7,"sentCh":16.8,"sentOu":10.7,"wpmCh":171,"wpmOu":149,"wpmMp":201,"iCh":2.82,"iOu":0.54,"sceneCh":71,"sceneOu":10,"natCh":13,"natOu":2,"nCh":26,"nOu":15,"objCh":17,"objOu":4,"qCh":12,"qOu":46}}}
+seg 3: frame 0/2217  0 s
+seg 3: frame 500/2217  15 s
+seg 3: frame 1000/2217  37 s
+seg 3: frame 1500/2217  64 s
+seg 3: frame 2000/2217  80 s
+seg done 3 6651 8868 87 s

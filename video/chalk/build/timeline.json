@@ -1,0 +1,329 @@
+{
+ "scenes": [
+  {
+   "id": "s01",
+   "start": 0
+  },
+  {
+   "id": "s02",
+   "start": 30.623
+  },
+  {
+   "id": "s03",
+   "start": 77.512
+  },
+  {
+   "id": "s04",
+   "start": 102.04
+  },
+  {
+   "id": "s05",
+   "start": 142.474
+  },
+  {
+   "id": "s06",
+   "start": 179.562
+  },
+  {
+   "id": "s07",
+   "start": 192.724
+  },
+  {
+   "id": "s08",
+   "start": 234.413
+  },
+  {
+   "id": "s09",
+   "start": 255.871
+  },
+  {
+   "id": "s10",
+   "start": 285.602
+  },
+  {
+   "id": "s11",
+   "start": 315.116
+  },
+  {
+   "id": "s12",
+   "start": 332.434
+  },
+  {
+   "id": "end",
+   "start": 344.48
+  }
+ ],
+ "lines": [
+  {
+   "scene": "s01",
+   "start": 0.6,
+   "end": 3.116,
+   "cap": "x^2 - 2"
+  },
+  {
+   "scene": "s01",
+   "start": 3.396,
+   "end": 8.967,
+   "cap": "roots ±√2"
+  },
+  {
+   "scene": "s01",
+   "start": 9.247,
+   "end": 12.805,
+   "cap": "house"
+  },
+  {
+   "scene": "s01",
+   "start": 13.085,
+   "end": 23.925,
+   "cap": "x^2-x-1"
+  },
+  {
+   "scene": "s01",
+   "start": 24.205,
+   "end": 30.173,
+   "cap": "x^3-1"
+  },
+  {
+   "scene": "s02",
+   "start": 31.073,
+   "end": 44.226,
+   "cap": "Kronecker"
+  },
+  {
+   "scene": "s02",
+   "start": 44.506,
+   "end": 50.697,
+   "cap": "how much bigger"
+  },
+  {
+   "scene": "s02",
+   "start": 50.977,
+   "end": 58.06,
+   "cap": "x^n - 2"
+  },
+  {
+   "scene": "s02",
+   "start": 58.34,
+   "end": 68.167,
+   "cap": "n log house"
+  },
+  {
+   "scene": "s02",
+   "start": 68.447,
+   "end": 77.062,
+   "cap": "Lehmer"
+  },
+  {
+   "scene": "s03",
+   "start": 77.962,
+   "end": 86.624,
+   "cap": "SZ 1965"
+  },
+  {
+   "scene": "s03",
+   "start": 86.904,
+   "end": 93.161,
+   "cap": "Dimitrov 2019"
+  },
+  {
+   "scene": "s03",
+   "start": 93.441,
+   "end": 97.295,
+   "cap": "2^(1/4n)"
+  },
+  {
+   "scene": "s03",
+   "start": 97.575,
+   "end": 101.59,
+   "cap": "why a quarter"
+  },
+  {
+   "scene": "s04",
+   "start": 102.49,
+   "end": 106.888,
+   "cap": "conjugates"
+  },
+  {
+   "scene": "s04",
+   "start": 107.168,
+   "end": 110.878,
+   "cap": "squares, fourth powers"
+  },
+  {
+   "scene": "s04",
+   "start": 111.158,
+   "end": 118.558,
+   "cap": "spikes"
+  },
+  {
+   "scene": "s04",
+   "start": 118.838,
+   "end": 131.125,
+   "cap": "series"
+  },
+  {
+   "scene": "s04",
+   "start": 131.405,
+   "end": 142.024,
+   "cap": "small hedgehog -> root of unity"
+  },
+  {
+   "scene": "s05",
+   "start": 142.924,
+   "end": 150.268,
+   "cap": "capacity"
+  },
+  {
+   "scene": "s05",
+   "start": 150.548,
+   "end": 160.824,
+   "cap": "Dubinin"
+  },
+  {
+   "scene": "s05",
+   "start": 161.104,
+   "end": 167.942,
+   "cap": "R^4 spikes"
+  },
+  {
+   "scene": "s05",
+   "start": 168.222,
+   "end": 179.112,
+   "cap": "threshold"
+  },
+  {
+   "scene": "s06",
+   "start": 180.012,
+   "end": 186.524,
+   "cap": "half are short"
+  },
+  {
+   "scene": "s06",
+   "start": 186.804,
+   "end": 192.274,
+   "cap": "full price"
+  },
+  {
+   "scene": "s07",
+   "start": 193.174,
+   "end": 202.361,
+   "cap": "Conjecture A"
+  },
+  {
+   "scene": "s07",
+   "start": 202.641,
+   "end": 208.045,
+   "cap": "formula"
+  },
+  {
+   "scene": "s07",
+   "start": 208.325,
+   "end": 220.183,
+   "cap": "alternating star"
+  },
+  {
+   "scene": "s07",
+   "start": 220.463,
+   "end": 230.785,
+   "cap": "segment"
+  },
+  {
+   "scene": "s07",
+   "start": 231.065,
+   "end": 233.963,
+   "cap": "question"
+  },
+  {
+   "scene": "s08",
+   "start": 234.863,
+   "end": 245.857,
+   "cap": "search"
+  },
+  {
+   "scene": "s08",
+   "start": 246.137,
+   "end": 253.25,
+   "cap": "worst ratio"
+  },
+  {
+   "scene": "s08",
+   "start": 253.53,
+   "end": 255.421,
+   "cap": "not a proof"
+  },
+  {
+   "scene": "s09",
+   "start": 256.321,
+   "end": 262.628,
+   "cap": "plug in"
+  },
+  {
+   "scene": "s09",
+   "start": 262.908,
+   "end": 269.823,
+   "cap": "t^2+t<4"
+  },
+  {
+   "scene": "s09",
+   "start": 270.103,
+   "end": 276.547,
+   "cap": "solve"
+  },
+  {
+   "scene": "s09",
+   "start": 276.827,
+   "end": 285.152,
+   "cap": "0.2228"
+  },
+  {
+   "scene": "s10",
+   "start": 286.052,
+   "end": 286.991,
+   "cap": "is it known"
+  },
+  {
+   "scene": "s10",
+   "start": 287.271,
+   "end": 300.083,
+   "cap": "Exercise 4.4(7)"
+  },
+  {
+   "scene": "s10",
+   "start": 300.363,
+   "end": 306.706,
+   "cap": "no answer"
+  },
+  {
+   "scene": "s10",
+   "start": 306.986,
+   "end": 314.666,
+   "cap": "open"
+  },
+  {
+   "scene": "s11",
+   "start": 315.566,
+   "end": 327.196,
+   "cap": "preprints"
+  },
+  {
+   "scene": "s11",
+   "start": 327.476,
+   "end": 331.984,
+   "cap": "unrefereed"
+  },
+  {
+   "scene": "s12",
+   "start": 332.884,
+   "end": 340.031,
+   "cap": "Dubinin's question"
+  },
+  {
+   "scene": "s12",
+   "start": 340.311,
+   "end": 344.18,
+   "cap": "close"
+  }
+ ],
+ "total": 348.18
+}

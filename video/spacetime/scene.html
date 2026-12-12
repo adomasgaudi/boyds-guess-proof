@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>spacetime-style render</title>
+<style>html,body{margin:0;background:#000}canvas{display:block}</style></head>
+<body><canvas id="c" width="1920" height="1080"></canvas>
+<img id="roots" src="build/roots.png" style="display:none">
+<script>
+// Frame renderer for video/spacetime. render.mjs loads this page in headless Chrome, sets window.TL
+// (build/timeline.json from tts.mjs) and calls frame(t) for every frame. Every visual is drawn from
+// numbers computed here or quoted from the project's files (see SOURCES.md).
+const W = 1920, H = 1080;
+const cv = document.getElementById('c'), g = cv.getContext('2d');
+const C = { bg: '#06080e', ink: '#eef1f6', mute: '#9aa3b5', dim: '#8089a0', cyan: '#5ec8ff', amber: '#ffb547',
+  rose: '#ff7a9c', green: '#7fe0a6', grid: 'rgba(140,160,200,0.16)', violet: '#b9a2ff' };
+const SANS = '"Segoe UI", "Segoe UI Variable", Arial, sans-serif', MATH = '"Cambria Math", Cambria, "Times New Roman", serif';
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const ease = (x) => { x = clamp(x); return x * x * (3 - 2 * x); };
+const lerp = (a, b, s) => a + (b - a) * s;
+let TL = null;
+const line = (sc, i) => TL.lines.filter((l) => l.scene === sc)[i];
+const ls = (sc, i) => line(sc, i).start, le = (sc, i) => line(sc, i).end;
+const ap = (t, t0, d = 0.7) => ease((t - t0) / d);
+
+// ---------- complex helpers ----------
+const cx = (re, im = 0) => ({ re, im });
+const cmul = (a, b) => cx(a.re * b.re - a.im * b.im, a.re * b.im + a.im * b.re);
+const cabs = (a) => Math.hypot(a.re, a.im), carg = (a) => Math.atan2(a.im, a.re);
+const cpow = (a, k) => { let r = cx(1, 0); for (let i = 0; i < k; i++) r = cmul(r, a); return r; };
+function roots(c) { // monic, c[0]=1, Durand-Kerner
+  const d = c.length - 1; let z = []; for (let k = 0; k < d; k++) { const a = 2 * Math.PI * k / d + 0.4; z.push(cx(1.3 * Math.cos(a), 1.3 * Math.sin(a))); }
+  for (let it = 0; it < 2000; it++) {
+    z = z.map((zk, k) => {
+      let p = cx(1, 0); for (let j = 1; j <= d; j++) p = cx(p.re * zk.re - p.im * zk.im + c[j], p.re * zk.im + p.im * zk.re);
+      let q = cx(1, 0); z.forEach((zj, j) => { if (j !== k) q = cmul(q, cx(zk.re - zj.re, zk.im - zj.im)); });
+      const den = q.re * q.re + q.im * q.im; return cx(zk.re - (p.re * q.re + p.im * q.im) / den, zk.im - (p.im * q.re - p.re * q.im) / den);
+    });
+  }
+  return z;
+}
+// Lehmer's polynomial x^10 + x^9 - x^7 - x^6 - x^5 - x^4 - x^3 + x + 1
+const LEHMER = roots([1, 1, 0, -1, -1, -1, -1, -1, 0, 1, 1]);
+const LEHMER_HOUSE = Math.max(...LEHMER.map(cabs));
+const LEHMER_TOP = LEHMER.reduce((a, b) => (cabs(b) > cabs(a) ? b : a));
+
+// ---------- drawing helpers ----------
+function txt(s, x, y, size, color = C.ink, align = 'left', font = SANS, weight = '400', alpha = 1) {
+  if (alpha <= 0) return; g.save(); g.globalAlpha *= alpha; g.fillStyle = color; g.textAlign = align; g.textBaseline = 'alphabetic';
+  g.font = `${weight} ${size}px ${font}`; g.fillText(s, x, y); g.restore();
+}
+// rich math line: parts [text] or {t, sup} ; returns width
+function mline(parts, x, y, size, color = C.ink, align = 'left', alpha = 1) {
+  if (alpha <= 0) return 0;
+  g.save(); g.globalAlpha *= alpha; g.fillStyle = color; g.textBaseline = 'alphabetic';
+  const segs = parts.map((p) => (typeof p === 'string' ? { t: p } : p));
+  const fs = (s) => (s.sup || s.sub ? size * 0.62 : size);
+  let w = 0; for (const s of segs) { g.font = `400 ${fs(s)}px ${MATH}`; w += g.measureText(s.t).width + (s.sup || s.sub ? 2 : 0); }
+  let px = align === 'center' ? x - w / 2 : align === 'right' ? x - w : x;
+  for (const s of segs) {
+    g.font = `400 ${fs(s)}px ${MATH}`; g.fillStyle = s.color || color;
+    g.fillText(s.t, px + (s.sup || s.sub ? 1 : 0), y + (s.sup ? -size * 0.42 : s.sub ? size * 0.22 : 0));
+    px += g.measureText(s.t).width + (s.sup || s.sub ? 2 : 0);
+  }
+  g.restore(); return w;
+}
+function tag(s, x, y, color, alpha = 1, dashed = false, size = 30) {
+  if (alpha <= 0) return; g.save(); g.globalAlpha *= alpha; g.font = `600 ${size}px ${SANS}`;
+  const w = g.measureText(s).width + 28, h = size + 18;
+  g.strokeStyle = color; g.lineWidth = 2.5; if (dashed) g.setLineDash([9, 6]);
+  g.fillStyle = 'rgba(10,14,24,0.85)'; roundRect(x, y - h + 10, w, h, 10); g.fill(); g.stroke();
+  g.setLineDash([]); g.fillStyle = color; g.fillText(s, x + 14, y - 2); g.restore(); return w;
+}
+function roundRect(x, y, w, h, r) { g.beginPath(); g.moveTo(x + r, y); g.arcTo(x + w, y, x + w, y + h, r); g.arcTo(x + w, y + h, x, y + h, r); g.arcTo(x, y + h, x, y, r); g.arcTo(x, y, x + w, y, r); g.closePath(); }
+function panel(x, y, w, h, alpha, stroke = 'rgba(150,170,210,0.35)', dashed = false) {
+  if (alpha <= 0) return; g.save(); g.globalAlpha *= alpha; g.fillStyle = 'rgba(14,19,32,0.82)'; g.strokeStyle = stroke; g.lineWidth = 2;
+  if (dashed) g.setLineDash([12, 8]); roundRect(x, y, w, h, 18); g.fill(); g.stroke(); g.restore();
+}
+function dot(x, y, r, color, alpha = 1, glow = 0) {
+  if (alpha <= 0) return; g.save(); g.globalAlpha *= alpha; if (glow) { g.shadowColor = color; g.shadowBlur = glow; }
+  g.fillStyle = color; g.beginPath(); g.arc(x, y, r, 0, 2 * Math.PI); g.fill(); g.restore();
+}
+function seg(x1, y1, x2, y2, color, w = 3, alpha = 1, dash = null, glow = 0) {
+  if (alpha <= 0) return; g.save(); g.globalAlpha *= alpha; g.strokeStyle = color; g.lineWidth = w; g.lineCap = 'round';
+  if (dash) g.setLineDash(dash); if (glow) { g.shadowColor = color; g.shadowBlur = glow; }
+  g.beginPath(); g.moveTo(x1, y1); g.lineTo(x2, y2); g.stroke(); g.restore();
+}
+function circle(x, y, r, color, w = 2, alpha = 1, dash = null) {
+  if (alpha <= 0) return; g.save(); g.globalAlpha *= alpha; g.strokeStyle = color; g.lineWidth = w; if (dash) g.setLineDash(dash);
+  g.beginPath(); g.arc(x, y, r, 0, 2 * Math.PI); g.stroke(); g.restore();
+}
+function plane(ox, oy, s, alpha, extent = 2.2, unit = true) {
+  if (alpha <= 0) return; g.save(); g.globalAlpha *= alpha;
+  seg(ox - extent * s, oy, ox + extent * s, oy, C.grid, 2); seg(ox, oy - extent * s, ox, oy + extent * s, C.grid, 2);
+  if (unit) circle(ox, oy, s, 'rgba(200,215,240,0.45)', 2, 1, [6, 7]);
+  g.restore();
+}
+const P = (ox, oy, s, z) => [ox + s * z.re, oy - s * z.im];
+
+// background: deep gradient + fixed faint star field
+const stars = []; { let seed = 7; const rnd = () => ((seed = (seed * 16807) % 2147483647) / 2147483647); for (let i = 0; i < 260; i++) stars.push([rnd() * W, rnd() * H, rnd() * 1.3 + 0.3, rnd()]); }
+function background(t) {
+  const gr = g.createRadialGradient(W * 0.5, H * 0.45, 100, W * 0.5, H * 0.5, W * 0.75);
+  gr.addColorStop(0, '#0d1424'); gr.addColorStop(1, C.bg); g.fillStyle = gr; g.fillRect(0, 0, W, H);
+  for (const [x, y, r, p] of stars) dot(x, y, r, '#cfd8ff', 0.18 + 0.12 * Math.sin(t * 0.6 + p * 20));
+}
+function chapter(n, title, alpha) {
+  if (alpha <= 0) return; txt(String(n).padStart(2, '0'), 64, 84, 34, C.cyan, 'left', SANS, '700', alpha);
+  txt(title.toUpperCase(), 118, 84, 34, C.mute, 'left', SANS, '600', alpha);
+}
+
+// ---------- potential field (equilibrium measure on a union of segments) ----------
+// Collocation: M nodes per segment (cosine spacing), unknown charges, constraint sum q = 1.
+function equilibrium(segs, M = 26) {
+  const nodes = [], h = [];
+  for (const [a, b] of segs) {
+    for (let k = 0; k < M; k++) {
+      const u0 = (1 - Math.cos(Math.PI * k / M)) / 2, u1 = (1 - Math.cos(Math.PI * (k + 1) / M)) / 2, um = (u0 + u1) / 2;
+      nodes.push(cx(a.re + (b.re - a.re) * um, a.im + (b.im - a.im) * um)); h.push(Math.hypot(b.re - a.re, b.im - a.im) * (u1 - u0));
+    }
+  }
+  const N = nodes.length, A = [];
+  for (let i = 0; i < N; i++) {
+    const row = new Float64Array(N + 2);
+    for (let j = 0; j < N; j++) row[j] = i === j ? Math.log(h[j] / 2) - 1 : Math.log(Math.hypot(nodes[i].re - nodes[j].re, nodes[i].im - nodes[j].im));
+    row[N] = -1; row[N + 1] = 0; A.push(row);
+  }
+  const last = new Float64Array(N + 2); for (let j = 0; j < N; j++) last[j] = 1; last[N + 1] = 1; A.push(last);
+  // Gaussian elimination, (N+1) x (N+1) augmented
+  const n = N + 1;
+  for (let c = 0; c < n; c++) {
+    let p = c; for (let r = c + 1; r < n; r++) if (Math.abs(A[r][c]) > Math.abs(A[p][c])) p = r;
+    [A[c], A[p]] = [A[p], A[c]];
+    for (let r = c + 1; r < n; r++) { const f = A[r][c] / A[c][c]; if (f) for (let k = c; k <= n; k++) A[r][k] -= f * A[c][k]; }
+  }
+  const x = new Float64Array(n);
+  for (let r = n - 1; r >= 0; r--) { let s = A[r][n]; for (let k = r + 1; k < n; k++) s -= A[r][k] * x[k]; x[r] = s / A[r][r]; }
+  return { nodes, q: x.slice(0, N), V: x[N], cap: Math.exp(x[N]) };
+}
+// Draw equipotential contour lines into an offscreen canvas (cached).
+const fieldCache = {};
+function fieldLayer(key, segs, ox, oy, s, levels, color) {
+  if (fieldCache[key]) return fieldCache[key];
+  const eq = equilibrium(segs); const sc = 2, w = W / sc, h = H / sc;
+  const u = new Float32Array(w * h);
+  for (let py = 0; py < h; py++) for (let px = 0; px < w; px++) {
+    const zr = (px * sc - ox) / s, zi = (oy - py * sc) / s; let v = 0;
+    for (let j = 0; j < eq.nodes.length; j++) v += eq.q[j] * Math.log(Math.hypot(zr - eq.nodes[j].re, zi - eq.nodes[j].im) + 1e-9);
+    u[py * w + px] = v - eq.V; // Green's function: 0 on K, ~ log|z| - log cap far away
+  }
+  const off = document.createElement('canvas'); off.width = W; off.height = H; const og = off.getContext('2d');
+  const img = og.createImageData(w, h);
+  const [r, gg, b] = color;
+  for (let py = 1; py < h - 1; py++) for (let px = 1; px < w - 1; px++) {
+    const i = py * w + px, v = u[i]; if (v < 0.004) { continue; }
+    let a = 0;
+    for (const L of levels) { // line where u crosses L
+      const s0 = Math.sign(v - L); if (Math.sign(u[i + 1] - L) !== s0 || Math.sign(u[i + w] - L) !== s0) a = Math.max(a, 1);
+    }
+    const fill = 0.16 * Math.exp(-v * 2.2);
+    const o = i * 4; img.data[o] = r; img.data[o + 1] = gg; img.data[o + 2] = b; img.data[o + 3] = Math.round(255 * Math.min(1, a * 0.85 + fill));
+  }
+  const tmp = document.createElement('canvas'); tmp.width = w; tmp.height = h; tmp.getContext('2d').putImageData(img, 0, 0);
+  og.imageSmoothingEnabled = true; og.drawImage(tmp, 0, 0, W, H);
+  return (fieldCache[key] = { canvas: off, eq });
+}
+function spikes(ox, oy, s, pts, color, w, alpha, grow = 1, glow = 10) {
+  for (const z of pts) { const [x, y] = P(ox, oy, s, cx(z.re * grow, z.im * grow)); seg(ox, oy, x, y, color, w, alpha, null, glow); dot(x, y, w * 1.3, color, alpha); }
+}
+
+// ---------- scenes ----------
+const levels = [0.08, 0.2, 0.36, 0.56, 0.82, 1.15];
+
+function sOpen(t) {
+  const img = document.getElementById('roots');
+  const t0 = ls('open', 0), t1 = ls('open', 1), t2 = ls('open', 2), t3 = ls('open', 3);
+  // roots cloud: fade in during line 0-1, drift zoom, dim at line 2, gone for title at 3
+  const a = ap(t, t0 + 0.5, 3) * (1 - 0.75 * ap(t, t2, 1.5)) * (1 - ap(t, t3, 1.2));
+  const zoom = 1 + 0.05 * Math.sin((t - t0) / 9);
+  const size = 1000 * zoom, ox = W / 2, oy = H / 2 + 10;
+  if (a > 0) { g.save(); g.globalAlpha = a; g.drawImage(img, ox - size / 2, oy - size / 2, size, size); g.restore(); }
+  const s = size / 3.5; // image spans [-1.75, 1.75]
+  const ca = ap(t, t1 + 2.5) * (1 - ap(t, t2, 1));
+  circle(ox, oy, s, C.cyan, 2.5, ca * 0.8, [8, 8]);
+  txt('unit circle', ox + s * 0.72 + 20, oy - s * 0.72 - 10, 34, C.cyan, 'left', SANS, '600', ca);
+  // holes at roots of unity of order 1,2,3,4,6
+  const ha = ap(t, t1 + 9) * (1 - ap(t, t2, 1));
+  const ru = []; for (const k of [1, 2, 3, 4, 6]) for (let j = 0; j < k; j++) ru.push(2 * Math.PI * j / k);
+  const seen = new Set(); for (const th of ru) { const key = Math.round(((th % (2 * Math.PI)) + 2 * Math.PI) % (2 * Math.PI) * 1000); if (seen.has(key)) continue; seen.add(key);
+    circle(ox + s * Math.cos(th), oy - s * Math.sin(th), 32, C.amber, 3, ha); }
+  txt('holes around roots of unity', W - 70, H - 70, 36, C.amber, 'right', SANS, '600', ha);
+  const capA = ap(t, t1) * (1 - ap(t, t2, 1));
+  txt('All roots of zᵈ + c₁zᵈ⁻¹ + … + c_d', 70, 170, 40, C.ink, 'left', SANS, '600', capA);
+  txt('cᵢ ∈ {−1, 0, 1},  degree d ≤ 10', 70, 222, 36, C.mute, 'left', SANS, '400', capA);
+  txt('560,966 roots, computed', 70, 268, 32, C.dim, 'left', SANS, '400', capA);
+  // line 2: the question and the constant
+  const qa = ap(t, t2 + 0.8) * (1 - ap(t, t3, 0.8));
+  txt('How hard do the roots push back?', W / 2, 300, 64, C.ink, 'center', SANS, '300', qa);
+  txt('conjectured 1965  ·  proved 2019', W / 2, 400, 44, C.mute, 'center', SANS, '400', ap(t, t2 + 4) * qa);
+  mline(['¼ · log 2  ≈  0.1733'], W / 2, 640, 110, C.amber, 'center', ap(t, t2 + 10) * qa);
+  // line 3: title card
+  const ta = ap(t, t3 + 0.2, 1.2);
+  txt('THE HEDGEHOG', W / 2, 330, 120, C.ink, 'center', SANS, '700', ta);
+  txt('AND THE CONSTANT', W / 2, 450, 76, C.cyan, 'center', SANS, '300', ta);
+  mline(['¼ · log 2', '   →   ', { t: '½ · log((√17 − 1)/2)', color: C.rose }], W / 2, 640, 72, C.amber, 'center', ap(t, t3 + 3));
+  txt('0.1733', W / 2 - 470, 715, 40, C.amber, 'center', SANS, '400', ap(t, t3 + 3));
+  txt('≈ 0.2228', W / 2 + 230, 715, 40, C.rose, 'center', SANS, '400', ap(t, t3 + 3));
+  tag('CONJECTURE', W / 2 + 120, 820, C.rose, ap(t, t3 + 5));
+  txt('Is it known?', W / 2 - 40, 812, 52, C.ink, 'right', SANS, '600', ap(t, t3 + 6.5));
+}
+
+function sHouse(t) {
+  chapter(1, 'Algebraic integers', ap(t, ls('house', 0) - 0.5));
+  const ox = 700, oy = 580, s = 330;
+  const t0 = ls('house', 0), t1 = ls('house', 1), t2 = ls('house', 2), t3 = ls('house', 3);
+  plane(ox, oy, s, ap(t, t0 - 0.6), 1.45);
+  txt('1', ox + s + 10, oy + 44, 34, C.mute, 'left', SANS, '400', ap(t, t0));
+  LEHMER.forEach((z, i) => { const [x, y] = P(ox, oy, s, z); dot(x, y, 11, C.cyan, ap(t, t0 + 2 + i * 0.35), 18); });
+  txt('α and its conjugates', 1180, 210, 44, C.cyan, 'left', SANS, '600', ap(t, t0 + 2));
+  mline(['x', { t: '10', sup: true }, ' + x', { t: '9', sup: true }, ' − x', { t: '7', sup: true }, ' − x', { t: '6', sup: true }, ' − x', { t: '5', sup: true }, ' − x', { t: '4', sup: true }, ' − x', { t: '3', sup: true }, ' + x + 1'], 1180, 280, 42, C.ink, 'left', ap(t, t0 + 5));
+  txt("Lehmer's polynomial, degree n = 10", 1180, 330, 34, C.mute, 'left', SANS, '400', ap(t, t0 + 5));
+  // house
+  const ha = ap(t, t1 + 0.5, 1.2);
+  if (ha > 0) { g.save(); g.beginPath(); g.arc(ox, oy, s * LEHMER_HOUSE, -Math.PI / 2, -Math.PI / 2 + 2 * Math.PI * ha); g.strokeStyle = C.amber; g.lineWidth = 4; g.shadowColor = C.amber; g.shadowBlur = 14; g.stroke(); g.restore(); }
+  const [hx, hy] = P(ox, oy, s, LEHMER_TOP); seg(ox, oy, hx, hy, C.amber, 4, ap(t, t1 + 2));
+  txt('house(α) = ' + LEHMER_HOUSE.toFixed(5), 1180, 440, 52, C.amber, 'left', MATH, '400', ap(t, t1 + 2));
+  txt('largest |conjugate|', 1180, 490, 34, C.mute, 'left', SANS, '400', ap(t, t1 + 2));
+  // Kronecker
+  const ka = ap(t, t2 + 0.3);
+  panel(1150, 560, 700, 230, ka);
+  txt('Kronecker (1857)', 1180, 618, 38, C.ink, 'left', SANS, '600', ka);
+  txt('all conjugates in |z| ≤ 1', 1180, 674, 38, C.ink, 'left', SANS, '400', ka);
+  txt('⇒ α = 0 or a root of unity', 1180, 726, 38, C.green, 'left', SANS, '400', ka);
+  tag('CITED', 1690, 622, C.mute, ka, false, 30);
+  txt('So otherwise: house(α) > 1', 1180, 850, 44, C.amber, 'left', SANS, '600', ap(t, t2 + 6));
+  txt('By how much?', 1180, 950, 64, C.ink, 'left', SANS, '300', ap(t, t3 + 0.2));
+}
+
+function sSZ(t) {
+  chapter(2, 'Schinzel–Zassenhaus', ap(t, ls('sz', 0) - 0.5));
+  const t0 = ls('sz', 0), t1 = ls('sz', 1), t2 = ls('sz', 2), t3 = ls('sz', 3);
+  // plot: degree n (1..30) vs house, y from 1 to 2
+  const X0 = 980, Y0 = 880, PW = 820, PH = 640, nMax = 30;
+  const px = (n) => X0 + (n / nMax) * PW, py = (h) => Y0 - ((h - 1) / 1.0) * PH;
+  const pa = ap(t, t0 + 0.5);
+  seg(X0, Y0, X0 + PW, Y0, C.mute, 2, pa); seg(X0, Y0, X0, Y0 - PH, C.mute, 2, pa);
+  txt('degree n', X0 + PW, Y0 + 90, 34, C.mute, 'right', SANS, '400', pa);
+  txt('house', X0 - 20, Y0 - PH - 20, 34, C.mute, 'left', SANS, '400', pa);
+  for (const h of [1, 1.5, 2]) txt(String(h), X0 - 18, py(h) + 12, 32, C.mute, 'right', SANS, '400', pa);
+  for (const n of [10, 20, 30]) txt(String(n), px(n), Y0 + 44, 32, C.mute, 'center', SANS, '400', pa);
+  // forbidden zone under 1 + c/n (illustrative c = log 2 for the scale picture)
+  const za = ap(t, t0 + 4);
+  if (za > 0) { g.save(); g.globalAlpha = za * 0.5; g.fillStyle = 'rgba(255,122,156,0.35)'; g.beginPath(); g.moveTo(px(1), Y0);
+    for (let n = 1; n <= nMax; n += 0.25) g.lineTo(px(n), py(Math.min(2, 1 + 0.1733 / n))); g.lineTo(px(nMax), Y0); g.closePath(); g.fill(); g.restore();
+    txt('forbidden?', px(4), Y0 - 20, 34, C.rose, 'left', SANS, '600', za); }
+  // x^n - 2: house 2^(1/n)
+  const xa = ap(t, t1 + 2);
+  for (let n = 1; n <= nMax; n++) dot(px(n), py(Math.min(2, Math.pow(2, 1 / n))), 7, C.cyan, xa * ap(t, t1 + 2 + n * 0.08, 0.3));
+  txt('xⁿ − 2:  house = 2^(1/n) ≈ 1 + (log 2)/n', X0 + PW, py(1.62), 36, C.cyan, 'right', MATH, '400', xa);
+  // left column formulas
+  const a0 = ap(t, t0 + 0.2);
+  txt('Conjecture (1965)', 90, 250, 44, C.ink, 'left', SANS, '600', a0);
+  mline(['house(α)  ≥  1 + c / n'], 90, 340, 60, C.ink, 'left', a0);
+  txt('for one fixed c > 0, every degree n', 90, 400, 34, C.mute, 'left', SANS, '400', a0);
+  const a2 = ap(t, t2 + 0.2);
+  mline(['n · log house(α)  ≥  c'], 90, 520, 60, C.amber, 'left', a2);
+  txt('open for more than fifty years', 90, 580, 34, C.mute, 'left', SANS, '400', ap(t, t2 + 3));
+  const a3 = ap(t, t3 + 0.3);
+  panel(70, 650, 820, 280, a3, C.green);
+  txt('Dimitrov (2019): proved', 100, 715, 42, C.green, 'left', SANS, '600', a3);
+  mline(['c = ¼ · log 2 ≈ 0.1733'], 100, 800, 56, C.ink, 'left', a3);
+  mline(['house(α) ≥ 2', { t: '1/(4n)', sup: true }], 100, 885, 56, C.ink, 'left', ap(t, t3 + 3));
+}
+
+function sProof(t) {
+  chapter(3, "Dimitrov's proof", ap(t, ls('proof', 0) - 0.5));
+  const t0 = ls('proof', 0), t1 = ls('proof', 1), t2 = ls('proof', 2), t3 = ls('proof', 3), t4 = ls('proof', 4), t5 = ls('proof', 5);
+  const ox = 560, oy = 580, s = 205;
+  plane(ox, oy, s, ap(t, t0 - 0.5), 2.2);
+  const z2 = LEHMER.map((z) => cpow(z, 2)), z4 = LEHMER.map((z) => cpow(z, 4));
+  // conjugates fade, squares & fourth powers fly out
+  const m2 = ap(t, t0 + 3, 2.2), m4 = ap(t, t0 + 7, 2.2);
+  LEHMER.forEach((z, i) => {
+    const [x0, y0] = P(ox, oy, s, z);
+    dot(x0, y0, 6, C.dim, ap(t, t0) * 0.9);
+    const [x2, y2] = P(ox, oy, s, z2[i]), [x4, y4] = P(ox, oy, s, z4[i]);
+    if (m2 > 0) dot(lerp(x0, x2, m2), lerp(y0, y2, m2), 9, C.cyan, 1, 14);
+    if (m4 > 0) dot(lerp(x0, x4, m4), lerp(y0, y4, m4), 9, C.amber, 1, 14);
+  });
+  txt('P₂ : roots αᵢ²', 1080, 230, 46, C.cyan, 'left', MATH, '400', ap(t, t0 + 3));
+  txt('P₄ : roots αᵢ⁴', 1080, 295, 46, C.amber, 'left', MATH, '400', ap(t, t0 + 7));
+  // spikes grow (t2)
+  const gr = ap(t, t2 + 3, 2.5);
+  if (gr > 0) { spikes(ox, oy, s, z4, C.amber, 3.5, 1, gr); spikes(ox, oy, s, z2, C.cyan, 3.5, 1, gr); }
+  const off = 1 - ap(t, t5, 0.7); g.save(); g.globalAlpha *= off;
+  const a1 = ap(t, t1 + 0.3);
+  panel(1050, 350, 800, 200, a1);
+  mline(['P₄ ≡ P₂   (mod 4)'], 1080, 420, 46, C.ink, 'left', a1);
+  mline(['⇒  √(P₂ · P₄)  ∈  ℤ[[1/x]]'], 1080, 500, 46, C.green, 'left', ap(t, t1 + 3));
+  txt('cut along spikes', 1080, 620, 38, C.mute, 'left', SANS, '400', ap(t, t2 + 3) * (1 - ap(t, t3, 0.5)));
+  const a3 = ap(t, t3 + 0.2);
+  txt('HEDGEHOG  K', 1080, 640, 56, C.ink, 'left', SANS, '700', a3);
+  txt('2n spikes from 0 to αᵢ² and αᵢ⁴', 1080, 690, 36, C.mute, 'left', SANS, '400', a3);
+  const a4 = ap(t, t4 + 0.3);
+  panel(1050, 730, 800, 250, a4, C.green);
+  txt('Bertrandias’ criterion (as used by Dimitrov)', 1080, 785, 32, C.mute, 'left', SANS, '600', a4);
+  mline(['cap(K) < 1  ⇒  √(P₂P₄) rational'], 1080, 852, 44, C.ink, 'left', a4);
+  mline(['⇒  α is a root of unity'], 1080, 928, 44, C.green, 'left', ap(t, t4 + 6));
+  g.restore();
+  const a5 = ap(t, t5 + 0.5);
+  txt('How big is cap(K)?', 1460, 560, 72, C.ink, 'center', SANS, '300', a5);
+  txt('this α (not a root of unity): cap(K) = 1.049 ≥ 1', 1460, 650, 34, C.mute, 'center', SANS, '400', ap(t, t5 + 2.5));
+  txt('computed (post/dimitrov-figure.facts.json)', 1460, 700, 32, C.dim, 'center', SANS, '400', ap(t, t5 + 2.5));
+}
+
+// a fixed illustrative hedgehog for the capacity scene
+const HH = [[1.0, 0.25], [0.7, 1.45], [0.9, 2.5], [0.55, 3.55], [0.85, 4.7]].map(([r, a]) => cx(r * Math.cos(a), r * Math.sin(a)));
+function sCap(t) {
+  chapter(4, 'Capacity = electrical size', ap(t, ls('capacity', 0) - 0.5));
+  const t0 = ls('capacity', 0), t1 = ls('capacity', 1), t2 = ls('capacity', 2), t3 = ls('capacity', 3), t4 = ls('capacity', 4);
+  const ox = 620, oy = 560, s = 260;
+  const segs = HH.map((z) => [cx(0, 0), z]);
+  const F = fieldLayer('hh', segs, ox, oy, s, levels, [94, 200, 255]);
+  const fa = ap(t, t0 + 2.5, 2) * (1 - ap(t, t2, 0.8));
+  if (fa > 0) { g.save(); g.globalAlpha = fa; g.drawImage(F.canvas, 0, 0); g.restore(); }
+  const ha = ap(t, t0 - 0.3) * (1 - ap(t, t2, 0.8));
+  spikes(ox, oy, s, HH, C.ink, 4, ha, 1, 8);
+  // shimmering charges
+  if (fa > 0) F.eq.nodes.forEach((z, j) => { const [x, y] = P(ox, oy, s, z); dot(x, y, 2.5 + 2 * Math.abs(Math.sin(t * 3 + j)), C.amber, fa * 0.8); });
+  txt('charge spreads until', 1180, 260, 40, C.ink, 'left', SANS, '400', ap(t, t0 + 3) * (1 - ap(t, t2, 0.8)));
+  txt('the potential is constant on K', 1180, 312, 40, C.ink, 'left', SANS, '400', ap(t, t0 + 3) * (1 - ap(t, t2, 0.8)));
+  txt('lines: equipotentials (computed)', 1180, 370, 32, C.dim, 'left', SANS, '400', ap(t, t0 + 3) * (1 - ap(t, t2, 0.8)));
+  const a1 = ap(t, t1 + 0.5) * (1 - ap(t, t2, 0.8));
+  circle(ox, oy, s * F.eq.cap, C.amber, 3.5, a1, [10, 8]);
+  txt('same far field as a disc of radius cap(K)', 1180, 470, 38, C.amber, 'left', SANS, '600', a1);
+  txt('here cap(K) ≈ ' + F.eq.cap.toFixed(2) + '  (computed)', 1180, 524, 34, C.mute, 'left', SANS, '400', a1);
+  // t2: disc and segment
+  const a2 = ap(t, t2 + 0.3) * (1 - ap(t, t3, 0.8));
+  const dx = 420, dy = 520;
+  g.save(); g.globalAlpha = a2; g.fillStyle = 'rgba(94,200,255,0.25)'; g.beginPath(); g.arc(dx, dy, 150, 0, 7); g.fill(); g.restore();
+  circle(dx, dy, 150, C.cyan, 4, a2); seg(dx, dy, dx + 150, dy, C.cyan, 3, a2);
+  txt('r', dx + 75, dy - 16, 40, C.cyan, 'center', MATH, '400', a2);
+  mline(['cap = r'], dx, dy + 250, 56, C.ink, 'center', a2);
+  const sx = 1060, sy = 520, sa = ap(t, t2 + 3) * (1 - ap(t, t3, 0.8));
+  seg(sx, sy, sx + 600, sy, C.amber, 6, sa, null, 12);
+  txt('L', sx + 300, sy - 26, 40, C.amber, 'center', MATH, '400', sa);
+  mline(['cap = L / 4'], sx + 300, sy + 250, 56, C.ink, 'center', sa);
+  txt('thin things are electrically small', W / 2, 960, 40, C.mute, 'center', SANS, '400', ap(t, t2 + 6) * (1 - ap(t, t3, 0.8)));
+  // t3: Dubinin's star
+  const a3 = ap(t, t3 + 0.3);
+  const N = 6, sox = 520, soy = 560, ss = 300;
+  const star = []; for (let k = 0; k < N; k++) star.push(cx(Math.cos(2 * Math.PI * k / N + 0.3), Math.sin(2 * Math.PI * k / N + 0.3)));
+  spikes(sox, soy, ss, star, C.green, 4.5, a3 * (1 - ap(t, t4, 0.8)), ap(t, t3 + 0.5, 1.5), 12);
+  txt('Dubinin', 1000, 250, 44, C.ink, 'left', SANS, '600', a3);
+  txt('N spikes, each of length ≤ L', 1000, 320, 38, C.mute, 'left', SANS, '400', a3);
+  mline(['cap(K) ≤ L · 4', { t: '−1/N', sup: true }], 1000, 420, 60, C.ink, 'left', a3);
+  txt('equality: the regular star', 1000, 490, 38, C.green, 'left', SANS, '400', ap(t, t3 + 6));
+  tag('CITED', 1560, 254, C.mute, a3, false, 30);
+  // t4: Dimitrov's chain
+  const a4 = ap(t, t4 + 0.3);
+  panel(970, 560, 880, 400, a4, C.amber);
+  mline(['all 2n spikes ≤ R', { t: '4', sup: true }, '    (R = house)'], 1000, 640, 44, C.ink, 'left', a4);
+  mline(['cap(K) ≤ R', { t: '4', sup: true }, ' · 4', { t: '−1/(2n)', sup: true }], 1000, 730, 52, C.ink, 'left', ap(t, t4 + 4));
+  mline(['< 1  ⇔  R < 2', { t: '1/(4n)', sup: true }], 1000, 820, 52, C.amber, 'left', ap(t, t4 + 7.5));
+  mline(['⇒  c = ¼ · log 2'], 1000, 910, 52, C.amber, 'left', ap(t, t4 + 11));
+  if (a4 > 0) { // Dimitrov view on the left: Lehmer hedgehog with all spikes charged at R^4
+    const lo = 520, lO = 560, lsS = 180, z2 = LEHMER.map((z) => cpow(z, 2)), z4 = LEHMER.map((z) => cpow(z, 4));
+    circle(lo, lO, lsS * Math.pow(LEHMER_HOUSE, 4), C.amber, 2.5, a4 * 0.8, [8, 8]);
+    spikes(lo, lO, lsS, z4, C.amber, 3.5, a4, 1, 8); spikes(lo, lO, lsS, z2, C.amber, 3.5, a4, 1, 8);
+    txt('radius R⁴', lo, lO + lsS * Math.pow(LEHMER_HOUSE, 4) + 52, 36, C.amber, 'center', SANS, '400', a4);
+  }
+}
+
+// conjecture scene helpers
+const rndHH = [[1, 0.2], [1, 0.9], [1, 3.9], [0.62, 1.9], [0.62, 2.7], [0.62, 5.2]]; // n = 3: 3 long (a=1), 3 short (b=0.62), arbitrary directions
+function sConj(t) {
+  chapter(5, 'The two-length conjecture', ap(t, ls('conj', 0) - 0.5));
+  const T = [0, 1, 2, 3, 4, 5, 6].map((i) => ls('conj', i));
+  const ox = 560, oy = 560, s = 190;
+  const z2 = LEHMER.map((z) => cpow(z, 2)), z4 = LEHMER.map((z) => cpow(z, 4));
+  // t0-t1: Lehmer hedgehog, two colours, ghost extension
+  const la = ap(t, T[0] - 0.3) * (1 - ap(t, T[2], 0.8));
+  plane(ox, oy, s, la, 2.2, false);
+  spikes(ox, oy, s, z4, C.amber, 4, la, 1, 10); spikes(ox, oy, s, z2, C.cyan, 4, la, 1, 10);
+  txt('n spikes to αᵢ⁴:  length ≤ R⁴', 1080, 260, 42, C.amber, 'left', MATH, '400', la * ap(t, T[0] + 1));
+  txt('n spikes to αᵢ²:  length ≤ R²', 1080, 330, 42, C.cyan, 'left', MATH, '400', la * ap(t, T[0] + 3.5));
+  const ga = ap(t, T[1] + 0.3) * (1 - ap(t, T[2], 0.8));
+  if (ga > 0) z2.forEach((z) => { const k = Math.pow(LEHMER_HOUSE, 4) / cabs(z); const [x, y] = P(ox, oy, s, z), [x2, y2] = P(ox, oy, s, cx(z.re * k, z.im * k)); seg(x, y, x2, y2, C.cyan, 3, ga * 0.85, [8, 8]); });
+  txt('Dubinin charges them as R⁴', 1080, 450, 42, C.ink, 'left', SANS, '400', ga);
+  txt('← the one lossy step', 1080, 520, 48, C.rose, 'left', SANS, '600', ap(t, T[1] + 3) * (1 - ap(t, T[2], 0.8)));
+  // t2: statement + random-direction two-length hedgehog; t3: morph to alternating star, then fold
+  const ca = ap(t, T[2] + 0.2);
+  const n = 3, a = 1, b = 0.62, S2 = 250;
+  const morph = ap(t, T[3] + 0.5, 3.0), fold = ap(t, T[3] + 6.5, 5.0);
+  const ra = ca * (1 - ap(t, T[4], 0.8));
+  if (ra > 0) {
+    plane(ox, oy, S2, ra, 1.9, false);
+    rndHH.forEach(([r, ang], k) => {
+      const long = k < 3; const target = long ? (2 * k) * Math.PI / n : (2 * (k - 3) + 1) * Math.PI / n; // alternating star angles k*pi/n
+      let th = lerp(ang, target > Math.PI ? target - 2 * Math.PI : target, morph);
+      while (th > Math.PI) th -= 2 * Math.PI; while (th <= -Math.PI) th += 2 * Math.PI;
+      const p = 1 + (n - 1) * fold; const R = Math.pow(r, p), TH = th * p;
+      const [x, y] = [ox + S2 * R * Math.cos(TH), oy - S2 * R * Math.sin(TH)];
+      const col = long ? C.amber : C.cyan; seg(ox, oy, x, y, col, 5, ra, null, 12); dot(x, y, 6, col, ra);
+    });
+    const fa2 = ap(t, T[3] + 11);
+    txt('aⁿ', ox + S2 * 1 + 10, oy + 60, 40, C.amber, 'center', MATH, '400', fa2 * ra);
+    txt('−bⁿ', ox - S2 * Math.pow(b, 3) - 20, oy + 60, 40, C.cyan, 'center', MATH, '400', fa2 * ra);
+    txt(morph < 0.05 ? 'any directions' : fold < 0.05 ? 'alternating star' : 'z ↦ zⁿ', ox, 930, 40, C.mute, 'center', SANS, '600', ca * ra);
+  }
+  panel(1040, 180, 820, 380, ca * (1 - ap(t, T[4], 0.8)), C.rose);
+  tag('CONJECTURE A', 1070, 250, C.rose, ca * (1 - ap(t, T[4], 0.8)));
+  txt('n spikes of length ≤ a,  n of length ≤ b', 1070, 330, 36, C.ink, 'left', SANS, '400', ca * (1 - ap(t, T[4], 0.8)));
+  txt('any directions:', 1070, 380, 36, C.mute, 'left', SANS, '400', ca * (1 - ap(t, T[4], 0.8)));
+  mline(['cap(K) ≤ ((aⁿ + bⁿ) / 4)', { t: '1/n', sup: true }], 1070, 480, 58, C.ink, 'left', ap(t, T[2] + 6) * (1 - ap(t, T[4], 0.8)));
+  const a3 = ap(t, T[3] + 11) * (1 - ap(t, T[4], 0.8));
+  txt('star ↦ segment [−bⁿ, aⁿ]', 1070, 650, 42, C.ink, 'left', MATH, '400', a3);
+  txt('capacity (aⁿ + bⁿ)/4 exactly: sharp', 1070, 710, 38, C.green, 'left', SANS, '400', a3);
+  tag('PROVED for the star', 1070, 790, C.green, a3, false, 30);
+  // t4-t6: consequence
+  const a4 = ap(t, T[4] + 0.3);
+  mline(['a = R', { t: '4', sup: true }, ',   b = R', { t: '2', sup: true }, ',   t = R', { t: '2n', sup: true }], W / 2, 260, 56, C.ink, 'center', a4);
+  mline(['cap(K) < 1   ⇔   t² + t < 4'], W / 2, 380, 72, C.amber, 'center', ap(t, T[4] + 4));
+  const a5 = ap(t, T[5] + 0.3);
+  mline(['t < (√17 − 1)/2 = 1.5616'], W / 2, 500, 52, C.ink, 'center', a5);
+  mline(['c = ½ · log((√17 − 1)/2) ≈ 0.2228'], W / 2, 600, 64, C.rose, 'center', ap(t, T[5] + 2));
+  // bar comparison
+  const ba = ap(t, T[5] + 4);
+  const bx = 560, bw = 3200; // px per unit of c
+  if (ba > 0) {
+    g.save(); g.globalAlpha = ba; g.fillStyle = C.amber; g.fillRect(bx, 680, 0.1733 * bw * ease(ap(t, T[5] + 4, 1.2)), 44); g.fillStyle = C.rose; g.fillRect(bx, 750, 0.2228 * bw * ease(ap(t, T[5] + 5, 1.2)), 44); g.restore();
+    txt('Dimitrov  0.1733', bx - 20, 716, 34, C.amber, 'right', SANS, '600', ba);
+    txt('if Conj. A  0.2228', bx - 20, 786, 34, C.rose, 'right', SANS, '600', ba);
+    txt('+28.6%', bx + 0.2228 * bw + 20, 786, 40, C.rose, 'left', SANS, '700', ap(t, T[5] + 6));
+  }
+  const a6 = ap(t, T[6] + 0.3);
+  panel(330, 850, 1260, 150, a6, 'rgba(150,170,210,0.5)');
+  txt('Ceiling: for odd n, points of modulus R can form the alternating star,', W / 2, 912, 36, C.ink, 'center', SANS, '400', a6);
+  txt('so no argument using only the sizes |αᵢ| ≤ R beats 0.2228', W / 2, 965, 36, C.mute, 'center', SANS, '400', a6);
+}
+
+// evidence data: best capacity found / formula, n = 2 and 3 (post/dimitrov-figure.facts.json, embedded by render.mjs)
+function sKnown(t) {
+  chapter(6, 'Is it known?', ap(t, ls('known', 0) - 0.5));
+  const T = [0, 1, 2, 3, 4].map((i) => ls('known', i));
+  txt('IS IT KNOWN?', W / 2, 200, 90, C.ink, 'center', SANS, '700', ap(t, T[0]) * (1 - ap(t, T[1], 0.6)));
+  // panel 1: numerics
+  const A1 = ap(t, T[1] + 0.2) * (1 - ap(t, T[3], 0.8));
+  panel(60, 130, 880, 560, A1);
+  txt('Numerics', 90, 190, 42, C.ink, 'left', SANS, '600', A1);
+  tag('COMPUTED ONLY', 620, 195, C.cyan, A1, false, 30);
+  const X0 = 170, Y0 = 600, PW = 720, PH = 320, ymin = 0.99, ymax = 1.002;
+  const px = (b) => X0 + b * PW, py = (r) => Y0 - (r - ymin) / (ymax - ymin) * PH;
+  seg(X0, Y0, X0 + PW, Y0, C.mute, 2, A1); seg(X0, Y0, X0, Y0 - PH, C.mute, 2, A1);
+  seg(X0, py(1), X0 + PW, py(1), C.rose, 2, A1, [8, 6]);
+  txt('formula', X0 + PW, py(1) - 12, 32, C.rose, 'right', SANS, '600', A1);
+  txt('1.00', X0 - 12, py(1) + 10, 32, C.mute, 'right', SANS, '400', A1);
+  txt('0.99', X0 - 12, py(0.99) + 10, 32, C.mute, 'right', SANS, '400', A1);
+  txt('length ratio b/a →', X0 + PW, Y0 + 44, 32, C.mute, 'right', SANS, '400', A1);
+  (window.PTS || []).forEach((p, i) => { const r = p.cap / p.formula; dot(px(p.b), py(r), 9, p.order === 'alt' ? C.amber : C.cyan, A1 * ap(t, T[1] + 1 + i * 0.05, 0.3)); });
+  dot(100, 669, 9, C.amber, A1); txt('alternating', 118, 680, 32, C.mute, 'left', SANS, '400', A1);
+  dot(320, 669, 9, C.cyan, A1); txt('clustered   (n = 2, 3)', 338, 680, 32, C.mute, 'left', SANS, '400', A1);
+  txt('up to 12 spikes: none above the formula', 90, 760, 34, C.ink, 'left', SANS, '400', A1);
+  txt('worst ratio 1 + 6.7×10⁻¹³ (rounding)', 90, 810, 34, C.ink, 'left', SANS, '400', A1);
+  txt('all orders for n ≤ 4; sampled for n = 5, 6', 90, 860, 32, C.mute, 'left', SANS, '400', A1);
+  // panel 2: Dubinin's exercise
+  const A2 = ap(t, T[2] + 0.2) * (1 - ap(t, T[3], 0.8));
+  panel(980, 130, 880, 560, A2);
+  txt('Dubinin (2014), Exercise 4.4(7)', 1010, 190, 40, C.ink, 'left', SANS, '600', A2);
+  txt('Condenser Capacities and Symmetrization', 1010, 240, 32, C.mute, 'left', SANS, '400', A2);
+  txt('in Geometric Function Theory, pp. 120–121', 1010, 280, 32, C.mute, 'left', SANS, '400', A2);
+  const qx = 1200, qy = 480, qs = 130;
+  [[1, 0.5], [1, 2.1], [0.6, 1.1], [0.6, 3.7]].forEach(([r, an], k) => { const col = k < 2 ? C.amber : C.cyan; const z = cx(r * Math.cos(an), r * Math.sin(an)); spikes(qx, qy, qs, [z], col, 4, A2, 1, 8); });
+  txt('?', 1440, 500, 70, C.rose, 'center', SANS, '700', A2);
+  [[1, 0], [1, Math.PI], [0.6, Math.PI / 2], [0.6, -Math.PI / 2]].forEach(([r, an], k) => { const col = k < 2 ? C.amber : C.cyan; const z = cx(r * Math.cos(an), r * Math.sin(an)); spikes(1660, qy, qs, [z], col, 4, A2, 1, 8); });
+  txt('four spikes, two lengths: is the cross extremal?', 1010, 660, 32, C.ink, 'left', SANS, '400', A2);
+  tag('CITED · POSED AS A QUESTION', 1010, 770, C.mute, A2, false, 30);
+  txt('= Conjecture A for n = 2 (stronger form)', 1010, 830, 32, C.ink, 'left', SANS, '400', A2);
+  const A3 = ap(t, T[3] + 1.5);
+  txt('Conjecture A: OPEN in every source checked', 160, 900, 48, C.rose, 'left', SANS, '700', A3);
+  // number line (T4 onwards)
+  const A4 = ap(t, T[3] + 0.2);
+  const NX0 = 160, NX1 = 1760, c0 = 0.15, c1 = 0.36, NY = 520;
+  const nx = (c) => NX0 + (c - c0) / (c1 - c0) * (NX1 - NX0);
+  seg(NX0, NY, NX1, NY, C.mute, 3, A4);
+  for (const c of [0.15, 0.2, 0.25, 0.3, 0.35]) { seg(nx(c), NY - 10, nx(c), NY + 10, C.mute, 2, A4); if (c !== 0.2) txt(c.toFixed(2), nx(c), NY + 50, 32, C.mute, 'center', SANS, '400', A4); }
+  txt('constant c in  n · log house(α) ≥ c', NX0, NY + 280, 34, C.mute, 'left', SANS, '400', A4);
+  const mark = (c, y, label, sub, col, al, dashed, extra) => { if (al <= 0) return; seg(nx(c), NY, nx(c), y + (extra ? 60 : 16), col, 3, al, dashed ? [8, 6] : null); if (extra) txt(extra, nx(c), y + 40, 32, col, 'center', SANS, '400', al); dot(nx(c), NY, 10, col, al, 12);
+    txt(label, nx(c), y - 40, 36, col, 'center', SANS, '700', al); txt(sub, nx(c), y, 32, C.mute, 'center', SANS, '400', al); };
+  mark(0.1733, 250, 'Dimitrov 0.1733', 'proved 2019 (cited)', C.green, A4);
+  mark(0.2228, 160, 'Conjecture A 0.2228', 'open', C.rose, ap(t, T[3] + 1));
+  const A6 = ap(t, T[4] + 0.5);
+  mark(0.3466, 250, '(log 2)/2 ≈ 0.3466', '2 preprints, Nov 2026', C.violet, A6, false, 'unrefereed; other methods');
+  txt('He: determinant inequality (non-reciprocal α) · shou: 2-adic + capacity (reciprocal α)', NX0, 970, 32, C.mute, 'left', SANS, '400', ap(t, T[4] + 5));
+}
+
+const STAR3 = (() => { const z = []; for (let k = 0; k < 6; k++) { const r = k % 2 ? 0.62 : 1; z.push(cx(r * Math.cos(k * Math.PI / 3), r * Math.sin(k * Math.PI / 3))); } return z; })();
+const LOP = [[1, 0.1], [1, 0.6], [1, 1.2], [0.62, 3.2], [0.62, 3.9], [0.62, 4.6]].map(([r, a]) => cx(r * Math.cos(a), r * Math.sin(a)));
+function sMeaning(t) {
+  chapter(7, 'What it would mean', ap(t, ls('meaning', 0) - 0.5));
+  const T = [0, 1, 2, 3].map((i) => ls('meaning', i));
+  const ox = 620, oy = 560, s = 280;
+  const F = fieldLayer('star', STAR3.map((z) => [cx(0, 0), z]), ox, oy, s, [0.08, 0.2, 0.36, 0.56], [255, 181, 71]);
+  const sa = ap(t, T[0] - 0.3) * (1 - ap(t, T[2], 0.8)) + ap(t, T[3] + 1) * 0.6;
+  if (sa > 0) { g.save(); g.globalAlpha = Math.min(1, sa); g.drawImage(F.canvas, 0, 0); g.restore(); }
+  STAR3.forEach((z, k) => spikes(ox, oy, s, [z], k % 2 ? C.cyan : C.amber, 5, Math.min(1, sa), 1, 12));
+  txt('alternating star', ox, 1000, 36, C.mute, 'center', SANS, '600', Math.min(1, sa) * (1 - ap(t, T[3], 0.5)));
+  const a0 = ap(t, T[0] + 0.3) * (1 - ap(t, T[3], 0.8));
+  txt('A proof would:', 1160, 260, 46, C.ink, 'left', SANS, '600', a0);
+  txt('• settle the limit case of Exercise 4.4(7)', 1160, 340, 38, C.ink, 'left', SANS, '400', ap(t, T[0] + 4) * (1 - ap(t, T[3], 0.8)));
+  txt('• make the star the extremal shape', 1160, 410, 38, C.ink, 'left', SANS, '400', ap(t, T[1] + 0.3) * (1 - ap(t, T[3], 0.8)));
+  txt('• close the lossy step exactly', 1160, 480, 38, C.ink, 'left', SANS, '400', ap(t, T[1] + 5) * (1 - ap(t, T[3], 0.8)));
+  txt('(not the best constant, if the preprints hold)', 1160, 540, 32, C.mute, 'left', SANS, '400', ap(t, T[0] + 2) * (1 - ap(t, T[3], 0.8)));
+  const a2 = ap(t, T[2] + 0.3) * (1 - ap(t, T[3], 0.8));
+  if (a2 > 0) { LOP.forEach((z, k) => spikes(ox, oy, s, [z], k < 3 ? C.amber : C.cyan, 5, a2, 1, 12)); txt('?', ox + 200, oy + 220, 90, C.rose, 'center', SANS, '700', a2); }
+  txt('A disproof: a lopsided hedgehog', 1160, 650, 40, C.rose, 'left', SANS, '600', a2);
+  txt('bigger than the star, not yet found', 1160, 705, 38, C.ink, 'left', SANS, '400', a2);
+  const a3 = ap(t, T[3] + 0.5);
+  const img = document.getElementById('roots');
+  if (a3 > 0) { g.save(); g.globalAlpha = a3 * 0.35; g.drawImage(img, ox - 500, oy - 500, 1000, 1000); g.restore(); }
+  txt('whole numbers', 1500, 420, 60, C.ink, 'center', SANS, '300', a3);
+  txt('↓', 1500, 510, 60, C.mute, 'center', SANS, '300', ap(t, T[3] + 2));
+  txt('the shape of an electric field', 1500, 610, 56, C.amber, 'center', SANS, '300', ap(t, T[3] + 3));
+}
+
+function sEnd(t) {
+  const t0 = TL.scenes.find((s) => s.id === 'end').start; const a = ap(t, t0, 1);
+  txt('Where things stand · 8 December 2026', W / 2, 220, 52, C.ink, 'center', SANS, '600', a);
+  const rows = [['Dimitrov 2019: c = ¼·log 2', 'proved (cited)', C.green], ['Conjecture A: c would be 0.2228', 'open; its n = 2 case is asked (in a stronger form) in Dubinin’s Exercise 4.4(7)', C.rose],
+    ['Preprints Nov 2026: (log 2)/2', 'unrefereed, different methods', C.violet]];
+  rows.forEach(([l, r, col], i) => { txt(l, 220, 360 + i * 110, 42, col, 'left', SANS, '600', ap(t, t0 + 0.4 + i * 0.4)); txt(r, 220, 405 + i * 110, 32, C.mute, 'left', SANS, '400', ap(t, t0 + 0.4 + i * 0.4)); });
+  txt('Sources: video/spacetime/SOURCES.md', W / 2, 1000, 32, C.dim, 'center', SANS, '400', a);
+}
+
+const SCENES = { open: sOpen, house: sHouse, sz: sSZ, proof: sProof, capacity: sCap, conj: sConj, known: sKnown, meaning: sMeaning, end: sEnd };
+function frame(t) {
+  g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; background(t);
+  const sc = TL.scenes; let i = 0; while (i + 1 < sc.length && sc[i + 1].start <= t) i++;
+  const start = sc[i].start, next = i + 1 < sc.length ? sc[i + 1].start : TL.total + 1;
+  const fin = clamp((t - start) / 0.5), fout = clamp((next - t) / 0.45);
+  g.save(); g.globalAlpha = Math.min(fin, fout); SCENES[sc[i].id](t); g.restore();
+  // whole-video fade in / out
+  const edge = Math.min(clamp(t / 0.8), clamp((TL.total - t) / 1.2));
+  if (edge < 1) { g.fillStyle = `rgba(0,0,0,${1 - edge})`; g.fillRect(0, 0, W, H); }
+}
+window.setup = (tl, pts) => { TL = tl; window.PTS = pts; };
+window.renderAt = (t) => { frame(t); return cv.toDataURL('image/jpeg', 0.92); };
+</script></body></html>

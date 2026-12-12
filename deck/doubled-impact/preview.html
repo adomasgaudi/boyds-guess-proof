@@ -1,0 +1,403 @@
+<!doctype html><html><head><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet"><style>*{margin:0;padding:0;box-sizing:border-box} /* Marks & Channels tokens (light first; dark used for statement slides) */
+:root {
+  --surface: #fbfaf7;
+  --surface-raised: #ffffff;
+  --ink: #1b1c20;
+  --ink-muted: #575a63;
+  --rule: #d8d6cf;
+  --grid: #ebe9e3;
+  --context: #c4c2bb;
+  --cat-1: #0072b2;
+  --cat-2: #e69f00;
+  --cat-3: #009e73;
+  --cat-4: #d55e00;
+  --cat-5: #56b4e9;
+  --seq-1: #e3eef8;
+  --seq-2: #a9cde6;
+  --seq-5: #0b4a86;
+  --dark-surface: #141519;
+  --dark-raised: #1c1d22;
+  --dark-ink: #ecebe6;
+  --dark-muted: #a2a4ac;
+  --dark-rule: #34363d;
+  --dark-cat-1: #4aa8e0;
+  --dark-cat-2: #f0b23a;
+  --font-sans: 'Inter', 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: 'IBM Plex Mono', 'Courier New', monospace;
+}
+
+body { font-family: var(--font-sans); color: var(--ink); }
+
+section {
+  counter-increment: page;
+  background: var(--surface);
+  color: var(--ink);
+  padding: 128px 128px 160px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  font-family: var(--font-sans);
+}
+section.dark { background: var(--dark-surface); color: var(--dark-ink); }
+
+.eyebrow { font-family: var(--font-mono); font-size: 24px; font-weight: 500; color: var(--cat-1); letter-spacing: 2px; text-transform: uppercase; }
+.dark .eyebrow { color: var(--dark-cat-1); }
+h1 { font-size: 96px; font-weight: 700; line-height: 1.05; letter-spacing: -2px; }
+h2 { font-size: 56px; font-weight: 700; line-height: 1.1; letter-spacing: -1px; width: 1664px; }
+h3 { font-size: 36px; font-weight: 600; line-height: 1.2; }
+p { font-size: 28px; line-height: 1.4; }
+.lead { font-size: 36px; line-height: 1.35; color: var(--ink-muted); width: 1300px; }
+.dark .lead { color: var(--dark-muted); }
+.muted { color: var(--ink-muted); }
+.dark .muted { color: var(--dark-muted); }
+.small { font-size: 24px; line-height: 1.35; color: var(--ink-muted); }
+.dark .small { color: var(--dark-muted); }
+.math { font-family: var(--font-mono); font-size: 32px; font-weight: 500; }
+.big-math { font-family: var(--font-mono); font-size: 56px; font-weight: 500; }
+
+.head { display: flex; flex-direction: column; gap: 16px; }
+.row { display: flex; gap: 48px; align-items: flex-start; }
+.col { display: flex; flex-direction: column; gap: 20px; }
+.grow { flex: 1; }
+
+.card { background: var(--surface-raised); border: 2px solid var(--rule); border-radius: 6px; padding: 32px 36px; display: flex; flex-direction: column; gap: 14px; }
+.dark .card { background: var(--dark-raised); border-color: var(--dark-rule); }
+.card .tag { font-family: var(--font-mono); font-size: 24px; font-weight: 500; color: var(--ink-muted); }
+.dark .card .tag { color: var(--dark-muted); }
+.card.blue { border-top: 10px solid var(--cat-1); }
+.card.orange { border-top: 10px solid var(--cat-2); }
+.card.grey { border-top: 10px solid var(--context); }
+.card.ink { border-top: 10px solid var(--ink); }
+
+.verdict { font-size: 30px; font-weight: 600; line-height: 1.35; padding: 20px 28px; border-left: 8px solid var(--cat-1); background: var(--seq-1); width: 1300px; }
+.verdict.closed { border-left-color: var(--ink-muted); background: var(--grid); }
+
+.footer { position: absolute; left: 128px; bottom: 64px; width: 1300px; font-family: var(--font-mono); font-size: 24px; color: var(--ink-muted); }
+.dark .footer { color: var(--dark-muted); }
+
+.vo { position: absolute; left: 1536px; top: 808px; width: 256px; height: 144px; border-radius: 6px; object-fit: cover; }
+
+.stat { font-family: var(--font-mono); font-size: 72px; font-weight: 500; line-height: 1; }
+.stat-label { font-size: 24px; color: var(--ink-muted); }
+
+table { font-size: 26px; color: var(--ink); }
+.dark table { color: var(--dark-ink); }
+
+.pill { font-family: var(--font-mono); font-size: 24px; font-weight: 500; padding: 6px 16px; border-radius: 6px; background: var(--grid); color: var(--ink); align-self: flex-start; }
+.pill.blue { background: var(--seq-1); color: var(--seq-5); }
+.pill.orange { background: #fbe9c4; color: #6b4700; }
+.pill.dead { background: #f6dccb; color: #7a3300; }
+
+@keyframes rise { from { opacity: 0; transform: translate(0px, 24px); } to { opacity: 1; transform: translate(0px, 0px); } }
+.in { animation: rise 500ms ease-out both; animation-delay: calc(var(--i, 0) * 120ms); }
+
+.src { position: absolute; left: 128px; bottom: 64px; width: 1360px; font-family: var(--font-mono); font-size: 24px; color: var(--ink-muted); }
+.dark .src { color: var(--dark-muted); }
+.src a { color: inherit; }
+.big { font-size: 44px; line-height: 1.25; font-weight: 600; width: 1500px; }
+.card p { font-size: 28px; }
+.card.green { border-top: 10px solid var(--cat-3); }
+.ours { font-family: var(--font-mono); font-size: 24px; color: var(--cat-3); }
+.uc-mark { position:absolute; left:128px; top:56px; margin:0; padding:8px 18px; border:3px dashed #f0b23a; border-radius:6px; font-family:var(--font-mono); font-size:24px; color:#b07800; }
+.dark .uc-mark { color:#f0b23a; }
+.tl { display:flex; flex-direction:column; gap:0; width:1664px; }
+.tl .r { display:flex; gap:32px; padding:14px 0; border-top:2px solid var(--rule); }
+.tl .d { font-family:var(--font-mono); font-size:26px; width:300px; flex:none; color:var(--ink-muted); }
+.tl .t { font-size:28px; line-height:1.35; }
+.link { font-family:var(--font-mono); font-size:22px; font-weight:500; padding:4px 12px; border-radius:6px; align-self:flex-start; }
+.link.direct { background:var(--seq-1); color:var(--seq-5); }
+.link.area { background:var(--grid); color:var(--ink-muted); border:2px dashed var(--context); }
+.tl .r { padding:20px 0; }
+.tl .t { font-size:32px; }
+.tl .d { font-size:28px; }
+.card p { font-size:30px; line-height:1.4; }
+ .vo{background:#333} body{background:#fff} .lbl{font:24px monospace;padding:8px} .in{animation:none}</style></head><body><div class="lbl">1 · cover</div><section style="position:relative;width:1920px;height:1080px;box-sizing:border-box;overflow:hidden;outline:2px solid #999" id="cover" class="dark" data-transition="fade" style="justify-content:center;">
+<div class="head" style="width:1500px;">
+<p class="eyebrow in" style="--i:0;">Schinzel–Zassenhaus · results board row 7 · 9 Dec 2026</p>
+<h1 class="in" style="--i:1;">The doubled constant: where we are, and why the area matters</h1>
+<p class="big-math in" style="--i:2;">house(α) ≥ 2<sup>1/(2n)</sup></p>
+<p class="lead in" style="--i:3;">Twice Dimitrov’s 2019 constant, for every α. Stated in Lean; not yet proved there.</p>
+</div>
+<p class="footer">Narration plays by itself in Present mode. In this view, press ▶ on a slide’s tile.</p>
+<img class="vo" src="/_blob/30da473c04b66e80d7ef9110b2e955a2" data-video="/_blob/ac59e3f04487bf6552b2d8083ec200d2" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+
+</section>
+
+<div class="lbl">2 · problem</div><section style="position:relative;width:1920px;height:1080px;box-sizing:border-box;overflow:hidden;outline:2px solid #999" id="problem">
+<div class="head"><p class="eyebrow">The question</p><h2>How close to the unit circle can an algebraic integer sit?</h2></div>
+<div class="row" style="align-items:stretch;">
+<div class="card grey grow"><p class="tag">Kronecker, 1857</p><p>All conjugates on the circle: α is a root of unity.</p></div>
+<div class="card grey grow"><p class="tag">Schinzel–Zassenhaus, 1965</p><p>Conjecture: otherwise house(α) ≥ 1 + c/n.</p></div>
+<div class="card ink grow"><p class="tag">Dimitrov, 2019</p><p>Proved, with</p><p class="math">n·log house(α) ≥ (log 2)/4 ≈ 0.1733</p></div>
+</div>
+<p class="small">house(α): the largest absolute value among the conjugates of α. n: its degree.</p>
+<p class="src">Kronecker, J. reine angew. Math. 53 (1857) · Schinzel, Zassenhaus, Michigan Math. J. 12 (1965) · Dimitrov, arXiv:1912.12545</p>
+<img class="vo" src="/_blob/e2824d6b9d71d4eda2f027fb496bf0a6" data-video="/_blob/aef33bfedd3aa2cff5ebe6de9499ffe7" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+
+</section>
+
+<div class="lbl">3 · row7</div><section style="position:relative;width:1920px;height:1080px;box-sizing:border-box;overflow:hidden;outline:2px solid #999" id="row7">
+<div class="head"><p class="eyebrow">Row 7 of the results board</p><h2>Double the constant, for every α</h2></div>
+<p class="big-math">n·log house(α) ≥ (log 2)/2 ≈ 0.3466</p>
+<div class="row" style="align-items:stretch;">
+<div class="card orange grow"><p class="tag">non-reciprocal α · not ours</p><h3>He Qijun’s inequality</h3><p>Nov 2026 preprint. Our Lean check: proved.</p></div>
+<div class="card green grow"><p class="tag">reciprocal α · ours</p><h3>Theorem J</h3><p>Gives 0.3794, more than needed. Theorem J proved in Lean; this step not yet.</p></div>
+</div>
+<p class="verdict closed">Lean: statement frozen 8 Dec. The proof is not assembled.</p>
+<p class="src">RESULTS.md rows 1, 2, 6, 7 · lean/HE-LEG.md · lean/ASSEMBLY.md</p>
+<img class="vo" src="/_blob/d950a19bb6344112a55cd8aeb5397fc5" data-video="/_blob/73a12d8bbed357f598b938f68ade3a92" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+
+</section>
+
+<div class="lbl">4 · before</div><section style="position:relative;width:1920px;height:1080px;box-sizing:border-box;overflow:hidden;outline:2px solid #999" id="before">
+<div class="head"><p class="eyebrow">Progress 1 · before us</p><h2>A proof, a Lean check, two preprints</h2></div>
+<div class="tl">
+<div class="r"><p class="d">Dec 2019</p><p class="t">Dimitrov proves Schinzel–Zassenhaus with (log 2)/4.</p></div>
+<div class="r"><p class="d">27 Aug 2026</p><p class="t">mlgraham publishes a Lean proof of Dimitrov’s theorem.</p></div>
+<div class="r"><p class="d">12 Nov 2026</p><p class="t">shou: reciprocal bound 0.3723. AI-assisted, unrefereed.</p></div>
+<div class="r"><p class="d">14 Nov 2026</p><p class="t">He Qijun: non-reciprocal bound 2<sup>1/(2n)</sup>. Unrefereed.</p></div>
+</div>
+<p class="src">arXiv:1912.12545 · github.com/mlgraham/lean-eval-dimitrov-submission · Zenodo 24143384, 24225091 · explore/PREPRINTS-CHECK.md</p>
+<img class="vo" src="/_blob/9c93495ef43199da24728803d46b841c" data-video="/_blob/f145f09a08f6bd9f753f5a11fb57c1b8" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+
+</section>
+
+<div class="lbl">5 · evening</div><section style="position:relative;width:1920px;height:1080px;box-sizing:border-box;overflow:hidden;outline:2px solid #999" id="evening">
+<div class="head"><p class="eyebrow">Progress 2 · 8 December, evening</p><h2>From a paper proof to a frozen Lean statement</h2></div>
+<div class="tl">
+<div class="r"><p class="d">evening</p><p class="t">Theorem J written; AI referee finds no error.</p></div>
+<div class="r"><p class="d">19:10</p><p class="t">The two preprints are found.</p></div>
+<div class="r"><p class="d">19:40</p><p class="t">Both checked step by step by AI referees: no error found.</p></div>
+<div class="r"><p class="d">20:20</p><p class="t">Four statements frozen in Lean, including house_ge_doubled.</p></div>
+</div>
+<p class="src">explore/SN-ATTEMPT.md §3 · explore/PRIOR-ART-3.md · explore/PREPRINTS-CHECK.md · lean/FREEZE-DOUBLED.md</p>
+<img class="vo" src="/_blob/576c0dbcc560b3663f6843d048e85cb1" data-video="/_blob/15bc863a23a2fd1b330b8255564b9675" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+
+</section>
+
+<div class="lbl">6 · legs</div><section style="position:relative;width:1920px;height:1080px;box-sizing:border-box;overflow:hidden;outline:2px solid #999" id="legs">
+<div class="head"><p class="eyebrow">Progress 3 · 8 December, night</p><h2>Both legs proved in Lean</h2></div>
+<div class="tl">
+<div class="r"><p class="d">evening</p><p class="t">He’s inequality and the non-reciprocal bound: 618 lines, no sorry.</p></div>
+<div class="r"><p class="d">20:29 → 22:06</p><p class="t">Theorem J, on 10 ported files of mlgraham’s proof. Comparator PASS.</p></div>
+<div class="r"><p class="d">23:15</p><p class="t">Assembly session starts.</p></div>
+<div class="r"><p class="d">23:25</p><p class="t">The remaining 76 files of mlgraham’s proof copied in.</p></div>
+</div>
+<p class="src">lean/HE-LEG.md · lean/THEOREM-J-LEG.md · lean/RUNLOG.md · lean/ASSEMBLY.md</p>
+<img class="vo" src="/_blob/589df558bc1722d06b5ac5c49c18c4b3" data-video="/_blob/11bc960a628d2549d1340febb711eed4" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+
+</section>
+
+<div class="lbl">7 · stopped</div><section style="position:relative;width:1920px;height:1080px;box-sizing:border-box;overflow:hidden;outline:2px solid #999" id="stopped">
+<div class="head"><p class="eyebrow">Progress 4 · 9 December, 01:30</p><h2>The assembly stopped part-way</h2></div>
+<svg aria-label="Bar: 44 of 76 ported files build; 32 remain" width="1664" height="90" viewBox="0 0 1664 90">
+<rect x="0" y="10" width="1664" height="50" fill="#ebe9e3"/><rect x="0" y="10" width="963" height="50" fill="#0072b2"/>
+<text x="0" y="88" font-family="IBM Plex Mono, monospace" font-size="24" fill="#1b1c20">44 of 76 ported files build</text>
+<text x="1664" y="88" text-anchor="end" font-family="IBM Plex Mono, monospace" font-size="24" fill="#575a63">32 not yet</text>
+</svg>
+<div class="tl">
+<div class="r"><p class="d">left 1</p><p class="t">Finish the port; compile Assembly.lean.</p></div>
+<div class="r"><p class="d">left 2</p><p class="t">Stage 2a: weighted equalisation, ending in theorem_J.</p></div>
+<div class="r"><p class="d">left 3</p><p class="t">Stage 2b: unequal-arm containment.</p></div>
+<div class="r"><p class="d">left 4</p><p class="t">Comparator, negative control, axiom check.</p></div>
+</div>
+<p class="src">lean/ASSEMBLY.md, status and handoff · lean/RUNLOG.md, last row</p>
+<img class="vo" src="/_blob/dd36d393d10f1eba3c745a26e6321728" data-video="/_blob/bc8cf44bc425b89bc70a29baf5130877" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+
+</section>
+
+<div class="lbl">8 · fits</div><section style="position:relative;width:1920px;height:1080px;box-sizing:border-box;overflow:hidden;outline:2px solid #999" id="fits">
+<div class="head"><p class="eyebrow">How it relates</p><h2>Row 7 is where the other results meet</h2></div>
+<svg aria-label="Diagram: Dimitrov 2019 and mlgraham's Lean proof feed Theorem J; Theorem J gives the reciprocal bound 0.3794; He Qijun's inequality gives the non-reciprocal bound; both feed row 7, the doubled constant, whose Lean proof is not finished. shou's 0.3723 is an alternative reciprocal leg on paper." width="1664" height="640" viewBox="0 0 1664 640" style="font-family:Inter, Arial, sans-serif;">
+<g font-size="26">
+<rect x="10" y="20" width="430" height="120" rx="6" fill="none" stroke="#c4c2bb" stroke-width="3" stroke-dasharray="10 8"/>
+<text x="34" y="66" fill="#1b1c20" font-weight="600">Dimitrov 2019</text><text x="34" y="104" fill="#575a63">+ mlgraham Lean proof</text>
+<rect x="10" y="220" width="430" height="120" rx="6" fill="#ffffff" stroke="#009e73" stroke-width="4"/>
+<text x="34" y="266" fill="#1b1c20" font-weight="600">Theorem J</text><text x="34" y="304" fill="#009e73">ours · Lean</text>
+<rect x="10" y="440" width="430" height="120" rx="6" fill="#ffffff" stroke="#e69f00" stroke-width="4" stroke-dasharray="10 8"/>
+<text x="34" y="486" fill="#1b1c20" font-weight="600">He Qijun, Nov 2026</text><text x="34" y="524" fill="#8a5f00">not ours · our Lean check</text>
+<rect x="600" y="220" width="460" height="120" rx="6" fill="#ffffff" stroke="#009e73" stroke-width="4"/>
+<text x="624" y="266" fill="#1b1c20" font-weight="600">reciprocal ≥ 0.3794</text><text x="624" y="304" fill="#009e73">ours · paper, AI-refereed</text>
+<rect x="600" y="440" width="460" height="120" rx="6" fill="#ffffff" stroke="#e69f00" stroke-width="4" stroke-dasharray="10 8"/>
+<text x="624" y="486" fill="#1b1c20" font-weight="600">non-reciprocal ≥ 0.3466</text><text x="624" y="524" fill="#8a5f00">He’s · Lean</text>
+<rect x="600" y="20" width="460" height="120" rx="6" fill="none" stroke="#c4c2bb" stroke-width="3" stroke-dasharray="10 8"/>
+<text x="624" y="66" fill="#575a63" font-weight="600">shou: reciprocal ≥ 0.3723</text><text x="624" y="104" fill="#575a63">not ours · paper only</text>
+<rect x="1220" y="300" width="430" height="180" rx="6" fill="#ffffff" stroke="#1b1c20" stroke-width="4" stroke-dasharray="14 8"/>
+<text x="1244" y="350" fill="#1b1c20" font-weight="700">Row 7: (log 2)/2</text><text x="1244" y="392" fill="#575a63">every α</text><text x="1244" y="434" fill="#575a63">Lean: not assembled</text>
+</g>
+<g stroke="#1b1c20" stroke-width="3" fill="none">
+<path d="M225 140 V214"/><path d="M440 280 H594"/><path d="M440 500 H594"/><path d="M1060 280 C1140 280 1140 360 1214 360"/><path d="M1060 500 C1140 500 1140 420 1214 420"/>
+</g>
+<path d="M1060 80 C1140 80 1140 330 1214 330" stroke="#c4c2bb" stroke-width="3" stroke-dasharray="8 8" fill="none"/>
+</svg>
+<p class="src">RESULTS.md rows 1, 2, 6, 7 · lean/ASSEMBLY.md stage 2c · explore/PREPRINTS-CHECK.md</p>
+<img class="vo" src="/_blob/0151d54654bf2409491500bba12fdac0" data-video="/_blob/d6590e064025e186f963a27fbc7eb245" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+
+</section>
+
+<div class="lbl">9 · matches</div><section style="position:relative;width:1920px;height:1080px;box-sizing:border-box;overflow:hidden;outline:2px solid #999" id="matches">
+<div class="head"><p class="eyebrow">Honest comparison</p><h2>It matches the preprints; it does not beat them</h2></div>
+<table style="width:1664px; border-collapse:collapse;">
+<tr><th style="text-align:left; padding:12px; border-bottom:2px solid #1b1c20;">Route</th><th style="text-align:right; padding:12px; border-bottom:2px solid #1b1c20;">non-recip.</th><th style="text-align:right; padding:12px; border-bottom:2px solid #1b1c20;">recip.</th><th style="text-align:right; padding:12px; border-bottom:2px solid #1b1c20;">every α</th><th style="text-align:left; padding:12px; border-bottom:2px solid #1b1c20;">checked by</th></tr>
+<tr><td style="padding:12px; border-bottom:1px solid #d8d6cf;">He + shou</td><td style="text-align:right; padding:12px; border-bottom:1px solid #d8d6cf; font-family:IBM Plex Mono, monospace;">0.3466</td><td style="text-align:right; padding:12px; border-bottom:1px solid #d8d6cf; font-family:IBM Plex Mono, monospace;">0.3723</td><td style="text-align:right; padding:12px; border-bottom:1px solid #d8d6cf; font-family:IBM Plex Mono, monospace;">0.3466</td><td style="padding:12px; border-bottom:1px solid #d8d6cf;">AI referees</td></tr>
+<tr><td style="padding:12px; border-bottom:1px solid #d8d6cf;">He + Theorem J (row 7)</td><td style="text-align:right; padding:12px; border-bottom:1px solid #d8d6cf; font-family:IBM Plex Mono, monospace;">0.3466</td><td style="text-align:right; padding:12px; border-bottom:1px solid #d8d6cf; font-family:IBM Plex Mono, monospace;">0.3794</td><td style="text-align:right; padding:12px; border-bottom:1px solid #d8d6cf; font-family:IBM Plex Mono, monospace;">0.3466</td><td style="padding:12px; border-bottom:1px solid #d8d6cf;">Lean, when assembled</td></tr>
+</table>
+<p class="verdict">Same constant: He’s leg fixes it. What changes is how it is checked.</p>
+<p class="src">Values: n·log house(α) ≥ … · RESULTS.md rows 2, 6, 7 · explore/PREPRINTS-CHECK.md verdict</p>
+<img class="vo" src="/_blob/a1e019cf1db3c458c029cf0bc1b5e9c5" data-video="/_blob/a5ad8215e173841b3e124a70564f1c78" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+
+</section>
+
+<div class="lbl">10 · impact</div><section style="position:relative;width:1920px;height:1080px;box-sizing:border-box;overflow:hidden;outline:2px solid #999" id="impact">
+<div class="head"><p class="eyebrow">Why it is on the list, rated higher</p><h2>The value is the end-to-end machine check</h2></div>
+<div class="row" style="align-items:stretch;">
+<div class="card grey grow"><p class="tag">row 1 · Theorem J</p><p>A new capacity inequality, for specialists.</p></div>
+<div class="card grey grow"><p class="tag">row 2 · 0.3794</p><p>About 2% above shou’s 0.3723.</p></div>
+<div class="card ink grow"><p class="tag">row 7 · if finished</p><p>A 2019 constant doubled, kernel-checked end to end.</p></div>
+</div>
+<p class="verdict">Both preprints are unrefereed. With Lean, only the statement needs reading.</p>
+<p class="src">RESULTS.md “Show off” and last line · board row 7: impact “the field”, difficulty “hard” · PREPRINTS-CHECK.md §1</p>
+<img class="vo" src="/_blob/8cfce6cedc764b931bcc9b984acc98fd" data-video="/_blob/ef6f7dc6f2637e3030f94bbf69d84f17" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+
+</section>
+
+<div class="lbl">11 · area</div><section style="position:relative;width:1920px;height:1080px;box-sizing:border-box;overflow:hidden;outline:2px solid #999" id="area" class="dark">
+<div class="head"><p class="eyebrow">Part 2 · the wider area</p><h2>Four strands this work builds on</h2></div>
+<div class="row" style="align-items:stretch;">
+<div class="card grow"><h3>Algebraic integers near the circle</h3></div>
+<div class="card grow"><h3>Mahler measure and Lehmer’s problem</h3></div>
+<div class="card grow"><h3>Potential theory and capacity</h3></div>
+<div class="card grow"><h3>Formal verification in Lean</h3></div>
+</div>
+<div class="row" style="gap:24px; align-items:center;"><span class="link direct">direct link</span><p class="small">row 7, or its exact objects, are used there</p></div>
+<div class="row" style="gap:24px; align-items:center;"><span class="link area">through the area</span><p class="small">the field reaches it; row 7 itself does not</p></div>
+<img class="vo" src="/_blob/b637b6b341f7a67d05bc17fcd48dafba" data-video="/_blob/729f087ebaf8de63c83367d8ded0a4f0" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+
+</section>
+
+<div class="lbl">12 · entropy</div><section style="position:relative;width:1920px;height:1080px;box-sizing:border-box;overflow:hidden;outline:2px solid #999" id="entropy">
+<div class="head"><span class="link direct">direct link</span><h2>Dynamics: Mahler measure is entropy</h2></div>
+<p class="math">entropy of a toral automorphism A = log M(char. polynomial of A)</p>
+<div class="row" style="align-items:stretch;">
+<div class="card blue grow"><p class="tag">Yuzvinskii 1967 · Lind–Schmidt–Ward 1990</p><p>Lehmer’s problem is the question whether positive entropies of such maps are bounded away from zero.</p></div>
+<div class="card green grow"><p class="tag">our reading [Hand]</p><p>log house(α) is the fastest stretching rate. Row 7 would give it ≥ (log 2)/(2n) on the n-torus.</p></div>
+</div>
+<p class="src">Yuzvinskii, Sib. Math. J. 8 (1967) · Lind, Schmidt, Ward, Invent. Math. 101 (1990) · Everest, Ward, Heights of Polynomials and Entropy (1999)</p>
+<img class="vo" src="/_blob/29a5a74b5c4b7c7efa97a9f4319e146e" data-video="/_blob/3fb71e91fea0c83a7febcde8b2b496bf" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+
+</section>
+
+<div class="lbl">13 · othermaths</div><section style="position:relative;width:1920px;height:1080px;box-sizing:border-box;overflow:hidden;outline:2px solid #999" id="othermaths">
+<div class="head"><span class="link direct">direct link</span><h2>The same numbers turn up across mathematics</h2></div>
+<div class="tl">
+<div class="r"><p class="d">knots</p><p class="t">Mahler measure of the Alexander polynomial sets homology growth of covers.</p></div>
+<div class="r"><p class="d">surfaces</p><p class="t">Lehmer’s number 1.17628 is a pseudo-Anosov stretch factor.</p></div>
+<div class="r"><p class="d">Coxeter groups</p><p class="t">Salem numbers are their growth rates.</p></div>
+<div class="r"><p class="d">L-functions</p><p class="t">Mahler measures equal special L-values.</p></div>
+</div>
+<p class="src">Silver, Williams, Topology 41 (2002) · Leininger, Geom. Topol. 8 (2004) · McMullen, Publ. IHÉS 95 (2002) · Boyd, Exp. Math. 7 (1998); Deninger, JAMS 10 (1997)</p>
+<img class="vo" src="/_blob/0858357448749f3db6e156bd9b7b19e7" data-video="/_blob/a53a6879dbb8c27a2fc7bfb28475c689" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+
+</section>
+
+<div class="lbl">14 · factoring</div><section style="position:relative;width:1920px;height:1080px;box-sizing:border-box;overflow:hidden;outline:2px solid #999" id="factoring">
+<div class="head"><p class="eyebrow">Lattices and cryptography</p><h2>From Mahler measure to factoring, to lattices</h2></div>
+<div class="tl">
+<div class="r"><p class="d">1969</p><p class="t">Zassenhaus: factor integer polynomials via Hensel lifting.</p></div>
+<div class="r"><p class="d">1974</p><p class="t">Mignotte: Mahler measure bounds the coefficients of any factor. <span class="link direct">direct</span></p></div>
+<div class="r"><p class="d">1982</p><p class="t">Lenstra–Lenstra–Lovász: lattice reduction, invented to factor polynomials.</p></div>
+<div class="r"><p class="d">2024</p><p class="t">NIST FIPS 203: lattice key exchange over polynomial rings. <span class="link area">through the area</span></p></div>
+</div>
+<p class="src">Zassenhaus, J. Number Theory 1 (1969) · Mignotte, Math. Comp. 28 (1974) · Lenstra, Lenstra, Lovász, Math. Ann. 261 (1982) · NIST FIPS 203 (Aug 2024)</p>
+<img class="vo" src="/_blob/9602a20cf381b77f36b2562e081efb00" data-video="/_blob/a8ef644173b3f03d9a0b3b0ef792ab6f" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+
+</section>
+
+<div class="lbl">15 · stability</div><section style="position:relative;width:1920px;height:1080px;box-sizing:border-box;overflow:hidden;outline:2px solid #999" id="stability">
+<div class="head"><span class="link area">through the area · shared tools</span><h2>Roots inside the circle: stable filters and control</h2></div>
+<div class="row" style="align-items:stretch;">
+<div class="card grey grow"><p class="tag">Schur 1917 · Cohn 1922 · Jury 1964</p><p>All roots inside the unit disk: the digital filter is stable.</p></div>
+<div class="card orange grow"><p class="tag">in He’s lemma</p><p>G − DGD*: the Stein equation. 1/(1 − z<sub>j</sub>z̄<sub>k</sub>): the Pick matrix of H∞ control.</p></div>
+</div>
+<p class="verdict closed">Same matrices; no engineering result follows from row 7.</p>
+<p class="src">Schur, J. reine angew. Math. 147 (1917) · Jury, Theory and Application of the z-Transform (1964) · Pick, Math. Ann. 77 (1916) · Francis, A Course in H∞ Control Theory (1987) · lean/HE-LEG.md</p>
+<img class="vo" src="/_blob/dddf2dd4eb88c66d45953848d1742a74" data-video="/_blob/5421814abf8458aa6e6076e19cfce291" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+
+</section>
+
+<div class="lbl">16 · sequences</div><section style="position:relative;width:1920px;height:1080px;box-sizing:border-box;overflow:hidden;outline:2px solid #999" id="sequences">
+<div class="head"><span class="link area">through the area</span><h2>Flat ±1 polynomials: radar and communication codes</h2></div>
+<div class="row" style="align-items:stretch;">
+<div class="card grey grow"><p class="tag">the link</p><p>A ±1 sequence is flat on the unit circle exactly when its autocorrelation is low.</p></div>
+<div class="card grey grow"><p class="tag">the uses</p><p>Barker codes for radar pulse compression; Golay’s merit factor.</p></div>
+<div class="card grey grow"><p class="tag">the maths</p><p>Mahler measure and flatness of Littlewood polynomials.</p></div>
+</div>
+<p class="src">Barker (1953), in Communication Theory, Butterworth · Golay, IEEE Trans. Inf. Theory 23 (1977) · Borwein, Computational Excursions in Analysis and Number Theory (2002) · Borwein, Mossinghoff (2008), LMS Lecture Notes 352</p>
+<img class="vo" src="/_blob/928e304d65217ae9cc1618e4bf868ece" data-video="/_blob/3fa34ca40d1be499a7ba4c8b24c5306d" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+
+</section>
+
+<div class="lbl">17 · roots</div><section style="position:relative;width:1920px;height:1080px;box-sizing:border-box;overflow:hidden;outline:2px solid #999" id="roots">
+<div class="head"><span class="link area">through the area</span><h2>Roots crowd the circle: root-finding and rounding</h2></div>
+<div class="row" style="align-items:stretch;">
+<div class="card grey grow"><p class="tag">Erdős–Turán 1950</p><p>Roots of polynomials with small coefficients cluster near the unit circle, evenly in angle.</p></div>
+<div class="card grey grow"><p class="tag">Wilkinson 1963</p><p>Clustered roots move far under tiny changes in the coefficients.</p></div>
+<div class="card grey grow"><p class="tag">Bini–Robol 2014</p><p>Root-finders (MPSolve) need certified precision there.</p></div>
+</div>
+<p class="src">Erdős, Turán, Ann. of Math. 51 (1950) · Wilkinson, Rounding Errors in Algebraic Processes (1963) · Bini, Robol, J. Comput. Appl. Math. 272 (2014)</p>
+<img class="vo" src="/_blob/de5da3dbc51902f6c67041be79dff86a" data-video="/_blob/ee51948fbb0c04b76520aff1132ab036" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+
+</section>
+
+<div class="lbl">18 · capacity</div><section style="position:relative;width:1920px;height:1080px;box-sizing:border-box;overflow:hidden;outline:2px solid #999" id="capacity">
+<div class="head"><span class="link direct">direct link · Theorem J is a capacity inequality</span><h2>Capacity: from electrostatics to iterative solvers</h2></div>
+<div class="tl">
+<div class="r"><p class="d">1923–24</p><p class="t">Fekete, Szegő: transfinite diameter equals capacity.</p></div>
+<div class="r"><p class="d">1951</p><p class="t">Pólya–Szegő: capacity bounds for conductors in physics.</p></div>
+<div class="r"><p class="d">1998</p><p class="t">Driscoll–Toh–Trefethen: capacity sets the speed of GMRES and conjugate gradients.</p></div>
+<div class="r"><p class="d">2014</p><p class="t">Dubinin: condenser capacities, the bound Theorem J refines.</p></div>
+</div>
+<p class="src">Fekete, Math. Z. 17 (1923) · Szegő, Math. Z. 21 (1924) · Pólya, Szegő, Isoperimetric Inequalities in Mathematical Physics (1951) · Driscoll, Toh, Trefethen, SIAM Rev. 40 (1998) · Dubinin, Birkhäuser (2014)</p>
+<img class="vo" src="/_blob/fdca23bf69a06384c480bc0832bb3385" data-video="/_blob/cb4641ccfc1214df8a96bff9e101c84a" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+
+</section>
+
+<div class="lbl">19 · quasi</div><section style="position:relative;width:1920px;height:1080px;box-sizing:border-box;overflow:hidden;outline:2px solid #999" id="quasi">
+<div class="head"><span class="link area">through the area</span><h2>Pisot numbers and quasicrystals</h2></div>
+<div class="row" style="align-items:stretch;">
+<div class="card grey grow"><p class="tag">Pisot 1938</p><p>An algebraic integer above 1 whose other conjugates lie inside the circle.</p></div>
+<div class="card grey grow"><p class="tag">Bombieri–Taylor 1986</p><p>Tilings that inflate by a Pisot number, such as the golden ratio, diffract in sharp peaks.</p></div>
+<div class="card grey grow"><p class="tag">Shechtman 1984</p><p>Quasicrystals observed; Nobel Prize in Chemistry 2011.</p></div>
+</div>
+<p class="src">Pisot, Ann. Sc. Norm. Pisa (1938) · Bombieri, Taylor, J. Physique Colloq. 47 (1986) · Shechtman et al., Phys. Rev. Lett. 53 (1984) · nobelprize.org, Chemistry 2011</p>
+<img class="vo" src="/_blob/3a2c3030474aaeb2ff8fe9dc40a0e3e3" data-video="/_blob/4047b6eafe4edd865a2c3e5c9de767d6" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+
+</section>
+
+<div class="lbl">20 · lean</div><section style="position:relative;width:1920px;height:1080px;box-sizing:border-box;overflow:hidden;outline:2px solid #999" id="lean">
+<div class="head"><span class="link direct">direct link · the method row 7 uses</span><h2>Formal verification: checked by a kernel, not a referee</h2></div>
+<div class="tl">
+<div class="r"><p class="d">1994</p><p class="t">Intel’s division bug; floating point is then proved in HOL Light.</p></div>
+<div class="r"><p class="d">2009</p><p class="t">seL4 operating-system kernel and CompCert C compiler verified.</p></div>
+<div class="r"><p class="d">2017</p><p class="t">Flyspeck: Kepler’s sphere-packing proof checked.</p></div>
+<div class="r"><p class="d">2021</p><p class="t">Lean 4; Mathlib, the library row 7 builds on.</p></div>
+</div>
+<p class="src">Harrison, J. Univ. Comput. Sci. 13 (2007) · Klein et al., SOSP (2009) · Leroy, CACM 52 (2009) · Hales et al., Forum Math. Pi 5 (2017) · de Moura, Ullrich, CADE-28 (2021) · mathlib, CPP (2020)</p>
+<img class="vo" src="/_blob/3d00ececda58e31d7c6988be1025ac39" data-video="/_blob/d09d16370280f2f45ec49a05e649a0e0" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+
+</section>
+
+<div class="lbl">21 · honest</div><section style="position:relative;width:1920px;height:1080px;box-sizing:border-box;overflow:hidden;outline:2px solid #999" id="honest" class="dark">
+<div class="head"><p class="eyebrow">Summary</p><h2>What finishing row 7 would change</h2></div>
+<div class="tl">
+<div class="r"><p class="d" style="color:#a2a4ac;">Lean</p><p class="t">A doubled constant, machine-checked end to end.</p></div>
+<div class="r"><p class="d" style="color:#a2a4ac;">dynamics</p><p class="t">A lower bound on stretching rates of torus maps; already claimed on paper.</p></div>
+<div class="r"><p class="d" style="color:#a2a4ac;">capacity</p><p class="t">Theorem J, a new inequality; applied use not shown.</p></div>
+<div class="r"><p class="d" style="color:#a2a4ac;">elsewhere</p><p class="t">Crypto, filters, codes, roots, quasicrystals: unchanged.</p></div>
+</div>
+<p class="lead">No human expert has checked any of this.</p>
+<p class="src">RESULTS.md · lean/ASSEMBLY.md · slides 12–20</p>
+<img class="vo" src="/_blob/3f72687890ce69e9e7a6bb38a6332778" data-video="/_blob/de435b5471a5fa7295c34d8d5e27f778" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+
+</section>
+</body></html>

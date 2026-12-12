@@ -1,0 +1,98 @@
+[
+ [
+  "Board - Layout Keeper",
+  "Opus",
+  "Owns the layout and the Record frame: archive labels, duplicates, live status",
+  "the board, page 1"
+ ],
+ [
+  "Board - Record Race Mockup",
+  "Opus",
+  "Animated bar race and line race of the day's record",
+  "a new frame next to Record"
+ ],
+ [
+  "Board - Lean and Plan Frames",
+  "Opus",
+  "Lean, plan spine, strategy, map, value-spaces frames",
+  "the board, page 1"
+ ],
+ [
+  "Board - Findings Frame",
+  "Opus",
+  "Findings on the new log scale, with anchors and a filter, in one scrolling frame",
+  "the board, page 1"
+ ],
+ [
+  "Board - Research Page Frames",
+  "Opus",
+  "The six frames on the research page",
+  "the board, page 2"
+ ],
+ [
+  "Paper - Add Dimitrov Lead",
+  "Opus",
+  "Rebuilding the paper around the Dimitrov conjecture",
+  "`paper/`, paper page"
+ ],
+ [
+  "Dubinin - Find the Sources",
+  "Opus",
+  "Open copies of the two paywalled Dubinin sources",
+  "`explore/DUBININ-SOURCES.md`"
+ ],
+ [
+  "Dimitrov - Circle Inequality",
+  "Opus",
+  "Proving the inequality that would improve Dimitrov's constant",
+  "`explore/SN-ATTEMPT.md`"
+ ],
+ [
+  "Dimitrov - Any Provable Gain",
+  "Opus",
+  "Any constant above 0.1733 that can be proved completely",
+  "`explore/PROVABLE-GAIN.md`"
+ ],
+ [
+  "Dimitrov - Referee the Proof",
+  "Opus",
+  "Line-by-line referee of the claimed proof → `explore/REFEREE-SN.md`",
+  null
+ ],
+ [
+  "Dimitrov - Break It Numerically",
+  "Opus",
+  "Tries to break the claimed inequality with numbers → `explore/STRESS-SN.md`",
+  null
+ ],
+ [
+  "Docs - Refresh HANDOFF and STRATEGY",
+  "Opus",
+  "Brings both files up to tonight",
+  null
+ ],
+ [
+  "Rethink 2 - Plan and Workflow",
+  "Opus",
+  "Challenges plan and workflow → `rethink/RETHINK-2.md`",
+  null
+ ],
+ [
+  "Board - Move Explanations Aside",
+  "Opus",
+  "Explanations out of frames; two groups left",
+  null
+ ],
+ [
+  "Decks - Kokoro Voice",
+  "Opus",
+  "Kokoro voice on the results deck",
+  null
+ ],
+ [
+  "Board - Record Topics PCA",
+  "Opus",
+  "Five categories and a PCA picture of the record's topics",
+  "a frame next to Record"
+ ]
+]

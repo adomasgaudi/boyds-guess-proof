@@ -1,0 +1,12 @@
+<section id="proved" class="std">
+<p class="eyebrow">Evidence</p>
+<h2>What is proved, and how it was checked</h2>
+<table class="ev"><tr><th>how</th><th>what</th></tr>
+<tr><td>Lean 4 + Mathlib, no sorry</td><td>conj (the change of variables); two_step (the identity); for every p in [0, 1] and every start in [0, 1]: below_threshold (p ≤ ¾ converges to x*), above_threshold (¾ &lt; p ≤ 1 ends in the 2-cycle), classical_liar_low / high (p = 1 phases)</td></tr>
+<tr><td>On paper</td><td>the p = 1 cycle is superattracting; the truth-teller is z ↦ z² with the unit circle as Julia set</td></tr>
+<tr><td>Computed</td><td>200 starts × 13 values of p, no disagreement with the theorems; next doubling at p ≈ 1.2496 (theory 1.25), outside [0, 1]</td></tr></table>
+
+<p class="foot">One file, lean/GodelMonodromy/ProductLiar.lean. Axioms: propext, Classical.choice, Quot.sound. Caveat: statements and proofs were written by the same session; no independent check yet.</p>
+<img class="vo" src="/_blob/4bf41371d45e5f642fc0195938582fdd" data-video="/_blob/e9ffa323fe0a0d788948ab0b48ecf590" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+<aside>Here is the evidence, sorted by how much to trust it. The strongest tier is Lean, a proof assistant whose kernel checks every logical step. The file ProductLiar dot lean proves the change of variables, the two-step identity, and the full convergence picture: for every bias p between zero and one and every starting value between zero and one, below three quarters revision converges to the consistent value, above three quarters it ends in the 2-cycle, and at p equals one it lands in the false-true oscillation in a phase decided by one over phi. There is no sorry, meaning no step was skipped, and only the three standard axioms are used. Two facts are proved on paper only: the superattraction and the truth-teller's circle. And numerical runs agree with all of it. One honest caveat: the same session wrote the statements and the proofs, so nobody independent has yet checked that the statements say what we claim.</aside>
+</section>

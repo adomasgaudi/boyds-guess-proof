@@ -1,0 +1,551 @@
+{
+ "groups": [
+  {
+   "id": "ver",
+   "name": "Veritasium",
+   "short": "Veritasium",
+   "kind": "channel"
+  },
+  {
+   "id": "vs",
+   "name": "Vsauce",
+   "short": "Vsauce",
+   "kind": "channel"
+  },
+  {
+   "id": "np",
+   "name": "Numberphile",
+   "short": "Numberphile",
+   "kind": "channel"
+  },
+  {
+   "id": "pbs",
+   "name": "PBS Space Time",
+   "short": "PBS Space Time",
+   "kind": "channel"
+  },
+  {
+   "id": "mp",
+   "name": "MinutePhysics",
+   "short": "MinutePhysics",
+   "kind": "channel"
+  },
+  {
+   "id": "3b",
+   "name": "3Blue1Brown",
+   "short": "3Blue1Brown",
+   "kind": "channel"
+  },
+  {
+   "id": "rb",
+   "name": "Richard Behiel",
+   "short": "Behiel",
+   "kind": "channel"
+  },
+  {
+   "id": "sc",
+   "name": "ScienceClic",
+   "short": "ScienceClic",
+   "kind": "channel"
+  },
+  {
+   "id": "ours",
+   "name": "Ours (decks and videos)",
+   "short": "Ours",
+   "kind": "ours"
+  },
+  {
+   "id": "bad",
+   "name": "More bad examples (user-supplied)",
+   "short": "Bad examples",
+   "kind": "bad"
+  }
+ ],
+ "criteria": [
+  {
+   "id": "wpm",
+   "name": "Speaking rate",
+   "short": "wpm",
+   "type": "objective",
+   "unit": "words/min",
+   "better": "mid",
+   "target": "150–200 with pictures in step",
+   "how": "Spoken words ÷ minutes of video (captions for YouTube; narration words ÷ rendered clip time for ours).",
+   "why": "Guo, Kim & Rubin (2014, 6.9 million edX sessions): engagement rose with speaking rate, up to twofold; speakers at 145–165 wpm were the least energetic; slow speech (under 130) held viewers only when the instructor was writing continuously."
+  },
+  {
+   "id": "sent_mean",
+   "name": "Mean sentence length",
+   "short": "sent len",
+   "type": "objective",
+   "unit": "words",
+   "better": "mid",
+   "target": "12–20",
+   "how": "Words ÷ sentences, from punctuated captions or the narration file. Empty when only unpunctuated auto-captions exist.",
+   "why": "Speech that is all short sentences sounds like a list; all long ones cannot be parsed by ear."
+  },
+  {
+   "id": "sent_cv",
+   "name": "Sentence-length variety",
+   "short": "sent variety",
+   "type": "objective",
+   "unit": "SD ÷ mean",
+   "better": "high",
+   "how": "Standard deviation of sentence length divided by the mean.",
+   "why": "Natural speech mixes a four-word jab with a thirty-word run. Uniform length is the measurable part of 'weird cadence'."
+  },
+  {
+   "id": "short_pct",
+   "name": "Very short sentences",
+   "short": "short %",
+   "type": "objective",
+   "unit": "% of sentences",
+   "better": "mid",
+   "target": "10–25",
+   "how": "Share of sentences with five words or fewer.",
+   "why": "A few short sentences punch. A script made mostly of them reads as staccato."
+  },
+  {
+   "id": "q_per_min",
+   "name": "Questions asked",
+   "short": "questions/min",
+   "type": "objective",
+   "unit": "per min",
+   "better": "high",
+   "how": "Sentences ending in a question mark ÷ minutes.",
+   "why": "A question opens an information gap the viewer wants closed (Loewenstein 1994). Vsauce and Veritasium run on them."
+  },
+  {
+   "id": "t_first_q",
+   "name": "Time to first question",
+   "short": "first Q",
+   "type": "objective",
+   "unit": "s",
+   "better": "low",
+   "how": "Seconds from the start to the end of the first question.",
+   "why": "Retention is decided in the first 15–30 seconds; a question is the cheapest hook."
+  },
+  {
+   "id": "you_rate",
+   "name": "Talks to you",
+   "short": "you/100w",
+   "type": "objective",
+   "unit": "per 100 words",
+   "better": "high",
+   "how": "Count of you, your, you're, yourself per 100 spoken words.",
+   "why": "Personalization principle: conversational second-person wording beats formal wording (Mayer; Ginns et al. 2013 meta-analysis)."
+  },
+  {
+   "id": "i_rate",
+   "name": "A person is speaking",
+   "short": "I-we/100w",
+   "type": "objective",
+   "unit": "per 100 words",
+   "better": "high",
+   "how": "Count of I, me, my, we, us, our, let's per 100 spoken words.",
+   "why": "A visible narrator with opinions and a history is a social cue; learners work harder for a person than for a voice-over (social agency theory)."
+  },
+  {
+   "id": "turn_rate",
+   "name": "Turns (but, however, actually)",
+   "short": "turns/100w",
+   "type": "objective",
+   "unit": "per 100 words",
+   "better": "high",
+   "how": "Count of but, however, yet, except, although, actually, instead, 'turns out', 'and yet' per 100 words.",
+   "why": "Stories move on 'but' and 'therefore', not 'and then' (the Parker–Stone rule; Olson's And-But-Therefore). A turn is a small surprise."
+  },
+  {
+   "id": "cause_rate",
+   "name": "Because and so",
+   "short": "cause/100w",
+   "type": "objective",
+   "unit": "per 100 words",
+   "better": "high",
+   "how": "Count of because, so, therefore, 'which means', 'that's why', since, hence, thus per 100 words.",
+   "why": "Causal links are what make text an explanation rather than a list of facts (coherence research; Graesser)."
+  },
+  {
+   "id": "imagine_rate",
+   "name": "Imagine and like",
+   "short": "imagine/100w",
+   "type": "objective",
+   "unit": "per 100 words",
+   "better": "high",
+   "how": "Count of imagine, picture, suppose, 'think of', 'let's say', 'as if', like, pretend, 'what if' per 100 words.",
+   "why": "Markers of analogy and thought experiment: the speaker is building the idea in the viewer's head from something familiar."
+  },
+  {
+   "id": "fk_grade",
+   "name": "Reading grade (Flesch–Kincaid)",
+   "short": "FK grade",
+   "type": "objective",
+   "unit": "grade",
+   "better": "low",
+   "how": "0.39 × words/sentence + 11.8 × syllables/word − 15.59.",
+   "why": "Spoken explanation should sit near grade 6–9 even for hard topics; the difficulty belongs in the idea, not the wording."
+  },
+  {
+   "id": "long_pct",
+   "name": "Long words",
+   "short": "long words %",
+   "type": "objective",
+   "unit": "% of words",
+   "better": "low",
+   "how": "Share of words with three or more syllables.",
+   "why": "A proxy for jargon density (the Gunning fog ingredient)."
+  },
+  {
+   "id": "year_rate",
+   "name": "Dates named",
+   "short": "years/10min",
+   "type": "objective",
+   "unit": "per 10 min",
+   "better": "high",
+   "how": "Four-digit years (1000–2029) or spoken year phrases per 10 minutes.",
+   "why": "A proxy for how much history carries the explanation."
+  },
+  {
+   "id": "slop_rate",
+   "name": "Set-piece phrases",
+   "short": "set-piece/100 sent",
+   "type": "objective",
+   "unit": "per 100 sentences",
+   "better": "low",
+   "how": "Regex hits per 100 sentences: 'not X, but Y' and 'isn't just'; colon-then-reveal; announcers ('here is the', 'this is where'); one-to-three-word fragments; sentences opening with 'And that'/'So this'; stock words (crucial, profound, elegant, remarkable, landscape, tapestry, journey, delve, testament, quietly, simply put); three-item lists. Per-pattern counts are in measured.json.",
+   "why": "The usual list of generated-text tics. Finding: it does not separate our decks from the channels, because fluent speakers use the same devices. Only the colon-then-reveal is ours alone (3–10 per 100 sentences against 0–1). What marks our scripts is what is missing: see the next three rows."
+  },
+  {
+   "id": "contr_rate",
+   "name": "Contractions",
+   "short": "contractions/100w",
+   "type": "objective",
+   "unit": "per 100 words",
+   "better": "high",
+   "how": "Count of n't, 're, 've, 'll, 'd, 'm and it's/that's/there's/what's/let's/here's per 100 words.",
+   "why": "People talking contract. Zero contractions is the clearest single marker of text written to be read, then spoken by a machine."
+  },
+  {
+   "id": "spoken_rate",
+   "name": "Spoken-thought markers",
+   "short": "spoken/100w",
+   "type": "objective",
+   "unit": "per 100 words",
+   "better": "high",
+   "how": "Count of well, okay, you know, I mean, kind of, sort of, basically, really, pretty, just, of course, oh, hey, wow, anyway, in fact, maybe, probably, I guess, I think, seems per 100 words.",
+   "why": "Hedges and asides show a mind weighing what it says. They are the audible part of 'a person is thinking this now' (voice and personalization principles)."
+  },
+  {
+   "id": "conj_open",
+   "name": "Sentences that lean on the last one",
+   "short": "And/But/So %",
+   "type": "objective",
+   "unit": "% of sentences",
+   "better": "high",
+   "how": "Share of sentences that open with And, But, So, Now, Well, Or, Because, Then, Okay.",
+   "why": "In speech, sentences are chained: each opens by saying how it follows from the one before. Without the links, a script is a row of separate claims."
+  },
+  {
+   "id": "scene_change",
+   "name": "Picture changes",
+   "short": "picture change %",
+   "type": "objective",
+   "unit": "% of 10 s steps",
+   "better": "none",
+   "how": "Share of 10-second steps in which the frame changes noticeably (mean grey-level difference above 8 of 255 on a 16×9 thumbnail). YouTube: public storyboard thumbnails. Ours: frames from the rendered mp4 videos. Not measured for slide decks.",
+   "why": "Context, not a target. Moving pictures help when the idea moves (signaling, segmenting; Guo et al. 2014 found slow speech held viewers only with continuous drawing). But one rich, computed image held still while the voice walks the eye through it can do more than a new picture every ten seconds: the user judged our slowest-changing video (10%) the best visually. Read this together with Visual depth and Picture made from real data, not on its own."
+  },
+  {
+   "id": "dur_min",
+   "name": "Length",
+   "short": "min",
+   "type": "objective",
+   "unit": "min",
+   "better": "",
+   "how": "Total running time.",
+   "why": "Context for the other numbers."
+  },
+  {
+   "id": "sec_visual",
+   "name": "Seconds per visual change",
+   "short": "s/visual",
+   "type": "objective",
+   "unit": "s",
+   "better": "none",
+   "how": "Ours: clip seconds ÷ on-screen cue steps (decks) or ÷ lines (videos). YouTube: running time ÷ visual changes detected in the public storyboard thumbnails, where measured.",
+   "why": "Context, not a target: a short value means many cuts, not good pictures. See Picture changes."
+  },
+  {
+   "id": "screen_words",
+   "name": "Words on screen per slide",
+   "short": "screen words",
+   "type": "objective",
+   "unit": "words",
+   "better": "low",
+   "how": "Visible text words ÷ slides (ours only).",
+   "why": "Redundancy principle: people learn worse when they must read text while hearing narration."
+  },
+  {
+   "id": "hook",
+   "name": "Hook",
+   "short": "hook",
+   "type": "subjective",
+   "better": "high",
+   "how": "0 = opens on a definition or the title. 3 = states a question, but an expert's question. 5 = within 20 s the viewer has a concrete puzzle, object or claim they want resolved and believe they can follow.",
+   "why": "Information-gap theory: curiosity needs a gap that is visible and looks closable (Loewenstein 1994). YouTube's own guidance puts the retention cliff in the first 30 s."
+  },
+  {
+   "id": "stakes",
+   "name": "Why care",
+   "short": "stakes",
+   "type": "subjective",
+   "better": "high",
+   "how": "0 = never says why anyone would care. 3 = says it matters to specialists. 5 = the viewer knows what is at stake for a person, a field or the world, and it is renewed through the video.",
+   "why": "Situational interest needs relevance or value (Hidi & Renninger 2006); screenwriting calls it stakes."
+  },
+  {
+   "id": "audience",
+   "name": "Audience model",
+   "short": "audience",
+   "type": "subjective",
+   "better": "high",
+   "how": "0 = uses terms the stated audience cannot know, or explains what they already know. 3 = defines terms but in the expert's order. 5 = every step starts from something the viewer already has; nothing is skipped and nothing is belaboured.",
+   "why": "Curse of knowledge; pre-training principle; Sanderson's 'write for a specific person you know'."
+  },
+  {
+   "id": "misconception",
+   "name": "Misconception first",
+   "short": "misconception",
+   "type": "subjective",
+   "better": "high",
+   "how": "0 = states only the correct view. 3 = mentions a wrong idea in passing. 5 = lets the viewer commit to the natural wrong answer, then breaks it, and the right idea arrives as the repair.",
+   "why": "Muller's PhD (Sydney, 2008): students rated a clear exposition as easier and clearer but barely improved; versions that voiced the common wrong idea first scored higher on the post-test (thesis: 9.1 against 6.8 of 26 in one experiment; Muller's own talk quotes about 11 against 6.3) and took more mental effort."
+  },
+  {
+   "id": "story",
+   "name": "Story",
+   "short": "story",
+   "type": "subjective",
+   "better": "high",
+   "how": "0 = a list of results. 3 = a sequence with a beginning and an end. 5 = someone wants something, is blocked, tries, fails, and the idea is what resolves it; scenes are joined by 'but' and 'therefore'.",
+   "why": "Narrative transportation raises attention, recall and belief change (Green & Brock 2000; Dahlstrom 2014 on narrative in science communication)."
+  },
+  {
+   "id": "history",
+   "name": "History and people",
+   "short": "history",
+   "type": "subjective",
+   "better": "high",
+   "how": "0 = no people. 3 = names and dates attached to results. 5 = we see what a real person believed, why it was reasonable, and what forced the change.",
+   "why": "Shows how the idea was actually reached, which is the path a newcomer must also walk; also the user's own rule."
+  },
+  {
+   "id": "intuition",
+   "name": "Intuition before formalism",
+   "short": "intuition",
+   "type": "subjective",
+   "better": "high",
+   "how": "0 = definition first, picture never. 3 = picture offered after the formal statement. 5 = the viewer could have guessed the result from the picture before it is stated.",
+   "why": "Concreteness fading (Fyfe et al. 2014); Sanderson: motivate the definition by the problem it solves."
+  },
+  {
+   "id": "examples",
+   "name": "Concrete examples",
+   "short": "examples",
+   "type": "subjective",
+   "better": "high",
+   "how": "0 = none. 3 = one worked case with real numbers. 5 = every abstract claim is first met as a specific case you can check by hand, including one that fails.",
+   "why": "Worked-example effect (Sweller); examples and non-examples define a concept's edge."
+  },
+  {
+   "id": "visuals",
+   "name": "Picture matches the words",
+   "short": "visuals",
+   "type": "subjective",
+   "better": "high",
+   "how": "0 = static slide while the voice talks about something else. 3 = the right picture is on screen when it is said. 5 = the thing being said is the thing on screen at that moment: it moves when the idea moves and holds still while the viewer is meant to look; nothing else competes. A still picture is not penalised if the voice is walking the eye through it.",
+   "why": "Temporal and spatial contiguity, signaling, coherence, redundancy (Mayer); the largest and most replicated effects in multimedia learning."
+  },
+  {
+   "id": "craft",
+   "name": "Beauty and craft",
+   "short": "craft",
+   "type": "subjective",
+   "better": "high",
+   "how": "0 = default slides: bullet text, clip art, inconsistent colours. 3 = clean and consistent: one palette, readable type, nothing ugly, but forgettable. 5 = a frame you would pause on for its own sake: considered colour and light, a held visual style, motion with weight; the image is beautiful and the beauty belongs to the mathematics.",
+   "why": "Aesthetic quality raises perceived quality and attention before any content lands (the aesthetic-usability effect, Kurosu & Kashimura 1995; Tractinsky 2000). In maths explainers it is also the promise that the subject is worth looking at."
+  },
+  {
+   "id": "real_data",
+   "name": "Picture made from real data",
+   "short": "real data",
+   "type": "subjective",
+   "better": "high",
+   "how": "0 = decoration: stock images, icons, words in boxes. 3 = schematic diagrams drawn by hand to illustrate the idea. 5 = the main pictures are computed from the actual mathematics (real roots, real orbits, real measured data), so looking closely shows true structure the narration did not mention.",
+   "why": "A computed picture cannot lie about the object, and it carries more than the script says: viewers can find structure for themselves. 3Blue1Brown, ScienceClic and Numberphile’s live Mandelbrot all run on this."
+  },
+  {
+   "id": "depth",
+   "name": "Visual depth",
+   "short": "depth",
+   "type": "subjective",
+   "better": "high",
+   "how": "0 = every picture is used once and forgotten. 3 = a recurring diagram the video returns to. 5 = one strong image that keeps rewarding attention: it is introduced early, each new idea is a new way of reading it, and by the end the viewer sees more in the same picture than at the start.",
+   "why": "One picture, built once and read many ways, costs the viewer little per new idea (see VIDEO-QUALITY-ANALYSIS §3: the winding machine, the lighthouse lake, the moving grid). It is what makes a video feel deep rather than long."
+  },
+  {
+   "id": "one_idea",
+   "name": "One idea at a time",
+   "short": "one idea",
+   "type": "subjective",
+   "better": "high",
+   "how": "0 = several new terms per sentence. 3 = one idea per slide but each given equal time. 5 = one new idea per beat, hard ideas get more time and a pause, easy ones are passed quickly.",
+   "why": "Cognitive load theory: working memory holds about four new elements; segmenting principle."
+  },
+  {
+   "id": "connections",
+   "name": "Connections to other fields and the world",
+   "short": "connections",
+   "type": "subjective",
+   "better": "high",
+   "how": "0 = stays inside its own notation. 3 = names a neighbouring field. 5 = the idea is shown at work somewhere the viewer already cares about (a physical system, another branch of maths, a device, a famous problem).",
+   "why": "Prior-knowledge hooks make new ideas stick (elaboration, transfer); the user's explicit complaint about the Boyd deck."
+  },
+  {
+   "id": "voice",
+   "name": "Sentence quality",
+   "short": "voice",
+   "type": "subjective",
+   "better": "high",
+   "how": "0 = generic, could be about any topic; metaphors that do not map to anything. 3 = correct and plain but flat. 5 = sounds like one specific person thinking aloud: specific nouns, earned asides, rhythm that follows the thought.",
+   "why": "Voice principle and personalization (Mayer); the user's 'AI-slop sentences'."
+  },
+  {
+   "id": "human",
+   "name": "Human presence",
+   "short": "human",
+   "type": "subjective",
+   "better": "high",
+   "how": "0 = synthetic voice, no speaker identity. 3 = human voice-over, no personality. 5 = a person on screen or unmistakably present, reacting, doubting, enjoying it.",
+   "why": "Voice and embodiment principles; parasocial trust is why viewers return to a channel."
+  },
+  {
+   "id": "surprise",
+   "name": "Surprise",
+   "short": "surprise",
+   "type": "subjective",
+   "better": "high",
+   "how": "0 = nothing unexpected. 3 = a surprising fact stated. 5 = the viewer predicts, is wrong, and the video makes the wrongness felt.",
+   "why": "Prediction error drives memory and curiosity (Berlyne; Kang et al. 2009)."
+  },
+  {
+   "id": "payoff",
+   "name": "Payoff",
+   "short": "payoff",
+   "type": "subjective",
+   "better": "high",
+   "how": "0 = ends on a status table or 'more work needed'. 3 = restates the result. 5 = the opening question is answered, the answer reframes the opening, and one line is worth repeating to a friend.",
+   "why": "Closing the gap opened by the hook is the reward; peak-end rule for how the whole is remembered."
+  },
+  {
+   "id": "engage",
+   "name": "Makes you think",
+   "short": "engage",
+   "type": "subjective",
+   "better": "high",
+   "how": "0 = viewer is only told. 3 = rhetorical questions. 5 = the viewer is asked to predict, pause or choose, and the answer depends on it.",
+   "why": "Generative learning (Fiorella & Mayer 2016); Muller: mental effort, not felt clarity, predicts learning."
+  },
+  {
+   "id": "coherence",
+   "name": "Nothing extra",
+   "short": "coherence",
+   "type": "subjective",
+   "better": "high",
+   "how": "0 = status labels, caveats, file names and side results interrupt the line. 3 = some detours. 5 = every sentence serves the one question; caveats are placed where they change the meaning.",
+   "why": "Coherence principle: interesting but irrelevant material lowers learning (seductive details)."
+  }
+ ],
+ "presets": [
+  {
+   "name": "Headline",
+   "x": "contr_rate",
+   "y": "overall",
+   "size": "",
+   "color": "group",
+   "note": "How spoken the script is against the overall score"
+  },
+  {
+   "name": "Clear and interesting",
+   "x": "intuition",
+   "y": "hook",
+   "size": "",
+   "color": "group",
+   "note": "Intuition against hook"
+  },
+  {
+   "name": "Cadence",
+   "x": "wpm",
+   "y": "sent_cv",
+   "note": "Speaking rate against sentence variety"
+  },
+  {
+   "name": "Opening",
+   "x": "t_first_q",
+   "y": "hook",
+   "note": "How fast a question arrives"
+  },
+  {
+   "name": "Written or spoken",
+   "x": "contr_rate",
+   "y": "conj_open",
+   "size": "you_rate",
+   "note": "Contractions, linked sentences, second person"
+  },
+  {
+   "name": "Set-piece phrases",
+   "x": "slop_rate",
+   "y": "voice",
+   "note": "The usual tic list against sentence quality: it does not separate the groups"
+  },
+  {
+   "name": "Why care",
+   "x": "connections",
+   "y": "stakes",
+   "note": "Connections against stakes"
+  },
+  {
+   "name": "Conversation",
+   "x": "you_rate",
+   "y": "q_per_min",
+   "size": "i_rate",
+   "note": "Second person, questions, first person"
+  },
+  {
+   "name": "Story engine",
+   "x": "turn_rate",
+   "y": "story",
+   "note": "Turns per 100 words against story score"
+  },
+  {
+   "name": "Picture and voice",
+   "x": "scene_change",
+   "y": "wpm",
+   "note": "How often the picture changes against speaking rate"
+  },
+  {
+   "name": "Pictures",
+   "x": "real_data",
+   "y": "craft",
+   "size": "depth",
+   "color": "group",
+   "note": "Computed or decorative, against beauty; dot size is visual depth"
+  },
+  {
+   "name": "Picture change is not the goal",
+   "x": "scene_change",
+   "y": "visual_mean",
+   "note": "How often the picture changes against the four picture scores: the two do not go together"
+  }
+ ]
+}

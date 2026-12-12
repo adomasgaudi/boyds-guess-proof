@@ -1,0 +1,13 @@
+sanity n=2 c=0.7: tips match log(2-c), log(2+c) to 4.4e-16
+sanity n=3 c=-0.4: tips match log(2-c), log(2+c) to 1.3e-15
+sanity n=5 c=1.2: tips match log(2-c), log(2+c) to 7.5e-15
+n=2 b=0.5: logcap(K_alt) = -0.5815754049 (closed form -0.5815754049), |grad| = 1.1e-13, Hessian eigenvalues (in q): -0.14156 -0.08051 -0.08000
+n=2 b=0.9: logcap(K_alt) = -0.3964837579 (closed form -0.3964837579), |grad| = 8.3e-14, Hessian eigenvalues (in q): -0.13808 -0.13055 -0.12362
+n=3 b=0.5: logcap(K_alt) = -0.4228371085 (closed form -0.4228371085), |grad| = 8.3e-10, Hessian eigenvalues (in q): -0.06956 -0.06956 -0.02198 -0.02198 -0.02195
+n=3 b=0.9: logcap(K_alt) = -0.2795837181 (closed form -0.2795837181), |grad| = 4.6e-10, Hessian eigenvalues (in q): -0.06406 -0.06406 -0.05574 -0.05574 -0.05419
+n=4 b=0.5: logcap(K_alt) = -0.3314174348 (closed form -0.3314174348), |grad| = 3.0e-10, Hessian eigenvalues (in q): -0.04599 -0.04599 -0.04245 -0.00692 -0.00692 -0.00692 -0.00692
+n=4 b=0.9: logcap(K_alt) = -0.2204572301 (closed form -0.2204572301), |grad| = 3.8e-10, Hessian eigenvalues (in q): -0.03731 -0.03731 -0.03490 -0.03105 -0.03035 -0.03035 -0.02990
+n=5 b=0.5: logcap(K_alt) = -0.2711045405 (closed form -0.2711045405), |grad| = 9.6e-11, Hessian eigenvalues (in q): -0.03432 -0.03432 -0.03086 -0.03086 -0.00235 -0.00235 -0.00235 -0.00235 -0.00235
+n=5 b=0.9: logcap(K_alt) = -0.1844504433 (closed form -0.1844504433), |grad| = 3.0e-10, Hessian eigenvalues (in q): -0.02444 -0.02444 -0.02265 -0.02265 -0.01919 -0.01919 -0.01884 -0.01884 -0.01867
+n=6 b=0.5: logcap(K_alt) = -0.2284650291 (closed form -0.2284650291), |grad| = 3.0e-11, Hessian eigenvalues (in q): -0.02686 -0.02686 -0.02402 -0.02402 -0.02317 -0.00084 -0.00084 -0.00084 -0.00084 -0.00084 -0.00084
+n=6 b=0.9: logcap(K_alt) = -0.1600142065 (closed form -0.1600142065), |grad| = 2.4e-10, Hessian eigenvalues (in q): -0.01726 -0.01726 -0.01602 -0.01602 -0.01557 -0.01292 -0.01282 -0.01282 -0.01266 -0.01266 -0.01259

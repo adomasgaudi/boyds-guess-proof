@@ -1,0 +1,38 @@
+n=1 enumerated=0 filter=0 kept=0   t=0.0s
+n=2 enumerated=6 filter=6 kept=0   t=0.0s
+n=3 enumerated=18 filter=14 kept=4 A-nonrecip-k<=2n/3: 0.421799 x^3-x^2+1 (k=2,j=1,u=0,M=1.3247)  t=0.0s
+n=4 enumerated=54 filter=32 kept=4 A-nonrecip-k<=2n/3: 0.674756 x^4-x^3+1 (k=2,j=2,u=0,M=1.4013)  t=0.0s
+n=5 enumerated=162 filter=60 kept=8 A-nonrecip-k<=2n/3: 0.583280 x^5-x^4+x^2-x+1 (k=3,j=2,u=0,M=1.3497) | R1-covered-by-M: 0.573983 x^5-x^3-x^2+x+1 (k=4,j=1,u=0,M=1.4433)  t=0.0s
+n=6 enumerated=486 filter=130 kept=12 A-nonrecip-k<=2n/3: 0.421799 x^6-x^4+1 (k=4,j=2,u=0,M=1.3247)  t=0.0s
+n=7 enumerated=1458 filter=214 kept=16 A-nonrecip-k<=2n/3: 0.621495 x^7-x^6+x^3-x+1 (k=4,j=3,u=0,M=1.3988) | R1-covered-by-M: 0.695903 x^7+x^5+x^3+x+1 (k=6,j=1,u=0,M=1.6013)  t=0.0s
+n=8 enumerated=4374 filter=398 kept=12 R1-covered-by-M: 0.583181 x^8-x^7+x^4-x^2+1 (k=6,j=2,u=0,M=1.4458) | A-nonrecip-k<=2n/3: 0.674756 x^8-x^2+1 (k=4,j=4,u=0,M=1.4013)  t=0.0s
+n=9 enumerated=13122 filter=612 kept=20 A-nonrecip-k<=2n/3: 0.421799 x^9-x^6+1 (k=6,j=3,u=0,M=1.3247) | R1-covered-by-M: 0.717360 x^9+x^7+x^5+x^3+x+1 (k=8,j=1,u=0,M=1.6119)  t=0.0s
+n=10 enumerated=39366 filter=1056 kept=14 A-nonrecip-k<=2n/3: 0.583280 x^10-x^8+x^4-x^2+1 (k=6,j=4,u=0,M=1.3497) | R1-covered-by-M: 0.573983 x^10-x^6-x^4+x^2+1 (k=8,j=2,u=0,M=1.4433)  t=0.1s
+n=11 enumerated=118098 filter=1398 kept=16 R1-covered-by-M: 0.611081 x^11-x^10+x^7-x^6+x^4-x^2+1 (k=8,j=3,u=0,M=1.4546) | A-nonrecip-k<=2n/3: 0.636921 x^11-x^10+x^8-x^7+x^5-x^4+x^2-x+1 (k=7,j=4,u=0,M=1.3729)  t=0.1s
+n=12 enumerated=354294 filter=2120 kept=26 A-nonrecip-k<=2n/3: 0.421799 x^12-x^8+1 (k=8,j=4,u=0,M=1.3247)  t=0.2s
+n=13 enumerated=1062882 filter=2906 kept=10 R1-covered-by-M: 0.680248 x^13-x^11+x^9-x^7-x^6+x^5+x^4-x^3-x^2+x+1 (k=10,j=3,u=0,M=1.4658) | A-nonrecip-k<=2n/3: 0.713019 x^13+x+1 (k=8,j=5,u=0,M=1.3837)  t=0.4s
+n=14 enumerated=3188646 filter=4196 kept=24 R1-covered-by-M: 0.689779 x^14-x^13+x^10-x^9+x^7-x^5+x^3-x+1 (k=10,j=4,u=0,M=1.4643) | A-nonrecip-k<=2n/3: 0.621495 x^14-x^12+x^6-x^2+1 (k=8,j=6,u=0,M=1.3988)  t=0.9s
+n=15 enumerated=9565938 filter=5538 kept=28 R1-covered-by-M: 0.573983 x^15-x^9-x^6+x^3+1 (k=12,j=3,u=0,M=1.4433) | A-nonrecip-k<=2n/3: 0.421799 x^15-x^10+1 (k=10,j=5,u=0,M=1.3247)  t=2.1s
+n=16 enumerated=28697814 filter=7694 kept=22 R1-covered-by-M: 0.583181 x^16-x^14+x^8-x^4+1 (k=12,j=4,u=0,M=1.4458) | A-nonrecip-k<=2n/3: 0.674756 x^16+x^4+1 (k=8,j=8,u=0,M=1.4013)  t=5.7s
+n=17 enumerated=86093442 filter=9958 kept=12 A-nonrecip-k<=2n/3: 0.655341 x^17-x^16+x^14-x^13+x^11-x^10+x^8-x^7+x^5-x^4+x^2-x+1 (k=11,j=6,u=0,M=1.3775) | R1-covered-by-M: 0.745446 x^17-x^16+x^15-x^14+x^13-x^12+x^11-x^10+x^9+1 (k=12,j=5,u=0,M=1.4761)  t=17.1s
+n=18 enumerated=258280326 filter=12318 kept=34 A-nonrecip-k<=2n/3: 0.421799 x^18-x^12+1 (k=12,j=6,u=0,M=1.3247) | R1-covered-by-M: 0.717360 x^18+x^14+x^10+x^6+x^2+1 (k=16,j=2,u=0,M=1.6119)  t=48.4s
+non-square-free skipped: 1226  lemma violations: 0  ambiguous circle roots (non-recip): 0
+global min by region:
+  A-nonrecip-k<=2n/3: v=0.421799 n=12 x^12-x^8+1 k=8 j=4 u=0 M=1.324718
+  R1-covered-by-M: v=0.573983 n=5 x^5-x^3-x^2+x+1 k=4 j=1 u=0 M=1.443269
+R1 smallest:
+  v=0.573983 n=5 x^5-x^3-x^2+x+1 k=4 j=1 M=1.443269 needs log M >= 0.3374, has 0.3669
+  v=0.573983 n=5 x^5-x^3+x^2+x-1 k=4 j=1 M=1.443269 needs log M >= 0.3374, has 0.3669
+  v=0.573983 n=10 x^10-x^6-x^4+x^2+1 k=8 j=2 M=1.443269 needs log M >= 0.3374, has 0.3669
+  v=0.573983 n=10 x^10-x^6+x^4+x^2-1 k=8 j=2 M=1.443269 needs log M >= 0.3374, has 0.3669
+  v=0.573983 n=15 x^15-x^9-x^6+x^3+1 k=12 j=3 M=1.443269 needs log M >= 0.3374, has 0.3669
+  v=0.573983 n=15 x^15-x^9+x^6+x^3-1 k=12 j=3 M=1.443269 needs log M >= 0.3374, has 0.3669
+  v=0.583181 n=8 x^8-x^7+x^4-x^2+1 k=6 j=2 M=1.445773 needs log M >= 0.3163, has 0.3686
+  v=0.583181 n=8 x^8+x^7+x^4-x^2+1 k=6 j=2 M=1.445773 needs log M >= 0.3163, has 0.3686
+  v=0.583181 n=16 x^16-x^14+x^8-x^4+1 k=12 j=4 M=1.445773 needs log M >= 0.3163, has 0.3686
+  v=0.583181 n=16 x^16+x^14+x^8-x^4+1 k=12 j=4 M=1.445773 needs log M >= 0.3163, has 0.3686
+  v=0.611081 n=11 x^11-x^10+x^7-x^6+x^4-x^2+1 k=8 j=3 M=1.454602 needs log M >= 0.3068, has 0.3747
+  v=0.611081 n=11 x^11+x^10+x^7+x^6-x^4+x^2-1 k=8 j=3 M=1.454602 needs log M >= 0.3068, has 0.3747
+  v=0.643081 n=8 x^8-x^6+x^4-x^3-x^2+x+1 k=6 j=2 M=1.464807 needs log M >= 0.3163, has 0.3817
+  v=0.643081 n=8 x^8-x^6+x^4+x^3-x^2-x+1 k=6 j=2 M=1.464807 needs log M >= 0.3163, has 0.3817
+  v=0.643081 n=16 x^16-x^12+x^8-x^6-x^4+x^2+1 k=12 j=4 M=1.464807 needs log M >= 0.3163, has 0.3817

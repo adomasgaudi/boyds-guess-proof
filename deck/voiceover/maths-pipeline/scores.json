@@ -1,0 +1,1439 @@
+{
+ "pipes": {
+  "M1-sre-raw": {
+   "F1": {
+    "intended": "Dimitrov's bound: n times log house of alpha, is greater than or equal to, one over four, times log two.",
+    "heard": "Dimitrov's bound, n times log house of alpha, is greater than or equal to 1 over 4 times log 2.",
+    "wer": 0,
+    "lettersWanted": 1,
+    "lettersHeard": 0,
+    "oldChecks": {
+     "pass": 2,
+     "total": 3,
+     "fail": [
+      "¼ as one quarter"
+     ]
+    },
+    "dur": 9.6,
+    "speech": 6.2,
+    "pauses": 4,
+    "rate": 12.3
+   },
+   "F2": {
+    "intended": "the absolute value of z, raised to the power two, equals z times z bar. And e raised to the power i pi, plus one equals zero.",
+    "heard": "The absolute value of z, raised to the power 2, equals z times z-bar, and e raised to the power i pi, plus 1 equals 0.",
+    "wer": 0,
+    "lettersWanted": 5,
+    "lettersHeard": 0,
+    "oldChecks": {
+     "pass": 2,
+     "total": 4,
+     "fail": [
+      "modulus",
+      "i (letter, not the word 'I' run in)"
+     ]
+    },
+    "dur": 10.91,
+    "speech": 7.4,
+    "pauses": 4,
+    "rate": 12.7
+   },
+   "F3": {
+    "intended": "the integral from zero to rho of, two over s, times, the arc sine of s times d times s.",
+    "heard": "The integral from 0 to rho of 2 over s times the arc sign of s times d times s.",
+    "wer": 0.05,
+    "lettersWanted": 4,
+    "lettersHeard": 0,
+    "oldChecks": {
+     "pass": 2,
+     "total": 4,
+     "fail": [
+      "arcsine",
+      "d s (two letters)"
+     ]
+    },
+    "dur": 8.39,
+    "speech": 5.6,
+    "pauses": 3,
+    "rate": 12.1
+   },
+   "F4": {
+    "intended": "the sum over k, of m times, open paren, capital M sub k, divided by lamda, close paren. And theta sub zero, raised to the power three divided by two.",
+    "heard": "The sum over k, of m times, open per n, capital M sub k, divided by lambda, close per n, and theta sub 0, raised to the power 3, divided by 2.",
+    "wer": 0.167,
+    "lettersWanted": 4,
+    "lettersHeard": 1,
+    "oldChecks": {
+     "pass": 2,
+     "total": 4,
+     "fail": [
+      "nought",
+      "halves"
+     ]
+    },
+    "dur": 14.68,
+    "speech": 9.68,
+    "pauses": 8,
+    "rate": 12.6
+   },
+   "F5": {
+    "intended": "x raised to the power three, plus x raised to the power two, minus one. Its root alpha satisfies alpha is greater than or equal to two raised to the power one divided by four n.",
+    "heard": "X raised to the power 3, plus X raised to the power 2, minus 1. Its root alpha satisfies alpha is greater than or equal to 2 raised to the power 1 divided by 4n.",
+    "wer": 0.028,
+    "lettersWanted": 3,
+    "lettersHeard": 2,
+    "oldChecks": {
+     "pass": 2,
+     "total": 3,
+     "fail": [
+      "cubed"
+     ]
+    },
+    "dur": 14.69,
+    "speech": 10.12,
+    "pauses": 6,
+    "rate": 12.9
+   },
+   "N1": {
+    "intended": "f colon the integers right arrow the complex numbers. f composed with g. n factorial. the two by one column matrix, n, k.",
+    "heard": "F colon the integers, right arrow the complex numbers. F composed with G. N factorial, the two by one column matrix. N, K.",
+    "wer": 0,
+    "lettersWanted": 6,
+    "lettersHeard": 6,
+    "oldChecks": {
+     "pass": 4,
+     "total": 4,
+     "fail": []
+    },
+    "dur": 13,
+    "speech": 7.74,
+    "pauses": 6,
+    "rate": 12.8
+   },
+   "N2": {
+    "intended": "lim inf of, a sub n, lim sup of, a sub n, sup of S, and a is identical to b of, mod p.",
+    "heard": "lim infov, a sub n, lim supov, a sub n, supov s, and a is identical to bov, mod p.",
+    "wer": 0.333,
+    "lettersWanted": 8,
+    "lettersHeard": 0,
+    "oldChecks": {
+     "pass": 4,
+     "total": 5,
+     "fail": [
+      "congruent"
+     ]
+    },
+    "dur": 10.68,
+    "speech": 6.66,
+    "pauses": 6,
+    "rate": 9.8
+   },
+   "N3": {
+    "intended": "the integers subset of the rational numbers subset of the real numbers subset of the complex numbers. for all epsilon is greater than zero there exists delta is greater than zero. a is not equal to b, x almost equals y, and x is a member of S.",
+    "heard": "The integers subset of the rational numbers, subset of the real numbers, subset of the complex numbers. For all epsilon is greater than zero, there exists delta is greater than zero. A is not equal to B. X almost equals Y. And X is a member of S.",
+    "wer": 0,
+    "lettersWanted": 6,
+    "lettersHeard": 6,
+    "oldChecks": {
+     "pass": 2,
+     "total": 4,
+     "fail": [
+      "Q (letter)",
+      "approximately"
+     ]
+    },
+    "dur": 20.29,
+    "speech": 14.12,
+    "pauses": 7,
+    "rate": 14.1
+   },
+   "N4": {
+    "intended": "partial differential f of slash, partial differential x. nabla f. the metric of v. And x bar.",
+    "heard": "Partial differential F of slash, partial differential X, nabla F, the metric of V, and X bar.",
+    "wer": 0,
+    "lettersWanted": 5,
+    "lettersHeard": 5,
+    "oldChecks": {
+     "pass": 3,
+     "total": 4,
+     "fail": [
+      "gradient"
+     ]
+    },
+    "dur": 9.71,
+    "speech": 5.86,
+    "pauses": 4,
+    "rate": 12.5
+   },
+   "G1": {
+    "intended": "alpha, beta, gamma, delta, epsilon, zeta, eta, theta, kappa, lamda, mu, nu, xi, pi, rho, sigma, tau, phi, chi, psi, omega.",
+    "heard": "alpha, beta, gamma, delta, epsilon, zeta, zeta, theta, kappa, lambda, mu, nu, xi, pi, rho, sigma, tau, phi, chi, psi, omega.",
+    "wer": 0.095,
+    "lettersWanted": 0,
+    "lettersHeard": 0,
+    "oldChecks": {
+     "pass": 12,
+     "total": 12,
+     "fail": []
+    },
+    "dur": 22.02,
+    "speech": 12.3,
+    "pauses": 20,
+    "rate": 7.1
+   },
+   "G2": {
+    "intended": "normal capital Gamma, normal triangle, normal capital Theta, normal capital Lamda, normal capital Xi, normal capital Sigma, normal capital Phi, normal capital Psi, normal capital Omega, and normal first transfinite cardinal, sub zero.",
+    "heard": "Normal capital gamma, normal triangle, normal capital sata, normal capital lambda, normal capital psi, normal capital sigma, normal capital phi, normal capital psi, normal capital omega, and normal first transfinite cardinal, sub-zero.",
+    "wer": 0.091,
+    "lettersWanted": 0,
+    "lettersHeard": 0,
+    "oldChecks": {
+     "pass": 2,
+     "total": 4,
+     "fail": [
+      "aleph",
+      "null (ℵ₀ said aleph null)"
+     ]
+    },
+    "dur": 20.35,
+    "speech": 14.16,
+    "pauses": 10,
+    "rate": 13.8
+   }
+  },
+  "M2-lecturer-chunked": {
+   "F1": {
+    "intended": "Dimitrov's bound: n times log of the house of alpha, is greater than or equal to one quarter of log two.",
+    "heard": "Dimitrov's bound, n times log of the house of alpha is greater than or equal to one quarter of log 2.",
+    "wer": 0,
+    "lettersWanted": 1,
+    "lettersHeard": 0,
+    "oldChecks": {
+     "pass": 3,
+     "total": 3,
+     "fail": []
+    },
+    "dur": 8.55,
+    "speech": 5.6,
+    "pauses": 2,
+    "rate": 13.8
+   },
+   "F2": {
+    "intended": "the modulus of z, squared, equals z times z bar. And e to the i pi, plus one equals zero.",
+    "heard": "The modulus of z is squared, equals z times z bar, and e to the i pi, plus 1 equals 0.",
+    "wer": 0.05,
+    "lettersWanted": 5,
+    "lettersHeard": 0,
+    "oldChecks": {
+     "pass": 4,
+     "total": 4,
+     "fail": []
+    },
+    "dur": 9.34,
+    "speech": 6.02,
+    "pauses": 4,
+    "rate": 11.6
+   },
+   "F3": {
+    "intended": "the integral from zero to rho of two over s, times the arcsine of s, d s.",
+    "heard": "The integral from 0 to rho of 2 over s times the arc sine of s, ds.",
+    "wer": 0.235,
+    "lettersWanted": 4,
+    "lettersHeard": 0,
+    "oldChecks": {
+     "pass": 4,
+     "total": 4,
+     "fail": []
+    },
+    "dur": 7.39,
+    "speech": 4.96,
+    "pauses": 3,
+    "rate": 11.7
+   },
+   "F4": {
+    "intended": "the sum over k, of m of capital M sub k, over lambda. And theta nought, to the power three halves.",
+    "heard": "the sum over k of m of capital M sub k over lambda and theta naught to the power 3/2.",
+    "wer": 0.048,
+    "lettersWanted": 4,
+    "lettersHeard": 1,
+    "oldChecks": {
+     "pass": 4,
+     "total": 4,
+     "fail": []
+    },
+    "dur": 9.36,
+    "speech": 5.94,
+    "pauses": 4,
+    "rate": 12
+   },
+   "F5": {
+    "intended": "x cubed, plus x squared, minus one. Its root alpha satisfies alpha is greater than or equal to two, to the power one over four n.",
+    "heard": "X cubed plus X squared minus 1. Its root alpha satisfies alpha is greater than or equal to 2 to the power 1 over 4n.",
+    "wer": 0.038,
+    "lettersWanted": 3,
+    "lettersHeard": 2,
+    "oldChecks": {
+     "pass": 3,
+     "total": 3,
+     "fail": []
+    },
+    "dur": 12.16,
+    "speech": 8.06,
+    "pauses": 5,
+    "rate": 12.2
+   },
+   "N1": {
+    "intended": "f maps the integers, to the complex numbers. f composed with g. n factorial. n choose k.",
+    "heard": "F maps the integers to the complex numbers, F composed with G, N factorial, and choose K.",
+    "wer": 0.059,
+    "lettersWanted": 6,
+    "lettersHeard": 5,
+    "oldChecks": {
+     "pass": 4,
+     "total": 4,
+     "fail": []
+    },
+    "dur": 9.65,
+    "speech": 5.76,
+    "pauses": 4,
+    "rate": 12.5
+   },
+   "N2": {
+    "intended": "the lim inf of a sub n, the lim soup of a sub n, the soup of S, and, a is congruent to b, mod p.",
+    "heard": "The limb inf of A sub n, the limb soup of A sub n, the soup of S, and A is congruent to B, mod P.",
+    "wer": 0.077,
+    "lettersWanted": 8,
+    "lettersHeard": 6,
+    "oldChecks": {
+     "pass": 4,
+     "total": 5,
+     "fail": [
+      "a (the letter, not the article)"
+     ]
+    },
+    "dur": 9.81,
+    "speech": 6.6,
+    "pauses": 5,
+    "rate": 10.3
+   },
+   "N3": {
+    "intended": "the integers is a subset of the rational numbers, which is a subset of the real numbers, which is a subset of the complex numbers. for all epsilon greater than zero, there exists delta greater than zero. a is not equal to b, x is approximately y, and x is an element of S.",
+    "heard": "The integers is a subset of the rational numbers, which is a subset of the real numbers, which is a subset of the complex numbers. For all epsilon greater than zero, there exists delta greater than zero. A is not equal to B. X is approximately Y, and X is an element of S.",
+    "wer": 0,
+    "lettersWanted": 6,
+    "lettersHeard": 6,
+    "oldChecks": {
+     "pass": 3,
+     "total": 4,
+     "fail": [
+      "Q (letter)"
+     ]
+    },
+    "dur": 21.81,
+    "speech": 15.44,
+    "pauses": 8,
+    "rate": 13.9
+   },
+   "N4": {
+    "intended": "partial f, by partial x. nabla f. the norm of v. And x bar.",
+    "heard": "partial f, bipartial x, nabla f, the norm of V, and x-bar.",
+    "wer": 0.143,
+    "lettersWanted": 5,
+    "lettersHeard": 1,
+    "oldChecks": {
+     "pass": 3,
+     "total": 4,
+     "fail": [
+      "gradient"
+     ]
+    },
+    "dur": 8.38,
+    "speech": 4.62,
+    "pauses": 4,
+    "rate": 10
+   },
+   "G1": {
+    "intended": "alpha, beta, gamma, delta, epsilon, zeta, eta, theta, kappa, lambda, mu, nu, xi, pi, rho, sigma, tau, phi, chi, psi, omega.",
+    "heard": "alpha, beta, gamma, delta, epsilon, zeta, zeta, zeta, kappa, lambda, m u, n u, psi, pi, rho, sigma, tau, phi, chi, psi, omega.",
+    "wer": 0.333,
+    "lettersWanted": 0,
+    "lettersHeard": 0,
+    "oldChecks": {
+     "pass": 12,
+     "total": 12,
+     "fail": []
+    },
+    "dur": 22.59,
+    "speech": 12.9,
+    "pauses": 20,
+    "rate": 6.7
+   },
+   "G2": {
+    "intended": "capital gamma, capital delta, capital theta, capital lambda, capital xi, capital sigma, capital phi, capital psi, capital omega, and aleph null.",
+    "heard": "capital gamma, capital delta, capital theta, capital lambda, capital xi, capital sigma, capital phi, capital psi, capital omega, and aleph null.",
+    "wer": 0,
+    "lettersWanted": 0,
+    "lettersHeard": 0,
+    "oldChecks": {
+     "pass": 4,
+     "total": 4,
+     "fail": []
+    },
+    "dur": 15.05,
+    "speech": 9.7,
+    "pauses": 9,
+    "rate": 11.8
+   },
+   "W1": {
+    "intended": "The dissymmetrization of a Blaschke product, a sesquilinear form, a holomorphic map, a cyclotomic polynomial, and the monodromy.",
+    "heard": "The dissimitization of a Blaschka product, a sesquilinear form, a holomorphic map, a cyclotomic polynomial, and the menodrome.",
+    "wer": 0.167,
+    "lettersWanted": 0,
+    "lettersHeard": 0,
+    "oldChecks": {
+     "pass": 6,
+     "total": 6,
+     "fail": []
+    },
+    "dur": 9.6,
+    "speech": 6.5,
+    "pauses": 4,
+    "rate": 15.5
+   },
+   "W2": {
+    "intended": "The Schur–Siegel–Smyth trace problem, Pisot and Salem numbers, the transfinite diameter, polarization, equidistribution, the resultant, the Wronskian, and Teichmüller space.",
+    "heard": "The Schur-Ziegel-Smith trace problem, Pezo and Salem numbers, the transfinite diameter, polarization, equidistribution, the resultant, the Wronskian and Teichmüller space.",
+    "wer": 0.13,
+    "lettersWanted": 0,
+    "lettersHeard": 0,
+    "oldChecks": {
+     "pass": 10,
+     "total": 10,
+     "fail": []
+    },
+    "dur": 12.79,
+    "speech": 9.22,
+    "pauses": 5,
+    "rate": 15.2
+   },
+   "P1": {
+    "intended": "Schinzel, Zassenhaus, Dobrowolski, Dufresnoy and Chamfy, Bilu, Mignotte, Konyagin, and Akhmedzyanova.",
+    "heard": "Shinsul, Sassenhaus, Dobrovolsky, Dufrenoir, and Champs-Filles, Beelu, Minyat, Kenyagin, and Akhmedzianova.",
+    "wer": 0.909,
+    "lettersWanted": 0,
+    "lettersHeard": 0,
+    "oldChecks": {
+     "pass": 9,
+     "total": 9,
+     "fail": []
+    },
+    "dur": 7.83,
+    "speech": 5.42,
+    "pauses": 1,
+    "rate": 15.1
+   },
+   "P2": {
+    "intended": "Dubinin, Dimitrov, Weierstrass, Chebyshev, Łojasiewicz, Erdős and Turán, and Ramanujan.",
+    "heard": "Dubinin, Dimitrov, Weierstrass, Chebyshev, Wojasyevic, Erdirsh and Turan, and Ramanujan.",
+    "wer": 0.417,
+    "lettersWanted": 0,
+    "lettersHeard": 0,
+    "oldChecks": {
+     "pass": 8,
+     "total": 8,
+     "fail": []
+    },
+    "dur": 7.03,
+    "speech": 4.92,
+    "pauses": 0,
+    "rate": 14.2
+   },
+   "P3": {
+    "intended": "Grothendieck, Noether, Gödel, Kronecker, Mahler, Lehmer, Smyth, Pritsker, Rhin, Stankov, and Garth.",
+    "heard": "Groten Dieck, Nerter, Girdle, Cronecker, Mahler, Lamer, Smith, Pritzker, Ran, Stonckoff, and Garth.",
+    "wer": 0.769,
+    "lettersWanted": 0,
+    "lettersHeard": 0,
+    "oldChecks": {
+     "pass": 11,
+     "total": 11,
+     "fail": []
+    },
+    "dur": 7.01,
+    "speech": 4.64,
+    "pauses": 1,
+    "rate": 14.9
+   }
+  },
+  "M3-lecturer-onepass": {
+   "F1": {
+    "intended": "Dimitrov's bound: n times log of the house of alpha, is greater than or equal to, one quarter of log two.",
+    "heard": "Dimitrov's bound, n times log of the house of alpha, is greater than or equal to one-quarter of log 2.",
+    "wer": 0,
+    "lettersWanted": 1,
+    "lettersHeard": 0,
+    "oldChecks": {
+     "pass": 3,
+     "total": 3,
+     "fail": []
+    },
+    "dur": 8.89,
+    "speech": 5.8,
+    "pauses": 3,
+    "rate": 13.3
+   },
+   "F2": {
+    "intended": "the modulus of z, squared, equals z times z bar. And e to the i pi, plus one equals zero.",
+    "heard": "The modulus of z squared equals z times z bar, and e to the i pi plus 1 equals 0.",
+    "wer": 0,
+    "lettersWanted": 5,
+    "lettersHeard": 0,
+    "oldChecks": {
+     "pass": 4,
+     "total": 4,
+     "fail": []
+    },
+    "dur": 8.15,
+    "speech": 5.26,
+    "pauses": 3,
+    "rate": 13.3
+   },
+   "F3": {
+    "intended": "the integral from zero to rho of, two over s, times, the arcsine of s, d s.",
+    "heard": "The integral from 0 to rho of 2 over s times the arc sine of s ds.",
+    "wer": 0.235,
+    "lettersWanted": 4,
+    "lettersHeard": 0,
+    "oldChecks": {
+     "pass": 4,
+     "total": 4,
+     "fail": []
+    },
+    "dur": 6.66,
+    "speech": 4.56,
+    "pauses": 2,
+    "rate": 12.7
+   },
+   "F4": {
+    "intended": "the sum over k, of m of, capital M sub k, over lambda. And theta nought, to the power three halves.",
+    "heard": "The sum over k of m of capital M sub k over lambda, and theta naught to the power three-halves.",
+    "wer": 0,
+    "lettersWanted": 4,
+    "lettersHeard": 1,
+    "oldChecks": {
+     "pass": 4,
+     "total": 4,
+     "fail": []
+    },
+    "dur": 8.06,
+    "speech": 5.16,
+    "pauses": 2,
+    "rate": 13.8
+   },
+   "F5": {
+    "intended": "x cubed, plus x squared, minus one. Its root alpha satisfies alpha is greater than or equal to two, to the power one over four n.",
+    "heard": "x^3 + x^2 - 1. Its root alpha satisfies alpha is greater than or equal to 2, to the power 1 over 4n.",
+    "wer": 0.192,
+    "lettersWanted": 3,
+    "lettersHeard": 0,
+    "oldChecks": {
+     "pass": 3,
+     "total": 3,
+     "fail": []
+    },
+    "dur": 10.62,
+    "speech": 7.2,
+    "pauses": 2,
+    "rate": 13.6
+   },
+   "N1": {
+    "intended": "f maps the integers, to the complex numbers. f composed with g. n factorial. n choose k.",
+    "heard": "\"f\" maps the integers to the complex numbers, \"f\" composed with \"g\", \"n\" factorial, and choose \"k\".",
+    "wer": 0.059,
+    "lettersWanted": 6,
+    "lettersHeard": 5,
+    "oldChecks": {
+     "pass": 4,
+     "total": 4,
+     "fail": []
+    },
+    "dur": 9.04,
+    "speech": 5.46,
+    "pauses": 4,
+    "rate": 13.2
+   },
+   "N2": {
+    "intended": "the lim inf of, a sub n, the lim soup of, a sub n, the soup of S, and, a is congruent to b, mod p.",
+    "heard": "The lim inf of a sub n, the lim sup of a sub n, the sup of s, and a is congruent to b mod p.",
+    "wer": 0.077,
+    "lettersWanted": 8,
+    "lettersHeard": 0,
+    "oldChecks": {
+     "pass": 4,
+     "total": 5,
+     "fail": [
+      "a (the letter, not the article)"
+     ]
+    },
+    "dur": 8.36,
+    "speech": 5.7,
+    "pauses": 2,
+    "rate": 11.9
+   },
+   "N3": {
+    "intended": "the integers is a subset of the rational numbers, which is a subset of the real numbers, which is a subset of the complex numbers. for all epsilon greater than zero, there exists delta greater than zero. a is not equal to b, x is approximately y, and x is an element of S.",
+    "heard": "The integers is a subset of the rational numbers, which is a subset of the real numbers, which is a subset of the complex numbers. For all epsilon greater than zero, there exists delta greater than zero. A is not equal to B, X is approximately Y, and X is an element of S.",
+    "wer": 0,
+    "lettersWanted": 6,
+    "lettersHeard": 6,
+    "oldChecks": {
+     "pass": 3,
+     "total": 4,
+     "fail": [
+      "Q (letter)"
+     ]
+    },
+    "dur": 20.69,
+    "speech": 14.94,
+    "pauses": 7,
+    "rate": 14.3
+   },
+   "N4": {
+    "intended": "partial f, by partial x. nabla f. the norm of v. And x bar.",
+    "heard": "Partial f by partial x, nabla f, the norm of v, and x-bar.",
+    "wer": 0,
+    "lettersWanted": 5,
+    "lettersHeard": 0,
+    "oldChecks": {
+     "pass": 3,
+     "total": 4,
+     "fail": [
+      "gradient"
+     ]
+    },
+    "dur": 7.56,
+    "speech": 4.08,
+    "pauses": 3,
+    "rate": 11.3
+   },
+   "G1": {
+    "intended": "alpha, beta, gamma, delta, epsilon, zeta, eta, theta, kappa, lambda, mu, nu, xi, pi, rho, sigma, tau, phi, chi, psi, omega.",
+    "heard": "Alpha, beta, gamma, delta, epsilon, zeta, eta, theta, kappa, lambda, mu, nu, psi, pi, rho, sigma, tau, phi, chi, psi, omega.",
+    "wer": 0.048,
+    "lettersWanted": 0,
+    "lettersHeard": 0,
+    "oldChecks": {
+     "pass": 12,
+     "total": 12,
+     "fail": []
+    },
+    "dur": 10.26,
+    "speech": 7.6,
+    "pauses": 0,
+    "rate": 11.4
+   },
+   "G2": {
+    "intended": "capital gamma, capital delta, capital theta, capital lambda, capital xi, capital sigma, capital phi, capital psi, capital omega, and aleph null.",
+    "heard": "capital gamma, capital delta, capital theta, capital lambda, capital Xi, capital sigma, capital phi, capital psi, capital omega, and all if null.",
+    "wer": 0.095,
+    "lettersWanted": 0,
+    "lettersHeard": 0,
+    "oldChecks": {
+     "pass": 4,
+     "total": 4,
+     "fail": []
+    },
+    "dur": 11.5,
+    "speech": 8.22,
+    "pauses": 1,
+    "rate": 13.9
+   }
+  },
+  "M4-lecturer-uk": {
+   "F1": {
+    "intended": "Dimitrov's bound: n times log of the house of alpha, is greater than or equal to one quarter of log two.",
+    "heard": "Dimitrov's bound n times log of the house of alpha is greater than or equal to one quarter of log two.",
+    "wer": 0,
+    "lettersWanted": 1,
+    "lettersHeard": 0,
+    "oldChecks": {
+     "pass": 3,
+     "total": 3,
+     "fail": []
+    },
+    "dur": 10.84,
+    "speech": 7.46,
+    "pauses": 4,
+    "rate": 9.9
+   },
+   "F2": {
+    "intended": "the modulus of z, squared, equals z times z bar. And e to the i pi, plus one equals zero.",
+    "heard": "The modulus of Z squared equals Z times Z bar and e to the i pi plus 1 equals zero.",
+    "wer": 0,
+    "lettersWanted": 5,
+    "lettersHeard": 3,
+    "oldChecks": {
+     "pass": 4,
+     "total": 4,
+     "fail": []
+    },
+    "dur": 13.11,
+    "speech": 8.9,
+    "pauses": 4,
+    "rate": 8.1
+   },
+   "F3": {
+    "intended": "the integral from zero to rho of two over s, times the arcsine of s, d s.",
+    "heard": "the integral from 0 to rho of 2 over s times the arc sine of s ds.",
+    "wer": 0.235,
+    "lettersWanted": 4,
+    "lettersHeard": 0,
+    "oldChecks": {
+     "pass": 4,
+     "total": 4,
+     "fail": []
+    },
+    "dur": 8.72,
+    "speech": 6.18,
+    "pauses": 3,
+    "rate": 9.1
+   },
+   "F4": {
+    "intended": "the sum over k, of m of capital M sub k, over lambda. And theta nought, to the power three halves.",
+    "heard": "the sum over k of M of capital M sub k over lambda and theta naught to the power three halves.",
+    "wer": 0,
+    "lettersWanted": 4,
+    "lettersHeard": 2,
+    "oldChecks": {
+     "pass": 4,
+     "total": 4,
+     "fail": []
+    },
+    "dur": 12.46,
+    "speech": 8.66,
+    "pauses": 4,
+    "rate": 7.7
+   },
+   "F5": {
+    "intended": "x cubed, plus x squared, minus one. Its root alpha satisfies alpha is greater than or equal to two, to the power one over four n.",
+    "heard": "x cubed plus x squared minus one. Its root alpha satisfies alpha is greater than or equal to two to the power one over four n's.",
+    "wer": 0.038,
+    "lettersWanted": 3,
+    "lettersHeard": 0,
+    "oldChecks": {
+     "pass": 3,
+     "total": 3,
+     "fail": []
+    },
+    "dur": 15.02,
+    "speech": 10.4,
+    "pauses": 6,
+    "rate": 9.1
+   },
+   "N1": {
+    "intended": "f maps the integers, to the complex numbers. f composed with g. n factorial. n choose k.",
+    "heard": "'f' maps the integers to the complex numbers 'f' composed with 'g', 'n' factorial, 'n' choose 'k'.",
+    "wer": 0.353,
+    "lettersWanted": 6,
+    "lettersHeard": 6,
+    "oldChecks": {
+     "pass": 4,
+     "total": 4,
+     "fail": []
+    },
+    "dur": 12.52,
+    "speech": 8.26,
+    "pauses": 4,
+    "rate": 8.5
+   },
+   "N2": {
+    "intended": "the lim inf of a sub n, the lim soup of a sub n, the soup of S, and, a is congruent to b, mod p.",
+    "heard": "The limb inf of A sub n. The limb soup of A sub n. The soup of S. And A is congruent to B. Mod P.",
+    "wer": 0.077,
+    "lettersWanted": 8,
+    "lettersHeard": 6,
+    "oldChecks": {
+     "pass": 4,
+     "total": 5,
+     "fail": [
+      "a (the letter, not the article)"
+     ]
+    },
+    "dur": 12.82,
+    "speech": 8.86,
+    "pauses": 6,
+    "rate": 7.7
+   },
+   "N3": {
+    "intended": "the integers is a subset of the rational numbers, which is a subset of the real numbers, which is a subset of the complex numbers. for all epsilon greater than zero, there exists delta greater than zero. a is not equal to b, x is approximately y, and x is an element of S.",
+    "heard": "The integers is a subset of the rational numbers, which is a subset of the real numbers, which is a subset of the complex numbers. For all epsilon greater than zero, there exists delta greater than zero, a is not equal to b, x is approximately y, and x is an element of S.",
+    "wer": 0,
+    "lettersWanted": 6,
+    "lettersHeard": 1,
+    "oldChecks": {
+     "pass": 3,
+     "total": 4,
+     "fail": [
+      "Q (letter)"
+     ]
+    },
+    "dur": 28.48,
+    "speech": 20.74,
+    "pauses": 12,
+    "rate": 10.1
+   },
+   "N4": {
+    "intended": "partial f, by partial x. nabla f. the norm of v. And x bar.",
+    "heard": "partial f by partial x, nabla f, the norm of V, and x-bar.",
+    "wer": 0,
+    "lettersWanted": 5,
+    "lettersHeard": 1,
+    "oldChecks": {
+     "pass": 3,
+     "total": 4,
+     "fail": [
+      "gradient"
+     ]
+    },
+    "dur": 10.57,
+    "speech": 6.6,
+    "pauses": 4,
+    "rate": 6.4
+   },
+   "G1": {
+    "intended": "alpha, beta, gamma, delta, epsilon, zeta, eta, theta, kappa, lambda, mu, nu, xi, pi, rho, sigma, tau, phi, chi, psi, omega.",
+    "heard": "Alpha, beta, gamma, delta, epsilon, zeta, eta, theta, kappa, lambda, mu, nu, zi, pi, rho, sigma, tau, phi, chi, psi, ossomega.",
+    "wer": 0.095,
+    "lettersWanted": 0,
+    "lettersHeard": 0,
+    "oldChecks": {
+     "pass": 12,
+     "total": 12,
+     "fail": []
+    },
+    "dur": 27.32,
+    "speech": 18.1,
+    "pauses": 20,
+    "rate": 4.6
+   },
+   "G2": {
+    "intended": "capital gamma, capital delta, capital theta, capital lambda, capital xi, capital sigma, capital phi, capital psi, capital omega, and aleph null.",
+    "heard": "capital gamma, capital delta, capital theta, capital lambda, capital xi, capital sigma, capital phi, capital xi, capital omega, and alif null.",
+    "wer": 0.095,
+    "lettersWanted": 0,
+    "lettersHeard": 0,
+    "oldChecks": {
+     "pass": 4,
+     "total": 4,
+     "fail": []
+    },
+    "dur": 20.16,
+    "speech": 14.5,
+    "pauses": 9,
+    "rate": 7.8
+   },
+   "W1": {
+    "intended": "The dissymmetrization of a Blaschke product, a sesquilinear form, a holomorphic map, a cyclotomic polynomial, and the monodromy.",
+    "heard": "the de-symmetrization of a Blaschka product, a sesquilinear form, a holomorphic map, a cyclotomic polynomial, and the monodromy.",
+    "wer": 0.167,
+    "lettersWanted": 0,
+    "lettersHeard": 0,
+    "oldChecks": {
+     "pass": 6,
+     "total": 6,
+     "fail": []
+    },
+    "dur": 10.04,
+    "speech": 6.94,
+    "pauses": 4,
+    "rate": 14.1
+   },
+   "W2": {
+    "intended": "The Schur–Siegel–Smyth trace problem, Pisot and Salem numbers, the transfinite diameter, polarization, equidistribution, the resultant, the Wronskian, and Teichmüller space.",
+    "heard": "The Schur-Seegel-Smith trace problem, piezo and Salem numbers, the transfinite diameter, polarisation, equidistribution, the resultant, the Wronskian and Teichmüller space.",
+    "wer": 0.174,
+    "lettersWanted": 0,
+    "lettersHeard": 0,
+    "oldChecks": {
+     "pass": 10,
+     "total": 10,
+     "fail": []
+    },
+    "dur": 13.3,
+    "speech": 9.54,
+    "pauses": 6,
+    "rate": 14.4
+   },
+   "P1": {
+    "intended": "Schinzel, Zassenhaus, Dobrowolski, Dufresnoy and Chamfy, Bilu, Mignotte, Konyagin, and Akhmedzyanova.",
+    "heard": "Schinsel, Sarsenhaus, Dobro-Volsky, Dufrenoir, and Chamfie, Beelu, Mignot, Kanyagan, and Archmedzianova.",
+    "wer": 0.909,
+    "lettersWanted": 0,
+    "lettersHeard": 0,
+    "oldChecks": {
+     "pass": 9,
+     "total": 9,
+     "fail": []
+    },
+    "dur": 8.51,
+    "speech": 6.08,
+    "pauses": 0,
+    "rate": 13.5
+   },
+   "P2": {
+    "intended": "Dubinin, Dimitrov, Weierstrass, Chebyshev, Łojasiewicz, Erdős and Turán, and Ramanujan.",
+    "heard": "Dubinin, Dimitrov, Weierstrass, Chebyshev, Woyarshevitch, Erders and Turan, and Ramanujan.",
+    "wer": 0.417,
+    "lettersWanted": 0,
+    "lettersHeard": 0,
+    "oldChecks": {
+     "pass": 8,
+     "total": 8,
+     "fail": []
+    },
+    "dur": 7.81,
+    "speech": 5.54,
+    "pauses": 1,
+    "rate": 12.5
+   },
+   "P3": {
+    "intended": "Grothendieck, Noether, Gödel, Kronecker, Mahler, Lehmer, Smyth, Pritsker, Rhin, Stankov, and Garth.",
+    "heard": "Grotendieck, Nurtur, Gerdle, Cronecker, Marla Lamer, Smith, Pritzker, Rann, Stankoff, and Garth.",
+    "wer": 0.846,
+    "lettersWanted": 0,
+    "lettersHeard": 0,
+    "oldChecks": {
+     "pass": 11,
+     "total": 11,
+     "fail": []
+    },
+    "dur": 7.31,
+    "speech": 5.28,
+    "pauses": 1,
+    "rate": 11.9
+   }
+  },
+  "M5-lecturer-misaki": {
+   "F1": {
+    "intended": "Dimitrov's bound: n times log of the house of alpha, is greater than or equal to one quarter of log two.",
+    "heard": "Dimitrov's bound, n times log of the house of alpha is greater than or equal to one quarter of log 2.",
+    "wer": 0,
+    "lettersWanted": 1,
+    "lettersHeard": 0,
+    "oldChecks": {
+     "pass": 3,
+     "total": 3,
+     "fail": []
+    },
+    "dur": 8.43,
+    "speech": 5.54,
+    "pauses": 2,
+    "rate": 13.9
+   },
+   "F2": {
+    "intended": "the modulus of z, squared, equals z times z bar. And e to the i pi, plus one equals zero.",
+    "heard": "The modulus of z is squared, equals z times z bar, and e to the i pi, plus 1 equals 0.",
+    "wer": 0.05,
+    "lettersWanted": 5,
+    "lettersHeard": 0,
+    "oldChecks": {
+     "pass": 4,
+     "total": 4,
+     "fail": []
+    },
+    "dur": 9.21,
+    "speech": 5.94,
+    "pauses": 4,
+    "rate": 11.8
+   },
+   "F3": {
+    "intended": "the integral from zero to rho of two over s, times the arcsine of s, d s.",
+    "heard": "The integral from 0 to rho of 2 over s times the arc sine of s ds.",
+    "wer": 0.235,
+    "lettersWanted": 4,
+    "lettersHeard": 0,
+    "oldChecks": {
+     "pass": 4,
+     "total": 4,
+     "fail": []
+    },
+    "dur": 7.02,
+    "speech": 4.64,
+    "pauses": 3,
+    "rate": 12.5
+   },
+   "F4": {
+    "intended": "the sum over k, of m of capital M sub k, over lambda. And theta nought, to the power three halves.",
+    "heard": "The sum over k of M of capital M sub k over lambda and theta naught to the power three-halves.",
+    "wer": 0,
+    "lettersWanted": 4,
+    "lettersHeard": 2,
+    "oldChecks": {
+     "pass": 4,
+     "total": 4,
+     "fail": []
+    },
+    "dur": 9.29,
+    "speech": 5.92,
+    "pauses": 4,
+    "rate": 12
+   },
+   "F5": {
+    "intended": "x cubed, plus x squared, minus one. Its root alpha satisfies alpha is greater than or equal to two, to the power one over four n.",
+    "heard": "x cubed plus x squared minus 1. Its root alpha satisfies alpha is greater than or equal to 2 to the power 1 over 4n.",
+    "wer": 0.038,
+    "lettersWanted": 3,
+    "lettersHeard": 0,
+    "oldChecks": {
+     "pass": 3,
+     "total": 3,
+     "fail": []
+    },
+    "dur": 12.08,
+    "speech": 7.92,
+    "pauses": 5,
+    "rate": 12.4
+   },
+   "N1": {
+    "intended": "f maps the integers, to the complex numbers. f composed with g. n factorial. n choose k.",
+    "heard": "F maps the integers to the complex numbers, F composed with G, N factorial, and choose K.",
+    "wer": 0.059,
+    "lettersWanted": 6,
+    "lettersHeard": 5,
+    "oldChecks": {
+     "pass": 4,
+     "total": 4,
+     "fail": []
+    },
+    "dur": 9.6,
+    "speech": 5.84,
+    "pauses": 4,
+    "rate": 12.3
+   },
+   "N2": {
+    "intended": "the lim inf of a sub n, the lim soup of a sub n, the soup of S, and, a is congruent to b, mod p.",
+    "heard": "The limb inf of A sub N, the limb soup of A sub N, the soup of S, and A is congruent to B, mod P.",
+    "wer": 0.077,
+    "lettersWanted": 8,
+    "lettersHeard": 8,
+    "oldChecks": {
+     "pass": 4,
+     "total": 5,
+     "fail": [
+      "a (the letter, not the article)"
+     ]
+    },
+    "dur": 9.8,
+    "speech": 6.52,
+    "pauses": 4,
+    "rate": 10.4
+   },
+   "N3": {
+    "intended": "the integers is a subset of the rational numbers, which is a subset of the real numbers, which is a subset of the complex numbers. for all epsilon greater than zero, there exists delta greater than zero. a is not equal to b, x is approximately y, and x is an element of S.",
+    "heard": "The integers is a subset of the rational numbers, which is a subset of the real numbers, which is a subset of the complex numbers. For all epsilon greater than zero, there exists delta greater than zero. A is not equal to B. X is approximately Y, and X is an element of S.",
+    "wer": 0,
+    "lettersWanted": 6,
+    "lettersHeard": 6,
+    "oldChecks": {
+     "pass": 3,
+     "total": 4,
+     "fail": [
+      "Q (letter)"
+     ]
+    },
+    "dur": 21.72,
+    "speech": 15.34,
+    "pauses": 8,
+    "rate": 14
+   },
+   "N4": {
+    "intended": "partial f, by partial x. nabla f. the norm of v. And x bar.",
+    "heard": "partial f, bipartial x, nabla f, the norm of v, and x-bar.",
+    "wer": 0.143,
+    "lettersWanted": 5,
+    "lettersHeard": 0,
+    "oldChecks": {
+     "pass": 3,
+     "total": 4,
+     "fail": [
+      "gradient"
+     ]
+    },
+    "dur": 8.39,
+    "speech": 4.68,
+    "pauses": 4,
+    "rate": 9.8
+   },
+   "G1": {
+    "intended": "alpha, beta, gamma, delta, epsilon, zeta, eta, theta, kappa, lambda, mu, nu, xi, pi, rho, sigma, tau, phi, chi, psi, omega.",
+    "heard": "alpha, beta, gamma, delta, epsilon, zeta, theta, theta, kappa, lambda, mu, nu, xi, pi, rho, sigma, tau, phi, chi, psi, omega.",
+    "wer": 0.048,
+    "lettersWanted": 0,
+    "lettersHeard": 0,
+    "oldChecks": {
+     "pass": 12,
+     "total": 12,
+     "fail": []
+    },
+    "dur": 22.06,
+    "speech": 12.26,
+    "pauses": 20,
+    "rate": 7.1
+   },
+   "G2": {
+    "intended": "capital gamma, capital delta, capital theta, capital lambda, capital xi, capital sigma, capital phi, capital psi, capital omega, and aleph null.",
+    "heard": "capital gamma, capital delta, capital theta, capital lambda, capital xi, capital sigma, capital phi, capital psi, capital omega, and aleph null.",
+    "wer": 0,
+    "lettersWanted": 0,
+    "lettersHeard": 0,
+    "oldChecks": {
+     "pass": 4,
+     "total": 4,
+     "fail": []
+    },
+    "dur": 14.91,
+    "speech": 9.5,
+    "pauses": 9,
+    "rate": 12
+   },
+   "W1": {
+    "intended": "The dissymmetrization of a Blaschke product, a sesquilinear form, a holomorphic map, a cyclotomic polynomial, and the monodromy.",
+    "heard": "The de-symmetrization of a Blaschka product, a sesquilinear form, a holomorphic map, a cyclotomic polynomial, and the monodromy.",
+    "wer": 0.167,
+    "lettersWanted": 0,
+    "lettersHeard": 0,
+    "oldChecks": {
+     "pass": 6,
+     "total": 6,
+     "fail": []
+    },
+    "dur": 9.46,
+    "speech": 6.4,
+    "pauses": 4,
+    "rate": 15.8
+   },
+   "W2": {
+    "intended": "The Schur–Siegel–Smyth trace problem, Pisot and Salem numbers, the transfinite diameter, polarization, equidistribution, the resultant, the Wronskian, and Teichmüller space.",
+    "heard": "The Schur-Ziegel-Smith trace problem, Pezo and Salem numbers, the transfinite diameter, polarization, equidistribution, the resultant, the Wronskian and Teichmüller space.",
+    "wer": 0.13,
+    "lettersWanted": 0,
+    "lettersHeard": 0,
+    "oldChecks": {
+     "pass": 10,
+     "total": 10,
+     "fail": []
+    },
+    "dur": 12.58,
+    "speech": 9,
+    "pauses": 5,
+    "rate": 15.6
+   },
+   "P1": {
+    "intended": "Schinzel, Zassenhaus, Dobrowolski, Dufresnoy and Chamfy, Bilu, Mignotte, Konyagin, and Akhmedzyanova.",
+    "heard": "Shinsul, Sassenhaus, Dobrovolsky, Dufrenois, and Champs-Fis. Beelu, Minyat, Kenyagin, and Akhmedzianova.",
+    "wer": 0.909,
+    "lettersWanted": 0,
+    "lettersHeard": 0,
+    "oldChecks": {
+     "pass": 9,
+     "total": 9,
+     "fail": []
+    },
+    "dur": 7.7,
+    "speech": 5.44,
+    "pauses": 1,
+    "rate": 15.1
+   },
+   "P2": {
+    "intended": "Dubinin, Dimitrov, Weierstrass, Chebyshev, Łojasiewicz, Erdős and Turán, and Ramanujan.",
+    "heard": "Dubinin, Dimitrov, Weierstrass, Chebyshev, Weyashevitch, Erdirsh and Turan, and Ramanujan.",
+    "wer": 0.417,
+    "lettersWanted": 0,
+    "lettersHeard": 0,
+    "oldChecks": {
+     "pass": 8,
+     "total": 8,
+     "fail": []
+    },
+    "dur": 6.73,
+    "speech": 4.62,
+    "pauses": 0,
+    "rate": 15.2
+   },
+   "P3": {
+    "intended": "Grothendieck, Noether, Gödel, Kronecker, Mahler, Lehmer, Smyth, Pritsker, Rhin, Stankov, and Garth.",
+    "heard": "Grotendieck, Nerter, Girdle, Kronicker, Mahler, Lamer, Smith, Pritzker, Ran, Stonckoff, and Garth.",
+    "wer": 0.769,
+    "lettersWanted": 0,
+    "lettersHeard": 0,
+    "oldChecks": {
+     "pass": 11,
+     "total": 11,
+     "fail": []
+    },
+    "dur": 6.96,
+    "speech": 4.72,
+    "pauses": 0,
+    "rate": 14.6
+   }
+  }
+ },
+ "baseline": {
+  "F1": {
+   "intended": "Dimitrov's bound: n, times the log of the house of alpha, is greater than or equal to one quarter of log two.",
+   "heard": "Dimitrov's bound, n times the log of the house of alpha is greater than or equal to one quarter of log two.",
+   "wer": 0,
+   "lettersWanted": 1,
+   "lettersHeard": 0,
+   "oldChecks": {
+    "pass": 3,
+    "total": 3,
+    "fail": []
+   },
+   "dur": 7.64,
+   "speech": 5.38,
+   "pauses": 4,
+   "rate": 14.7
+  },
+  "F2": {
+   "intended": "The modulus of z, squared, equals z times z bar. And e, to the i pi, plus one, equals zero.",
+   "heard": "The modulus of z squared equals z times z bar, and e to the i pi plus 1 equals 0.",
+   "wer": 0,
+   "lettersWanted": 5,
+   "lettersHeard": 0,
+   "oldChecks": {
+    "pass": 4,
+    "total": 4,
+    "fail": []
+   },
+   "dur": 7.2,
+   "speech": 5.3,
+   "pauses": 2,
+   "rate": 13.2
+  },
+  "F3": {
+   "intended": "The integral from zero to rho, of two over s, times the arcsine of s, d s.",
+   "heard": "The integral from 0 to rho of 2 over s times the arc sine of s ds.",
+   "wer": 0.235,
+   "lettersWanted": 4,
+   "lettersHeard": 0,
+   "oldChecks": {
+    "pass": 4,
+    "total": 4,
+    "fail": []
+   },
+   "dur": 5.59,
+   "speech": 4.16,
+   "pauses": 2,
+   "rate": 14.2
+  },
+  "F4": {
+   "intended": "The sum over k, of m, of M sub k over lambda. And theta nought, to the power three halves.",
+   "heard": "the sum over k of m of m sub k over lambda, and theta naught to the power three halves.",
+   "wer": 0,
+   "lettersWanted": 4,
+   "lettersHeard": 0,
+   "oldChecks": {
+    "pass": 4,
+    "total": 4,
+    "fail": []
+   },
+   "dur": 6.64,
+   "speech": 4.82,
+   "pauses": 2,
+   "rate": 13.3
+  },
+  "F5": {
+   "intended": "x cubed, plus x squared, minus one. Its root, alpha, is at least two, to the power one over four n.",
+   "heard": "x cubed plus x squared minus 1. Its root alpha is at least 2 to the power 1 over 4n.",
+   "wer": 0.048,
+   "lettersWanted": 3,
+   "lettersHeard": 0,
+   "oldChecks": {
+    "pass": 3,
+    "total": 3,
+    "fail": []
+   },
+   "dur": 7.06,
+   "speech": 5.1,
+   "pauses": 2,
+   "rate": 14.1
+  },
+  "N1": {
+   "intended": "f maps the integers, Z, to the complex numbers, C. f composed with g. n factorial. n choose k.",
+   "heard": "F maps the integers Z to the complex numbers C, F composed with G and factorial, and choose K.",
+   "wer": 0.105,
+   "lettersWanted": 6,
+   "lettersHeard": 6,
+   "oldChecks": {
+    "pass": 4,
+    "total": 4,
+    "fail": []
+   },
+   "dur": 7.55,
+   "speech": 5.56,
+   "pauses": 3,
+   "rate": 13.7
+  },
+  "N2": {
+   "intended": "The lim inf of a sub n, the lim sup of a sub n, the sup of S, and a is congruent to b, mod p.",
+   "heard": "The limb inf of a sub n, the limb soup of a sub n, the soup of s, and a is congruent to b mod p.",
+   "wer": 0.154,
+   "lettersWanted": 8,
+   "lettersHeard": 0,
+   "oldChecks": {
+    "pass": 5,
+    "total": 5,
+    "fail": []
+   },
+   "dur": 6.85,
+   "speech": 5.14,
+   "pauses": 3,
+   "rate": 12.8
+  },
+  "N3": {
+   "intended": "Z is a subset of Q, which is a subset of R, which is a subset of C. For every epsilon greater than zero, there exists a delta greater than zero. a is not equal to b, x is approximately y, and x is an element of S.",
+   "heard": "Z is a subset of Q, which is a subset of R, which is a subset of C. For every epsilon greater than zero, there exists a delta greater than zero. A is not equal to B, X is approximately Y, and X is an element of S.",
+   "wer": 0,
+   "lettersWanted": 6,
+   "lettersHeard": 10,
+   "oldChecks": {
+    "pass": 4,
+    "total": 4,
+    "fail": []
+   },
+   "dur": 16.09,
+   "speech": 12.04,
+   "pauses": 6,
+   "rate": 14
+  },
+  "N4": {
+   "intended": "Partial f, by partial x. Nabla f, the gradient of f. The norm of v. And x bar.",
+   "heard": "partial f by partial x, nabla f, the gradient of f, the norm of v and x bar.",
+   "wer": 0,
+   "lettersWanted": 5,
+   "lettersHeard": 0,
+   "oldChecks": {
+    "pass": 4,
+    "total": 4,
+    "fail": []
+   },
+   "dur": 6.55,
+   "speech": 4.5,
+   "pauses": 3,
+   "rate": 13.6
+  },
+  "G1": {
+   "intended": "alpha, beta, gamma, delta, epsilon, zeta, eta, theta, kappa, lambda, mu, nu, xi, pi, rho, sigma, tau, phi, chi, psi, omega.",
+   "heard": "Alpha, beta, gamma, delta, epsilon, zeta, eta, theta, kappa, lambda, mu nu, xi, pi, rho, sigma, tau, phi, chi, psi, omega.",
+   "wer": 0,
+   "lettersWanted": 0,
+   "lettersHeard": 0,
+   "oldChecks": {
+    "pass": 12,
+    "total": 12,
+    "fail": []
+   },
+   "dur": 9.15,
+   "speech": 7.16,
+   "pauses": 1,
+   "rate": 12.2
+  },
+  "G2": {
+   "intended": "Capital gamma, capital delta, capital theta, capital lambda, capital xi, capital sigma, capital phi, capital psi, capital omega, and aleph null.",
+   "heard": "capital gamma, capital delta, capital theta, capital lambda, capital psi, capital sigma, capital phi, capital psi, capital omega, and olef nal.",
+   "wer": 0.143,
+   "lettersWanted": 0,
+   "lettersHeard": 0,
+   "oldChecks": {
+    "pass": 4,
+    "total": 4,
+    "fail": []
+   },
+   "dur": 10.26,
+   "speech": 7.7,
+   "pauses": 2,
+   "rate": 14.8
+  },
+  "W1": {
+   "intended": "The dissymmetrization of a Blaschke product, a sesquilinear form, a holomorphic map, a cyclotomic polynomial, and the monodromy.",
+   "heard": "The dissimitization of a Blaschka product, a sesquilinear form, a holomorphic map, a cyclotomic polynomial, and the menodrome.",
+   "wer": 0.167,
+   "lettersWanted": 0,
+   "lettersHeard": 0,
+   "oldChecks": {
+    "pass": 6,
+    "total": 6,
+    "fail": []
+   },
+   "dur": 9.09,
+   "speech": 6.5,
+   "pauses": 5,
+   "rate": 15.5
+  },
+  "W2": {
+   "intended": "The Schur–Siegel–Smyth trace problem, Pisot and Salem numbers, the transfinite diameter, polarization, equidistribution, the resultant, the Wronskian, and Teichmüller space.",
+   "heard": "The Schur-Ziegels-Smith trace problem, Pezo and Salem numbers, the transfinite diameter, polarization, equidistribution, the resultant, the Wronskian and Teichmüller space.",
+   "wer": 0.13,
+   "lettersWanted": 0,
+   "lettersHeard": 0,
+   "oldChecks": {
+    "pass": 10,
+    "total": 10,
+    "fail": []
+   },
+   "dur": 12.28,
+   "speech": 9.22,
+   "pauses": 6,
+   "rate": 15.2
+  },
+  "P1": {
+   "intended": "Schinzel, Zassenhaus, Dobrowolski, Dufresnoy and Chamfy, Bilu, Mignotte, Konyagin, and Akhmedzyanova.",
+   "heard": "Shinsel, Sassenhaus, Dobrovolsky, Dufreanwar, and Shamphi, Beelu, Minyat, Kenyagin, and Akhmedzianova.",
+   "wer": 0.818,
+   "lettersWanted": 0,
+   "lettersHeard": 0,
+   "oldChecks": {
+    "pass": 9,
+    "total": 9,
+    "fail": []
+   },
+   "dur": 7.32,
+   "speech": 5.42,
+   "pauses": 2,
+   "rate": 15.1
+  },
+  "P2": {
+   "intended": "Dubinin, Dimitrov, Weierstrass, Chebyshev, Łojasiewicz, Erdős and Turán, and Ramanujan.",
+   "heard": "Dubinen, Dimitrov, Weierstrass, Chebyshev, Woyashevich, Erdirsh and Turan, and Ramanujan.",
+   "wer": 0.5,
+   "lettersWanted": 0,
+   "lettersHeard": 0,
+   "oldChecks": {
+    "pass": 8,
+    "total": 8,
+    "fail": []
+   },
+   "dur": 6.52,
+   "speech": 4.92,
+   "pauses": 1,
+   "rate": 14.2
+  },
+  "P3": {
+   "intended": "Grothendieck, Noether, Gödel, Kronecker, Mahler, Lehmer, Smyth, Pritsker, Rhin, Stankov, and Garth.",
+   "heard": "Grotendieck, Nurtur, Girdel, Cronecker, Mahler, Lamer, Smith, Pritzker, Ran, Stonkoff, and Garth.",
+   "wer": 0.769,
+   "lettersWanted": 0,
+   "lettersHeard": 0,
+   "oldChecks": {
+    "pass": 11,
+    "total": 11,
+    "fail": []
+   },
+   "dur": 6.5,
+   "speech": 4.64,
+   "pauses": 2,
+   "rate": 14.9
+  }
+ }
+}

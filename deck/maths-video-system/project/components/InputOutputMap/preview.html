@@ -1,0 +1,30 @@
+<!-- @dsCard group="Functions" height=300 subtitle="Inputs, the rule, the output: one row per input, the matching case of the formula lights up" -->
+<div class="mv-stage" id="s">
+  <svg viewBox="0 0 960 540" role="img" aria-label="Triples of primes mapped to output one or zero depending on whether they sum to N">
+    <text x="40" y="60" font-size="24" class="mv-chalk"><tspan class="mv-i mv-in">N</tspan> = 11</text>
+    <text x="40" y="110" font-size="16" class="mv-chalk2">input</text><text x="250" y="110" font-size="16" class="mv-chalk2">sum − <tspan class="mv-i">N</tspan></text><text x="420" y="110" font-size="16" class="mv-chalk2">output</text>
+    <g id="rows" font-size="24"></g>
+    <text x="40" y="490" font-size="24" class="mv-chalk">count = <tspan id="cnt" class="mv-yes">0</tspan></text>
+    <g font-size="28">
+      <text x="560" y="250" class="mv-chalk">∫₀¹ <tspan class="mv-i">e</tspan><tspan dy="-14" font-size="18"><tspan class="mv-i">i</tspan>2π<tspan class="mv-m mv-i">m</tspan><tspan class="mv-p mv-i">α</tspan></tspan><tspan dy="14"> d</tspan><tspan class="mv-p mv-i">α</tspan> = </text>
+      <text x="842" y="268" font-size="76" class="mv-chalk">{</text>
+      <text id="c1" x="872" y="225" class="mv-yes">1 <tspan font-size="18" class="mv-chalk">if <tspan class="mv-m mv-i">m</tspan> = 0</tspan></text>
+      <text id="c0" x="872" y="285" class="mv-no">0 <tspan font-size="18" class="mv-chalk">if <tspan class="mv-m mv-i">m</tspan> ≠ 0</tspan></text>
+      <rect id="hl" x="864" y="198" width="92" height="38" rx="8" class="mv-box mv-hide"/>
+    </g>
+    <text x="560" y="340" font-size="18" class="mv-chalk2"><tspan class="mv-m mv-i">m</tspan> = <tspan class="mv-i">p</tspan>₁ + <tspan class="mv-i">p</tspan>₂ + <tspan class="mv-i">p</tspan>₃ − <tspan class="mv-i mv-in">N</tspan></text>
+    <text x="24" y="520" font-size="13" class="mv-chalk2" style="font-family:var(--font-mono)">ref 15:39–16:35 counting rule · 18:24–19:07 the same rule as a formula</text>
+  </svg>
+</div>
+<script>
+  var M = window.MathsVideo, s = document.getElementById('s'), rows = document.getElementById('rows'), hl = document.getElementById('hl');
+  var T = [[2,2,2],[2,2,3],[2,2,5],[2,2,7],[2,3,3],[3,3,5]], W = M.ms('t-write-term',700), B = M.ms('beat',600), count = 0;
+  function row(i){ var t = T[i], m = t[0]+t[1]+t[2]-11, y = 150 + i*52, ok = m===0;
+    var g = document.createElementNS('http://www.w3.org/2000/svg','g'); g.setAttribute('class','mv-hide');
+    g.innerHTML = '<text x="40" y="'+y+'" class="mv-chalk">'+t.join(' + ')+'</text><text x="250" y="'+y+'" class="mv-m">'+m+'</text><circle cx="436" cy="'+(y-8)+'" r="15" fill="none" stroke="var(--'+(ok?'out-true':'out-false')+')" stroke-width="2"/><text x="436" y="'+y+'" text-anchor="middle" class="'+(ok?'mv-yes':'mv-no')+'">'+(ok?1:0)+'</text>';
+    rows.appendChild(g); g.getBoundingClientRect(); M.show(g);
+    hl.setAttribute('y', ok ? 198 : 258); M.show(hl);
+    if (ok) { count++; document.getElementById('cnt').textContent = count; } }
+  var steps = [[400, function(){}]]; T.forEach(function(_, i){ steps.push([i ? W + B*2 : W, function(){ row(i); }]); });
+  M.timeline(s, steps, function(){ rows.innerHTML=''; count=0; document.getElementById('cnt').textContent='0'; M.hide(hl); });
+</script>

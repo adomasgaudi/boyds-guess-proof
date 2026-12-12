@@ -1,0 +1,248 @@
+{
+ "scenes": [
+  {
+   "id": "open",
+   "start": 0
+  },
+  {
+   "id": "house",
+   "start": 52.026
+  },
+  {
+   "id": "sz",
+   "start": 93.808
+  },
+  {
+   "id": "proof",
+   "start": 130.74
+  },
+  {
+   "id": "capacity",
+   "start": 188.856
+  },
+  {
+   "id": "conj",
+   "start": 247.875
+  },
+  {
+   "id": "known",
+   "start": 325.616
+  },
+  {
+   "id": "meaning",
+   "start": 404.42
+  },
+  {
+   "id": "end",
+   "start": 444.87
+  }
+ ],
+ "lines": [
+  {
+   "scene": "open",
+   "start": 1.2,
+   "end": 9.986
+  },
+  {
+   "scene": "open",
+   "start": 10.366,
+   "end": 24.332
+  },
+  {
+   "scene": "open",
+   "start": 24.712,
+   "end": 40.239
+  },
+  {
+   "scene": "open",
+   "start": 40.619,
+   "end": 51.476
+  },
+  {
+   "scene": "house",
+   "start": 52.576,
+   "end": 66.368
+  },
+  {
+   "scene": "house",
+   "start": 66.748,
+   "end": 77.378
+  },
+  {
+   "scene": "house",
+   "start": 77.758,
+   "end": 89.563
+  },
+  {
+   "scene": "house",
+   "start": 89.943,
+   "end": 93.258
+  },
+  {
+   "scene": "sz",
+   "start": 94.358,
+   "end": 103.671
+  },
+  {
+   "scene": "sz",
+   "start": 104.051,
+   "end": 112.779
+  },
+  {
+   "scene": "sz",
+   "start": 113.159,
+   "end": 121.383
+  },
+  {
+   "scene": "sz",
+   "start": 121.763,
+   "end": 130.19
+  },
+  {
+   "scene": "proof",
+   "start": 131.29,
+   "end": 142.709
+  },
+  {
+   "scene": "proof",
+   "start": 143.089,
+   "end": 153.615
+  },
+  {
+   "scene": "proof",
+   "start": 153.995,
+   "end": 164.704
+  },
+  {
+   "scene": "proof",
+   "start": 165.084,
+   "end": 168.612
+  },
+  {
+   "scene": "proof",
+   "start": 168.992,
+   "end": 182.161
+  },
+  {
+   "scene": "proof",
+   "start": 182.541,
+   "end": 188.306
+  },
+  {
+   "scene": "capacity",
+   "start": 189.406,
+   "end": 200.176
+  },
+  {
+   "scene": "capacity",
+   "start": 200.556,
+   "end": 208.163
+  },
+  {
+   "scene": "capacity",
+   "start": 208.543,
+   "end": 217.478
+  },
+  {
+   "scene": "capacity",
+   "start": 217.858,
+   "end": 230.019
+  },
+  {
+   "scene": "capacity",
+   "start": 230.399,
+   "end": 247.325
+  },
+  {
+   "scene": "conj",
+   "start": 248.425,
+   "end": 254.984
+  },
+  {
+   "scene": "conj",
+   "start": 255.364,
+   "end": 260.894
+  },
+  {
+   "scene": "conj",
+   "start": 261.274,
+   "end": 274.933
+  },
+  {
+   "scene": "conj",
+   "start": 275.313,
+   "end": 290.86
+  },
+  {
+   "scene": "conj",
+   "start": 291.24,
+   "end": 302.867
+  },
+  {
+   "scene": "conj",
+   "start": 303.247,
+   "end": 312.981
+  },
+  {
+   "scene": "conj",
+   "start": 313.361,
+   "end": 325.066
+  },
+  {
+   "scene": "known",
+   "start": 326.166,
+   "end": 327.156
+  },
+  {
+   "scene": "known",
+   "start": 327.536,
+   "end": 339.989
+  },
+  {
+   "scene": "known",
+   "start": 340.369,
+   "end": 357.399
+  },
+  {
+   "scene": "known",
+   "start": 357.779,
+   "end": 361.172
+  },
+  {
+   "scene": "known",
+   "start": 361.552,
+   "end": 379.766
+  },
+  {
+   "scene": "known",
+   "start": 380.146,
+   "end": 387.322
+  },
+  {
+   "scene": "known",
+   "start": 387.702,
+   "end": 403.87
+  },
+  {
+   "scene": "meaning",
+   "start": 404.97,
+   "end": 417.27
+  },
+  {
+   "scene": "meaning",
+   "start": 417.65,
+   "end": 426.543
+  },
+  {
+   "scene": "meaning",
+   "start": 426.923,
+   "end": 435.484
+  },
+  {
+   "scene": "meaning",
+   "start": 435.864,
+   "end": 444.57
+  }
+ ],
+ "total": 451.57
+}

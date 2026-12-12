@@ -1,0 +1,1205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hook analytics</title>
+<meta name="claude:search" content="An analysis of the first sixty seconds of 26 maths and physics explainer videos from eight YouTube channels and 15 of our own decks and videos. Each opening is timed (first concrete object, first question), checked for payoff and clickbait, quoted, and classed natural, weak, bad or none. A timeline chart, paired examples and a full sortable table, in a ruled-table report style.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e7e4df,#171513);--panel:light-dark(#fff,#211e1b);--ink:light-dark(#141210,#eeeae4);--mute:light-dark(#5d5750,#a9a196);--rule:light-dark(#cfcac2,#3a3530);--brick:light-dark(#c8371e,#ef6a4f);
+--nat:light-dark(#1f7a4d,#5cc58f);--weak:light-dark(#b8860b,#e2b545);--bad:light-dark(#c8371e,#ef6a4f);--none:light-dark(#8d877e,#7d766d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font-size:clamp(34px,5vw,52px);line-height:1.05;font-weight:800;margin:0 0 14px;letter-spacing:-.01em}
+h2{font-size:clamp(24px,3vw,32px);line-height:1.1;font-weight:800;margin:0 0 12px}
+h3{font-size:18px;margin:0 0 6px}
+p{max-width:70ch;margin:0 0 12px}
+a{color:var(--brick)}
+.lede{font-size:18px;color:var(--mute);max-width:72ch}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:0;border-top:2px solid var(--ink);margin-top:24px}
+.fig{padding:14px 16px 16px 0;border-bottom:1px solid var(--rule)}
+.fig b{display:block;font-size:clamp(28px,3.4vw,40px);line-height:1.05;font-weight:800}
+.fig b i{font-style:normal;color:var(--mute);font-weight:500;font-size:.55em}
+.fig span{font-size:14.5px;color:var(--mute)}
+.fig.hot b{color:var(--brick)}
+.panel{background:var(--panel)}
+.key{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--mute);margin:8px 0 14px}
+.key span{display:inline-flex;align-items:center;gap:6px}
+.dot{width:10px;height:10px;border-radius:50%;display:inline-block}
+.sq{width:10px;height:10px;display:inline-block;transform:rotate(45deg)}
+.tl{border-top:2px solid var(--ink)}
+.row{display:grid;grid-template-columns:minmax(0,170px) minmax(0,1fr) 64px;align-items:center;border-bottom:1px solid var(--rule);min-height:30px;font-size:14px}
+.row .nm{padding:4px 10px 4px 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.row .nm.o{font-weight:700}
+.track{position:relative;height:28px;background:repeating-linear-gradient(90deg,transparent 0 calc(25% - 1px),var(--rule) calc(25% - 1px) 25%)}
+.track .m{position:absolute;top:50%;transform:translate(-50%,-50%)}
+.track .q{width:12px;height:12px;border-radius:50%;background:var(--ink)}
+.track .w{width:3px;height:18px;background:var(--brick)}
+.track .s{width:9px;height:9px;transform:translate(-50%,-50%) rotate(45deg);border:2px solid var(--mute)}
+.track .late{position:absolute;right:2px;top:50%;transform:translateY(-50%);font-size:12px;color:var(--mute)}
+.cls{font-size:13px;font-weight:700;text-align:right}
+.axis{display:grid;grid-template-columns:minmax(0,170px) minmax(0,1fr) 64px;font-size:13px;color:var(--mute)}
+.axis div:nth-child(2){display:flex;justify-content:space-between}
+.grp{font-size:13px;font-weight:700;padding:10px 0 2px;color:var(--mute)}
+.pairs{display:grid;gap:0;border-top:2px solid var(--ink)}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;padding:20px 0;border-bottom:1px solid var(--rule)}
+.pair h3{grid-column:1/-1;font-size:20px}
+.pair .lab{font-size:13px;font-weight:700;color:var(--mute);margin-bottom:4px}
+.pair q{display:block;font-size:17px;quotes:"“" "”"}
+.pair .src{font-size:13.5px;color:var(--mute);margin-top:6px}
+.pair .them q{border-left:4px solid var(--nat);padding-left:12px}
+.pair .us q{border-left:4px solid var(--brick);padding-left:12px}
+@media(max-width:700px){.pair{grid-template-columns:minmax(0,1fr)}}
+.bars{border-top:2px solid var(--ink)}
+.bar{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:12px;align-items:center;padding:8px 0;border-bottom:1px solid var(--rule);font-size:14.5px}
+.bar .seg{display:flex;height:26px}
+.bar .seg div{display:flex;align-items:center;justify-content:center;color:#fff;font-size:13px;font-weight:700}
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0;border-top:2px solid var(--ink)}
+.rules div{padding:14px 18px 14px 0;border-bottom:1px solid var(--rule)}
+.rules b{font-size:18px}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 14px}
+.ctl button{font:inherit;font-size:15px;min-height:44px;padding:0 14px;border:1px solid var(--rule);background:var(--panel);color:var(--ink);cursor:pointer}
+.ctl button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.ctl button:focus-visible{outline:3px solid var(--brick);outline-offset:2px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th{text-align:left;font-weight:700;border-bottom:2px solid var(--ink);padding:8px 10px 8px 0;vertical-align:bottom;cursor:pointer;white-space:nowrap}
+td{border-bottom:1px solid var(--rule);padding:9px 10px 9px 0;vertical-align:top}
+td.fs{max-width:34ch}
+td .n{color:var(--mute);font-size:13px;display:block;margin-top:3px}
+.tag{font-weight:700}
+.tag.natural{color:var(--nat)}.tag.weak{color:var(--weak)}.tag.bad{color:var(--bad)}.tag.none{color:var(--none)}
+ol.recipe{max-width:72ch;padding-left:1.2em}
+ol.recipe li{margin-bottom:8px}
+.small{font-size:14px;color:var(--mute)}
+details summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}td.fs{max-width:none}
+.row,.axis{grid-template-columns:minmax(0,110px) minmax(0,1fr) 54px}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<section class="band"><div class="wrap">
+<h1>Hook analytics</h1>
+<p class="lede">The first minute of 26 videos from eight YouTube channels and 15 of our own decks and videos. Our openings show a real object sooner than the channels do. They ask about it four times later, usually after giving the answer away, and they talk about the project rather than to the viewer. Neither set has a bad hook. Companion to the <a href="https://claude.ai/artifact/9q5M3XkuYJ8jmQbj1wSfVY">Explainer quality map</a>.</p>
+<div class="figs" id="figs"></div>
+</div></section>
+
+<section class="band panel"><div class="wrap">
+<h2>The first minute, second by second</h2>
+<p>Each row is one opening, 0 to 60 s. Rows are grouped by class and sorted by the time of the first question.</p>
+<div class="key"><span><i class="dot" style="background:var(--ink)"></i>first question</span><span><i class="sq" style="border:2px solid var(--mute)"></i>object on screen</span><span><i style="display:inline-block;width:3px;height:14px;background:var(--brick)"></i>object named in words</span><span>bold name = ours</span></div>
+<div class="axis"><div></div><div><span>0 s</span><span>15</span><span>30</span><span>45</span><span>60</span></div><div></div></div>
+<div class="tl" id="tl"></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2>Classes, by set</h2>
+<div class="bars" id="bars"></div>
+<p class="small" style="margin-top:10px">The user's rule: a bad hook is worse than no hook. By that rule both sets are safe; no opening here is bolted-on clickbait with an unpaid promise. The channels' weak hooks fail by clickbait (a superlative in front of a good puzzle); ours fail by agenda (a good object, then no question, or the answer first).</p>
+<div class="rules" id="rules"></div>
+</div></section>
+
+<section class="band panel"><div class="wrap">
+<h2>What separates their good hooks from ours</h2>
+<div class="pairs" id="pairs"></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2>Every opening</h2>
+<div class="ctl" id="ctl"></div>
+<div class="scroll"><table class="stack" id="tab"><thead><tr><th data-k="short">Item</th><th data-k="cls">Class</th><th data-k="first">First sentence</th><th data-k="obj_words">Object, words</th><th data-k="obj_screen">On screen</th><th data-k="first_q">First question</th><th data-k="payoff">Payoff</th><th data-k="clickbait">Clickbait signals</th><th data-k="source">Source</th></tr></thead><tbody></tbody></table></div>
+<p class="small">Times in seconds from the start of the video. Click a column to sort.</p>
+</div></section>
+
+<section class="band panel"><div class="wrap">
+<h2>The hook chosen for the research video</h2>
+<p><a href="https://claude.ai/artifact/SJ9U88marzFnyB7YbwF6mX">What separates them</a> opens on the 41 scored videos, not on the project, and asks you to predict before it explains.</p>
+<div class="pairs">
+<div class="pair"><div class="them"><div class="lab">0:00, object on screen and in words</div><q>Here are forty-one maths and physics explainers, and every one of them has been scored on the same seventeen questions.</q></div>
+<div class="them"><div class="lab">0:20, the question, then a choice</div><q>So why are they down there? … Are ours too hard to follow? Are they too slow? Or is it something else?</q><div class="src">Paid: "too hard" broken at 1:19, "too slow" at 2:10, the answer ("you") at 2:52, all three restated at 5:30. No superlative, no withheld object, "you" in the first minute. Class: natural.</div></div></div>
+</div>
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2>A natural hook, as a checklist</h2>
+<ol class="recipe">
+<li>Pick the object from the material: a number, a sum, a picture, a claim that sounds false. Not a metaphor ("a wall", "spikes") and not the project.</li>
+<li>Show it and name it in the first sentence. Ours already do this; keep it.</li>
+<li>Ask the viewer one question about it within 15 s, in words they could answer wrongly. "Why is the sky dark at night?" "What does this sum approach?"</li>
+<li>Do not give the answer before the question has had time to work. If you must state the answer early, as the Basel video does at 0:27, move the gap to "why".</li>
+<li>Say "you" at least once in the first minute. Leave out "this deck", "this project", "tonight several sessions".</li>
+<li>No superlatives the video does not prove. If the first sentence can be cut and nothing is lost, cut it (Collatz).</li>
+<li>Pay it off on screen, with a timestamp you can name. For an open problem, say plainly that it is open, as the Lehmer video does.</li>
+<li>If no object in the material passes 1 to 6, open on the first idea with no hook at all.</li>
+</ol>
+</div></section>
+
+<section class="band"><div class="wrap">
+<details><summary>Method and limits</summary>
+<p id="method"></p>
+<p>Clickbait signals counted: superlatives ("most", "of all time"), "you won't believe" phrasing, a question or object withheld for no reason, a promise bigger than the payoff, and melodrama. A joke resolved within the minute was noted but not counted against the class. Source: "material" means the hook object is part of what the video explains; "bolted on" means context or decoration (prize money, hyperbole, a private metaphor); "insider" means the project itself.</p>
+<p>Not measured here: the visual quality of the opening frame, music, title and thumbnail. YouTube on-screen times are from storyboard frames, not playback. The subjective 0–5 hook score in the quality map was set earlier and separately; it is shown in the data for comparison and disagrees in places (Collatz: 5 there, weak here, for its superlative).</p>
+</details>
+</div></section>
+
+<script>
+{
+const H={
+ "method": "First 60 s of each transcript (YouTube creator or auto captions, timestamps as given) or narration file (ours; times estimated from words x the item's measured seconds per word). On-screen times for YouTube come from storyboard thumbnails at 5 or 10 s steps, so they are upper bounds to that step; ours from the slide or scene shown with the first cue. Payoff checked by searching the full transcript for the opening's object or promise. One rater (Claude), one pass.",
+ "rules": {
+  "natural": "A real puzzle, object or false-sounding claim from the material; a concrete object named within 30 s; a gap opened within 60 s; the video pays it off (yes, or partly for an honestly open problem); no clickbait signal left unpaid.",
+  "weak": "From the material and at least partly paid, but late (object after 30 s), abstract, given away before it is asked, or carrying one clickbait signal.",
+  "bad": "Bolted on (not from the material), promise bigger than payoff, withheld for no reason, or two or more clickbait signals.",
+  "none": "No gap in the first 60 s: a greeting, an agenda, a recap or a definition."
+ },
+ "items": [
+  {
+   "id": "HeQX2HjkcNo",
+   "g": "ver",
+   "title": "Math's Fundamental Flaw",
+   "first": "There is a hole at the bottom of math, a hole that means we will never know everything with certainty.",
+   "obj_words": 21,
+   "obj_words_what": "twin primes, 11 and 13",
+   "obj_screen": 0,
+   "obj_screen_what": "Game of Life city",
+   "first_q": null,
+   "first_q_text": "none in 60 s (statement-led)",
+   "payoff": "yes",
+   "payoff_t": "27:08 twin primes may be unsolvable; 29:56 Game of Life runs itself",
+   "clickbait": [
+    "'the crazy thing is' (mild)"
+   ],
+   "source": "material",
+   "cls": "natural",
+   "note": "Opens on the consequence, then a concrete unsolved example by 0:21. The Game of Life image at 0:00 is not explained until 29:56: the loop stays open the whole video and is closed.",
+   "you60": 3,
+   "hook05": 5,
+   "overall": 4.25,
+   "url": "https://www.youtube.com/watch?v=HeQX2HjkcNo",
+   "short": "Ver: Gödel"
+  },
+  {
+   "id": "cUzklzVXJwo",
+   "g": "ver",
+   "title": "How Imaginary Numbers Were Invented",
+   "first": "Mathematics began as a way to quantify our world, to measure land, predict the motions of planets, and keep track of commerce.",
+   "obj_words": 53,
+   "obj_words_what": "the cubic, ax³+bx²+cx+d=0",
+   "obj_screen": 30,
+   "obj_screen_what": "Schrödinger equation",
+   "first_q": null,
+   "first_q_text": "none in 60 s",
+   "payoff": "yes",
+   "payoff_t": "21:32 the Schrödinger equation needs i",
+   "clickbait": [
+    "'a problem considered impossible', named only at 0:53"
+   ],
+   "source": "material",
+   "cls": "weak",
+   "note": "The arc is told as a teaser (impossible problem, invented numbers, physics needs them) and every part is paid. But the object arrives at 0:53 and the first sentence is general.",
+   "you60": 0,
+   "hook05": 4,
+   "overall": 4.25,
+   "url": "https://www.youtube.com/watch?v=cUzklzVXJwo",
+   "short": "Ver: imaginary"
+  },
+  {
+   "id": "094y1Z2wpJg",
+   "g": "ver",
+   "title": "The Simplest Math Problem No One Can Solve",
+   "first": "This is the most dangerous problem in mathematics, one that young mathematicians are warned not to waste their time on.",
+   "obj_words": 23,
+   "obj_words_what": "'Pick a number, any number. Seven?'",
+   "obj_screen": 0,
+   "obj_screen_what": "the 3x+1 number tree",
+   "first_q": 25,
+   "first_q_text": "Seven?",
+   "payoff": "partly",
+   "payoff_t": "12:37 Tao's result; the problem stays open, as the opening says",
+   "clickbait": [
+    "superlative: 'the most dangerous problem in mathematics'"
+   ],
+   "source": "material",
+   "cls": "weak",
+   "note": "The puzzle at 0:23 is the best natural hook in the set: you run the rule on 7 yourself. The superlative in front of it adds nothing the Erdős quote does not already carry. Drop the first sentence and it is natural.",
+   "you60": 0,
+   "hook05": 5,
+   "overall": 4.2,
+   "url": "https://www.youtube.com/watch?v=094y1Z2wpJg",
+   "short": "Ver: Collatz"
+  },
+  {
+   "id": "s86-Z-CbaHA",
+   "g": "vs",
+   "title": "The Banach–Tarski Paradox",
+   "first": "There's a famous way to seemingly create chocolate out of nothing.",
+   "obj_words": 4,
+   "obj_words_what": "a chocolate bar",
+   "obj_screen": 10,
+   "obj_screen_what": "4×8 chocolate bar being cut",
+   "first_q": null,
+   "first_q_text": "none in 60 s; 'Maybe you've seen it before.'",
+   "payoff": "yes",
+   "payoff_t": "1:06 the chocolate trick is debunked; 18:47 one sphere becomes two",
+   "clickbait": [],
+   "source": "material",
+   "cls": "natural",
+   "note": "A fake version of the claim first, debunked within a minute, so the real one lands. The hook is the misconception, from the material.",
+   "you60": 3,
+   "hook05": 5,
+   "overall": 4,
+   "url": "https://www.youtube.com/watch?v=s86-Z-CbaHA",
+   "short": "Vs: Banach–Tarski"
+  },
+  {
+   "id": "SrU9YDoXE88",
+   "g": "vs",
+   "title": "How To Count Past Infinity",
+   "first": "Hey Vsauce, Michael here. What is the biggest number you can think of?",
+   "obj_words": 3,
+   "obj_words_what": "a googol, a googolplex",
+   "obj_screen": 10,
+   "obj_screen_what": "10^100",
+   "first_q": 1,
+   "first_q_text": "What is the biggest number you can think of?",
+   "payoff": "yes",
+   "payoff_t": "6:25 omega, the first number after all of them",
+   "clickbait": [
+    "joke misdirect: 'the biggest number is 40' (paid as a joke within 40 s)"
+   ],
+   "source": "material",
+   "cls": "natural",
+   "note": "A question the viewer answers in their head, then is told is the wrong kind of question. The joke is resolved before the minute is out.",
+   "you60": 1,
+   "hook05": 5,
+   "overall": 3.9,
+   "url": "https://www.youtube.com/watch?v=SrU9YDoXE88",
+   "short": "Vs: past infinity"
+  },
+  {
+   "id": "ffUnNaQTfZE",
+   "g": "vs",
+   "title": "Supertasks",
+   "first": "Hey, Vsauce. Michael here. Now, one of my favorite treats of the holiday season is Gabriel's cake.",
+   "obj_words": 23,
+   "obj_words_what": "Gabriel's cake",
+   "obj_screen": 50,
+   "obj_screen_what": "a real cake on the table",
+   "first_q": 50,
+   "first_q_text": "Am I right?",
+   "payoff": "yes",
+   "payoff_t": "2:24 'a cake you can eat but not frost'",
+   "clickbait": [],
+   "source": "material",
+   "cls": "natural",
+   "note": "A real object, cut in half again and again on camera, paid within 2.5 minutes. The holiday framing is light decoration on a supertask.",
+   "you60": 4,
+   "hook05": 4,
+   "overall": 3.8,
+   "url": "https://www.youtube.com/watch?v=ffUnNaQTfZE",
+   "short": "Vs: supertasks"
+  },
+  {
+   "id": "FFftmWSzgmk",
+   "g": "np",
+   "title": "What's so special about the Mandelbrot Set?",
+   "first": "Maybe this is 'Mandelbrot set back to basics'. I need your help though, can you think of a number?",
+   "obj_words": 6,
+   "obj_words_what": "7, squared",
+   "obj_screen": 10,
+   "obj_screen_what": "7² = 49",
+   "first_q": 5,
+   "first_q_text": "can you think of a number?",
+   "payoff": "yes",
+   "payoff_t": "9:53 which points blow up becomes the Mandelbrot set; 15:40 a map of Julia sets",
+   "clickbait": [],
+   "source": "material",
+   "cls": "natural",
+   "note": "The viewer's stand-in guesses ('it'll blow up') and is corrected by 1 and ½. The whole set is built from that one game.",
+   "you60": 11,
+   "hook05": 5,
+   "overall": 4.25,
+   "url": "https://www.youtube.com/watch?v=FFftmWSzgmk",
+   "short": "Np: Mandelbrot"
+  },
+  {
+   "id": "O4ndIDcDSGc",
+   "g": "np",
+   "title": "Gödel's Incompleteness Theorem",
+   "first": "I've been quite obsessed with Gödel's incompleteness theorem for many years because it kind of places this extraordinary limitation on what we might be able to know in mathematics.",
+   "obj_words": 17,
+   "obj_words_what": "Goldbach's conjecture",
+   "obj_screen": 25,
+   "obj_screen_what": "Goldbach title card",
+   "first_q": 34,
+   "first_q_text": "what if there's a true statement that I'm working away on which actually doesn't have a proof?",
+   "payoff": "yes",
+   "payoff_t": "9:20 'true but cannot be proved'; 11:50 'it could be Goldbach'",
+   "clickbait": [],
+   "source": "material",
+   "cls": "natural",
+   "note": "A person's own worry, made concrete by Goldbach within 17 s, and the card paradox at 1:12.",
+   "you60": 0,
+   "hook05": 4,
+   "overall": 3.5,
+   "url": "https://www.youtube.com/watch?v=O4ndIDcDSGc",
+   "short": "Np: Gödel"
+  },
+  {
+   "id": "d6c6uIyieoo",
+   "g": "np",
+   "title": "Riemann Hypothesis",
+   "first": "Can I ask you a question Brady? What is the most difficult way to earn a million dollars?",
+   "obj_words": 15,
+   "obj_words_what": "the million-dollar prize",
+   "obj_screen": 30,
+   "obj_screen_what": "Millennium Prize card",
+   "first_q": 0,
+   "first_q_text": "What is the most difficult way to earn a million dollars?",
+   "payoff": "partly",
+   "payoff_t": "16:22 what the hypothesis says; the money is context, not maths",
+   "clickbait": [
+    "superlative: 'most difficult way'",
+    "money as the gap"
+   ],
+   "source": "bolted on",
+   "cls": "weak",
+   "note": "Honest and quickly paid, but the gap is about the prize, not the zeta function, which arrives at 1:12.",
+   "you60": 2,
+   "hook05": 5,
+   "overall": 3.6,
+   "url": "https://www.youtube.com/watch?v=d6c6uIyieoo",
+   "short": "Np: Riemann"
+  },
+  {
+   "id": "UKxQTvqcpSg",
+   "g": "pbs",
+   "title": "Does Time Cause Gravity?",
+   "first": "You are currently hurtling through time at the speed of light.",
+   "obj_words": 0,
+   "obj_words_what": "you, moving through time",
+   "obj_screen": 30,
+   "obj_screen_what": "host; diagram at 0:25",
+   "first_q": 15,
+   "first_q_text": "You think I'm kidding?",
+   "payoff": "yes",
+   "payoff_t": "6:14 a falling object trades speed through time for speed through space",
+   "clickbait": [
+    "melodrama: 'accelerate to your doom'"
+   ],
+   "source": "material",
+   "cls": "natural",
+   "note": "A claim that sounds false, addressed to you, and the video's argument is exactly its proof. The drama is paid.",
+   "you60": 6,
+   "hook05": 5,
+   "overall": 3.55,
+   "url": "https://www.youtube.com/watch?v=UKxQTvqcpSg",
+   "short": "PBS: time/gravity"
+  },
+  {
+   "id": "tJevBNQsKtU",
+   "g": "pbs",
+   "title": "The Edge of an Infinite Universe",
+   "first": "Have you ever asked 'what is beyond the edge of the universe?'",
+   "obj_words": 38,
+   "obj_words_what": "the observable universe",
+   "obj_screen": 40,
+   "obj_screen_what": "observable-universe diagram",
+   "first_q": 0,
+   "first_q_text": "Have you ever asked 'what is beyond the edge of the universe?'",
+   "payoff": "partly",
+   "payoff_t": "11:56 a conformal boundary, 'infinitely far away'; the 'more real' promise ends in speculation",
+   "clickbait": [
+    "'You were told wrong.' then 'In a sense.'",
+    "promise: boundary 'more real than the universe'"
+   ],
+   "source": "material",
+   "cls": "weak",
+   "note": "A good question, then a provocation that hedges itself in the next breath. The payoff is a mathematical boundary, smaller than the promise.",
+   "you60": 3,
+   "hook05": 4,
+   "overall": 3.25,
+   "url": "https://www.youtube.com/watch?v=tJevBNQsKtU",
+   "short": "PBS: infinite edge"
+  },
+  {
+   "id": "PHiyQID7SBs",
+   "g": "pbs",
+   "title": "The Equation That Explains (Nearly) Everything!",
+   "first": "The Standard Model of particle physics is arguably the most successful theory in the history of physics.",
+   "obj_words": 19,
+   "obj_words_what": "the Lagrangian; the coffee mug",
+   "obj_screen": 40,
+   "obj_screen_what": "coffee mug",
+   "first_q": null,
+   "first_q_text": "none in 60 s",
+   "payoff": "partly",
+   "payoff_t": "15:06 back to the coffee mug; the 'entire thing' is an outline",
+   "clickbait": [
+    "superlative: 'most successful theory in the history of physics'",
+    "promise: 'explain the entire thing'"
+   ],
+   "source": "material",
+   "cls": "weak",
+   "note": "The coffee mug is a natural object and returns at the end. The superlatives and 'the entire thing' promise more than 15 minutes can give.",
+   "you60": 1,
+   "hook05": 4,
+   "overall": 2.95,
+   "url": "https://www.youtube.com/watch?v=PHiyQID7SBs",
+   "short": "PBS: Lagrangian"
+  },
+  {
+   "id": "gxJ4M7tyLRE",
+   "g": "mp",
+   "title": "Why is it Dark at Night?",
+   "first": "Why is the sky dark at night?",
+   "obj_words": 0,
+   "obj_words_what": "the night sky",
+   "obj_screen": 4,
+   "obj_screen_what": "Earth and Sun drawn",
+   "first_q": 0,
+   "first_q_text": "Why is the sky dark at night?",
+   "payoff": "yes",
+   "payoff_t": "3:02–3:29 finite age and redshift",
+   "clickbait": [],
+   "source": "material",
+   "cls": "natural",
+   "note": "The reference hook. A question everyone thinks they can answer; the obvious answer ('the sun isn't up') is broken by the third sentence; paid in 3.5 minutes.",
+   "you60": 4,
+   "hook05": 5,
+   "overall": 3.95,
+   "url": "https://www.youtube.com/watch?v=gxJ4M7tyLRE",
+   "short": "MP: dark night"
+  },
+  {
+   "id": "DxQK1WDYI_k",
+   "g": "mp",
+   "title": "How to Teleport Schrödinger's Cat",
+   "first": "There are basically three kinds of teleportation: …",
+   "obj_words": 1,
+   "obj_words_what": "teleportation, three kinds",
+   "obj_screen": 5,
+   "obj_screen_what": "drawn teleport #1",
+   "first_q": 26,
+   "first_q_text": "couldn't you just scan the object and send instructions … without destroying the original?",
+   "payoff": "yes",
+   "payoff_t": "13:01–13:23 the teleported cat is the real one",
+   "clickbait": [],
+   "source": "material",
+   "cls": "natural",
+   "note": "Science fiction made exact, and honest about scale ('human teleportation is' fiction).",
+   "you60": 6,
+   "hook05": 4,
+   "overall": 3.45,
+   "url": "https://www.youtube.com/watch?v=DxQK1WDYI_k",
+   "short": "MP: teleport"
+  },
+  {
+   "id": "Rh0pYtQG5wI",
+   "g": "mp",
+   "title": "Lorentz Transformations",
+   "first": "The goal of relativity is to explain and understand how motion looks from different perspectives.",
+   "obj_words": 24,
+   "obj_words_what": "a worldline on a spacetime diagram",
+   "obj_screen": 0,
+   "obj_screen_what": "the physical spacetime globe",
+   "first_q": 35,
+   "first_q_text": "what do things look like from the moving perspective?",
+   "payoff": "yes",
+   "payoff_t": "9:35 the globe does Lorentz transformations",
+   "clickbait": [],
+   "source": "material",
+   "cls": "weak",
+   "note": "The object (a hand-built globe) is on screen at once and pays off, but the words open with a goal statement. A screen-only hook.",
+   "you60": 0,
+   "hook05": 2,
+   "overall": 3.5,
+   "url": "https://www.youtube.com/watch?v=Rh0pYtQG5wI",
+   "short": "MP: Lorentz"
+  },
+  {
+   "id": "sD0NjbwqlYw",
+   "g": "3b",
+   "title": "But what is the Riemann hypothesis?",
+   "first": "The Riemann zeta function.",
+   "obj_words": 12,
+   "obj_words_what": "'that animation that you just saw'; 1+2+3+… = −1/12",
+   "obj_screen": 0,
+   "obj_screen_what": "the zeta warp animation",
+   "first_q": null,
+   "first_q_text": "none in 60 s ('seems nonsensical if not obviously wrong')",
+   "payoff": "yes",
+   "payoff_t": "11:42 s = −1 lands on −1/12; the animation is explained",
+   "clickbait": [],
+   "source": "material",
+   "cls": "natural",
+   "note": "Shows the final picture first and promises to explain it, then a sum that looks wrong. Both are paid.",
+   "you60": 4,
+   "hook05": 4,
+   "overall": 4.1,
+   "url": "https://www.youtube.com/watch?v=sD0NjbwqlYw",
+   "short": "3b1b: zeta"
+  },
+  {
+   "id": "spUNpyF58BY",
+   "g": "3b",
+   "title": "But what is the Fourier Transform?",
+   "first": "This right here is what we're going to build to this video, a certain animated approach to thinking about a super important idea from math, the Fourier transform.",
+   "obj_words": 4,
+   "obj_words_what": "'this right here' (the animation)",
+   "obj_screen": 0,
+   "obj_screen_what": "winding animation",
+   "first_q": null,
+   "first_q_text": "none in 60 s",
+   "payoff": "yes",
+   "payoff_t": "14:39–15:47 the winding machine becomes the formula",
+   "clickbait": [
+    "'super important', 'crazy just how ubiquitous' (mild)"
+   ],
+   "source": "material",
+   "cls": "weak",
+   "note": "A preview, not a puzzle: you see where you will end but no gap is opened. The first concrete case (a pure A, 440 Hz) is at 0:51.",
+   "you60": 4,
+   "hook05": 3,
+   "overall": 4.15,
+   "url": "https://www.youtube.com/watch?v=spUNpyF58BY",
+   "short": "3b1b: Fourier"
+  },
+  {
+   "id": "d-o3eB9sfls",
+   "g": "3b",
+   "title": "Why is pi here? And why is it squared?",
+   "first": "Take 1 plus 1 fourth plus 1 ninth plus 1 sixteenth and so on where you're adding the inverses of the next square number.",
+   "obj_words": 0,
+   "obj_words_what": "1 + 1/4 + 1/9 + …",
+   "obj_screen": 0,
+   "obj_screen_what": "the sum on a number line",
+   "first_q": 10,
+   "first_q_text": "What does this sum approach as you keep adding on more and more terms?",
+   "payoff": "yes",
+   "payoff_t": "16:30 lighthouses give π²/8 × 4/3 = π²/6",
+   "clickbait": [],
+   "source": "material",
+   "cls": "natural",
+   "note": "The object is the first sentence; the question is the second; the answer is given at 0:27 and the gap moves to 'why π, and why squared?', which the video closes.",
+   "you60": 4,
+   "hook05": 5,
+   "overall": 4.25,
+   "url": "https://www.youtube.com/watch?v=d-o3eB9sfls",
+   "short": "3b1b: Basel"
+  },
+  {
+   "id": "b7OIbMCIfs4",
+   "g": "rb",
+   "title": "The Mystery of Spinors",
+   "first": "Hey y'all. Today we'll be talking about spinors.",
+   "obj_words": 66,
+   "obj_words_what": "'a thing you have to rotate twice to get back'",
+   "obj_screen": 30,
+   "obj_screen_what": "Atiyah quote card",
+   "first_q": null,
+   "first_q_text": "none in 60 s",
+   "payoff": "partly",
+   "payoff_t": "49:57–52:03 the 720° rotation explained; 'life will never be the same' is a joke",
+   "clickbait": [
+    "'your life will never be the same' (joking hyperbole)"
+   ],
+   "source": "bolted on",
+   "cls": "weak",
+   "note": "Charming, but the hyperbole and the quote are general; the concrete object (rotate twice) comes at 1:06 and is paid an hour later.",
+   "you60": 5,
+   "hook05": 4,
+   "overall": 3.6,
+   "url": "https://www.youtube.com/watch?v=b7OIbMCIfs4",
+   "short": "RB: spinors"
+  },
+  {
+   "id": "CbYFanAGsSM",
+   "g": "rb",
+   "title": "Deriving the Dirac Equation",
+   "first": "Hello my friends, today I have the pleasure of sharing with you my favorite equation of all time, the Dirac equation.",
+   "obj_words": 44,
+   "obj_words_what": "the mass shell, p·p = m²c²",
+   "obj_screen": 0,
+   "obj_screen_what": "metric conventions slide",
+   "first_q": null,
+   "first_q_text": "none in 60 s",
+   "payoff": "yes",
+   "payoff_t": "the derivation is the video",
+   "clickbait": [],
+   "source": "material",
+   "cls": "none",
+   "note": "An agenda ('I just want to derive the Dirac equation') with warmth, no gap. For a derivation series that is fine: no hook rather than a bad one.",
+   "you60": 5,
+   "hook05": 3,
+   "overall": 2.8,
+   "url": "https://www.youtube.com/watch?v=CbYFanAGsSM",
+   "short": "RB: derive Dirac"
+  },
+  {
+   "id": "f0GdyeOOotc",
+   "g": "rb",
+   "title": "Dirac Equation: Free Particle at Rest",
+   "first": "Hey everyone, so in the last video we derived the Dirac equation and today we're going to look at one of the solutions.",
+   "obj_words": 21,
+   "obj_words_what": "a particle at rest",
+   "obj_screen": 10,
+   "obj_screen_what": "chapter list",
+   "first_q": null,
+   "first_q_text": "none in 60 s",
+   "payoff": "yes",
+   "payoff_t": "the solution is the video",
+   "clickbait": [],
+   "source": "material",
+   "cls": "none",
+   "note": "A recap and an agenda. No hook, and it does not pretend to have one.",
+   "you60": 0,
+   "hook05": 2,
+   "overall": 2.75,
+   "url": "https://www.youtube.com/watch?v=f0GdyeOOotc",
+   "short": "RB: Dirac at rest"
+  },
+  {
+   "id": "Sj_GSBaUE1o",
+   "g": "rb",
+   "title": "Electromagnetism as a Gauge Theory",
+   "first": "Positive and negative. Opposites attract.",
+   "obj_words": 0,
+   "obj_words_what": "charges relaxing into a crystal",
+   "obj_screen": 10,
+   "obj_screen_what": "red and blue charge fields",
+   "first_q": 71,
+   "first_q_text": "it's kind of weird how the charges know where all the other charges are",
+   "payoff": "yes",
+   "payoff_t": "1:50 the field; then three hours of gauge theory",
+   "clickbait": [],
+   "source": "material",
+   "cls": "natural",
+   "note": "A toy you watch, then a puzzle about it ('how do they know?'), answered by the field within a minute.",
+   "you60": 0,
+   "hook05": 5,
+   "overall": 3.75,
+   "url": "https://www.youtube.com/watch?v=Sj_GSBaUE1o",
+   "short": "RB: EM gauge"
+  },
+  {
+   "id": "pYeRS5a3HbE",
+   "g": "sc",
+   "title": "What is Spin? A Geometric explanation",
+   "first": "Welcome back to ScienceClic. Today, spin.",
+   "obj_words": 28,
+   "obj_words_what": "the Stern–Gerlach beam",
+   "obj_screen": 50,
+   "obj_screen_what": "the apparatus",
+   "first_q": null,
+   "first_q_text": "none in 60 s; puzzle stated at 1:02 ('not why the beam splits in two')",
+   "payoff": "yes",
+   "payoff_t": "19:31 two values, like a square root",
+   "clickbait": [],
+   "source": "material",
+   "cls": "weak",
+   "note": "A real puzzle (marbles would have to spin faster than light) but it starts after a title card and arrives at the one-minute mark.",
+   "you60": 0,
+   "hook05": 2,
+   "overall": 3.4,
+   "url": "https://www.youtube.com/watch?v=pYeRS5a3HbE",
+   "short": "SC: spin"
+  },
+  {
+   "id": "twPaOtfpneo",
+   "g": "sc",
+   "title": "Geodesics and Relativity",
+   "first": "Welcome back to ScienceClic. Today, geodesics and relativity. What is the distance between these two points?",
+   "obj_words": 12,
+   "obj_words_what": "two points; a ruler; an ant",
+   "obj_screen": 10,
+   "obj_screen_what": "points A and B",
+   "first_q": 12,
+   "first_q_text": "What is the distance between these two points?",
+   "payoff": "yes",
+   "payoff_t": "6:51 the ant on the sphere: the geodesic",
+   "clickbait": [],
+   "source": "material",
+   "cls": "natural",
+   "note": "A question that sounds too easy, then the sphere makes it hard. The ant returns.",
+   "you60": 0,
+   "hook05": 4,
+   "overall": 3.65,
+   "url": "https://www.youtube.com/watch?v=twPaOtfpneo",
+   "short": "SC: geodesics"
+  },
+  {
+   "id": "wrwgIjBUYVc",
+   "g": "sc",
+   "title": "A new way to visualize General Relativity",
+   "first": "Welcome back to ScienceClic. Today, how to visualize general relativity.",
+   "obj_words": 63,
+   "obj_words_what": "Mercury's orbit",
+   "obj_screen": 45,
+   "obj_screen_what": "flowing star field",
+   "first_q": null,
+   "first_q_text": "none in 60 s",
+   "payoff": "yes",
+   "payoff_t": "the new representation is the video",
+   "clickbait": [
+    "novelty claim: 'a brand new one which I have not yet encountered'"
+   ],
+   "source": "material",
+   "cls": "weak",
+   "note": "Promise of a new picture, kept; but a promise is not a puzzle.",
+   "you60": 0,
+   "hook05": 3,
+   "overall": 3.65,
+   "url": "https://www.youtube.com/watch?v=wrwgIjBUYVc",
+   "short": "SC: visualize GR"
+  },
+  {
+   "id": "3NnZzRb7L58",
+   "g": "sc",
+   "title": "The Maths of General Relativity (3/8) – Geodesics",
+   "first": "Welcome back to ScienceClic. Today, the mathematics of general relativity, part three, geodesics.",
+   "obj_words": 41,
+   "obj_words_what": "objects move in straight lines",
+   "obj_screen": 10,
+   "obj_screen_what": "a world line",
+   "first_q": null,
+   "first_q_text": "none in 60 s",
+   "payoff": "yes",
+   "payoff_t": "part of a series",
+   "clickbait": [],
+   "source": "material",
+   "cls": "none",
+   "note": "Series recap. No hook.",
+   "you60": 0,
+   "hook05": 1,
+   "overall": 2.8,
+   "url": "https://www.youtube.com/watch?v=3NnZzRb7L58",
+   "short": "SC: GR maths 3"
+  },
+  {
+   "id": "boyd",
+   "g": "ours",
+   "title": "Boyd’s guess: the progress",
+   "first": "This is a story about a wall.",
+   "obj_words": 4,
+   "obj_words_what": "'the points are the solutions of an equation'",
+   "obj_screen": 0,
+   "obj_screen_what": "points and a circle",
+   "first_q": 12,
+   "first_q_text": "How far past the wall must the farthest point stand?",
+   "payoff": "partly",
+   "payoff_t": "2:55 'Boyd's guess is one number' (never said); 14:50 'what would finish it'",
+   "clickbait": [
+    "withheld: 'a wall' is never named as Mahler measure or Lehmer"
+   ],
+   "source": "bolted on",
+   "cls": "weak",
+   "note": "The question is real, but it hangs on a private metaphor; at 0:21 it turns to the project ('Tonight, several sessions…').",
+   "you60": 0,
+   "hook05": 2,
+   "overall": 1.55,
+   "url": "https://claude.ai/artifact/YDbPTWD1assoJs1PF3JVaJ",
+   "short": "Boyd deck"
+  },
+  {
+   "id": "dubinin",
+   "g": "ours",
+   "title": "Dubinin’s hedgehog bound (remade)",
+   "first": "This is a story about spikes.",
+   "obj_words": 3,
+   "obj_words_what": "straight spikes from one point",
+   "obj_screen": 0,
+   "obj_screen_what": "hedgehog",
+   "first_q": 151,
+   "first_q_text": "how close to the circle can the farthest conjugate be?",
+   "payoff": "partly",
+   "payoff_t": "14:06 'proved, if Theorem J holds'",
+   "clickbait": [],
+   "source": "material",
+   "cls": "weak",
+   "note": "A real object at once and a real question ('how much they hold') at 0:06, but not asked as one; then names and a disclaimer; the first question comes at 2:31.",
+   "you60": 0,
+   "hook05": 2,
+   "overall": 2.2,
+   "url": "https://claude.ai/artifact/W5MUpUHNy3so2G4GiMPWLx",
+   "short": "Dubinin deck"
+  },
+  {
+   "id": "doubled",
+   "g": "ours",
+   "title": "The doubled constant",
+   "first": "This deck is about a row of our results board: the doubled constant in the Schinzel–Zassenhaus problem.",
+   "obj_words": 24,
+   "obj_words_what": "'a root of a monic polynomial' (a definition)",
+   "obj_screen": 0,
+   "obj_screen_what": "results board",
+   "first_q": 285,
+   "first_q_text": "So why is this row rated above the others?",
+   "payoff": "no",
+   "payoff_t": "–",
+   "clickbait": [],
+   "source": "insider",
+   "cls": "none",
+   "note": "An agenda about our own board. No gap, no object a viewer can try.",
+   "you60": 0,
+   "hook05": 0,
+   "overall": 1,
+   "url": "https://claude.ai/artifact/WpZFGgTfrnYaDWRr6mxiPd",
+   "short": "Doubled deck"
+  },
+  {
+   "id": "revision",
+   "g": "ours",
+   "title": "Revision theory",
+   "first": "This deck is about revision theory.",
+   "obj_words": 27,
+   "obj_words_what": "the liar sentence",
+   "obj_screen": 0,
+   "obj_screen_what": "title slide",
+   "first_q": 49,
+   "first_q_text": "Which value would you give it?",
+   "payoff": "yes",
+   "payoff_t": "7:35 'The liar flips forever.'",
+   "clickbait": [],
+   "source": "material",
+   "cls": "weak",
+   "note": "A good puzzle (the liar) and a real question to the viewer, but 0:15 already says 'The liar never does' settle: the answer comes before the question.",
+   "you60": 5,
+   "hook05": 3,
+   "overall": 2.05,
+   "url": "https://claude.ai/artifact/9sfieAFaG5we2diS2jNLzF",
+   "short": "Revision deck"
+  },
+  {
+   "id": "path",
+   "g": "ours",
+   "title": "The Gödel path",
+   "first": "This deck follows the path of the project, step by step.",
+   "obj_words": null,
+   "obj_words_what": "none concrete in 60 s",
+   "obj_screen": 0,
+   "obj_screen_what": "path diagram",
+   "first_q": 23,
+   "first_q_text": "Is Gödel's incompleteness theorem an artefact of truth being only true or false, fixed for good?",
+   "payoff": "yes",
+   "payoff_t": "0:50 'it was no'",
+   "clickbait": [],
+   "source": "insider",
+   "cls": "weak",
+   "note": "A real question, but the user's own and abstract, answered 'no' 27 s later; the rest is a log.",
+   "you60": 2,
+   "hook05": 1,
+   "overall": 1.45,
+   "url": "https://claude.ai/artifact/JE1XEtRWtXkbYExtELtPTU",
+   "short": "Path deck"
+  },
+  {
+   "id": "liar",
+   "g": "ours",
+   "title": "Mandelbrot and the liar",
+   "first": "This deck follows a single idea.",
+   "obj_words": 2,
+   "obj_words_what": "the liar sentence; z² + c",
+   "obj_screen": 0,
+   "obj_screen_what": "Mandelbrot set",
+   "first_q": 43,
+   "first_q_text": "what would a rotating notion of truth give up?",
+   "payoff": "yes",
+   "payoff_t": "10:22 revision becomes z² + c on the real axis",
+   "clickbait": [],
+   "source": "material",
+   "cls": "weak",
+   "note": "The most surprising object we have (the liar is the Mandelbrot map) is stated flatly at 0:13, then 'Here are the labels.' A natural hook given away as an agenda.",
+   "you60": 0,
+   "hook05": 2,
+   "overall": 2.1,
+   "url": "https://claude.ai/artifact/4HGVJrApRp8up4vDSGpw6K",
+   "short": "Liar deck"
+  },
+  {
+   "id": "theoremj",
+   "g": "ours",
+   "title": "Theorem J",
+   "first": "This deck explains Theorem J, an inequality found in this project.",
+   "obj_words": 4,
+   "obj_words_what": "hedgehogs, stars of straight spikes",
+   "obj_screen": 0,
+   "obj_screen_what": "hedgehog",
+   "first_q": null,
+   "first_q_text": "no question in the whole deck",
+   "payoff": "no",
+   "payoff_t": "–",
+   "clickbait": [],
+   "source": "insider",
+   "cls": "none",
+   "note": "Agenda, then definitions. No gap.",
+   "you60": 0,
+   "hook05": 1,
+   "overall": 1.55,
+   "url": "https://claude.ai/artifact/BQSUc6fDTo1PM2AeeGtqaU",
+   "short": "Theorem J deck"
+  },
+  {
+   "id": "results",
+   "g": "ours",
+   "title": "Truth on a circle: the results",
+   "first": "This deck asks one question.",
+   "obj_words": null,
+   "obj_words_what": "none concrete in 60 s",
+   "obj_screen": 0,
+   "obj_screen_what": "circle record",
+   "first_q": 2,
+   "first_q_text": "What happens to the liar paradox, and to Gödel's theorem, if truth is a point on a circle instead of just true or false?",
+   "payoff": "yes",
+   "payoff_t": "0:20 'The short answer is no.'",
+   "clickbait": [],
+   "source": "insider",
+   "cls": "weak",
+   "note": "Opens a gap and closes it 18 s later, then a scoreboard of labels.",
+   "you60": 0,
+   "hook05": 2,
+   "overall": 1.25,
+   "url": "https://claude.ai/artifact/KhLuZir7p8e9FVxVk8Kj6j",
+   "short": "Results deck"
+  },
+  {
+   "id": "plan",
+   "g": "ours",
+   "title": "Gödel × Monodromy: the plan",
+   "first": "Kurt Gödel proved his incompleteness theorem in Vienna, between the world wars.",
+   "obj_words": null,
+   "obj_words_what": "none concrete in 60 s",
+   "obj_screen": 0,
+   "obj_screen_what": "title",
+   "first_q": 486,
+   "first_q_text": "First: is incompleteness an accident of true and false?",
+   "payoff": "yes",
+   "payoff_t": "0:11 'The short answer is no.'",
+   "clickbait": [],
+   "source": "insider",
+   "cls": "none",
+   "note": "History opener, then the answer before any question.",
+   "you60": 1,
+   "hook05": 2,
+   "overall": 1.4,
+   "url": "https://claude.ai/artifact/MFEsuC9LidXtp5AJcVe9pH",
+   "short": "Plan deck"
+  },
+  {
+   "id": "manyvalued",
+   "g": "ours",
+   "title": "Many-valued truth",
+   "first": "The story starts in ancient Greece.",
+   "obj_words": 2,
+   "obj_words_what": "'this sentence is false'",
+   "obj_screen": 0,
+   "obj_screen_what": "title",
+   "first_q": 70,
+   "first_q_text": "Can more truth values get around Gödel's incompleteness?",
+   "payoff": "partly",
+   "payoff_t": "3:04 exactly when answers exist",
+   "clickbait": [],
+   "source": "material",
+   "cls": "weak",
+   "note": "The liar is a natural object at 0:02, but told as history, and the question waits until 1:10.",
+   "you60": 1,
+   "hook05": 3,
+   "overall": 1.8,
+   "url": "",
+   "short": "Many-valued deck"
+  },
+  {
+   "id": "boundary",
+   "g": "ours",
+   "title": "Gödel’s boundary",
+   "first": "This deck follows a conversation about Gödel's incompleteness theorem.",
+   "obj_words": 4,
+   "obj_words_what": "the objection: 'Gödel never showed that no system can prove everything'",
+   "obj_screen": 0,
+   "obj_screen_what": "the objection",
+   "first_q": 121,
+   "first_q_text": "Why can a checkable system not be complete?",
+   "payoff": "yes",
+   "payoff_t": "0:32 'Complete systems do exist.'",
+   "clickbait": [],
+   "source": "insider",
+   "cls": "weak",
+   "note": "A claim that sounds false (good) inside 'a conversation' and 'the user's words' (insider), answered at 0:32.",
+   "you60": 0,
+   "hook05": 2,
+   "overall": 2.2,
+   "url": "",
+   "short": "Boundary deck"
+  },
+  {
+   "id": "lehmer",
+   "g": "ours",
+   "title": "Lehmer’s question (video, v2)",
+   "first": "Here is a rule built only from whole numbers.",
+   "obj_words": 0,
+   "obj_words_what": "a rule; concrete at 0:24 (next = 3 × current − previous)",
+   "obj_screen": 0,
+   "obj_screen_what": "the rule's numbers",
+   "first_q": 11,
+   "first_q_text": "How slowly can a rule like this grow, without standing perfectly still?",
+   "payoff": "partly",
+   "payoff_t": "9:34 Lehmer's root, 'still the smallest anyone has seen'; 'Nobody knows.' (open, said so)",
+   "clickbait": [],
+   "source": "material",
+   "cls": "natural",
+   "note": "Our only natural hook with a question inside 15 s: an object, a question about it, and an honest 'nobody knows' that the ending keeps.",
+   "you60": 1,
+   "hook05": 3,
+   "overall": 2.35,
+   "url": "",
+   "short": "Lehmer video"
+  },
+  {
+   "id": "lehmer1",
+   "g": "ours",
+   "title": "Lehmer’s question (video, v1)",
+   "first": "Here is a question that a mathematician asked with pencil and paper, and that nobody has been able to answer since.",
+   "obj_words": 8,
+   "obj_words_what": "'a polynomial with whole-number coefficients' (abstract); concrete at 0:25",
+   "obj_screen": 0,
+   "obj_screen_what": "title",
+   "first_q": 14,
+   "first_q_text": "How small can that measure be, without being trivial?",
+   "payoff": "partly",
+   "payoff_t": "7:47 Lehmer's root, still the smallest",
+   "clickbait": [
+    "withheld: the first sentence announces a question without saying it"
+   ],
+   "source": "material",
+   "cls": "weak",
+   "note": "Same question as v2, but asked in jargon (unit circle, measure) before anything is on screen.",
+   "you60": 0,
+   "hook05": 3,
+   "overall": 2,
+   "url": "",
+   "short": "Lehmer v1"
+  },
+  {
+   "id": "chalk",
+   "g": "ours",
+   "title": "Dimitrov on brown paper (video)",
+   "first": "Here's a polynomial.",
+   "obj_words": 0,
+   "obj_words_what": "x² − 2",
+   "obj_screen": 0,
+   "obj_screen_what": "x² − 2 in chalk",
+   "first_q": 50,
+   "first_q_text": "The puzzle is: how much bigger?",
+   "payoff": "yes",
+   "payoff_t": "2:03–2:44 Dimitrov's hedgehog gives the bound",
+   "clickbait": [],
+   "source": "material",
+   "cls": "natural",
+   "note": "Three worked polynomials, then the puzzle grows out of them. Slow (question at 0:50) but every second is the material.",
+   "you60": 0,
+   "hook05": 2,
+   "overall": 1.85,
+   "url": "",
+   "short": "Chalk video"
+  },
+  {
+   "id": "spacetime",
+   "g": "ours",
+   "title": "The hedgehog, Space Time manner (video)",
+   "first": "Polynomials with whole-number coefficients are about the simplest objects in mathematics.",
+   "obj_words": 7,
+   "obj_words_what": "roots of all ±1 polynomials up to degree 10",
+   "obj_screen": 7,
+   "obj_screen_what": "the root cloud with holes",
+   "first_q": 46,
+   "first_q_text": "Is it known?",
+   "payoff": "partly",
+   "payoff_t": "6:06 'the conjecture is open'",
+   "clickbait": [
+    "superlative: 'about the simplest objects in mathematics'"
+   ],
+   "source": "material",
+   "cls": "weak",
+   "note": "The root cloud with holes is a beautiful natural object, then buried under spoken constants ('one half of the log of root seventeen, minus one, over two') before the question.",
+   "you60": 0,
+   "hook05": 3,
+   "overall": 2.25,
+   "url": "",
+   "short": "Spacetime video"
+  }
+ ]
+};
+const I=H.items, ours=I.filter(x=>x.g==='ours'), ch=I.filter(x=>x.g!=='ours');
+const CH={ver:'Veritasium',vs:'Vsauce',np:'Numberphile',pbs:'PBS Space Time',mp:'MinutePhysics','3b':'3Blue1Brown',rb:'Richard Behiel',sc:'ScienceClic',ours:'Ours'};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const med=a=>{a=a.filter(x=>x!=null).sort((p,q)=>p-q);return a.length?a[Math.floor((a.length-1)/2)]:null};
+const cnt=(L,f)=>L.filter(f).length;
+const figs=[
+ ['Natural hooks',cnt(ch,x=>x.cls==='natural')+'<i>/26</i>',cnt(ours,x=>x.cls==='natural')+'<i>/15</i>',true],
+ ['First question, median',med(ch.map(x=>x.first_q))+' s',med(ours.map(x=>x.first_q))+' s',true],
+ ['Object named, median',med(ch.map(x=>x.obj_words))+' s',med(ours.map(x=>x.obj_words))+' s',false],
+ ['Say "you" in the first minute',cnt(ch,x=>x.you60>0)+'<i>/26</i>',cnt(ours,x=>x.you60>0)+'<i>/15</i>',true],
+ ['Open on the project itself','0<i>/26</i>',cnt(ours,x=>x.source==='insider')+'<i>/15</i>',true],
+ ['Bad hooks','0','0',false]];
+document.getElementById('figs').innerHTML=figs.map(f=>`<div class="fig${f[3]?' hot':''}"><span>${f[0]}</span><b>${f[2]} <i>ours</i></b><span>channels: ${f[1].replace(/<\/?i>/g,'')}</span></div>`).join('');
+const order={natural:0,weak:1,bad:2,none:3};
+const col=c=>`var(--${c==='natural'?'nat':c})`;
+const pos=t=>Math.min(100,t/60*100);
+const rows=I.slice().sort((a,b)=>order[a.cls]-order[b.cls]||(a.first_q??999)-(b.first_q??999));
+let last='';
+document.getElementById('tl').innerHTML=rows.map(x=>{
+ let g=x.cls!==last?`<div class="grp" style="color:${col(x.cls)}">${x.cls} · ${cnt(ch,y=>y.cls===x.cls)} channel, ${cnt(ours,y=>y.cls===x.cls)} ours</div>`:'';last=x.cls;
+ const m=[];
+ if(x.obj_screen!=null&&x.obj_screen<=60)m.push(`<i class="m s" style="left:${pos(x.obj_screen)}%" title="object on screen ${x.obj_screen} s"></i>`);
+ if(x.obj_words!=null&&x.obj_words<=60)m.push(`<i class="m w" style="left:${pos(x.obj_words)}%" title="object named ${x.obj_words} s"></i>`);
+ if(x.first_q!=null&&x.first_q<=60)m.push(`<i class="m q" style="left:${pos(x.first_q)}%" title="first question ${x.first_q} s"></i>`);
+ else m.push(`<span class="late">${x.first_q!=null?'question at '+x.first_q+' s':'no question'}</span>`);
+ return g+`<div class="row"><div class="nm${x.g==='ours'?' o':''}" title="${esc(x.title)}">${esc(x.short)}</div><div class="track">${m.join('')}</div><div class="cls" style="color:${col(x.cls)}">${x.cls}</div></div>`}).join('');
+const segs=(L)=>['natural','weak','bad','none'].map(c=>{const n=cnt(L,x=>x.cls===c);return n?`<div style="width:${n/L.length*100}%;background:${col(c)}" title="${c}: ${n}">${n}</div>`:''}).join('');
+document.getElementById('bars').innerHTML=[['Channels (26)',ch],['Ours (15)',ours]].map(([l,L])=>`<div class="bar"><div>${l}</div><div class="seg">${segs(L)}</div></div>`).join('')+`<div class="key" style="margin-top:10px">${['natural','weak','bad','none'].map(c=>`<span><i class="dot" style="background:${col(c)}"></i>${c}</span>`).join('')}</div>`;
+document.getElementById('rules').innerHTML=Object.entries(H.rules).map(([k,v])=>`<div><b style="color:${col(k)}">${k}</b><p class="small" style="margin:4px 0 0">${esc(v)}</p></div>`).join('');
+const P=[
+ ['Ask, don’t announce','Eight of the 13 natural channel hooks ask a question by 0:35. Ten of our 15 open with "This deck…" or "This is a story about…", and our median first question is at 46 s against their 12 s.',
+  ['MinutePhysics, 0:00','Why is the sky dark at night?','then breaks the obvious answer ("the sun isn’t up") by 0:06'],
+  ['Revision theory, 0:00','This deck is about revision theory.','the liar arrives at 0:27, the question at 0:49']],
+ ['Don’t answer before you ask','Four of ours give the result before the viewer has a question to hold. The one channel video that states its answer early (Basel, 0:27) moves the gap to "why", which carries 16 minutes.',
+  ['3Blue1Brown, 0:27–0:31','What is pi doing here? And why is it squared?','the answer π²/6 is the start of the gap, not its end'],
+  ['Revision theory, 0:15','Most sentences settle down. The liar never does.','said 34 s before "Which value would you give it?"']],
+ ['The object, not a metaphor for it','Ours name something in 4 s (median), faster than the channels’ 17 s. But it is often a stand-in ("a wall", "spikes") that the viewer cannot try. Theirs is a thing you can do in your head.',
+  ['Numberphile, 0:05','I need your help though, can you think of a number?','7, squared, squared again: the Mandelbrot set is built from this game'],
+  ['Boyd deck, 0:00','This is a story about a wall.','the wall is never named as Mahler measure or Lehmer’s problem']],
+ ['Talk to the viewer, not about the project','16 of 26 channel openings say "you" in the first minute; 5 of 15 of ours do, and one of those is "your question", meaning the user’s. Six of ours open on the project itself.',
+  ['PBS Space Time, 0:00','You are currently hurtling through time at the speed of light.','the claim is proved by the episode (6:14)'],
+  ['Boyd deck, 0:21','Tonight, several sessions of this project attacked it.','an insider line inside the first half minute']],
+ ['Their weak hooks are clickbait; ours are agenda','11 of 26 channel openings carry a clickbait signal, almost always a superlative in front of a good puzzle. Removing the first sentence would make several of them natural.',
+  ['Veritasium Collatz, 0:00 → 0:23','This is the most dangerous problem in mathematics … Pick a number, any number. Seven?','the second half is a perfect natural hook; the first half adds nothing'],
+  ['Mandelbrot and the liar, 0:13–0:20','Then revising its value is the map z goes to z squared plus c … Here are the labels.','our most surprising object, stated and then filed']],
+ ['Our two natural hooks','Both are videos, not decks, and both start from an object.',
+  ['Lehmer video v2, 0:00–0:11','Here is a rule built only from whole numbers. … How slowly can a rule like this grow, without standing perfectly still?','paid at 9:34, "still the smallest anyone has seen. Nobody knows."'],
+  ['Chalk video, 0:00–0:50','Here’s a polynomial. x squared, minus two. … The puzzle is: how much bigger?','slow, but every second is the material; paid by Dimitrov’s bound at 2:03']]];
+document.getElementById('pairs').innerHTML=P.map(([h,t,a,b],i)=>`<div class="pair"><h3>${esc(h)}</h3><p style="grid-column:1/-1;margin:0">${esc(t)}</p><div class="${i===5?'them':'them'}"><div class="lab">${esc(a[0])}</div><q>${esc(a[1])}</q><div class="src">${esc(a[2])}</div></div><div class="${i===5?'them':'us'}"><div class="lab">${esc(b[0])}</div><q>${esc(b[1])}</q><div class="src">${esc(b[2])}</div></div></div>`).join('');
+document.getElementById('method').textContent=H.method;
+let f='all',sk='cls',dir=1;
+const F=[['all','All 41'],['ours','Ours'],['ch','Channels'],['natural','Natural'],['weak','Weak'],['none','None']];
+const ctl=document.getElementById('ctl');
+const draw=()=>{
+ ctl.innerHTML=F.map(([k,l])=>`<button type="button" id="f-${k}" data-f="${k}" aria-pressed="${f===k}">${l}</button>`).join('');
+ let L=I.filter(x=>f==='all'||(f==='ours'?x.g==='ours':f==='ch'?x.g!=='ours':x.cls===f));
+ const v=x=>sk==='cls'?order[x.cls]*1000+(x.first_q??999):sk==='clickbait'?x.clickbait.length:x[sk]??9999;
+ L=L.slice().sort((a,b)=>{const p=v(a),q=v(b);return (typeof p==='string'?p.localeCompare(q):p-q)*dir});
+ const t=s=>s==null?'–':s;
+ document.querySelector('#tab tbody').innerHTML=L.map(x=>`<tr><td><b>${x.url?`<a href="${esc(x.url)}">${esc(x.short)}</a>`:esc(x.short)}</b><span class="n">${esc(CH[x.g])} · ${esc(x.title)}</span></td><td><span class="tag ${x.cls}">${x.cls}</span><span class="n">0–5 score: ${esc(x.hook05)}</span></td><td class="fs">“${esc(x.first)}”<span class="n">${esc(x.note)}</span></td><td>${t(x.obj_words)}<span class="n">${esc(x.obj_words_what)}</span></td><td>${t(x.obj_screen)}<span class="n">${esc(x.obj_screen_what)}</span></td><td>${t(x.first_q)}<span class="n">${esc(x.first_q_text)}</span></td><td>${esc(x.payoff)}<span class="n">${esc(x.payoff_t)}</span></td><td>${x.clickbait.length?x.clickbait.map(esc).join('<br>'):'none'}</td><td>${esc(x.source)}</td></tr>`).join('')};
+ctl.addEventListener('click',e=>{const b=e.target.closest('button');if(b){f=b.dataset.f;draw();document.getElementById('f-'+f).focus()}});
+document.querySelectorAll('#tab th').forEach(th=>th.addEventListener('click',()=>{const k=th.dataset.k;dir=sk===k?-dir:1;sk=k;draw()}));
+draw();
+}
+</script>
+</body>
+</html>

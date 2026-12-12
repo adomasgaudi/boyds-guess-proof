@@ -1,0 +1,43 @@
+[11] How it fits
+[105] Size = importance · black = done · blue = live · dashed grey = closed or dropped · vermillion = needs you
+[220] Updated 18:35 Vilnius time, 8 Dec 2026 · from board/STATUS.md, explore/TWO-LENGTH-PROOF.md, explore/SN-ATTEMPT-PRELIM.md, explore/DIMITROV-CONSTANT-CHECK.md, explore/PRIOR-ART-2.md, math/CORE.md, lean/RUNLOG.md · notes ▶
+[17] HOW WE GOT HERE →
+[38] Gödel questionclosed 16:23 · no escape
+[37] Self-referenceMandelbrot liar · known
+[33] Outside targets2 dropped by 17:07
+[38] Dimitrov constantlive lead since 17:35
+[9] LIVE LEAD
+[19] Dimitrov's constant
+[14] 0.173 → 0.223?
+[54] conjecture, unproved2 proof attempts stuck at one step
+[29] SETTLED · what it grew out of
+[79] No escape from Gödelno truth-value scheme escapes incompleteness · CORE Thm 6.1
+[85] Liar = z² + c, checked in Leanbest finished result · known in other words (Grim 1993)
+[50] Circle-valued truth = revision theorya restatement
+[31] Circle quantifier (O-4): closed
+[32] Dimitrov in Lean: done by others
+[26] ON THE LEAD · Vilnius time
+[5] 17:35
+[35] Conjecture A statedkill test passed
+[5] 17:54
+[47] Prior art: not in print2 Dubinin sources unread
+[5] 17:56
+[55] Check: no counterexamplen ≤ 4 all orders · 5, 6 sampled
+[5] 18:15
+[52] Proof attempt 1: stuckspecial cases + an obstruction
+[5] 18:24
+[56] Symmetric case provedfirst pass on the circle inequality
+[3] now
+[22] Proof attempt 2running
+[3] now
+[27] Dubinin sources huntrunning
+[1] –
+[28] Fable attempt?needs your yes
+[10] OPERATIONS
+[37] Agents · 9 workingper board/STATUS.md
+[54] Lean · 13 statements passproduct liar · lean/RUNLOG.md
+[35] Needs you · see the Needs-you frame
+[45] OUTPUTS FOR YOU · nothing posted or submitted
+[270] ▶ Deck: the planhistory · 16 slides ▶ Deck: the resultsthe Gödel phase · 23 slides ▶ Deck: the Mandelbrot liarbest finished result · 20 slides ▶ Paper draftpage 6 · being rebuilt around the lead Post drafts 1 and 2 are on page 5 · not posted · draft 2 is about this lead
+[15] SOURCES TO READ
+[173] Dimitrov 2019 · the theorem we would improve Dubinin 1984 · the one-length hedgehog bound Dubinin 2018 chapter · unread, paywalled Lean proof of Dimitrov · by others, public

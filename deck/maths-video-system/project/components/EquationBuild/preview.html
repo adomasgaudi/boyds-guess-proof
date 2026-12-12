@@ -1,0 +1,32 @@
+<!-- @dsCard group="Functions" height=300 subtitle="Term by term, each on its spoken word; then box the term being discussed" -->
+<div class="mv-stage" id="s">
+  <svg viewBox="0 0 960 540" role="img" aria-label="Equation built term by term">
+    <text id="rem" x="480" y="60" text-anchor="middle" font-size="20" class="mv-chalk2 mv-hide">Chance of <tspan class="mv-i mv-in">n</tspan> being prime ≈ 1 / ln <tspan class="mv-i mv-in">n</tspan></text>
+    <g font-size="40">
+      <text id="e1" x="120" y="280" class="mv-chalk mv-hide">Chance of</text>
+      <text id="e2" x="300" y="280" class="mv-i mv-a mv-hide">a</text>
+      <text id="e3" x="332" y="280" class="mv-chalk mv-hide">&amp;</text>
+      <text id="e4" x="372" y="280" class="mv-i mv-b mv-hide">b</text>
+      <text id="e5" x="402" y="280" class="mv-chalk mv-hide">prime:</text>
+    </g>
+    <g font-size="34">
+      <text id="f1" x="530" y="280" class="mv-a mv-hide">1/ln <tspan class="mv-i">n</tspan></text>
+      <text id="f2" x="650" y="280" class="mv-chalk mv-hide">·</text>
+      <text id="f3" x="672" y="280" class="mv-b mv-hide">1/ln <tspan class="mv-i">n</tspan></text>
+    </g>
+    <text id="res" x="480" y="380" text-anchor="middle" font-size="44" class="mv-chalk mv-hide">= 1 / (ln <tspan class="mv-i mv-in">n</tspan>)²</text>
+    <rect id="box" x="520" y="240" width="270" height="56" rx="8" class="mv-box mv-hide"/>
+    <text x="24" y="520" font-size="13" class="mv-chalk2" style="font-family:var(--font-mono)">ref 09:25 box · 10:16–10:35 product · old result shrinks to a reminder line at the top</text>
+  </svg>
+</div>
+<script>
+  var M = window.MathsVideo, s = document.getElementById('s'), W = M.ms('t-write-term',700), B = M.ms('beat',600), H = M.ms('hold',1200);
+  M.timeline(s, [
+    [300, function(){ M.show('#rem'); }],
+    [W, function(){ M.show('#e1'); }], [W, function(){ M.show('#e2'); }], [W*.6, function(){ M.show('#e3'); }],
+    [W*.6, function(){ M.show('#e4'); }], [W, function(){ M.show('#e5'); }],
+    [B+W, function(){ M.show('#f1'); }], [W, function(){ M.show('#f2'); M.show('#f3'); }],
+    [B, function(){ M.show('#box'); }],
+    [H, function(){ M.hide('#box'); M.show('#res'); }]
+  ], function(){ M.hide('#rem,#e1,#e2,#e3,#e4,#e5,#f1,#f2,#f3,#res,#box'); });
+</script>

@@ -1,0 +1,66 @@
+{
+  "_note": "Post draft 5 video narration, mathematics only (user's correction 2026-12-08 ~21:55: no information about the user, Claude, AI agents, tokens or cost). 'say' goes to Kokoro (af_heart) with lexicon + inline [text](/ipa/) overrides; 'cap' is the burnt-in caption. Facts and sources: post/POST-DRAFT-5.md, table 'Narration facts'.",
+  "scenes": [
+    {
+      "id": "dimitrov",
+      "lines": [
+        {
+          "say": "In 2019, Dimitrov proved the Schinzel Zassenhaus conjecture.",
+          "cap": "In 2019, Dimitrov proved the Schinzel–Zassenhaus conjecture."
+        },
+        {
+          "say": "An algebraic integer of degree n, not a root of unity, has a conjugate of size at least two, to the power one over four n.",
+          "cap": "An algebraic integer of degree n, not a root of unity, has a conjugate of size at least 2 to the power 1/(4n)."
+        }
+      ]
+    },
+    {
+      "id": "hedgehog",
+      "lines": [
+        {
+          "say": "The constant, one quarter of log two, comes from Dubinin's bound on hedgehogs: stars of segments, where every spike is charged at the longest length.",
+          "cap": "The constant, ¼ · log 2, comes from Dubinin's bound on hedgehogs: stars of segments, where every spike is charged at the longest length."
+        }
+      ]
+    },
+    {
+      "id": "preprints",
+      "lines": [
+        {
+          "say": "Two preprints from November, by [He](/hˈʌ/) [Qijun](/tʃˌiːdʒˈuːn/), and by an author called [shou](/ʃˈoʊ/), appear to double that constant, to one half of log two.",
+          "cap": "Two preprints from November, by He Qijun and by an author called shou, appear to double that constant, to ½ · log 2."
+        },
+        {
+          "say": "That result is theirs, and neither preprint is refereed yet. It supersedes two weaker bounds claimed here earlier, which are withdrawn.",
+          "cap": "That result is theirs, and neither preprint is refereed yet. It supersedes two weaker bounds claimed here earlier, which are withdrawn."
+        }
+      ]
+    },
+    {
+      "id": "ours",
+      "lines": [
+        {
+          "say": "A line by line check of both proofs, with numerical tests, found no error. That is not a referee report.",
+          "cap": "A line-by-line check of both proofs, with numerical tests, found no error. That is not a referee report."
+        },
+        {
+          "say": "We also claim Theorem Jay, a multi-length hedgehog bound. By a route independent of [shou's](/ʃˈoʊz/), it gives zero point three seven eight for reciprocal algebraic integers.",
+          "cap": "We also claim Theorem J, a multi-length hedgehog bound. By a route independent of shou's, it gives 0.378 for reciprocal algebraic integers."
+        }
+      ]
+    },
+    {
+      "id": "checked",
+      "lines": [
+        {
+          "say": "[He's](/hˈʌz/) inequality and his bound are now formally verified in Lean.",
+          "cap": "He's inequality and his bound are now formally verified in Lean."
+        },
+        {
+          "say": "Theorem Jay is a claim. Its Lean proof is unfinished, and no specialist has checked it yet. Details, finished and unfinished, are at the link.",
+          "cap": "Theorem J is a claim. Its Lean proof is unfinished, and no specialist has checked it yet. Details, finished and unfinished, are at the link."
+        }
+      ]
+    }
+  ]
+}

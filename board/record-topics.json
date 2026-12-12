@@ -1,0 +1,1258 @@
+{
+ "about": "Topic map of the Record's rows: five hand-assigned categories and the rows' coordinates on the first two principal components of their text. See board/RECORD-TOPICS.md.",
+ "built": "2026-12-08 18:47 Vilnius",
+ "rowCount": 96,
+ "idRule": "K-HHMM-slug: K = Q (you asked), D (you decided) or A (agent task); HHMM = the row's Vilnius time as the Record shows it (no colon); slug = the row text before ' — ', lower case, non-letters to '-', first 40 characters. Agents read from board/STATUS.md all carry 1820.",
+ "categories": [
+  {
+   "key": "godel",
+   "name": "Gödel mathematics",
+   "color": "#1b1c20",
+   "line": "The original question and its tools: plan, core maths, Lean, literature, reviews, ledger.",
+   "count": 22
+  },
+  {
+   "key": "hunt",
+   "name": "Hunt for a result",
+   "color": "#0072b2",
+   "line": "Looking for something new: goal, strategy, explorations, targets, prior art, research on the field, the Dimitrov lead.",
+   "count": 24
+  },
+  {
+   "key": "board",
+   "name": "Progress board",
+   "color": "#009e73",
+   "line": "The canvas itself: frames, layout, design rules, scrolling and height, links, merges, the Record.",
+   "count": 25
+  },
+  {
+   "key": "show",
+   "name": "Decks, post, paper",
+   "color": "#cc79a7",
+   "line": "What is made for other people: slide decks and their voiceover, LinkedIn post drafts, the write-up and paper.",
+   "count": 14
+  },
+  {
+   "key": "team",
+   "name": "Running the team",
+   "color": "#6a51a3",
+   "line": "How the agents are run: language, which model, how many agents, handoffs, audits, cost.",
+   "count": 11
+  }
+ ],
+ "pca": {
+  "method": "TF-IDF over each row's own text (counted twice) plus its full source text (your message(s) for Q/D rows, the agent's brief for A rows); words in at least 3 and at most half of the rows; sublinear tf; rows L2-normalised, centred; eigen-decomposition of the 96x96 Gram matrix (Jacobi), in Node.",
+  "vocabulary": 552,
+  "pc1Share": 0.0389,
+  "pc2Share": 0.0326,
+  "shuffledBaseline": {
+   "pc1Mean": 0.0312,
+   "pc1Max": 0.0366,
+   "pc2Mean": 0.0283,
+   "pc2Max": 0.0307,
+   "runs": 30
+  },
+  "pc1": {
+   "meaning": "board and frame layout (+) versus mathematics (−)",
+   "plus": [
+    "frame",
+    "scroll",
+    "board",
+    "long",
+    "canva",
+    "layout",
+    "height",
+    "show"
+   ],
+   "minus": [
+    "math",
+    "lawvere",
+    "core",
+    "lean",
+    "verdict",
+    "save",
+    "claim",
+    "proposal"
+   ]
+  },
+  "pc2": {
+   "meaning": "voice, decks, the post and the goal of being noticed (+) versus internal records: maths notes, findings, frames (−)",
+   "plus": [
+    "voice",
+    "natural",
+    "kokoro",
+    "voiceover",
+    "post",
+    "alpoge",
+    "graph",
+    "deck"
+   ],
+   "minus": [
+    "frame",
+    "math",
+    "core",
+    "finding",
+    "paper",
+    "board",
+    "page",
+    "recorded"
+   ]
+  },
+  "leaveOneOutNearestCentroidOnTwoAxes": 0.479,
+  "largestCategoryShare": 0.26,
+  "kmeansAgreement": 0.53125
+ },
+ "rows": [
+  {
+   "id": "Q-1532-orchestrator-mode-in-english",
+   "kind": "Q",
+   "time": "15:32",
+   "text": "Orchestrator mode, in English",
+   "category": "team",
+   "pc1": 0.0548,
+   "pc2": 0.0819,
+   "textSources": [
+    "your message 15:32",
+    "your message 15:32",
+    "your message 15:46"
+   ]
+  },
+  {
+   "id": "Q-1541-plan-the-research-proposal",
+   "kind": "Q",
+   "time": "15:41",
+   "text": "Plan the research proposal",
+   "category": "godel",
+   "pc1": -0.377,
+   "pc2": -0.1177,
+   "textSources": [
+    "your message 15:41"
+   ]
+  },
+  {
+   "id": "A-1542-plan",
+   "kind": "A",
+   "time": "15:42",
+   "text": "Plan",
+   "category": "godel",
+   "pc1": -0.2977,
+   "pc2": -0.1857,
+   "textSources": [
+    "brief: Godel - Investigation Plan"
+   ]
+  },
+  {
+   "id": "D-1547-accept-d1-d4-start-p0-never-ask-twice",
+   "kind": "D",
+   "time": "15:47",
+   "text": "Accept D1–D4, start P0; never ask twice",
+   "category": "godel",
+   "pc1": 0.0626,
+   "pc2": 0.0909,
+   "textSources": [
+    "your message 15:47"
+   ]
+  },
+  {
+   "id": "A-1548-ws-c-circle-semantics",
+   "kind": "A",
+   "time": "15:48",
+   "text": "WS C circle semantics — replaced by ProductLiar, LehmerParadox",
+   "category": "godel",
+   "pc1": -0.0508,
+   "pc2": 0.1058,
+   "textSources": []
+  },
+  {
+   "id": "A-1548-ws-e-g-del-bridge",
+   "kind": "A",
+   "time": "15:48",
+   "text": "WS E Gödel bridge — closed: no escape (CORE Thm 6.1)",
+   "category": "godel",
+   "pc1": -0.0307,
+   "pc2": 0.0435,
+   "textSources": []
+  },
+  {
+   "id": "A-1548-literature-ws-a",
+   "kind": "A",
+   "time": "15:48",
+   "text": "Literature · WS A",
+   "category": "godel",
+   "pc1": -0.1119,
+   "pc2": -0.1913,
+   "textSources": [
+    "brief: Godel - Literature Map"
+   ]
+  },
+  {
+   "id": "A-1548-lean-setup-ws-b",
+   "kind": "A",
+   "time": "15:48",
+   "text": "Lean Setup · WS B — includes waiting for the install",
+   "category": "godel",
+   "pc1": -0.0804,
+   "pc2": -0.0502,
+   "textSources": [
+    "brief: Godel - Lean Setup"
+   ]
+  },
+  {
+   "id": "A-1549-core-math-draft-ws-h",
+   "kind": "A",
+   "time": "15:49",
+   "text": "Core Math (draft) · WS H",
+   "category": "godel",
+   "pc1": -0.1867,
+   "pc2": -0.2896,
+   "textSources": [
+    "brief: Godel - Core Math"
+   ]
+  },
+  {
+   "id": "A-1549-ledger-seed-ws-f",
+   "kind": "A",
+   "time": "15:49",
+   "text": "Ledger seed · WS F",
+   "category": "godel",
+   "pc1": -0.2314,
+   "pc2": -0.1188,
+   "textSources": [
+    "brief: Godel - Assumption Ledger"
+   ]
+  },
+  {
+   "id": "Q-1556-progress-board-canvas",
+   "kind": "Q",
+   "time": "15:56",
+   "text": "Progress board canvas",
+   "category": "board",
+   "pc1": 0.2158,
+   "pc2": -0.0334,
+   "textSources": [
+    "your message 15:56",
+    "your message 15:56",
+    "your message 15:56"
+   ]
+  },
+  {
+   "id": "Q-1556-20-000-mile-strategy",
+   "kind": "Q",
+   "time": "15:56",
+   "text": "20,000-mile strategy",
+   "category": "hunt",
+   "pc1": -0.0395,
+   "pc2": 0.0441,
+   "textSources": [
+    "your message 15:56"
+   ]
+  },
+  {
+   "id": "A-1557-board",
+   "kind": "A",
+   "time": "15:57",
+   "text": "Board — handed the board over at 17:56",
+   "category": "board",
+   "pc1": 0.0741,
+   "pc2": -0.2056,
+   "textSources": [
+    "brief: Godel - Progress Board"
+   ]
+  },
+  {
+   "id": "D-1557-run-the-lean-install",
+   "kind": "D",
+   "time": "15:57",
+   "text": "Run the Lean install",
+   "category": "godel",
+   "pc1": -0.0173,
+   "pc2": 0.1344,
+   "textSources": [
+    "your message 15:57",
+    "your message 15:57"
+   ]
+  },
+  {
+   "id": "A-1557-strategy",
+   "kind": "A",
+   "time": "15:57",
+   "text": "Strategy",
+   "category": "hunt",
+   "pc1": -0.2178,
+   "pc2": -0.1697,
+   "textSources": [
+    "brief: Godel - Strategy Overview"
+   ]
+  },
+  {
+   "id": "Q-1600-show-which-agents-use-fable",
+   "kind": "Q",
+   "time": "16:00",
+   "text": "Show which agents use Fable",
+   "category": "team",
+   "pc1": 0.1027,
+   "pc2": 0.168,
+   "textSources": [
+    "your message 15:58",
+    "your message 16:00",
+    "your message 16:01"
+   ]
+  },
+  {
+   "id": "A-1601-video-insights",
+   "kind": "A",
+   "time": "16:01",
+   "text": "Video Insights",
+   "category": "team",
+   "pc1": -0.1008,
+   "pc2": -0.1274,
+   "textSources": [
+    "brief: Godel - Video Insights"
+   ]
+  },
+  {
+   "id": "Q-1604-board-design-rules-marks-channels",
+   "kind": "Q",
+   "time": "16:04",
+   "text": "Board design rules (Marks & Channels)",
+   "category": "board",
+   "pc1": 0.1965,
+   "pc2": -0.0913,
+   "textSources": [
+    "your message 16:04",
+    "your message 16:04"
+   ]
+  },
+  {
+   "id": "D-1604-keep-this-board-separate-from-workspace",
+   "kind": "D",
+   "time": "16:04",
+   "text": "Keep this board separate from Workspace",
+   "category": "board",
+   "pc1": 0.1556,
+   "pc2": 0.0183,
+   "textSources": [
+    "your message 16:04"
+   ]
+  },
+  {
+   "id": "Q-1605-more-visual-what-each-agent-does",
+   "kind": "Q",
+   "time": "16:05",
+   "text": "More visual; what each agent does",
+   "category": "board",
+   "pc1": 0.09,
+   "pc2": 0.1877,
+   "textSources": [
+    "your message 16:05"
+   ]
+  },
+  {
+   "id": "Q-1606-no-cut-off-no-horizontal-scroll",
+   "kind": "Q",
+   "time": "16:06",
+   "text": "No cut-off, no horizontal scroll",
+   "category": "board",
+   "pc1": 0.295,
+   "pc2": 0.0287,
+   "textSources": [
+    "your message 16:06"
+   ]
+  },
+  {
+   "id": "D-1606-sonnet-only-for-dumb-repetitive-tasks",
+   "kind": "D",
+   "time": "16:06",
+   "text": "Sonnet only for dumb, repetitive tasks",
+   "category": "team",
+   "pc1": 0.0259,
+   "pc2": 0.1021,
+   "textSources": [
+    "your message 16:06"
+   ]
+  },
+  {
+   "id": "Q-1610-mind-map-layout",
+   "kind": "Q",
+   "time": "16:10",
+   "text": "Mind-map layout",
+   "category": "board",
+   "pc1": 0.1303,
+   "pc2": 0.0092,
+   "textSources": [
+    "your message 16:10"
+   ]
+  },
+  {
+   "id": "Q-1610-frames-scroll-replaced-by-never-scroll-1",
+   "kind": "Q",
+   "time": "16:10",
+   "text": "Frames scroll (replaced by: never scroll, 18:15)",
+   "category": "board",
+   "pc1": 0.428,
+   "pc2": -0.0164,
+   "textSources": [
+    "your message 16:10"
+   ]
+  },
+  {
+   "id": "Q-1611-handoff-archive-agents-sort-insights",
+   "kind": "Q",
+   "time": "16:11",
+   "text": "Handoff; archive agents; sort insights",
+   "category": "team",
+   "pc1": 0.0617,
+   "pc2": 0.0434,
+   "textSources": [
+    "your message 16:11"
+   ]
+  },
+  {
+   "id": "A-1612-handoff",
+   "kind": "A",
+   "time": "16:12",
+   "text": "Handoff",
+   "category": "team",
+   "pc1": -0.1928,
+   "pc2": -0.2571,
+   "textSources": [
+    "brief: Godel - Handoff"
+   ]
+  },
+  {
+   "id": "Q-1612-show-how-boards-connect-phases-gates",
+   "kind": "Q",
+   "time": "16:12",
+   "text": "Show how boards connect, phases, gates",
+   "category": "board",
+   "pc1": 0.1686,
+   "pc2": 0.0964,
+   "textSources": [
+    "your message 16:12"
+   ]
+  },
+  {
+   "id": "D-1612-don-t-over-specify",
+   "kind": "D",
+   "time": "16:12",
+   "text": "Don't over-specify",
+   "category": "team",
+   "pc1": -0.002,
+   "pc2": 0.1113,
+   "textSources": [
+    "your message 16:12"
+   ]
+  },
+  {
+   "id": "Q-1613-which-is-the-main-graph-your-mind-map",
+   "kind": "Q",
+   "time": "16:13",
+   "text": "Which is the main graph? (your mind map)",
+   "category": "board",
+   "pc1": 0.0474,
+   "pc2": 0.1861,
+   "textSources": [
+    "your message 16:13"
+   ]
+  },
+  {
+   "id": "D-1616-up-to-10-agents-ready-tasks-only",
+   "kind": "D",
+   "time": "16:16",
+   "text": "Up to 10 agents, ready tasks only",
+   "category": "team",
+   "pc1": 0.0192,
+   "pc2": 0.131,
+   "textSources": [
+    "your message 16:16"
+   ]
+  },
+  {
+   "id": "A-1617-core-final-ws-h",
+   "kind": "A",
+   "time": "16:17",
+   "text": "Core Final · WS H",
+   "category": "godel",
+   "pc1": -0.2067,
+   "pc2": -0.2301,
+   "textSources": [
+    "brief: Godel - Core Final"
+   ]
+  },
+  {
+   "id": "A-1617-lawvere-paper-ws-d",
+   "kind": "A",
+   "time": "16:17",
+   "text": "Lawvere Paper · WS D",
+   "category": "godel",
+   "pc1": -0.2085,
+   "pc2": -0.2042,
+   "textSources": [
+    "brief: Godel - Lawvere Paper"
+   ]
+  },
+  {
+   "id": "A-1617-review-one-ws-g",
+   "kind": "A",
+   "time": "16:17",
+   "text": "Review One · WS G",
+   "category": "godel",
+   "pc1": -0.1438,
+   "pc2": -0.157,
+   "textSources": [
+    "brief: Godel - Review One"
+   ]
+  },
+  {
+   "id": "A-1617-citation-check",
+   "kind": "A",
+   "time": "16:17",
+   "text": "Citation Check",
+   "category": "godel",
+   "pc1": -0.0691,
+   "pc2": -0.1679,
+   "textSources": [
+    "brief: Godel - Citation Check"
+   ]
+  },
+  {
+   "id": "A-1617-rethink-one",
+   "kind": "A",
+   "time": "16:17",
+   "text": "Rethink One",
+   "category": "hunt",
+   "pc1": -0.1549,
+   "pc2": -0.1266,
+   "textSources": [
+    "brief: Godel - Rethink One"
+   ]
+  },
+  {
+   "id": "Q-1619-frames-like-web-pages",
+   "kind": "Q",
+   "time": "16:19",
+   "text": "Frames like web pages",
+   "category": "board",
+   "pc1": 0.2794,
+   "pc2": -0.0401,
+   "textSources": [
+    "your message 16:19"
+   ]
+  },
+  {
+   "id": "Q-1621-any-wins-so-far",
+   "kind": "Q",
+   "time": "16:21",
+   "text": "Any wins so far?",
+   "category": "hunt",
+   "pc1": 0.0262,
+   "pc2": 0.1127,
+   "textSources": [
+    "your message 16:21"
+   ]
+  },
+  {
+   "id": "A-1622-cover-geometry",
+   "kind": "A",
+   "time": "16:22",
+   "text": "Cover Geometry",
+   "category": "godel",
+   "pc1": -0.2838,
+   "pc2": -0.1616,
+   "textSources": [
+    "brief: Godel - Cover Geometry"
+   ]
+  },
+  {
+   "id": "D-1622-one-decision-per-card-plain-words",
+   "kind": "D",
+   "time": "16:22",
+   "text": "One decision per card, plain words",
+   "category": "team",
+   "pc1": 0.0519,
+   "pc2": 0.1473,
+   "textSources": [
+    "your message 16:22"
+   ]
+  },
+  {
+   "id": "Q-1623-show-lean-code-and-technical-progress",
+   "kind": "Q",
+   "time": "16:23",
+   "text": "Show Lean code and technical progress",
+   "category": "godel",
+   "pc1": 0.0476,
+   "pc2": 0.0918,
+   "textSources": [
+    "your message 16:23"
+   ]
+  },
+  {
+   "id": "D-1623-stop-beat-g-del-write-up-one-o-4-try-on-",
+   "kind": "D",
+   "time": "16:23",
+   "text": "Stop beat-Gödel; write up; one O-4 try on Fable",
+   "category": "hunt",
+   "pc1": 0.0993,
+   "pc2": 0.1119,
+   "textSources": [
+    "your message 16:23"
+   ]
+  },
+  {
+   "id": "A-1624-o-4-attempt",
+   "kind": "A",
+   "time": "16:24",
+   "text": "O-4 Attempt",
+   "category": "godel",
+   "pc1": -0.1803,
+   "pc2": -0.112,
+   "textSources": [
+    "brief: Godel - O-4 Attempt"
+   ]
+  },
+  {
+   "id": "A-1624-write-up-draft",
+   "kind": "A",
+   "time": "16:24",
+   "text": "Write-up Draft",
+   "category": "show",
+   "pc1": -0.2326,
+   "pc2": -0.2406,
+   "textSources": [
+    "brief: Godel - Write-up Draft"
+   ]
+  },
+  {
+   "id": "Q-1627-research-report-alp-ge-mathpocalypse-too",
+   "kind": "Q",
+   "time": "16:27",
+   "text": "Research report: Alpöge, mathpocalypse, tools",
+   "category": "hunt",
+   "pc1": -0.0312,
+   "pc2": 0.1833,
+   "textSources": [
+    "your message 16:27"
+   ]
+  },
+  {
+   "id": "A-1628-research-alp-ge",
+   "kind": "A",
+   "time": "16:28",
+   "text": "Research · Alpöge",
+   "category": "hunt",
+   "pc1": -0.1779,
+   "pc2": 0.0462,
+   "textSources": [
+    "brief: Research - Alpoge Work"
+   ]
+  },
+  {
+   "id": "A-1628-research-mathpocalypse",
+   "kind": "A",
+   "time": "16:28",
+   "text": "Research · Mathpocalypse",
+   "category": "hunt",
+   "pc1": -0.1738,
+   "pc2": -0.0058,
+   "textSources": [
+    "brief: Research - Mathpocalypse News"
+   ]
+  },
+  {
+   "id": "A-1628-research-tools",
+   "kind": "A",
+   "time": "16:28",
+   "text": "Research · Tools",
+   "category": "hunt",
+   "pc1": -0.181,
+   "pc2": -0.035,
+   "textSources": [
+    "brief: Research - Agentic Math Tools"
+   ]
+  },
+  {
+   "id": "Q-1628-what-do-the-lean-rows-prove",
+   "kind": "Q",
+   "time": "16:28",
+   "text": "What do the Lean rows prove?",
+   "category": "godel",
+   "pc1": -0.0626,
+   "pc2": 0.1042,
+   "textSources": [
+    "your message 16:28"
+   ]
+  },
+  {
+   "id": "D-1632-explore-don-t-prove-goals-keep-moving",
+   "kind": "D",
+   "time": "16:32",
+   "text": "Explore, don't prove; goals keep moving",
+   "category": "hunt",
+   "pc1": -0.1128,
+   "pc2": 0.1396,
+   "textSources": [
+    "your message 16:32"
+   ]
+  },
+  {
+   "id": "A-1633-review-fixes",
+   "kind": "A",
+   "time": "16:33",
+   "text": "Review Fixes",
+   "category": "godel",
+   "pc1": -0.1675,
+   "pc2": -0.1811,
+   "textSources": [
+    "brief: Godel - Review Fixes"
+   ]
+  },
+  {
+   "id": "A-1633-idea-explorer",
+   "kind": "A",
+   "time": "16:33",
+   "text": "Idea Explorer",
+   "category": "hunt",
+   "pc1": -0.1658,
+   "pc2": 0.0208,
+   "textSources": [
+    "brief: Godel - Idea Explorer"
+   ]
+  },
+  {
+   "id": "A-1633-ledger-update",
+   "kind": "A",
+   "time": "16:33",
+   "text": "Ledger Update",
+   "category": "godel",
+   "pc1": -0.0644,
+   "pc2": -0.1151,
+   "textSources": [
+    "brief: Godel - Ledger Update"
+   ]
+  },
+  {
+   "id": "A-1634-findings-log",
+   "kind": "A",
+   "time": "16:34",
+   "text": "Findings Log",
+   "category": "hunt",
+   "pc1": -0.1695,
+   "pc2": -0.1632,
+   "textSources": [
+    "brief: Godel - Findings Log"
+   ]
+  },
+  {
+   "id": "A-1639-advice-audit",
+   "kind": "A",
+   "time": "16:39",
+   "text": "Advice Audit",
+   "category": "team",
+   "pc1": 0.0488,
+   "pc2": -0.1956,
+   "textSources": [
+    "brief: Godel - Advice Audit"
+   ]
+  },
+  {
+   "id": "Q-1639-a-result-mathematicians-would-value-for-",
+   "kind": "Q",
+   "time": "16:39",
+   "text": "A result mathematicians would value, for a post",
+   "category": "hunt",
+   "pc1": -0.0994,
+   "pc2": 0.3076,
+   "textSources": [
+    "your message 16:40"
+   ]
+  },
+  {
+   "id": "A-1640-prior-art-check",
+   "kind": "A",
+   "time": "16:40",
+   "text": "Prior Art Check — reused: rating scale, then PRIOR-ART-2 (17:54)",
+   "category": "hunt",
+   "pc1": -0.1908,
+   "pc2": -0.0545,
+   "textSources": [
+    "brief: Godel - Prior Art Check"
+   ]
+  },
+  {
+   "id": "A-1640-mandelbrot-liar",
+   "kind": "A",
+   "time": "16:40",
+   "text": "Mandelbrot Liar — reused: Lean tooling, now the Dimitrov-constant check",
+   "category": "hunt",
+   "pc1": -0.2339,
+   "pc2": 0.0005,
+   "textSources": [
+    "brief: Godel - Mandelbrot Liar"
+   ]
+  },
+  {
+   "id": "A-1640-lehmer-paradox",
+   "kind": "A",
+   "time": "16:40",
+   "text": "Lehmer Paradox — reused: then the Dimitrov-constant test (17:51)",
+   "category": "hunt",
+   "pc1": -0.2509,
+   "pc2": -0.0542,
+   "textSources": [
+    "brief: Godel - Lehmer Paradox"
+   ]
+  },
+  {
+   "id": "D-1641-alp-ge-level-not-riemann-level",
+   "kind": "D",
+   "time": "16:41",
+   "text": "Alpöge-level, not Riemann-level",
+   "category": "hunt",
+   "pc1": -0.0724,
+   "pc2": 0.3271,
+   "textSources": [
+    "your message 16:40"
+   ]
+  },
+  {
+   "id": "A-1641-target-scout",
+   "kind": "A",
+   "time": "16:41",
+   "text": "Target Scout — two shortlists, then the Weyl check (17:07)",
+   "category": "hunt",
+   "pc1": -0.2143,
+   "pc2": -0.0442,
+   "textSources": [
+    "brief: Godel - Target Scout"
+   ]
+  },
+  {
+   "id": "D-1645-post-not-news-yet-board-tab-not-posted",
+   "kind": "D",
+   "time": "16:45",
+   "text": "Post not news yet: board tab, not posted",
+   "category": "show",
+   "pc1": 0.1477,
+   "pc2": 0.1711,
+   "textSources": [
+    "your message 16:45",
+    "your message 16:45",
+    "your message 16:45"
+   ]
+  },
+  {
+   "id": "A-1646-post-draft",
+   "kind": "A",
+   "time": "16:46",
+   "text": "Post Draft",
+   "category": "show",
+   "pc1": 0.0391,
+   "pc2": -0.0065,
+   "textSources": [
+    "brief: Godel - Post Draft"
+   ]
+  },
+  {
+   "id": "A-1646-docs-refresh",
+   "kind": "A",
+   "time": "16:46",
+   "text": "Docs Refresh — docs, then the paper draft",
+   "category": "show",
+   "pc1": -0.1499,
+   "pc2": -0.2216,
+   "textSources": [
+    "brief: Godel - Docs Refresh"
+   ]
+  },
+  {
+   "id": "D-1651-drop-dimitrov-as-a-lean-target-solved",
+   "kind": "D",
+   "time": "16:51",
+   "text": "Drop Dimitrov as a Lean target (solved)",
+   "category": "hunt",
+   "pc1": -0.0014,
+   "pc2": 0.1923,
+   "textSources": []
+  },
+  {
+   "id": "Q-1653-post-tells-where-it-started",
+   "kind": "Q",
+   "time": "16:53",
+   "text": "Post tells where it started",
+   "category": "show",
+   "pc1": -0.3799,
+   "pc2": -0.11,
+   "textSources": [
+    "your message 16:53"
+   ]
+  },
+  {
+   "id": "D-1653-adopt-frontier-lean-tooling",
+   "kind": "D",
+   "time": "16:53",
+   "text": "Adopt frontier Lean tooling",
+   "category": "godel",
+   "pc1": -0.018,
+   "pc2": 0.1515,
+   "textSources": []
+  },
+  {
+   "id": "Q-1654-handoff-track-tokens-for-the-cost",
+   "kind": "Q",
+   "time": "16:54",
+   "text": "Handoff; track tokens for the cost",
+   "category": "team",
+   "pc1": 0.0357,
+   "pc2": 0.1146,
+   "textSources": [
+    "your message 16:54"
+   ]
+  },
+  {
+   "id": "D-1657-post-1-liar-in-the-mandelbrot-set",
+   "kind": "D",
+   "time": "16:57",
+   "text": "Post 1: liar in the Mandelbrot set",
+   "category": "show",
+   "pc1": -0.0444,
+   "pc2": 0.2136,
+   "textSources": []
+  },
+  {
+   "id": "D-1659-lean-defs-frozen-statements-proofs-apart",
+   "kind": "D",
+   "time": "16:59",
+   "text": "Lean: defs, frozen statements, proofs apart",
+   "category": "godel",
+   "pc1": -0.0987,
+   "pc2": 0.0896,
+   "textSources": []
+  },
+  {
+   "id": "A-1704-plan-explainer-deck",
+   "kind": "A",
+   "time": "17:04",
+   "text": "Plan Explainer Deck — deck done; voiceover tooling",
+   "category": "show",
+   "pc1": -0.1513,
+   "pc2": 0.2364,
+   "textSources": [
+    "brief: Godel - Plan Explainer Deck"
+   ]
+  },
+  {
+   "id": "A-1705-math-record-deck",
+   "kind": "A",
+   "time": "17:05",
+   "text": "Math Record Deck — 23 slides, voiced",
+   "category": "show",
+   "pc1": -0.1902,
+   "pc2": 0.1332,
+   "textSources": [
+    "brief: Godel - Math Record Deck"
+   ]
+  },
+  {
+   "id": "D-1707-drop-weyl-target-hard-step-public",
+   "kind": "D",
+   "time": "17:07",
+   "text": "Drop Weyl target (hard step public)",
+   "category": "hunt",
+   "pc1": 0.0004,
+   "pc2": 0.2115,
+   "textSources": []
+  },
+  {
+   "id": "A-1708-mandelbrot-liar-deck",
+   "kind": "A",
+   "time": "17:08",
+   "text": "Mandelbrot Liar Deck — 20 slides, voiceover",
+   "category": "show",
+   "pc1": -0.1346,
+   "pc2": 0.244,
+   "textSources": [
+    "brief: Godel - Mandelbrot Liar Deck"
+   ]
+  },
+  {
+   "id": "D-1735-dimitrov-constant-becomes-the-lead",
+   "kind": "D",
+   "time": "17:35",
+   "text": "Dimitrov constant becomes the lead",
+   "category": "hunt",
+   "pc1": 0.0315,
+   "pc2": 0.0957,
+   "textSources": []
+  },
+  {
+   "id": "Q-1750-update-every-board-frame",
+   "kind": "Q",
+   "time": "17:50",
+   "text": "Update every board frame",
+   "category": "board",
+   "pc1": 0.379,
+   "pc2": -0.0567,
+   "textSources": [
+    "your message 16:59",
+    "your message 17:53"
+   ]
+  },
+  {
+   "id": "Q-1753-natural-non-robotic-voiceover",
+   "kind": "Q",
+   "time": "17:53",
+   "text": "Natural, non-robotic voiceover",
+   "category": "show",
+   "pc1": -0.0049,
+   "pc2": 0.4798,
+   "textSources": [
+    "your message 17:51",
+    "your message 17:53",
+    "your message 17:54"
+   ]
+  },
+  {
+   "id": "D-1754-kokoro-or-google-natural-voices",
+   "kind": "D",
+   "time": "17:54",
+   "text": "Kokoro or Google natural voices",
+   "category": "show",
+   "pc1": 0.0222,
+   "pc2": 0.4586,
+   "textSources": [
+    "your message 17:54",
+    "your message 17:54"
+   ]
+  },
+  {
+   "id": "A-1754-board-refresh",
+   "kind": "A",
+   "time": "17:54",
+   "text": "Board Refresh — merged five frames into this Record, stopped at its context limit 18:33",
+   "category": "board",
+   "pc1": 0.3088,
+   "pc2": -0.2888,
+   "textSources": [
+    "brief: Godel - Board Refresh"
+   ]
+  },
+  {
+   "id": "Q-1801-voice-still-robotic-fix-it",
+   "kind": "Q",
+   "time": "18:01",
+   "text": "Voice still robotic: fix it",
+   "category": "show",
+   "pc1": 0.0295,
+   "pc2": 0.3293,
+   "textSources": [
+    "your message 18:01"
+   ]
+  },
+  {
+   "id": "A-1809-kokoro-voice",
+   "kind": "A",
+   "time": "18:09",
+   "text": "Kokoro Voice — natural voiceover for the decks",
+   "category": "show",
+   "pc1": -0.0439,
+   "pc2": 0.2997,
+   "textSources": [
+    "brief: Decks - Kokoro Voice"
+   ]
+  },
+  {
+   "id": "Q-1815-frames-never-scroll-split-long-ones",
+   "kind": "Q",
+   "time": "18:15",
+   "text": "Frames never scroll; split long ones",
+   "category": "board",
+   "pc1": 0.41,
+   "pc2": -0.037,
+   "textSources": []
+  },
+  {
+   "id": "Q-1815-big-links-to-the-presentations",
+   "kind": "Q",
+   "time": "18:15",
+   "text": "Big links to the presentations",
+   "category": "board",
+   "pc1": 0.0328,
+   "pc2": 0.1193,
+   "textSources": [
+    "your message 17:58"
+   ]
+  },
+  {
+   "id": "A-1820-board-layout-keeper",
+   "kind": "A",
+   "time": "18:20",
+   "text": "Board - Layout Keeper — Owns the layout and the Record frame: archive labels, duplicates, live status (start time not recorded)",
+   "category": "board",
+   "pc1": 0.4474,
+   "pc2": -0.2809,
+   "textSources": [
+    "brief: Board - Layout Keeper"
+   ]
+  },
+  {
+   "id": "A-1820-board-record-race-mockup",
+   "kind": "A",
+   "time": "18:20",
+   "text": "Board - Record Race Mockup — Animated bar race and line race of the day's record (start time not recorded)",
+   "category": "board",
+   "pc1": 0.3225,
+   "pc2": -0.2007,
+   "textSources": [
+    "brief: Board - Record Race Mockup"
+   ]
+  },
+  {
+   "id": "A-1820-board-lean-and-plan-frames",
+   "kind": "A",
+   "time": "18:20",
+   "text": "Board - Lean and Plan Frames — Lean, plan spine, strategy, map, value-spaces frames (start time not recorded)",
+   "category": "board",
+   "pc1": 0.3438,
+   "pc2": -0.3226,
+   "textSources": [
+    "brief: Board - Lean and Plan Frames"
+   ]
+  },
+  {
+   "id": "A-1820-board-findings-frame",
+   "kind": "A",
+   "time": "18:20",
+   "text": "Board - Findings Frame — Findings on the new log scale, with anchors and a filter, in one scrolling frame (start time not recorded)",
+   "category": "board",
+   "pc1": 0.3886,
+   "pc2": -0.2638,
+   "textSources": [
+    "brief: Board - Findings Frame"
+   ]
+  },
+  {
+   "id": "A-1820-board-research-page-frames",
+   "kind": "A",
+   "time": "18:20",
+   "text": "Board - Research Page Frames — The six frames on the research page (start time not recorded)",
+   "category": "board",
+   "pc1": 0.3403,
+   "pc2": -0.3233,
+   "textSources": [
+    "brief: Board - Research Page Frames"
+   ]
+  },
+  {
+   "id": "A-1820-paper-add-dimitrov-lead",
+   "kind": "A",
+   "time": "18:20",
+   "text": "Paper - Add Dimitrov Lead — Rebuilding the paper around the Dimitrov conjecture (start time not recorded)",
+   "category": "show",
+   "pc1": 0.0602,
+   "pc2": -0.2342,
+   "textSources": [
+    "brief: Paper - Add Dimitrov Lead"
+   ]
+  },
+  {
+   "id": "A-1820-dubinin-find-the-sources",
+   "kind": "A",
+   "time": "18:20",
+   "text": "Dubinin - Find the Sources — Open copies of the two paywalled Dubinin sources (start time not recorded)",
+   "category": "hunt",
+   "pc1": -0.0843,
+   "pc2": -0.1535,
+   "textSources": [
+    "brief: Dubinin - Find the Sources"
+   ]
+  },
+  {
+   "id": "A-1820-dimitrov-circle-inequality",
+   "kind": "A",
+   "time": "18:20",
+   "text": "Dimitrov - Circle Inequality — Proving the inequality that would improve Dimitrov's constant (start time not recorded)",
+   "category": "hunt",
+   "pc1": -0.0396,
+   "pc2": -0.1011,
+   "textSources": [
+    "brief: Dimitrov - Circle Inequality"
+   ]
+  },
+  {
+   "id": "A-1820-dimitrov-any-provable-gain",
+   "kind": "A",
+   "time": "18:20",
+   "text": "Dimitrov - Any Provable Gain — Any constant above 0.1733 that can be proved completely (start time not recorded)",
+   "category": "hunt",
+   "pc1": -0.0717,
+   "pc2": -0.0981,
+   "textSources": [
+    "brief: Dimitrov - Any Provable Gain"
+   ]
+  },
+  {
+   "id": "Q-1825-one-record-log-decisions-agents-audit-co",
+   "kind": "Q",
+   "time": "18:25",
+   "text": "One record: log, decisions, agents, audit, cost",
+   "category": "board",
+   "pc1": 0.1303,
+   "pc2": 0.0832,
+   "textSources": [
+    "your message 18:19",
+    "your message 18:19",
+    "your message 18:20"
+   ]
+  },
+  {
+   "id": "Q-1825-live-view-who-works-on-what",
+   "kind": "Q",
+   "time": "18:25",
+   "text": "Live view: who works on what",
+   "category": "board",
+   "pc1": 0.0866,
+   "pc2": 0.0229,
+   "textSources": [
+    "your message 18:23"
+   ]
+  },
+  {
+   "id": "Q-1835-height-page-sized-frames-show-all-long-l",
+   "kind": "Q",
+   "time": "18:35",
+   "text": "Height: page-sized frames show all; long lists scroll in one frame",
+   "category": "board",
+   "pc1": 0.4626,
+   "pc2": -0.0455,
+   "textSources": [
+    "your message 18:31"
+   ]
+  },
+  {
+   "id": "Q-1835-kept-outdated-frames-archive-label-red-o",
+   "kind": "Q",
+   "time": "18:35",
+   "text": "Kept outdated frames: ARCHIVE label, red outline",
+   "category": "board",
+   "pc1": 0.2405,
+   "pc2": -0.0117,
+   "textSources": [
+    "your message 18:29"
+   ]
+  },
+  {
+   "id": "Q-1835-merge-frames-that-show-the-same-thing",
+   "kind": "Q",
+   "time": "18:35",
+   "text": "Merge frames that show the same thing",
+   "category": "board",
+   "pc1": 0.2562,
+   "pc2": 0.0771,
+   "textSources": [
+    "your message 18:19",
+    "your message 18:20"
+   ]
+  }
+ ]
+}

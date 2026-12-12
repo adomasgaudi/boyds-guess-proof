@@ -1,0 +1,19 @@
+  crude remainder fails on 18 (s-cell, m, sig) groups, 848 x-cells in all; running Schur branch and bound
+  162 chunks, 24 already proved (cache)
+  crude remainder fails on 18 (s-cell, m, sig) groups, 848 x-cells in all; running Schur branch and bound
+  162 chunks, 40 already proved (cache)
+  B&B calls 17, boxes 256740  (INCOMPLETE: time limit, rerun to resume)
+k 5 degrees 81..84 certs used 30 of 30 (ALL, incl. unproved) : NOT proved  520s
+  crude remainder fails on 18 (s-cell, m, sig) groups, 848 x-cells in all; running Schur branch and bound
+  162 chunks, 57 already proved (cache)
+  B&B calls 17, boxes 260990  (INCOMPLETE: time limit, rerun to resume)
+k 5 degrees 81..84 certs used 30 of 30 (ALL, incl. unproved) : NOT proved  521s
+  crude remainder fails on 18 (s-cell, m, sig) groups, 848 x-cells in all; running Schur branch and bound
+  162 chunks, 74 already proved (cache)
+  B&B calls 18, boxes 282779  (INCOMPLETE: time limit, rerun to resume)
+k 5 degrees 81..84 certs used 30 of 30 (ALL, incl. unproved) : NOT proved  506s
+  crude remainder fails on 18 (s-cell, m, sig) groups, 848 x-cells in all; running Schur branch and bound
+  162 chunks, 92 already proved (cache)
+  B&B calls 70, boxes 63491
+k 5 degrees 81..84 certs used 30 of 30 (ALL, incl. unproved) : PROOF OK  85s
+DONE-OK

@@ -1,0 +1,108 @@
+<!doctype html><html><head><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400..700;1,400..700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"><style>*{margin:0;padding:0} /* System - style - Maths Video (board theme). Token values from project/ds/maths-video/tokens.json.
+   Type sizes are the system's half-scale styles doubled for the 1920x1080 frame. */
+:root {
+  --board: #222222; --plane: #11171d; --chalk: #ece9e2; --chalk-2: #a9a59c; --axis: #8c8a84; --fill-grid: #30363d;
+  --var-input: #b4d8f0; --var-a: #d8b4f0; --var-b: #90f090; --var-offset: #d8cc90; --param: #fc9c90; --index: #e48ce8;
+  --out-true: #7ee07e; --out-false: #f0a050; --curve: #e4a884; --highlight: #cfc48a;
+  --series-1: #f0a050; --series-2: #b89cf0; --series-3: #6ed07a; --series-4: #f08ab8; --series-5: #5cc8c0;
+  --main-term: #24e4e4; --error-term: #e07c22; --fill-region: #0b4a06; --data: #f59a3c;
+  --paper: #efe7d6; --paper-ink: #2a2620; --paper-ink-2: #5e574b;
+}
+section { box-sizing: border-box; background: #222222; color: #ece9e2; padding: 128px 128px 160px; display: flex; flex-direction: column; gap: 32px; font-family: 'STIX Two Text', 'Times New Roman', serif; counter-increment: page; }
+section.paper { background: #efe7d6; color: #2a2620; }
+section.std::after { content: counter(page); position: absolute; right: 128px; bottom: 64px; font: 400 24px 'JetBrains Mono', 'Courier New', monospace; color: #a9a59c; }
+section.cover { justify-content: center; }
+section.hook { justify-content: center; align-items: center; background: #11171d; }
+
+/* type: t-question 88, title 64, t-eq-hero 88, t-eq 60, t-label 40, t-caption 32, t-source 24 */
+h1 { font: 400 104px/1.05 'STIX Two Text', 'Times New Roman', serif; color: #ece9e2; width: 1400px; }
+h2 { font: 400 64px/1.12 'STIX Two Text', 'Times New Roman', serif; color: #ece9e2; width: 1664px; }
+.paper h2 { color: #2a2620; }
+.q { font: 400 88px/1.25 'STIX Two Text', 'Times New Roman', serif; color: #ece9e2; text-align: center; width: 1500px; }
+.step { font: 500 24px 'JetBrains Mono', 'Courier New', monospace; color: #a9a59c; letter-spacing: 1px; }
+.paper .step { color: #5e574b; }
+.eqh { font: 400 88px/1.15 'STIX Two Text', 'Times New Roman', serif; color: #ece9e2; }
+.eq { font: 400 60px/1.2 'STIX Two Text', 'Times New Roman', serif; color: #ece9e2; }
+.lbl { font: 400 40px/1.3 'STIX Two Text', 'Times New Roman', serif; color: #ece9e2; }
+.cap { font: 400 32px/1.35 'STIX Two Text', 'Times New Roman', serif; color: #a9a59c; }
+.paper .lbl { color: #2a2620; }
+.paper .cap { color: #5e574b; }
+.ety { font: 400 32px/1.35 'STIX Two Text', 'Times New Roman', serif; color: #a9a59c; }
+.ety b { color: #cfc48a; font-weight: 400; font-style: italic; }
+.paper .ety { color: #5e574b; }
+.paper .ety b { color: #635a1c; }
+.src { position: absolute; left: 128px; bottom: 64px; width: 1240px; font: 400 24px/1.3 'JetBrains Mono', 'Courier New', monospace; color: #a9a59c; }
+.paper .src { color: #5e574b; }
+.paper.std::after { color: #5e574b; }
+i.v { font-style: italic; }
+.vin { color: #b4d8f0; } .vpar { color: #fc9c90; } .vidx { color: #e48ce8; } .vcur { color: #e4a884; }
+.t { color: #7ee07e; } .f { color: #f0a050; } .hl { color: #cfc48a; }
+.box { border: 3px solid #cfc48a; border-radius: 8px; padding: 0 14px; }
+
+/* layouts */
+.split { display: flex; gap: 64px; align-items: flex-start; }
+.col { display: flex; flex-direction: column; gap: 24px; }
+.panel { background: #11171d; border: 2px solid #a9a59c; border-radius: 2px; position: relative; }
+.paper .panel { background: #e6dcc6; border-color: #5e574b; }
+
+/* tables (WhyTable / InputOutputMap) */
+.tbl { border-collapse: collapse; font: 400 36px/1.2 'STIX Two Text', 'Times New Roman', serif; color: #ece9e2; }
+.tbl th { font: 400 32px 'STIX Two Text', 'Times New Roman', serif; color: #a9a59c; text-align: center; padding: 12px 22px; border-bottom: 2px solid #8c8a84; }
+.tbl th.l, .tbl td.l { text-align: left; }
+.tbl td { padding: 14px 22px; text-align: center; border-bottom: 1px solid #30363d; }
+.paper .tbl { color: #2a2620; }
+.paper .tbl th { color: #5e574b; border-bottom-color: #7a7262; }
+.paper .tbl td { border-bottom-color: #d4c8ae; }
+.paper .t { color: #2c6e2f; } .paper .f { color: #8a4600; }
+
+/* history rows */
+.tl { display: flex; flex-direction: column; gap: 18px; }
+/* */ .tl p { display: flex; gap: 24px; font: 400 36px/1.3 'STIX Two Text', 'Times New Roman', serif; color: #2a2620; }
+.tl b { font: 500 28px 'JetBrains Mono', 'Courier New', monospace; color: #5e574b; flex: none; width: 110px; padding-top: 6px; }
+.quote { font: 400 italic 40px/1.35 'STIX Two Text', 'Times New Roman', serif; color: #2a2620; }
+
+/* labels table */
+.lab { display: inline-block; font: 400 26px/1.35 'JetBrains Mono', 'Courier New', monospace; padding: 4px 12px; border: 2px solid #a9a59c; border-radius: 8px; color: #ece9e2; }
+.lab.ours { border: 2px dashed #b4d8f0; color: #b4d8f0; }
+
+/* construction mark */
+.wip { position: absolute; left: 128px; top: 48px; font: 500 24px 'JetBrains Mono', 'Courier New', monospace; color: #f0a050; border: 3px dashed #f0a050; padding: 6px 16px; }
+
+/* motion: fade with a small rise (t-write-term 700ms); results after a beat (600ms) */
+@keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0px); } }
+@keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+.a1 { animation: rise 700ms cubic-bezier(.2,.8,.2,1) 100ms both; }
+.a2 { animation: rise 700ms cubic-bezier(.2,.8,.2,1) 500ms both; }
+.a3 { animation: rise 700ms cubic-bezier(.2,.8,.2,1) 900ms both; }
+.a4 { animation: fade 700ms ease-out 1500ms both; }
+
+/* voiceover tile: starts by itself in Present mode */
+.vo { position: absolute; left: 1504px; top: 948px; width: 192px; height: 108px; object-fit: cover; border-radius: 6px; }
+
+/* staged parts of a picture: fade in one after another (beat = 600ms between steps) */
+.d0 { animation: fade 500ms ease-out 900ms both; } .d1 { animation: fade 500ms ease-out 1500ms both; }
+.d2 { animation: fade 500ms ease-out 2100ms both; } .d3 { animation: fade 500ms ease-out 2700ms both; }
+.d4 { animation: fade 500ms ease-out 3300ms both; } .d5 { animation: fade 500ms ease-out 3900ms both; }
+.d6 { animation: fade 500ms ease-out 4500ms both; } .d7 { animation: fade 500ms ease-out 5100ms both; }
+.d8 { animation: fade 500ms ease-out 5700ms both; } .d9 { animation: fade 500ms ease-out 6300ms both; }
+.d10 { animation: fade 500ms ease-out 6900ms both; } .d11 { animation: fade 500ms ease-out 7500ms both; }
+
+.tbl.tight { font-size: 28px; } .tbl.tight td { padding: 9px 18px; } .tbl.tight th { font-size: 28px; padding: 8px 18px; }
+</style></head><body><section style="position:relative;width:1920px;height:1080px;overflow:hidden;counter-set:page 6;" id="liar-fn" class="std" style="background:#222222;" data-transition="fade">
+<p class="step">The rule as a function</p>
+<h2>The liar’s rule is the function x ↦ 1 − x, iterated</h2>
+<div class="split" style="gap:56px;">
+<div class="panel a2"><svg aria-label="Cobweb diagram of the liar map x goes to 1 minus x on the unit square: the falling line crosses the dashed diagonal at one half; a cobweb from 0.85 traces the same square loop between 0.85 and 0.15 forever" width="600" height="584" viewBox="0 0 600 584" xmlns="http://www.w3.org/2000/svg"><line x1="201" y1="520" x2="201" y2="20" stroke="#30363d" stroke-width="1.5"/><line x1="76" y1="395" x2="576" y2="395" stroke="#30363d" stroke-width="1.5"/><line x1="326" y1="520" x2="326" y2="20" stroke="#30363d" stroke-width="1.5"/><line x1="76" y1="270" x2="576" y2="270" stroke="#30363d" stroke-width="1.5"/><line x1="451" y1="520" x2="451" y2="20" stroke="#30363d" stroke-width="1.5"/><line x1="76" y1="145" x2="576" y2="145" stroke="#30363d" stroke-width="1.5"/><rect x="76" y="20" width="500" height="500" fill="none" stroke="#8c8a84" stroke-width="2"/><g font-family="STIX Two Text, Times New Roman, serif" font-size="28" fill="#a9a59c"><text x="76" y="556" text-anchor="middle">0</text><text x="62" y="529" text-anchor="end">0</text><text x="326" y="556" text-anchor="middle">½</text><text x="62" y="279" text-anchor="end">½</text><text x="576" y="556" text-anchor="middle">1</text><text x="62" y="29" text-anchor="end">1</text><text x="576" y="556" text-anchor="end" dx="-40" font-style="italic" fill="#b4d8f0">xₙ</text><text x="88" y="54" font-style="italic" fill="#b4d8f0">xₙ₊₁</text></g><line x1="76" y1="520" x2="576" y2="20" stroke="#a9a59c" stroke-width="2.5" stroke-dasharray="10 8"/><path d="M76,20 L76.8,20.8 L77.7,21.7 L78.5,22.5 L79.3,23.3 L80.2,24.2 L81,25 L81.8,25.8 L82.7,26.7 L83.5,27.5 L84.3,28.3 L85.2,29.2 L86,30 L86.8,30.8 L87.7,31.7 L88.5,32.5 L89.3,33.3 L90.2,34.2 L91,35 L91.8,35.8 L92.7,36.7 L93.5,37.5 L94.3,38.3 L95.2,39.2 L96,40 L96.8,40.8 L97.7,41.7 L98.5,42.5 L99.3,43.3 L100.2,44.2 L101,45 L101.8,45.8 L102.7,46.7 L103.5,47.5 L104.3,48.3 L105.2,49.2 L106,50 L106.8,50.8 L107.7,51.7 L108.5,52.5 L109.3,53.3 L110.2,54.2 L111,55 L111.8,55.8 L112.7,56.7 L113.5,57.5 L114.3,58.3 L115.2,59.2 L116,60 L116.8,60.8 L117.7,61.7 L118.5,62.5 L119.3,63.3 L120.2,64.2 L121,65 L121.8,65.8 L122.7,66.7 L123.5,67.5 L124.3,68.3 L125.2,69.2 L126,70 L126.8,70.8 L127.7,71.7 L128.5,72.5 L129.3,73.3 L130.2,74.2 L131,75 L131.8,75.8 L132.7,76.7 L133.5,77.5 L134.3,78.3 L135.2,79.2 L136,80 L136.8,80.8 L137.7,81.7 L138.5,82.5 L139.3,83.3 L140.2,84.2 L141,85 L141.8,85.8 L142.7,86.7 L143.5,87.5 L144.3,88.3 L145.2,89.2 L146,90 L146.8,90.8 L147.7,91.7 L148.5,92.5 L149.3,93.3 L150.2,94.2 L151,95 L151.8,95.8 L152.7,96.7 L153.5,97.5 L154.3,98.3 L155.2,99.2 L156,100 L156.8,100.8 L157.7,101.7 L158.5,102.5 L159.3,103.3 L160.2,104.2 L161,105 L161.8,105.8 L162.7,106.7 L163.5,107.5 L164.3,108.3 L165.2,109.2 L166,110 L166.8,110.8 L167.7,111.7 L168.5,112.5 L169.3,113.3 L170.2,114.2 L171,115 L171.8,115.8 L172.7,116.7 L173.5,117.5 L174.3,118.3 L175.2,119.2 L176,120 L176.8,120.8 L177.7,121.7 L178.5,122.5 L179.3,123.3 L180.2,124.2 L181,125 L181.8,125.8 L182.7,126.7 L183.5,127.5 L184.3,128.3 L185.2,129.2 L186,130 L186.8,130.8 L187.7,131.7 L188.5,132.5 L189.3,133.3 L190.2,134.2 L191,135 L191.8,135.8 L192.7,136.7 L193.5,137.5 L194.3,138.3 L195.2,139.2 L196,140 L196.8,140.8 L197.7,141.7 L198.5,142.5 L199.3,143.3 L200.2,144.2 L201,145 L201.8,145.8 L202.7,146.7 L203.5,147.5 L204.3,148.3 L205.2,149.2 L206,150 L206.8,150.8 L207.7,151.7 L208.5,152.5 L209.3,153.3 L210.2,154.2 L211,155 L211.8,155.8 L212.7,156.7 L213.5,157.5 L214.3,158.3 L215.2,159.2 L216,160 L216.8,160.8 L217.7,161.7 L218.5,162.5 L219.3,163.3 L220.2,164.2 L221,165 L221.8,165.8 L222.7,166.7 L223.5,167.5 L224.3,168.3 L225.2,169.2 L226,170 L226.8,170.8 L227.7,171.7 L228.5,172.5 L229.3,173.3 L230.2,174.2 L231,175 L231.8,175.8 L232.7,176.7 L233.5,177.5 L234.3,178.3 L235.2,179.2 L236,180 L236.8,180.8 L237.7,181.7 L238.5,182.5 L239.3,183.3 L240.2,184.2 L241,185 L241.8,185.8 L242.7,186.7 L243.5,187.5 L244.3,188.3 L245.2,189.2 L246,190 L246.8,190.8 L247.7,191.7 L248.5,192.5 L249.3,193.3 L250.2,194.2 L251,195 L251.8,195.8 L252.7,196.7 L253.5,197.5 L254.3,198.3 L255.2,199.2 L256,200 L256.8,200.8 L257.7,201.7 L258.5,202.5 L259.3,203.3 L260.2,204.2 L261,205 L261.8,205.8 L262.7,206.7 L263.5,207.5 L264.3,208.3 L265.2,209.2 L266,210 L266.8,210.8 L267.7,211.7 L268.5,212.5 L269.3,213.3 L270.2,214.2 L271,215 L271.8,215.8 L272.7,216.7 L273.5,217.5 L274.3,218.3 L275.2,219.2 L276,220 L276.8,220.8 L277.7,221.7 L278.5,222.5 L279.3,223.3 L280.2,224.2 L281,225 L281.8,225.8 L282.7,226.7 L283.5,227.5 L284.3,228.3 L285.2,229.2 L286,230 L286.8,230.8 L287.7,231.7 L288.5,232.5 L289.3,233.3 L290.2,234.2 L291,235 L291.8,235.8 L292.7,236.7 L293.5,237.5 L294.3,238.3 L295.2,239.2 L296,240 L296.8,240.8 L297.7,241.7 L298.5,242.5 L299.3,243.3 L300.2,244.2 L301,245 L301.8,245.8 L302.7,246.7 L303.5,247.5 L304.3,248.3 L305.2,249.2 L306,250 L306.8,250.8 L307.7,251.7 L308.5,252.5 L309.3,253.3 L310.2,254.2 L311,255 L311.8,255.8 L312.7,256.7 L313.5,257.5 L314.3,258.3 L315.2,259.2 L316,260 L316.8,260.8 L317.7,261.7 L318.5,262.5 L319.3,263.3 L320.2,264.2 L321,265 L321.8,265.8 L322.7,266.7 L323.5,267.5 L324.3,268.3 L325.2,269.2 L326,270 L326.8,270.8 L327.7,271.7 L328.5,272.5 L329.3,273.3 L330.2,274.2 L331,275 L331.8,275.8 L332.7,276.7 L333.5,277.5 L334.3,278.3 L335.2,279.2 L336,280 L336.8,280.8 L337.7,281.7 L338.5,282.5 L339.3,283.3 L340.2,284.2 L341,285 L341.8,285.8 L342.7,286.7 L343.5,287.5 L344.3,288.3 L345.2,289.2 L346,290 L346.8,290.8 L347.7,291.7 L348.5,292.5 L349.3,293.3 L350.2,294.2 L351,295 L351.8,295.8 L352.7,296.7 L353.5,297.5 L354.3,298.3 L355.2,299.2 L356,300 L356.8,300.8 L357.7,301.7 L358.5,302.5 L359.3,303.3 L360.2,304.2 L361,305 L361.8,305.8 L362.7,306.7 L363.5,307.5 L364.3,308.3 L365.2,309.2 L366,310 L366.8,310.8 L367.7,311.7 L368.5,312.5 L369.3,313.3 L370.2,314.2 L371,315 L371.8,315.8 L372.7,316.7 L373.5,317.5 L374.3,318.3 L375.2,319.2 L376,320 L376.8,320.8 L377.7,321.7 L378.5,322.5 L379.3,323.3 L380.2,324.2 L381,325 L381.8,325.8 L382.7,326.7 L383.5,327.5 L384.3,328.3 L385.2,329.2 L386,330 L386.8,330.8 L387.7,331.7 L388.5,332.5 L389.3,333.3 L390.2,334.2 L391,335 L391.8,335.8 L392.7,336.7 L393.5,337.5 L394.3,338.3 L395.2,339.2 L396,340 L396.8,340.8 L397.7,341.7 L398.5,342.5 L399.3,343.3 L400.2,344.2 L401,345 L401.8,345.8 L402.7,346.7 L403.5,347.5 L404.3,348.3 L405.2,349.2 L406,350 L406.8,350.8 L407.7,351.7 L408.5,352.5 L409.3,353.3 L410.2,354.2 L411,355 L411.8,355.8 L412.7,356.7 L413.5,357.5 L414.3,358.3 L415.2,359.2 L416,360 L416.8,360.8 L417.7,361.7 L418.5,362.5 L419.3,363.3 L420.2,364.2 L421,365 L421.8,365.8 L422.7,366.7 L423.5,367.5 L424.3,368.3 L425.2,369.2 L426,370 L426.8,370.8 L427.7,371.7 L428.5,372.5 L429.3,373.3 L430.2,374.2 L431,375 L431.8,375.8 L432.7,376.7 L433.5,377.5 L434.3,378.3 L435.2,379.2 L436,380 L436.8,380.8 L437.7,381.7 L438.5,382.5 L439.3,383.3 L440.2,384.2 L441,385 L441.8,385.8 L442.7,386.7 L443.5,387.5 L444.3,388.3 L445.2,389.2 L446,390 L446.8,390.8 L447.7,391.7 L448.5,392.5 L449.3,393.3 L450.2,394.2 L451,395 L451.8,395.8 L452.7,396.7 L453.5,397.5 L454.3,398.3 L455.2,399.2 L456,400 L456.8,400.8 L457.7,401.7 L458.5,402.5 L459.3,403.3 L460.2,404.2 L461,405 L461.8,405.8 L462.7,406.7 L463.5,407.5 L464.3,408.3 L465.2,409.2 L466,410 L466.8,410.8 L467.7,411.7 L468.5,412.5 L469.3,413.3 L470.2,414.2 L471,415 L471.8,415.8 L472.7,416.7 L473.5,417.5 L474.3,418.3 L475.2,419.2 L476,420 L476.8,420.8 L477.7,421.7 L478.5,422.5 L479.3,423.3 L480.2,424.2 L481,425 L481.8,425.8 L482.7,426.7 L483.5,427.5 L484.3,428.3 L485.2,429.2 L486,430 L486.8,430.8 L487.7,431.7 L488.5,432.5 L489.3,433.3 L490.2,434.2 L491,435 L491.8,435.8 L492.7,436.7 L493.5,437.5 L494.3,438.3 L495.2,439.2 L496,440 L496.8,440.8 L497.7,441.7 L498.5,442.5 L499.3,443.3 L500.2,444.2 L501,445 L501.8,445.8 L502.7,446.7 L503.5,447.5 L504.3,448.3 L505.2,449.2 L506,450 L506.8,450.8 L507.7,451.7 L508.5,452.5 L509.3,453.3 L510.2,454.2 L511,455 L511.8,455.8 L512.7,456.7 L513.5,457.5 L514.3,458.3 L515.2,459.2 L516,460 L516.8,460.8 L517.7,461.7 L518.5,462.5 L519.3,463.3 L520.2,464.2 L521,465 L521.8,465.8 L522.7,466.7 L523.5,467.5 L524.3,468.3 L525.2,469.2 L526,470 L526.8,470.8 L527.7,471.7 L528.5,472.5 L529.3,473.3 L530.2,474.2 L531,475 L531.8,475.8 L532.7,476.7 L533.5,477.5 L534.3,478.3 L535.2,479.2 L536,480 L536.8,480.8 L537.7,481.7 L538.5,482.5 L539.3,483.3 L540.2,484.2 L541,485 L541.8,485.8 L542.7,486.7 L543.5,487.5 L544.3,488.3 L545.2,489.2 L546,490 L546.8,490.8 L547.7,491.7 L548.5,492.5 L549.3,493.3 L550.2,494.2 L551,495 L551.8,495.8 L552.7,496.7 L553.5,497.5 L554.3,498.3 L555.2,499.2 L556,500 L556.8,500.8 L557.7,501.7 L558.5,502.5 L559.3,503.3 L560.2,504.2 L561,505 L561.8,505.8 L562.7,506.7 L563.5,507.5 L564.3,508.3 L565.2,509.2 L566,510 L566.8,510.8 L567.7,511.7 L568.5,512.5 L569.3,513.3 L570.2,514.2 L571,515 L571.8,515.8 L572.7,516.7 L573.5,517.5 L574.3,518.3 L575.2,519.2 L576,520" fill="none" stroke="#e4a884" stroke-width="5" stroke-linejoin="round"/><circle class="d0" cx="501" cy="95" r="9" fill="#b4d8f0"/><path class="d1" d="M501,95 L501,445 L151,445" fill="none" stroke="#b4d8f0" stroke-width="3.5" stroke-linejoin="round"/><path class="d2" d="M151,445 L151,95 L501,95" fill="none" stroke="#b4d8f0" stroke-width="3.5" stroke-linejoin="round"/><path class="d3" d="M501,95 L501,445 L151,445" fill="none" stroke="#b4d8f0" stroke-width="3.5" stroke-linejoin="round"/><path class="d4" d="M151,445 L151,95 L501,95" fill="none" stroke="#b4d8f0" stroke-width="3.5" stroke-linejoin="round"/><path class="d5" d="M501,95 L501,445 L151,445" fill="none" stroke="#b4d8f0" stroke-width="3.5" stroke-linejoin="round"/><path class="d6" d="M151,445 L151,95 L501,95" fill="none" stroke="#b4d8f0" stroke-width="3.5" stroke-linejoin="round"/><circle cx="326" cy="270" r="12" fill="none" stroke="#cfc48a" stroke-width="4"/><text x="350" y="256" font-family="STIX Two Text, Times New Roman, serif" font-size="28" fill="#cfc48a">fixed point ½</text></svg></div>
+<div class="col" style="width:880px;">
+<p class="eqh a1"><i class="vin">x</i> ↦ 1 − <i class="vin">x</i></p>
+<p class="lbl a3">On {0, 1}: the orbit 1, 0, 1, 0, … has no fixed point.</p>
+<p class="lbl a3">On [0, 1]: one fixed point, ½. Every other start flips: 0.85, 0.15, 0.85, …</p>
+<p class="cap a4">Allowing values between 0 and 1 gives the liar the value ½ (Łukasiewicz). The cost: ½ attracts nothing.</p>
+<p class="ety a4"><b>cobweb</b>: up to the graph, across to the diagonal, repeat · <b>orbit</b>: Latin <i>orbita</i>, the track of a wheel</p>
+</div>
+</div>
+<p class="src">math/CORE.md §5 (Prop 5.2: the value ½ in [0, 1]) · Gupta 1982 (period 2)</p>
+<div class="vo" style="background:#3a3c43;color:#ece9e2;font:500 20px monospace;display:flex;align-items:center;justify-content:center;">narration ▶</div>
+
+</section>
+</body></html>

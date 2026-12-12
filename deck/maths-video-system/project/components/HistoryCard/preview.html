@@ -1,0 +1,21 @@
+<!-- @dsCard group="Story" height=300 subtitle="Who, when, where, the exact words, the source, and where the word comes from" -->
+<div class="mv-stage" id="s" style="background:var(--board)">
+  <svg viewBox="0 0 960 540" role="img" aria-label="History card for Euler's letter of 1742">
+    <text id="who" x="80" y="110" font-size="40" class="mv-chalk mv-hide">Leonhard Euler</text>
+    <text id="when" x="80" y="150" font-size="20" class="mv-chalk2 mv-hide">Berlin · letter to Christian Goldbach · 30 June 1742</text>
+    <g id="q" class="mv-hide" font-size="30">
+      <text x="80" y="250" class="mv-chalk">“I regard this as a completely certain theorem,</text>
+      <text x="80" y="295" class="mv-chalk">although I cannot prove it.”</text>
+    </g>
+    <text id="src" x="80" y="340" font-size="15" font-style="italic" class="mv-chalk2 mv-hide">Euler–Goldbach correspondence, letter of 30 June 1742 (English translation as quoted at 06:44)</text>
+    <g id="ety" class="mv-hide"><line x1="80" y1="390" x2="880" y2="390" stroke="var(--axis)"/>
+      <text x="80" y="430" font-size="20" class="mv-chalk"><tspan class="mv-c">theorem</tspan> — Greek <tspan class="mv-i">theōrēma</tspan>, “a thing looked at”, from <tspan class="mv-i">theōrein</tspan>, to look at.</text>
+      <text x="80" y="462" font-size="20" class="mv-chalk"><tspan class="mv-c">conjecture</tspan> — Latin <tspan class="mv-i">coniectura</tspan>, “a throwing together” of evidence.</text></g>
+    <text x="24" y="520" font-size="13" class="mv-chalk2" style="font-family:var(--font-mono)">ref 06:44–06:55 quote · 03:52–05:00 people, places, dates · etymology line is the user's rule, not the video's</text>
+  </svg>
+</div>
+<script>
+  var M = window.MathsVideo, s = document.getElementById('s'), W = M.ms('t-write-term',700), H = M.ms('hold',1200);
+  M.timeline(s, [[300, function(){ M.show('#who'); }], [W, function(){ M.show('#when'); }], [W+H, function(){ M.show('#q'); }], [W, function(){ M.show('#src'); }], [H*2, function(){ M.show('#ety'); }]],
+    function(){ M.hide('#who,#when,#q,#src,#ety'); });
+</script>

@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Levent Alpöge</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="width: 100%; min-height: 1640px; box-sizing: border-box; padding: 40px 48px; background: #fbfaf7; font-family: Inter, 'Helvetica Neue', system-ui, sans-serif; color: #1b1c20; display: flex; flex-direction: column; gap: 36px">
+<!--stamp--><div style="font-size: 12px; line-height: 16px; color: #575a63; border-bottom: 1px solid #ebe9e3; padding-bottom: 8px">Updated 16:36 Vilnius time, 8 Dec · from <span style="font-family: 'IBM Plex Mono', monospace">research/ALPOGE.md</span></div><!--/stamp-->
+<div style="display: flex; flex-direction: column; gap: 6px">
+<span style="font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: 0.06em; color: #575a63">RESEARCH REPORT · 1 of 3 · research/ALPOGE.md</span>
+<h1 style="margin: 0; font-size: 28px; line-height: 34px; font-weight: 600">Levent Alpöge: RH in Lean with Claude · Lean is the only proof he publishes</h1>
+<p style="margin: 0; font-size: 15px; line-height: 22px; color: #575a63">Number theorist (Princeton PhD 2020, under Bhargava) · Harvard Junior Fellow · Anthropic technical staff since 2024</p>
+</div>
+<div style="padding: 20px 24px; border: 2px solid #d55e00; border-radius: 6px; display: flex; flex-direction: column; gap: 8px">
+<span style="font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: 0.06em; color: #c45a0c">CORRECTION · PROPOSAL.md §4</span>
+<span style="font-size: 18px; line-height: 26px; font-weight: 600">The strong-PNT autoformalization is Math Inc.'s work (agent Gauss), not Alpöge's.</span>
+<span style="font-size: 14px; line-height: 20px; color: #575a63">None of 12+ sources links him to Math Inc., Gauss or the strong PNT. Cite Math Inc./Gauss for that, and Alpöge for his RH proof.</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px 24px">
+<span style="font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: 0.06em; color: #575a63">2026 · mark size = importance</span>
+<div style="display: flex; flex-wrap: wrap; gap: 16px; font-size: 13px; line-height: 18px; color: #575a63">
+<span style="display: flex; align-items: center; gap: 6px"><span style="width: 14px; height: 14px; background: #1b1c20"></span>read in a primary source</span>
+<span style="display: flex; align-items: center; gap: 6px"><span style="width: 14px; height: 14px; box-sizing: border-box; border: 2px solid #1b1c20"></span>press only</span>
+<span style="display: flex; align-items: center; gap: 6px"><span style="width: 14px; height: 14px; background: #c4c2bb"></span>unconfirmed</span>
+</div>
+</div>
+<div style="position: relative; display: flex; flex-direction: column">
+<div style="position: absolute; left: 127px; top: 8px; bottom: 8px; width: 2px; background: #d8d6cf"></div>
+<sc-for list="{{events}}" as="e" hint-placeholder-count="9">
+<div style="display: grid; grid-template-columns: 96px 64px minmax(0, 1fr); align-items: center; min-height: 52px; padding: 6px 0">
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; line-height: 18px; color: #575a63">{{e.date}}</span>
+<div style="display: flex; justify-content: center; position: relative"><span style="{{e.mark}}"></span></div>
+<div style="display: flex; flex-direction: column; gap: 2px; min-width: 0">
+<span style="{{e.textStyle}}">{{e.text}}</span>
+<span style="font-size: 13px; line-height: 18px; color: #575a63">{{e.sub}}</span>
+</div>
+</div>
+</sc-for>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<span style="font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: 0.06em; color: #575a63">HOW HE WORKS</span>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px">
+<sc-for list="{{flow}}" as="f" hint-placeholder-count="5">
+<div style="display: flex; align-items: center; gap: 10px">
+<div style="{{f.box}}">
+<span style="font-size: 14px; line-height: 19px; font-weight: 600">{{f.t}}</span>
+<span style="font-size: 12px; line-height: 16px; color: #575a63">{{f.s}}</span>
+</div>
+<span style="{{f.arrowStyle}}">→</span>
+</div>
+</sc-for>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<span style="font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: 0.06em; color: #575a63">WHAT THIS PROJECT CAN COPY</span>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 32px">
+<sc-for list="{{lessons}}" as="l" hint-placeholder-count="7">
+<div style="display: grid; grid-template-columns: 28px minmax(0, 1fr); column-gap: 8px; align-items: baseline">
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 15px; font-weight: 500">{{l.n}}</span>
+<span style="font-size: 15px; line-height: 21px">{{l.t}}</span>
+</div>
+</sc-for>
+</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1200,"height":1640}}'>
+class Component extends DCLogic {
+renderVals() {
+const mk = (kind, size) => {
+const s = 'display: block; width: ' + size + 'px; height: ' + size + 'px; box-sizing: border-box; position: relative;';
+if (kind === 'V') return s + 'background: #1b1c20;';
+if (kind === 'R') return s + 'background: #fbfaf7; border: 2px solid #1b1c20;';
+return s + 'background: #c4c2bb;';
+};
+const ev = (date, kind, size, text, sub) => ({ date, mark: mk(kind, size), text, sub, textStyle: 'font-size: ' + (size >= 24 ? 17 : 15) + 'px; line-height: 22px;' + (size >= 24 ? ' font-weight: 600;' : '') });
+const events = [
+ev('07-19', 'R', 16, 'Jacobian conjecture: explicit 3-variable counterexample', 'arithmetic checked by others within days'),
+ev('08-12', 'R', 12, 'Hadamard matrices: 12 open orders below 2000', ''),
+ev('08-15', 'R', 16, 'Euler blow-up with smooth forcing, with Buckmaster', 'priority dispute with OpenAI'),
+ev('08-19', 'R', 12, 'Carathéodory conjecture: C^∞ counterexample', ''),
+ev('08-23', 'U', 12, 'Hopf S⁶: complex structure claimed', 'unresolved'),
+ev('11-20', 'V', 28, 'RH and GRH: a 17.4 M-line Lean proof, made with Claude', 'about 6 weeks · no human-readable paper'),
+ev('11-21', 'V', 28, 'Lean FRO + Mathlib certify it', 'comparator · several kernels · only 3 standard axioms'),
+ev('11-25', 'V', 16, 'Shrunk to 300k (readable) and 76k (compact) lines', 'Lib/ vs New/ split · GUIDE.md'),
+ev('12-07', 'U', 20, 'abc, Vojta and more claimed', 'statements only · every proof is sorry')
+];
+const box = 'display: flex; flex-direction: column; gap: 2px; padding: 10px 14px; border: 1px solid #575a63; border-radius: 6px; max-width: 240px;';
+const hot = 'display: flex; flex-direction: column; gap: 2px; padding: 10px 14px; border: 2px solid #1b1c20; border-radius: 6px; max-width: 240px;';
+const flow = [
+['He picks problem + toy model', 'then steers to the real setting', box],
+['Many Claude agents', 'thousands of pages of "slop"', box],
+['Lean is the only output', 'no paper', hot],
+['External trust pipeline', 'pinned statement · comparator · kernels · axiom audit', hot],
+['Clean-up pass', '17.4 M → 76k lines', box]
+].map(([t, s, b], i, a) => ({ t, s, box: b, arrowStyle: i === a.length - 1 ? 'display: none;' : 'font-size: 18px; color: #575a63;' }));
+const lessons = [
+'Fix the PNT citation first',
+'Write Challenge.lean with only the target statements',
+'Check with lake comparator; allow only 3 axioms',
+'Freeze statements before agents start proving',
+'Split Lib/ (known) from New/ (ours), add a GUIDE',
+'Budget a clean-up pass after the proof',
+'Keep a readable account next to the Lean'
+].map((t, i) => ({ n: String(i + 1), t }));
+return { events, flow, lessons };
+}
+}
+</script>
+</body>
+</html>

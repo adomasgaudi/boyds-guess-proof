@@ -1,0 +1,6 @@
+N1=2389 case=B t=19/20 kmax=80 rho=0.794608 PMIN=0.655865618 PMAX=0.754877666
+nodes=56 pruned: budget=0 lemmaE=21 rouche=2; float-prunes not re-proved=0; survivors=0; time=0.1s
+CLOSED (certified)
+N1=2389 case=A t=19/20 kmax=80 rho=0.868837 PMIN=0.655865618 PMAX=0.754877666
+nodes=579 pruned: budget=0 lemmaE=127 rouche=42; float-prunes not re-proved=0; survivors=0; time=3.0s
+CLOSED (certified)

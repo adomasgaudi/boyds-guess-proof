@@ -1,0 +1,76 @@
+1. m by quadrature
+   m(1) = 2.177586090303604  vs pi log 2 = 2.177586090303602
+   max |mUp - mQ| on (0,1]: 3.08e-3 (mUp is an upper bound; diff includes the cap at rho>=0.999)
+   convex: true;  2rho <= m <= min(rho pi log2, 2 asin rho): true
+2. X(kappa) recomputed independently (quadrature m, cubic lam grid, no tail bounds)
+   kappa=0.5000  X_indep=4.56163710  X_cert=4.56164300  rel diff=-1.3e-6  c=0.3794
+   kappa=0.4500  X_indep=4.78608474  X_cert=4.78609711  rel diff=-2.6e-6  c=0.3914
+   kappa=0.4000  X_indep=5.06440884  X_cert=5.06443742  rel diff=-5.6e-6  c=0.4056
+   kappa=0.3333  X_indep=5.56077135  X_cert=5.56077689  rel diff=-1.0e-6  c=0.4289
+   kappa=0.2500  X_indep=6.54246879  X_cert=6.54247114  rel diff=-3.6e-7  c=0.4696
+   kappa=0.2000  X_indep=7.51742877  X_cert=7.51743953  rel diff=-1.4e-6  c=0.5043
+   kappa=0.1667  X_indep=8.49086674  X_cert=8.49088982  rel diff=-2.7e-6  c=0.5347
+   kappa=0.1250  X_indep=10.4428591  X_cert=10.4429015  rel diff=-4.1e-6  c=0.5865
+   kappa=0.1000  X_indep=12.4084018  X_cert=12.4084128  rel diff=-8.9e-7  c=0.6296
+   kappa=0.0500  X_indep=22.4627031  X_cert=22.4627255  rel diff=-9.9e-7  c=0.7780
+   kappa=0.0200  X_indep=53.9120418  X_cert=53.9120557  rel diff=-2.6e-7  c=0.9968
+   kappa=0.0100  X_indep=107.861782  X_cert=107.861784  rel diff=-1.0e-8  c=1.1702
+   kappa=0.0050  X_indep=217.609978  X_cert=217.609980  rel diff=-1.1e-8  c=1.3457
+   kappa=0.0010  X_indep=1112.25031  X_cert=1112.25030  rel diff=8.4e-10  c=1.7535
+   SN-ATTEMPT §3.5 values reproduced to 4 decimals: true
+3. Corollary: X(kappa) >= 1/kappa
+   hand certificate (X=1/kappa, lam=10X), kappa in [1e-12, 1e-2]: min of X*Phi = 0.01652 (hand bound: >= 0.628318-0.620336 = 0.00798)
+   787 cells on [0.0099, 0.5]: all certified, min slack 7.69e-4
+   kappa-coefficient m(X/lam)+m(sqrtX/lam)-4m(1/lam) >= 0 on 20000 random (X>=2.57, lam>=X): true
+   kappa=0.5: kappa*X=2.28082  ceiling=4.02366
+   kappa=0.45: kappa*X=2.15374  ceiling=3.77136
+   kappa=0.4: kappa*X=2.02577  ceiling=3.51454
+   kappa=0.3333333333333333: kappa*X=1.85359  ceiling=3.16375
+   kappa=0.25: kappa*X=1.63562  ceiling=2.70841
+   kappa=0.2: kappa*X=1.50349  ceiling=2.42362
+   kappa=0.16666666666666666: kappa*X=1.41515  ceiling=2.22765
+   kappa=0.125: kappa*X=1.30536  ceiling=1.97429
+   kappa=0.1: kappa*X=1.24084  ceiling=1.81697
+   kappa=0.05: kappa*X=1.12314  ceiling=1.48797
+   kappa=0.02: kappa*X=1.07824  ceiling=1.28097
+   kappa=0.01: kappa*X=1.07862  ceiling=1.21099
+   kappa=0.005: kappa*X=1.08805  ceiling=1.17610
+   kappa=0.001: kappa*X=1.11225  ceiling=1.14842
+   kappa=0.0001: kappa*X=1.13136  ceiling=1.14227
+4. Direct attack on charts (no Lemma L): min x found vs certified X(k/n)
+   n=2 k=1 general arcs=2: min x found 5.9460  >=  X=4.5616   (ratio 1.303)
+   n=2 k=1 real    arcs=1: min x found 16.0000  >=  X=6.4510   (ratio 2.480)
+   n=3 k=1 general arcs=4: min x found 8.2950  >=  X=5.5608   (ratio 1.492)
+   n=3 k=1 real    arcs=3: min x found 17.4212  >=  X=7.6446   (ratio 2.279)
+   n=4 k=1 general arcs=6: min x found 11.8024  >=  X=6.5425   (ratio 1.804)
+   n=4 k=1 real    arcs=5: min x found 23.7480  >=  X=8.8171   (ratio 2.693)
+   n=5 k=1 general arcs=8: min x found 16.5016  >=  X=7.5174   (ratio 2.195)
+   n=5 k=1 real    arcs=7: min x found 33.4421  >=  X=9.9764   (ratio 3.352)
+   n=5 k=2 general arcs=6: min x found 7.2297  >=  X=5.0644   (ratio 1.428)
+   n=5 k=2 real    arcs=4: min x found 15.6056  >=  X=7.0511   (ratio 2.213)
+   n=6 k=1 general arcs=10: min x found 23.2897  >=  X=8.4909   (ratio 2.743)
+   n=6 k=1 real    arcs=9: min x found 45.5191  >=  X=11.1273   (ratio 4.091)
+   n=6 k=2 general arcs=8: min x found 8.8616  >=  X=5.5608   (ratio 1.594)
+   n=6 k=2 real    arcs=6: min x found 18.0789  >=  X=7.6446   (ratio 2.365)
+   n=8 k=1 general arcs=14: min x found 45.1232  >=  X=10.4429   (ratio 4.321)
+   n=8 k=1 real    arcs=13: min x found 90.7857  >=  X=13.4147   (ratio 6.768)
+   n=8 k=3 general arcs=10: min x found 8.1051  >=  X=5.2305   (ratio 1.550)
+   n=8 k=3 real    arcs=7: min x found 17.2348  >=  X=7.2496   (ratio 2.377)
+   n=10 k=1 general arcs=18: min x found 77.0392  >=  X=12.4084   (ratio 6.209)
+   n=10 k=1 real    arcs=17: min x found 188.1092  >=  X=15.6921   (ratio 11.987)
+5. Actual reciprocal algebraic integers (random palindromic, irreducible mod a prime <= 97, non-cyclotomic)
+   1161 irreducible non-cyclotomic reciprocal polynomials (degree 4..20, coefficients in [-2,2]) tested
+   min (n log house)/c(kappa) = 2.475 at deg 10, k=2, real=false, n log house=1.2483, c=0.5043, coeffs=[1,1,0,0,0,-1,0,0,0,1,1]
+   min (n log house)/((1/4)log(n/k)) = 3.102
+6. Where Theorem K beats Voutier-based n log house >= log M / kappa (and the uniform 0.372, 0.378)
+   n=22: Voutier log M >= 2.725e-2; Theorem K is larger for kappa >= 3.19e-2 (k >= 1)
+   n=50: Voutier log M >= 2.374e-2; Theorem K is larger for kappa >= 2.62e-2 (k >= 2)
+   n=100: Voutier log M >= 2.042e-2; Theorem K is larger for kappa >= 2.15e-2 (k >= 3)
+   n=190: Voutier log M >= 1.766e-2; Theorem K is larger for kappa >= 1.76e-2 (k >= 4)
+   n=1000: Voutier log M >= 5.475e-3; Theorem K is larger for kappa >= 3.99e-3 (k >= 4)
+   n=10000: Voutier log M >= 3.502e-3; Theorem K is larger for kappa >= 2.34e-3 (k >= 24)
+   n=1000000: Voutier log M >= 1.716e-3; Theorem K is larger for kappa >= 9.97e-4 (k >= 997)
+   n=1000000000: Voutier log M >= 7.824e-4; Theorem K is larger for kappa >= 4.01e-4 (k >= 400782)
+   Salem numbers: Theorem K (real variant) beats Voutier's explicit bounds for even 22 <= n <= 38 (and is beaten above)
+
+ALL CHECKS PASSED

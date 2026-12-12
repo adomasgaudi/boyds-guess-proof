@@ -1,0 +1,100 @@
+{
+ "_note": "Explainer research, angle H (12 Dec 2026): the comparison trap (everything separates winners from us) and the way out (change one thing: Muller; our rebuild). Numbers: data/sieve-data.js.",
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    {
+     "cap": "l0",
+     "text": "We measured forty-one maths and physics explainers in thirty-nine ways: twenty-six of YouTube's best, and fifteen of our own AI-drafted decks and videos.",
+     "say": "We measured forty-one maths and physics explainers in thirty-nine ways: twenty-six of YouTube's best, and fifteen of our own AI-drafted decks and videos."
+    },
+    {
+     "cap": "l1",
+     "text": "On twenty-nine of the thirty-nine, the channels come out ahead in at least four out of five head-to-head pairings. So which of those would you copy first?",
+     "say": "On twenty-nine of the thirty-nine, the channels come out ahead in at least four out of five head-to-head pairings. So which of those would you copy first?"
+    }
+   ]
+  },
+  {
+   "id": "trap",
+   "lines": [
+    {
+     "cap": "l0",
+     "text": "That's the trap. When the winners differ from you in almost everything, a comparison can't tell you which difference matters.",
+     "say": "That's the trap. When the winners differ from you in almost everything, a comparison can't tell you which difference matters."
+    },
+    {
+     "cap": "l1",
+     "text": "It's like comparing Olympic sprinters with your running club: better shoes, better coaches, longer legs, and nothing in that data says which one makes them fast.",
+     "say": "It's like comparing Olympic sprinters with your running club: better shoes, better coaches, longer legs, and nothing in that data says which one makes them fast."
+    },
+    {
+     "cap": "l2",
+     "text": "Our side was mostly slide decks read by a synthetic voice, and their side was hits, chosen because they're good, so almost anything you measure will line up.",
+     "say": "Our side was mostly slide decks read by a synthetic voice, and their side was hits, chosen because they're good, so almost anything you measure will line up."
+    }
+   ]
+  },
+  {
+   "id": "muller",
+   "lines": [
+    {
+     "cap": "l0",
+     "text": "What does tell you something is changing one thing and watching what happens.",
+     "say": "What does tell you something is changing one thing and watching what happens."
+    },
+    {
+     "cap": "l1",
+     "text": "Derek Muller did that for his PhD, before he started Veritasium: the same physics lesson, made as a clear, tidy explanation, and again starting from the wrong idea most students already hold.",
+     "say": "Derek Muller did that for his PhD, before he started Veritasium: the same physics lesson, made as a clear, tidy explanation, and again starting from the wrong idea most students already hold."
+    },
+    {
+     "cap": "l2",
+     "text": "Students said the tidy version was clearer, but the ones who saw the wrong idea first scored clearly higher.",
+     "say": "Students said the tidy version was clearer, but the ones who saw the wrong idea first scored clearly higher."
+    }
+   ]
+  },
+  {
+   "id": "vsauce",
+   "lines": [
+    {
+     "cap": "l0",
+     "text": "Vsauce does it in the first minute. Its Banach–Tarski video opens with a famous trick that seems to make chocolate out of nothing, shows you why it's fake, and only then tells you that a real version exists.",
+     "say": "Vee sauce does it in the first minute. Its Banach Tarski video opens with a famous trick that seems to make chocolate out of nothing, shows you why it's fake, and only then tells you that a real version exists."
+    }
+   ]
+  },
+  {
+   "id": "ours",
+   "lines": [
+    {
+     "cap": "l0",
+     "text": "We tried a rough version on one of our own videos. We kept the synthetic voice and the same maths, and changed the structure: it now opens on an answer you'll probably get wrong, asks you to predict, and comes back to its question at the end.",
+     "say": "We tried a rough version on one of our own videos. We kept the synthetic voice and the same maths, and changed the structure: it now opens on an answer you'll probably get wrong, asks you to predict, and comes back to its question at the end."
+    },
+    {
+     "cap": "l1",
+     "text": "Those rows moved the most, and a different AI reviewer scored it 3.65 instead of 2.35, while it still barely says I or we.",
+     "say": "Those rows moved the most, and a different AI reviewer scored it three point six five instead of two point three five, while it still barely says I or we."
+    },
+    {
+     "cap": "l2",
+     "text": "It's one video, revised against reviewer feedback and scored by AI, so I'd call it a hint, not a result.",
+     "say": "It's one video, revised against reviewer feedback and scored by AI, so I'd call it a hint, not a result."
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "lines": [
+    {
+     "cap": "l0",
+     "text": "So don't copy the winners' habits. Change one thing, starting with the wrong answer your viewer will give, and measure what happens.",
+     "say": "So don't copy the winners' habits. Change one thing, starting with the wrong answer your viewer will give, and measure what happens."
+    }
+   ]
+  }
+ ]
+}

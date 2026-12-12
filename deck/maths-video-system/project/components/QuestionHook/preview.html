@@ -1,0 +1,17 @@
+<!-- @dsCard group="Story" height=300 subtitle="The question alone on the board, then silence" -->
+<div class="mv-stage" id="s">
+  <svg viewBox="0 0 960 540" role="img" aria-label="Question card">
+    <text x="480" y="250" text-anchor="middle" class="mv-chalk mv-hide" id="l1" font-size="40">Can every even number greater than 2</text>
+    <text x="480" y="305" text-anchor="middle" class="mv-chalk mv-hide" id="l2" font-size="40">be written as the sum of two primes?</text>
+    <text x="480" y="470" text-anchor="middle" class="mv-chalk2 mv-hide" id="note" font-size="14" style="font-family:var(--font-mono)">ref 01:07 · hold-question · nothing moves, nothing is said</text>
+  </svg>
+</div>
+<script>
+  var M = window.MathsVideo, s = document.getElementById('s');
+  M.timeline(s, [
+    [300, function(){ M.show('#l1'); }],
+    [M.ms('t-write-term',700)*2, function(){ M.dim('#l2'); }],
+    [M.ms('t-write-term',700)*2, function(){ M.show('#l2'); }],
+    [M.ms('beat',600), function(){ M.show('#note'); }]
+  ], function(){ M.hide('#l1,#l2,#note'); });
+</script>

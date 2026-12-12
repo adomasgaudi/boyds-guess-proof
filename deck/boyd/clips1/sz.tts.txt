@@ -1,0 +1,1 @@
+Andrzej Schinzel and Hans Zassenhaus asked first. Is there a minimum growth, the same for every equation? Or can the points hug the circle more and more tightly as equations grow? They guessed: there is a wall. It stayed unproved for more than half a century.

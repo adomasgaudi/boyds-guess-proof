@@ -1,0 +1,15 @@
+<section id="stages" class="std" style="background:#222222;" data-transition="fade">
+<p class="step">Stage by stage</p>
+<h2>Settle, flip forever, or keep the guess</h2>
+<table class="tbl" style="width:1664px;">
+<tr class="a1"><th class="l">sentence · first guess</th><th>stage 0</th><th>stage 1</th><th>stage 2</th><th>stage 3</th><th>stage 4</th><th>stage 5</th><th class="l">verdict</th></tr>
+<tr class="a2"><td class="l">“Snow is white.” · F</td><td><span class="f">F</span></td><td><span class="t">T</span></td><td><span class="t">T</span></td><td><span class="t">T</span></td><td><span class="t">T</span></td><td><span class="t">T</span></td><td class="l" style="color:#a9a59c;font-size:32px;">stably true</td></tr>
+<tr class="a3"><td class="l">liar · T</td><td><span class="t">T</span></td><td><span class="f">F</span></td><td><span class="t">T</span></td><td><span class="f">F</span></td><td><span class="t">T</span></td><td><span class="f">F</span></td><td class="l" style="color:#a9a59c;font-size:32px;">paradoxical: never settles</td></tr>
+<tr class="a4"><td class="l">truth-teller · T</td><td><span class="t">T</span></td><td><span class="t">T</span></td><td><span class="t">T</span></td><td><span class="t">T</span></td><td><span class="t">T</span></td><td><span class="t">T</span></td><td class="l" style="color:#a9a59c;font-size:32px;">stable, on the guess</td></tr>
+<tr class="a4"><td class="l">truth-teller · F</td><td><span class="f">F</span></td><td><span class="f">F</span></td><td><span class="f">F</span></td><td><span class="f">F</span></td><td><span class="f">F</span></td><td><span class="f">F</span></td><td class="l" style="color:#a9a59c;font-size:32px;">stable, on the guess</td></tr>
+</table>
+<p class="lbl a4" style="width:1500px;">A sentence is <span class="hl">categorical</span> when every revision sequence ends up giving it the same value. Neither the liar nor the truth-teller is.</p>
+<p class="src">T = true, F = false · Gupta and Belnap 1993 (stably true; categorical) · math/CORE.md Thm 5.1</p>
+<img class="vo" src="/_blob/0f3fbaaaada0291c115c8b2df86dec16" data-video="/_blob/63f896fd5921f679709f624fadb1820b" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+<aside>Now run the procedure for several stages. Each row is one sentence. Each column is one stage. The sentence about snow starts with a wrong guess, is corrected at once, and stays true. Gupta and Belnap call that stably true. The liar flips at every stage. It never settles, so it is paradoxical. The truth-teller is stable, but only on what you guessed. Start it true, and it stays true. Start it false, and it stays false. A sentence is called categorical when every revision sequence ends with the same value for it. Neither of these is.</aside>
+</section>

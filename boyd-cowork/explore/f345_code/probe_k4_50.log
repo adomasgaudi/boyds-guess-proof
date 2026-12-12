@@ -1,0 +1,4 @@
+  crude remainder fails on 4 (s-cell, m, sig) groups, 198 x-cells in all; running Schur branch and bound
+  B&B calls 24, boxes 23837
+  NOT PROVED m=4 sig=-1: (0.38563704975, 0.38806244, 0.0233661, ([0.38806244, 0.19351861587437624, 0.2642363905400378], '[0.0259493998234399661 +/- 4.31e-20]'))
+k 4 degrees 50..50 certs used 24 of 24 (ALL, incl. unproved) : NOT proved  11s

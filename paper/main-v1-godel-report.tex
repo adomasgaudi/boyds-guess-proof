@@ -1,0 +1,412 @@
+% main.tex -- WORKING DRAFT, 2026-12-08. Not submitted, not posted.
+% Build: pdflatex main && bibtex main && pdflatex main && pdflatex main
+% Every gap, and everything that needs the user, is marked \todo{...} (red in the PDF).
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{mathtools}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+
+% ---------------------------------------------------------------- markers
+\newcommand{\todo}[1]{\textcolor{red}{\textbf{[TODO: #1]}}}
+\newcommand{\unv}{\textsuperscript{\textcolor{red}{\dag}}} % reference not verified by the project
+\newcommand{\status}[1]{\textsf{[#1]}}
+
+% ---------------------------------------------------------------- notation
+\newcommand{\T}{\mathbb{T}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\linf}{\ell^\infty}
+\newcommand{\dinf}{d_\infty}
+\newcommand{\code}[1]{\ulcorner #1\urcorner}
+\newcommand{\lean}[1]{\texttt{#1}}
+
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{lemma}[theorem]{Lemma}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{question}[theorem]{Question}
+
+\title{What the Shape of the Truth-Value Space Adds to Self-Reference:\\
+Restatements, a Quantifier Rigidity Theorem, and a Machine-Checked Product Liar\\[0.5ex]
+\large A working report on an agent-assisted exploration}
+\author{\todo{author name(s)}\\ \todo{affiliation}}
+\date{Working draft, 8 December 2026}
+
+\begin{document}
+\maketitle
+
+% =====================================================================
+\section*{Note on framing (for the authors; remove before circulation)}
+\label{sec:framing}
+
+\textbf{Why this framing.} The project started from a proposal: is G\"odel incompleteness an artifact of bivalent, static semantics, and does circle-valued (``monodromic'') truth escape it? The material answers that question \emph{no}. On the provability side the answer is a classical computability fact. On the truth side almost everything turned out to be named prior work, once an adversarial review and a prior-art check had been run. What survives is modest: a ``hidden liar'' characterisation of affine paradoxes, half machine-checked and half a restatement (Section~\ref{sec:hidden}); one cluster of theorems about quantifiers on the circle (Section~\ref{sec:quant}), proved on paper but not independently reviewed or machine-checked; a few small propositions about ``redundant'' liars in product semantics, one of which is machine-checked in Lean (Section~\ref{sec:product}); and a well-documented record of how agents, review and prior-art search changed the claims (Section~\ref{sec:method}). The honest paper is therefore a \emph{report}: a map of restatements, a few small results with exact status, and a method case study. Its contribution is the map and the record as much as the theorems.
+
+\textbf{Framings rejected.}
+(1) \emph{``Circle-valued truth escapes G\"odel''}: false; Theorem~\ref{thm:p-track} closes it for every logic.
+(2) \emph{``The liar lives in the Mandelbrot set'' as a discovery}: the $p=1$ map is Grim's 1993 Emphatic Liar~\citep{grim1993}, escape-time pictures of paradox are in Mar and Grim~\citep{margrim1991}, and the rest is the textbook real quadratic family (\texttt{explore/PRIOR-ART-1.md}). It appears here only as a cited, machine-checked illustration.
+(3) \emph{``Lehmer's problem is a problem about paradoxes''}: entropy $=\log$ Mahler measure and Lehmer $\Leftrightarrow$ small entropy are Lind's~\citep{lindschmidt2018,lind2005}, and ``chaos is quantised'' is the framing of~\citep{cgl2026}. Only a relabelling would be ours.
+(4) \emph{``AI discovers new mathematics''}: nothing here supports it.
+(5) \emph{``First formalization of Dimitrov's theorem''}: a target the project considered, but it had been solved on the lean-eval benchmark 12 times, first on 2026-08-28 (\texttt{explore/TARGETS-2.md}, correcting \texttt{dimitrov/STATUS.md}).
+
+\todo{Decide the venue and audience (logic journal note, AI-for-math workshop, or arXiv report); the framing above suits an arXiv report or workshop paper best.}
+
+\section*{How far this is from publishable (honest assessment, 8 December 2026)}
+\label{sec:publishable}
+
+\textbf{Not submittable yet, to a journal or to arXiv.} On the project's own absolute scale (\texttt{FINDINGS.md}, where one step is about ten times the news), the best results of our own are rated S1\,I1: ``a neat remark a few outside specialists would want to see'', about six steps below a landmark result. That is the right size for a short note or an arXiv report, not for a research article. What stands between this draft and either:
+\begin{enumerate}[label=(\alph*)]
+\item \emph{Human authorship and responsibility.} A named author who has read and checked every proof and can answer for it. No human expert has read the mathematics yet.
+\item \emph{Independent checking of the quantifier results} (Section~\ref{sec:quant}), which are the main candidates for new mathematics. They were written in one agent session and have had no adversarial review and no machine check.
+\item \emph{Settling novelty.} Read the unread sources marked \unv{} in the text, above all the infinite-population aggregation papers (which may already contain Theorem~\ref{thm:winding}), \emph{The Philosophical Computer} (1998), and the revision-period literature for Theorem~\ref{thm:hidden}. Any of these could demote a result to a restatement.
+\item \emph{Complete references.} Nine bibliography entries still have unverified titles or venues.
+\item \emph{For a journal note rather than a report}: probably one sharper result, for example settling the residual question U-1, or a proof calculus in which Theorem~\ref{thm:revenge}(b) becomes a derivation.
+\item \emph{Practicalities.} A first-time arXiv submitter may need an endorsement for the chosen category; journals ask for disclosure of AI use.
+\end{enumerate}
+A realistic estimate is several weeks of a mathematician's time for (a)--(d), after which an arXiv report (math.LO or cs.LO) is reasonable. The method record (Section~\ref{sec:method}) could also go to an AI-for-mathematics workshop sooner, since it depends less on novelty. \todo{The user decides whether to pursue publication, and who the human author is.}
+
+% =====================================================================
+\begin{abstract}
+We report on an exploration, carried out by a team of language-model agents with a human in the loop, of a single question: can a truth-value space with more geometry than $\{0,1\}$, namely the circle $\T=\R/\Z$ with negation as a half-turn, change the theory of self-reference? On the provability side, the answer is no for a classical reason: every recursively enumerable, $\Pi_1$-sound set of sentences, in any logic, omits a true $\Pi_1$ sentence. On the truth side, the static circle semantics, its revision (``monodromic'') variant, its covering-space reading and its Lawvere-style analysis all reduce to named prior work: Post's cyclic negation, Lawvere's fixed-point theorem, Kripke's and Belnap--Dunn's four values, revision theory, the cohomological obstructions of Abramsky et al., and Nielsen--Reidemeister theory. We record these reductions with exact pointers, together with one by-product: every paradox in the affine fragment contains a hidden rotation liar and has no revision cycle of odd length. Our main mathematical result concerns quantifiers. Every quantifier $Q:\T^\N\to\T$ that is continuous for the sup metric and invariant under all permutations of $\N$ has winding number zero in every direction and lifts to a real-valued map. Hence no such quantifier is idempotent. If it is also nonexpansive and treats a false instance as decisive, it is exactly $\sup_n |x_n|$, the Kleene/{\L}ukasiewicz quantifier on a half-circle. Nonexpansive quantifiers always admit $\omega$-models of naive truth (via hyperconvexity), and Lipschitz constant~$1$ is sharp for this. These results are proved on paper, have not been independently reviewed or machine-checked, and may overlap known infinite-population aggregation theorems. We also give a Lean~4 proof, with standard axioms only, that the ``doubled liar'' $x\mapsto 1-px^2$ of product semantics converges from every start value to its consistent value for $p\le 3/4$ and to a 2-cycle for $3/4<p\le 1$, which is the Boolean oscillation at $p=1$. We add a small criterion for branch points of self-referential fixed-point equations inside the probability range. Finally we document the method: what the agents did, what was machine-checked, and how an adversarial review and a prior-art search changed or killed the claims.
+\end{abstract}
+
+% =====================================================================
+\section{Introduction}
+\label{sec:intro}
+
+The liar sentence has no classical truth value, and Tarski turned this into a theorem. A recurring idea is that the obstruction comes from bivalence: give sentences values in a richer space and perhaps self-reference becomes harmless, and perhaps G\"odel incompleteness, which is often presented as the liar's arithmetical cousin, weakens with it. This paper tests one concrete version of that idea: truth values on the unit circle, with Boolean negation extended to a rotation or a reflection, and with the liar's oscillation read as monodromy around a branch point.
+
+The question is old in spirit. Revision theory~\citep{guptabelnap1993,herzberger1982naive} and Kripke's fixed points~\citep{kripke1975} already treat the liar's instability, Kauffman and Varela gave it an imaginary value~\citep{kauffmanvarela1980,kauffman1987}, and many-valued truth over arithmetic is well studied~\citep{hps2000,restall1992,field2008}. What we add is a systematic account of where the circle sits among these, and a few small results where it does not reduce at once.
+
+\paragraph{Contributions.} Each item carries its status (Section~\ref{sec:status} defines the labels).
+\begin{enumerate}[label=(C\arabic*)]
+\item \textbf{A map of restatements} (Section~\ref{sec:map}). For the static, revision, covering and Lawvere readings of circle-valued truth, and for the provability question, we identify the named prior result each reduces to. \status{restatement; proofs on paper in project files}. As a by-product, every paradox in the affine fragment contains a hidden rotation liar and has no odd revision cycle (Theorem~\ref{thm:hidden}). \status{one direction Lean, the other a restatement; prior art on revision periods unchecked}
+\item \textbf{Quantifiers on the circle} (Section~\ref{sec:quant}). Winding collapse (Theorem~\ref{thm:winding}): every sup-continuous, fully symmetric $Q:\T^\N\to\T$ lifts to $\R$, so none is idempotent or rotation-equivariant. Rigidity (Theorem~\ref{thm:rigidity}): nonexpansive plus false-absorbing forces $Q=\sup_n|x_n|$. $\omega$-models for every nonexpansive $Q$ (Theorem~\ref{thm:omega}), and sharpness of the Lipschitz bound (Theorem~\ref{thm:revenge}). \status{proved on paper; not reviewed; not machine-checked; novelty uncertain, see Remark~\ref{rem:novelty-quant}}
+\item \textbf{Redundant liars in product semantics} (Section~\ref{sec:product}). A Lean~4 proof of the global behaviour of the doubled liar for $p\in[0,1]$ (Theorem~\ref{thm:A}). \status{machine-checked; mathematics classical; the $p=1$ case is Grim's}. An integer-multiplier observation explaining why redundancy makes the Boolean oscillation superattracting (Proposition~\ref{prop:C}). \status{proved on paper; mathematics elementary}. A criterion for branch points inside the probability range, with a counterexample to its natural converse (Proposition~\ref{prop:D}). \status{proved on paper + exhaustive computation for $\le4$ occurrences; a restatement of amplifier thresholds}
+\item \textbf{A method record} (Section~\ref{sec:method}): how the agents were organised, what was machine-checked and what was not, and what an adversarial review and a prior-art search changed.
+\end{enumerate}
+
+\paragraph{What we do not claim.} No escape from G\"odel. No new result about the Mandelbrot set, Julia sets, Galois groups, or Lehmer's problem. The ``liar in the Mandelbrot set'' picture is used only as an illustration with its prior art attached.
+
+% =====================================================================
+\section{Status labels and sources}
+\label{sec:status}
+
+Every statement in this paper carries one of the following labels.
+\begin{description}[leftmargin=2em,style=nextline]
+\item[\status{Lean}] Checked in Lean~4 (v4.36.0, Mathlib~\citep{mathlib} via Foundation commit \texttt{1a233b4f}); no \texttt{sorry}; \texttt{\#print axioms} $\subseteq$ \{\texttt{propext}, \texttt{Classical.choice}, \texttt{Quot.sound}\}.
+\item[\status{Paper}] A complete proof is given here or in the named project file. It was checked by at most the agent that wrote it unless stated otherwise.
+\item[\status{Paper, reviewed}] As above, and it survived the adversarial review (Section~\ref{sec:method}).
+\item[\status{Paper mod cite}] Complete given one cited theorem that the project did not read.
+\item[\status{Restatement of X}] True and proved, but the content is the named prior work X.
+\item[\status{Computed}] Numerical or exhaustive finite computation only; script named.
+\item[\status{Conjecture}] / \status{Open}.
+\end{description}
+References marked \unv{} were not read by the project; their statements come from search results or from the agents' memory (see the \texttt{note} fields in the bibliography). Project files are cited by path, relative to the repository root. \todo{Decide whether to publish the repository (files, scripts, Lean code, FINDINGS log); the paper assumes it will be available as supplementary material.}
+
+% =====================================================================
+\section{Setting}
+\label{sec:setting}
+
+Write the circle additively, $\T=\R/\Z$. \emph{True} is $0$, \emph{false} is $\tfrac12$, and $\tfrac14$ corresponds to the complex number $i$. Two extensions of Boolean negation are natural: the rotation $\rho(x)=x+\tfrac12$, which has no fixed point, and the reflection $\neg x=\tfrac12-x$, which fixes $\pm\tfrac14$. The group operation gives a ``fusion'' connective $x\otimes y=x+y$. A sentence system in this language is integer-affine: each sentence's value is $\sum_j K_{ij}x_j+c_i$ with $K$ an integer matrix (\texttt{math/CORE.md} \S1.2, Obs.~1.2). Truth is transparent: $v(T\code{\varphi})=v(\varphi)$. Arithmetic sentences without $T$ keep their classical value in $\{0,\tfrac12\}$.
+
+A \emph{static valuation} solves the system $x=Kx+c$ in $\T^n$. A \emph{revision} (``monodromic'') valuation iterates $x\mapsto Kx+c$ from a starting value.
+
+% =====================================================================
+\section{The map: what reduces to what}
+\label{sec:map}
+
+Table~\ref{tab:map} lists the results that place circle-valued truth among known work. All are \status{Paper, reviewed} in the project files named, and each is a restatement of the work named. We give one proof, of the provability statement, because it is the one that settles the original question.
+
+\begin{table}[h]
+\centering\small
+\begin{tabular}{@{}p{0.43\textwidth}p{0.27\textwidth}p{0.22\textwidth}@{}}
+\toprule
+Statement & Restatement of & Where proved\\
+\midrule
+Static transparent truth with rotation negation proves $\bot$: the rotation liar needs $x=x+\tfrac12$. Fusion with a false sentence or with reflection negation already defines it. & Post's cyclic negation~\citep{post1921}; Lawvere~\citep{lawvere1969} & \texttt{math/CORE.md} Thm 2.1; \texttt{math/LAWVERE.md} Prop.~2.1\\
+An affine sentence system has a static valuation iff every integer relation $yM=0$ kills the constants; equivalently it is not an All-versus-Nothing system. & Baer's criterion (divisible groups); Abramsky et al.~\citep{abramsky2015} & CORE Thm 2.4; \texttt{review/REVIEW-1-lit-core.md} F18\\
+A unary affine fragment has a static model iff the rotation is not in its generated monoid; $\Q/\Z$ always suffices, so no irrational value is ever needed. & Post-style cyclic logic & CORE Thm 3.3--3.4\\
+The reflection fragment has a model with the liar at $\pm\tfrac14$, conservative over PA. & Kripke~\citep{kripke1975}; Belnap--Dunn four values, Visser~\citep{visser1984} & CORE Thm 2.3, \S4(c)\\
+The monodromic liar is period-2 revision plus a free initial phase; the monodromic system is sound from stage $1+\#\mathrm{NEC}$. & Revision theory~\citep{guptabelnap1993}; Halbach's FS~\citep{halbach1994}; Kauffman--Varela~\citep{kauffmanvarela1980} & CORE Thm 1.3, 5.1\\
+Read as a covering over the space of constants, every affine system is unbranched and abelian; the reflection liar is $\sqrt z$; paradox lives in the free part of $\mathrm{coker}(I-K)$, monodromy in its torsion. & Nielsen--Reidemeister theory on tori & \texttt{math/COVER.md} Thm 2.2--3.1, 4.1\\
+Lawvere's theorem applies; G\"odel's diagonal lemma is Lawvere in the category of syntax and never passes through a truth-value object. & Lawvere~\citep{lawvere1969}; Yanofsky~\citep{yanofsky2003} & \texttt{math/LAWVERE.md} Prop.~4.1\\
+\bottomrule
+\end{tabular}
+\caption{Reductions of the circle semantics to prior work.}
+\label{tab:map}
+\end{table}
+
+Two corrections to the original proposal came out of this stage and matter for anyone revisiting it. First, the obstruction is not topological ($\pi_1(\T)\neq0$): $\Z/2$ and the 2-sphere also carry fixed-point-free involutions, and what matters is that a translation by $\tfrac12$ is \emph{definable} (\texttt{review/REVIEW-1-lit-core.md} F2). Second, the proposal's own liar (rotation negation) has no covering monodromy at all: its fibres are empty or the whole circle (\texttt{math/COVER.md} Cor.~2.5).
+
+\begin{theorem}[\status{Paper, reviewed}; restatement of Kleene and Post]
+\label{thm:p-track}
+Let $S$ be a recursively enumerable set of sentences of a language containing first-order arithmetic, closed under no particular rules and in any logic. If every $\Pi_1$ sentence in $S$ is true in $\N$, then some true $\Pi_1$ sentence is not in $S$.
+\end{theorem}
+\begin{proof}
+Otherwise the set of true $\Pi_1$ sentences equals $S\cap\Pi_1$, which is recursively enumerable. Then the complement of the halting set, which is $\Pi_1$-definable, would be recursively enumerable, so the halting set would be decidable. Contradiction.
+\end{proof}
+So changing truth values or the logic cannot remove ``misses an arithmetic truth''; only recursive enumerability or soundness can go (\texttt{math/CORE.md} \S6, Cor.~6.2). The review noted that this replaces G\"odel's consistency by the stronger $\Pi_1$-soundness; for merely consistent theories one needs Rosser's form (CORE Thm~6.3). The provability question was closed at this point.
+
+\subsection{Affine paradoxes are liars in disguise}
+\label{sec:hidden}
+
+Source: \texttt{explore/LEHMER-PARADOX.md}. A \emph{finite closed system} is a list of sentences $s_1,\dots,s_n$, each built from $T\code{s_j}$, the constants and the group connectives; its revision map on $\T^n$ is $x\mapsto Kx+c$ with $K\in M_n(\Z)$ and $c\in\{0,\tfrac12\}^n$, and every such pair $(K,c)$ arises (\textit{ibid.}\ Prop.~1.1).
+
+\begin{theorem}[Hidden liar]
+\label{thm:hidden}
+For a finite closed system with revision map $f(x)=Kx+c$, the following are equivalent:
+(1) it has no static valuation; (2) it has no revision cycle of odd length; (3) there is $y\in\Z^n$ with $yK=y$ and $y\cdot c=\tfrac12$ in $\T$.
+Under (3) the fusion combination $\lambda_y=\bigotimes_i s_i^{y_i}$ satisfies $v_{m+1}(\lambda_y)=v_m(\lambda_y)+\tfrac12$ along every revision sequence: it behaves exactly like the rotation liar.
+\end{theorem}
+\noindent\emph{Status.} (3)$\Rightarrow$(2)$\Rightarrow$(1) is \status{Lean} for every abelian group of values (\lean{no\_odd\_period}, \lean{no\_static} in \texttt{lean/GodelMonodromy/LehmerParadox.lean}; we rechecked the file with \lean{lake env lean}: exit code~0, axioms \lean{propext}, \lean{Classical.choice}, \lean{Quot.sound}; same-session statements, not yet frozen in \texttt{lean/Challenge/} or run through the comparator). (1)$\Rightarrow$(3) is \status{Paper, reviewed}: it is CORE Thm~2.4, an All-versus-Nothing restatement~\citep{abramsky2015}.
+\begin{proof}
+(3)$\Rightarrow$(2): $y\cdot f(x)=yKx+y\cdot c=y\cdot x+\tfrac12$, so $y\cdot f^p(x)=y\cdot x+\tfrac p2$, and $f^p(x)=x$ forces $\tfrac p2=0$ in $\T$, so $p$ is even. (2)$\Rightarrow$(1): a static valuation is a cycle of length~1. (1)$\Rightarrow$(3): by CORE Thm~2.4, $(I-K)x=c$ has no solution iff some $y\in\Z^n$ with $y(I-K)=0$ has $y\cdot c\neq0$; as $c\in\{0,\tfrac12\}^n$, $y\cdot c=\tfrac12$.
+\end{proof}
+Every such paradox still has periodic valuations (the orbit of the all-true hypothesis stays in the finite set $\{0,\tfrac12\}^n$), but only of even period. The odd-period ban is special to the affine fragment: with $\wedge$, Boolean revision can realise a paradox whose only cycle has length~3 (\textit{ibid.}\ \S3). The statement is a two-line consequence of a restatement, but we did not find it stated for revision sequences. \todo{Check the revision-theory literature on periodicity of revision sequences (Rivello's work was named but not checked) before calling Theorem~\ref{thm:hidden} new.}
+
+\begin{remark}[Lehmer's problem, relabelled; \status{Restatement of Lind~\citep{lindschmidt2018,lind2005}}]
+Because every integer matrix is a revision matrix, the topological entropies of affine revision maps are exactly the numbers $\log M(P)$, $P$ monic in $\Z[z]$ ($M$ the Mahler measure). So Lehmer's conjecture is equivalent to an entropy gap for chaotic affine sentence systems. This is the classical toral statement, and ``chaos is quantised'' is already the framing of~\citep{cgl2026}. Two small facts from \texttt{explore/LEHMER-PARADOX.md} \S2: a 10-sentence system realising Lehmer's polynomial $L$ needs exactly 13 occurrences of $T$ \status{Paper; upper bound found by search}, and its reference cycles exhibit $L(z)=(z+1)(z^3-1)(z^6-1)-z^5$ (\lean{lehmer\_identity}, \status{Lean}; that the system's characteristic polynomial is $L$ is \status{Computed} and checked by hand, not in Lean). The identity is probably known to people who construct Salem numbers from cyclotomic data. \todo{Check.}
+\end{remark}
+
+% =====================================================================
+\section{Quantifiers on the circle}
+\label{sec:quant}
+
+The circle's group connectives give no $\wedge$, $\vee$ or $\forall$ on truth-formulas (CORE Obs.~1.2), so the next question was whether some quantifier on $\T$ could do what {\L}ukasiewicz's $\inf$ cannot: keep naive truth over the standard model $\N$ ($\omega$-consistency). The project's first formulation asked for a $Q$ continuous in the product topology. The adversarial review showed that this is impossible (Theorem~\ref{thm:product}(a)). The results below are for the sup metric. Source: \texttt{math/O4.md}. \textbf{Status of this whole section: \status{Paper}, written by one agent session in one attempt; not adversarially reviewed; not machine-checked.} \todo{Independent review of Section~\ref{sec:quant} before circulation.}
+
+\begin{definition}
+On $\T^\N$ let $\dinf(x,y)=\sup_n|x_n-y_n|$, where $|t|\in[0,\tfrac12]$ is the distance from $t$ to $0$ in $\T$. A map $Q:\T^\N\to\T$ is \emph{symmetric} if $Q(x\circ\sigma)=Q(x)$ for every bijection $\sigma$ of $\N$. It is \emph{admissible} if it is $\dinf$-continuous, symmetric, and \emph{Boolean}: on $\{0,\tfrac12\}^\N$, $Q(x)=0$ iff all $x_n=0$, and $Q(x)=\tfrac12$ otherwise. Further axioms: (UC) uniformly continuous for $\dinf$; (NE) nonexpansive, $|Q(x)-Q(y)|\le\dinf(x,y)$; (ABS) $Q(x)=\tfrac12$ whenever some $x_n=\tfrac12$.
+\end{definition}
+
+\begin{theorem}[\status{Paper}]
+\label{thm:product}
+(a) Boolean $\forall$ on $\{0,\tfrac12\}^\N$ is not continuous for the product topology. (b) A product-continuous $Q:\T^\N\to\T$ invariant under finitely supported permutations is constant.
+\end{theorem}
+\begin{proof}
+(a) The sequences $e^{(k)}$ with $\tfrac12$ in place $k$ and $0$ elsewhere converge to $\bar0$, but have $\forall$-value $\tfrac12\neq0$. (b) Fix $x$ and $a\in\T$. The sequences $(x_1,\dots,x_m,a,x_{m+1},\dots)$ are finite permutations of $(a,x_1,x_2,\dots)$ and converge to $x$, so $Q(a,x_1,\dots)=Q(x)$. Iterating, $Q(y_1,\dots,y_k,x_1,\dots)=Q(x)$ for all $k$, and letting $k\to\infty$ gives $Q(y)=Q(x)$.
+\end{proof}
+
+\begin{theorem}[Winding collapse; \status{Paper}]
+\label{thm:winding}
+Let $Q:\T^\N\to\T$ be $\dinf$-continuous and symmetric. Then for every $B\subseteq\N$ and every $y$, the loop $\theta\mapsto Q(\theta\text{ on }B,\ y\text{ off }B)$ has degree $0$, and $Q=\pi\circ\tilde Q$ for a $\dinf$-continuous symmetric $\tilde Q:\T^\N\to\R$, unique up to an integer constant. If $Q$ is $L$-Lipschitz, so is $\tilde Q$.
+\end{theorem}
+\begin{proof}
+Let $p:\linf(\N,\R)\to\T^\N$ be reduction mod~1. It is surjective, a local isometry, and $p(u)=p(u')$ iff $u-u'\in\linf(\N,\Z)$. Since $\linf$ is contractible and locally path-connected, $Q\circ p$ lifts to a continuous $R:\linf\to\R$ with $\pi R=Qp$. For $w\in\linf(\N,\Z)$, $u\mapsto R(u+w)-R(u)$ is continuous and integer-valued on a connected space, hence a constant $\chi(w)$, and $\chi$ is additive. Put $\delta(B)=\chi(1_B)$, the degree of the loop in the statement (lift $t\mapsto p(u+t1_B)$ by $R$); it does not depend on $y$. It is finitely additive. It is symmetric, because $R\circ\sigma^*$ is another lift of $Qp$ and so differs from $R$ by a constant. Any two infinite--coinfinite sets are related by a bijection of $\N$, so $\delta$ takes one value $b$ on all of them; splitting such a set into two infinite--coinfinite pieces gives $b=2b$, so $b=0$. Then $\delta(\N)=\delta(B)+\delta(\N\setminus B)=0$, and for $n\notin B$ with $B\cup\{n\}$ coinfinite, $0=0+\delta(\{n\})$; so $\delta$ vanishes on finite and cofinite sets too, hence everywhere. Every $w\in\linf(\N,\Z)$ takes finitely many values, so it is a finite integer combination of indicators, and $\chi\equiv0$. Thus $R$ is invariant under the deck group and descends to $\tilde Q$, which is continuous because $p$ is open. Symmetry of $\tilde Q$: $\tilde Q\circ\sigma^*-\tilde Q$ is an integer constant that vanishes at constant sequences. Lipschitz: $\dinf$ on $\T^\N$ is a length metric realised by straight segments between nearest lifts, and along them $\tilde Q$ is locally $L$-Lipschitz.
+\end{proof}
+
+\begin{corollary}[\status{Paper}]
+\label{cor:noidem}
+No $\dinf$-continuous symmetric $Q:\T^\N\to\T$ is idempotent ($Q(\bar c)=c$), rotation-equivariant ($Q(x+\bar\theta)=Q(x)+\theta$), or a group homomorphism onto $\T$. In particular the law of vacuous quantification $\forall y\,A\equiv A$ fails for every such quantifier, and no quantifier commutes with the rotation that drives the monodromic liar.
+\end{corollary}
+\begin{proof}
+Each property makes the diagonal loop $\theta\mapsto Q(\bar\theta)$ have degree $1$, contradicting Theorem~\ref{thm:winding} with $B=\N$.
+\end{proof}
+
+\begin{remark}[\status{Paper}]
+Full symmetry is needed. For a non-principal ultrafilter $\mathcal U$, $x\mapsto\lim_{\mathcal U}x_n$ is $\dinf$-continuous, idempotent and a homomorphism, and is invariant under finitely supported permutations; and $\sup_n|x_n|+2\lim_{\mathcal U}x_n$ is moreover Boolean. So $[0,1]$ has an idempotent symmetric aggregation ($\inf$), while the circle has none: a symmetric circle quantifier must factor through a line.
+\end{remark}
+
+\begin{theorem}[Rigidity; \status{Paper}]
+\label{thm:rigidity}
+Let $Q$ be admissible and (NE), normalised by $\tilde Q(\bar0)=0$. Then there is a sign $\sigma\in\{\pm1\}$ with $\tilde Q(b)=\sigma\tfrac12$ for every non-zero Boolean $b$, and $\sigma\tilde Q$ takes values in $[0,\tfrac12]$. Taking $\sigma=1$:
+\[
+\sup_{\emptyset\neq B\subseteq\N}\min\Bigl(\inf_{n\in B}|x_n|,\ \tfrac12-\sup_{n\notin B}|x_n|\Bigr)\ \le\ \tilde Q(x)\ \le\ \sup_n|x_n| .
+\]
+Hence $\tilde Q(x)=\sup_n|x_n|$ when $\sup_n|x_n|\le\tfrac14$, and $Q(\bar c)=|c|$. If moreover (ABS) holds, then $Q(x)=\sup_n|x_n|$ for all $x$.
+\end{theorem}
+\begin{proof}
+By Theorem~\ref{thm:winding}, $\tilde Q$ is 1-Lipschitz. For Boolean $b\neq\bar0$, $\tilde Q(b)\in\tfrac12+\Z$ and $|\tilde Q(b)|\le\dinf(b,\bar0)=\tfrac12$, so $\tilde Q(b)=\pm\tfrac12$; two non-zero Booleans are at distance $\le\tfrac12<1$, so the sign is common. The upper bound is the distance to $\bar0$. For the lower bound take $b=\tfrac12\cdot 1_B$: $\dinf(x,b)=\max(\tfrac12-\inf_B|x_n|,\sup_{\N\setminus B}|x_n|)$ and $\tilde Q(x)\ge\tfrac12-\dinf(x,b)$. If $a=\sup|x_n|\le\tfrac14$, the choice $B=\{m\}$ gives $\tilde Q(x)\ge|x_m|$ for every $m$; for constants take $B=\N$. Under (ABS): given $\varepsilon>0$ pick $m$ with $|x_m|\ge a-\varepsilon$, and let $x'$ be $x$ with $x_m$ replaced by $\tfrac12$. Then $\tilde Q(x')=\tfrac12$ and $\dinf(x,x')=\tfrac12-|x_m|$, so $\tilde Q(x)\ge|x_m|\ge a-\varepsilon$.
+\end{proof}
+Without (ABS) uniqueness fails: the lower bound itself, $Q_{\mathrm{low}}$, is admissible and (NE), with $Q_{\mathrm{low}}(0.4,0.3,0,0,\dots)=0.3$.
+
+\medskip
+For the next two results, let the language $\mathcal L(\mathcal F,Q)$ have classical arithmetic, transparent $T$, unary connectives $\mathcal F\ni\neg$ on $T$-formulas, and $\forall$ interpreted by $Q$ over the standard instances $A(\bar n)$, $n\in\N$. A \emph{static $\N$-valuation} solves all the clauses; it is an $\omega$-model, and ``no static $\N$-valuation'' is the semantic form of $\omega$-inconsistency used by Restall~\citep{restall1992}. No proof calculus for $Q$ is defined, so these results are semantic.
+
+\begin{theorem}[$\omega$-models; \status{Paper mod cite}: Sine--Soardi\unv{}, Aronszajn--Panitchpakdi\unv{}]
+\label{thm:omega}
+If $Q$ is symmetric and (NE), then $\mathcal L(\{\neg\},Q)$ has a static $\N$-valuation.
+\end{theorem}
+\begin{proof}
+Let $\Sigma$ be the set of sentences of the form $\forall v\,A$. Follow each chain of $T$-references from a sentence $\neg^kT(t)$; it ends at some $\neg^j\forall v A$, at a $T$-free sentence or non-code, or never ends, and in the last case give every sentence on it the value $\tfrac14$ (fixed by $\neg$). Then for $y\in\T^\Sigma$ every $T$-sentence $B$ gets a value $\mathrm{val}_B(y)\in\{y_C,\ \tfrac12-y_C,\ \text{constant}\}$, and a static valuation is a solution of $y_{\forall vA}=Q\bigl((\mathrm{val}_{A(\bar n)}(y))_n\bigr)$. By Theorem~\ref{thm:winding}, $Q=\pi\tilde Q$ with $\tilde Q$ 1-Lipschitz and of range diameter $\le\tfrac12$, so we may take $|\tilde Q|\le1$. On the ball $C=[-1,1]^\Sigma\subset\linf(\Sigma)$ put $G(u)_{\forall vA}=\tilde Q\bigl((\mathrm{val}_{A(\bar n)}(\pi u))_n\bigr)$. Each coordinate is a composition of 1-Lipschitz maps, so $G:C\to C$ is nonexpansive for the sup norm. Closed balls of $\linf$ are hyperconvex~\citep{aronszajn1956}\unv{}, and nonexpansive self-maps of bounded hyperconvex spaces have fixed points~\citep{sine1979,soardi1979}\unv{}. A fixed point $u^*$ gives the solution $y^*=\pi(u^*)$.
+\end{proof}
+The lift is essential: $(\T^\Sigma,\dinf)$ is not hyperconvex, since a rotation is a fixed-point-free isometry. For $Q=\sup_n|x_n|$ the model can be taken to be Kripke's strong-Kleene fixed point with gap value $\tfrac14$ \status{restatement of~\citep{kripke1975}}; for $Q_{\mathrm{low}}$ it cannot. The same argument without the lift gives, over $[0,1]$, $\omega$-models for naive truth with any sup-nonexpansive connectives and quantifiers ($1-x$, $\min$, $\max$, $\frac{x+y}2$, $\inf$, $\sup$); {\L}ukasiewicz $\oplus$ is 2-Lipschitz, consistent with~\citep{restall1992,hps2000}. \todo{Novelty of this $[0,1]$ remark is unchecked; Bacon's ``A new conditional for naive truth theory''~\citep{baconconditional}\unv{} reportedly uses Banach's fixed-point theorem for a related purpose. Read it.}
+
+\begin{theorem}[Revenge by expansion; \status{Paper}]
+\label{thm:revenge}
+(a) Let $Q=k\circ\sup_n|x_n|$ with $k:[0,\tfrac12]\to[0,\tfrac12]$ continuous, $k(0)=0$, $k(\tfrac12)=\tfrac12$, and with no fixed point in $(0,\tfrac12)$. Then $\mathcal L(\{\neg\},Q)$ has no static $\N$-valuation. Example: $Q_\lambda=\min(\lambda\sup_n|x_n|,\tfrac12)$, $\lambda>1$. So the bound in Theorem~\ref{thm:omega} is sharp.
+(b) Let $\mathcal F=\{\neg\}\cup\{m_k:k\ge2\}$ with $m_k(x)=kx$ (the $k$-fold fusion power) and $Q=\sup_n|x_n|$. The sentence $\beta\equiv\neg\forall k\,T(a(k))$ with $a(k)=\code{m_kT\code{\beta}}$ has no static value, though its quantifier-free fragment has a static model (CORE Thm~3.4).
+\end{theorem}
+\begin{proof}
+(a) Suppose $k(u)>u$ on $(0,\tfrac12)$. Let $A_0=T\code{s}$, $A_{n+1}=\forall y\,A_n$ ($y$ vacuous), and by the diagonal lemma $s\equiv\neg\forall n\,T(\code{A_n})$. With $u=|v(s)|$ we get $|v(A_n)|=k^n(u)$, increasing to a fixed point of $k$: $\tfrac12$ if $u>0$, $0$ if $u=0$. Hence $v(\forall n\dots)$ is $\tfrac12$ if $u>0$ and $0$ if $u=0$, and $v(s)=\tfrac12-v(\forall n\dots)$ contradicts both cases. If instead $k(u)<u$ on $(0,\tfrac12)$, use $A_{n+1}=\neg\forall y\,\neg A_n$, whose shadow map $u\mapsto\tfrac12-k(\tfrac12-u)$ is $>u$. By continuity one of the two cases holds.
+(b) $x=v(\beta)$ must satisfy $x=\tfrac12-\sup_{k\ge1}|kx|$. If $x=0$ the right side is $\tfrac12$. If $x$ is irrational, $\{kx\}$ is dense, so the supremum is $\tfrac12$ and $x=0$. If $x=p/q$ in lowest terms with $q$ even, $kx=\tfrac12$ for $k=q/2$, so again $x=0$. If $q\ge3$ is odd, $\{kx\}=\{j/q\}$, the supremum is $\frac{q-1}{2q}$, and $x=\frac1{2q}$, whose denominator is even. Every case is contradictory.
+\end{proof}
+Bacon's $\omega$-inconsistency sentence~\citep{bacon2013}, instantiated in the only fragment where the circle's conditional is non-trivial (unary $A\to^k\bot$, value $\tfrac12-kx$), is literally $\beta$. So the canonical quantifier fails Bacon's test, but the mechanism is arithmetic wrap-around, not Bacon's weakening step, which the circle logic lacks (CORE Prop.~3.1). Whether a proof-theoretic derivation exists is open.
+
+\begin{remark}[Novelty of this section]
+\label{rem:novelty-quant}
+Corollary~\ref{cor:noidem} is very likely a case of known infinite-population versions of the Chichilnisky--Heal and Eckmann topological aggregation theorems~\citep{chichilniskyheal1983,lauwers1997,candeal1997}\unv{}. None of these were read. Theorem~\ref{thm:winding} without a unanimity hypothesis, Theorem~\ref{thm:rigidity} and Theorem~\ref{thm:revenge}(b) were not found in a two-query search. \todo{Read Lauwers 1997 and Candeal--Chichilnisky--Indur\'ain 1997; demote Theorem~\ref{thm:winding} to a restatement if it is there.}
+\end{remark}
+
+\paragraph{Summary.} With any reasonable quantifier, the circle \emph{is} the interval: the quantifier factors through a real line on the output side for every $Q$ (Theorem~\ref{thm:winding}), and through the lattice $[0,\tfrac12]$ on the input side under (NE)+(ABS) (Theorem~\ref{thm:rigidity}). Whether HPS/Restall-style $\omega$-inconsistency appears depends on the Lipschitz constant, not on the circle.
+
+% =====================================================================
+\section{Redundant liars in product semantics}
+\label{sec:product}
+
+Leaving the circle for the closed unit disk, multiplication splits into a modulus part (the product t-norm) and a phase part (the group logic above). The modulus direction has real nonlinear dynamics. Source: \texttt{explore/EXPLORE-1.md} \S1--2, checked in \texttt{explore/MANDELBROT-LIAR.md}.
+
+\paragraph{Semantics, stated as a choice.} Values are in $[0,1]$ with $1$ true, negation $1-x$, and strong conjunction $x\otimes y=xy$, as in {\L}$\Pi$ logic~\citep{egm2001}\unv{}. A constant $c_p$ has value $p$. Then $T\sigma\otimes T\sigma$ has value $x^2$, not $x$: repeated occurrences do not collapse, so contraction is dropped. This is \emph{not} probability semantics, where $P(\sigma\wedge\sigma)=P(\sigma)$. A second reading is a mean-field polling revision, in which every occurrence of $T\sigma$ is answered by an independent sample of current verdicts. Under any idempotent reading the doubled liar below is affine and none of this section applies. The dynamics is produced by the choice, not found in the liar.
+
+\subsection{The doubled liar}
+
+The sentence $\sigma\equiv\neg(c_p\otimes T\sigma\otimes T\sigma)$ revises by $f_p(x)=1-px^2$. Put $A_p(x)=px^2+x-1$ (fixed points) and $B_p(x)=p^2x^2-px+1-p$ (2-cycle).
+
+\begin{theorem}[\status{Lean}, \texttt{lean/GodelMonodromy/ProductLiar.lean}]
+\label{thm:A}
+For all real $p,x$:
+\begin{enumerate}[label=(\roman*)]
+\item $-p\,f_p(x)=(-px)^2+(-p)$, i.e.\ $z=-px$ conjugates $f_p$ to $z\mapsto z^2+c$ with $c=-p$ \hfill(\lean{conj});
+\item $f_p(f_p(x))-x=-A_p(x)\,B_p(x)$ \hfill(\lean{two\_step}).
+\end{enumerate}
+For $0\le p\le1$ and every $x_0\in[0,1]$, writing $x_{2n}=f_p^{2n}(x_0)$:
+\begin{enumerate}[label=(\roman*),resume]
+\item the even stages converge monotonically to some $L\in[0,1]$ with $f_p(f_p(L))=L$ \hfill(\lean{even\_converge});
+\item if $p\le\tfrac34$, the limit satisfies $f_p(L)=L$ \hfill(\lean{below\_threshold});
+\item if $\tfrac34<p\le1$ and $A_p(x_0)\neq0$, then $B_p(L)=0$, $A_p(L)\neq0$, $f_p(L)\neq L$ and $f_p(f_p(L))=L$: the sentence oscillates forever on a genuine 2-cycle \hfill(\lean{above\_threshold});
+\item at $p=1$: if $x_0^2+x_0<1$ the even stages tend to $0$ and the odd ones to $1$; if $x_0^2+x_0>1$ the even stages tend to $1$ and the odd ones to $0$ \hfill(\lean{classical\_liar\_low}, \lean{classical\_liar\_high}).
+\end{enumerate}
+\end{theorem}
+\begin{proof}[Proof outline (the Lean proof)]
+$f_p$ maps $[0,1]$ into $[1-p,1]\subseteq[0,1]$ and is decreasing there, so $g=f_p\circ f_p$ is increasing and its orbits are monotone. They converge to a fixed point of $g$ by continuity, and (ii) gives $A_pB_p=0$ there. For $p\le\tfrac34$, $B_p(x)=(px-\tfrac12)^2+(\tfrac34-p)\ge0$, with equality only at $p=\tfrac34$, $x=\tfrac23$, which is also a root of $A_p$. For $p>\tfrac34$, at a root of $A_p$ one has $B_p=1-2px<0$; along a monotone orbit that never hits the fixed point ($g$ is injective) the sign identity (ii) forces $B_p\ge0$, hence $B_p(L)\ge0$, so $L$ is not the fixed point.
+\end{proof}
+
+\paragraph{Verification record.} The file builds with \lean{lake build GodelMonodromy.ProductLiar} on Lean v4.36.0 (reported in \texttt{explore/MANDELBROT-LIAR.md} \S6). For this draft we rechecked it independently with \lean{lake env lean} on a copy with \lean{\#print axioms} appended: exit code~0, and \lean{conj}, \lean{below\_threshold}, \lean{above\_threshold}, \lean{classical\_liar\_low} and \lean{classical\_liar\_high} depend only on \lean{propext}, \lean{Classical.choice} and \lean{Quot.sound}. The file contains no \lean{sorry}, \lean{native\_decide}, \lean{implemented\_by} or \lean{unsafe}. Since the first version of this draft, the nine headline statements of Theorem~\ref{thm:A} (with the four starter lemmas) have been \emph{frozen} in \texttt{lean/Challenge/}, each with a plain-language docstring, with the definitions in a separate audited folder and the files hashed against change; \lean{lake comparator} accepts the proofs against these 13 frozen statements and rejects a negative control (\texttt{tooling/ADOPTION.md}, item~1; \texttt{lean/STATEMENTS.md}). Two caveats remain. The comparator ran in \emph{no-sandbox} mode, because the sandbox it uses is Linux-only; the kernel checks are the same, but the run would not protect against a malicious project. And \textbf{statement fidelity is only half met}: the frozen statements were written by the session that wrote the proofs, after the proofs. The statements avoid custom notation and square roots, and their hypotheses were checked to be satisfiable (e.g.\ $p=1$, $x_0=0$ for (v)). \todo{A human audit of \texttt{lean/Challenge/*.lean} and \texttt{lean/GodelMonodromy/Defs/} against this section (about ten minutes, per \texttt{tooling/ADOPTION.md} item~6); a sandboxed comparator run and \lean{lake check --paranoid}, recorded in \texttt{lean/RUNLOG.md} (referenced by the Lean guide but not present at the time of writing).}
+
+\paragraph{Status of the mathematics.} \status{Restatement}. Items (i)--(v) are the textbook behaviour of the real quadratic family on $c\in[-1,0]$: the fixed point loses stability at $c=-\tfrac34$, where the main cardioid meets the period-2 bulb, and $c=-1$ is the centre of that bulb, with superattracting cycle $\{0,-1\}$ of $z^2-1$. The $p=1$ map is, after $x\mapsto1-x$, Grim's Emphatic Liar $x\mapsto(1-x)^2$~\citep{grim1993}, which Grim showed converges to the $0/1$ oscillation from every seed except the golden-ratio repeller, crediting Hellerstein. The unstable consistent value of (vi) is $1/\varphi$. What we did not find written down is the one-parameter family as the real slice of the Mandelbrot set (\texttt{explore/PRIOR-ART-1.md}, Direction~1). \todo{Read \emph{The Philosophical Computer}~\citep{grimmarstdenis1998}, chapter ``The Chaotic and Logistic Liars'', before claiming even this arrangement.}
+
+\subsection{Why redundancy selects the Boolean oscillation}
+
+\begin{proposition}[\status{Paper}; the derivative formula is the Margulis--Russo formula\unv{}]
+\label{prop:C}
+Let $\sigma\equiv F(T\sigma,\dots,T\sigma)$ with $F:\{0,1\}^k\to\{0,1\}$ Boolean in $k$ occurrences and no constants strictly between $0$ and $1$. In product semantics the revision map is $P(x)=M(x,\dots,x)$, with $M$ the multilinear extension of $F$, and
+\[
+P'(0)=\sum_{j}\bigl(F(e_j)-F(0)\bigr),\qquad P'(1)=\sum_j\bigl(F(\mathbf 1)-F(\mathbf 1-e_j)\bigr).
+\]
+Hence the multiplier of every Boolean revision cycle is an integer, and such a cycle is either superattracting (multiplier $0$), neutral ($\pm1$) or repelling ($|{\cdot}|\ge2$); it is never attracting without being superattracting.
+\end{proposition}
+\begin{proof}
+$M$ is affine in each coordinate, so $\partial_jM$ at a vertex $v$ equals $M(v\text{ with }v_j=1)-M(v\text{ with }v_j=0)=F(\dots)-F(\dots)\in\{-1,0,1\}$. By the chain rule $P'(b)=\sum_j\partial_jM(b,\dots,b)$, which gives the two formulas. The multiplier of a cycle is the product of $P'$ along it, an integer. An integer of absolute value $<1$ is $0$.
+\end{proof}
+Examples: the plain liar $\neg T\sigma$ has $P=1-x$ and multiplier $1$, so every $x_0$ lies on its own 2-cycle and nothing is selected. The doubled liar $\neg(T\sigma\otimes T\sigma)$ has $P'(0)=0$, $P'(1)=-2$, multiplier $0$: superattracting. So \emph{writing the liar twice is exactly what makes the classical oscillation an attractor}. The doubled truth-teller has a superattracting ``false'' and a repelling ``true''. \status{Paper; the mathematics is elementary, the reading may be new to the revision-theory literature} \todo{Verify the Margulis--Russo attribution and search the revision-theory literature for this observation.}
+
+\subsection{Monodromy and branch points}
+
+\begin{proposition}[\status{Paper}; classical]
+\label{prop:B}
+The $n$-fold liar $x=1-px^n$ ($n\ge2$), viewed as the rational map $p=(1-x)/x^n$ of degree $n$, has branch points $p_c=-(n-1)^{n-1}/n^n$ (a transposition), $p=0$ (an $(n-1)$-cycle) and $p=\infty$ (an $n$-cycle), so its monodromy group is $S_n$. For $p\in(0,1]$ there is exactly one consistent value in $[0,1]$, and no branch point lies in the probability range.
+\end{proposition}
+\begin{proof}
+The critical point of $(1-x)/x^n$ is $x=n/(n-1)$, giving $p_c$; it is simple. At $x=\infty$ and $x=0$ the ramification indices are $n-1$ and $n$. Riemann--Hurwitz: $1+(n-2)+(n-1)=2n-2$. A transitive group generated by a transposition and an $(n-1)$-cycle is $S_n$. On $[0,1]$, $1-px^n$ is decreasing, so it has one fixed point.
+\end{proof}
+This contrasts with the circle semantics, whose coverings are always unbranched and abelian (\texttt{math/COVER.md} Lemma~2.1, Thm~2.3). That monodromy equals the Galois group over $\C(p)$ is classical~\citep{sottileyahl2021}. Path-lifting numerics confirm the cycle types for $n=2,\dots,6$ \status{Computed: \texttt{explore/mliar-check.js} \S2}.
+
+Branch points do occur inside the probability range for other formulas. Let $\sigma\equiv c_a\otimes F(T\sigma,\dots,T\sigma)$ with $F$ monotone and non-constant. Its revision map is $x\mapsto a\,h(x)$, where $h(x)$ is the probability that $F$ is true on independent Bernoulli$(x)$ inputs (the Moore--Shannon amplification function~\citep{mooreshannon1956}\unv{}). Non-zero consistent values solve $\varphi(x):=h(x)/x=1/a$. Let $s_0=\#\{j:F(e_j)=1\}$ and $s_1=\#\{j:F(\mathbf 1-e_j)=0\}$. Then $\varphi(0^+)=s_0$, $\varphi(1)=1$ and $\varphi'(1)=s_1-1$. An \emph{in-range branch point} is an $a\in(0,1)$ at which two consistent values in $(0,1)$ merge, i.e.\ $a_c=1/\varphi(x_c)$ for an interior critical point $x_c$ of $\varphi$ with $\varphi(x_c)>1$.
+
+\begin{proposition}[\status{Paper}]
+\label{prop:D}
+(1) If $s_1=0$ and $s_0\le1$, an in-range branch point exists. (2) If $s_1\ge1$, none exists. (3) Each such critical value is a genuine branch point with non-trivial local monodromy.
+\end{proposition}
+\begin{proof}
+Since $F$ is monotone and non-constant, $F(0)=0$ and $F(\mathbf 1)=1$, so $h(0)=0$, $h(1)=1$, $h'(0)=s_0$, $h'(1)=s_1$, which gives the stated values of $\varphi$. (1) $\varphi(0^+)\le1$, $\varphi(1)=1$ and $\varphi'(1)=-1<0$, so $\sup_{(0,1)}\varphi>1$ is attained at an interior critical point. (2) If occurrence $j$ is necessary alone, monotonicity gives $F=x_j\wedge G$ with $G$ independent of $x_j$, so $\varphi(x)=\mu_x(G)$ is increasing and at most $1$. (3) $\partial_a(a\,h(x)-x)=h(x_c)\neq0$, so the curve $\{a\,h(x)=x\}$ is smooth there and $a=1/\varphi(x)$ has a critical point of even order at the interior extremum $x_c$; two sheets are exchanged around $a_c$.
+\end{proof}
+Example: majority of three has $s_0=s_1=0$ and $\varphi=3x-2x^2$, with maximum $\tfrac98$ at $x=\tfrac34$, so $a_c=\tfrac89$; below $a_c$ the only consistent value in $[0,1]$ is $0$ \status{Paper}. An exhaustive check of all non-constant monotone $F$ with $k\le4$ occurrences (4, 18 and 166 functions for $k=2,3,4$) \status{Computed: \texttt{explore/mliar-check.js} \S5} finds in-range branch points exactly when $s_1=0$ and $s_0\le1$. \status{Paper} The natural converse fails at $k=5$: for $F=x_1\vee x_2\vee\mathrm{Maj}(x_3,x_4,x_5)$, $s_0=2$, $s_1=0$, and $h(\tfrac3{20})=1-\tfrac{289}{400}\cdot\tfrac{3757}{4000}=\tfrac{514227}{1600000}$, so $\varphi(\tfrac3{20})>2.14>\max(s_0,1)$; the interior maximum gives an in-range branch point at $a_c\approx0.4667$ \status{Computed}. \status{Restatement}: this is the fold threshold of a reliability amplifier under one-sided noise, as for von Neumann's noisy majority gates~\citep{vonneumann1956}\unv{}.
+
+% =====================================================================
+\section{Method}
+\label{sec:method}
+
+\todo{The user should confirm or correct every number in this section; they come from the project's own audit and log files, not from an external record.}
+
+\paragraph{Organisation.} One orchestrating session, in contact with the human, started separate agent sessions (Claude models; the single attempt at the quantifier problem of Section~\ref{sec:quant} ran on Claude Fable, some ledger work on Claude Sonnet, other sessions on Claude Opus \todo{confirm the model per session}). By the time of the advice audit there were about 25 linked sessions (\texttt{audit/ADVICE-AUDIT-1.md}). Each session received a brief, wrote only into its own folder, and reported in a few lines; results were collected in an append-only findings log in which every finding, including dull and dead ones, is rated for surprise and importance (\texttt{FINDINGS.md}; 238 rows at the time of writing). The log was later re-rated on an absolute base-10 scale anchored on outside events (importance $\approx\log_{10}$ of the number of mathematicians who should change what they believe; surprise $\approx\log_{10}$ of the odds an expert would have given against it). On that scale the project's best own results are S1\,I1 (the $[0,1]$ hyperconvexity remark, the sharp Lipschitz threshold, and the amplifier-threshold reading of Proposition~\ref{prop:D}); nothing of ours reaches I2 or S2. Stages: plan with explicit weak points and gates (\texttt{PLAN.md}); literature map (\texttt{lit/LITMAP.md}); core mathematics on paper; an adversarial review; a ``rethink'' session that challenged the plan; exploratory sessions; a prior-art check; re-proof sessions; Lean formalisation. \todo{Add wall-clock time, number of sessions per model, and cost; these are not recorded in the project files.}
+
+\paragraph{What was machine-checked.} Four starter lemmas (\texttt{lean/GodelMonodromy/Starter.lean}, e.g.\ no Boolean value equals its own negation), Theorem~\ref{thm:A}, one direction of Theorem~\ref{thm:hidden}, and the polynomial identity in the Lehmer remark. Nothing else in Section~\ref{sec:map}, and nothing in Section~\ref{sec:quant}, is machine-checked. The project adopted a five-question verification standard (assumptions, words, frozen question, reproducible run, second kernel; \texttt{PLAN.md} \S4), motivated by reports that only a comparator run against an independently written statement catches mis-stated formal theorems~\citep{hales2026,demoura2026kernels,demoura2026postmortem}. For Theorem~\ref{thm:A} only the first two questions pass.
+
+\paragraph{What the adversarial review changed.} A reviewing session, told not to trust the authors, rated 23 findings against the literature map and the core mathematics: 1 fatal, 7 serious, 15 minor (\texttt{review/REVIEW-1-lit-core.md}). The response session rechecked each argument and fixed 21, found 2 already fixed, and rejected none, with two partial rejections (\texttt{review/REVIEW-1-response.md}). The fatal finding was that the quantifier problem as first posed (product-continuous $Q$) has no solution, which led to the reformulation of Section~\ref{sec:quant}; the quantifier session later found that one of the review's own claims was wrong (in the sup metric the Boolean condition does constrain $Q$; \texttt{math/O4.md} \S0). Serious findings included a wrong topological explanation of the obstruction (Section~\ref{sec:map}), an overclaim that Theorem~\ref{thm:p-track} ``settles what matters'' (it needs $\Pi_1$-soundness), and that the headline verdict had attacked the proposal's foil rather than its intended system.
+
+\paragraph{What the prior-art check changed.} Three exploratory directions were checked by a separate session that read the key sources in full where possible (\texttt{explore/PRIOR-ART-1.md}). Verdicts: the Mandelbrot direction is known in other words~\citep{grim1993,margrim1991}; the spectral/Lehmer direction is known in other words~\citep{lindschmidt2018,lind2005,cgl2026}; the branch-point direction is partly new as an application, with classical mathematics. A later re-proof session corrected one numerical claim (at $p=\tfrac34$ an earlier script reported chaos; the truth is slow convergence to $\tfrac23$ with error about $0.94/\sqrt n$), weakened two phrasings, and established that ``independent copies'' is not probability semantics (\texttt{explore/MANDELBROT-LIAR.md} \S1). A target scout proposed formalising Dimitrov's theorem; a check of the public results store showed it had already been solved on the lean-eval benchmark, 12 times, the first on 2026-08-28 (\texttt{dimitrov/STATUS.md}, \texttt{explore/TARGETS-2.md}). A second scouting round found that first-ever solves of benchmark problems had fallen to two in November 2026, and that a proposed corollary of the machine-checked GRH (the Petrow--Young Weyl bound) reduced to about a page of glue between two public repositories, so it was dropped as news (\texttt{explore/WEYL-FEASIBILITY.md}). We record these because they shaped what this paper could claim: the outside landscape, not only our own mathematics, decided what counts as new.
+
+\paragraph{Observations.} (i) The agents produced correct elementary mathematics quickly, but almost every result first presented as interesting was later identified as named prior work; the review and the prior-art check, not the producing sessions, made these identifications. (ii) Independence was weak: reviewer and author were sessions of the same model family (\texttt{rethink/RETHINK-1.md} \S3.2). (iii) Process overhead was high relative to the mathematics at the start; the rethink session said so (\textit{ibid.}). (iv) Related reports on agent research swarms describe failure modes such as gaming of checks~\citep{paglieri2026}; we did not observe this, but our checks were not designed to detect it.
+
+% =====================================================================
+\section{Related work}
+\label{sec:related}
+
+\emph{Truth and self-reference.} Revision theory~\citep{guptabelnap1993,herzberger1982naive}; Kripke's fixed points and four-valued semantics~\citep{kripke1975,visser1984}; axiomatic FS~\citep{halbach1994} and McGee's $\omega$-inconsistency~\citep{mcgee1985}. Imaginary and oscillating values: Spencer-Brown~\citep{spencerbrown1969}, Varela~\citep{varela1975}, Kauffman and Varela~\citep{kauffmanvarela1980,kauffman1987}, Hellerstein~\citep{hellerstein1997}. Cyclic negation: Post~\citep{post1921}. A quantum-mechanical liar with continuous negation: Aerts et al.~\citep{aerts1999b}.
+
+\emph{Many-valued truth over arithmetic.} {\L}ukasiewicz naive truth is consistent but $\omega$-inconsistent~\citep{restall1992,hps2000}; Bacon gives a proof-theoretic version~\citep{bacon2013}; $\omega$-paradoxes without contraction~\citep{dare2018}; consistent and $\omega$-consistent naive truth over $\N$~\citep{field2008}; probabilistic truth~\citep{leitgeb2008}.
+
+\emph{Diagonal arguments and contextuality.} Lawvere~\citep{lawvere1969}, Yanofsky~\citep{yanofsky2003}; liar cycles as cohomological obstructions~\citep{abramsky2015}.
+
+\emph{Dynamics of paradox.} Mar and Grim~\citep{margrim1991} and Grim~\citep{grim1993} study fuzzy revision as dynamical systems, including chaos and a logistic-type liar; Grim, Mar and St.~Denis~\citep{grimmarstdenis1998}\unv{}. Fuzzy self-referential systems as polynomial equations: Vezerides and Kehagias~\citep{vezerides2003}. Entropy and Lehmer's problem for toral maps: Lind and Schmidt~\citep{lindschmidt2018}, Lind~\citep{lind2005}, Chervonyi, Gukov and Luong~\citep{cgl2026}.
+
+\emph{Machine-checked incompleteness and AI for mathematics.} Formalised G\"odel theorems~\citep{popescutraytel2021,saitonoguchi2026}; Lean reliability and verified kernels~\citep{hales2026,demoura2026kernels,demoura2026postmortem}; challenge statements written by others for AI provers~\citep{annalschallenge2026}\unv{}; agent research swarms~\citep{paglieri2026}. \todo{Add the specific AI-for-mathematics references from \texttt{research/TOOLS.md} (Anthropic's FLT report, LeanMarathon, Erd\H{o}s-problem work) after verifying each.}
+
+% =====================================================================
+\section{Limitations}
+\label{sec:limits}
+
+\begin{itemize}[leftmargin=1.5em]
+\item The main new-looking results (Section~\ref{sec:quant}) were proved by one agent session in one attempt, were not adversarially reviewed, and are not machine-checked. Theorem~\ref{thm:omega} depends on two theorems the project did not read.
+\item Section~\ref{sec:quant} is semantic only: no proof calculus for the circle quantifier is given, so ``$\omega$-inconsistent'' means ``no standard model''.
+\item Novelty searches were short (two queries for Section~\ref{sec:quant}) and not exhaustive; the most likely prior source for Section~\ref{sec:product} was not read.
+\item The Lean proofs have no independently written challenge statements: those for Theorem~\ref{thm:A} are frozen and pass the comparator (no-sandbox mode), but were written by the prover; those for Theorem~\ref{thm:hidden} are not frozen yet. No second-kernel run is recorded.
+\item The product semantics of Section~\ref{sec:product} is a modelling choice that drops contraction; its results do not transfer to idempotent semantics.
+\item Reviewers and authors were all agents of one model family; no human expert has read the mathematics. \todo{Get one outside human read (a revision-theory or contextuality researcher was suggested in \texttt{rethink/RETHINK-1.md} P8).}
+\end{itemize}
+
+% =====================================================================
+\section{Open questions}
+\label{sec:open}
+
+\begin{question}[\texttt{math/O4.md} \S7, U-1]
+For an admissible, (UC), (ABS) quantifier that is neither nonexpansive nor of the form in Theorem~\ref{thm:revenge}(a), does $\mathcal L(\{\neg\},Q)$ have a static $\N$-valuation? Already for $Q=k\circ\sup_n|x_n|$ with interior fixed points of $k$ but $k(\tfrac14)\neq\tfrac14$ this is open.
+\end{question}
+\begin{question}[U-2]
+Is there a revenge sentence for $Q=\sup_n|x_n|$ with only finitely many fusion powers (e.g.\ $m_2,m_3$)?
+\end{question}
+\begin{question}
+Is there a proof calculus for a circle quantifier in which Theorem~\ref{thm:revenge}(b) becomes a Bacon-style derivation?
+\end{question}
+\begin{question}
+Characterise the monotone formulas with in-range branch points (Proposition~\ref{prop:D}); the condition ``$s_1=0$ and $s_0\le1$'' is sufficient and, for $\le4$ occurrences, necessary, but not in general.
+\end{question}
+\begin{question}[\texttt{explore/EXPLORE-1.md} \S4]
+Truth values as rays in $\C^2$ with negation a Pauli operator give the liar a static value, and transporting it around a loop of negations picks up a Berry phase $\pi(1-\cos\theta)$ \status{Computed}. Does this geometric phase have logical content? \status{Open; literature unchecked}
+\end{question}
+
+% =====================================================================
+\section*{Acknowledgements}
+\todo{Acknowledgements; disclosure of the AI systems used and of the human's role; funding, if any.}
+
+\section*{Data and code availability}
+\todo{Repository URL or supplementary archive (project files, scripts in \texttt{explore/}, Lean project in \texttt{lean/}, findings log).}
+
+\bibliographystyle{plainnat}
+\bibliography{refs}
+
+\end{document}

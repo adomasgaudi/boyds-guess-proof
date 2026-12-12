@@ -1,0 +1,498 @@
+{
+  "v": 3,
+  "attachments": {},
+  "boards": {
+    "AgentTimeline-dvew.dc.html": {
+      "h": 1860,
+      "title": "ARCHIVE · Agent timeline (superseded by the Record; not updated since 18:22)",
+      "w": 1200,
+      "x": -1800,
+      "y": 5471
+    },
+    "Findings.dc.html": {
+      "h": 2400,
+      "is_interactive": true,
+      "page": "now",
+      "title": "RESULTS · All findings (S × I log scales, click the matrix to filter, list scrolls)",
+      "w": 1200,
+      "x": 2200,
+      "y": 0
+    },
+    "KnowCritique-rc69.dc.html": {
+      "h": 1730,
+      "page": "research",
+      "title": "Critique, assumptions, methods",
+      "w": 1200,
+      "x": -1968,
+      "y": 2907
+    },
+    "KnowExplore.dc.html": {
+      "h": 1774,
+      "page": "research",
+      "title": "Exploration record",
+      "w": 1200,
+      "x": -3768,
+      "y": 6697
+    },
+    "KnowLit-5zxt.dc.html": {
+      "h": 1870,
+      "page": "research",
+      "title": "Literature",
+      "w": 1200,
+      "x": -1968,
+      "y": 917
+    },
+    "KnowMath-aqvo.dc.html": {
+      "h": 5660,
+      "page": "research",
+      "title": "Math record",
+      "w": 1200,
+      "x": -3768,
+      "y": 917
+    },
+    "Lean.dc.html": {
+      "h": 1700,
+      "page": "now",
+      "title": "TECHNICAL · Lean code and tooling",
+      "w": 1200,
+      "x": -3600,
+      "y": 0
+    },
+    "Links-archive.dc.html": {
+      "h": 230,
+      "page": "research",
+      "title": "PRESENTATIONS · decks, paper, post drafts",
+      "w": 1800,
+      "x": -3080,
+      "y": 640
+    },
+    "Links-now.dc.html": {
+      "h": 230,
+      "page": "now",
+      "title": "PRESENTATIONS · decks, paper, post drafts",
+      "w": 2400,
+      "x": -1320,
+      "y": -300
+    },
+    "Links-research.dc.html": {
+      "h": 230,
+      "page": "research",
+      "title": "PRESENTATIONS · decks, paper, post drafts",
+      "w": 2400,
+      "x": 600,
+      "y": -300
+    },
+    "Links-team.dc.html": {
+      "h": 230,
+      "title": "PRESENTATIONS · decks, paper, post drafts",
+      "w": 2400,
+      "x": -560,
+      "y": 5187
+    },
+    "Map.dc.html": {
+      "h": 1100,
+      "page": "now",
+      "title": "CORE · How it fits (overview map)",
+      "w": 1600,
+      "x": 0,
+      "y": 0
+    },
+    "NeedsYou.dc.html": {
+      "h": 1080,
+      "page": "now",
+      "title": "OPERATIONS · Needs you (10)",
+      "w": 560,
+      "x": -680,
+      "y": 2120
+    },
+    "Paper.dc.html": {
+      "h": 5750,
+      "page": "paper",
+      "title": "Research paper draft, part 1 of 4 (note, abstract, introduction) · Dimitrov's constant · NOT SUBMITTED · typeset from paper/main.tex",
+      "w": 1200,
+      "x": 0,
+      "y": 0
+    },
+    "Paper-part2.dc.html": {
+      "h": 5780,
+      "page": "paper",
+      "title": "Research paper draft, part 2 of 4 (§3 Dimitrov's reduction – §5 the Jensen inequality)",
+      "w": 1200,
+      "x": 0,
+      "y": 5870
+    },
+    "Paper-part3.dc.html": {
+      "h": 4890,
+      "page": "paper",
+      "title": "Research paper draft, part 3 of 4 (§6 the two-length conjecture – §7 proved cases)",
+      "w": 1200,
+      "x": 0,
+      "y": 11770
+    },
+    "Paper-part4.dc.html": {
+      "h": 5840,
+      "page": "paper",
+      "title": "Research paper draft, part 4 of 4 (§8 obstruction – references)",
+      "w": 1200,
+      "x": 0,
+      "y": 16780
+    },
+    "PostDraft.dc.html": {
+      "h": 4800,
+      "page": "post",
+      "title": "Post draft 1 (v3) · the liar in the Mandelbrot set · complete · NOT POSTED · 2026-12-08",
+      "w": 1200,
+      "x": 0,
+      "y": 0
+    },
+    "PostDraft2.dc.html": {
+      "h": 4900,
+      "page": "post",
+      "title": "Post draft 2 (v3) · Dimitrov’s constant, a conjecture · complete · NOT POSTED · 2026-12-08 18:18 Vilnius",
+      "w": 1200,
+      "x": 1280,
+      "y": 0
+    },
+    "Record.dc.html": {
+      "h": 2000,
+      "is_interactive": true,
+      "title": "RECORD · live status, then everything asked, decided and done (sort and scroll in Play)",
+      "w": 1200,
+      "x": 0,
+      "y": 5471
+    },
+    "RecordTopics.dc.html": {
+      "h": 1580,
+      "title": "RECORD BY TOPIC · five categories and a PCA of the rows (weak structure, read as a rough map)",
+      "w": 1200,
+      "x": 0,
+      "y": 7591
+    },
+    "RecordRace.dc.html": {
+      "h": 1780,
+      "is_interactive": true,
+      "title": "RECORD AS A RACE · mockup · working time by activity and findings per area, 15:30 to now (press Play)",
+      "w": 1200,
+      "x": 1800,
+      "y": 5471
+    },
+    "ResAlpoge.dc.html": {
+      "h": 1720,
+      "page": "research",
+      "title": "1 · Levent Alpöge",
+      "w": 1200,
+      "x": 0,
+      "y": 0
+    },
+    "ResMathpoc.dc.html": {
+      "h": 1470,
+      "page": "research",
+      "title": "2 · Mathpocalypse",
+      "w": 1200,
+      "x": 0,
+      "y": 1880
+    },
+    "ResTools.dc.html": {
+      "h": 1710,
+      "page": "research",
+      "title": "3 · Agentic math tools",
+      "w": 1200,
+      "x": 0,
+      "y": 3500
+    },
+    "Strategy.dc.html": {
+      "h": 1690,
+      "page": "now",
+      "title": "RESULTS · what we know (live lead first, then the earlier outcomes)",
+      "w": 1200,
+      "x": 200,
+      "y": 1220
+    },
+    "Timeline.dc.html": {
+      "h": 1900,
+      "page": "now",
+      "title": "DIRECTION · the live lead, route so far, next steps",
+      "w": 1200,
+      "x": -1800,
+      "y": 0
+    },
+    "ValueSpaces.dc.html": {
+      "h": 630,
+      "page": "now",
+      "title": "SETTLED · S¹ vs ℤ/2 vs [0,1] (first phase, reference)",
+      "w": 1200,
+      "x": 2200,
+      "y": 2520
+    },
+    "Lean-notes.dc.html": {
+      "h": 780,
+      "page": "now",
+      "title": "NOTES · TECHNICAL · Lean code and tooling",
+      "w": 440,
+      "x": -2360,
+      "y": 0
+    },
+    "Timeline-notes.dc.html": {
+      "h": 740,
+      "page": "now",
+      "title": "NOTES · DIRECTION · the live lead, route so far, next steps",
+      "w": 440,
+      "x": -560,
+      "y": 0
+    },
+    "Map-notes.dc.html": {
+      "h": 250,
+      "page": "now",
+      "title": "NOTES · CORE · How it fits (overview map)",
+      "w": 440,
+      "x": 1640,
+      "y": 0
+    },
+    "Strategy-notes.dc.html": {
+      "h": 800,
+      "page": "now",
+      "title": "NOTES · RESULTS · what we know (live lead first, then the earlier outcomes)",
+      "w": 440,
+      "x": 1440,
+      "y": 1220
+    },
+    "Findings-notes.dc.html": {
+      "h": 1250,
+      "page": "now",
+      "title": "NOTES · RESULTS · All findings (S × I log scales, click the matrix to filter, list scrolls)",
+      "w": 440,
+      "x": 3440,
+      "y": 0
+    },
+    "ValueSpaces-notes.dc.html": {
+      "h": 370,
+      "page": "now",
+      "title": "NOTES · SETTLED · S¹ vs ℤ/2 vs [0,1] (first phase, reference)",
+      "w": 440,
+      "x": 3440,
+      "y": 2520
+    },
+    "AgentTimeline-dvew-notes.dc.html": {
+      "h": 440,
+      "title": "NOTES · ARCHIVE · Agent timeline (superseded by the Record; not updated since 18:22)",
+      "w": 440,
+      "x": -560,
+      "y": 5471
+    },
+    "Record-notes.dc.html": {
+      "h": 640,
+      "title": "NOTES · RECORD · live status, then everything asked, decided and done (sort and scroll in Play)",
+      "w": 440,
+      "x": 1240,
+      "y": 5471
+    },
+    "ResAlpoge-notes.dc.html": {
+      "h": 370,
+      "page": "research",
+      "title": "NOTES · 1 · Levent Alpöge",
+      "w": 440,
+      "x": 1240,
+      "y": 0
+    },
+    "ResMathpoc-notes.dc.html": {
+      "h": 350,
+      "page": "research",
+      "title": "NOTES · 2 · Mathpocalypse",
+      "w": 440,
+      "x": 1240,
+      "y": 1880
+    },
+    "ResTools-notes.dc.html": {
+      "h": 470,
+      "page": "research",
+      "title": "NOTES · 3 · Agentic math tools",
+      "w": 440,
+      "x": 1240,
+      "y": 3500
+    },
+    "KnowMath-aqvo-notes.dc.html": {
+      "h": 540,
+      "page": "research",
+      "title": "NOTES · Math record",
+      "w": 440,
+      "x": -2528,
+      "y": 917
+    },
+    "KnowExplore-notes.dc.html": {
+      "h": 290,
+      "page": "research",
+      "title": "NOTES · Exploration record",
+      "w": 440,
+      "x": -2528,
+      "y": 6697
+    },
+    "KnowLit-5zxt-notes.dc.html": {
+      "h": 330,
+      "page": "research",
+      "title": "NOTES · Literature",
+      "w": 440,
+      "x": -728,
+      "y": 917
+    },
+    "KnowCritique-rc69-notes.dc.html": {
+      "h": 450,
+      "page": "research",
+      "title": "NOTES · Critique, assumptions, methods",
+      "w": 440,
+      "x": -728,
+      "y": 2907
+    }
+  },
+  "createdOnFiles": {
+    "at": "2026-12-08T12:00:00Z",
+    "v": 1
+  },
+  "designSystems": [
+    {
+      "artifact": "https://claude.ai/artifact/91bawBwaVZCX7MgzorSeUW",
+      "copiedAt": "2026-12-08T14:05:16Z",
+      "namespace": "marks-channels",
+      "title": "Marks & Channels",
+      "version": "1796644067-7e26"
+    }
+  ],
+  "launch": {
+    "page": "now",
+    "view": "canvas"
+  },
+  "noteOrder": [
+    "title",
+    "fringe-video",
+    "fringe-o4",
+    "research-title",
+    "post-title",
+    "note-iacido",
+    "note-jn3m1y"
+  ],
+  "notes": {
+    "fringe-o4": {
+      "fill": "purple",
+      "page": "now",
+      "text": "Fringe · O-4 (one try on Fable)\nClosed negatively: no circle-specific quantifier exists.\nmath/O4.md",
+      "w": 360,
+      "x": 2200,
+      "y": 4771
+    },
+    "fringe-video": {
+      "fill": "purple",
+      "page": "now",
+      "text": "Fringe · SOURCES · Video insights ✓ (ranked)\n1. lake build passed 5/5 fake proofs; only an independent question file caught all\n2. Statement author ≠ prover\n3. The proved sentence may not be the intended one\n4. Kernels can be fooled: recheck with a second kernel\ninsights/VIDEO-vthcxnTMSe4.md",
+      "w": 360,
+      "x": -4040,
+      "y": 0
+    },
+    "note-iacido": {
+      "kind": "title1",
+      "maxW": 4800,
+      "text": "Team and process",
+      "w": 240,
+      "x": -1800,
+      "y": 5171
+    },
+    "note-jn3m1y": {
+      "kind": "title1",
+      "maxW": 3480,
+      "page": "research",
+      "text": "Knowledge archive",
+      "w": 240,
+      "x": -3768,
+      "y": 617
+    },
+    "post-title": {
+      "kind": "title1",
+      "maxW": 2480,
+      "page": "post",
+      "text": "LinkedIn post drafts 1 and 2 (not posted)",
+      "w": 240,
+      "x": 0,
+      "y": -300
+    },
+    "research-title": {
+      "kind": "title1",
+      "maxW": 1200,
+      "page": "research",
+      "text": "Research report",
+      "w": 240,
+      "x": 0,
+      "y": -300
+    },
+    "title": {
+      "kind": "title1",
+      "maxW": 7480,
+      "page": "now",
+      "text": "Gödel × Monodromy — Progress",
+      "w": 240,
+      "x": -3600,
+      "y": -320
+    }
+  },
+  "order": [
+    "PostDraft.dc.html",
+    "PostDraft2.dc.html",
+    "ResAlpoge.dc.html",
+    "ResAlpoge-notes.dc.html",
+    "ResMathpoc.dc.html",
+    "ResMathpoc-notes.dc.html",
+    "ResTools.dc.html",
+    "ResTools-notes.dc.html",
+    "KnowMath-aqvo.dc.html",
+    "KnowMath-aqvo-notes.dc.html",
+    "KnowLit-5zxt.dc.html",
+    "KnowLit-5zxt-notes.dc.html",
+    "KnowCritique-rc69.dc.html",
+    "KnowCritique-rc69-notes.dc.html",
+    "KnowExplore.dc.html",
+    "KnowExplore-notes.dc.html",
+    "Paper.dc.html",
+    "Paper-part2.dc.html",
+    "Paper-part3.dc.html",
+    "Paper-part4.dc.html",
+    "Links-research.dc.html",
+    "Links-archive.dc.html",
+    "Map.dc.html",
+    "Map-notes.dc.html",
+    "Timeline.dc.html",
+    "Timeline-notes.dc.html",
+    "Lean.dc.html",
+    "Lean-notes.dc.html",
+    "NeedsYou.dc.html",
+    "Findings.dc.html",
+    "Findings-notes.dc.html",
+    "ValueSpaces.dc.html",
+    "ValueSpaces-notes.dc.html",
+    "Strategy.dc.html",
+    "Strategy-notes.dc.html",
+    "AgentTimeline-dvew.dc.html",
+    "AgentTimeline-dvew-notes.dc.html",
+    "Links-now.dc.html",
+    "Links-team.dc.html",
+    "Record.dc.html",
+    "Record-notes.dc.html",
+    "RecordRace.dc.html",
+    "RecordTopics.dc.html"
+  ],
+  "pages": [
+    {
+      "id": "now",
+      "name": "1 · Live project map"
+    },
+    {
+      "id": "research",
+      "name": "2 · Research: AI and math today"
+    },
+    {
+      "id": "post",
+      "name": "5 · LinkedIn post drafts (not posted)"
+    },
+    {
+      "id": "paper",
+      "name": "6 · Research paper draft (not submitted)"
+    }
+  ],
+  "title": "Gödel × Monodromy — Progress Board"
+}

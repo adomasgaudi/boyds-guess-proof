@@ -1,0 +1,95 @@
+{
+ "_note": "Explainer research, angle H cut 2 (12 Dec 2026), after the H1 critique (2.6): labelled rows for the hook question, AI-judge confound, Muller as a prediction with numbers spoken and bars on the 0–26 scale, Vsauce wording fixed, remake framed honestly as many changes at once. Numbers: data/sieve-data.js.",
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    {
+     "cap": "l0",
+     "text": "We measured forty-one maths and physics explainers in thirty-nine ways: twenty-six of YouTube's best, and fifteen of our own AI-drafted decks and videos.",
+     "say": "We measured forty-one maths and physics explainers in thirty-nine ways: twenty-six of YouTube's best, and fifteen of our own AI-drafted decks and videos."
+    },
+    {
+     "cap": "l1",
+     "text": "Here are six of those measures, with the channels in blue and ours in red. If you wanted your explainers to look more like theirs, which one would you fix first?",
+     "say": "Here are six of those measures, with the channels in blue and [ours](/ˈWɹz/) in red. If you wanted your explainers to look more like theirs, which one would you fix first?"
+    }
+   ]
+  },
+  {
+   "id": "trap",
+   "lines": [
+    {
+     "cap": "l0",
+     "text": "The problem is that all six separate the two groups, and so do twenty-three more. On twenty-nine of the thirty-nine rows, the channels come out higher in at least four out of five head-to-head pairings.",
+     "say": "The problem is that all six separate the two groups, and so do twenty-three more. On twenty-nine of the thirty-nine rows, the channels come out higher in at least four out of five head-to-head pairings."
+    },
+    {
+     "cap": "l1",
+     "text": "It's like comparing Olympic sprinters with your running club: better shoes, better coaches, longer legs, and nothing in that data says which one makes them fast.",
+     "say": "It's like comparing Olympic sprinters with your running club: better shoes, better coaches, longer legs, and nothing in that data says which one makes them fast."
+    },
+    {
+     "cap": "l2",
+     "text": "Our side was mostly slide decks read by a synthetic voice, their side was hits, chosen because they're good, and the judge was one AI that knew which videos were famous. With that many differences, almost anything you measure will line up.",
+     "say": "Our side was mostly slide decks read by a synthetic voice, their side was hits, chosen because they're good, and the judge was one AI that knew which videos were famous. With that many differences, almost anything you measure will line up."
+    }
+   ]
+  },
+  {
+   "id": "muller",
+   "lines": [
+    {
+     "cap": "l0",
+     "text": "What does tell you something is changing one thing and watching what happens.",
+     "say": "What does tell you something is changing one thing and watching what happens."
+    },
+    {
+     "cap": "l1",
+     "text": "Derek Muller did that for his PhD, before he started Veritasium. He made versions of the same physics lesson: a clear, tidy explanation, and one that starts from the wrong idea most students already hold. Which group do you think learned more?",
+     "say": "Derek Muller did that for his PhD, before he started Veritasium. He made versions of the same physics lesson: a clear, tidy explanation, and one that starts from the wrong idea most students already hold. Which group do you think learned more?"
+    },
+    {
+     "cap": "l2",
+     "text": "The students called the tidy version clearer, but in one of his experiments the wrong-idea-first group scored about nine out of twenty-six, against under seven for the tidy one.",
+     "say": "The students called the tidy version clearer, but in one of his experiments the wrong-idea-first group scored about nine out of twenty-six, against under seven for the tidy one."
+    }
+   ]
+  },
+  {
+   "id": "vsauce",
+   "lines": [
+    {
+     "cap": "l0",
+     "text": "Vsauce does the same thing in its first ninety seconds. Its Banach–Tarski video opens with a famous trick that seems to make chocolate out of nothing, shows you that each square along the cut gets a bit shorter, and only then tells you that a real version exists.",
+     "say": "Vee sauce does the same thing in its first ninety seconds. Its Banach Tarski video opens with a famous trick that seems to make chocolate out of nothing, shows you that each square along the cut gets a bit shorter, and only then tells you that a real version exists."
+    }
+   ]
+  },
+  {
+   "id": "ours",
+   "lines": [
+    {
+     "cap": "l0",
+     "text": "We tried to apply this to one of our own videos, and we fell into the same trap. Over several revisions, a lot changed at once: it now opens on an answer you'll probably get wrong, asks you to predict, pays off its question, and its picture changes twice as often.",
+     "say": "We tried to apply this to one of our own videos, and we fell into the same trap. Over several revisions, a lot changed at once: it now opens on an answer you'll probably get wrong, asks you to predict, pays off its question, and its picture changes twice as often."
+    },
+    {
+     "cap": "l1",
+     "text": "A different AI reviewer scored it 3.65, up from 2.35. But because so many things changed, and it was revised against the same rubric that scored it, we can't tell which change did it, so I'd call it a hint, not a result.",
+     "say": "A different AI reviewer scored it three point six five, up from two point three five. But because so many things changed, and it was revised against the same rubric that scored it, we can't tell which change did it, so I'd call it a hint, not a result."
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "lines": [
+    {
+     "cap": "l0",
+     "text": "So don't copy the winners' habits. Change one thing, starting with the wrong answer your viewer will give, and measure what happens.",
+     "say": "So don't copy the winners' habits. Change one thing, starting with the wrong answer your viewer will give, and measure what happens."
+    }
+   ]
+  }
+ ]
+}

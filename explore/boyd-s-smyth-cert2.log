@@ -1,0 +1,8 @@
+Smyth class b in {0,1}: c0 = 0.75488 (M >= 1.324714) for b in {0,1}: CERTIFIED infeasible
+class b in {-1,2}: c0 = 0.68233 (M >= 1.465567) for b in {-1,2}: CERTIFIED infeasible
+class b not in [-1,2]: c0 = 0.57195 (M >= 1.748405) for b in {-60..60 minus hard set}: CERTIFIED infeasible
+tail |b| >= 60 at c0=0.57195: |b|d = 51.001 > 2 + p + cd^2 = 4.386: true
+sharpness b=0 at c=0.75487: max slack 2.340e-4 (>= 0 means feasible)
+sharpness b=1 at c=0.75487: max slack 2.340e-4 (>= 0 means feasible)
+sharpness b=-1 at c=0.68232: max slack 1.102e-4 (>= 0 means feasible)
+sharpness b=3 at c=0.57194: max slack 4.436e-5 (>= 0 means feasible)

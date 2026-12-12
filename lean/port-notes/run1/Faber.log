@@ -1,0 +1,32 @@
+⚠ [18250/18253] Replayed Vendor.MlgrahamDimitrov.FaberSum
+warning: Vendor\MlgrahamDimitrov\FaberSum.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18251/18253] Ran Vendor.MlgrahamDimitrov.FaberSum:irArts
+warning: Vendor\MlgrahamDimitrov\FaberSum.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✖ [18252/18253] Building Vendor.MlgrahamDimitrov.Faber (26s)
+warning: Vendor\MlgrahamDimitrov\Faber.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+trace: .> LEAN_PATH=C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\batteries\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\Qq\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\aesop\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\proofwidgets\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\importGraph\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\LeanSearchClient\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\plausible\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\MD4Lean\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\BibtexQuery\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\UnicodeBasic\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\Cli\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\leansqlite\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\mathlib\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\doc-gen4\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\Foundation\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\build\lib\lean c:\Users\fresh prince\.elan\toolchains\leanprover--lean4---v4.36.0\bin\lean.exe C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\Vendor\MlgrahamDimitrov\Faber.lean -o C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\build\lib\lean\Vendor\MlgrahamDimitrov\Faber.olean -i C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\build\lib\lean\Vendor\MlgrahamDimitrov\Faber.ilean -c C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\build\ir\Vendor\MlgrahamDimitrov\Faber.c --setup C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\build\ir\Vendor\MlgrahamDimitrov\Faber.setup.json --json
+warning: Vendor/MlgrahamDimitrov/Faber.lean:41:41: Variable name `hr` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hr
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+error: Vendor/MlgrahamDimitrov/Faber.lean:113:9: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+error: Vendor/MlgrahamDimitrov/Faber.lean:174:11: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+error: Vendor/MlgrahamDimitrov/Faber.lean:123:0: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+error: Vendor/MlgrahamDimitrov/Faber.lean:190:8: (kernel) unknown constant 'LeanEval.Faber.sum_coeff_mul_pow'
+Some required targets logged failures:
+- Vendor.MlgrahamDimitrov.Faber
+error: build failed

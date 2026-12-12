@@ -1,0 +1,11 @@
+
+Dubinin,
+Dimitrov,
+Weierstrass,
+Chebyshev,
+Weyashevitch,
+Erdirsh
+and
+Turan,
+and
+Ramanujan.

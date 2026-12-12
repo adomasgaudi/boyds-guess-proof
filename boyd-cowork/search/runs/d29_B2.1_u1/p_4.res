@@ -1,0 +1,46 @@
+HDR d=29 B=2.1 units=1 K=87 prefix=4
+SUB -28 DONE nodes=3 leaves=0 cyc=0 surv=0
+SUB -26 DONE nodes=67 leaves=0 cyc=0 surv=0
+SUB -24 DONE nodes=655 leaves=1 cyc=1 surv=0
+SUB -22 DONE nodes=4805 leaves=4 cyc=4 surv=0
+SUB -20 DONE nodes=28262 leaves=11 cyc=11 surv=0
+SUB -18 DONE nodes=139573 leaves=30 cyc=30 surv=0
+SUB -16 DONE nodes=579048 leaves=71 cyc=71 surv=0
+SUB -14 DONE nodes=2032387 leaves=160 cyc=160 surv=0
+SUB -12 DONE nodes=6050795 leaves=337 cyc=337 surv=0
+SUB -10 DONE nodes=15291855 leaves=672 cyc=672 surv=0
+SUB -8 DONE nodes=32860989 leaves=1248 cyc=1248 surv=0
+P -4 11 -21 32 -39 40 -36 32 -32 36 -40 39 -32 21 -11 4 -1 -1 4 -11 21 -32 39 -39 32 -21 11 -4 1
+P -4 11 -21 32 -39 38 -28 10 10 -28 38 -39 32 -21 11 -4 1 1 -4 11 -21 32 -39 39 -32 21 -11 4 -1
+SUB -6 DONE nodes=60043358 leaves=2097 cyc=2095 surv=2
+P -4 10 -15 15 -6 -5 11 -5 -5 11 -5 -6 15 -15 10 -4 1 -1 4 -10 15 -15 6 6 -15 15 -10 4 -1
+P -4 10 -15 15 -6 -7 19 -25 25 -19 7 6 -15 15 -10 4 -1 1 -4 10 -15 15 -6 -6 15 -15 10 -4 1
+P -4 10 -16 19 -16 10 -3 -3 10 -16 19 -16 10 -4 1 0 0 0 0 0 -1 4 -10 16 -19 16 -10 4 -1
+P -4 10 -16 19 -16 10 -4 1 0 0 0 0 0 1 -4 10 -16 19 -16 10 -3 -3 10 -16 19 -16 10 -4 1
+P -4 10 -16 19 -16 10 -4 1 0 0 0 0 0 1 -4 10 -16 19 -16 10 -5 5 -10 16 -19 16 -10 4 -1
+P -4 10 -16 19 -16 10 -5 5 -10 16 -19 16 -10 4 -1 0 0 0 0 0 1 -4 10 -16 19 -16 10 -4 1
+P -4 10 -17 23 -26 27 -27 27 -27 27 -27 26 -23 17 -10 4 -1 -1 4 -10 17 -23 26 -26 23 -17 10 -4 1
+P -4 10 -17 23 -26 25 -19 7 7 -19 25 -26 23 -17 10 -4 1 1 -4 10 -17 23 -26 26 -23 17 -10 4 -1
+P -4 10 -18 26 -31 32 -30 28 -28 30 -32 31 -26 18 -10 4 -1 -1 4 -10 18 -26 31 -31 26 -18 10 -4 1
+P -4 10 -18 26 -31 30 -22 8 8 -22 30 -31 26 -18 10 -4 1 1 -4 10 -18 26 -31 31 -26 18 -10 4 -1
+P -4 10 -19 28 -34 35 -32 29 -29 32 -35 34 -28 19 -10 4 -1 -1 4 -10 19 -28 34 -34 28 -19 10 -4 1
+P -4 10 -19 28 -34 33 -24 9 9 -24 33 -34 28 -19 10 -4 1 1 -4 10 -19 28 -34 34 -28 19 -10 4 -1
+SUB -4 DONE nodes=93496834 leaves=3071 cyc=3059 surv=12
+SUB -2 PENDING
+SUB 0 PENDING
+SUB 2 PENDING
+SUB 4 PENDING
+SUB 6 PENDING
+SUB 8 PENDING
+SUB 10 PENDING
+SUB 12 PENDING
+SUB 14 PENDING
+SUB 16 PENDING
+SUB 18 PENDING
+SUB 20 PENDING
+SUB 22 PENDING
+SUB 24 PENDING
+SUB 26 PENDING
+SUB 28 PENDING
+SUB 30 PENDING
+END status=SPLIT nodes=210528632 leaves=7702 cyc=7688 surv=14 maxslack=1.58e-08 maxel=2.16e-11 time=45.00

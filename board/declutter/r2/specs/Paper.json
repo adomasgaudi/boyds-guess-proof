@@ -1,0 +1,20 @@
+{
+ "for": "Paper.dc.html",
+ "forTitle": "Paper · Spike lengths in Dimitrov’s proof (working draft)",
+ "moved": "19:04",
+ "sections": [
+  {
+   "h": "How to read it",
+   "items": [
+    "red <span style=\"color:#b3261e;font-weight:700\">[TODO]</span> marks gaps and items that need the author",
+    "<span style=\"color:#b3261e\">†</span> marks a reference the project has not read"
+   ]
+  },
+  {
+   "h": "Caveats",
+   "items": [
+    "not submitted, not posted"
+   ]
+  }
+ ]
+}

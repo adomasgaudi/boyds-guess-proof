@@ -1,0 +1,1 @@
+x cubed plus x squared minus 1, its root alpha is at least 2 to the power 1 over 4n.

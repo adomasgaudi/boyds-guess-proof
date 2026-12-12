@@ -1,0 +1,99 @@
+<!doctype html><html><head><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400..700;1,400..700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"><style>*{margin:0;padding:0} /* System - style - Maths Video (board theme). Token values from project/ds/maths-video/tokens.json.
+   Type sizes are the system's half-scale styles doubled for the 1920x1080 frame. */
+:root {
+  --board: #222222; --plane: #11171d; --chalk: #ece9e2; --chalk-2: #a9a59c; --axis: #8c8a84; --fill-grid: #30363d;
+  --var-input: #b4d8f0; --var-a: #d8b4f0; --var-b: #90f090; --var-offset: #d8cc90; --param: #fc9c90; --index: #e48ce8;
+  --out-true: #7ee07e; --out-false: #f0a050; --curve: #e4a884; --highlight: #cfc48a;
+  --series-1: #f0a050; --series-2: #b89cf0; --series-3: #6ed07a; --series-4: #f08ab8; --series-5: #5cc8c0;
+  --main-term: #24e4e4; --error-term: #e07c22; --fill-region: #0b4a06; --data: #f59a3c;
+  --paper: #efe7d6; --paper-ink: #2a2620; --paper-ink-2: #5e574b;
+}
+section { box-sizing: border-box; background: #222222; color: #ece9e2; padding: 128px 128px 160px; display: flex; flex-direction: column; gap: 32px; font-family: 'STIX Two Text', 'Times New Roman', serif; counter-increment: page; }
+section.paper { background: #efe7d6; color: #2a2620; }
+section.std::after { content: counter(page); position: absolute; right: 128px; bottom: 64px; font: 400 24px 'JetBrains Mono', 'Courier New', monospace; color: #a9a59c; }
+section.cover { justify-content: center; }
+section.hook { justify-content: center; align-items: center; background: #11171d; }
+
+/* type: t-question 88, title 64, t-eq-hero 88, t-eq 60, t-label 40, t-caption 32, t-source 24 */
+h1 { font: 400 104px/1.05 'STIX Two Text', 'Times New Roman', serif; color: #ece9e2; width: 1400px; }
+h2 { font: 400 64px/1.12 'STIX Two Text', 'Times New Roman', serif; color: #ece9e2; width: 1664px; }
+.paper h2 { color: #2a2620; }
+.q { font: 400 88px/1.25 'STIX Two Text', 'Times New Roman', serif; color: #ece9e2; text-align: center; width: 1500px; }
+.step { font: 500 24px 'JetBrains Mono', 'Courier New', monospace; color: #a9a59c; letter-spacing: 1px; }
+.paper .step { color: #5e574b; }
+.eqh { font: 400 88px/1.15 'STIX Two Text', 'Times New Roman', serif; color: #ece9e2; }
+.eq { font: 400 60px/1.2 'STIX Two Text', 'Times New Roman', serif; color: #ece9e2; }
+.lbl { font: 400 40px/1.3 'STIX Two Text', 'Times New Roman', serif; color: #ece9e2; }
+.cap { font: 400 32px/1.35 'STIX Two Text', 'Times New Roman', serif; color: #a9a59c; }
+.paper .lbl { color: #2a2620; }
+.paper .cap { color: #5e574b; }
+.ety { font: 400 32px/1.35 'STIX Two Text', 'Times New Roman', serif; color: #a9a59c; }
+.ety b { color: #cfc48a; font-weight: 400; font-style: italic; }
+.paper .ety { color: #5e574b; }
+.paper .ety b { color: #635a1c; }
+.src { position: absolute; left: 128px; bottom: 64px; width: 1240px; font: 400 24px/1.3 'JetBrains Mono', 'Courier New', monospace; color: #a9a59c; }
+.paper .src { color: #5e574b; }
+.paper.std::after { color: #5e574b; }
+i.v { font-style: italic; }
+.vin { color: #b4d8f0; } .vpar { color: #fc9c90; } .vidx { color: #e48ce8; } .vcur { color: #e4a884; }
+.t { color: #7ee07e; } .f { color: #f0a050; } .hl { color: #cfc48a; }
+.box { border: 3px solid #cfc48a; border-radius: 8px; padding: 0 14px; }
+
+/* layouts */
+.split { display: flex; gap: 64px; align-items: flex-start; }
+.col { display: flex; flex-direction: column; gap: 24px; }
+.panel { background: #11171d; border: 2px solid #a9a59c; border-radius: 2px; position: relative; }
+.paper .panel { background: #e6dcc6; border-color: #5e574b; }
+
+/* tables (WhyTable / InputOutputMap) */
+.tbl { border-collapse: collapse; font: 400 36px/1.2 'STIX Two Text', 'Times New Roman', serif; color: #ece9e2; }
+.tbl th { font: 400 32px 'STIX Two Text', 'Times New Roman', serif; color: #a9a59c; text-align: center; padding: 12px 22px; border-bottom: 2px solid #8c8a84; }
+.tbl th.l, .tbl td.l { text-align: left; }
+.tbl td { padding: 14px 22px; text-align: center; border-bottom: 1px solid #30363d; }
+.paper .tbl { color: #2a2620; }
+.paper .tbl th { color: #5e574b; border-bottom-color: #7a7262; }
+.paper .tbl td { border-bottom-color: #d4c8ae; }
+.paper .t { color: #2c6e2f; } .paper .f { color: #8a4600; }
+
+/* history rows */
+.tl { display: flex; flex-direction: column; gap: 18px; }
+/* */ .tl p { display: flex; gap: 24px; font: 400 36px/1.3 'STIX Two Text', 'Times New Roman', serif; color: #2a2620; }
+.tl b { font: 500 28px 'JetBrains Mono', 'Courier New', monospace; color: #5e574b; flex: none; width: 110px; padding-top: 6px; }
+.quote { font: 400 italic 40px/1.35 'STIX Two Text', 'Times New Roman', serif; color: #2a2620; }
+
+/* labels table */
+.lab { display: inline-block; font: 400 26px/1.35 'JetBrains Mono', 'Courier New', monospace; padding: 4px 12px; border: 2px solid #a9a59c; border-radius: 8px; color: #ece9e2; }
+.lab.ours { border: 2px dashed #b4d8f0; color: #b4d8f0; }
+
+/* construction mark */
+.wip { position: absolute; left: 128px; top: 48px; font: 500 24px 'JetBrains Mono', 'Courier New', monospace; color: #f0a050; border: 3px dashed #f0a050; padding: 6px 16px; }
+
+/* motion: fade with a small rise (t-write-term 700ms); results after a beat (600ms) */
+@keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0px); } }
+@keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+.a1 { animation: rise 700ms cubic-bezier(.2,.8,.2,1) 100ms both; }
+.a2 { animation: rise 700ms cubic-bezier(.2,.8,.2,1) 500ms both; }
+.a3 { animation: rise 700ms cubic-bezier(.2,.8,.2,1) 900ms both; }
+.a4 { animation: fade 700ms ease-out 1500ms both; }
+
+/* voiceover tile: starts by itself in Present mode */
+.vo { position: absolute; left: 1504px; top: 948px; width: 192px; height: 108px; object-fit: cover; border-radius: 6px; }
+
+/* staged parts of a picture: fade in one after another (beat = 600ms between steps) */
+.d0 { animation: fade 500ms ease-out 900ms both; } .d1 { animation: fade 500ms ease-out 1500ms both; }
+.d2 { animation: fade 500ms ease-out 2100ms both; } .d3 { animation: fade 500ms ease-out 2700ms both; }
+.d4 { animation: fade 500ms ease-out 3300ms both; } .d5 { animation: fade 500ms ease-out 3900ms both; }
+.d6 { animation: fade 500ms ease-out 4500ms both; } .d7 { animation: fade 500ms ease-out 5100ms both; }
+.d8 { animation: fade 500ms ease-out 5700ms both; } .d9 { animation: fade 500ms ease-out 6300ms both; }
+.d10 { animation: fade 500ms ease-out 6900ms both; } .d11 { animation: fade 500ms ease-out 7500ms both; }
+
+.tbl.tight { font-size: 28px; } .tbl.tight td { padding: 9px 18px; } .tbl.tight th { font-size: 28px; padding: 8px 18px; }
+</style></head><body><section style="position:relative;width:1920px;height:1080px;overflow:hidden;counter-set:page 1;" id="hook" class="hook" style="background:#11171d;" data-transition="fade">
+<p class="q a1">“This sentence is false.”</p>
+<p class="q a3" style="font-size:64px;color:#a9a59c;">True, or false?</p>
+<p class="cap a4" style="text-align:center;width:1300px;">The liar, credited to Eubulides of Miletus, of the Megarian school, 4th century BCE</p>
+<p class="src">Eubulides: Diogenes Laertius, <i>Lives</i> II.108 · SEP “Liar paradox”</p>
+<div class="vo" style="background:#3a3c43;color:#ece9e2;font:500 20px monospace;display:flex;align-items:center;justify-content:center;">narration ▶</div>
+
+</section>
+</body></html>

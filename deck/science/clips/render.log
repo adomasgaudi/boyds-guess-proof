@@ -1,0 +1,22 @@
+cover 16.6 s 148 wpm peak -2.2 dBFS
+what 23.4 s 159 wpm peak -0.9 dBFS
+tried 33.2 s 134 wpm peak -0.6 dBFS
+now 38.0 s 147 wpm peak -0.6 dBFS
+use1 32.6 s 142 wpm peak -0.7 dBFS
+use2 34.2 s 142 wpm peak -0.6 dBFS
+use3 34.1 s 144 wpm peak -0.7 dBFS
+use4 22.5 s 166 wpm peak -0.9 dBFS
+compare 30.9 s 154 wpm peak -1.7 dBFS
+limits 24.4 s 152 wpm peak -1.2 dBFS
+trial 26.3 s 160 wpm peak -1.3 dBFS
+cover None 17.2117083 586457
+what None 23.9715 819176
+tried None 33.8296666 1165400
+now None 38.5680833 1328051
+use1 None 33.2390833 1144825
+use2 None 34.8036666 1199885
+use3 None 34.66 1193929
+use4 None 23.0765833 789507
+compare None 31.464625 1082597
+limits None 25.0129166 858504
+trial None 26.8988333 922643

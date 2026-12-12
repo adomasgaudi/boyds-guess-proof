@@ -1,0 +1,50 @@
+[
+ {
+  "text": "YouTube's best maths explainers beat our AI-drafted ones on twenty-nine of the thirty-nine things we measured. Here are six of them, [ours](/ˈWɹz/) in red and theirs in blue. Which one would you fix first?",
+  "gap_after": 1.8
+ },
+ {
+  "text": "It's the same question you face every time someone hands you a competitor teardown or a best-practices deck.",
+  "gap_after": 0.9
+ },
+ {
+  "text": "The problem is that all six separate the two groups, and so do twenty-three more, so the comparison can't tell you which difference matters.",
+  "gap_after": 0.45
+ },
+ {
+  "text": "It's like comparing Olympic sprinters with your running club: better shoes, better coaches, longer legs, and nothing in that data says which one makes them fast.",
+  "gap_after": 0.45
+ },
+ {
+  "text": "Our side was mostly slide decks read by a synthetic voice, their side was hits, chosen because they're good, and the judge was one AI that knew which videos were famous. With that many differences, almost anything you measure will line up.",
+  "gap_after": 0.9
+ },
+ {
+  "text": "What does tell you something is changing one thing and watching what happens.",
+  "gap_after": 0.45
+ },
+ {
+  "text": "Derek Muller did that for his PhD, before he started Veritasium. He made versions of the same physics lesson: a clear, tidy explanation, and one that starts from the wrong idea most students already hold. Which group do you think learned more?",
+  "gap_after": 1.8
+ },
+ {
+  "text": "Students rated the tidy version as clearer, but in one of his experiments the wrong-idea-first group scored about nine out of twenty-six, against under seven for the tidy one.",
+  "gap_after": 0.9
+ },
+ {
+  "text": "Vee sauce does something similar in its first ninety seconds. Its Banach Tarski video opens with a famous trick that seems to make chocolate out of nothing, shows you that each square along the cut gets a bit shorter, and only then tells you that a real version exists.",
+  "gap_after": 0.9
+ },
+ {
+  "text": "We tried to apply this to one of our own videos, and we fell into the same trap. Over several revisions, a lot changed at once: it now opens on an answer you'll probably get wrong, asks you to predict, pays off its question, and its picture changes twice as often.",
+  "gap_after": 0.45
+ },
+ {
+  "text": "A different AI reviewer scored it three point six five, where [ours](/ˈWɹz/) used to score two point three five, but two raters aren't one scale, and with that many changes we can't tell which one helped, so I'd call it a hint, not a result.",
+  "gap_after": 0.9
+ },
+ {
+  "text": "So don't copy the winners' habits. Change one thing, starting with the wrong answer your viewer will give, and measure what happens.",
+  "gap_after": 0.9
+ }
+]

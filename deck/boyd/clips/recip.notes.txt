@@ -1,0 +1,1 @@
+Reciprocal equations are mirrored through the circle. If none of their points sit on the circle, Pritsker’s wall already beats Boyd’s number. What is left there: large mirrored equations, with some points on the circle and a small total stretch outside. Every size the computer reached is fine on this side too.

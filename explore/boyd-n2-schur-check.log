@@ -1,0 +1,3 @@
+(prunes of units whose inside-root product lies outside the violator window (e^-B0, 1/theta0] are legitimate)
+tested 120 (unit, depth, case) triples; false prunes in the unit's own case: 0
+Toeplitz test at true roots: 48 cases, fired 0 times (must be 0)

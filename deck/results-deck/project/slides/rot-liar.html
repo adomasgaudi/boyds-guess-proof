@@ -1,0 +1,28 @@
+<section id="rot-liar" data-transition="fade">
+<p class="eyebrow">STATIC TRUTH · 1</p>
+<h2>The rotation liar has no value, by design</h2>
+<div class="body">
+<div class="col rise">
+<p class="stmt"><b>Thm 2.1.</b> If truth-formulas can use ρ, no static transparent valuation exists, and the calculus proves 0 = 1. The liar s ≡ ρT⌜s⌝ needs x = x + ½.</p>
+<div class="chips"><p class="chip c-res">known</p><p class="chip s-open">core step in Lean</p></div>
+<p class="who">Post 1921; Lawvere 1969. Planned as the foil. Lean checks v ≠ −v.</p>
+</div>
+<div class="viz rise2">
+<svg aria-label="Each marked point on the circle is sent by an arrow to the opposite point: rotation by a half turn leaves no point fixed" width="800" height="560" viewBox="0 0 800 560">
+<circle cx="400" cy="260" r="220" fill="none" stroke="#1b1c20" stroke-width="3"/>
+<g stroke="#d55e00" stroke-width="3" fill="none">
+<path d="M620 260 Q400 200 180 260"/><path d="M590 150 Q450 200 210 370"/><path d="M400 40 Q350 200 400 480"/><path d="M210 150 Q330 230 590 370"/>
+</g>
+<g fill="#d55e00"><path d="M196 248 L180 260 L198 270 Z"/><path d="M224 350 L210 370 L232 364 Z"/><path d="M390 462 L400 480 L408 462 Z"/><path d="M570 370 L590 370 L578 354 Z"/></g>
+<g fill="#1b1c20"><circle cx="620" cy="260" r="10"/><circle cx="590" cy="150" r="10"/><circle cx="400" cy="40" r="10"/><circle cx="210" cy="150" r="10"/></g>
+<g fill="#fbfaf7" stroke="#1b1c20" stroke-width="3"><circle cx="180" cy="260" r="10"/><circle cx="210" cy="370" r="10"/><circle cx="400" cy="480" r="10"/><circle cx="590" cy="370" r="10"/></g>
+</svg>
+<p class="lab" style="left:644px; top:246px;">x</p>
+<p class="lab" style="left:72px; top:246px;">x + ½</p>
+<p class="lab o" style="left:250px; top:510px;">x = x + ½ has no solution</p>
+</div>
+</div>
+<div class="foot"><p>Source: math/CORE.md Thm 2.1 · math/LAWVERE.md Prop 2.1 · lean Starter.lean</p></div>
+<img class="vo" src="/_blob/956bbb54d0e1eff387f06176a05fccda" data-video="/_blob/881cd5b68db22afcba0569f1db00f549" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+<aside>Build the liar with rotation. Its value would have to equal its own opposite point. No point on the circle does that. So static truth breaks down, and the system proves a contradiction. Emil Post's cyclic negation, about a century ago, already had this property. Lawvere's fixed point theorem explains why it must happen. This is known work, and was planned as the foil. Its core step is checked in Lean.</aside>
+</section>

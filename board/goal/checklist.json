@@ -1,0 +1,12 @@
+{
+  "_how": "What the latest Stop hook verdict says stands between the work and the goal. Hand-kept: when a new verdict arrives, re-match every item. Fields: label (plain words), file (relative to project root; linked as a GoalSrc frame), done (true/false as of the verdict), kind ('ours' = this project's work, 'outside' = someone else's result), cite ('verdict' = the verdict says it, 'goal' = only the goal text implies it), quote (exact words from the verdict, or from the goal for cite 'goal'). build-goal.js FAILs the build if a 'verdict' quote is not in the verdict text, and warns about .md files the verdict names that no item links. Last matched to the 20:01 Vilnius verdict (2026-12-08 18:01:50 UTC), the last one before the user cleared the goal.",
+  "items": [
+    { "label": "Preprints checked against our work", "file": "explore/PREPRINTS-CHECK.md", "done": true, "kind": "ours", "cite": "verdict", "quote": "PREPRINTS-CHECK.md says" },
+    { "label": "Others' preprints already give 0.3466 for all α: beat it", "file": "explore/PREPRINTS-CHECK.md", "done": false, "kind": "outside", "cite": "verdict", "quote": "two unrefereed November 2026 preprints already give (log 2)/2 = 0.3466 for all α" },
+    { "label": "A result newsworthy on its own, not a modest technical step", "file": "explore/PREPRINTS-CHECK.md", "done": false, "kind": "ours", "cite": "verdict", "quote": "'a modest, unrefereed technical result, not newsworthy on its own'" },
+    { "label": "The κ (Salem-like) bound of more than low interest", "file": "explore/KAPPA-BOUND.md", "done": false, "kind": "ours", "cite": "verdict", "quote": "KAPPA-BOUND.md rates the Salem-like bound 'low' interest" },
+    { "label": "A human checks the work", "file": "explore/REFEREE-SN.md", "done": false, "kind": "ours", "cite": "verdict", "quote": "No human has checked the work" },
+    { "label": "Lean check of He's leg has a result file", "file": "lean/HE-LEG.md", "done": false, "kind": "ours", "cite": "verdict", "quote": "lean/HE-LEG.md has no result file yet" },
+    { "label": "A post verified new and ready", "file": "post/POST-DRAFT-5.md", "done": false, "kind": "ours", "cite": "goal", "quote": "to post on linkedin" }
+  ]
+}

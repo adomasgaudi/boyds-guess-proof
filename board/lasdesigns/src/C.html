@@ -1,0 +1,50 @@
+<style>
+.cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.ch{font-size:12px;font-weight:600;display:flex;gap:6px;align-items:center;margin-bottom:6px}
+.card{border:1px solid var(--border-strong);border-radius:10px;background:var(--surface-2);padding:7px 8px;margin-bottom:8px;cursor:pointer}
+.card.needs{border-color:#b91c1c;background:#fff6f6}
+.card.working{border-color:#2563eb}
+.card.quiet{border:1px dashed #2563eb}
+.card.failed{border-color:#3f3f46}
+.dn{font-size:12px;margin:5px 0 3px;color:var(--text-primary);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.mt{display:flex;gap:8px;font-size:11px;color:var(--text-muted);align-items:center;flex-wrap:wrap}
+.spk{height:8px;margin-top:6px}
+.spk .b-w,.spk .b-a,.spk .b-q{top:0;height:8px}.spk .b-base{top:3px}
+.ex{border-top:0.5px solid var(--border);margin-top:6px;padding-top:5px;font-size:11px;color:var(--text-secondary);display:flex;flex-direction:column;gap:3px}
+.ex q{color:var(--text-primary)}
+.fl{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.empty{font-size:11px;color:var(--text-muted);border:0.5px dashed var(--border-strong);border-radius:10px;padding:8px;text-align:center}
+</style>
+<div class="tb"><button id="lgb"><i class="ti ti-info-circle"></i> Legend</button><span class="fl" id="fl"></span><span class="sp"></span><span id="cnt"></span></div>
+<div class="lg" id="lg"></div>
+<div id="ns"></div>
+<div class="cols" id="cols"></div>
+<div class="ctl" id="ctl"></div>
+<script>
+const OPEN = new Set(); let TOPF = null;
+function card(s, u) {
+  const k = stateAt(s, u), lp = promptsOf(s, u).pop(), ev = eventsOf(s, u), arts = [...new Set(ev.map((e) => e.artifact))].map((i) => AR[i]);
+  const since = k === "idle" || k === "failed" ? "ended " + hm(Math.min(u, s.last)) : dur(u - (s.hist.filter((h) => h[0] <= u).pop() || [s.first])[0]);
+  return `<div class="card ${k}" data-c="${s.code}"><div class="ag">${agName(s)}<span class="sp" style="flex:1"></span>${arts.some((A) => A.unseen) ? '<span class="ud" title="new result not seen"></span>' : ""}</div>
+  <div class="dn" title="${esc(doingOf(s, u))}">${esc(doingOf(s, u))}</div>
+  <div class="mt"><span><i class="ti ti-clock"></i> ${since}</span>${arts.map((A) => `<i class="ti ${KK[A.kind][0]}" title="${esc(A.name)}"></i>`).join("")}${lp ? `<span style="margin-left:auto" title="${esc(lp.text)}"><i class="ti ti-user"></i> ${hm(lp.t)}</span>` : ""}</div>
+  <div class="trk spk">${bars(s, u - 60 * 60e3, u, u, { prompts: false })}</div>
+  ${OPEN.has(s.code) ? `<div class="ex">${lp ? `<span>from your prompt ${hm(lp.t)}: <q>${esc(lp.text)}</q></span>` : ""}<span class="mono" style="font-size:10px">${esc(s.title)}</span>${ev.slice(-4).map((e) => `<span><i class="ti ${SS[e.status][0]}" style="color:${SS[e.status][1]}"></i> ${hm(e.t)} ${esc(AR[e.artifact].name)}: ${esc(e.note)}</span>`).join("")}${needOf(s).map((A) => `<span style="color:#b91c1c"><i class="ti ti-hand-stop"></i> ${esc(A.need)}</span>`).join("")}</div>` : ""}</div>`;
+}
+function draw() {
+  const u = U();
+  $("ns").innerHTML = needStrip(u);
+  const ss = SES.filter((s) => s.first <= u && (!TOPF || s.topic === TOPF));
+  const C = [["needs", "Needs you", "ti-hand-stop", "#b91c1c", ss.filter((s) => stateAt(s, u) === "needs" || (stateAt(s, u) !== "working" && needOf(s).length && u - s.last < 6 * 3600e3))],
+    ["working", "Working now", "ti-refresh", "#2563eb", ss.filter((s) => stateAt(s, u) === "working")],
+    ["quiet", "Quiet or stuck", "ti-clock", "#2563eb", ss.filter((s) => ["quiet", "failed"].includes(stateAt(s, u)) && u - s.last < 6 * 3600e3)],
+    ["idle", "Finished in the last hour", "ti-check", "#3b6d11", ss.filter((s) => stateAt(s, u) === "idle" && u - s.last < 3600e3 && !needOf(s).length)]];
+  $("cols").innerHTML = C.map(([k, t, ic, c, list]) => `<div><div class="ch" style="color:${c}"><i class="ti ${ic}"></i>${t} · ${list.length}</div>${list.sort((p, q) => q.last - p.last).map((s) => card(s, u)).join("") || '<div class="empty">none</div>'}</div>`).join("");
+  $("cols").querySelectorAll(".card").forEach((e) => (e.onclick = () => { const c = e.dataset.c; OPEN.has(c) ? OPEN.delete(c) : OPEN.add(c); draw(); }));
+  $("cnt").textContent = SES.filter((s) => stateAt(s, u) && stateAt(s, u) !== "idle").length + " not idle";
+}
+$("fl").innerHTML = `<i class="ti ti-filter"></i><button class="chip on" data-t="">all</button>` + Object.entries(TOP).map(([k, t]) => `<button class="chip" data-t="${k}" style="color:${t[1]}"><i class="ti ti-robot"></i> ${t[0]}</button>`).join("");
+$("fl").onclick = (e) => { const b = e.target.closest("button"); if (!b) return; TOPF = b.dataset.t || null; $("fl").querySelectorAll("button").forEach((x) => x.classList.toggle("on", x === b)); draw(); };
+legend("lgb", "lg", () => [...LEG_STATE, `<span><span class="ud"></span> new result not seen</span>`, `<span><i class="ti ti-user"></i> time of the prompt it came from</span>`, `<span>strip under each card: the last 60 min</span>`, ...LEG_KIND(), ...LEG_TOPIC()]);
+ctl("ctl", draw, []); draw();
+</script>

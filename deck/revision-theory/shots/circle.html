@@ -1,0 +1,118 @@
+<!doctype html><html><head><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400..700;1,400..700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"><style>*{margin:0;padding:0} /* System - style - Maths Video (board theme). Token values from project/ds/maths-video/tokens.json.
+   Type sizes are the system's half-scale styles doubled for the 1920x1080 frame. */
+:root {
+  --board: #222222; --plane: #11171d; --chalk: #ece9e2; --chalk-2: #a9a59c; --axis: #8c8a84; --fill-grid: #30363d;
+  --var-input: #b4d8f0; --var-a: #d8b4f0; --var-b: #90f090; --var-offset: #d8cc90; --param: #fc9c90; --index: #e48ce8;
+  --out-true: #7ee07e; --out-false: #f0a050; --curve: #e4a884; --highlight: #cfc48a;
+  --series-1: #f0a050; --series-2: #b89cf0; --series-3: #6ed07a; --series-4: #f08ab8; --series-5: #5cc8c0;
+  --main-term: #24e4e4; --error-term: #e07c22; --fill-region: #0b4a06; --data: #f59a3c;
+  --paper: #efe7d6; --paper-ink: #2a2620; --paper-ink-2: #5e574b;
+}
+section { box-sizing: border-box; background: #222222; color: #ece9e2; padding: 128px 128px 160px; display: flex; flex-direction: column; gap: 32px; font-family: 'STIX Two Text', 'Times New Roman', serif; counter-increment: page; }
+section.paper { background: #efe7d6; color: #2a2620; }
+section.std::after { content: counter(page); position: absolute; right: 128px; bottom: 64px; font: 400 24px 'JetBrains Mono', 'Courier New', monospace; color: #a9a59c; }
+section.cover { justify-content: center; }
+section.hook { justify-content: center; align-items: center; background: #11171d; }
+
+/* type: t-question 88, title 64, t-eq-hero 88, t-eq 60, t-label 40, t-caption 32, t-source 24 */
+h1 { font: 400 104px/1.05 'STIX Two Text', 'Times New Roman', serif; color: #ece9e2; width: 1400px; }
+h2 { font: 400 64px/1.12 'STIX Two Text', 'Times New Roman', serif; color: #ece9e2; width: 1664px; }
+.paper h2 { color: #2a2620; }
+.q { font: 400 88px/1.25 'STIX Two Text', 'Times New Roman', serif; color: #ece9e2; text-align: center; width: 1500px; }
+.step { font: 500 24px 'JetBrains Mono', 'Courier New', monospace; color: #a9a59c; letter-spacing: 1px; }
+.paper .step { color: #5e574b; }
+.eqh { font: 400 88px/1.15 'STIX Two Text', 'Times New Roman', serif; color: #ece9e2; }
+.eq { font: 400 60px/1.2 'STIX Two Text', 'Times New Roman', serif; color: #ece9e2; }
+.lbl { font: 400 40px/1.3 'STIX Two Text', 'Times New Roman', serif; color: #ece9e2; }
+.cap { font: 400 32px/1.35 'STIX Two Text', 'Times New Roman', serif; color: #a9a59c; }
+.paper .lbl { color: #2a2620; }
+.paper .cap { color: #5e574b; }
+.ety { font: 400 32px/1.35 'STIX Two Text', 'Times New Roman', serif; color: #a9a59c; }
+.ety b { color: #cfc48a; font-weight: 400; font-style: italic; }
+.paper .ety { color: #5e574b; }
+.paper .ety b { color: #635a1c; }
+.src { position: absolute; left: 128px; bottom: 64px; width: 1240px; font: 400 24px/1.3 'JetBrains Mono', 'Courier New', monospace; color: #a9a59c; }
+.paper .src { color: #5e574b; }
+.paper.std::after { color: #5e574b; }
+i.v { font-style: italic; }
+.vin { color: #b4d8f0; } .vpar { color: #fc9c90; } .vidx { color: #e48ce8; } .vcur { color: #e4a884; }
+.t { color: #7ee07e; } .f { color: #f0a050; } .hl { color: #cfc48a; }
+.box { border: 3px solid #cfc48a; border-radius: 8px; padding: 0 14px; }
+
+/* layouts */
+.split { display: flex; gap: 64px; align-items: flex-start; }
+.col { display: flex; flex-direction: column; gap: 24px; }
+.panel { background: #11171d; border: 2px solid #a9a59c; border-radius: 2px; position: relative; }
+.paper .panel { background: #e6dcc6; border-color: #5e574b; }
+
+/* tables (WhyTable / InputOutputMap) */
+.tbl { border-collapse: collapse; font: 400 36px/1.2 'STIX Two Text', 'Times New Roman', serif; color: #ece9e2; }
+.tbl th { font: 400 32px 'STIX Two Text', 'Times New Roman', serif; color: #a9a59c; text-align: center; padding: 12px 22px; border-bottom: 2px solid #8c8a84; }
+.tbl th.l, .tbl td.l { text-align: left; }
+.tbl td { padding: 14px 22px; text-align: center; border-bottom: 1px solid #30363d; }
+.paper .tbl { color: #2a2620; }
+.paper .tbl th { color: #5e574b; border-bottom-color: #7a7262; }
+.paper .tbl td { border-bottom-color: #d4c8ae; }
+.paper .t { color: #2c6e2f; } .paper .f { color: #8a4600; }
+
+/* history rows */
+.tl { display: flex; flex-direction: column; gap: 18px; }
+/* */ .tl p { display: flex; gap: 24px; font: 400 36px/1.3 'STIX Two Text', 'Times New Roman', serif; color: #2a2620; }
+.tl b { font: 500 28px 'JetBrains Mono', 'Courier New', monospace; color: #5e574b; flex: none; width: 110px; padding-top: 6px; }
+.quote { font: 400 italic 40px/1.35 'STIX Two Text', 'Times New Roman', serif; color: #2a2620; }
+
+/* labels table */
+.lab { display: inline-block; font: 400 26px/1.35 'JetBrains Mono', 'Courier New', monospace; padding: 4px 12px; border: 2px solid #a9a59c; border-radius: 8px; color: #ece9e2; }
+.lab.ours { border: 2px dashed #b4d8f0; color: #b4d8f0; }
+
+/* construction mark */
+.wip { position: absolute; left: 128px; top: 48px; font: 500 24px 'JetBrains Mono', 'Courier New', monospace; color: #f0a050; border: 3px dashed #f0a050; padding: 6px 16px; }
+
+/* motion: fade with a small rise (t-write-term 700ms); results after a beat (600ms) */
+@keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0px); } }
+@keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+.a1 { animation: rise 700ms cubic-bezier(.2,.8,.2,1) 100ms both; }
+.a2 { animation: rise 700ms cubic-bezier(.2,.8,.2,1) 500ms both; }
+.a3 { animation: rise 700ms cubic-bezier(.2,.8,.2,1) 900ms both; }
+.a4 { animation: fade 700ms ease-out 1500ms both; }
+
+/* voiceover tile: starts by itself in Present mode */
+.vo { position: absolute; left: 1504px; top: 948px; width: 192px; height: 108px; object-fit: cover; border-radius: 6px; }
+
+/* staged parts of a picture: fade in one after another (beat = 600ms between steps) */
+.d0 { animation: fade 500ms ease-out 900ms both; } .d1 { animation: fade 500ms ease-out 1500ms both; }
+.d2 { animation: fade 500ms ease-out 2100ms both; } .d3 { animation: fade 500ms ease-out 2700ms both; }
+.d4 { animation: fade 500ms ease-out 3300ms both; } .d5 { animation: fade 500ms ease-out 3900ms both; }
+.d6 { animation: fade 500ms ease-out 4500ms both; } .d7 { animation: fade 500ms ease-out 5100ms both; }
+.d8 { animation: fade 500ms ease-out 5700ms both; } .d9 { animation: fade 500ms ease-out 6300ms both; }
+.d10 { animation: fade 500ms ease-out 6900ms both; } .d11 { animation: fade 500ms ease-out 7500ms both; }
+
+.tbl.tight { font-size: 28px; } .tbl.tight td { padding: 9px 18px; } .tbl.tight th { font-size: 28px; padding: 8px 18px; }
+</style></head><body><section style="position:relative;width:1920px;height:1080px;overflow:hidden;counter-set:page 9;" id="circle" class="std" style="background:#222222;" data-transition="fade">
+<p class="step">This project · truth on a circle</p>
+<h2>On the circle, “true ∧ true” doubles the angle</h2>
+<div class="split" style="gap:40px;">
+<div class="col a2" style="width:560px;"><div class="panel"><svg aria-label="The unit circle with true at the right; a point at angle theta in pale blue and its square at angle two theta in orange" width="560" height="500" viewBox="0 0 560 500" xmlns="http://www.w3.org/2000/svg">
+<line x1="40" y1="250" x2="500" y2="250" stroke="#30363d" stroke-width="2"/><line x1="260" y1="30" x2="260" y2="470" stroke="#30363d" stroke-width="2"/>
+<circle cx="260" cy="250" r="190" fill="none" stroke="#8c8a84" stroke-width="3"/>
+<line x1="260" y1="250" x2="403.5" y2="125.5" stroke="#b4d8f0" stroke-width="4"/><circle cx="403.5" cy="125.5" r="11" fill="#b4d8f0"/>
+<g class="d2"><line x1="260" y1="250" x2="286.9" y2="61.9" stroke="#e4a884" stroke-width="4"/><circle cx="286.9" cy="61.9" r="11" fill="#e4a884"/>
+<text x="302.9" y="51.9" font-family="STIX Two Text, Times New Roman, serif" font-size="30" fill="#e4a884" font-style="italic">z²: 2θ</text></g>
+<text x="421.5" y="129.5" font-family="STIX Two Text, Times New Roman, serif" font-size="30" fill="#b4d8f0" font-style="italic">z: θ</text>
+<circle cx="450" cy="250" r="9" fill="#7ee07e"/><text x="466" y="288" font-family="STIX Two Text, Times New Roman, serif" font-size="28" fill="#7ee07e">true</text>
+<circle cx="70" cy="250" r="9" fill="#f0a050"/><text x="54" y="288" font-family="STIX Two Text, Times New Roman, serif" font-size="28" fill="#f0a050" text-anchor="end">false</text>
+</svg></div>
+<p class="cap">A value is an angle θ in turns; true: θ = 0.</p></div>
+<div class="panel a3"><svg aria-label="Cobweb diagram of the doubling map theta goes to 2 theta mod 1: a sawtooth of two rising lines; the cobweb from 0.1137 jumps around the square" width="500" height="484" viewBox="0 0 500 484" xmlns="http://www.w3.org/2000/svg"><line x1="176" y1="420" x2="176" y2="20" stroke="#30363d" stroke-width="1.5"/><line x1="76" y1="320" x2="476" y2="320" stroke="#30363d" stroke-width="1.5"/><line x1="276" y1="420" x2="276" y2="20" stroke="#30363d" stroke-width="1.5"/><line x1="76" y1="220" x2="476" y2="220" stroke="#30363d" stroke-width="1.5"/><line x1="376" y1="420" x2="376" y2="20" stroke="#30363d" stroke-width="1.5"/><line x1="76" y1="120" x2="476" y2="120" stroke="#30363d" stroke-width="1.5"/><rect x="76" y="20" width="400" height="400" fill="none" stroke="#8c8a84" stroke-width="2"/><g font-family="STIX Two Text, Times New Roman, serif" font-size="28" fill="#a9a59c"><text x="76" y="456" text-anchor="middle">0</text><text x="62" y="429" text-anchor="end">0</text><text x="276" y="456" text-anchor="middle">½</text><text x="62" y="229" text-anchor="end">½</text><text x="476" y="456" text-anchor="middle">1</text><text x="62" y="29" text-anchor="end">1</text><text x="476" y="456" text-anchor="end" dx="-40" font-style="italic" fill="#b4d8f0">θₙ</text><text x="88" y="54" font-style="italic" fill="#b4d8f0">θₙ₊₁</text></g><line x1="76" y1="420" x2="476" y2="20" stroke="#a9a59c" stroke-width="2.5" stroke-dasharray="10 8"/><path d="M76,420 L76.7,418.7 L77.3,417.3 L78,416 L78.7,414.7 L79.3,413.3 L80,412 L80.7,410.7 L81.3,409.3 L82,408 L82.7,406.7 L83.3,405.3 L84,404 L84.7,402.7 L85.3,401.3 L86,400 L86.7,398.7 L87.3,397.3 L88,396 L88.7,394.7 L89.3,393.3 L90,392 L90.7,390.7 L91.3,389.3 L92,388 L92.7,386.7 L93.3,385.3 L94,384 L94.7,382.7 L95.3,381.3 L96,380 L96.7,378.7 L97.3,377.3 L98,376 L98.7,374.7 L99.3,373.3 L100,372 L100.7,370.7 L101.3,369.3 L102,368 L102.7,366.7 L103.3,365.3 L104,364 L104.7,362.7 L105.3,361.3 L106,360 L106.7,358.7 L107.3,357.3 L108,356 L108.7,354.7 L109.3,353.3 L110,352 L110.7,350.7 L111.3,349.3 L112,348 L112.7,346.7 L113.3,345.3 L114,344 L114.7,342.7 L115.3,341.3 L116,340 L116.7,338.7 L117.3,337.3 L118,336 L118.7,334.7 L119.3,333.3 L120,332 L120.7,330.7 L121.3,329.3 L122,328 L122.7,326.7 L123.3,325.3 L124,324 L124.7,322.7 L125.3,321.3 L126,320 L126.7,318.7 L127.3,317.3 L128,316 L128.7,314.7 L129.3,313.3 L130,312 L130.7,310.7 L131.3,309.3 L132,308 L132.7,306.7 L133.3,305.3 L134,304 L134.7,302.7 L135.3,301.3 L136,300 L136.7,298.7 L137.3,297.3 L138,296 L138.7,294.7 L139.3,293.3 L140,292 L140.7,290.7 L141.3,289.3 L142,288 L142.7,286.7 L143.3,285.3 L144,284 L144.7,282.7 L145.3,281.3 L146,280 L146.7,278.7 L147.3,277.3 L148,276 L148.7,274.7 L149.3,273.3 L150,272 L150.7,270.7 L151.3,269.3 L152,268 L152.7,266.7 L153.3,265.3 L154,264 L154.7,262.7 L155.3,261.3 L156,260 L156.7,258.7 L157.3,257.3 L158,256 L158.7,254.7 L159.3,253.3 L160,252 L160.7,250.7 L161.3,249.3 L162,248 L162.7,246.7 L163.3,245.3 L164,244 L164.7,242.7 L165.3,241.3 L166,240 L166.7,238.7 L167.3,237.3 L168,236 L168.7,234.7 L169.3,233.3 L170,232 L170.7,230.7 L171.3,229.3 L172,228 L172.7,226.7 L173.3,225.3 L174,224 L174.7,222.7 L175.3,221.3 L176,220 L176.7,218.7 L177.3,217.3 L178,216 L178.7,214.7 L179.3,213.3 L180,212 L180.7,210.7 L181.3,209.3 L182,208 L182.7,206.7 L183.3,205.3 L184,204 L184.7,202.7 L185.3,201.3 L186,200 L186.7,198.7 L187.3,197.3 L188,196 L188.7,194.7 L189.3,193.3 L190,192 L190.7,190.7 L191.3,189.3 L192,188 L192.7,186.7 L193.3,185.3 L194,184 L194.7,182.7 L195.3,181.3 L196,180 L196.7,178.7 L197.3,177.3 L198,176 L198.7,174.7 L199.3,173.3 L200,172 L200.7,170.7 L201.3,169.3 L202,168 L202.7,166.7 L203.3,165.3 L204,164 L204.7,162.7 L205.3,161.3 L206,160 L206.7,158.7 L207.3,157.3 L208,156 L208.7,154.7 L209.3,153.3 L210,152 L210.7,150.7 L211.3,149.3 L212,148 L212.7,146.7 L213.3,145.3 L214,144 L214.7,142.7 L215.3,141.3 L216,140 L216.7,138.7 L217.3,137.3 L218,136 L218.7,134.7 L219.3,133.3 L220,132 L220.7,130.7 L221.3,129.3 L222,128 L222.7,126.7 L223.3,125.3 L224,124 L224.7,122.7 L225.3,121.3 L226,120 L226.7,118.7 L227.3,117.3 L228,116 L228.7,114.7 L229.3,113.3 L230,112 L230.7,110.7 L231.3,109.3 L232,108 L232.7,106.7 L233.3,105.3 L234,104 L234.7,102.7 L235.3,101.3 L236,100 L236.7,98.7 L237.3,97.3 L238,96 L238.7,94.7 L239.3,93.3 L240,92 L240.7,90.7 L241.3,89.3 L242,88 L242.7,86.7 L243.3,85.3 L244,84 L244.7,82.7 L245.3,81.3 L246,80 L246.7,78.7 L247.3,77.3 L248,76 L248.7,74.7 L249.3,73.3 L250,72 L250.7,70.7 L251.3,69.3 L252,68 L252.7,66.7 L253.3,65.3 L254,64 L254.7,62.7 L255.3,61.3 L256,60 L256.7,58.7 L257.3,57.3 L258,56 L258.7,54.7 L259.3,53.3 L260,52 L260.7,50.7 L261.3,49.3 L262,48 L262.7,46.7 L263.3,45.3 L264,44 L264.7,42.7 L265.3,41.3 L266,40 L266.7,38.7 L267.3,37.3 L268,36 L268.7,34.7 L269.3,33.3 L270,32 L270.7,30.7 L271.3,29.3 L272,28 L272.7,26.7 L273.3,25.3 L274,24 L274.7,22.7 L275.3,21.3 M276,420 L276.7,418.7 L277.3,417.3 L278,416 L278.7,414.7 L279.3,413.3 L280,412 L280.7,410.7 L281.3,409.3 L282,408 L282.7,406.7 L283.3,405.3 L284,404 L284.7,402.7 L285.3,401.3 L286,400 L286.7,398.7 L287.3,397.3 L288,396 L288.7,394.7 L289.3,393.3 L290,392 L290.7,390.7 L291.3,389.3 L292,388 L292.7,386.7 L293.3,385.3 L294,384 L294.7,382.7 L295.3,381.3 L296,380 L296.7,378.7 L297.3,377.3 L298,376 L298.7,374.7 L299.3,373.3 L300,372 L300.7,370.7 L301.3,369.3 L302,368 L302.7,366.7 L303.3,365.3 L304,364 L304.7,362.7 L305.3,361.3 L306,360 L306.7,358.7 L307.3,357.3 L308,356 L308.7,354.7 L309.3,353.3 L310,352 L310.7,350.7 L311.3,349.3 L312,348 L312.7,346.7 L313.3,345.3 L314,344 L314.7,342.7 L315.3,341.3 L316,340 L316.7,338.7 L317.3,337.3 L318,336 L318.7,334.7 L319.3,333.3 L320,332 L320.7,330.7 L321.3,329.3 L322,328 L322.7,326.7 L323.3,325.3 L324,324 L324.7,322.7 L325.3,321.3 L326,320 L326.7,318.7 L327.3,317.3 L328,316 L328.7,314.7 L329.3,313.3 L330,312 L330.7,310.7 L331.3,309.3 L332,308 L332.7,306.7 L333.3,305.3 L334,304 L334.7,302.7 L335.3,301.3 L336,300 L336.7,298.7 L337.3,297.3 L338,296 L338.7,294.7 L339.3,293.3 L340,292 L340.7,290.7 L341.3,289.3 L342,288 L342.7,286.7 L343.3,285.3 L344,284 L344.7,282.7 L345.3,281.3 L346,280 L346.7,278.7 L347.3,277.3 L348,276 L348.7,274.7 L349.3,273.3 L350,272 L350.7,270.7 L351.3,269.3 L352,268 L352.7,266.7 L353.3,265.3 L354,264 L354.7,262.7 L355.3,261.3 L356,260 L356.7,258.7 L357.3,257.3 L358,256 L358.7,254.7 L359.3,253.3 L360,252 L360.7,250.7 L361.3,249.3 L362,248 L362.7,246.7 L363.3,245.3 L364,244 L364.7,242.7 L365.3,241.3 L366,240 L366.7,238.7 L367.3,237.3 L368,236 L368.7,234.7 L369.3,233.3 L370,232 L370.7,230.7 L371.3,229.3 L372,228 L372.7,226.7 L373.3,225.3 L374,224 L374.7,222.7 L375.3,221.3 L376,220 L376.7,218.7 L377.3,217.3 L378,216 L378.7,214.7 L379.3,213.3 L380,212 L380.7,210.7 L381.3,209.3 L382,208 L382.7,206.7 L383.3,205.3 L384,204 L384.7,202.7 L385.3,201.3 L386,200 L386.7,198.7 L387.3,197.3 L388,196 L388.7,194.7 L389.3,193.3 L390,192 L390.7,190.7 L391.3,189.3 L392,188 L392.7,186.7 L393.3,185.3 L394,184 L394.7,182.7 L395.3,181.3 L396,180 L396.7,178.7 L397.3,177.3 L398,176 L398.7,174.7 L399.3,173.3 L400,172 L400.7,170.7 L401.3,169.3 L402,168 L402.7,166.7 L403.3,165.3 L404,164 L404.7,162.7 L405.3,161.3 L406,160 L406.7,158.7 L407.3,157.3 L408,156 L408.7,154.7 L409.3,153.3 L410,152 L410.7,150.7 L411.3,149.3 L412,148 L412.7,146.7 L413.3,145.3 L414,144 L414.7,142.7 L415.3,141.3 L416,140 L416.7,138.7 L417.3,137.3 L418,136 L418.7,134.7 L419.3,133.3 L420,132 L420.7,130.7 L421.3,129.3 L422,128 L422.7,126.7 L423.3,125.3 L424,124 L424.7,122.7 L425.3,121.3 L426,120 L426.7,118.7 L427.3,117.3 L428,116 L428.7,114.7 L429.3,113.3 L430,112 L430.7,110.7 L431.3,109.3 L432,108 L432.7,106.7 L433.3,105.3 L434,104 L434.7,102.7 L435.3,101.3 L436,100 L436.7,98.7 L437.3,97.3 L438,96 L438.7,94.7 L439.3,93.3 L440,92 L440.7,90.7 L441.3,89.3 L442,88 L442.7,86.7 L443.3,85.3 L444,84 L444.7,82.7 L445.3,81.3 L446,80 L446.7,78.7 L447.3,77.3 L448,76 L448.7,74.7 L449.3,73.3 L450,72 L450.7,70.7 L451.3,69.3 L452,68 L452.7,66.7 L453.3,65.3 L454,64 L454.7,62.7 L455.3,61.3 L456,60 L456.7,58.7 L457.3,57.3 L458,56 L458.7,54.7 L459.3,53.3 L460,52 L460.7,50.7 L461.3,49.3 L462,48 L462.7,46.7 L463.3,45.3 L464,44 L464.7,42.7 L465.3,41.3 L466,40 L466.7,38.7 L467.3,37.3 L468,36 L468.7,34.7 L469.3,33.3 L470,32 L470.7,30.7 L471.3,29.3 L472,28 L472.7,26.7 L473.3,25.3 L474,24 L474.7,22.7 L475.3,21.3 M476,420" fill="none" stroke="#e4a884" stroke-width="5" stroke-linejoin="round"/><circle class="d0" cx="121.5" cy="374.5" r="9" fill="#b4d8f0"/><path class="d1" d="M121.5,374.5 L121.5,329 L167,329" fill="none" stroke="#b4d8f0" stroke-width="3.5" stroke-linejoin="round"/><path class="d2" d="M167,329 L167,238.1 L257.9,238.1" fill="none" stroke="#b4d8f0" stroke-width="3.5" stroke-linejoin="round"/><path class="d3" d="M257.9,238.1 L257.9,56.2 L439.8,56.2" fill="none" stroke="#b4d8f0" stroke-width="3.5" stroke-linejoin="round"/><path class="d4" d="M439.8,56.2 L439.8,92.3 L403.7,92.3" fill="none" stroke="#b4d8f0" stroke-width="3.5" stroke-linejoin="round"/><path class="d5" d="M403.7,92.3 L403.7,164.6 L331.4,164.6" fill="none" stroke="#b4d8f0" stroke-width="3.5" stroke-linejoin="round"/><path class="d6" d="M331.4,164.6 L331.4,309.3 L186.7,309.3" fill="none" stroke="#b4d8f0" stroke-width="3.5" stroke-linejoin="round"/><path class="d7" d="M186.7,309.3 L186.7,198.6 L297.4,198.6" fill="none" stroke="#b4d8f0" stroke-width="3.5" stroke-linejoin="round"/><path class="d8" d="M297.4,198.6 L297.4,377.1 L118.9,377.1" fill="none" stroke="#b4d8f0" stroke-width="3.5" stroke-linejoin="round"/></svg></div>
+<div class="col a4" style="width:480px;">
+<p class="eq" style="font-size:52px;"><i class="vin">θ</i> ↦ 2<i class="vin">θ</i> mod 1</p>
+<p class="lbl">Fold the circle by the distance to true, <i>d</i>(θ) = 2·dist(θ, 0), and doubling becomes the tent map: <i>d</i>(2θ) = τ(<i>d</i>(θ)).</p>
+<p class="cap">Above each point of the Chaotic Liar sits a pair of points of the circle.</p>
+<p><span class="lab ours">ours, novelty unchecked · proved on paper</span></p>
+</div>
+</div>
+<p class="src">math/CORE.md Prop 5.3 and 5.3a (remark-level) · Thm 5.1: the circle liar is revision theory plus a free phase (known)</p>
+<div class="vo" style="background:#3a3c43;color:#ece9e2;font:500 20px monospace;display:flex;align-items:center;justify-content:center;">narration ▶</div>
+
+</section>
+</body></html>

@@ -1,0 +1,7 @@
+
+== Part C: min ||Q||_inf, Q in Z[z], coeffs in {-1,0,1}, deg <= 9, Q(0)=1, |Q|>=1 on circle, 1..2 zeros inside ==
+  log||Q|| in [0.80472,0.80575]  min|Q|=1.0000  zeros inside=1  Q=[1, -1, -1]
+  log||Q|| in [0.80472,0.80575]  min|Q|=1.0000  zeros inside=1  Q=[1, 1, -1]
+  log||Q|| in [0.80472,0.80677]  min|Q|=1.0000  zeros inside=2  Q=[1, 0, -1, 0, -1]
+  log||Q|| in [0.80472,0.80677]  min|Q|=1.0000  zeros inside=2  Q=[1, 0, 1, 0, -1]
+  floor (1/2)log 3 = 0.549306;  B0 = 0.421799

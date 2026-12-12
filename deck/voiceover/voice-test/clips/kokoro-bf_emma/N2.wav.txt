@@ -1,0 +1,1 @@
+The lim-inf of a sub n, the lim-super of a sub n, the super of s, and a is congruent to b mod p.

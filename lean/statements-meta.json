@@ -1,0 +1,339 @@
+{
+  "_readme": "Hand-kept classification for STATEMENTS.md. side: 'Lib' = known mathematics we only formalize (cite the source), 'New' = this project's own argument or reading, 'Def' = definition (human audit), 'Sanity' = sanity check with no content. paper = where the statement is argued on paper. Every GodelMonodromy declaration needs an entry; scripts/statements.mjs fails on a missing one.",
+  "GodelMonodromy.liarRevision": {
+    "side": "Def",
+    "paper": "PROPOSAL.md §4"
+  },
+  "GodelMonodromy.no_bool_liar": {
+    "side": "Sanity",
+    "paper": "PROPOSAL.md §4; FINDINGS F119"
+  },
+  "GodelMonodromy.no_static_liar": {
+    "side": "Sanity",
+    "paper": "PROPOSAL.md §4; FINDINGS F119"
+  },
+  "GodelMonodromy.no_static_liar_circle": {
+    "side": "Sanity",
+    "paper": "PROPOSAL.md §4"
+  },
+  "GodelMonodromy.liar_revision_step": {
+    "side": "Sanity",
+    "paper": "PROPOSAL.md §4; review F7 (Thm 5.1 is this recursion)"
+  },
+  "GodelMonodromy.ProductLiar.f": {
+    "side": "Def",
+    "paper": "explore/MANDELBROT-LIAR.md Verdict"
+  },
+  "GodelMonodromy.ProductLiar.g": {
+    "side": "Def",
+    "paper": "explore/MANDELBROT-LIAR.md §2"
+  },
+  "GodelMonodromy.ProductLiar.A": {
+    "side": "Def",
+    "paper": "explore/MANDELBROT-LIAR.md §2"
+  },
+  "GodelMonodromy.ProductLiar.B": {
+    "side": "Def",
+    "paper": "explore/MANDELBROT-LIAR.md §2"
+  },
+  "GodelMonodromy.ProductLiar.ev": {
+    "side": "Def",
+    "paper": "explore/MANDELBROT-LIAR.md §2"
+  },
+  "GodelMonodromy.ProductLiar.conj": {
+    "side": "Lib",
+    "paper": "MANDELBROT-LIAR §1 (standard conjugacy to z²+c)"
+  },
+  "GodelMonodromy.ProductLiar.two_step": {
+    "side": "Lib",
+    "paper": "MANDELBROT-LIAR §2 (iii) (algebra)"
+  },
+  "GodelMonodromy.ProductLiar.f_fixed_iff": {
+    "side": "Lib",
+    "paper": "MANDELBROT-LIAR §2 (algebra)"
+  },
+  "GodelMonodromy.ProductLiar.boolean_cycle": {
+    "side": "New",
+    "paper": "MANDELBROT-LIAR Verdict (4): Boolean liar = basilica centre (reading)"
+  },
+  "GodelMonodromy.ProductLiar.f_mem": {
+    "side": "Lib",
+    "paper": "MANDELBROT-LIAR §2 (i)"
+  },
+  "GodelMonodromy.ProductLiar.g_mem": {
+    "side": "Lib",
+    "paper": "MANDELBROT-LIAR §2 (i)"
+  },
+  "GodelMonodromy.ProductLiar.f_anti": {
+    "side": "Lib",
+    "paper": "MANDELBROT-LIAR §2 (i)"
+  },
+  "GodelMonodromy.ProductLiar.f_strictAnti": {
+    "side": "Lib",
+    "paper": "MANDELBROT-LIAR §2 (i)"
+  },
+  "GodelMonodromy.ProductLiar.g_mono": {
+    "side": "Lib",
+    "paper": "MANDELBROT-LIAR §2 (i)"
+  },
+  "GodelMonodromy.ProductLiar.g_strictMono": {
+    "side": "Lib",
+    "paper": "MANDELBROT-LIAR §2 (i)"
+  },
+  "GodelMonodromy.ProductLiar.g_continuous": {
+    "side": "Lib",
+    "paper": "polynomial"
+  },
+  "GodelMonodromy.ProductLiar.ev_succ": {
+    "side": "Lib",
+    "paper": "unfolding"
+  },
+  "GodelMonodromy.ProductLiar.ev_mem": {
+    "side": "Lib",
+    "paper": "MANDELBROT-LIAR §2 (i)"
+  },
+  "GodelMonodromy.ProductLiar.ev_monotone_or_antitone": {
+    "side": "Lib",
+    "paper": "MANDELBROT-LIAR §2 (ii) (monotone interval maps)"
+  },
+  "GodelMonodromy.ProductLiar.even_converge": {
+    "side": "Lib",
+    "paper": "MANDELBROT-LIAR Verdict (1) (real quadratic family, c in [-1,0])"
+  },
+  "GodelMonodromy.ProductLiar.below_threshold": {
+    "side": "Lib",
+    "paper": "MANDELBROT-LIAR Verdict (2) (main cardioid, real slice)"
+  },
+  "GodelMonodromy.ProductLiar.above_threshold": {
+    "side": "Lib",
+    "paper": "MANDELBROT-LIAR Verdict (3) (period-2 bulb, real slice)"
+  },
+  "GodelMonodromy.ProductLiar.classical_liar_low": {
+    "side": "New",
+    "paper": "MANDELBROT-LIAR Verdict (4) (dynamics known; liar reading ours)"
+  },
+  "GodelMonodromy.ProductLiar.classical_liar_high": {
+    "side": "New",
+    "paper": "MANDELBROT-LIAR Verdict (4) (dynamics known; liar reading ours)"
+  },
+  "GodelMonodromy.TheoremJ.arc_estimate_m": {
+    "side": "New",
+    "paper": "explore/SN-ATTEMPT.md §3.1 (Lemma L via vendored LayerCake.observation); vendored mlgraham proof, per-arc cap"
+  },
+  "GodelMonodromy.TheoremJ.arc_estimate_theta_m": {
+    "side": "New",
+    "paper": "explore/SN-ATTEMPT.md §3.1 (Lemma L via vendored LayerCake.observation); vendored mlgraham proof, per-arc cap"
+  },
+  "GodelMonodromy.TheoremJ.arc_bound_m": {
+    "side": "New",
+    "paper": "explore/SN-ATTEMPT.md §3.1 (Lemma L via vendored LayerCake.observation); vendored mlgraham proof, per-arc cap"
+  },
+  "GodelMonodromy.TheoremJ.arc_bound_global_m": {
+    "side": "New",
+    "paper": "explore/SN-ATTEMPT.md §3.1 (Lemma L via vendored LayerCake.observation); vendored mlgraham proof, per-arc cap"
+  },
+  "GodelMonodromy.TheoremJ.total_bound_m": {
+    "side": "New",
+    "paper": "explore/SN-ATTEMPT.md §3.1 (Lemma L via vendored LayerCake.observation); vendored mlgraham proof, per-arc cap"
+  },
+  "GodelMonodromy.TheoremJ.exists_arc_of_turn": {
+    "side": "Lib",
+    "paper": "bookkeeping (arcs cover the circle)"
+  },
+  "GodelMonodromy.TheoremJ.integral_gInt_turn": {
+    "side": "Lib",
+    "paper": "SN-ATTEMPT §2 (J0), mean value property; vendored log_norm_nonneg as an equality"
+  },
+  "GodelMonodromy.TheoremJ.theorem_J": {
+    "side": "New",
+    "paper": "explore/SN-ATTEMPT.md §3.2 Theorem J"
+  },
+  "GodelMonodromy.He.cauchyMat": {
+    "side": "Def",
+    "paper": "lean/HE-LEG.md how-the-proof-goes step 4 (Cauchy determinant, Hermitian form; classical)"
+  },
+  "GodelMonodromy.He.det_elim": {
+    "side": "Lib",
+    "paper": "lean/HE-LEG.md how-the-proof-goes steps 1-2 (Schur complement, matrix determinant lemma; standard linear algebra)"
+  },
+  "GodelMonodromy.He.det_eq_mul_det_schur": {
+    "side": "Lib",
+    "paper": "lean/HE-LEG.md how-the-proof-goes steps 1-2 (Schur complement, matrix determinant lemma; standard linear algebra)"
+  },
+  "GodelMonodromy.He.elim": {
+    "side": "Def",
+    "paper": "lean/HE-LEG.md how-the-proof-goes steps 1-2 (Schur complement, matrix determinant lemma; standard linear algebra)"
+  },
+  "GodelMonodromy.He.elim_mul_apply": {
+    "side": "Lib",
+    "paper": "lean/HE-LEG.md how-the-proof-goes steps 1-2 (Schur complement, matrix determinant lemma; standard linear algebra)"
+  },
+  "GodelMonodromy.He.elim_mul_succ_zero": {
+    "side": "Lib",
+    "paper": "lean/HE-LEG.md how-the-proof-goes steps 1-2 (Schur complement, matrix determinant lemma; standard linear algebra)"
+  },
+  "GodelMonodromy.He.exists_root_pow_ge_two": {
+    "side": "Lib",
+    "paper": "lean/HE-LEG.md; He, Zenodo 24225091 (Nov 2026), Corollary 4.3"
+  },
+  "GodelMonodromy.He.exists_root_pow_ge_two_of_not_unit": {
+    "side": "Lib",
+    "paper": "lean/HE-LEG.md; He, Zenodo 24225091 (Nov 2026), Corollary 4.3"
+  },
+  "GodelMonodromy.He.he_det_lemma": {
+    "side": "Lib",
+    "paper": "lean/HE-LEG.md; He, Zenodo 24225091 (Nov 2026), Lemma 2.1"
+  },
+  "GodelMonodromy.He.he_inequality": {
+    "side": "Lib",
+    "paper": "lean/HE-LEG.md; He, Zenodo 24225091 (Nov 2026), Theorem 1.1"
+  },
+  "GodelMonodromy.He.he_inequality_finset": {
+    "side": "Lib",
+    "paper": "lean/HE-LEG.md; He, Zenodo 24225091 (Nov 2026), Theorem 1.1"
+  },
+  "GodelMonodromy.He.he_inequality_of_injective": {
+    "side": "Lib",
+    "paper": "lean/HE-LEG.md; He, Zenodo 24225091 (Nov 2026), Theorem 1.1"
+  },
+  "GodelMonodromy.He.he_inequality_of_injective_of_ne_one": {
+    "side": "Lib",
+    "paper": "lean/HE-LEG.md; He, Zenodo 24225091 (Nov 2026), Theorem 1.1"
+  },
+  "GodelMonodromy.He.house_ge_of_not_reciprocal": {
+    "side": "Lib",
+    "paper": "lean/HE-LEG.md; He, Zenodo 24225091 (Nov 2026), Corollary 4.3"
+  },
+  "GodelMonodromy.He.house_pow_ge_two": {
+    "side": "Lib",
+    "paper": "lean/HE-LEG.md; He, Zenodo 24225091 (Nov 2026), Corollary 4.3"
+  },
+  "GodelMonodromy.He.isHermitian_cauchyMat": {
+    "side": "Lib",
+    "paper": "lean/HE-LEG.md how-the-proof-goes step 4 (Cauchy determinant, Hermitian form; classical)"
+  },
+  "GodelMonodromy.He.isHermitian_schur": {
+    "side": "Lib",
+    "paper": "lean/HE-LEG.md how-the-proof-goes steps 1-2 (Schur complement, matrix determinant lemma; standard linear algebra)"
+  },
+  "GodelMonodromy.He.norm_det_cauchyMat": {
+    "side": "Lib",
+    "paper": "lean/HE-LEG.md how-the-proof-goes step 4 (Cauchy determinant, Hermitian form; classical)"
+  },
+  "GodelMonodromy.He.norm_det_le_norm_det_add_rankOne": {
+    "side": "Lib",
+    "paper": "lean/HE-LEG.md how-the-proof-goes steps 1-2 (Schur complement, matrix determinant lemma; standard linear algebra)"
+  },
+  "GodelMonodromy.He.norm_det_vandermonde_mul": {
+    "side": "Lib",
+    "paper": "lean/HE-LEG.md (helper; standard)"
+  },
+  "GodelMonodromy.He.norm_one_sub_mul_conj": {
+    "side": "Lib",
+    "paper": "lean/HE-LEG.md (helper; standard)"
+  },
+  "GodelMonodromy.He.norm_one_sub_mul_conj_comm": {
+    "side": "Lib",
+    "paper": "lean/HE-LEG.md (helper; standard)"
+  },
+  "GodelMonodromy.He.not_reciprocal_of_coeff_zero": {
+    "side": "Lib",
+    "paper": "lean/HE-LEG.md; He, Zenodo 24225091 (Nov 2026), Corollary 4.3"
+  },
+  "GodelMonodromy.He.one_le_norm_one_add": {
+    "side": "Lib",
+    "paper": "lean/HE-LEG.md how-the-proof-goes steps 1-2 (Schur complement, matrix determinant lemma; standard linear algebra)"
+  },
+  "GodelMonodromy.He.posSemidef_schur": {
+    "side": "Lib",
+    "paper": "lean/HE-LEG.md how-the-proof-goes steps 1-2 (Schur complement, matrix determinant lemma; standard linear algebra)"
+  },
+  "GodelMonodromy.He.schur": {
+    "side": "Def",
+    "paper": "lean/HE-LEG.md how-the-proof-goes steps 1-2 (Schur complement, matrix determinant lemma; standard linear algebra)"
+  },
+  "GodelMonodromy.He.stein": {
+    "side": "Def",
+    "paper": "lean/HE-LEG.md (helper; standard)"
+  },
+  "GodelMonodromy.He.stein_cauchyMat_eq": {
+    "side": "Lib",
+    "paper": "lean/HE-LEG.md step 5; He, Zenodo 24225091 (Nov 2026), identity (8)"
+  },
+  "GodelMonodromy.SchinzelZassenhaus.he_product_ineq": {
+    "side": "Lib",
+    "paper": "lean/HE-LEG.md; He, Zenodo 24225091 (Nov 2026), Theorem 1.1; frozen in Challenge/DoubledSZ.lean"
+  },
+  "GodelMonodromy.SchinzelZassenhaus.house_ge_of_not_reciprocal": {
+    "side": "Lib",
+    "paper": "lean/HE-LEG.md; He, Zenodo 24225091 (Nov 2026), Corollary 4.3; frozen in Challenge/DoubledSZ.lean"
+  },
+  "GodelMonodromy.SchinzelZassenhaus.house_ge_of_not_unit": {
+    "side": "Lib",
+    "paper": "lean/HE-LEG.md; He, Zenodo 24225091 (Nov 2026), Corollary 4.3; frozen in Challenge/DoubledSZ.lean"
+  },
+  "GodelMonodromy.TheoremR.mfun": {
+    "side": "Def",
+    "paper": "explore/NEXT-TARGET.md §1 (Theorem R numerics at λ = 4); explore/SN-ATTEMPT.md §3.5; lean/ASSEMBLY.md"
+  },
+  "GodelMonodromy.TheoremR.intervalIntegrable_m": {
+    "side": "Lib",
+    "paper": "explore/NEXT-TARGET.md §1 (Theorem R numerics at λ = 4); explore/SN-ATTEMPT.md §3.5; lean/ASSEMBLY.md (elementary calculus)"
+  },
+  "GodelMonodromy.TheoremR.integrand_nonneg": {
+    "side": "Lib",
+    "paper": "explore/NEXT-TARGET.md §1 (Theorem R numerics at λ = 4); explore/SN-ATTEMPT.md §3.5; lean/ASSEMBLY.md (elementary calculus)"
+  },
+  "GodelMonodromy.TheoremR.integrand_le_pi": {
+    "side": "Lib",
+    "paper": "explore/NEXT-TARGET.md §1 (Theorem R numerics at λ = 4); explore/SN-ATTEMPT.md §3.5; lean/ASSEMBLY.md (elementary calculus)"
+  },
+  "GodelMonodromy.TheoremR.mfun_mono": {
+    "side": "Lib",
+    "paper": "explore/NEXT-TARGET.md §1 (Theorem R numerics at λ = 4); explore/SN-ATTEMPT.md §3.5; lean/ASSEMBLY.md (elementary calculus)"
+  },
+  "GodelMonodromy.TheoremR.mfun_le_pi_mul": {
+    "side": "Lib",
+    "paper": "explore/NEXT-TARGET.md §1 (Theorem R numerics at λ = 4); explore/SN-ATTEMPT.md §3.5; lean/ASSEMBLY.md (elementary calculus)"
+  },
+  "GodelMonodromy.TheoremR.mfun_le_pi_log_two": {
+    "side": "Lib",
+    "paper": "explore/NEXT-TARGET.md §1 (Theorem R numerics at λ = 4); explore/SN-ATTEMPT.md §3.5; lean/ASSEMBLY.md (elementary calculus)"
+  },
+  "GodelMonodromy.TheoremR.sin_ge_chord": {
+    "side": "Lib",
+    "paper": "explore/NEXT-TARGET.md §1 (Theorem R numerics at λ = 4); explore/SN-ATTEMPT.md §3.5; lean/ASSEMBLY.md (elementary calculus)"
+  },
+  "GodelMonodromy.TheoremR.arcsin_le_third_pi_mul": {
+    "side": "Lib",
+    "paper": "explore/NEXT-TARGET.md §1 (Theorem R numerics at λ = 4); explore/SN-ATTEMPT.md §3.5; lean/ASSEMBLY.md (elementary calculus)"
+  },
+  "GodelMonodromy.TheoremR.mfun_half_le": {
+    "side": "Lib",
+    "paper": "explore/NEXT-TARGET.md §1 (Theorem R numerics at λ = 4); explore/SN-ATTEMPT.md §3.5; lean/ASSEMBLY.md (elementary calculus)"
+  },
+  "GodelMonodromy.TheoremR.log_four_thirds_gt": {
+    "side": "Lib",
+    "paper": "explore/NEXT-TARGET.md §1 (Theorem R numerics at λ = 4); explore/SN-ATTEMPT.md §3.5; lean/ASSEMBLY.md (elementary calculus)"
+  },
+  "GodelMonodromy.TheoremR.budget_pair": {
+    "side": "New",
+    "paper": "explore/NEXT-TARGET.md §1 (Theorem R numerics at λ = 4); explore/SN-ATTEMPT.md §3.5; lean/ASSEMBLY.md"
+  },
+  "GodelMonodromy.TheoremR.budget_circle": {
+    "side": "New",
+    "paper": "explore/NEXT-TARGET.md §1 (Theorem R numerics at λ = 4); explore/SN-ATTEMPT.md §3.5; lean/ASSEMBLY.md"
+  },
+  "GodelMonodromy.TheoremR.mfun_le_of_half_le": {
+    "side": "Lib",
+    "paper": "explore/NEXT-TARGET.md §1; lean/ASSEMBLY.md Stage 2c (elementary calculus)"
+  },
+  "GodelMonodromy.TheoremR.budget_pair_95": {
+    "side": "New",
+    "paper": "explore/NEXT-TARGET.md §1; lean/ASSEMBLY.md Stage 2c"
+  },
+  "GodelMonodromy.TheoremR.budget_circle_95": {
+    "side": "New",
+    "paper": "explore/NEXT-TARGET.md §1; lean/ASSEMBLY.md Stage 2c"
+  }
+}

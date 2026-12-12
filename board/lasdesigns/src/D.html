@@ -1,0 +1,50 @@
+<style>
+#tree{position:relative;overflow:hidden}
+svg{display:block}
+.lab{position:absolute;display:flex;gap:5px;align-items:center;font-size:12px;white-space:nowrap;transform:translateY(-50%);background:#ffffffd0;padding:0 3px;border-radius:5px}
+.lab .sub{max-width:260px}
+.tl{position:absolute;left:0;font-size:10px;color:var(--text-muted);transform:translateY(-50%)}
+</style>
+<div class="tb"><button id="lgb"><i class="ti ti-info-circle"></i> Legend</button><span class="sp"></span><span style="color:var(--text-muted)">now at the top · each agent branches off the session that started or forked it</span></div>
+<div class="lg" id="lg"></div>
+<div id="ns"></div>
+<div id="tree"></div>
+<div class="ctl" id="ctl"></div>
+<script>
+function draw() {
+  const u = U(), [a] = win(u), PXM = CLK.W ? Math.max(2.2, 600 / CLK.W) : 1.6, Y = (t) => 14 + (u - t) / 60e3 * PXM, H = Y(a) + 10;
+  $("ns").innerHTML = needStrip(u);
+  const ss = SES.filter((s) => s.first <= u && (s.last >= a || stateAt(s, u) !== "idle"));
+  const by = new Map(ss.map((s) => [s.id, s]));
+  // column per session, reused when free; children right of their parent
+  const order = ss.slice().sort((p, q) => (p.orch === q.orch ? p.first - q.first : p.orch ? -1 : 1)), col = new Map(), busy = [];
+  for (const s of order) { const p = s.parent && by.get(s.parent), min = p ? (col.get(p.id) ?? 0) + 1 : 0; let c = min; while (busy[c] != null && busy[c] > s.first - 5 * 60e3) c++; col.set(s.id, c); busy[c] = Math.max(s.last, stateAt(s, u) !== "idle" ? u : s.last); }
+  const CW = 26, X0 = 46, cx = (s) => X0 + col.get(s.id) * CW, ncol = Math.max(...col.values()) + 1;
+  let g = "";
+  const tstep = CLK.W && CLK.W <= 60 ? 10 : 30; for (let t = Math.ceil(a / (tstep * 60e3)) * tstep * 60e3; t <= u; t += tstep * 60e3) g += `<line x1="40" x2="100%" y1="${Y(t)}" y2="${Y(t)}" stroke="#eeeeef"/>`;
+  let labs = "";
+  for (let t = Math.ceil(a / (tstep * 60e3)) * tstep * 60e3; t <= u; t += tstep * 60e3) labs += `<span class="tl mono" style="top:${Y(t)}px">${hm(t)}</span>`;
+  for (const s of order) {
+    const x = cx(s), y0 = Y(Math.max(s.first, a)), y1 = Y(Math.min(u, stateAt(s, u) === "idle" || stateAt(s, u) === "failed" ? s.last : u)), p = s.parent && by.get(s.parent);
+    if (p && s.first >= a) { const px = cx(p), py = Y(s.first); g += `<path d="M${px} ${py} C ${px} ${py - 14}, ${x} ${py + 4}, ${x} ${py - 12}" stroke="${tc(s.topic)}" stroke-width="1.5" fill="none"${s.via === "fork" ? ' stroke-dasharray="4 3"' : ""}/>`; }
+    g += `<line x1="${x}" x2="${x}" y1="${y0}" y2="${y1}" stroke="#d9d9dc" stroke-width="2"/>`;
+    const Hh = s.hist.filter((h) => h[0] <= u);
+    Hh.forEach((h, i) => { const q = i + 1 < Hh.length ? Hh[i + 1][0] : u; if (q < a) return; if (h[1] === "working" || h[1] === "asking") g += `<line x1="${x}" x2="${x}" y1="${Y(Math.max(h[0], a))}" y2="${Y(q)}" stroke="${h[1] === "asking" ? "#b91c1c" : "#2563eb"}" stroke-width="6" stroke-linecap="round"><title>${h[1] === "asking" ? "asked you" : "working"} ${hm(h[0])}–${hm(q)}</title></line>`; });
+    s.gaps.forEach((gg) => { if (gg[1] > a && gg[0] < u) g += `<line x1="${x}" x2="${x}" y1="${Y(Math.max(gg[0], a))}" y2="${Y(Math.min(gg[1], u))}" stroke="#fff" stroke-width="3" stroke-dasharray="2 3"/>`; });
+    for (const pr of promptsOf(s, u)) if (pr.t >= a) g += `<path d="M${x - 9} ${Y(pr.t) - 5} L${x - 3} ${Y(pr.t)} L${x - 9} ${Y(pr.t) + 5} Z" fill="#1f1e1d"><title>${hm(pr.t)} · ${esc(pr.text)}</title></path>`;
+    for (const e of eventsOf(s, u)) if (e.t >= a) g += `<circle cx="${x}" cy="${Y(e.t)}" r="4.5" fill="#fff" stroke="${SS[e.status][1]}" stroke-width="2"><title>${hm(e.t)} ${esc(AR[e.artifact].name)}: ${esc(e.note)}</title></circle>`;
+    if (stateAt(s, u) === "failed") g += `<text x="${x}" y="${y1 + 4}" text-anchor="middle" font-size="12" fill="#3f3f46">×</text>`;
+    const ly = Math.max(10, Math.min(H - 10, Y(Math.min(u, stateAt(s, u) === "idle" ? s.last : u))));
+    const k = stateAt(s, u);
+    labs += `<span class="lab" style="left:${X0 + ncol * CW + 6}px;top:${ly}px">${agName(s)}${k !== "idle" ? pill(k) : ""}<span class="sub">${esc(doingOf(s, u))}</span></span>`;
+    g += `<line x1="${x + 4}" x2="${X0 + ncol * CW + 4}" y1="${ly}" y2="${ly}" stroke="${tc(s.topic)}" stroke-opacity=".35" stroke-dasharray="1 3"/>`;
+  }
+  // labels never overlap: push them down in order
+  $("tree").innerHTML = `<svg width="100%" height="${H}">${g}</svg>` + labs;
+  const L = [...$("tree").querySelectorAll(".lab")].sort((p, q) => parseFloat(p.style.top) - parseFloat(q.style.top)); let last = -99;
+  for (const e of L) { let y = parseFloat(e.style.top); if (y < last + 22) { y = last + 22; e.style.top = y + "px"; } last = y; }
+  $("tree").style.height = Math.max(H, last + 14) + "px";
+}
+legend("lgb", "lg", () => [`<span><i class="sw" style="background:#2563eb;height:6px"></i>working</span>`, `<span><i class="sw" style="background:#b91c1c;height:6px"></i>needs you</span>`, `<span><i class="sw" style="height:2px;background:#d9d9dc"></i>idle</span>`, `<span>solid curve: started by · dashed curve: forked from</span>`, `<span>▶ your prompt to that agent</span>`, `<span><i class="ti ti-circle-plus" style="color:#245fb0"></i> ring: an artifact created or changed (colour = status)</span>`, ...LEG_TOPIC()]);
+ctl("ctl", draw); draw();
+</script>

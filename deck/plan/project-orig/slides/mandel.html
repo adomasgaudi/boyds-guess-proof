@@ -1,0 +1,18 @@
+<section id="mandel" class="dark" data-transition="fade">
+<img src="/_blob/a47c2dbfbebdf7f04cb45c36bb7def8a" alt="The Mandelbrot set with an orange segment from c = 0 to c = −1 marking the doubled liar’s parameter, insets for the classical liar and the truth-teller, and below it the bifurcation diagram of where the revision sequence settles" style="position:absolute; left:128px; top:128px; width:672px; height:824px; object-fit:contain; border-radius:6px;">
+<div class="col" style="margin-left:744px; width:920px; gap:28px;">
+<div class="head">
+<p class="eyebrow">Off the circle · the best result so far</p>
+<h2 style="width:920px;">The doubled liar is z² + c</h2>
+</div>
+<p style="font-size:28px;">Liar that mentions itself twice, with product “and” and not(x) = 1 − x:</p>
+<p class="math" style="color:#4aa8e0;">x ↦ 1 − p·x²   →   z = −p·x   →   z ↦ z² + c,  c = −p</p>
+<div class="card">
+<p class="tag">Theorem A · checked in Lean</p>
+<p style="font-size:26px;">p ≤ ¾: revision settles on one consistent value.<br>¾ &lt; p ≤ 1: it settles into a 2-cycle.<br>p = 1: the cycle is 0, 1, 0, 1: true/false flipping, at the centre of the Mandelbrot set’s period-2 bulb.</p>
+</div>
+<p class="small" style="width:640px;">Left: orange segment = this family inside the Mandelbrot set. Bottom strip: where revision settles; shaded band = real truth values.</p>
+</div>
+<img class="vo" src="/_blob/4323997f9b716f2f1dc9e33fc9648d22" data-video="/_blob/4883eafaccb72c810dde0b25cb0b14a6" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+<aside>Then the project left the circle, and found its prettiest result. Take a liar that mentions itself twice: “it is not the case that p, and I am true, and I am true”, where “and” multiplies values and “not” is one minus x. One round of revision maps x to one minus p times x squared. Substitute z equals minus p times x, and this becomes z goes to z squared plus c, with c equal to minus p: the map that defines the Mandelbrot set. The project proved in Lean exactly what revision does for every p between zero and one. Up to three quarters, it settles on one consistent value. Above three quarters, it falls into a two-cycle. And at p equals one, the classical liar, the cycle is zero, one, zero, one, at the centre of the Mandelbrot set’s period-two bulb. Honesty matters here: the dynamics are textbook, the core link was published by Patrick Grim in 1993, and the parabola only appears because multiplying two copies of the same sentence is a choice of logic.</aside>
+</section>

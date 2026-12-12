@@ -1,0 +1,151 @@
+[56] POST DRAFT 2 · post/POST-DRAFT-2.md · for mathematicians
+[72] LinkedIn post draft 2: a conjecture that would raise Dimitrov’s constant
+[74] STATUSComplete draft, version 3v3: proof attempt’s verdict and (S_n) added
+[70] POSTED?No, not posted anywherefor your review; draft 1 stays beside it
+[40] LAST UPDATED2026-12-08 18:18Vilnius time
+[80] THE MATHConjecture, unprovedproof attempt stuck; special cases proved, unchecked
+[31] [Your name]draft 2 · not posted
+[162] A conjectured two-length hedgehog inequality would raise the constant in Dimitrov's Schinzel–Zassenhaus theorem from (log 2)/4 to ½·log((√17 − 1)/2). Is it known?
+[395] Where this came from: my first prompt to Claude was to prove Gödel's incompleteness theorem false using "the looping, rotational aspect of imaginary numbers". That was wrong, and the agents said so. But following what was true (self-reference as dynamics on the circle, then Mahler measure and Lehmer's problem) led, a few steps later, to Dimitrov's theorem, and to a concrete question about it.
+[267] The theorem. Dimitrov (2019, Annals) proved the Schinzel–Zassenhaus conjecture: if α is an algebraic integer of degree n and not a root of unity, its house (the largest modulus of a conjugate) satisfies house(α) ≥ 2^(1/(4n)), i.e. n·log house(α) ≥ (log 2)/4 ≈ 0.1733.
+[481] Where the constant comes from. The series √(P₂P₄) (P_m has the roots αᵢ^m) has integer coefficients in 1/X, because P₄ ≡ P₂ mod 4. It is single-valued off a hedgehog K: 2n radial spikes [0, αᵢ²] and [0, αᵢ⁴]. By Bertrandias's criterion, if the transfinite diameter d(K) < 1 the series is rational, and then α is a root of unity. Dubinin's theorem bounds the hedgehog: d(K) ≤ (max|spike|^(2n)/4)^(1/(2n)) ≤ R⁴·4^(−1/(2n)), with R = house(α). That is < 1 exactly when R < 2^(1/(4n)).
+[142] The one lossy step. Dubinin's bound charges every spike at the longest length R⁴. But n of the 2n spikes go to αᵢ² and have length at most R².
+[209] Conjecture A (two-length Dubinin). A hedgehog with n spikes of length ≤ a and n spikes of length ≤ b, in arbitrary directions, has d(K) ≤ ((aⁿ + bⁿ)/4)^(1/n), with equality for the alternating regular 2n-star.
+[669] What it would imply. With a = R⁴ and b = R², d(K) < 1 iff t² + t < 4, where t = R^(2n). So every non-root-of-unity would have house(α) ≥ ((√17 − 1)/2)^(1/(2n)): c = 0.2228 instead of 0.1733 (+28.6%). For odd n, points of modulus R can be placed so that K is exactly the alternating star, so no argument that uses only |αᵢ| ≤ R can do better (those points need not be the conjugates of an actual algebraic integer). The same inequality would also give 0.4457 for reciprocal α with no conjugates on the unit circle, slightly above Pritsker's 0.4407 (2021). The constant only binds for reciprocal α with conjugates on |z| = 1; Smyth already covers the non-reciprocal case.
+[1548] The evidence.• Proved: equality for the alternating star (z ↦ zⁿ maps it onto the segment [−bⁿ, aⁿ], capacity (aⁿ + bⁿ)/4), and the chain from Conjecture A to the constant has no other gap (checked against the paper by a second agent).• Proved on paper by one AI agent, not yet checked by anyone else: Conjecture A for n = 1; for every configuration whose 2n directions form a regular 2n-gon, with any choice of which n spikes are long; and for a wider family of "profile path" configurations, all via Dubinin's dissymmetrization. The same write-up proves an obstruction: dissymmetrizing the alternating star can only produce configurations in which every long spike is at least π/n from every short spike, so neither that method nor polarization reaches the configurations near the extremal star, which are exactly the ones Dimitrov's constant needs. None of this improves the constant.• Computed, two independent solvers: a boundary-element solver (n = 2, 3, and two length ratios at n = 4) and an exact conformal-map solver for radial-slit hedgehogs. The exact search has finished for n = 1 to 3 (six length ratios, every cyclic order of long and short spikes): worst ratio of best capacity found to the formula 1 + 6.7·10⁻¹³, i.e. none above it. n = 4 to 6 are still running. Where the search has run, the maximiser is the alternating star and clustered orders stay strictly below.• Not established: Conjecture A in general, and so any improvement of the constant. The numerics are local searches, finished up to n = 3. Nothing here is in Lean.
+[627] The open question, exactly. Through the exterior Schwarz–Christoffel map, Conjecture A is equivalent to a circle inequality (S_n). Take 2n points z_j on the unit circle with weights q_j > 0 summing to 2n, and H(u) = ∏|e^(iu) − z_j|^(q_j). The points cut the circle into 2n arcs. Claim: for every split of these arcs into two groups of n, (max of H over the first group) + (max of H over the second group) ≥ 4. With a single group this is the Konyagin–Lev inequality max H ≥ 2, which a public Lean proof of Dimitrov's theorem uses; n = 1 is proved. What is missing is a comparison that lets short spikes slide towards long ones.
+[509] Is it known? We did not find Conjecture A or (S_n) in Dimitrov, Pritsker, van Ittersum–Ringeling–Zudilin (2022), Betsakos–Solynin–Vuorinen, Dubinin's 1984 paper, his 1994 survey, or Akhmedzyanova–Dubinin (1999), and no improvement of (log 2)/4 since 2019 turned up. Still unread: Dubinin's 2014 book (§4.4) and his 2018 chapter "Some unsolved problems about condenser capacities on the plane". If you know Dubinin's work, or recognise (S_n): is it known, an exercise, or false? I would genuinely like to know.
+[300] Cost so far, approximately: about 2.7 million output tokens (about 550 million counting cached re-reads), from the session logs. On my €200-a-month subscription that was about 5% of one week's usage limit at 17:10 Vilnius time, when the project stood at 1.9 million output tokens; it has grown since.
+[62] SCHINZEL–ZASSENHAUS · DIMITROV’S CONSTANT · AN OPEN CONJECTURE
+[45] Every spike is charged at the longest length.
+[30] Half of them are much shorter.
+[90] Dimitrov 2019: house(α) ≥ 2^(1/(4n)) unless α is a root of unity. All panels are computed.
+[31] A · The hedgehog of an actual α
+[43] Lehmer’s polynomial: n = 10, house 1.17628,
+[48] 8 of 10 conjugates on |z| = 1 (the binding case)
+[27] spikes to αᵢ⁴ (length ≤ R⁴)
+[27] spikes to αᵢ² (length ≤ R²)
+[31] conjugates αᵢ · dashed: |z| = 1
+[42] computed d(K) = 1.049 (≥ 1, as it must be)
+[42] bounds: Dubinin 1.786 · Conjecture A 1.673
+[43] B · The extremal shape: an alternating star
+[50] 5 long spikes (a) between 5 short ones (b = 0.72a)
+[34] z ↦ z⁵ folds it onto one segment ↓
+[1] 0
+[3] −b⁵
+[2] a⁵
+[54] segment capacity = length/4, so d(star)⁵ = (a⁵ + b⁵)/4
+[52] Conjecture A: no arrangement of the lengths beats it
+[50] C · Best capacity found vs the conjectured formula
+[101] n spikes of length 1 and n of length b, all directions free; exact conformal-map solver, local search
+[3] 0.5
+[3] 0.6
+[3] 0.7
+[3] 0.8
+[1] 0
+[3] 0.5
+[1] 1
+[16] b (short / long)
+[35] Dubinin (longest spike only), n = 2
+[35] Dubinin (longest spike only), n = 3
+[25] n = 2: ((1 + b²)/4)^(1/2)
+[25] n = 3: ((1 + b³)/4)^(1/3)
+[52] squares: best found, alternating order: on the curve
+[5] 0.990
+[5] 0.995
+[5] 1.000
+[11] the formula
+[1] 0
+[3] 0.5
+[1] 1
+[16] b (short / long)
+[44] best found ÷ formula, clustered order aa…bb…
+[63] clustered orders stay strictly below (n = 2 blue, n = 3 orange)
+[40] D · The constant c in house(α) ≥ e^(c/n)
+[88] filled: proved · hollow: would follow from Conjecture A · grey: only for a subclass of α
+[3] 0.2
+[3] 0.3
+[3] 0.4
+[27] 0.1733 Dimitrov 2019, all α
+[24] 0.2228 if Conj. A, all α
+[24] 0.2812 Smyth, non-recip.
+[27] 0.3096 Dubickas, non-recip.
+[39] 0.4407 Pritsker, recip. no circle roots
+[29] 0.4457 if Conj. A, same class
+[107] The binding case is reciprocal α with conjugates on |z| = 1 (like Lehmer’s): there only (log 2)/4 is known.
+[10] 2026-12-08
+[71] 36 maximisations · 17-spike capacity solve · worst max/formula 1.000000
+[341] WHY THIS LEAD REPLACES DRAFT 1 Draft 1 (the Mandelbrot liar) is known mathematics in new words. This is a precise conjecture that, if true, improves a recent Annals theorem, and nobody we could read states it. It is also more fragile: unproved, and the two likeliest sources were not read. Written for mathematicians, not a general audience.
+[21] HOW SURE EACH PART IS
+[177] ProvedWhere (log 2)/4 comes from; equality for the alternating star; Conjecture A ⇒ c = 0.2228 with no other gap (checked against the paper). DIMITROV-CONSTANT-CHECK.md (1), (3)
+[176] ComputedExact search finished for n = 1–3, all orders: worst ratio 1 + 6.7·10⁻¹³ (n = 4–6 still running). This figure: 36 more maximisations for n = 2, 3, worst ratio 1.000000.
+[221] Proved by one agent, not yet checkedn = 1; any regular 2n-gon of directions; profile-path families; the obstruction (Thm 5): Dubinin’s method cannot reach configurations near the extremal star. explore/TWO-LENGTH-PROOF.md
+[158] Conjecture, unprovedConjecture A in general, equivalently the circle inequality (S_n), and so any improvement of the constant. Proof attempt’s verdict: stuck.
+[170] Not checkedWhether Dubinin 2014 §4.4 or the 2018 chapter already contains it (login-walled; his 1984 paper, 1994 survey and the 1999 paper were read). Nothing is in Lean.
+[238] WEAKEST CLAIM “Nobody we could read states it.” The two likeliest sources are unread, and Akhmedzyanova–Dubinin 1999 was read with damaged text. The conjecture itself could fail at larger n; the exact search has finished only up to n = 3.
+[27] WHAT WOULD MAKE IT STRONGER
+[101] Someone with library access reads Dubinin 2014 §4.4 and the 2018 chapter, or asks Dubinin or Solynin.
+[83] A proof or counterexample of (S_n), and an independent check of the partial proofs.
+[103] The exact search for n = 4 to 6 finishing, and the check file’s worst-ratio number and table filled in.
+[65] Refresh the cost and the weekly-window share just before posting.
+[175] FILES post/POST-DRAFT-2.mdpost/dimitrov-figure.js → .svgpost/dimitrov-figure.facts.jsonexplore/DIMITROV-CONSTANT.md, -CHECK.mdexplore/PRIOR-ART-2.mdexplore/TWO-LENGTH-PROOF.md
+[90] THE VISUAL AT FULL SIZE · computed by post/dimitrov-figure.js with the solvers in explore/
+[62] SCHINZEL–ZASSENHAUS · DIMITROV’S CONSTANT · AN OPEN CONJECTURE
+[45] Every spike is charged at the longest length.
+[30] Half of them are much shorter.
+[90] Dimitrov 2019: house(α) ≥ 2^(1/(4n)) unless α is a root of unity. All panels are computed.
+[31] A · The hedgehog of an actual α
+[43] Lehmer’s polynomial: n = 10, house 1.17628,
+[48] 8 of 10 conjugates on |z| = 1 (the binding case)
+[27] spikes to αᵢ⁴ (length ≤ R⁴)
+[27] spikes to αᵢ² (length ≤ R²)
+[31] conjugates αᵢ · dashed: |z| = 1
+[42] computed d(K) = 1.049 (≥ 1, as it must be)
+[42] bounds: Dubinin 1.786 · Conjecture A 1.673
+[43] B · The extremal shape: an alternating star
+[50] 5 long spikes (a) between 5 short ones (b = 0.72a)
+[34] z ↦ z⁵ folds it onto one segment ↓
+[1] 0
+[3] −b⁵
+[2] a⁵
+[54] segment capacity = length/4, so d(star)⁵ = (a⁵ + b⁵)/4
+[52] Conjecture A: no arrangement of the lengths beats it
+[50] C · Best capacity found vs the conjectured formula
+[101] n spikes of length 1 and n of length b, all directions free; exact conformal-map solver, local search
+[3] 0.5
+[3] 0.6
+[3] 0.7
+[3] 0.8
+[1] 0
+[3] 0.5
+[1] 1
+[16] b (short / long)
+[35] Dubinin (longest spike only), n = 2
+[35] Dubinin (longest spike only), n = 3
+[25] n = 2: ((1 + b²)/4)^(1/2)
+[25] n = 3: ((1 + b³)/4)^(1/3)
+[52] squares: best found, alternating order: on the curve
+[5] 0.990
+[5] 0.995
+[5] 1.000
+[11] the formula
+[1] 0
+[3] 0.5
+[1] 1
+[16] b (short / long)
+[44] best found ÷ formula, clustered order aa…bb…
+[63] clustered orders stay strictly below (n = 2 blue, n = 3 orange)
+[40] D · The constant c in house(α) ≥ e^(c/n)
+[88] filled: proved · hollow: would follow from Conjecture A · grey: only for a subclass of α
+[3] 0.2
+[3] 0.3
+[3] 0.4
+[27] 0.1733 Dimitrov 2019, all α
+[24] 0.2228 if Conj. A, all α
+[24] 0.2812 Smyth, non-recip.
+[27] 0.3096 Dubickas, non-recip.
+[39] 0.4407 Pritsker, recip. no circle roots
+[29] 0.4457 if Conj. A, same class
+[107] The binding case is reciprocal α with conjugates on |z| = 1 (like Lehmer’s): there only (log 2)/4 is known.
+[10] 2026-12-08
+[71] 36 maximisations · 17-spike capacity solve · worst max/formula 1.000000

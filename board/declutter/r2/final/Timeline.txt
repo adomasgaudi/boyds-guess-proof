@@ -1,0 +1,92 @@
+[226] Updated 18:35 Vilnius time, 8 Dec 2026 · from board/STATUS.md, explore/TWO-LENGTH-PROOF.md, explore/SN-ATTEMPT-PRELIM.md, explore/DIMITROV-CONSTANT-CHECK.md, explore/PRIOR-ART-2.md, explore/TARGETS-2.md, FINDINGS.md. · notes ▶
+[9] DIRECTION
+[94] Live lead: can a two-length hedgehog inequality raise Dimitrov's constant from 0.173 to 0.223?
+[34] ROUTE SO FAR · 8 Dec, Vilnius time
+[44] doneturning pointdropped or knownrunning now
+[5] 15:30
+[5] 16:00
+[5] 16:30
+[5] 17:00
+[5] 17:30
+[5] 18:00
+[5] 18:30
+[9] now 18:35
+[14] Gödel question
+[23] Self-reference findings
+[15] Outside targets
+[24] Dimitrov constant (live)
+[15] Outputs for you
+[1] 1
+[1] 2
+[1] 3
+[1] 4
+[1] 5
+[1] 6
+[1] 7
+[1] 8
+[1] 9
+[2] 10
+[2] 11
+[2] 12
+[2] 13
+[2] 14
+[2] 15
+[2] 16
+[2] 17
+[2] 18
+[79] 1 15:41 Plan written: test Gödel with circle-valued truth, phases P0–P4 PLAN.md
+[62] 2 16:16 Core maths, Lawvere, review and rethink finished math/
+[96] 3 16:23 Gödel question closed: no truth-value scheme escapes incompleteness math/CORE.md Thm 6.1
+[73] 4 16:32 New stance: explore, don't prove; goals keep updating STRATEGY.md
+[108] 5 16:38 Mandelbrot liar found; circle-quantifier question closed negatively explore/EXPLORE-1.md, math/O4.md
+[84] 6 16:45 ✕ Mandelbrot liar is known in other words (Grim 1993) explore/PRIOR-ART-1.md
+[91] 7 16:51 ✕ Dimitrov as a Lean target dropped: already solved on lean-eval dimitrov/STATUS.md
+[72] 8 16:55 Product liar checked in Lean (13 statements pass) lean/RUNLOG.md
+[47] 9 16:57 Post draft 1 written · not posted post/
+[79] 10 17:02 New target shortlist, solved status checked first explore/TARGETS-2.md
+[90] 11 17:07 ✕ Weyl bound dropped: the hard step is already public explore/WEYL-FEASIBILITY.md
+[94] 12 17:35 Dimitrov constant: kill test passed, Conjecture A stated explore/DIMITROV-CONSTANT.md
+[100] 13 17:54 Prior art: Conjecture A not found in print; 2 Dubinin sources unread explore/PRIOR-ART-2.md
+[117] 14 17:56 Independent check: no counterexample (n ≤ 4 all orders; n = 5, 6 sampled) explore/DIMITROV-CONSTANT-CHECK.md
+[74] 15 18:07 Post draft 2 (Dimitrov constant, a conjecture) · not posted post/
+[132] 16 18:15 Proof attempt 1: special cases proved, an obstruction, reduction to a circle inequality · stuck explore/TWO-LENGTH-PROOF.md
+[116] 17 18:24 First pass on the circle inequality: symmetric case proved · stuck on the rest explore/SN-ATTEMPT-PRELIM.md
+[149] 18 now Now: proof attempt 2 on the circle inequality; hunt for the Dubinin sources; n = 5, 6 search finishing explore/SN-ATTEMPT.md (not written yet)
+[21] NEXT ON THE LIVE LEAD
+[28] runningneeds younobody on it
+[91] Proof attempt 2 on the circle inequality (Sn)running · result goes to explore/SN-ATTEMPT.md
+[169] Find open copies of Dubinin's 2014 book §4.4 and his 2018 unsolved-problems chapterrunning · explore/DUBININ-SOURCES.md · if paywalled, needs a human with library access
+[109] Counterexample search for n = 5, 6finishing · explore/DIMITROV-CONSTANT-CHECK.md still has empty result slots
+[64] Paper rebuilt around the Dimitrov conjecturerunning · paper page
+[103] A proof attempt on Fable (two Opus attempts got stuck at the same step)needs your yes · Fable is costly
+[74] Post draft 2: add the two attempts and the n = 5, 6 rangeno agent assigned
+[101] OUTSIDE TARGETS CONSIDERED AT 17:01 · bar = the scout's estimated odds of success (opinion, not data)
+[27] Improve Dimitrov's constant
+[6] 10–20%
+[13] the live lead
+[39] Weyl bound from the machine-checked GRH
+[6] 30–40%
+[31] dropped 17:07: hard step public
+[53] Unconditional Ankeny/Bach (deterministic Miller test)
+[6] 20–30%
+[11] not started
+[44] GRH ⇒ Lindelöf as a stand-alone Lean theorem
+[6] 50–60%
+[11] not started
+[23] Smyth's theorem in Lean
+[3] 70%
+[41] not started · already claimed, low credit
+[25] Lehmer–paradox dictionary
+[3] 85%
+[24] not started · low credit
+[38] Draft lean-eval items (e.g. Guth–Katz)
+[5] 0–10%
+[11] not started
+[27] FrontierMath-Erdős problems
+[5] 5–10%
+[28] not started · odds per month
+[23] PRESENTATIONS AND PAPER
+[68] ▶ Gödel × Monodromy: the plan16 slides · the starting plan (history)
+[59] ▶ Truth on a Circle: the results23 slides · the Gödel phase
+[68] ▶ The liar in the Mandelbrot set20 slides · the best finished result
+[58] ▶ Research paper draftpage 6 of this board · not submitted

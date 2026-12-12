@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The mathpocalypse</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="width: 100%; min-height: 1500px; box-sizing: border-box; padding: 40px 48px; background: #fbfaf7; font-family: Inter, 'Helvetica Neue', system-ui, sans-serif; color: #1b1c20; display: flex; flex-direction: column; gap: 36px">
+<!--stamp--><div style="font-size: 12px; line-height: 16px; color: #575a63; border-bottom: 1px solid #ebe9e3; padding-bottom: 8px">Updated 16:35 Vilnius time, 8 Dec · from <span style="font-family: 'IBM Plex Mono', monospace">research/MATHPOCALYPSE.md</span></div><!--/stamp-->
+<div style="display: flex; flex-direction: column; gap: 6px">
+<span style="font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: 0.06em; color: #575a63">RESEARCH REPORT · 2 of 3 · research/MATHPOCALYPSE.md · 2026-10-08 → 12-08</span>
+<h1 style="margin: 0; font-size: 28px; line-height: 34px; font-weight: 600">RH machine-checked · a 722-paper dump · a weekly flood of claims</h1>
+<p style="margin: 0; font-size: 15px; line-height: 22px; color: #575a63">In every big case the question was "is the statement the intended one?", not "does it compile?"</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px 24px">
+<span style="font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: 0.06em; color: #575a63">TIMELINE · mark size = importance</span>
+<div style="display: flex; flex-wrap: wrap; gap: 16px; font-size: 13px; line-height: 18px; color: #575a63">
+<span style="display: flex; align-items: center; gap: 6px"><span style="width: 14px; height: 14px; background: #1b1c20"></span>fact</span>
+<span style="display: flex; align-items: center; gap: 6px"><span style="width: 14px; height: 14px; box-sizing: border-box; border: 2px solid #1b1c20"></span>claim, unchecked</span>
+<span style="display: flex; align-items: center; gap: 6px"><span style="width: 14px; height: 14px; background: #c4c2bb"></span>weak source</span>
+</div>
+</div>
+<div style="position: relative; display: flex; flex-direction: column">
+<div style="position: absolute; left: 127px; top: 8px; bottom: 8px; width: 2px; background: #d8d6cf"></div>
+<sc-for list="{{events}}" as="e" hint-placeholder-count="12">
+<div style="display: grid; grid-template-columns: 96px 64px minmax(0, 1fr); align-items: center; min-height: 52px; padding: 6px 0">
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; line-height: 18px; color: #575a63">{{e.date}}</span>
+<div style="display: flex; justify-content: center; position: relative"><span style="{{e.mark}}"></span></div>
+<div style="display: flex; flex-direction: column; gap: 2px; min-width: 0">
+<span style="{{e.textStyle}}">{{e.text}}</span>
+<span style="font-size: 13px; line-height: 18px; color: #575a63">{{e.sub}}</span>
+</div>
+</div>
+</sc-for>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<span style="font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: 0.06em; color: #575a63">WHAT IS ACTUALLY VERIFIED</span>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px">
+<div style="padding: 16px; border: 2px solid #1b1c20; border-radius: 6px; display: flex; flex-direction: column; gap: 6px">
+<span style="font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: 0.06em">FORMALLY CHECKED</span>
+<span style="font-size: 14px; line-height: 20px">RH (Mathlib statement), many kernels</span>
+<span style="font-size: 14px; line-height: 20px">One exotic S⁴ exists (existence only)</span>
+<span style="font-size: 13px; line-height: 18px; color: #575a63">RH: "trivial True predicate" question still open</span>
+</div>
+<div style="padding: 16px; border: 1px solid #575a63; border-radius: 6px; display: flex; flex-direction: column; gap: 6px">
+<span style="font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: 0.06em; color: #575a63">CLAIMS ONLY</span>
+<span style="font-size: 14px; line-height: 20px">Invariant subspace · Cohen–Lenstra · abc/Vojta · VP≠VNP · ω = 9/4 · Navier–Stokes ×2</span>
+</div>
+<div style="padding: 16px; border: 1px solid #d55e00; border-radius: 6px; display: flex; flex-direction: column; gap: 6px">
+<span style="font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: 0.06em; color: #c45a0c">PULLED BACK</span>
+<span style="font-size: 14px; line-height: 20px">OpenAI October dump: 3 withdrawn, 14 revised</span>
+<span style="font-size: 13px; line-height: 18px; color: #575a63">some Lean proved weaker statements</span>
+</div>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<span style="font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: 0.06em; color: #575a63">FOR THIS PROJECT</span>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 32px">
+<sc-for list="{{lessons}}" as="l" hint-placeholder-count="6">
+<div style="display: grid; grid-template-columns: 28px minmax(0, 1fr); column-gap: 8px; align-items: baseline">
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 15px; font-weight: 500">{{l.n}}</span>
+<span style="font-size: 15px; line-height: 21px">{{l.t}}</span>
+</div>
+</sc-for>
+</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1200,"height":1500}}'>
+class Component extends DCLogic {
+renderVals() {
+const mk = (kind, size) => {
+const s = 'display: block; width: ' + size + 'px; height: ' + size + 'px; box-sizing: border-box; position: relative;';
+if (kind === 'F') return s + 'background: #1b1c20;';
+if (kind === 'C') return s + 'background: #fbfaf7; border: 2px solid #1b1c20;';
+return s + 'background: #c4c2bb;';
+};
+const ev = (date, kind, size, text, sub) => ({ date, mark: mk(kind, size), text, sub, textStyle: 'font-size: ' + (size >= 24 ? 17 : 15) + 'px; line-height: 22px;' + (size >= 24 ? ' font-weight: 600;' : '') });
+const events = [
+ev('10-06', 'F', 24, 'OpenAI posts 722 AI manuscripts on ~372 open problems', 'the original "mathpocalypse" · about half with Lean'),
+ev('10-07', 'F', 16, '3 withdrawn, 14 revised · boycott call by the AHM', 'a sign error broke one argument'),
+ev('10-15', 'F', 16, 'Lean ships verified kernels', 'lake check --paranoid'),
+ev('10-26', 'C', 12, 'More OpenAI claims: local smoothing, Yang–Mills existence', ''),
+ev('11-20', 'F', 28, 'Alpöge + Claude release a ~17 M-line Lean proof of RH', 'GRH only for Dirichlet L-functions'),
+ev('11-21', 'F', 28, 'Lean FRO + Mathlib certify statement and proof', 'comparator + several kernels'),
+ev('11-27', 'C', 16, 'Schiller audit: "not a certification of the claimed proof"', 'degenerate witnesses? open'),
+ev('12-02', 'C', 16, 'Anthropic: invariant subspace problem, negative answer', 'no outside expert verdict'),
+ev('12-03', 'C', 12, 'DeepMind + Pagano: Cohen–Lenstra 5-torsion', 'Lean not public'),
+ev('12-04', 'C', 20, 'OpenAI: smooth 4D Poincaré disproved', 'outside build checks existence of one exotic S⁴ only'),
+ev('12-07', 'C', 20, 'Alpöge: abc and Vojta announced', 'statements only so far'),
+ev('12-08', 'W', 12, 'CNN: "Did AI kill math?"', '')
+];
+const lessons = [
+'Compiling is not enough: the statement is the risk',
+'Report scope honestly, as Sutherland did for GRH',
+'Multiple kernels are now normal practice',
+'Readability is the new bottleneck: keep a short human write-up',
+'Release small batches, verified first',
+'Check the AI-discoveries list before calling anything new'
+].map((t, i) => ({ n: String(i + 1), t }));
+return { events, lessons };
+}
+}
+</script>
+</body>
+</html>

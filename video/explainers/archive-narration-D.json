@@ -1,0 +1,140 @@
+{
+ "_note": "Explainer threads, LinkedIn cut, draft C (12 Dec 2026), after the independent critique: AI-drafting disclosed, rebuild claim dropped, rhythm and all-measures scenes cut, real line pair added.",
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    {
+     "cap": "l0",
+     "text": "We had an AI draft fifteen maths explainers, a synthetic voice read them, and then we scored them against twenty-six of the best explainers on YouTube.",
+     "say": "We had an AI draft fifteen maths explainers, a synthetic voice read them, and then we scored them against twenty-six of the best explainers on YouTube."
+    },
+    {
+     "cap": "l1",
+     "text": "You'd expect the usual AI tells to give ours away, the dramatic fragments and the it's-not-this-it's-that, but they don't: ours use them about as often as the channels do.",
+     "say": "You'd expect the usual AI tells to give ours away, the dramatic fragments and the it's-not-this-it's-that, but they don't: ours use them about as often as the channels do."
+    },
+    {
+     "cap": "l2",
+     "text": "So what does give them away? Take a guess before the threads light up.",
+     "say": "So what does give them away? Take a guess before the threads light up."
+    }
+   ]
+  },
+  {
+   "id": "hard",
+   "lines": [
+    {
+     "cap": "l0",
+     "text": "You'd probably guess that ours were too difficult, but they're actually easier to read, at about grade six against the channels' grade eight, because we'd chopped everything into short, flat sentences.",
+     "say": "You'd probably guess that ours were too difficult, but they're actually easier to read, at about grade six against the channels' grade eight, because we'd chopped everything into short, flat sentences."
+    }
+   ]
+  },
+  {
+   "id": "you",
+   "lines": [
+    {
+     "cap": "l0",
+     "text": "Here's what gives them away. Each thread is one video's transcript from start to finish, and we've lit up every time it says you.",
+     "say": "Here's what gives them away. Each thread is one video's transcript from start to finish, and we've lit up every time it says you."
+    },
+    {
+     "cap": "l1",
+     "text": "The channels say you about thirteen times in every thousand words, while ours say it about once, so our videos were explaining things to nobody in particular.",
+     "say": "The channels say you about thirteen times in every thousand words, while ours say it about once, so our videos were explaining things to nobody in particular."
+    },
+    {
+     "cap": "l2",
+     "text": "ScienceClic is the exception: it hardly ever says you, and three of its four videos still score well, because there the animation carries the whole argument.",
+     "say": "Science Click is the exception: it hardly ever says you, and three of its four videos still score well, because there the animation carries the whole argument."
+    }
+   ]
+  },
+  {
+   "id": "me",
+   "lines": [
+    {
+     "cap": "l0",
+     "text": "Now light up I and we, the words of a person who's actually there, and the threads split cleanly: every one of the twenty-six channel videos sits above every one of ours.",
+     "say": "Now light up I and we, the words of a person who's actually there, and the threads split cleanly: every one of the twenty-six channel videos sits above every one of ours."
+    }
+   ]
+  },
+  {
+   "id": "pair",
+   "lines": [
+    {
+     "cap": "l0",
+     "text": "You can hear it in a single line. Veritasium says: Okay, we're gonna apply two rules.",
+     "say": "You can hear it in a single line. Veritasium says: Okay, we're gonna apply two rules."
+    },
+    {
+     "cap": "l1",
+     "text": "One of ours says: Take an equation with whole numbers.",
+     "say": "One of ours says: Take an equation with whole numbers."
+    }
+   ]
+  },
+  {
+   "id": "why",
+   "lines": [
+    {
+     "cap": "l0",
+     "text": "That matters, because studies of learning keep finding that people learn more from an explanation that speaks to them directly, especially when they have to use it on something new.",
+     "say": "That matters, because studies of learning keep finding that people learn more from an explanation that speaks to them directly, especially when they have to use it on something new."
+    }
+   ]
+  },
+  {
+   "id": "cloud",
+   "lines": [
+    {
+     "cap": "l0",
+     "text": "And it isn't that we can't make a picture. This one, from one of our videos, plots more than half a million roots, and its pictures score as high as anything MinutePhysics made.",
+     "say": "And it isn't that we can't make a picture. This one, from one of our videos, plots more than half a million roots, and its pictures score as high as anything Minute Physics made."
+    },
+    {
+     "cap": "l1",
+     "text": "Yet the whole video scored two and a quarter out of five, and nobody in it talks to you.",
+     "say": "Yet the whole video scored two and a quarter out of five, and nobody in it talks to you."
+    }
+   ]
+  },
+  {
+   "id": "score",
+   "lines": [
+    {
+     "cap": "l0",
+     "text": "One caveat matters here: an AI scored all forty-one, from transcripts, so treat any one-point gap as noise. This gap is nearly two points.",
+     "say": "One caveat matters here: an AI scored all forty-one, from transcripts, so treat any one-point gap as noise. This gap is nearly two points."
+    },
+    {
+     "cap": "l1",
+     "text": "Then we rebuilt one of ours, with a real question up front, pictures that move with the words and an ending that answers it, and a separate AI reviewer scored it 3.65, level with the channels' median.",
+     "say": "Then we rebuilt one of ours, with a real question up front, pictures that move with the words and an ending that answers it, and a separate AI reviewer scored it three point six five, level with the channels' median."
+    },
+    {
+     "cap": "l2",
+     "text": "It still hardly says I or we, which tells you those words are a symptom: what changed is that every scene was built for someone watching.",
+     "say": "It still hardly says I or we, which tells you those words are a symptom: what changed is that every scene was built for someone watching."
+    }
+   ]
+  },
+  {
+   "id": "self",
+   "lines": [
+    {
+     "cap": "l0",
+     "text": "This script was drafted by an AI too. The difference is that this time it was told who it's talking to.",
+     "say": "This script was drafted by an AI too. The difference is that this time it was told who it's talking to."
+    },
+    {
+     "cap": "l1",
+     "text": "And that's you.",
+     "say": "And that's you."
+    }
+   ]
+  }
+ ]
+}

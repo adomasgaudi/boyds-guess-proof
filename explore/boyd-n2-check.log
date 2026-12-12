@@ -1,0 +1,17 @@
+damped Poisson: max P(z)/((1+eps)^2 P(z/rho)) = 0.999997 over 20000 samples (<= 1 expected)
+  1-z^2-z^4 n=38 j=2 case m=0 c=0.795 r=0.9: log S = 0.7362 <= 10.6304 OK
+  1-z^2-z^4 n=38 j=2 case m=0 c=0.795 r=0.95: log S = 0.9516 <= 71.1767 OK
+  1-z^2-z^4 n=38 j=2 case m=0 c=0.795 r=0.979: log S = 3.4067 <= 1718.2073 OK
+  1-z^2-z^4 n=78 j=2 case m=0 c=0.802 r=0.9: log S = 0.7355 <= 3.9670 OK
+  1-z^2-z^4 n=78 j=2 case m=0 c=0.802 r=0.95: log S = 0.9081 <= 14.9811 OK
+  1-z^2-z^4 n=78 j=2 case m=0 c=0.802 r=0.979: log S = 1.0995 <= 179.0924 OK
+  1-z^2-z^4 n=158 j=2 case m=0 c=0.804 r=0.9: log S = 0.7355 <= 2.4102 OK
+  1-z^2-z^4 n=158 j=2 case m=0 c=0.804 r=0.95: log S = 0.9074 <= 5.3491 OK
+  1-z^2-z^4 n=158 j=2 case m=0 c=0.804 r=0.979: log S = 1.0186 <= 35.8167 OK
+  1-z^3-z^6 n=79 j=3 case m=0 c=0.826 r=0.9: log S = 0.5955 <= 9.8496 OK
+  1-z^3-z^6 n=79 j=3 case m=0 c=0.826 r=0.95: log S = 0.8229 <= 50.5337 OK
+  1-z^3-z^6 n=79 j=3 case m=0 c=0.826 r=0.979: log S = 1.0645 <= 670.8554 OK
+  1-z^3-z^6 n=159 j=3 case m=0 c=0.815 r=0.9: log S = 0.5955 <= 3.4451 OK
+  1-z^3-z^6 n=159 j=3 case m=0 c=0.815 r=0.95: log S = 0.8222 <= 10.5536 OK
+  1-z^3-z^6 n=159 j=3 case m=0 c=0.815 r=0.979: log S = 0.9792 <= 85.0745 OK
+FAILS: 0

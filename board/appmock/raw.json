@@ -1,0 +1,1850 @@
+{
+ "reqs": [
+  {
+   "t": 1796736725270,
+   "text": "use the orchestrator design system",
+   "imgs": 0
+  },
+  {
+   "t": 1796736869419,
+   "text": "Big task - lets create a plan to investigate this - ready?",
+   "imgs": 0
+  },
+  {
+   "t": 1796737276417,
+   "text": "[pasted text]",
+   "imgs": 0
+  },
+  {
+   "t": 1796737669585,
+   "text": "Accept all recommended: D1 yes install Lean, D2 continue, D3 both separately, D4 substructural. Start phase 1.and don't double ask the same thing widget is enough",
+   "imgs": 1
+  },
+  {
+   "t": 1796738160124,
+   "text": "also create a design artifact where we will track progress design type artifact a board canvas",
+   "imgs": 0
+  },
+  {
+   "t": 1796738217050,
+   "text": "and create a clear few points plan general strategy than we can expand on later in detail but this will be the 20000mile view",
+   "imgs": 0
+  },
+  {
+   "t": 1796738277542,
+   "text": "you run this - ran both Lean install lines now. Check and continue the build.",
+   "imgs": 0
+  },
+  {
+   "t": 1796738456608,
+   "text": "fable is expensive so i'd like to see which agents are using it",
+   "imgs": 1
+  },
+  {
+   "t": 1796738643693,
+   "text": "[pasted text] use these ideas and design systems for design board",
+   "imgs": 0
+  },
+  {
+   "t": 1796738699229,
+   "text": "nah, leave it here Keep the Gödel board separate.",
+   "imgs": 0
+  },
+  {
+   "t": 1796738744921,
+   "text": "and graphs should be more visual also i'd like to see what agents are working on and worked on also few words per agents per task",
+   "imgs": 1
+  },
+  {
+   "t": 1796738791656,
+   "text": "also don't cut off like this - should need to scroll verticaly, and if there are horizontal scrolling then add full length here",
+   "imgs": 1
+  },
+  {
+   "t": 1796738816043,
+   "text": "only use sonnet for dumb repetitive tasks",
+   "imgs": 0
+  },
+  {
+   "t": 1796739015206,
+   "text": "order the boards more logically as per example - dont' need to rewrite everything just arange them more based on relations and center is more core stuff , fringe and less important/experimental stuff more away from center",
+   "imgs": 2
+  },
+  {
+   "t": 1796739051024,
+   "text": "and make them playable now i can't scroll iwthout opening it full screen",
+   "imgs": 1
+  },
+  {
+   "t": 1796739099643,
+   "text": "and handoff and archive old agents sort insights by surprise and importance and add archives to other tabs if we might need them",
+   "imgs": 1
+  },
+  {
+   "t": 1796739159220,
+   "text": "this seems like the main graph - but the other boards are not easily clearly visually related id like to see how they are connected and what are the contituents (curreent plan of each p0 g0 ect.) don't over specifiy if you don't know",
+   "imgs": 1
+  },
+  {
+   "t": 1796739236461,
+   "text": "or is this ht emain graph? how are they related ? see my graph - much more clear importance and relationshipts",
+   "imgs": 2
+  },
+  {
+   "t": 1796739368259,
+   "text": "why only one agent is working? you can use more than than - up to 10 if some finished work, use more - delegate, unless you have blocking tasks then don't run agents on a slop rampage without clear task or before its ready to be tackled",
+   "imgs": 1
+  },
+  {
+   "t": 1796739548588,
+   "text": "this is too long - if it needs to be then either separate or create a mini version with vertical parts whatever like a website but each part of canvas should be structured like webste pages so that i can see the whole thing without the text being too small or cut off while not loosing the logical, visual aspects - its a tradeoff - choose wisely if you must have a long vertical - so be it",
+   "imgs": 2
+  },
+  {
+   "t": 1796739692357,
+   "text": "any wins so far? anything exciting discovered?",
+   "imgs": 0
+  },
+  {
+   "t": 1796739760580,
+   "text": "ask more clearly",
+   "imgs": 1
+  },
+  {
+   "t": 1796739784702,
+   "text": "and also id like to see the lean code and the technical progress not just manage from above",
+   "imgs": 0
+  },
+  {
+   "t": 1796739821631,
+   "text": "Decision 1: yes, stop the beat-Gödel part and start the write-up.Decision 2: yes, one try on Fable.Decision 3: no, keep the board live.",
+   "imgs": 0
+  },
+  {
+   "t": 1796740046055,
+   "text": "also have a few agents investigate everything that levent alpoge does and everything in recent 2 months the \"mathpocalypse\" what do most advanced agentic mathematicians use - create report board",
+   "imgs": 0
+  },
+  {
+   "t": 1796740106805,
+   "text": "whats this proven?",
+   "imgs": 1
+  },
+  {
+   "t": 1796740322794,
+   "text": "remember we're not trying to prove anything - we're trying to work our way from cool ideas to reality and from facts to new cool discoveries, hopefully we find something in the end but a clear goal will make as bash our heads against the wall - goals should keep updating",
+   "imgs": 0
+  },
+  {
+   "t": 1796740444233,
+   "text": "the list of suprises should keep growing i should see more and more not very surprising ideas then only by comparison can we identify the real suprises, but if we just keep the best - that skews the \"suprise\" comparison",
+   "imgs": 1
+  },
+  {
+   "t": 1796740465979,
+   "text": "also not clear tab names",
+   "imgs": 1
+  },
+  {
+   "t": 1796740535988,
+   "text": "this is not archive - this is just less improtant productivity info - archive should ahve more data of findings not verbatim as it will be endless but much more than this",
+   "imgs": 1
+  },
+  {
+   "t": 1796740646536,
+   "text": "think about semiology bertin, this tells me nothing about how long it took, or how difficult it was or how valuable it was",
+   "imgs": 1
+  },
+  {
+   "t": 1796740706944,
+   "text": "review everything i've said so far create a list from it and go over the board and workflow and agents again one by one to see that you follow my advice (if you don't object to it)",
+   "imgs": 0
+  },
+  {
+   "t": 1796741122237,
+   "text": "also have an agent create a linkedin post is this style vith a visual result - of the most interesting thing we've discovered so far - we'll improve and update it later by what is the next most suprising thing, but lets see what we could post so far not real post another tab perhaps",
+   "imgs": 2
+  },
+  {
+   "t": 1796741841685,
+   "text": "allow filtering by the matrix rubric and add to it example suprises like where real news would be s3 i3 - is that really rhieman level news? if so then we need a more log based / like elo rating grading of importance and suprise so that we don't mix up world changing news iwth minor ideas",
+   "imgs": 1
+  },
+  {
+   "t": 1796741950249,
+   "text": "have an agent update all these and all other boards that need updating",
+   "imgs": 1
+  },
+  {
+   "t": 1796742225862,
+   "text": "explain this plan to me - create a slides artifact deck presentation with voiceover - clear and simple 3rd year undergrad in math should understand",
+   "imgs": 1
+  },
+  {
+   "t": 1796742294347,
+   "text": "another presentation for these too",
+   "imgs": 1
+  },
+  {
+   "t": 1796742346178,
+   "text": "i moved these to the live project tab",
+   "imgs": 1
+  },
+  {
+   "t": 1796742381975,
+   "text": "and moved these together",
+   "imgs": 1
+  },
+  {
+   "t": 1796742445485,
+   "text": "create another presentation for this too and add links to presentations in the design board so i don't have to look also add all other relvant links too instead of just writing sources",
+   "imgs": 1
+  },
+  {
+   "t": 1796742475642,
+   "text": "and i don't see the research paper draft - the real research paper that we could publish in scholarly articles",
+   "imgs": 0
+  },
+  {
+   "t": 1796742575582,
+   "text": "this should show token amount and subscriptions costs of 200eur acount (ours) weekly window used not api costs",
+   "imgs": 1
+  },
+  {
+   "t": 1796742625285,
+   "text": "lean setup not finished?",
+   "imgs": 1
+  },
+  {
+   "t": 1796742662277,
+   "text": "wrong time zone again i think - check everyhwere where we have time",
+   "imgs": 1
+  },
+  {
+   "t": 1796743945385,
+   "text": "Try again",
+   "imgs": 0
+  },
+  {
+   "t": 1796745065775,
+   "text": "Try again",
+   "imgs": 0
+  },
+  {
+   "t": 1796745099010,
+   "text": "all presentations should have voiceover that plays automatically",
+   "imgs": 1
+  },
+  {
+   "t": 1796745209800,
+   "text": "have an agent update all boards that need updating too",
+   "imgs": 0
+  },
+  {
+   "t": 1796745248712,
+   "text": "we have kokoro",
+   "imgs": 0
+  },
+  {
+   "t": 1796745490561,
+   "text": "should big links to presentations here too",
+   "imgs": 1
+  },
+  {
+   "t": 1796745707269,
+   "text": "still robotic voice",
+   "imgs": 1
+  },
+  {
+   "t": 1796746770698,
+   "text": "another one again the same thing - merge also all these into one",
+   "imgs": 2
+  },
+  {
+   "t": 1796746812960,
+   "text": "and even this actually also the same thing - try to merge it but keep the separated version too for now",
+   "imgs": 1
+  },
+  {
+   "t": 1796747024384,
+   "text": "and i should see live status here as i gave quite a few tasks so i want to always see live view of whats being worked on by which agent (all current agents also should be visible) and whats not bing worked on",
+   "imgs": 1
+  },
+  {
+   "t": 1796747396082,
+   "text": "label for archive and red outline if you don't dare delete stuff thats outdated- has it been merged?",
+   "imgs": 1
+  },
+  {
+   "t": 1796747487217,
+   "text": "this one is clearly too long - scrooling is ok only not ok when there a small bit left to scroll",
+   "imgs": 1
+  },
+  {
+   "t": 1796747681562,
+   "text": "also mocup another version of this - a running bar race graph and graph race graph like in chess elo videos or popularity youtube videos",
+   "imgs": 1
+  },
+  {
+   "t": 1796747767366,
+   "text": "still robotic voice",
+   "imgs": 1
+  },
+  {
+   "t": 1796748192223,
+   "text": "clearly label with very different style what is our discovery and not ours - so i don't get it mixed up",
+   "imgs": 1
+  },
+  {
+   "t": 1796748280361,
+   "text": "have an agent go over all boards and move out all explanations that separate the tool itself form explanations so that i have it on the side but its not clutering the main view of the tool - so that it can be more minimalistic yet we don't loose the details or explanations just in case",
+   "imgs": 1
+  },
+  {
+   "t": 1796748378491,
+   "text": "update your handoff so i can start new orchestrator",
+   "imgs": 0
+  },
+  {
+   "t": 1796748713982,
+   "text": "re-read handoff yourself",
+   "imgs": 1
+  },
+  {
+   "t": 1796749214138,
+   "text": "still robotic voice this is something i should see in the race graph the time from when i said to do it till its done with clearly visible how long was worked on (time) vs blocked or waiting here i mean i should see agents here not topics, but we can keep that as well as toggle",
+   "imgs": 3
+  },
+  {
+   "t": 1796749284438,
+   "text": "old agent should be archived after task, every new task to new agent fresh agent with clean copied onboarding - sort my rules by priority and put this higher up as its being ignored also i don't like reading you're replying to a void, i read at 50w per minute max",
+   "imgs": 1
+  },
+  {
+   "t": 1796749327472,
+   "text": "if i don't reply assume i dind't read it and be loud with widgets - save rule in board all rules and advice i've said save to the board",
+   "imgs": 0
+  },
+  {
+   "t": 1796749417688,
+   "text": "add posibility to add custom reply, don't clutter widget - minimalistic",
+   "imgs": 2
+  },
+  {
+   "t": 1796749516199,
+   "text": "look at this mess - one clean widget please and assume i didn't read unles i reply directly",
+   "imgs": 1
+  },
+  {
+   "t": 1796749567035,
+   "text": "if i don't react be louder if its important or decide yourself, delegate all tasks don't work yourself you need to be available",
+   "imgs": 0
+  },
+  {
+   "t": 1796749660474,
+   "text": "this is not a race should be like this but per agent so i can play and see which tasks were being done at that time as it is now its impossible to see too small, no motion create a few mockups of how it could look",
+   "imgs": 3
+  },
+  {
+   "t": 1796749769347,
+   "text": "have an agent create a presentation how we could use this and what advantages it would have - makes sure it has kokoro voiceover and in clear and simple presentation",
+   "imgs": 1
+  },
+  {
+   "t": 1796749854268,
+   "text": "not clear",
+   "imgs": 1
+  },
+  {
+   "t": 1796749933262,
+   "text": "style all notes more differently from main boards no sub agents!!!",
+   "imgs": 2
+  },
+  {
+   "t": 1796752039849,
+   "text": "Spoken on a voice call, by a caller who may not know of the latest messages above: Did, did we discover something with the refuted one?",
+   "imgs": 0
+  },
+  {
+   "t": 1796752114632,
+   "text": "Okay, can, can, can we talk about the top three discoveries that we made? in the S2 I2 level?",
+   "imgs": 0
+  },
+  {
+   "t": 1796752148812,
+   "text": "Uh, talk about the F227. Why, why does it say that it's ours?",
+   "imgs": 0
+  },
+  {
+   "t": 1796752215929,
+   "text": "Yes, change it. The whole point of this is to find something that we've discovered new.",
+   "imgs": 0
+  },
+  {
+   "t": 1796752264404,
+   "text": "Are F271 and F273 ours?",
+   "imgs": 0
+  },
+  {
+   "t": 1796752305627,
+   "text": "explain theorem J simply",
+   "imgs": 0
+  },
+  {
+   "t": 1796752364661,
+   "text": "update labels so i can clearly see whats new novel discoveries that we've made and set an agent to create a presentation on the j theorem",
+   "imgs": 1
+  },
+  {
+   "t": 1796752633066,
+   "text": "and set another agent to get a better tts than kokoro that can talk in math terms as that not bein done well by simple natural conversation language tts and make sure to keep your responses clear and use widgets like we talked before what are you working on for 3 minutes you should only delegate and archive old agents",
+   "imgs": 3
+  },
+  {
+   "t": 1796752661417,
+   "text": "and no sub agents!!! all tasks to new agents always every small task! remember",
+   "imgs": 1
+  },
+  {
+   "t": 1796752812917,
+   "text": "and rm all hooks",
+   "imgs": 1
+  },
+  {
+   "t": 1796752892590,
+   "text": "stop hooks",
+   "imgs": 1
+  },
+  {
+   "t": 1796752943613,
+   "text": "whats this",
+   "imgs": 1
+  },
+  {
+   "t": 1796752969847,
+   "text": "do we have presentations about these",
+   "imgs": 1
+  },
+  {
+   "t": 1796753093987,
+   "text": "archive old sessions so that all sessions are under the sub orchestrators",
+   "imgs": 1
+  },
+  {
+   "t": 1796753253338,
+   "text": "create another Create another board like this. It's good because it zooms in into time, so I can see more clearly. And the titles are clear. I can see the agents. I would like to show you the task from which these were born also, but not crammed too much. You don't need to say how long it worked. I can see on the graph. You don't need to say how much it waited. I can see on the graph. I don't see when the task was given. I only see when they started working. And so there should be tasks that have no agents yet. And most importantly, it's jumping around unpredictably. So it should have the newest well, obviously the orchestrators stay on top, but the newest agents should appear on top, and then as new ones appear, they go to the top, and the older ones go down, so that you can logically see what's happening, and then the old ones will just be lower and lower. So as I'm moving the time, I'm always seeing what's happening now, but it's not jumping around unpredictably.",
+   "imgs": 1
+  },
+  {
+   "t": 1796753286352,
+   "text": "So create those mockups on the board. If you can immediately implement it, I created a Windows app from the artifact we made before. So this artifact should have this new style there.",
+   "imgs": 1
+  },
+  {
+   "t": 1796753372672,
+   "text": "And then we can mark all of the legacy versions as archive. And the archived ones should have the red outline and moved to the right, or to the left of the bar, so it's not in the main view.",
+   "imgs": 1
+  },
+  {
+   "t": 1796753491957,
+   "text": "walk me through these or archive",
+   "imgs": 1
+  },
+  {
+   "t": 1796754401669,
+   "text": "allow/install everything you need",
+   "imgs": 1
+  },
+  {
+   "t": 1796754521186,
+   "text": "replies under 30w remember?",
+   "imgs": 0
+  },
+  {
+   "t": 1796754572801,
+   "text": "empty",
+   "imgs": 1
+  },
+  {
+   "t": 1796757182558,
+   "text": "is there novelty here?",
+   "imgs": 1
+  },
+  {
+   "t": 1796757321010,
+   "text": "move explanations to \"tutorial\" butn with popups, and add smooth slow (1s) transistions when things move and don't immediately hide agents that have finished it jumps around too much - keep top 10 list plus longtail",
+   "imgs": 1
+  },
+  {
+   "t": 1796757358551,
+   "text": "also the controls should be sticky and use the lima marketing design system - the bertin system for style and system logic",
+   "imgs": 0
+  },
+  {
+   "t": 1796757426581,
+   "text": "use this one too adjust all boards byt he design systems",
+   "imgs": 1
+  },
+  {
+   "t": 1796757472807,
+   "text": "and create a presentation on this too - remember if i don't respond on somehting mportant be louder",
+   "imgs": 1
+  },
+  {
+   "t": 1796757512320,
+   "text": "Yes, start Fable on the Dubinin exercise",
+   "imgs": 0
+  },
+  {
+   "t": 1796757675654,
+   "text": "linkedin posts should have video with voiceover not images and shorter text + more resources link for detail (can be marked unfinished)",
+   "imgs": 1
+  },
+  {
+   "t": 1796757842853,
+   "text": "have an agents also create one numbephile style video about A conjectured two-length hedgehog inequality would raise the constant in Dimitrov's Schinzel–Zassenhaus theorem from (log 2)/4 to ½·log((√17 − 1)/2). Is it known? and one pbs spacetime style video too",
+   "imgs": 0
+  },
+  {
+   "t": 1796758067465,
+   "text": "and remove the info about me and claude from it and tokens, should just state the math",
+   "imgs": 0
+  },
+  {
+   "t": 1796758944276,
+   "text": "new rule none of your new agents or new orchestrators should create sub agents - lets create three layers: Executive orchestrator (you) pass along messages to orchestrators each able to take care of 5 new sessions agents if there are more than 10 needed they go to a que waiting. Sub-orchestrators are not topic based so not math orchestrator they're just general purpose orchestrators because you can't handle as many agents and they both always delegate both fable on medium. No one can create sub-agents. working agents can orchestrate as well but only one level down and create max 3 sub workers. They should only do so if their task is too big to be done in 5 minutes if it is longer then they can create new 5min agents as many as needed till they complete the task. but lowest level agents should not work for more than 15mins. All wokers and sub-workers lets call them senior worker and junior workers - must be archived after they finished the task given after they handoff anything important so i should see a clear hierarchy of two sub orcs below you and then seniors below them and juniors below them you can ask me for exceptions if you think this another strategy makes sense for a specific task but that will be the exeption and new task for you to hand down - create a handoff transcript of everything i've said so far to you about orchestration not tasks specific but verbatim + clarified version into a new design board for orchestration",
+   "imgs": 1
+  },
+  {
+   "t": 1796759227243,
+   "text": "still not folowing my rules also you shouldn't be receiving messages from seniors only sub-orchs",
+   "imgs": 1
+  },
+  {
+   "t": 1796761312048,
+   "text": "why not fixed yet?",
+   "imgs": 1
+  },
+  {
+   "t": 1796762625822,
+   "text": "ok have an agent update all boards",
+   "imgs": 0
+  },
+  {
+   "t": 1796762848995,
+   "text": "too much text and no obvious widget to click",
+   "imgs": 1
+  },
+  {
+   "t": 1796763444865,
+   "text": "[pasted text] have an agent create a presentation about what we discussed here - the whole reason for my objection was a misunderstanding and a misuse of godels ideas",
+   "imgs": 0
+  },
+  {
+   "t": 1796763669479,
+   "text": "still not fixed",
+   "imgs": 1
+  },
+  {
+   "t": 1796764551103,
+   "text": "[pasted text] create another presentation to show this more visually and clearly",
+   "imgs": 0
+  },
+  {
+   "t": 1796764716082,
+   "text": "your orchestrators should only be delegating and they shouldn't always start 5 agents just because they can. 5 is the limit. 1 agent per task",
+   "imgs": 1
+  },
+  {
+   "t": 1796764773893,
+   "text": "update the handoff with the new rules",
+   "imgs": 0
+  },
+  {
+   "t": 1796765296228,
+   "text": "create a copy of the design of this app in the board with a few mockups how to improve it - on hover prompt that created it - prompt tasks that have no agents PCA segmented topics, agent icons, no header, controls at bottom, links to agent sessions, show time of task give to orchestrator not task given to senior/junior, abiltiy to hide orchestrators, rm idle orchestrators by relevant time",
+   "imgs": 3
+  },
+  {
+   "t": 1796765346613,
+   "text": "also create a linkedin post with video of slides iwth voiceover about my agent orchestration rules and whole workflow",
+   "imgs": 0
+  },
+  {
+   "t": 1796765482184,
+   "text": "also create a mockup of the agent planning tool like this one but with hierarchy or orchestrators and seniors ect.",
+   "imgs": 2
+  },
+  {
+   "t": 1796765522119,
+   "text": "and another line race attempt by topic and by agent",
+   "imgs": 1
+  },
+  {
+   "t": 1796765548706,
+   "text": "also this one had a lot of interesting detail - lest create a mockup for that as well",
+   "imgs": 1
+  },
+  {
+   "t": 1796765584857,
+   "text": "as well as a new version of this one for our tool that is more goal oriented than agent oriented",
+   "imgs": 2
+  },
+  {
+   "t": 1796765756047,
+   "text": "also lets create a PCA report of the prompts by topic like this but on a hyperbolic plane and with 5 dimentions that i can click through so it rearanges itself (with slow tansitions) so i have more perpendicularity not just 2 dimentions",
+   "imgs": 1
+  },
+  {
+   "t": 1796765925743,
+   "text": "find youtube pop science video clips to prove that youtube science videos say this (bigger channels preferably)",
+   "imgs": 1
+  }
+ ],
+ "deliv": [
+  {
+   "t": 1796737312042,
+   "kind": "start",
+   "title": "Godel - Investigation Plan"
+  },
+  {
+   "t": 1796737698550,
+   "kind": "start",
+   "title": "Godel - Literature Map"
+  },
+  {
+   "t": 1796737704350,
+   "kind": "start",
+   "title": "Godel - Lean Setup"
+  },
+  {
+   "t": 1796737710602,
+   "kind": "start",
+   "title": "Godel - Core Math"
+  },
+  {
+   "t": 1796737716703,
+   "kind": "start",
+   "title": "Godel - Assumption Ledger"
+  },
+  {
+   "t": 1796738190259,
+   "kind": "start",
+   "title": "Godel - Progress Board"
+  },
+  {
+   "t": 1796738233378,
+   "kind": "start",
+   "title": "Godel - Strategy Overview"
+  },
+  {
+   "t": 1796738244681,
+   "kind": "msg",
+   "to": "a4c309f2-bb5c-45e7-8381-47dcc7453c21"
+  },
+  {
+   "t": 1796738422054,
+   "kind": "msg",
+   "to": "f95833b2-4550-4857-9e9e-38c8ab5b34bd"
+  },
+  {
+   "t": 1796738431478,
+   "kind": "start",
+   "title": "Godel - Video Insights"
+  },
+  {
+   "t": 1796738465202,
+   "kind": "msg",
+   "to": "a4c309f2-bb5c-45e7-8381-47dcc7453c21"
+  },
+  {
+   "t": 1796738666349,
+   "kind": "msg",
+   "to": "a4c309f2-bb5c-45e7-8381-47dcc7453c21"
+  },
+  {
+   "t": 1796738751719,
+   "kind": "msg",
+   "to": "a4c309f2-bb5c-45e7-8381-47dcc7453c21"
+  },
+  {
+   "t": 1796738796946,
+   "kind": "msg",
+   "to": "a4c309f2-bb5c-45e7-8381-47dcc7453c21"
+  },
+  {
+   "t": 1796739021364,
+   "kind": "msg",
+   "to": "a4c309f2-bb5c-45e7-8381-47dcc7453c21"
+  },
+  {
+   "t": 1796739055521,
+   "kind": "msg",
+   "to": "a4c309f2-bb5c-45e7-8381-47dcc7453c21"
+  },
+  {
+   "t": 1796739108718,
+   "kind": "msg",
+   "to": "a4c309f2-bb5c-45e7-8381-47dcc7453c21"
+  },
+  {
+   "t": 1796739119369,
+   "kind": "start",
+   "title": "Godel - Handoff"
+  },
+  {
+   "t": 1796739166587,
+   "kind": "msg",
+   "to": "a4c309f2-bb5c-45e7-8381-47dcc7453c21"
+  },
+  {
+   "t": 1796739173352,
+   "kind": "msg",
+   "to": "a4c309f2-bb5c-45e7-8381-47dcc7453c21"
+  },
+  {
+   "t": 1796739245203,
+   "kind": "msg",
+   "to": "a4c309f2-bb5c-45e7-8381-47dcc7453c21"
+  },
+  {
+   "t": 1796739383449,
+   "kind": "start",
+   "title": "Godel - Core Final"
+  },
+  {
+   "t": 1796739387459,
+   "kind": "start",
+   "title": "Godel - Lawvere Paper"
+  },
+  {
+   "t": 1796739391561,
+   "kind": "start",
+   "title": "Godel - Review One"
+  },
+  {
+   "t": 1796739398037,
+   "kind": "start",
+   "title": "Godel - Citation Check"
+  },
+  {
+   "t": 1796739428835,
+   "kind": "start",
+   "title": "Godel - Rethink One"
+  },
+  {
+   "t": 1796739554702,
+   "kind": "msg",
+   "to": "a4c309f2-bb5c-45e7-8381-47dcc7453c21"
+  },
+  {
+   "t": 1796739712176,
+   "kind": "start",
+   "title": "Godel - Cover Geometry"
+  },
+  {
+   "t": 1796739834143,
+   "kind": "start",
+   "title": "Godel - O-4 Attempt"
+  },
+  {
+   "t": 1796739842299,
+   "kind": "start",
+   "title": "Godel - Write-up Draft"
+  },
+  {
+   "t": 1796739847193,
+   "kind": "msg",
+   "to": "a4c309f2-bb5c-45e7-8381-47dcc7453c21"
+  },
+  {
+   "t": 1796740063046,
+   "kind": "start",
+   "title": "Research - Alpoge Work"
+  },
+  {
+   "t": 1796740069945,
+   "kind": "start",
+   "title": "Research - Mathpocalypse News"
+  },
+  {
+   "t": 1796740076418,
+   "kind": "start",
+   "title": "Research - Agentic Math Tools"
+  },
+  {
+   "t": 1796740082862,
+   "kind": "msg",
+   "to": "a4c309f2-bb5c-45e7-8381-47dcc7453c21"
+  },
+  {
+   "t": 1796740345327,
+   "kind": "msg",
+   "to": "0e22e178-02fc-4231-a6ea-98b60019410f"
+  },
+  {
+   "t": 1796740352646,
+   "kind": "start",
+   "title": "Godel - Review Fixes"
+  },
+  {
+   "t": 1796740362173,
+   "kind": "start",
+   "title": "Godel - Idea Explorer"
+  },
+  {
+   "t": 1796740365648,
+   "kind": "start",
+   "title": "Godel - Ledger Update"
+  },
+  {
+   "t": 1796740370405,
+   "kind": "msg",
+   "to": "a4c309f2-bb5c-45e7-8381-47dcc7453c21"
+  },
+  {
+   "t": 1796740404116,
+   "kind": "msg",
+   "to": "a4c309f2-bb5c-45e7-8381-47dcc7453c21"
+  },
+  {
+   "t": 1796740457338,
+   "kind": "start",
+   "title": "Godel - Findings Log"
+  },
+  {
+   "t": 1796740460758,
+   "kind": "msg",
+   "to": "a4c309f2-bb5c-45e7-8381-47dcc7453c21"
+  },
+  {
+   "t": 1796740469670,
+   "kind": "msg",
+   "to": "a4c309f2-bb5c-45e7-8381-47dcc7453c21"
+  },
+  {
+   "t": 1796740543878,
+   "kind": "msg",
+   "to": "a4c309f2-bb5c-45e7-8381-47dcc7453c21"
+  },
+  {
+   "t": 1796740655944,
+   "kind": "msg",
+   "to": "a4c309f2-bb5c-45e7-8381-47dcc7453c21"
+  },
+  {
+   "t": 1796740729325,
+   "kind": "start",
+   "title": "Godel - Advice Audit"
+  },
+  {
+   "t": 1796740776018,
+   "kind": "start",
+   "title": "Godel - Prior Art Check"
+  },
+  {
+   "t": 1796740786281,
+   "kind": "start",
+   "title": "Godel - Mandelbrot Liar"
+  },
+  {
+   "t": 1796740796653,
+   "kind": "start",
+   "title": "Godel - Lehmer Paradox"
+  },
+  {
+   "t": 1796740874982,
+   "kind": "start",
+   "title": "Godel - Target Scout"
+  },
+  {
+   "t": 1796741158347,
+   "kind": "start",
+   "title": "Godel - Post Draft"
+  },
+  {
+   "t": 1796741167227,
+   "kind": "start",
+   "title": "Godel - Docs Refresh"
+  },
+  {
+   "t": 1796741281864,
+   "kind": "start",
+   "title": "Dimitrov - Feasibility Map"
+  },
+  {
+   "t": 1796741289612,
+   "kind": "start",
+   "title": "Annals - Challenge Triage"
+  },
+  {
+   "t": 1796741298699,
+   "kind": "start",
+   "title": "Dimitrov - Feasibility Map"
+  },
+  {
+   "t": 1796741305018,
+   "kind": "start",
+   "title": "Annals - Challenge Triage"
+  },
+  {
+   "t": 1796741342349,
+   "kind": "start",
+   "title": "Godel - Paper Draft"
+  },
+  {
+   "t": 1796741350354,
+   "kind": "start",
+   "title": "Dimitrov - Feasibility Map"
+  },
+  {
+   "t": 1796741356876,
+   "kind": "start",
+   "title": "Annals - Challenge Triage"
+  },
+  {
+   "t": 1796741368494,
+   "kind": "start",
+   "title": "Dimitrov - Feasibility Map"
+  },
+  {
+   "t": 1796741374918,
+   "kind": "start",
+   "title": "Annals - Challenge Triage"
+  },
+  {
+   "t": 1796741444272,
+   "kind": "msg",
+   "to": "aac15977faf132ebf"
+  },
+  {
+   "t": 1796741577946,
+   "kind": "msg",
+   "to": "f6d25a24-e574-4561-97d0-2de2ef05e57f"
+  },
+  {
+   "t": 1796741591588,
+   "kind": "msg",
+   "to": "039d18ea-4ffd-4383-bba5-62a8e55494c9"
+  },
+  {
+   "t": 1796741599165,
+   "kind": "msg",
+   "to": "9f9ba8ae-39e9-4dfb-b74a-428c04611f91"
+  },
+  {
+   "t": 1796741605222,
+   "kind": "msg",
+   "to": "9bf329cd-bb88-4300-87d9-02773fc52072"
+  },
+  {
+   "t": 1796741621455,
+   "kind": "msg",
+   "to": "f6d25a24-e574-4561-97d0-2de2ef05e57f"
+  },
+  {
+   "t": 1796741856905,
+   "kind": "msg",
+   "to": "20bdcfd6-dd4e-4bbf-88bf-10a4c915f475"
+  },
+  {
+   "t": 1796741861118,
+   "kind": "msg",
+   "to": "a4c309f2-bb5c-45e7-8381-47dcc7453c21"
+  },
+  {
+   "t": 1796741959542,
+   "kind": "msg",
+   "to": "a4c309f2-bb5c-45e7-8381-47dcc7453c21"
+  },
+  {
+   "t": 1796742112093,
+   "kind": "msg",
+   "to": "039d18ea-4ffd-4383-bba5-62a8e55494c9"
+  },
+  {
+   "t": 1796742119512,
+   "kind": "msg",
+   "to": "7ccf66f4-6dc0-4eb1-9db6-ec8a99addc67"
+  },
+  {
+   "t": 1796742245014,
+   "kind": "start",
+   "title": "Godel - Plan Explainer Deck"
+  },
+  {
+   "t": 1796742274977,
+   "kind": "msg",
+   "to": "a4c309f2-bb5c-45e7-8381-47dcc7453c21"
+  },
+  {
+   "t": 1796742310531,
+   "kind": "start",
+   "title": "Godel - Math Record Deck"
+  },
+  {
+   "t": 1796742353777,
+   "kind": "msg",
+   "to": "a4c309f2-bb5c-45e7-8381-47dcc7453c21"
+  },
+  {
+   "t": 1796742387752,
+   "kind": "msg",
+   "to": "a4c309f2-bb5c-45e7-8381-47dcc7453c21"
+  },
+  {
+   "t": 1796742461570,
+   "kind": "start",
+   "title": "Godel - Mandelbrot Liar Deck"
+  },
+  {
+   "t": 1796742467083,
+   "kind": "msg",
+   "to": "a4c309f2-bb5c-45e7-8381-47dcc7453c21"
+  },
+  {
+   "t": 1796742490349,
+   "kind": "msg",
+   "to": "9bf329cd-bb88-4300-87d9-02773fc52072"
+  },
+  {
+   "t": 1796742520531,
+   "kind": "msg",
+   "to": "a4c309f2-bb5c-45e7-8381-47dcc7453c21"
+  },
+  {
+   "t": 1796742611910,
+   "kind": "msg",
+   "to": "a4c309f2-bb5c-45e7-8381-47dcc7453c21"
+  },
+  {
+   "t": 1796742632894,
+   "kind": "msg",
+   "to": "a4c309f2-bb5c-45e7-8381-47dcc7453c21"
+  },
+  {
+   "t": 1796742671823,
+   "kind": "msg",
+   "to": "a4c309f2-bb5c-45e7-8381-47dcc7453c21"
+  },
+  {
+   "t": 1796743956710,
+   "kind": "msg",
+   "to": "69296214-0db7-4fa5-b7f8-e9d2f2aa04eb"
+  },
+  {
+   "t": 1796743958816,
+   "kind": "msg",
+   "to": "7ccf66f4-6dc0-4eb1-9db6-ec8a99addc67"
+  },
+  {
+   "t": 1796743974054,
+   "kind": "msg",
+   "to": "a4c309f2-bb5c-45e7-8381-47dcc7453c21"
+  },
+  {
+   "t": 1796743978315,
+   "kind": "msg",
+   "to": "cc9e1ae8-60e7-4191-8acd-5caa1a91843b"
+  },
+  {
+   "t": 1796744139308,
+   "kind": "msg",
+   "to": "20bdcfd6-dd4e-4bbf-88bf-10a4c915f475"
+  },
+  {
+   "t": 1796744147408,
+   "kind": "msg",
+   "to": "9f9ba8ae-39e9-4dfb-b74a-428c04611f91"
+  },
+  {
+   "t": 1796745077769,
+   "kind": "msg",
+   "to": "69296214-0db7-4fa5-b7f8-e9d2f2aa04eb"
+  },
+  {
+   "t": 1796745081928,
+   "kind": "msg",
+   "to": "24a6597f-da82-46de-8d55-04b9b3a060d0"
+  },
+  {
+   "t": 1796745109124,
+   "kind": "msg",
+   "to": "24a6597f-da82-46de-8d55-04b9b3a060d0"
+  },
+  {
+   "t": 1796745112965,
+   "kind": "msg",
+   "to": "cc9e1ae8-60e7-4191-8acd-5caa1a91843b"
+  },
+  {
+   "t": 1796745116937,
+   "kind": "msg",
+   "to": "69296214-0db7-4fa5-b7f8-e9d2f2aa04eb"
+  },
+  {
+   "t": 1796745159296,
+   "kind": "msg",
+   "to": "24a6597f-da82-46de-8d55-04b9b3a060d0"
+  },
+  {
+   "t": 1796745227126,
+   "kind": "msg",
+   "to": "a4c309f2-bb5c-45e7-8381-47dcc7453c21"
+  },
+  {
+   "t": 1796745245142,
+   "kind": "start",
+   "title": "Godel - Board Refresh"
+  },
+  {
+   "t": 1796745307978,
+   "kind": "msg",
+   "to": "24a6597f-da82-46de-8d55-04b9b3a060d0"
+  },
+  {
+   "t": 1796745311489,
+   "kind": "msg",
+   "to": "cc9e1ae8-60e7-4191-8acd-5caa1a91843b"
+  },
+  {
+   "t": 1796745314493,
+   "kind": "msg",
+   "to": "69296214-0db7-4fa5-b7f8-e9d2f2aa04eb"
+  },
+  {
+   "t": 1796745405991,
+   "kind": "msg",
+   "to": "9f9ba8ae-39e9-4dfb-b74a-428c04611f91"
+  },
+  {
+   "t": 1796745429272,
+   "kind": "msg",
+   "to": "6b5959cb-05e7-40de-b8d1-b645d5171870"
+  },
+  {
+   "t": 1796745459211,
+   "kind": "msg",
+   "to": "7ccf66f4-6dc0-4eb1-9db6-ec8a99addc67"
+  },
+  {
+   "t": 1796745468113,
+   "kind": "msg",
+   "to": "f6d25a24-e574-4561-97d0-2de2ef05e57f"
+  },
+  {
+   "t": 1796745498229,
+   "kind": "msg",
+   "to": "6b5959cb-05e7-40de-b8d1-b645d5171870"
+  },
+  {
+   "t": 1796745738127,
+   "kind": "start",
+   "title": "Decks - Kokoro Voice"
+  },
+  {
+   "t": 1796745741963,
+   "kind": "msg",
+   "to": "24a6597f-da82-46de-8d55-04b9b3a060d0"
+  },
+  {
+   "t": 1796745998735,
+   "kind": "msg",
+   "to": "f6d25a24-e574-4561-97d0-2de2ef05e57f"
+  },
+  {
+   "t": 1796746531728,
+   "kind": "msg",
+   "to": "9f9ba8ae-39e9-4dfb-b74a-428c04611f91"
+  },
+  {
+   "t": 1796746536694,
+   "kind": "msg",
+   "to": "f6d25a24-e574-4561-97d0-2de2ef05e57f"
+  },
+  {
+   "t": 1796746614295,
+   "kind": "msg",
+   "to": "6b5959cb-05e7-40de-b8d1-b645d5171870"
+  },
+  {
+   "t": 1796746623763,
+   "kind": "start",
+   "title": "Dimitrov - Circle Inequality"
+  },
+  {
+   "t": 1796746629797,
+   "kind": "msg",
+   "to": "6b5959cb-05e7-40de-b8d1-b645d5171870"
+  },
+  {
+   "t": 1796746633101,
+   "kind": "msg",
+   "to": "9f9ba8ae-39e9-4dfb-b74a-428c04611f91"
+  },
+  {
+   "t": 1796746641417,
+   "kind": "msg",
+   "to": "6b5959cb-05e7-40de-b8d1-b645d5171870"
+  },
+  {
+   "t": 1796746655732,
+   "kind": "msg",
+   "to": "6b5959cb-05e7-40de-b8d1-b645d5171870"
+  },
+  {
+   "t": 1796746776771,
+   "kind": "msg",
+   "to": "6b5959cb-05e7-40de-b8d1-b645d5171870"
+  },
+  {
+   "t": 1796746793691,
+   "kind": "msg",
+   "to": "6b5959cb-05e7-40de-b8d1-b645d5171870"
+  },
+  {
+   "t": 1796746817541,
+   "kind": "msg",
+   "to": "6b5959cb-05e7-40de-b8d1-b645d5171870"
+  },
+  {
+   "t": 1796747045036,
+   "kind": "msg",
+   "to": "6b5959cb-05e7-40de-b8d1-b645d5171870"
+  },
+  {
+   "t": 1796747080030,
+   "kind": "start",
+   "title": "Board - Lean and Plan Frames"
+  },
+  {
+   "t": 1796747088888,
+   "kind": "start",
+   "title": "Board - Findings Frame"
+  },
+  {
+   "t": 1796747097409,
+   "kind": "start",
+   "title": "Board - Research Page Frames"
+  },
+  {
+   "t": 1796747108731,
+   "kind": "start",
+   "title": "Paper - Add Dimitrov Lead"
+  },
+  {
+   "t": 1796747117557,
+   "kind": "start",
+   "title": "Dubinin - Find the Sources"
+  },
+  {
+   "t": 1796747122555,
+   "kind": "msg",
+   "to": "6b5959cb-05e7-40de-b8d1-b645d5171870"
+  },
+  {
+   "t": 1796747179658,
+   "kind": "start",
+   "title": "Dimitrov - Any Provable Gain"
+  },
+  {
+   "t": 1796747205610,
+   "kind": "msg",
+   "to": "99fea860-9cd6-4559-89ab-f4ae91bf40ef"
+  },
+  {
+   "t": 1796747323841,
+   "kind": "msg",
+   "to": "5e24576c-a31c-404d-a82b-dc964249abaf"
+  },
+  {
+   "t": 1796747410663,
+   "kind": "msg",
+   "to": "6b5959cb-05e7-40de-b8d1-b645d5171870"
+  },
+  {
+   "t": 1796747494445,
+   "kind": "msg",
+   "to": "3f306d2d-a538-44ec-ad75-168f879457a6"
+  },
+  {
+   "t": 1796747498098,
+   "kind": "msg",
+   "to": "6b5959cb-05e7-40de-b8d1-b645d5171870"
+  },
+  {
+   "t": 1796747581660,
+   "kind": "start",
+   "title": "Board - Layout Keeper"
+  },
+  {
+   "t": 1796747699507,
+   "kind": "start",
+   "title": "Board - Record Race Mockup"
+  },
+  {
+   "t": 1796747709123,
+   "kind": "start",
+   "title": "Board - Layout Keeper"
+  },
+  {
+   "t": 1796747783698,
+   "kind": "msg",
+   "to": "24a6597f-da82-46de-8d55-04b9b3a060d0"
+  },
+  {
+   "t": 1796747786885,
+   "kind": "msg",
+   "to": "49788206-f2e5-4b4f-afcc-70a8d85d6d11"
+  },
+  {
+   "t": 1796747896980,
+   "kind": "start",
+   "title": "Board - Record Topics PCA"
+  },
+  {
+   "t": 1796748203584,
+   "kind": "msg",
+   "to": "3f306d2d-a538-44ec-ad75-168f879457a6"
+  },
+  {
+   "t": 1796748299541,
+   "kind": "start",
+   "title": "Board - Move Explanations Aside"
+  },
+  {
+   "t": 1796748337438,
+   "kind": "start",
+   "title": "Dimitrov - Referee the Proof"
+  },
+  {
+   "t": 1796748350248,
+   "kind": "start",
+   "title": "Dimitrov - Break It Numerically"
+  },
+  {
+   "t": 1796748741633,
+   "kind": "start",
+   "title": "Docs - Refresh HANDOFF and STRATEGY"
+  },
+  {
+   "t": 1796748748823,
+   "kind": "start",
+   "title": "Rethink 2 - Plan and Workflow"
+  },
+  {
+   "t": 1796748751826,
+   "kind": "msg",
+   "to": "5e24576c-a31c-404d-a82b-dc964249abaf"
+  },
+  {
+   "t": 1796748753671,
+   "kind": "msg",
+   "to": "9421224c-8eeb-4331-97b7-be16d28d5a1b"
+  },
+  {
+   "t": 1796748822695,
+   "kind": "msg",
+   "to": "9d8f3cb0-f517-4015-9e13-299afe2a43a7"
+  },
+  {
+   "t": 1796749034270,
+   "kind": "msg",
+   "to": "c9c4adf2-f8c6-4abf-b162-1014948d1269"
+  },
+  {
+   "t": 1796749053468,
+   "kind": "start",
+   "title": "Dimitrov - Citing Papers Search"
+  },
+  {
+   "t": 1796749058943,
+   "kind": "start",
+   "title": "Dimitrov - Clean Proof Write-up"
+  },
+  {
+   "t": 1796749065105,
+   "kind": "start",
+   "title": "Post Draft 3 - Dimitrov Constant"
+  },
+  {
+   "t": 1796749202458,
+   "kind": "start",
+   "title": "Post Draft 3 - Hedgehog Inequality"
+  },
+  {
+   "t": 1796749222184,
+   "kind": "msg",
+   "to": "9d8f3cb0-f517-4015-9e13-299afe2a43a7"
+  },
+  {
+   "t": 1796749224816,
+   "kind": "msg",
+   "to": "24a6597f-da82-46de-8d55-04b9b3a060d0"
+  },
+  {
+   "t": 1796749226818,
+   "kind": "msg",
+   "to": "9421224c-8eeb-4331-97b7-be16d28d5a1b"
+  },
+  {
+   "t": 1796749236260,
+   "kind": "msg",
+   "to": "9d8f3cb0-f517-4015-9e13-299afe2a43a7"
+  },
+  {
+   "t": 1796749245058,
+   "kind": "start",
+   "title": "Board - Declutter Check Loop"
+  },
+  {
+   "t": 1796749337414,
+   "kind": "start",
+   "title": "Board - My Rules Frame"
+  },
+  {
+   "t": 1796749486692,
+   "kind": "start",
+   "title": "Post Draft 3 - Hedgehog Inequality"
+  },
+  {
+   "t": 1796749620146,
+   "kind": "msg",
+   "to": "848f4f02-b3c0-4f97-95c2-5598a60d92cd"
+  },
+  {
+   "t": 1796749681539,
+   "kind": "start",
+   "title": "Board - Agent Timeline Mockups"
+  },
+  {
+   "t": 1796749687905,
+   "kind": "start",
+   "title": "Board - Layout Requests"
+  },
+  {
+   "t": 1796749785360,
+   "kind": "start",
+   "title": "Deck - Using Claude Science"
+  },
+  {
+   "t": 1796749793150,
+   "kind": "start",
+   "title": "Dimitrov - Check the Two Preprints"
+  },
+  {
+   "t": 1796749942142,
+   "kind": "start",
+   "title": "Board - Restyle Notes Frames"
+  },
+  {
+   "t": 1796749964897,
+   "kind": "msg",
+   "to": "c8f2269d-ef59-4aa4-bacf-cf47e3c0b626"
+  },
+  {
+   "t": 1796749966274,
+   "kind": "msg",
+   "to": "a8809181-385b-48dc-8bd1-6d43f70767b6"
+  },
+  {
+   "t": 1796750027264,
+   "kind": "start",
+   "title": "Board - Truly Live Status"
+  },
+  {
+   "t": 1796750039936,
+   "kind": "start",
+   "title": "Board - Goal Frame"
+  },
+  {
+   "t": 1796750596884,
+   "kind": "msg",
+   "to": "ed6368b0-8722-4fa9-aa90-4436e2a232e7"
+  },
+  {
+   "t": 1796750626084,
+   "kind": "start",
+   "title": "Strategy - Next Target"
+  },
+  {
+   "t": 1796751235928,
+   "kind": "start",
+   "title": "Lean - He Inequality Leg"
+  },
+  {
+   "t": 1796751243224,
+   "kind": "start",
+   "title": "Dimitrov - Salem-like Bound Proof"
+  },
+  {
+   "t": 1796752227628,
+   "kind": "start",
+   "title": "Findings - Ours Audit"
+  },
+  {
+   "t": 1796752369294,
+   "kind": "msg",
+   "to": "5aad499b-5b4e-4a12-8ad3-56ed7649c614"
+  },
+  {
+   "t": 1796752387678,
+   "kind": "start",
+   "title": "Deck - Theorem J Explained"
+  },
+  {
+   "t": 1796752676779,
+   "kind": "start",
+   "title": "Voice - Math-capable TTS"
+  },
+  {
+   "t": 1796752730917,
+   "kind": "start",
+   "title": "Orchestrator - Math"
+  },
+  {
+   "t": 1796752742961,
+   "kind": "start",
+   "title": "Orchestrator - Presentation"
+  },
+  {
+   "t": 1796752950595,
+   "kind": "msg",
+   "to": "f254dadc-8947-4165-9e13-f126614796f7"
+  },
+  {
+   "t": 1796752977624,
+   "kind": "msg",
+   "to": "6c4dfcbb-0f1d-467e-b4f5-5a65847aa0d0"
+  },
+  {
+   "t": 1796753268897,
+   "kind": "start",
+   "title": "Board - Agent Timeline V2"
+  },
+  {
+   "t": 1796753300200,
+   "kind": "start",
+   "title": "Live - Timeline in App"
+  },
+  {
+   "t": 1796753381051,
+   "kind": "msg",
+   "to": "6c4dfcbb-0f1d-467e-b4f5-5a65847aa0d0"
+  },
+  {
+   "t": 1796753513339,
+   "kind": "msg",
+   "to": "6c4dfcbb-0f1d-467e-b4f5-5a65847aa0d0"
+  },
+  {
+   "t": 1796754411738,
+   "kind": "msg",
+   "to": "f254dadc-8947-4165-9e13-f126614796f7"
+  },
+  {
+   "t": 1796754414637,
+   "kind": "msg",
+   "to": "6c4dfcbb-0f1d-467e-b4f5-5a65847aa0d0"
+  },
+  {
+   "t": 1796754529607,
+   "kind": "start",
+   "title": "Lean - Theorem J Leg"
+  },
+  {
+   "t": 1796754533963,
+   "kind": "start",
+   "title": "Scout - Theorem J Uses"
+  },
+  {
+   "t": 1796754543757,
+   "kind": "msg",
+   "to": "f254dadc-8947-4165-9e13-f126614796f7"
+  },
+  {
+   "t": 1796754577854,
+   "kind": "msg",
+   "to": "5b27b72b-538c-4ace-a4b1-8c11d1c4da2c"
+  },
+  {
+   "t": 1796754583070,
+   "kind": "start",
+   "title": "Prior - Dubinin Sources"
+  },
+  {
+   "t": 1796757191425,
+   "kind": "start",
+   "title": "Proof - Dubinin Exercise"
+  },
+  {
+   "t": 1796757195689,
+   "kind": "start",
+   "title": "Referee - Ruzsa Corollary"
+  },
+  {
+   "t": 1796757332162,
+   "kind": "start",
+   "title": "Live - App Polish"
+  },
+  {
+   "t": 1796757364382,
+   "kind": "msg",
+   "to": "11d413a8-f23e-4909-bf60-40ee1c454b97"
+  },
+  {
+   "t": 1796757448666,
+   "kind": "start",
+   "title": "Board - Design System Pass"
+  },
+  {
+   "t": 1796757488312,
+   "kind": "start",
+   "title": "Deck - How It Fits"
+  },
+  {
+   "t": 1796757524501,
+   "kind": "start",
+   "title": "Proof - Dubinin Exercise (Fable)"
+  },
+  {
+   "t": 1796757688653,
+   "kind": "start",
+   "title": "Post - Video Format"
+  },
+  {
+   "t": 1796757855036,
+   "kind": "start",
+   "title": "Video - Hedgehog Conjecture Chalk"
+  },
+  {
+   "t": 1796757863417,
+   "kind": "start",
+   "title": "Video - Hedgehog Conjecture Cosmic"
+  },
+  {
+   "t": 1796758074907,
+   "kind": "msg",
+   "to": "c22a9c78-7255-4dbd-80ce-dac25ee070d7"
+  },
+  {
+   "t": 1796758076621,
+   "kind": "msg",
+   "to": "1f40f322-cfcd-4c9f-a804-31a0f05136e5"
+  },
+  {
+   "t": 1796758079110,
+   "kind": "msg",
+   "to": "baf7c3e7-e9da-405e-b549-5da568eed71c"
+  },
+  {
+   "t": 1796758998375,
+   "kind": "start",
+   "title": "Orchestrator - One"
+  },
+  {
+   "t": 1796759012037,
+   "kind": "start",
+   "title": "Orchestrator - Two"
+  },
+  {
+   "t": 1796759017128,
+   "kind": "msg",
+   "to": "f254dadc-8947-4165-9e13-f126614796f7"
+  },
+  {
+   "t": 1796759020002,
+   "kind": "msg",
+   "to": "6c4dfcbb-0f1d-467e-b4f5-5a65847aa0d0"
+  },
+  {
+   "t": 1796762679500,
+   "kind": "msg",
+   "to": "e5792212-9120-4c3b-a4cf-9fa49a64fb0d"
+  },
+  {
+   "t": 1796762867133,
+   "kind": "msg",
+   "to": "e5792212-9120-4c3b-a4cf-9fa49a64fb0d"
+  },
+  {
+   "t": 1796762870292,
+   "kind": "msg",
+   "to": "3b822dad-b82c-43fc-913a-72a7c9548b56"
+  },
+  {
+   "t": 1796763473093,
+   "kind": "msg",
+   "to": "e5792212-9120-4c3b-a4cf-9fa49a64fb0d"
+  },
+  {
+   "t": 1796763743445,
+   "kind": "msg",
+   "to": "ed6368b0-8722-4fa9-aa90-4436e2a232e7"
+  },
+  {
+   "t": 1796763745123,
+   "kind": "msg",
+   "to": "9f9ba8ae-39e9-4dfb-b74a-428c04611f91"
+  },
+  {
+   "t": 1796764593281,
+   "kind": "msg",
+   "to": "e5792212-9120-4c3b-a4cf-9fa49a64fb0d"
+  },
+  {
+   "t": 1796764624522,
+   "kind": "start",
+   "title": "Orchestrator - One"
+  },
+  {
+   "t": 1796764635159,
+   "kind": "start",
+   "title": "Orchestrator - Two"
+  },
+  {
+   "t": 1796764725265,
+   "kind": "msg",
+   "to": "b380a598-26bd-4f41-9445-fe5683d8fd57"
+  },
+  {
+   "t": 1796764727213,
+   "kind": "msg",
+   "to": "72ef3b67-6995-48be-a620-33f956cce3b8"
+  },
+  {
+   "t": 1796764824645,
+   "kind": "msg",
+   "to": "72ef3b67-6995-48be-a620-33f956cce3b8"
+  },
+  {
+   "t": 1796765322598,
+   "kind": "start",
+   "title": "Board - Live App Mockups"
+  },
+  {
+   "t": 1796765365652,
+   "kind": "start",
+   "title": "Post - Orchestration Workflow Video"
+  },
+  {
+   "t": 1796765492884,
+   "kind": "msg",
+   "to": "086c2fa0-0dd5-46d1-85b0-10ea707b5023"
+  },
+  {
+   "t": 1796765531477,
+   "kind": "msg",
+   "to": "086c2fa0-0dd5-46d1-85b0-10ea707b5023"
+  },
+  {
+   "t": 1796765556477,
+   "kind": "msg",
+   "to": "086c2fa0-0dd5-46d1-85b0-10ea707b5023"
+  },
+  {
+   "t": 1796765595000,
+   "kind": "msg",
+   "to": "086c2fa0-0dd5-46d1-85b0-10ea707b5023"
+  },
+  {
+   "t": 1796765784360,
+   "kind": "start",
+   "title": "Board - Hyperbolic Topic Map"
+  },
+  {
+   "t": 1796765939181,
+   "kind": "start",
+   "title": "Research - Gödel Video Claims"
+  }
+ ],
+ "loc2cc": {
+  "1eba4d63-e3ed-4a02-9e64-2891afdbc128": "7e0cc148-01e2-4efb-ba29-06749fa40173",
+  "f95833b2-4550-4857-9e9e-38c8ab5b34bd": "a2a3f78b-92ed-42bf-a6df-cd8c06a4d9b0",
+  "e59948c5-40a2-4a68-8ba3-5cef43cc8f62": "6bc8d922-4e98-464e-a806-7fb1e751024b",
+  "e8f7cae8-5a74-4be9-8491-addade620b1b": "6b51119a-b637-4fa6-a2d6-c52b06274f3b",
+  "759ba1a4-6864-4685-bd5a-32f260de2fd3": "a4371bae-24df-4651-b0ae-5f1c41e3bde4",
+  "175ab398-a499-4409-8d44-1ed663099497": "506ea656-6448-4491-820d-1b08576a0433",
+  "a4c309f2-bb5c-45e7-8381-47dcc7453c21": "5bca8f1b-2d68-4ffe-ae53-799f3b0f5c4c",
+  "91a1c1d7-873f-431e-9110-fc29960d9008": "74b848c7-dd64-4f6e-a9ef-9cb172f1efbe",
+  "19aeed9d-f6da-4854-bf1e-68bb566ad742": "2ee04e92-4dc4-4616-a18e-36b57f1e8da3",
+  "d52c3ae3-ec68-46fa-9648-bd71b97a7128": "ebc476d2-fb0b-4746-8b3d-044347c0491e",
+  "2dbfbfdf-0161-45ee-b9f7-cbe52597aa54": "4074296b-352b-4c81-8935-0c3b30d9643b",
+  "65ce0855-e4b4-4ea4-a8b9-f5cb583818ca": "8052ff20-6339-45c8-9b6d-805e521c593b",
+  "0f911afb-b5f3-4956-9552-b74d703fbbb8": "17a77216-df29-4e73-9d9c-ccea78807646",
+  "196dda45-b94d-4074-888c-c34b79ddb3aa": "57bf2d59-6f87-41d1-a7eb-324d4d3bdd65",
+  "33ce0e39-dcaa-46e8-b5cf-e3ef50d5f646": "eb67284f-ac9b-41c2-9dd8-38e14b48fa8e",
+  "89da78a4-b6d2-4465-bfcf-7aaafc4b002b": "54d4c0ec-c1d9-4c7f-83b0-4a67ffb609f6",
+  "4cd579dd-f222-4fa4-b3f7-12c71d461fa6": "9888f886-1eb2-4601-8021-619bd3095455",
+  "1b061885-c3a4-454c-b96b-85d3663c28ea": "0d6f2366-6844-4bea-9bda-26a331a34cde",
+  "e6612804-7ddf-47ed-9703-74cebc758f57": "04b9e177-1f97-464e-8d78-1e7edcf5c9b4",
+  "d159d117-eb93-444e-b98e-2e05ce260e3c": "61996855-b14b-4028-b088-2808952f20ae",
+  "0e22e178-02fc-4231-a6ea-98b60019410f": "8bb6f478-b96c-4c58-b856-e0e4f121b8dc",
+  "366f89a5-4172-4e60-93dd-a45f6170ff9a": "fc7c4b89-dbc6-415d-acf2-5584047085e2",
+  "55a004fd-74e9-4e4c-8242-e54b9f2ea69a": "f2937e34-9913-4382-8eb4-269be2978bc4",
+  "50266955-9648-4e78-8d0a-0d03aa1d15c6": "148e7f48-e700-459a-bd2f-59b3e6b33f59",
+  "7ccf66f4-6dc0-4eb1-9db6-ec8a99addc67": "833aed28-03ea-4d47-9254-325ea17c4d5a",
+  "f6d25a24-e574-4561-97d0-2de2ef05e57f": "707eb1b1-e736-4bff-8231-8b39236e9c3b",
+  "20bdcfd6-dd4e-4bbf-88bf-10a4c915f475": "4adb27e8-6da3-43ad-b5c2-6dc14a3e9ae7",
+  "9f9ba8ae-39e9-4dfb-b74a-428c04611f91": "43f3062e-8905-461a-a768-76f8fa6891d0",
+  "9bf329cd-bb88-4300-87d9-02773fc52072": "cfcee613-d185-4623-83f5-0cc8536f2274",
+  "039d18ea-4ffd-4383-bba5-62a8e55494c9": "7acde112-a210-47b4-85aa-781ed411d557",
+  "cc9e1ae8-60e7-4191-8acd-5caa1a91843b": "b36f52a2-b9ac-411e-a28b-a8fb11d13d32",
+  "24a6597f-da82-46de-8d55-04b9b3a060d0": "3179b019-f962-48e4-a2e1-b4c128a2f966",
+  "69296214-0db7-4fa5-b7f8-e9d2f2aa04eb": "39f72680-9b60-449a-8788-e251d77a1b59",
+  "6b5959cb-05e7-40de-b8d1-b645d5171870": "b3bde90d-815a-43f3-94d7-cf99df2f577d",
+  "99fea860-9cd6-4559-89ab-f4ae91bf40ef": "5c3aae9f-3fa5-4fe0-968a-7754920bd09d",
+  "8771a4d7-335c-4602-99a5-e59d3eb90668": "876cbdaa-a174-41f9-8949-a228063f06e0",
+  "3f306d2d-a538-44ec-ad75-168f879457a6": "980ccd01-9d02-4a5a-99ec-df30f09db0c5",
+  "49788206-f2e5-4b4f-afcc-70a8d85d6d11": "134c3e59-4b5b-40cc-a2f5-71751096a63e",
+  "a19cebc4-3233-4c7d-a76b-67129cfcc11b": "aa584ccc-606f-40a6-8dec-0af089ffdc33",
+  "9421224c-8eeb-4331-97b7-be16d28d5a1b": "842c6483-d7f6-4469-b39c-a8470b324a04",
+  "9d8f3cb0-f517-4015-9e13-299afe2a43a7": "286660eb-0a71-4be7-91d7-67944304c7f2",
+  "dd6f20a4-bcfc-4db9-9020-bd26b1a4b873": "ef0023c7-789a-46f1-aa09-a23d2a7be3f0",
+  "d84829bf-ded6-4f76-a71d-847d16168614": "532f6ae0-2595-4272-afa4-89bae2851342",
+  "c9c4adf2-f8c6-4abf-b162-1014948d1269": "a24279e4-3f17-4241-90c0-bf907bb47d54",
+  "6640f2bf-7999-4fea-91ad-cb75186e6a58": "90fdecf7-a24e-46b8-b06c-fd646daa5749",
+  "cc5280c0-053a-45c1-889f-1ea2f32b3d5b": "a25733c7-c2ea-4deb-abb9-d094540efd6a",
+  "5e24576c-a31c-404d-a82b-dc964249abaf": "c31a955d-f7cd-4f5e-9bf9-e57b23264907",
+  "4c048ebc-4a30-4839-bf3e-c2d677631df3": "a0692dbc-e8e5-4825-a931-aa9ff55f6cae",
+  "d518799a-7a8e-4993-8920-35b4dfd7ff75": "a800e3ed-cc59-47c2-a0e6-086a48d1b586",
+  "ed7bc7cf-f735-4092-a460-38f53218dd38": "32383ca0-a869-4156-b1c8-b9f9c7ebdb72",
+  "8d79c0f5-68f3-4720-b86f-3b0f10a3d579": "b7cc171f-b8b4-4326-aa67-8a0b49362a72",
+  "7f65e47d-f833-414c-b3af-a1e7f0fa567e": "cf889816-7ea9-41e6-b024-f29e4cc00c1f",
+  "a8809181-385b-48dc-8bd1-6d43f70767b6": "e7457c20-0a5c-4fc9-86b4-c1745f1cab3d",
+  "c8f2269d-ef59-4aa4-bacf-cf47e3c0b626": "a58204cb-425a-453d-ad6d-b035dd425111",
+  "848f4f02-b3c0-4f97-95c2-5598a60d92cd": "def4aef6-0eab-4a3a-9389-44c2c451e25b",
+  "82275528-309a-4f41-a7aa-758abf3254fb": "24da89a9-b980-4567-ad8a-48a4d71cd2b6",
+  "28bf5889-7362-4ab4-840c-e54f01820b4a": "10185e4c-2520-433b-8313-821919025269",
+  "f254dadc-8947-4165-9e13-f126614796f7": "7428c39a-5635-4433-969b-fe76d56c9aa2",
+  "6c4dfcbb-0f1d-467e-b4f5-5a65847aa0d0": "6451b4e6-29de-4f36-99d7-4de3ec5912d5",
+  "5aad499b-5b4e-4a12-8ad3-56ed7649c614": "319f87d9-3353-44dd-a3ac-d5c7a74ccf45",
+  "d161905b-6686-4006-aab2-cb41aae1ca64": "7815a64c-56d1-4ee6-a8a3-0819bea0649c",
+  "b0ba906f-88e7-4952-9419-64a94bbd792c": "101bed92-1876-485c-86c8-a1345094031b",
+  "5b27b72b-538c-4ace-a4b1-8c11d1c4da2c": "8520d9ec-a9df-433a-a270-3d022aecc397",
+  "f38a24d3-59c3-48a6-a09e-65bda0362a40": "991a78b7-4a34-4f43-8d73-2b47ce842275",
+  "7fd2fb3c-2086-4bc9-86d8-c40a4ae00ab7": "066e5d23-08ae-44a6-a122-adbb3d8e6834",
+  "76c09c89-884e-4854-a07e-17b332a107ce": "473d5196-2a27-4fff-b51d-303c55d2d642",
+  "fa594c45-95bf-4190-9069-52d34c7cfeb6": "d2c66893-9b72-439a-802a-d2db9d4c8789",
+  "f2302037-e958-4382-9686-e20108c6bfb4": "c9a8adb4-4d5c-4ec5-9e2a-6b08d0bc1133",
+  "29913145-0f37-4d90-8c0d-0e7f85d8b00a": "9f5a5d22-733b-4ebc-b066-329106d2f944",
+  "11d413a8-f23e-4909-bf60-40ee1c454b97": "b0ca5af0-ac1a-4f64-9a26-a33d79348a7d",
+  "baf7c3e7-e9da-405e-b549-5da568eed71c": "5f6ba339-8afe-4b99-ac97-636e066a0fc6",
+  "e5792212-9120-4c3b-a4cf-9fa49a64fb0d": "c815bea3-c07f-486e-b4ac-d4f88015e955",
+  "fe4bdf45-3347-4630-bece-2643f4495b9e": "4f2582e2-9eb5-443c-8891-9f3af0539fd1",
+  "de22b9ba-dcd3-46ff-9825-548063ea2a0d": "04fdf753-08cc-4bdf-9456-3115bac28954",
+  "1f40f322-cfcd-4c9f-a804-31a0f05136e5": "ed480362-7c64-467e-b4b1-58213a17a331",
+  "8000f351-7fcf-4850-b073-10a74f921c86": "dc4147c4-fd6f-4b0f-ac6e-a6625b72a27e",
+  "c22a9c78-7255-4dbd-80ce-dac25ee070d7": "cc468c81-5c8d-4426-b3dd-f83cfd865ca2",
+  "3b822dad-b82c-43fc-913a-72a7c9548b56": "c75daffa-c14d-4462-9363-5acbed1df899",
+  "ed6368b0-8722-4fa9-aa90-4436e2a232e7": "86f0e707-b079-4bf4-be05-5cd80a9f7e6b",
+  "72ef3b67-6995-48be-a620-33f956cce3b8": "2a3dea52-f13d-4dbd-9310-84151e8337b8",
+  "b380a598-26bd-4f41-9445-fe5683d8fd57": "7689385c-f649-4ac5-a1b8-b96f832d01f9"
+ },
+ "forks": {
+  "4c57d249-45d0-43ea-a6f4-21b63a85f023": 1796753491957,
+  "5a23a174-8b7d-4e7e-bebf-ebbb42aab76c": 1796757512320,
+  "891b7686-3b80-4b1b-ae2c-300f1559f118": 1796762916811,
+  "89c5a5de-1998-44f9-a707-5aa33f398530": 1796764773893
+ }
+}

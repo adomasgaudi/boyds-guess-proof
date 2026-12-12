@@ -1,0 +1,46 @@
+== constants ==
+table check |m-mExact| at 0.7071,0.999: 0 0
+m(1) = 2.1775860903035853  pi*log2 = 2.177586090303602
+x* = 2.3296276080849596  c = log(x*)/4 = 0.21142710748700383  D(2)= 0.7172239735504813
+x_r* = 4.5370987117430275  c_r = 0.37807193937418193
+log theta0 = 0.2811995743229617  (log2)/4 = 0.17328679513998632
+ConjA c = 0.22284035950634093
+D>0 on (1,x*): true  Dr>0 on (1,x_r*): true
+gamma variant best g= 1.058  x= 2.3317695890713894  c= 0.21165686490163682
+== §4 table (J: min alpha at ratio r, lambda scanned) ==
+r=1: alpha>=2.0000  alpha+beta>=4.0000  (S_n) wants alpha>=2.0000
+r=0.9: alpha>=2.0908  alpha+beta>=3.9726  (S_n) wants alpha>=2.1053
+r=0.707: alpha>=2.2752  alpha+beta>=3.8838  (S_n) wants alpha>=2.3433
+r=0.64: alpha>=2.3461  alpha+beta>=3.8475  (S_n) wants alpha>=2.4390
+r=0.5: alpha>=2.5103  alpha+beta>=3.7654  (S_n) wants alpha>=2.6667
+r=0.25: alpha>=2.8820  alpha+beta>=3.6025  (S_n) wants alpha>=3.2000
+r=0: alpha>=3.4329  alpha+beta>=3.4329  (S_n) wants alpha>=4.0000
+== §3.5 kappa table ==
+kappa=0.500 c=0.3794  Dubinin 0.3466
+kappa=0.450 c=0.3914  Dubinin 0.3151
+kappa=0.400 c=0.4056  Dubinin 0.2888
+kappa=0.333 c=0.4289  Dubinin 0.2599
+kappa=0.250 c=0.4696  Dubinin 0.2310
+kappa=0.200 c=0.5043  Dubinin 0.2166
+kappa=0.167 c=0.5347  Dubinin 0.2079
+kappa=0.125 c=0.5865  Dubinin 0.1980
+kappa=0.100 c=0.6296  Dubinin 0.1925
+kappa=0.050 c=0.7780  Dubinin 0.1824
+kappa=0.020 c=0.9968  Dubinin 0.1768
+== Lemma L stress ==
+min over trials of [int log|1-v e^it| + m(rho)] = 0.0004898622411114661 (must be >= ~0)
+extremal v=min(rho,cos): integral = -1.6709228199665243  -m(rho)= -1.6709228199665258
+== Theorem J stress (random charts, lambda just above max h and scanned) ==
+J slack min over 20000 (config,lambda) pairs = 1.1860734616675472e-11  ; max |J0 error| = 0.0000057161674667516316
+== direct minimisation of x over capacity-1 charts (reciprocal shape) ==
+n=2 k=1: min x found=5.94602  J threshold=4.56164  ok=true
+n=3 k=1: min x found=8.29686  J threshold=5.56078  ok=true
+n=4 k=1: min x found=12.09548  J threshold=6.54247  ok=true
+n=4 k=2: min x found=5.97406  J threshold=4.56164  ok=true
+n=5 k=1: min x found=16.15461  J threshold=7.51744  ok=true
+n=6 k=1: min x found=23.28505  J threshold=8.49089  ok=true
+n=6 k=2: min x found=9.45605  J threshold=5.56078  ok=true
+n=6 k=3: min x found=6.12565  J threshold=4.56164  ok=true
+D-shape n=1: min x found=2.43845  x*=2.32963  ConjA 2.43845
+D-shape n=2: min x found=2.44063  x*=2.32963  ConjA 2.43845
+D-shape n=3: min x found=2.44870  x*=2.32963  ConjA 2.43845

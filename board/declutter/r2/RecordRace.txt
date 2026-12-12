@@ -1,0 +1,100 @@
+[271] Updated 18:57 Vilnius time, 8 Dec · from the Claude Code session logs of this project (every message's output tokens and file writes, timestamps converted from UTC) and FINDINGS.md (292 rows) · built by board/race/extract.js and build-race.js · all times Vilnius · mockup
+[17] The day as a race
+[126] The same day as the Record, replayed from 15:30 to 18:57: what each agent spent its time on, and where the findings came from.
+[6] Replay
+[5] 18:57
+[17] Vilnius8 Dec 2026
+[5] Clock
+[2] 1×
+[2] 2×
+[2] 4×
+[178] On the canvas this frame shows the end of the day. To watch it run: select the frame and press Play (or open it full screen), then the blue Play button. Drag the slider to scrub.
+[56] 1 · Bar race: time each agent spent working, and on what
+[58] 12 h 37 min of agent work by 18:57 · 13 agents working now
+[489] Minutes each agent session was actually working, read from its log: the time between consecutive events, where a gap over 5 minutes counts as idle, and so does waiting for a message from you or from another session. Composing a tool call counts as that tool's activity (writing a file's text is "writing files"). Subagents are inside their parent's "delegating" time. Top 12 of 52 sessions; under each bar, what the agent was doing at the clock time. Fable sessions have an orange outline.
+[133] writing files16%running code and commands20%reading and searching1%browser and board13%delegating to agents5%thinking and replying45%
+[80] OrchestratorFable 1 h 06 min now: runs: Show whichever verdict file has appeared
+[62] Lehmer Paradox 54 min last: writes explore/TWO-LENGTH-PROOF.md
+[51] Progress Board 50 min last: writes board/HANDOFF.md
+[57] Mandelbrot Liar 43 min last: writes explore/SN-ATTEMPT.md
+[43] Board Refresh 40 min last: board: read file
+[92] Mandelbrot Liar Deck 39 min last: runs: cat >> "/c/Users/fresh prince/AppData/Local/Claude-D
+[46] Post Draft 34 min last: browser: browser batch
+[86] Plan Explainer Deck 32 min last: delegates: local_49788206-f2e5-4b4f-afcc-70a8d85d6d11
+[46] Math Record Deck 29 min now: board: list files
+[70] Paper - Add Dimitrov Lead 29 min now: writes scratchpad/claim-edits.js
+[100] Dimitrov - Circle Inequality 23 min last: runs: node - <<'EOF' const fs=require('fs'); let s=fs.read
+[87] Prior Art Check 22 min last: runs: sed -n '520,554p' pr.txt | cut -c1-500; sed -n '/\[1
+[84] Target Scout 21 min last: runs: curl -sS -m 30 https://raw.githubusercontent.com/AIO
+[43] Docs Refresh 20 min last: browser: computer
+[93] Board - Findings Frame 18 min now: runs: ls declutter declutter/specs 2>&1 | head; sed -n 1,6
+[65] Board - Lean and Plan Frames 16 min last: browser: tabs close mcp
+[97] Board - Record Race Mockup 15 min now: runs: cp board/race/build-race.js board/race/build-race.to
+[58] Decks - Kokoro Voice 14 min now: browser: tabs context mcp
+[53] Board - Layout Keeper 14 min now: board: get artifact
+[59] Board - Research Page Frames 14 min last: browser: computer
+[99] Dimitrov - Any Provable Gain 12 min now: runs: node -e " const fs=require('fs');let t=fs.readFileSy
+[73] Dubinin - Find the Sources 12 min last: writes explore/DUBININ-SOURCES.md
+[102] Dimitrov - Break It Numerically 11 min now: runs: (node stress-sn-ineq.js opt > "$TEMP/stress-opt.txt"
+[69] Dimitrov - Referee the Proof 10 min now: writes explore/REFEREE-SN.md
+[60] Board - Record Topics PCA 9 min last: browser: browser batch
+[42] Core Final 9 min last: writes math/CORE.md
+[60] Board - Move Explanations Aside 9 min now: browser: computer
+[80] Core Math 8 min last: runs: cat >> math/CORE.md <<'EOF' --- ## §7 Reconciliation
+[81] Review One 8 min last: runs: cat > "C:/Users/FRESHP~1/AppData/Local/Temp/claude/s
+[48] Review Fixes 6 min last: writes scratchpad/r1.py
+[84] Literature Map 6 min last: runs: sed -i 's/72 rows in sections/71 rows in sections/;
+[84] Idea Explorer 6 min last: runs: cat >> monodromy.js <<'EOF' // In-range branch point
+[47] Cover Geometry 5 min last: writes math/COVER.md
+[46] O-4 AttemptFable 5 min last: writes math/O4.md
+[47] Citation Check 4 min last: writes lit/LITMAP.md
+[65] Research - Alpoge WorkHaiku 4 min last: writes research/ALPOGE.md
+[43] Findings Log 4 min last: writes FINDINGS.md
+[79] Research - Mathpocalypse NewsHaiku 4 min last: writes research/MATHPOCALYPSE.md
+[105] Research - Agentic Math ToolsHaiku 4 min last: runs: ls -a; grep -n -i "comparator\|lake check\|paranoid\
+[55] Advice Audit 4 min last: writes audit/ADVICE-AUDIT-1.md
+[44] Write-up Draft 3 min last: writes WRITEUP.md
+[80] Lean Setup 3 min last: runs: sed -i 's/^\*\*Status.*/**Status (2026-12-08): DONE
+[48] Lawvere Paper 2 min last: writes math/LAWVERE.md
+[63] Video Insights 2 min last: writes insights/VIDEO-vthcxnTMSe4.md
+[51] Rethink One 2 min last: writes rethink/RETHINK-1.md
+[60] Early chat: complex-valued semantics 2 min last: show widget
+[68] Rethink 2 - Plan and Workflow 2 min now: writes rethink/RETHINK-2.md
+[40] Early chat: imaginary number loops 2 min
+[64] Docs - Refresh HANDOFF and STRATEGY 2 min now: writes HANDOFF.md
+[59] Assumption LedgerSonnet 2 min last: writes ledger/LEDGER.md
+[77] Handoff 1 min last: runs: find . -path ./lean/.lake -prune -o -path '*/.lake'
+[90] Ledger UpdateSonnet 1 min last: runs: cat HANDOFF.md && echo ===== && cat ledger/LEDGER.md
+[52] Most time at 18:57: Orchestrator (Fable), 1 h 06 min
+[47] 2 · Line race: findings by where they came from
+[54] 290 findings on file by 18:57 · most from explorations
+[354] Cumulative findings in FINDINGS.md, grouped by the folder of their source file and dated when that file was first written (a finding cannot be older than its file; the log harvested most rows later). Dots: our own findings with weight S + I ≥ 2, bigger = heavier. Dashed lines: your decisions from the Record. 2 row left out (no source file: F240, F281).
+[5] 16:00
+[5] 16:30
+[5] 17:00
+[5] 17:30
+[5] 18:00
+[5] 18:30
+[41] 16:23 Stop trying to beat Gödel; write up
+[36] 16:51 Drop Dimitrov as a Lean target
+[26] 17:07 Drop the Weyl target
+[40] 17:35 Dimitrov constant becomes the lead
+[2] 20
+[2] 40
+[2] 60
+[2] 80
+[3] 100
+[3] 120
+[3] 140
+[15] Explorations118
+[18] Core mathematics89
+[22] Reviews and rethinks31
+[25] Literature and research23
+[20] Paper and write-up15
+[23] Ledger, plan, handoff10
+[17] Lean and tooling4
+[48] What else could be raced (from the same sources)
+[250] Findings weighted by value (sum of 10^(S+I)): honest by FINDINGS.md's own scale, but one row counting solved Lean benchmark problems (F227, S + I = 3, worth about 1,000 rows of weight 0) outweighs all the rest, so that race is a single jump at 17:01.
+[111] Tokens: output tokens each agent wrote (the first version of this mockup raced these; the user preferred time).
+[166] Leads rising and dying: each research target as a line of findings that stops when it is dropped (Lean Dimitrov 16:51, Weyl 17:07) while the Dimitrov constant climbs.
+[138] Models: Opus, Fable, Sonnet, Haiku tokens as four lines, or all token kinds including cache reads, against the weekly subscription window.

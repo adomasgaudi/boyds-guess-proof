@@ -1,0 +1,25 @@
+<!-- @dsCard group="Functions" height=300 subtitle="Explain why with a table: fill it row by row, glow one column, then drop the column that does not matter" -->
+<div class="mv-stage" id="s">
+  <svg viewBox="0 0 960 540" role="img" aria-label="Table of primes divided by two: multiples and remainders">
+    <text x="60" y="60" font-size="28" class="mv-p"><tspan class="mv-i">α</tspan> = 1/2</text>
+    <text x="560" y="60" text-anchor="middle" font-size="30" class="mv-chalk"><tspan class="mv-i">p</tspan> = 2<tspan class="mv-i mv-in">n</tspan> + <tspan class="mv-i mv-m">r</tspan></text>
+    <g font-size="20" class="mv-chalk2"><text x="440" y="115" text-anchor="middle"><tspan class="mv-i">p</tspan></text><text x="560" y="105" text-anchor="middle" class="mv-in mv-i">n</text><text x="560" y="122" text-anchor="middle" font-size="12">multiples of 2</text><text x="680" y="105" text-anchor="middle" class="mv-m mv-i">r</text><text x="680" y="122" text-anchor="middle" font-size="12">remainder</text></g>
+    <path d="M400 132H730M500 90V440M620 90V440" class="mv-axis"/>
+    <rect id="gn" x="508" y="136" width="104" height="300" rx="8" fill="none" stroke="var(--out-false)" stroke-width="2" class="mv-hide"/>
+    <rect id="gr" x="628" y="136" width="104" height="300" rx="8" fill="none" stroke="var(--out-true)" stroke-width="2" class="mv-hide"/>
+    <g id="body" font-size="24"></g>
+    <text id="note" x="480" y="490" text-anchor="middle" font-size="18" class="mv-chalk mv-hide">Only the remainder decides where each arrow points.</text>
+    <text x="24" y="520" font-size="13" class="mv-chalk2" style="font-family:var(--font-mono)">ref 24:19–25:20 · rows in, glow the n column, glow the r column, fade n out</text>
+  </svg>
+</div>
+<script>
+  var M = window.MathsVideo, s = document.getElementById('s'), NS='http://www.w3.org/2000/svg', body = document.getElementById('body');
+  var P = [2,3,5,7,11], COL = ['series-1','series-2','series-3','series-4','series-5'], W = M.ms('t-write-term',700), H = M.ms('hold',1200);
+  function build(){ body.innerHTML=''; P.forEach(function(p,i){ var y = 175 + i*56, g = document.createElementNS(NS,'g');
+    g.innerHTML = '<circle cx="330" cy="'+(y-8)+'" r="15" fill="none" stroke="var(--'+COL[i]+')" stroke-width="2"/><line x1="330" y1="'+(y-8)+'" x2="'+(p%2?315:345)+'" y2="'+(y-8)+'" stroke="var(--'+COL[i]+')" stroke-width="2"/>'
+      + '<text x="440" y="'+y+'" text-anchor="middle" style="fill:var(--'+COL[i]+')">'+p+'</text><text class="n mv-in" x="560" y="'+y+'" text-anchor="middle">'+Math.floor(p/2)+'</text><text x="680" y="'+y+'" text-anchor="middle" class="mv-m">'+(p%2)+'</text>';
+    g.setAttribute('class','mv-hide'); g.id='row'+i; body.appendChild(g); }); }
+  var steps = [[300, build]]; P.forEach(function(_,i){ steps.push([W, function(){ M.show('#row'+i); }]); });
+  steps.push([H, function(){ M.show('#gn'); }], [H*1.5, function(){ M.hide('#gn'); M.show('#gr'); }], [H*1.5, function(){ M.dim(document.querySelectorAll('.n')); M.show('#note'); }]);
+  M.timeline(s, steps, function(){ M.hide('#gn,#gr,#note'); body.innerHTML=''; });
+</script>

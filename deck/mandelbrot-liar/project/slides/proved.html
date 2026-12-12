@@ -1,0 +1,13 @@
+<section id="proved" class="std">
+<p class="eyebrow">Evidence</p>
+<h2>What is proved, and how it was checked</h2>
+<table class="ev"><tr><th>how</th><th>what</th></tr>
+<tr><td>Lean, single kernel</td><td>conj, two_step, and for all p, x₀ in [0, 1]: below_threshold, above_threshold, classical_liar_low / high</td></tr>
+<tr><td>On paper</td><td>superattraction at p = 1; the truth-teller’s circle</td></tr>
+<tr><td>Computed</td><td>200 starts × 13 values of p agree</td></tr>
+<tr><td>Expert review</td><td>none</td></tr></table>
+
+<p class="foot">lean/GodelMonodromy/ProductLiar.lean, standard axioms only. Default kernel only; multi-kernel replay not run. Same session wrote statements and proofs.</p>
+<img class="vo" src="/_blob/6824cbb5b908c04dd750aaca02a0ab92" data-video="/_blob/1e41e05dde63bf03623b68ba37d5e71c" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+<aside>Here is the evidence, by strength. The strongest is Lean, a proof assistant started by Leonardo de Moura at Microsoft Research. Its kernel, the small core that checks each step, accepted the file Product Liar. That covers the change of variables, the key identity, and the full convergence picture, for every bias and every start. It was checked on a single kernel; the replay on independent kernels was not run. The superattraction and the truth-teller's circle are proved on paper only. The same session wrote the statements and the proofs, and no expert has reviewed any of it.</aside>
+</section>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Links</title>
+<meta name="claude:search" content="An index of the Gödel × Monodromy maths project's pages. Lists boards, narrated slide decks, videos, tools and tests, each with a one-line description, date and link, plus a playable comparison of free text-to-speech voices. A plain link directory or table of contents.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: plain, calm reference list.
+   IDEA: the contents page of a journal issue.
+   PICTURE: the list itself, with the new item set apart at the top.
+   COLOUR and TYPE: white, ink, ultramarine links; Spectral titles, Inter text.
+   LAYOUT: one reading column, sections with ruled rows, date in the right margin. */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0d0e18);--ink:light-dark(#14110f,#ecebf3);--mute:light-dark(#5d5a66,#a3a2b4);--line:light-dark(#e4e3ea,#26283a);--acc:light-dark(#1d2bd8,#9aa4ff);--new:light-dark(#eef0ff,#171a3a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+main{max-width:820px;margin:0 auto;padding:clamp(28px,5vw,64px) max(5vw,16px) 64px}
+h1{font:600 clamp(36px,6vw,48px)/1.05 Spectral,Georgia,serif;margin:0 0 8px;text-wrap:balance}
+.lede{color:var(--mute);margin:0 0 28px;max-width:62ch}
+h2{font:600 22px/1.2 Spectral,Georgia,serif;margin:36px 0 4px}
+ul{list-style:none;margin:0;padding:0}
+li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 16px;padding:12px 0;border-bottom:1px solid var(--line)}
+li a{font-weight:600;color:var(--acc);text-decoration:none;font-size:17px}
+li a:hover,li a:focus-visible{text-decoration:underline}
+a:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:2px}
+.d{grid-column:1;color:var(--mute);font-size:15px}
+.t{grid-column:2;grid-row:1;color:var(--mute);font-size:14px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.k{font-size:13px;color:var(--mute);font-weight:400}
+.new{background:var(--new);border-radius:12px;padding:18px 20px;margin:0 0 8px}
+.new li{border:0;padding:0}
+.badge{display:inline-block;font-size:13px;font-weight:600;color:var(--bg);background:var(--acc);border-radius:99px;padding:1px 10px;margin-right:8px;vertical-align:2px}
+footer{margin-top:40px;color:var(--mute);font-size:14px}
+@media(max-width:600px){li{grid-template-columns:minmax(0,1fr)}.t{grid-column:1;grid-row:auto}}
+</style></head><body><main>
+<h1>Links</h1>
+<p class="lede">The Gödel × Monodromy pages in one place: boards, narrated decks and videos, tools and tests. Newest first in each group.</p>
+
+<section class="new" aria-label="New">
+<ul id="new"></ul>
+</section>
+<div id="groups"></div>
+<footer>Pages open signed in to claude.ai. The voice test is hosted inside this page, so its clips play here.</footer>
+</main>
+<script>
+{
+const A='https://claude.ai/artifact/';
+const fresh={t:'Free voices for maths narration',u:'voice-test/index.html',d:'Kokoro af_heart, am_michael and bf_emma said all 8 maths test lines right; Piper 4/8. Every clip plays in the page.',dt:'9 Dec 2026',k:'Voice test'};
+const groups=[
+ ['Boards',[
+  ['Gödel × Monodromy — Progress Board','4Cuw8QSFQ5ZkRrg4c92j2b','The project board: map, timeline and Boyd progress. Pinned.','10 Dec 2026'],
+  ['Bifurcation - Natural','Q4db2hyDJrHNgSFfJXJCyH','Interactive charts with our notes added, incl. Dimitrov’s wall and the doubled constant.','10 Dec 2026'],
+  ['Live Agent Status','HJY3aasrzpCQrhEUN7kipC','What each agent is doing (also a Windows app).','9 Dec 2026'],
+  ['Orchestration board','S9PPHzfPCEFV3yp6W3Hihw','How the agents were run.','8 Dec 2026']]],
+ ['Decks and videos',[
+  ['Number theory explainers','NWgYBunz1J1PHQBQPccDua','Video playlist, incl. tau and Lehmer–Mahler.','10 Dec 2026'],
+  ['Boyd’s guess: the progress','YDbPTWD1assoJs1PF3JVaJ','Narrated deck on progress towards Boyd’s guess.','10 Dec 2026'],
+  ['Dubinin’s hedgehog bound and the doubled Dimitrov constant','W5MUpUHNy3so2G4GiMPWLx','Narrated deck: Dubinin’s bound and how it doubles the constant.','10 Dec 2026'],
+  ['Stretch, turn, explode','Bo77sy3gWBhgzAeueqwXck','Newest explainer page (work in progress).','10 Dec 2026'],
+  ['From Gödel to theorems: the path','JE1XEtRWtXkbYExtELtPTU','Narrated deck: the route from Gödel to the theorems.','9 Dec 2026'],
+  ['Revision theory: truth as a rule you repeat','9sfieAFaG5we2diS2jNLzF','Narrated deck on revision theory of truth.','9 Dec 2026'],
+  ['The doubled constant: progress and reach','WpZFGgTfrnYaDWRr6mxiPd','Narrated deck: what the doubled constant gives and how far it reaches.','9 Dec 2026'],
+  ['Gödel × Monodromy: the plan','MFEsuC9LidXtp5AJcVe9pH','Narrated deck: the project plan.','9 Dec 2026'],
+  ['Truth on a Circle: the Results','KhLuZir7p8e9FVxVk8Kj6j','Narrated deck: the results.','9 Dec 2026'],
+  ['The liar in the Mandelbrot set','4HGVJrApRp8up4vDSGpw6K','Narrated deck: the liar paradox as a dynamical system.','9 Dec 2026'],
+  ['Where Gödel’s theorem stops','W3xF4fvE4hH6kqBHd8H7To','Narrated deck on the limits of the incompleteness theorem.','9 Dec 2026'],
+  ['Gödel, misread','D4UxnxY7x1yDgGrAFaCbWj','Narrated deck on common misreadings of Gödel.','9 Dec 2026'],
+  ['Theorem J, simply','BQSUc6fDTo1PM2AeeGtqaU','Narrated deck: Theorem J in plain words.','9 Dec 2026'],
+  ['How it fits, tonight','AeRL22MH57i4dcVdypBmGP','Narrated deck: how the pieces fit together.','9 Dec 2026'],
+  ['Claude Science for this project','YCz9kiWEEX2tUBrt65xEkR','Narrated deck on how Claude Science was used here.','9 Dec 2026'],
+  ['Truth with more than two values','KU3usBXSjNapeAcQc1BbRr','Narrated deck on many-valued truth.','9 Dec 2026'],
+  ['More detail: resources','6aujgWe8SRsvznFdf3RGH9','Resources page for the LinkedIn post.','8 Dec 2026']]],
+ ['Tools',[
+  ['System - style - Maths Video','GZiqLmgUsKv2UHD1BtRPLM','Design system for the maths videos: rules, tokens, components.','9 Dec 2026']]],
+ ['Tests',[
+  ['Free voices for maths narration','voice-test/index.html','Voice comparison, 6 voices × 8 lines (also at the top).','9 Dec 2026',1],
+  ['Explainer quality map','9q5M3XkuYJ8jmQbj1wSfVY','Quality check of the explainer videos.','10 Dec 2026']]]
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const row=(t,u,d,dt,k)=>`<li><a href="${esc(u)}"${u.startsWith('http')?' target="_blank" rel="noopener"':''}>${k?`<span class="badge">New</span>`:''}${esc(t)}</a><span class="t">${esc(dt)}</span><span class="d">${esc(d)}</span></li>`;
+document.getElementById('new').innerHTML=row(fresh.t,fresh.u,fresh.d,fresh.dt,1);
+document.getElementById('groups').innerHTML=groups.map(([h,items])=>`<h2>${esc(h)} <span class="k">${items.length}</span></h2><ul>${items.map(([t,id,d,dt,local])=>row(t,local?id:A+id,d,dt)).join('')}</ul>`).join('');
+}
+</script>
+</body></html>

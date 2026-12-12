@@ -1,0 +1,21 @@
+<section id="sz" class="std">
+<p class="path" aria-label="Path so far"><span class="d">Question</span><span class="ar">→</span><span class="d">Gödel: no</span><span class="jp">⇢</span><span class="d">Iterate</span><span class="ar">→</span><span class="d">z² + c</span><span class="ar">+</span><span class="d">Polynomials</span><span class="ar">→</span><span class="d">Lehmer</span><span class="jp">⇢</span><span class="d">Search</span><span class="jp">⇢</span><span class="now">S–Z</span><span class="ar">→</span><span class="f">Hedgehog</span><span class="ar">→</span><span class="f">Theorem J</span><span class="jp">⇢</span><span class="f">Preprints</span></p>
+<div class="col"><p class="eyebrow">Step 8 · Lehmer’s neighbour</p><h2>Schinzel–Zassenhaus: how far outside the circle?</h2></div>
+<div class="split">
+<div class="col" style="width:960px;">
+<p class="math">house(α) = max |conjugate of α|</p>
+<p class="body">Kronecker: house(α) ≤ 1 ⇒ α is a root of unity.</p>
+<p class="body">Schinzel, Zassenhaus (1965): house(α) ≥ 1 + c/n. <b>Dimitrov (2019):</b></p>
+<p class="math" style="font-size:36px;">n·log house(α) ≥ (log 2)/4 ≈ 0.1733</p>
+<p class="body">First target (a Lean proof) dead: solved 12 times. <b>Raising the constant</b> survived.</p>
+</div>
+<div class="fig" style="width:560px;height:520px;"><svg aria-label="The unit circle with several conjugates of alpha near it; the largest one lies just outside, and its distance from the circle is the house" width="560" height="520" viewBox="0 0 560 520" xmlns="http://www.w3.org/2000/svg">
+<circle cx="260" cy="260" r="190" fill="none" stroke="#0072b2" stroke-width="4"/>
+<g fill="#0072b2"><circle cx="410" cy="143" r="10"/><circle cx="160" cy="98" r="10"/><circle cx="75" cy="300" r="10"/><circle cx="230" cy="447" r="10"/><circle cx="380" cy="400" r="10"/></g>
+<circle cx="490" cy="230" r="13" fill="#d55e00"/><line x1="260" y1="260" x2="490" y2="230" stroke="#a84a00" stroke-width="3" stroke-dasharray="8 6"/>
+<g font-family="Inter, Arial, sans-serif" font-size="26"><text x="452" y="335" fill="#a84a00">house(α)</text><text x="180" y="340" fill="#0b4a86">unit circle</text></g></svg></div>
+</div>
+<p class="src">explore/TARGETS-1.md · F225 · explore/TARGETS-2.md target 2 (17:01) · F230</p>
+<img class="vo" src="/_blob/2fe86e1690c70cd8729508eb98e83874" data-video="/_blob/028873b6f53c50286fa6dc901d64a66e" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+<aside>Kronecker's theorem says more. If every conjugate of an algebraic integer lies on or inside the unit circle, it is a root of unity. Andrzej Schinzel and Hans Zassenhaus asked how far outside the circle the largest conjugate must reach otherwise. They guessed a bound that shrinks like the reciprocal of the degree. Vesselin Dimitrov proved it, with the constant on the slide. Lehmer's question is about the product of all the large roots. Schinzel’s question is about the largest root alone. The scout's plan, a Lean proof of Dimitrov's theorem, died: others had done it. The plan to raise his constant survived.</aside>
+</section>

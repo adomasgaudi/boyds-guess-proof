@@ -1,0 +1,56 @@
+[75] Part 2 of 4 · continued from the frame above · continues in the frame below
+[22] 3 Dimitrov’s reduction
+[156] Let be an algebraic integer of degree , not a root of unity, with minimal polynomial and conjugates ; let and . We checked each step below against [5] (v1).
+[4] (D1)
+[94] ([5], Lemma 2.1). Hence with of degree ; since , has an expansion with ([5], Proposition 2.2).
+[4] (D2)
+[124] is single-valued and holomorphic on apart from a pole at : its branch points lie in the connected set , and has even degree.
+[4] (D3)
+[93] (Bertrandias [2]†; [5], Theorem 4 and Corollary 5) If , then is rational, so is a square in .
+[4] (D4)
+[126] ([5], Lemma 2.3 and §4) If is irreducible and is a square, then : squaring permutes the conjugates of , so is a root of unity.
+[249] Lemma 3.1 (reduction). Let be a class of algebraic integers closed under , and . Suppose that for every of degree , not a root of unity, with irreducible and , one has . Then for every of degree that is not a root of unity. [Proved, given (D1)–(D4)]
+[215] Proof. Induction on . If is irreducible and , then and (D3)–(D4) make a root of unity. If is reducible then, since , has degree ; it is not a root of unity and , so by induction . For , is linear, hence irreducible.
+[1] ∎
+[127] With , has spikes of length at most and of length at most . Dubinin’s theorem with gives , which is when : Dimitrov’s constant.
+[306] Remark 3.2 (which were binding). For non-reciprocal , Smyth’s theorem [17]† and give . For reciprocal with no conjugate on the unit circle, Dimitrov’s Theorem 6 gives and Pritsker [14] gives . So before this paper, was the best known constant only for reciprocal with conjugates on the unit circle. [Cited]
+[18] 4 The circle chart
+[330] Lemma 4.1 (radial-slit exterior map). Let , , and with . Then maps conformally onto the complement of a hedgehog with spikes and capacity . The arc goes onto one spike, consecutive spikes meet at angle , and that spike has length . Every hedgehog with distinct directions and capacity arises in this way. [Proved below; classical]
+[585] Proof. For , . So on the argument of is on each arc, i.e. constant, and it jumps by at ; the jumps add up to . On each arc rises from to its maximum and falls back, since is strictly concave there (second derivative ). The boundary curve traverses the hedgehog once, so is univalent by the argument principle, and gives capacity . Conversely, if maps onto the complement of a hedgehog with , then is holomorphic on including , and its imaginary part on the circle is piecewise linear with slope and jumps at the prevertices of ; the Schwarz integral of this boundary function is , so .
+[1] ∎
+[191] Fix and put , so , and . A spike of length corresponds to an arc whose maximum of is . We call this the chart of the hedgehog. The normalization is free; in applications it is the degree of .
+[179] Proposition 4.2. Conjecture 1.2 holds for if and only if, for every configuration of points with positive weights summing to and every partition of the arcs into two sets of arcs,
+[67] Equivalently, if are the arc maxima in decreasing order, . [Proved]
+[442] Proof. Take distinct directions and exact lengths (Section 2) and scale to capacity . By Lemma 4.1 such hedgehogs are the configurations, and the conjecture says with and for the long arcs and short arcs ; any partition can be declared long and short. For the ordered form: one part contains the arc of , and the other consists of of the remaining arcs, so its maximum is at least ; the partition into the largest and the rest gives equality.
+[1] ∎
+[175] Dubinin’s theorem for is , and implies it. In the Lean formalization [13] an inequality of the form , credited there to Konyagin–Lev and to fedja†, replaces Dubinin’s theorem.
+[79] 5 A multi-length inequality from Jensen’s formula (claimed, under verification)
+[195] This section re-derives the argument of explore/SN-ATTEMPT.md §2–§3, which refines the one-length Jensen argument credited to fedja in [13]. Let for . It is increasing and convex, , and (since ).
+[153] Lemma 5.1 (layer cake on an argument interval). Let be an interval of any length, , and measurable with every superlevel set an interval. Then . [Proved]
+[257] Proof. Let , bounded for . Then , and by Fubini with , an interval. A direct computation gives . The point moves on the circle of radius about , so is a continuous function of with values in . Hence for every interval , and integrating over gives the claim.
+[1] ∎
+[23] Equality holds for on .
+[161] Claimed result 5.2 (multi-length inequality). Consider a hedgehog of capacity in the chart of Section 4, with normalization (), arcs and arc maxima . For every ,
+[207] [Claimed: proof written out below, re-derived by a second AI session; independent verification in progress (explore/REFEREE-SN.md, explore/STRESS-SN.md); not checked by a human; not to be cited as a theorem]
+[195] Proof. Let with principal branches; each factor has non-negative real part on , so is holomorphic on , continuous on , and . On the open arc , with (each taken in ), an affine function of slope .
+[169] Since , , so . By the maximum principle on the closed disc, so has no zeros there and is harmonic inside and continuous up to the boundary. The mean value property gives
+[219] On arc (length ), . Substitute , : the function takes values in with , and its superlevel sets are intervals because is strictly concave on the arc. Lemma 5.1 gives . Summing over () and comparing with the mean value: .
+[1] ∎
+[102] If all maxima are at most , letting gives , i.e. : Dubinin’s theorem. This is the one-length argument.
+[264] Claimed result 5.3 (two lengths). (a) In the chart, if at most arcs have maximum at most and the others, at most , have maximum at most , then . (b) A hedgehog with at most spikes of length at most and at most of length at most , in arbitrary directions, satisfies
+[42] [Claimed, follows from Claimed result 5.2]
+[166] Proof. (a) As is increasing and non-negative, for ; apply Claimed result 5.2 and let . (b) Scale to capacity ; then and bound the arc maxima, , and (a) gives , i.e. .
+[1] ∎
+[184] At , and (b) is Dubinin’s ; for it is strictly smaller. It is not sharp for : at the ratio of Section 6, in chart terms (a) gives where asks for (explore/SN-ATTEMPT.md §4; [Computed]).
+[127] Claimed result 5.4 (the hedgehog step for all ). Claimed result 1.1(i) holds. [Claimed, given Claimed result 5.2 and (D1)–(D4)]
+[124] Proof. Let for . Then , which is negative on because . With and (numerically ; see Section 9), has a unique root in and on .
+[385] We apply Lemma 3.1 with all algebraic integers and . Let be irreducible, , , and suppose . If , Dubinin’s theorem gives . Otherwise scale by to capacity and use the chart with normalization : at most arcs (the spikes , merged with any shorter spikes on the same ray) have maximum at most , and the others have maximum at most . Claimed result 5.3(a) with , gives , contradicting . So .
+[1] ∎
+[113] Claimed result 5.5 (reciprocal ). Claimed result 1.1(ii) holds. [Claimed, given Claimed result 5.2 and (D1)–(D4)]
+[383] Proof. Let be reciprocal of degree , with conjugates outside the unit circle, inside and on it. The conjugates are closed under ; for an inside conjugate , (), as both points have the same argument. So has at most spikes of length at most , at most of length at most , and at most of length . The class of reciprocal algebraic integers is closed under squaring, so Lemma 3.1 applies.
+[173] Let (Kronecker gives ), suppose , scale to capacity , and apply Claimed result 5.2 with normalization , bounding the three groups of arc maxima by , and . With : for every ,
+[311] The left side is affine in , so it suffices to find one for which the inequality fails at both and . At it fails for every : by convexity , so . At it reads , whose limit as is with . Now on (as ), as , and ; so on . By continuity the inequality fails at for close to . This contradicts Claimed result 5.2, so .
+[1] ∎
+[143] Proof of Claimed result 1.1(iii), given (ii). If the minimal polynomial of is not reciprocal, by Smyth [17]†. If it is reciprocal, (ii) gives .
+[1] ∎
+[462] Remark 5.6 (how far each bound goes). In terms of , the thresholds below which is proved, or claimed, are: Dubinin (); Claimed result 5.4 (); Conjecture 1.2 (). Replacing by in the proof of Claimed result 5.2 gives at (explore/sn-gamma.js; [Computed], the monotonicity step was not written out). For reciprocal with a given proportion of conjugates off the circle, scanning gives constants rising from at to at (explore/sn-reciprocal.js; [Computed], not re-run).

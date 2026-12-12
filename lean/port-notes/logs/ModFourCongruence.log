@@ -1,0 +1,86 @@
+⚠ [3248/3251] Replayed Vendor.MlgrahamDimitrov.SymmetricIntegrality
+warning: Vendor\MlgrahamDimitrov\SymmetricIntegrality.lean: imports `Mathlib.RingTheory.MvPolynomial.Symmetric.FundamentalTheorem` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Vendor\MlgrahamDimitrov\SymmetricIntegrality.lean: imports `Mathlib.RingTheory.Polynomial.Vieta` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Vendor\MlgrahamDimitrov\SymmetricIntegrality.lean: imports `Mathlib.Algebra.Polynomial.Lifts` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Vendor/MlgrahamDimitrov/SymmetricIntegrality.lean:49:0: automatically included section variable(s) unused in theorem `Submission.IsSymmetric.aeval_X_pow`:
+  [Fintype σ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype σ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3249/3251] Ran Vendor.MlgrahamDimitrov.SymmetricIntegrality:irArts
+warning: Vendor\MlgrahamDimitrov\SymmetricIntegrality.lean: imports `Mathlib.RingTheory.MvPolynomial.Symmetric.FundamentalTheorem` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Vendor\MlgrahamDimitrov\SymmetricIntegrality.lean: imports `Mathlib.RingTheory.Polynomial.Vieta` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Vendor\MlgrahamDimitrov\SymmetricIntegrality.lean: imports `Mathlib.Algebra.Polynomial.Lifts` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3250/3251] Built Vendor.MlgrahamDimitrov.ModFourCongruence (8.4s)
+warning: Vendor\MlgrahamDimitrov\ModFourCongruence.lean: imports `Mathlib.RingTheory.MvPolynomial.Symmetric.NewtonIdentities` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Vendor/MlgrahamDimitrov/ModFourCongruence.lean:65:4: This simp argument is unused:
+  Finset.sum_empty
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [map_sub, map_mul, map_pow, map_neg, map_one, map_natCast, map_sum, Finset.sum_singleton,
+    Finset.sum_insert, Finset.mem_singleton, Finset.mem_insert, Prod.mk.injEq] at h2 h3 h4
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Vendor/MlgrahamDimitrov/ModFourCongruence.lean:65:44: This simp argument is unused:
+  Finset.sum_insert
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [map_sub, map_mul, map_pow, map_neg, map_one, map_natCast, map_sum, Finset.sum_empty,
+    Finset.sum_singleton, Finset.mem_singleton, Finset.mem_insert, Prod.mk.injEq] at h2 h3 h4
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Vendor/MlgrahamDimitrov/ModFourCongruence.lean:65:63: This simp argument is unused:
+  Finset.mem_singleton
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [map_sub, map_mul, map_pow, map_neg, map_one, map_natCast, map_sum, Finset.sum_empty,
+    Finset.sum_singleton, Finset.sum_insert, Finset.mem_insert, Prod.mk.injEq] at h2 h3 h4
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Vendor/MlgrahamDimitrov/ModFourCongruence.lean:66:4: This simp argument is unused:
+  Finset.mem_insert
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [map_sub, map_mul, map_pow, map_neg, map_one, map_natCast, map_sum, Finset.sum_empty,
+    Finset.sum_singleton, Finset.sum_insert, Finset.mem_singleton, Prod.mk.injEq] at h2 h3 h4
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Vendor/MlgrahamDimitrov/ModFourCongruence.lean:66:23: This simp argument is unused:
+  Prod.mk.injEq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [map_sub, map_mul, map_pow, map_neg, map_one, map_natCast, map_sum, Finset.sum_empty,
+    Finset.sum_singleton, Finset.sum_insert, Finset.mem_singleton, Finset.mem_insert] at h2 h3 h4
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Vendor/MlgrahamDimitrov/ModFourCongruence.lean:67:29: This simp argument is unused:
+  Nat.cast_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Nat.cast_ofNat, sub_zero] at h2 h3 h4
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Vendor/MlgrahamDimitrov/ModFourCongruence.lean:67:43: This simp argument is unused:
+  sub_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Nat.cast_ofNat, Nat.cast_one] at h2 h3 h4
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Vendor/MlgrahamDimitrov/ModFourCongruence.lean:110:0: automatically included section variable(s) unused in theorem `Submission.rename_subsetProd`:
+  [Fintype σ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype σ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Vendor/MlgrahamDimitrov/ModFourCongruence.lean:164:0: automatically included section variable(s) unused in theorem `Submission.coeff_prod_X_sub_C_pow`:
+  [Nontrivial S]
+  [CharZero S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nontrivial S] [CharZero S] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3251/3251] Ran Vendor.MlgrahamDimitrov.ModFourCongruence:irArts
+warning: Vendor\MlgrahamDimitrov\ModFourCongruence.lean: imports `Mathlib.RingTheory.MvPolynomial.Symmetric.NewtonIdentities` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (3251 jobs).

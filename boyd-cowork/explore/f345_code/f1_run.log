@@ -1,0 +1,58 @@
+proved 12 failed 0 of 12
+proved 12 failed 0 of 12
+proved 12 failed 0 of 12
+proved 12 failed 0 of 12
+k 3 degrees 40..40 certs used 12 of 12 (Arb-proved only) : PROOF OK  0s
+Traceback (most recent call last):
+  File "C:\Users\fresh prince\Desktop\coding\godel-monodromy\boyd-cowork\explore\f345_code\pipe.py", line 174, in <module>
+    raw = json.load(open(fn)); todo = [(i, c) for i, c in enumerate(raw) if 'proved' not in c]
+                    ^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'certs/k3_d39_39_M_S2.json'
+Traceback (most recent call last):
+  File "C:\Users\fresh prince\Desktop\coding\godel-monodromy\boyd-cowork\explore\f345_code\pipe.py", line 174, in <module>
+    raw = json.load(open(fn)); todo = [(i, c) for i, c in enumerate(raw) if 'proved' not in c]
+                    ^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'certs/k3_d39_39_M_S2.json'
+Traceback (most recent call last):
+  File "C:\Users\fresh prince\Desktop\coding\godel-monodromy\boyd-cowork\explore\f345_code\pipe.py", line 174, in <module>
+    raw = json.load(open(fn)); todo = [(i, c) for i, c in enumerate(raw) if 'proved' not in c]
+                    ^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'certs/k3_d39_39_M_S2.json'
+Traceback (most recent call last):
+  File "C:\Users\fresh prince\Desktop\coding\godel-monodromy\boyd-cowork\explore\f345_code\pipe.py", line 174, in <module>
+    raw = json.load(open(fn)); todo = [(i, c) for i, c in enumerate(raw) if 'proved' not in c]
+                    ^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'certs/k3_d39_39_M_S2.json'
+FileNotFoundError: [Errno 2] No such file or directory: 'certs/k3_d39_39_M_S2.json'
+Traceback (most recent call last):
+  File "C:\Users\fresh prince\Desktop\coding\godel-monodromy\boyd-cowork\explore\f345_code\pipe.py", line 174, in <module>
+    raw = json.load(open(fn)); todo = [(i, c) for i, c in enumerate(raw) if 'proved' not in c]
+                    ^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'certs/k3_d38_38_M_S2.json'
+Traceback (most recent call last):
+  File "C:\Users\fresh prince\Desktop\coding\godel-monodromy\boyd-cowork\explore\f345_code\pipe.py", line 174, in <module>
+    raw = json.load(open(fn)); todo = [(i, c) for i, c in enumerate(raw) if 'proved' not in c]
+                    ^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'certs/k3_d38_38_M_S2.json'
+Traceback (most recent call last):
+  File "C:\Users\fresh prince\Desktop\coding\godel-monodromy\boyd-cowork\explore\f345_code\pipe.py", line 174, in <module>
+    raw = json.load(open(fn)); todo = [(i, c) for i, c in enumerate(raw) if 'proved' not in c]
+                    ^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'certs/k3_d38_38_M_S2.json'
+proved 12 failed 0 of 12
+k 3 degrees 38..38 certs used 12 of 12 (Arb-proved only) : PROOF OK  0s
+proved 12 failed 0 of 12
+proved 12 failed 0 of 12
+proved 12 failed 0 of 12
+proved 12 failed 0 of 12
+k 3 degrees 37..37 certs used 12 of 12 (Arb-proved only) : PROOF OK  0s
+proved 12 failed 0 of 12
+proved 12 failed 0 of 12
+proved 12 failed 0 of 12
+proved 12 failed 0 of 12
+k 3 degrees 36..36 certs used 12 of 12 (Arb-proved only) : PROOF OK  1s
+proved 10 failed 0 of 12
+proved 12 failed 0 of 12
+proved 12 failed 0 of 12
+proved 12 failed 0 of 12
+k 3 degrees 35..35 certs used 12 of 12 (Arb-proved only) : PROOF OK  1s

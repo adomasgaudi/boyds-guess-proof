@@ -1,0 +1,27 @@
+<section id="any-logic" data-transition="fade">
+<p class="eyebrow">GÖDEL · 2</p>
+<h2>Incompleteness holds in any logic</h2>
+<div class="body">
+<div class="col rise">
+<p class="stmt"><b>Thm 6.1.</b> If a proof system, in any logic, has a computably enumerable set of theorems and proves only true Π₁ sentences, then some true Π₁ sentence is unprovable.</p>
+<p class="t"><b>Π₁</b>: “for all n, a checkable fact about n”.</p>
+<div class="chips"><p class="chip c-res">known</p><p class="chip s-pr">proved on paper</p></div>
+<p class="who">Kleene 1936/1943; Post 1944. Rosser’s version needs less (F8).</p>
+</div>
+<div class="viz rise2">
+<svg aria-label="A large ellipse of true Pi-1 sentences, not enumerable, contains a smaller ellipse of the system's Pi-1 theorems, which is enumerable. The gap between them is never empty" width="800" height="560" viewBox="0 0 800 560">
+<ellipse cx="400" cy="270" rx="360" ry="220" fill="#e3eef8" stroke="#0072b2" stroke-width="3"/>
+<ellipse cx="330" cy="290" rx="200" ry="130" fill="#fbfaf7" stroke="#1b1c20" stroke-width="3"/>
+<circle cx="640" cy="230" r="14" fill="#d55e00"/>
+</svg>
+<p class="lab b" style="left:240px; top:70px;">true Π₁ sentences</p>
+<p class="lab m" style="left:240px; top:104px;">not enumerable</p>
+<p class="lab" style="left:200px; top:260px;">S proves these</p>
+<p class="lab m" style="left:200px; top:294px;">enumerable</p>
+<p class="lab o" style="left:560px; top:260px;">missed truth</p>
+</div>
+</div>
+<div class="foot"><p>Source: math/CORE.md Thm 6.1, Cor 6.2, Thm 6.3, Cor 6.4 · review F8</p></div>
+<img class="vo" src="/_blob/d0bb43c9a9550968cc0b5431adc467c9" data-video="/_blob/6997ebfda99e0992ef7c1a6ff22e5804" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+<aside>Here is the general version. Take any proof system, in any logic. Ask only that a computer can list its theorems, and that it never proves a false statement of the simplest universal kind. Then it misses a true one. The true ones cannot be listed, because that would solve the halting problem. The logic plays no role. This is Kleene and Post's work, restated, and proved on paper.</aside>
+</section>

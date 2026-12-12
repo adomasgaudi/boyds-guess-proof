@@ -1,0 +1,9 @@
+⚠ [4032/4033] Replayed Vendor.MlgrahamDimitrov.SqrtIntegrality
+warning: Vendor\MlgrahamDimitrov\SqrtIntegrality.lean: imports `Mathlib.RingTheory.PowerSeries.Catalan` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Vendor\MlgrahamDimitrov\SqrtIntegrality.lean: imports `Mathlib.RingTheory.PowerSeries.Substitution` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Vendor\MlgrahamDimitrov\SqrtIntegrality.lean: imports `Mathlib.RingTheory.PowerSeries.Inverse` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4033/4033] Ran Vendor.MlgrahamDimitrov.SqrtIntegrality:irArts
+warning: Vendor\MlgrahamDimitrov\SqrtIntegrality.lean: imports `Mathlib.RingTheory.PowerSeries.Catalan` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Vendor\MlgrahamDimitrov\SqrtIntegrality.lean: imports `Mathlib.RingTheory.PowerSeries.Substitution` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Vendor\MlgrahamDimitrov\SqrtIntegrality.lean: imports `Mathlib.RingTheory.PowerSeries.Inverse` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (4033 jobs).

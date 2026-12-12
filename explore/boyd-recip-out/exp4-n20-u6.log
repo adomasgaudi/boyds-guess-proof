@@ -1,0 +1,33 @@
+restart: crude min(A,B)=-0.3570  refined A=-0.2834 B=-0.3400  min=-0.3400
+restart: crude min(A,B)=-0.3586  refined A=-0.1762 B=-0.3416  min=-0.3416
+restart: crude min(A,B)=-0.3427  refined A=-0.2279 B=-0.3258  min=-0.3258
+restart: crude min(A,B)=-0.3421  refined A=-0.2959 B=-0.3252  min=-0.3252
+restart: crude min(A,B)=-0.3687  refined A=-0.2457 B=-0.3518  min=-0.3518
+restart: crude min(A,B)=-0.3716  refined A=-0.3158 B=-0.3547  min=-0.3547
+restart: crude min(A,B)=-0.3437  refined A=-0.3343 B=-0.3268  min=-0.3343
+restart: crude min(A,B)=-0.3368  refined A=-0.1966 B=-0.3199  min=-0.3199
+restart: crude min(A,B)=-0.3308  refined A=-0.2307 B=-0.3139  min=-0.3139
+restart: crude min(A,B)=-0.3809  refined A=-0.2248 B=-0.3640  min=-0.3640
+restart: crude min(A,B)=-0.3709  refined A=-0.3133 B=-0.3540  min=-0.3540
+restart: crude min(A,B)=-0.4586  refined A=-0.3466 B=-0.4417  min=-0.4417
+restart: crude min(A,B)=-0.3687  refined A=-0.2160 B=-0.3518  min=-0.3518
+restart: crude min(A,B)=-0.3277  refined A=-0.2530 B=-0.3108  min=-0.3108
+restart: crude min(A,B)=-0.3788  refined A=-0.1588 B=-0.3619  min=-0.3619
+restart: crude min(A,B)=-0.3955  refined A=-0.3955 B=-0.3775  min=-0.3955
+restart: crude min(A,B)=-0.3497  refined A=-0.1624 B=-0.3328  min=-0.3328
+restart: crude min(A,B)=-0.3527  refined A=-0.1628 B=-0.3358  min=-0.3358
+restart: crude min(A,B)=-0.3476  refined A=-0.1693 B=-0.3306  min=-0.3306
+restart: crude min(A,B)=-0.4267  refined A=-0.3355 B=-0.4098  min=-0.4098
+restart: crude min(A,B)=-0.3566  refined A=-0.2835 B=-0.3397  min=-0.3397
+restart: crude min(A,B)=-0.3428  refined A=-0.1839 B=-0.3259  min=-0.3259
+restart: crude min(A,B)=-0.3583  refined A=-0.3401 B=-0.3414  min=-0.3414
+restart: crude min(A,B)=-0.4095  refined A=-0.2798 B=-0.3926  min=-0.3926
+restart: crude min(A,B)=-0.3919  refined A=-0.2316 B=-0.3750  min=-0.3750
+restart: crude min(A,B)=-0.3578  refined A=-0.2528 B=-0.3409  min=-0.3409
+restart: crude min(A,B)=-0.4241  refined A=-0.2111 B=-0.4072  min=-0.4072
+restart: crude min(A,B)=-0.3612  refined A=-0.1598 B=-0.3443  min=-0.3443
+restart: crude min(A,B)=-0.4016  refined A=-0.3578 B=-0.3847  min=-0.3847
+restart: crude min(A,B)=-0.4238  refined A=-0.3750 B=-0.4069  min=-0.4069
+BEST min=-0.3108 A=-0.2530 B=-0.3108
+psi/pi = [0.5986, 0.6393, 0.9589]
+phi/pi = [0.2422, 0.561, 0.8415]

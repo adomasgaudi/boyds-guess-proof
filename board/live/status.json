@@ -1,0 +1,835 @@
+{
+ "at": 1797071710423,
+ "sessions": [
+  {
+   "id": "0788b2f7-20bb-4763-92b0-7b25f9a02e47",
+   "title": "Senior ------ (fork)",
+   "state": "working",
+   "since": 1797071431207,
+   "last": 1797071710315,
+   "doing": "Write .gitignore for junk, secrets, huge binaries",
+   "step": "2/5",
+   "recap": ""
+  },
+  {
+   "id": "2af2950d-f186-469a-94cf-ab7fec2b4157",
+   "title": "Wedge idea 3: fresh lenses, idea triage",
+   "state": "working",
+   "since": 1797071226584,
+   "last": 1797071707206,
+   "doing": "Read WEDGE-SCHUR section 12 (Boyd-like branch)",
+   "step": "1/4",
+   "recap": ""
+  },
+  {
+   "id": "05cea069-937b-40e4-bd3c-d383a76e404e",
+   "title": "Wedge idea 1: linear range via Schur parameters",
+   "state": "working",
+   "since": 1797071227965,
+   "last": 1797071499886,
+   "doing": "Set up cap with energy and harmonics",
+   "step": "1/3",
+   "recap": ""
+  },
+  {
+   "id": "454a3a68-fa6a-4bc0-b79e-2849a30c0de7",
+   "title": "Boyd: Theorem F for 3, 4, 5 roots inside",
+   "state": "asking",
+   "since": 1797069102101,
+   "last": 1797069115701,
+   "doing": "Read MERGED.md, prior notes, partial work",
+   "step": "1/6",
+   "recap": ""
+  },
+  {
+   "id": "166079f7-bc37-43a5-97f8-e221701496e3",
+   "title": "Sleep EEG test with Universal Brain Model",
+   "state": "silent",
+   "since": 1797038416046,
+   "last": 1797054063981,
+   "doing": "Inspect environment, notes, UBM API",
+   "step": "1/6",
+   "recap": ""
+  },
+  {
+   "id": "d42b77ba-3d6a-4341-bb92-04f5fe17c414",
+   "title": "Move all 393 findings into Surprise × proof B; archive Findings",
+   "state": "idle",
+   "since": 1797071675193,
+   "last": 1797071675193,
+   "doing": "",
+   "step": "",
+   "recap": "All 393 findings are now in the Surprise × proof B frame: 371 as new entries and 22 folded into B's own entries. The old Findings frame has a red ARCHIVE banner"
+  },
+  {
+   "id": "195a25cd-9d4b-4b47-87b2-9dd0df5fc12b",
+   "title": "Wedge idea 2: trade-off (T) and conjecture (S1)",
+   "state": "idle",
+   "since": 1797071674767,
+   "last": 1797071674767,
+   "doing": "",
+   "step": "",
+   "recap": "The joint flatness statement is not proved; section 15 of WEDGE-TRADEOFF.md records where it holds, which routes are dead, and a two-variable picture for j prop"
+  },
+  {
+   "id": "35569592-4ea6-4ad6-97cf-3b9280a545c0",
+   "title": "Video on explainer-quality research + hook analytics",
+   "state": "idle",
+   "since": 1797071667254,
+   "last": 1797071667254,
+   "doing": "",
+   "step": "",
+   "recap": ""
+  },
+  {
+   "id": "41a5c413-41b5-463e-b3e8-6841e11385ac",
+   "title": "Explainer research video: angle H, voices",
+   "state": "idle",
+   "since": 1797071661846,
+   "last": 1797071661846,
+   "doing": "",
+   "step": "",
+   "recap": ""
+  },
+  {
+   "id": "0ba5bceb-0ad0-4b1c-9cb6-848f77ba15f5",
+   "title": "Senior godel",
+   "state": "idle",
+   "since": 1797071230944,
+   "last": 1797071230945,
+   "doing": "",
+   "step": "",
+   "recap": "Five Boyd table mockups (rubric with all check-table rows, ladder, region map, minimal grid, tree) are on a new \"Boyd table mockups\" page, each with a hover sid"
+  },
+  {
+   "id": "ccd48a99-f618-443f-b696-c2c12ddfe42d",
+   "title": "Mockups: Boyd k × degree table across time since 8 Dec",
+   "state": "idle",
+   "since": 1797071185620,
+   "last": 1797071185620,
+   "doing": "",
+   "step": "",
+   "recap": "Four mockups of Table 3 over time are live on a new canvas page, \"Table 3 over time — mockups\". I checked their layouts from local renders. The scrubber's logic"
+  },
+  {
+   "id": "ee61b2a8-8c26-45f8-8010-055a5c536255",
+   "title": "Remake Lehmer video in roots style + revise rubric visuals",
+   "state": "idle",
+   "since": 1797070224012,
+   "last": 1797070224012,
+   "doing": "",
+   "step": "",
+   "recap": "Lehmer v10 is live at #mahler3, with scenes 9–11 cut to one scene and the synthetic voice kept. Independent reviewers scored v9 at 3.75 and v10 at 3.65, the sam"
+  },
+  {
+   "id": "3063e216-3bca-47c7-ab19-444ca0c90b75",
+   "title": "LinkedIn video length limits and algorithm rules",
+   "state": "idle",
+   "since": 1797069506329,
+   "last": 1797069514612,
+   "doing": "",
+   "step": "",
+   "recap": ""
+  },
+  {
+   "id": "c0ea065e-8728-4d00-90c2-9d491bff5181",
+   "title": "Make 'History by time' frame vertical",
+   "state": "idle",
+   "since": 1797068272184,
+   "last": 1797068272184,
+   "doing": "",
+   "step": "",
+   "recap": "The History by time map in \"Godel - Workspace v2\" now has hour labels in all three modes and 11 new points plus one owner marker, covering up to 12 Dec 11:30. V"
+  },
+  {
+   "id": "14f4df92-eb86-4e7d-802d-246b8d57c778",
+   "title": "Lehmer's conjecture playground in Bifurcation artifact",
+   "state": "idle",
+   "since": 1797066517018,
+   "last": 1797066517018,
+   "doing": "",
+   "step": "",
+   "recap": "The Playground now has a live five-step \"How M is worked out\" panel, with a root-finder animation and an independent Jensen check. I checked it on the live page"
+  },
+  {
+   "id": "735faed7-1b14-4d01-9614-68872439c15c",
+   "title": "Senior ------ (fork 2)",
+   "state": "idle",
+   "since": 1797060488294,
+   "last": 1797060488302,
+   "doing": "",
+   "step": "",
+   "recap": ""
+  },
+  {
+   "id": "56284117-3815-48e8-8059-4880506de778",
+   "title": "Project history maps: by time and by logic",
+   "state": "idle",
+   "since": 1797059281082,
+   "last": 1797059281082,
+   "doing": "",
+   "step": "",
+   "recap": "One merged History by time now replaces both old timelines on Page 6 (version 1797059273-10d9): 85 nodes from 8 to 12 Dec in 10 lanes, with detail in a hover si"
+  },
+  {
+   "id": "4297244f-4051-44f5-ba7b-41b809182ab7",
+   "title": "Boyd: rigorous search for degrees 14–21",
+   "state": "idle",
+   "since": 1797059208641,
+   "last": 1797059208641,
+   "doing": "",
+   "step": "",
+   "recap": "The rigorous search now covers degrees 1 to 27, and the report has the results appended. Degree 28 was stopped at about 23% as instructed; it is checkpointed an"
+  },
+  {
+   "id": "9028f81c-1095-412f-9dbc-b38d6d9f951c",
+   "title": "Findings rubric remake: 5 minimalist mockups",
+   "state": "idle",
+   "since": 1797059190425,
+   "last": 1797059190425,
+   "doing": "",
+   "step": "",
+   "recap": "Lehmer moved from the Fields Medal row to Sub-Fields Medal. The wedge and its three solution ideas moved to PhD specialist, and Boyd's guess stayed at Professio"
+  },
+  {
+   "id": "855b3f0d-2e35-4b3c-927d-208b18b315a6",
+   "title": "Boyd: referee Theorem F(2) certificates",
+   "state": "idle",
+   "since": 1797059156180,
+   "last": 1797059156180,
+   "doing": "",
+   "step": "",
+   "recap": "Referee report on Theorem F(2) is final in boyd-cowork/explore/BOYD-REFEREE-F.md: verdict correct (AI-only), no mathematical gap, and the theorem now covers d >"
+  },
+  {
+   "id": "d9bd4f86-4984-4a13-80ef-b1893623fbd5",
+   "title": "Refresh the Boyd budget tracker",
+   "state": "idle",
+   "since": 1797058806200,
+   "last": 1797058806200,
+   "doing": "",
+   "step": "",
+   "recap": "The budget tracker on Page 6 now shows 10.0 h spent, 190.0 h left and a burn rate of 7 h/h, with one row per budget line. Referee F(2) and the rigorous search h"
+  },
+  {
+   "id": "bd5377df-125c-4258-993c-5b733ed14bce",
+   "title": "Survey of recent AI-assisted proofs and claims",
+   "state": "idle",
+   "since": 1797058489907,
+   "last": 1797058489907,
+   "doing": "",
+   "step": "",
+   "recap": "The survey now includes social posts, forums, video, news and near-claims, with a source type and a claim / near-claim label on every item. Nothing in our area "
+  },
+  {
+   "id": "be5d1913-f1b3-4186-bfc8-f3d25ec08afc",
+   "title": "Boyd: referee the reciprocal closure",
+   "state": "idle",
+   "since": 1797058127330,
+   "last": 1797058127330,
+   "doing": "",
+   "step": "",
+   "recap": "Referee report on RECIP3 is written: no error found, all four claims hold as stated. The reciprocal side is settled only conditionally on Robinson 1968, Dimitro"
+  },
+  {
+   "id": "4684d3a7-fcb3-4306-90e2-9b98e42a9b00",
+   "title": "Minimalist remakes of the 'How it fits' map",
+   "state": "idle",
+   "since": 1797058063068,
+   "last": 1797058063068,
+   "doing": "",
+   "step": "",
+   "recap": "The three \"How it fits\" rubric variants are live on the \"How it fits — mockups\" page (version 1797058044-746f). Someone had already removed the old four mockups"
+  },
+  {
+   "id": "53e75c16-07c7-4a6f-b20b-10da08cb4e9e",
+   "title": "Triage the old 'Needs you' list",
+   "state": "idle",
+   "since": 1797057311506,
+   "last": 1797057311506,
+   "doing": "",
+   "step": "",
+   "recap": "Of the 10 archived NeedsYou items, 2 still need the owner: a library copy of Dubinin's book (item 10) and a decision on an outside expert read, now aimed at Boy"
+  },
+  {
+   "id": "ea4a90d9-ab34-4ff5-b42d-8de6f6f102c0",
+   "title": "Sleep research",
+   "state": "idle",
+   "since": 1797057165986,
+   "last": 1797057165986,
+   "doing": "",
+   "step": "",
+   "recap": "Done: \"What the brain model sees\" is published privately, built from Meta's model reading 10,718 real 30-second EEG epochs from 11 Sleep-EDF nights on your GPU."
+  },
+  {
+   "id": "e16c858e-22db-40d9-90e0-9b4f3f46f3a0",
+   "title": "Boyd: check cited literature first-hand",
+   "state": "idle",
+   "since": 1797056309247,
+   "last": 1797056309247,
+   "doing": "",
+   "step": "",
+   "recap": "The first-hand literature check is written to boyd-cowork/explore/BOYD-LIT-FIRSTHAND.md. No cited statement is wrong; Smyth 1971 is still unread because it is p"
+  },
+  {
+   "id": "870dd899-861f-4968-b481-ddd985ac36df",
+   "title": "Senior godel",
+   "state": "idle",
+   "since": 1797054856124,
+   "last": 1797054860052,
+   "doing": "",
+   "step": "",
+   "recap": "The F(2) referee says CORRECT (AI-only) and extends it to degree ≥ 22, so 2-roots-inside now needs only a rigorous search for degrees 14–21; a new Fable session"
+  },
+  {
+   "id": "4adb9c71-dbd4-46a5-a570-107ade5fe3ad",
+   "title": "Boyd: reciprocal side with Theorems J and K",
+   "state": "idle",
+   "since": 1797054576308,
+   "last": 1797054576308,
+   "doing": "",
+   "step": "",
+   "recap": "BOYD-RECIP3.md and recip3_code/ are written. RECIP2's lemma is true (proof found), and a new conditional theorem gives Boyd's bound for every reciprocal P with "
+  },
+  {
+   "id": "34891576-d339-49e9-9cc7-a9243fe3fca5",
+   "title": "Plan for pulling all 41M PubMed records",
+   "state": "idle",
+   "since": 1797054087068,
+   "last": 1797054087068,
+   "doing": "",
+   "step": "",
+   "recap": ""
+  },
+  {
+   "id": "e821d2cd-8956-4d5a-84e9-1f9fbe6779bd",
+   "title": "Gut–brain–sleep mathematical model",
+   "state": "idle",
+   "since": 1797053791716,
+   "last": 1797053791719,
+   "doing": "",
+   "step": "",
+   "recap": ""
+  },
+  {
+   "id": "53605897-3878-4507-809d-e955cdc91b82",
+   "title": "TO PC",
+   "state": "idle",
+   "since": 1797053521328,
+   "last": 1797053521328,
+   "doing": "",
+   "step": "",
+   "recap": "Book - First principles is now a private artifact with all 72 page images, and I confirmed it's live. That makes 13 artifacts from the three TO_PC folders. The "
+  },
+  {
+   "id": "ceace7e0-8417-4a86-887b-03e8333dfac2",
+   "title": "Senior godel (fork)",
+   "state": "idle",
+   "since": 1797052582721,
+   "last": 1797052582721,
+   "doing": "",
+   "step": "",
+   "recap": ""
+  },
+  {
+   "id": "9a7a03d9-7f02-4bc8-8709-f11cbd683308",
+   "title": "Personal profile website",
+   "state": "idle",
+   "since": 1797039795913,
+   "last": 1797039795913,
+   "doing": "",
+   "step": "",
+   "recap": "The Quantum map now goes from design boards to the claude.ai artifact to a live GitHub Pages site, and all three match. A small sidebar style bug, a double bord"
+  },
+  {
+   "id": "950fab7b-b612-4c0a-b0fc-e8848e372b59",
+   "title": "youtube - history1",
+   "state": "idle",
+   "since": 1797039792719,
+   "last": 1797039792719,
+   "doing": "",
+   "step": "",
+   "recap": "\"What we have for each channel\" now shows playlists, Liked videos and Watch later as complete: \"all available\", with no \"of 253\" leftovers. The mockup session i"
+  },
+  {
+   "id": "7fcfb625-fbf9-46cc-82b1-4b9f53566596",
+   "title": "youtube - refresh1",
+   "state": "idle",
+   "since": 1797039787532,
+   "last": 1797039787532,
+   "doing": "",
+   "step": "",
+   "recap": "The Shorts vs videos split is on all 5 boards, with 2 new data files uploaded. Live version 1797039740-971d; each board was checked in Chrome, and one script er"
+  },
+  {
+   "id": "014eaee5-044a-4320-9a56-d3c84d9aaf32",
+   "title": "btw: ADHD research paper count",
+   "state": "idle",
+   "since": 1797037774601,
+   "last": 1797037777903,
+   "doing": "",
+   "step": "",
+   "recap": ""
+  },
+  {
+   "id": "b45c1a44-b8e4-4f2d-b71c-fd1f60ce779d",
+   "title": "instagram - data1",
+   "state": "idle",
+   "since": 1797037480475,
+   "last": 1797037480479,
+   "doing": "",
+   "step": "",
+   "recap": "Stage 1 is done: @adomas_gaudi is signed in to the built-in browser, not Chrome. It has 143 following, 51 followers and 735 likes, plus small amounts of other a"
+  },
+  {
+   "id": "521c3c3d-ad71-477a-9d2f-2c31b6a8868f",
+   "title": "instagram - download1",
+   "state": "idle",
+   "since": 1797037310820,
+   "last": 1797037310820,
+   "doing": "",
+   "step": "",
+   "recap": "On the Profile page, the two live project-list artboards now show just the thumbnail and title: the star and sub-text are gone from both rows. The live My Proje"
+  },
+  {
+   "id": "afcaf2d7-fe9f-47c2-91c2-098dcc67a2f8",
+   "title": "board - content1",
+   "state": "idle",
+   "since": 1797037094565,
+   "last": 1797037094565,
+   "doing": "",
+   "step": "",
+   "recap": "The Linktree now sits right after Instagram, with its 4 links plus the page itself. A dashed green \"same account\" line joins its Instagram link to @adomas_trene"
+  },
+  {
+   "id": "73a9d5da-6f50-4acf-af3f-1f94bfbeff29",
+   "title": "profile - pages1",
+   "state": "idle",
+   "since": 1797036851608,
+   "last": 1797036851608,
+   "doing": "",
+   "step": "",
+   "recap": "Pages, the artifact and both Live boards now show only Market Analytics and Quantum map. The live site returns 200 and shows both rows."
+  },
+  {
+   "id": "00458698-7127-47a5-9260-a2d2353f0287",
+   "title": "quantum - pipeline1",
+   "state": "idle",
+   "since": 1797036279102,
+   "last": 1797036279102,
+   "doing": "",
+   "step": "",
+   "recap": "\"← adomasgaudi.github.io\" is now at the top of the Quantum map sidebar in every version: boards, artifact, GitHub Pages and both live copies. The live Pages sit"
+  },
+  {
+   "id": "94bb0809-eece-4340-a693-b27601e47606",
+   "title": "youtube - anomalies1",
+   "state": "idle",
+   "since": 1797035302376,
+   "last": 1797035302376,
+   "doing": "",
+   "step": "",
+   "recap": "The notes now show the verified findings, and the Bad Guardian markers come from the re-pull (version 1797035285-4c9a). The Bad Guardian lines and totals still "
+  },
+  {
+   "id": "a42cdddb-2411-4cfa-952d-c30c2a06600a",
+   "title": "youtube - extension1",
+   "state": "idle",
+   "since": 1797035253691,
+   "last": 1797035253691,
+   "doing": "",
+   "step": "",
+   "recap": "Version 1.3 is built: it has data for all 8 channels, a History tab, channel pickers, and tools/build_data.py. The popup works in a test page. The My links pane"
+  },
+  {
+   "id": "6e681be8-1830-4ce6-8a51-a2760b4b9456",
+   "title": "youtube - verify1",
+   "state": "idle",
+   "since": 1797035237284,
+   "last": 1797035237284,
+   "doing": "",
+   "step": "",
+   "recap": "Diagonally, japa boy and the Adomas Gaudi brand channel match their pages exactly, so those gaps are real. Bad Guardian was fixed: 6,937 watched and 1,627 searc"
+  },
+  {
+   "id": "62ac2f20-8f92-4f25-99ad-3004eba71c25",
+   "title": "youtube - split1",
+   "state": "idle",
+   "since": 1797034702633,
+   "last": 1797034702633,
+   "doing": "",
+   "step": "",
+   "recap": "Board now opens on Linear in both charts. Published as 1797034704-61b0; I did not open it in a preview this time."
+  },
+  {
+   "id": "d9f6a672-dd77-48fa-9ff5-6a807b6e6e8d",
+   "title": "youtube - explorer1",
+   "state": "idle",
+   "since": 1797033855776,
+   "last": 1797033855776,
+   "doing": "",
+   "step": "",
+   "recap": "I published version 1797033831-d2ba. It adds 4 brand-channel cards and the 218 u0 searches, and a Watched/Searches switch. I checked it in Chrome on Bad Guardia"
+  },
+  {
+   "id": "aa8f7d91-54f9-47de-a3d4-3f5ffb923985",
+   "title": "youtube - consolidate1",
+   "state": "idle",
+   "since": 1797033821560,
+   "last": 1797033821560,
+   "doing": "",
+   "step": "",
+   "recap": "Both boards are live in version 1797033782-5983 and work in Chrome. Main.dc.html now covers all 8 channels' playlists, and the new Uploads & comments board sits"
+  },
+  {
+   "id": "11548726-1fa7-4d6e-9be8-7a1468d5424d",
+   "title": "youtube - eta1",
+   "state": "idle",
+   "since": 1797033718994,
+   "last": 1797033718994,
+   "doing": "",
+   "step": "",
+   "recap": "Published the channel board as version 1797033720-99f0: all 48 tiles and their details now show the final counts, with no banner, Queued legend or ETAs. The Ana"
+  },
+  {
+   "id": "0a9ca8fa-fea5-44e1-9389-3df3db5e8834",
+   "title": "youtube - playlists1",
+   "state": "idle",
+   "since": 1797033596150,
+   "last": 1797033596150,
+   "doing": "",
+   "step": "",
+   "recap": "Saved 7 playlists_<handle>.tsv files in scratchpad\\yt with the playlists, Liked and Watch later for every channel. YouTube is back on @LTtrio and the tabs are c"
+  },
+  {
+   "id": "56d788a3-be11-41d7-9b94-cb794a308acc",
+   "title": "youtube - history6",
+   "state": "idle",
+   "since": 1797032969325,
+   "last": 1797032969325,
+   "doing": "",
+   "step": "",
+   "recap": "Bad Guardian history is saved in the yt scratchpad folder: 6,857 watches (2023-12-25 to 2026-01-22) and 1,588 searches (2023-12-30 to 2026-12-12). Tabs are clos"
+  },
+  {
+   "id": "1ad44586-d5cb-4d72-8e9d-21cfe6dd6427",
+   "title": "youtube - history5",
+   "state": "idle",
+   "since": 1797032829114,
+   "last": 1797032829114,
+   "doing": "",
+   "step": "",
+   "recap": "Pulled the full Diagonally history: 1,125 watches and 4,273 searches, saved as two TSVs in the yt folder. The tab is closed, and nothing in the account was chan"
+  },
+  {
+   "id": "8a956d31-2038-437d-8b83-3312131096b5",
+   "title": "youtube - pull1",
+   "state": "idle",
+   "since": 1797032811509,
+   "last": 1797032811509,
+   "doing": "",
+   "step": "",
+   "recap": "Searches: 218 saved. Comments: 383 saved (u0 1, u1 196, u2 16, u3 170). Comment text is as shown in My Activity's list, so some is cut off with \"...\". Uploads: "
+  },
+  {
+   "id": "a97017b5-e752-48b5-ba6d-b3260468550f",
+   "title": "youtube - history4",
+   "state": "idle",
+   "since": 1797032713844,
+   "last": 1797032713844,
+   "doing": "",
+   "step": "",
+   "recap": "Pulled japa boy's full history: 1,245 watches (2020-04-02 to 2026-12-12) and 495 searches (2020-04-02 to 2023-09-11). Both TSVs are in the scratchpad yt folder "
+  },
+  {
+   "id": "ba47d675-cec8-42a2-8401-5e1013f09639",
+   "title": "youtube - history7",
+   "state": "idle",
+   "since": 1797032693632,
+   "last": 1797032693632,
+   "doing": "",
+   "step": "",
+   "recap": "Adomas Gaudi brand history is saved to the yt scratchpad: 42 watches (2026-07-21 to 2026-09-01) and 62 searches (2026-01-02 to 2026-09-01). Read only; tabs are "
+  },
+  {
+   "id": "07c5454e-2d8d-4a8c-8f84-01db1e18a632",
+   "title": "youtube - size1",
+   "state": "idle",
+   "since": 1797028548992,
+   "last": 1797028548992,
+   "doing": "",
+   "step": "",
+   "recap": "The searches chart now has two \"By year\" / \"By month\" buttons with aria-pressed. The choice is kept in state and starts on month. Published as 1797028533-d48b; "
+  },
+  {
+   "id": "8c3dd081-cdc3-439c-b27b-22b98140cef4",
+   "title": "youtube - legend1",
+   "state": "idle",
+   "since": 1797028128675,
+   "last": 1797028128675,
+   "doing": "",
+   "step": "",
+   "recap": ""
+  },
+  {
+   "id": "d4cc62cf-2836-4476-b297-0a4b6543e753",
+   "title": "youtube - timeline1",
+   "state": "idle",
+   "since": 1797028114179,
+   "last": 1797028114179,
+   "doing": "",
+   "step": "",
+   "recap": "The \"Channels over time — all accounts\" board is now a line chart, and a bar chart of @LTtrio's searches sits below it. It is live at version 1797028092-537f an"
+  },
+  {
+   "id": "8d963987-bd9b-48ca-a56c-4583ce704f4c",
+   "title": "youtube - summary1",
+   "state": "idle",
+   "since": 1797027970387,
+   "last": 1797027970387,
+   "doing": "",
+   "step": "",
+   "recap": "The board now has a Not subscribed toggle and Signal mix filter chips with counts. Channels — summary is moved to the Archive page, not deleted. Both changes ar"
+  },
+  {
+   "id": "226b4277-4b80-45c7-ad95-69a184f8cfe7",
+   "title": "youtube - analytics1",
+   "state": "idle",
+   "since": 1797027918814,
+   "last": 1797027918814,
+   "doing": "",
+   "step": "",
+   "recap": "Both history boards are rebuilt from the full data and live as version 1797027911-91e8. The frame heights are now 1880 and 1680, and no script errors showed in "
+  },
+  {
+   "id": "595e726b-f64b-4a4d-88bb-5452b690f63e",
+   "title": "youtube - table2",
+   "state": "idle",
+   "since": 1797027700315,
+   "last": 1797027700315,
+   "doing": "",
+   "step": "",
+   "recap": "Published the updated board. The own channel's watch history now shows Pulled, 100%: 30,920 watches + 81 posts. The frame is now 960 px. Rows start collapsed, a"
+  },
+  {
+   "id": "3567829b-55f4-42c8-9831-b731629b5d77",
+   "title": "youtube - subs1",
+   "state": "idle",
+   "since": 1797026177615,
+   "last": 1797026177615,
+   "doing": "",
+   "step": "",
+   "recap": "The Subscriptions page now has one interactive board with 4 views: the 8-channel grid, @LTtrio's 256, the 434 not subscribed, and a plain list. Data loads from "
+  },
+  {
+   "id": "373307cd-8877-4054-bd2f-baaef05fb650",
+   "title": "youtube - history2",
+   "state": "idle",
+   "since": 1797026010729,
+   "last": 1797026010729,
+   "doing": "",
+   "step": "",
+   "recap": "The /u/1 history is finished as a file: 30,920 watches plus 81 viewed posts, saved in the scratchpad yt folder. Nothing was published to the canvas, as agreed; "
+  },
+  {
+   "id": "533e6a1b-d08e-462c-83e0-8c7f66a13731",
+   "title": "youtube - columns1",
+   "state": "idle",
+   "since": 1797026008288,
+   "last": 1797026008288,
+   "doing": "",
+   "step": "",
+   "recap": "Published version 1797026009-904f. When a channel is expanded, each dataset's details now sit under that dataset's own column. Analytics, Purchases and Channel "
+  },
+  {
+   "id": "5f7d6903-cffc-42e3-a34f-236e4ba59efe",
+   "title": "youtube - archive1",
+   "state": "idle",
+   "since": 1797025869137,
+   "last": 1797025869137,
+   "doing": "",
+   "step": "",
+   "recap": ""
+  },
+  {
+   "id": "b7be26a6-1957-461d-ab32-84de7aa85dc2",
+   "title": "youtube - tables1",
+   "state": "idle",
+   "since": 1797025862714,
+   "last": 1797025862714,
+   "doing": "",
+   "step": "",
+   "recap": "Every dataset's detail row in the main table now carries its source URL pattern and what YouTube doesn't offer, published as 1797025863-fadc. The wide board was"
+  },
+  {
+   "id": "083d8b43-7ac5-415b-8784-4b8143a0153b",
+   "title": "youtube - history3",
+   "state": "idle",
+   "since": 1797024574321,
+   "last": 1797024578658,
+   "doing": "",
+   "step": "",
+   "recap": "Both accounts are done. Adomas (/u/2) has 2,311 watches on 18 month boards, and @LTtrio (/u/3) has 1,153 searches on 11 year boards. All are on the canvas page "
+  },
+  {
+   "id": "c86af8c8-d397-49fa-afed-48f55de0f237",
+   "title": "youtube - badges1",
+   "state": "idle",
+   "since": 1797023947000,
+   "last": 1797023947000,
+   "doing": "",
+   "step": "",
+   "recap": "Profile badges are now on 68 boards in the YouTube canvas: 37 with @LTtrio, 22 with Adomas Gaudi (adomas.gaudi.23), and 9 with both. Frame heights match the boa"
+  },
+  {
+   "id": "fc1c1f2e-28e0-42c9-b30f-2c5df966ccae",
+   "title": "youtube - overlay1",
+   "state": "idle",
+   "since": 1797023704006,
+   "last": 1797023704006,
+   "doing": "",
+   "step": "",
+   "recap": "Each account on the overlay now shows its channel picture, with the channel name first and the email second. The Accounts table moved to a new board beside it. "
+  },
+  {
+   "id": "49274577-fc9c-46e5-8aa4-09d2d10b0b48",
+   "title": "youtube - channels1",
+   "state": "idle",
+   "since": 1797023252740,
+   "last": 1797023252740,
+   "doing": "",
+   "step": "",
+   "recap": "The Channels page now keeps subscriptions apart from other channels: 3 boards list the 256 subscribed and 4 list the 434 not subscribed, replacing the six mixed"
+  },
+  {
+   "id": "4d934799-dba8-44f4-8b02-c81eb0f36c14",
+   "title": "youtube - links1",
+   "state": "idle",
+   "since": 1797022545192,
+   "last": 1797022545192,
+   "doing": "",
+   "step": "",
+   "recap": "The canvas \"history\" page now lists all 561 watched videos from adomas.gaudi.23@gmail.com, split across 11 hist-links-* boards by month. The live canvas matches"
+  },
+  {
+   "id": "6fc29f5f-f949-4d83-9355-b19e41a8dc3e",
+   "title": "sleep - redraw2",
+   "state": "idle",
+   "since": 1797021881261,
+   "last": 1797021881261,
+   "doing": "",
+   "step": "",
+   "recap": "17 more Sleep ADHD boards fixed against the Sleep best examples: board 54 redrawn as an editable diagram, the seven Primary sleep maps turned into ruled tables,"
+  },
+  {
+   "id": "1ddea1db-1ce5-483f-a728-483e63b2c66e",
+   "title": "sleep - redraw3",
+   "state": "idle",
+   "since": 1797021758674,
+   "last": 1797021758674,
+   "doing": "",
+   "step": "",
+   "recap": "I changed 20 more SleepDraft boards (version 1797021750-9dff): 8 redrawn as clean vector charts, a diagram or text, and 12 kept as images with the video and bro"
+  },
+  {
+   "id": "ec8ebac4-63e6-4240-bea9-843580c96c28",
+   "title": "sleep - redraw1",
+   "state": "idle",
+   "since": 1797021545198,
+   "last": 1797021545198,
+   "doing": "",
+   "step": "",
+   "recap": "Boards 37 and 38 are rebuilt and published: 37 is now a clean vector circuit diagram with no screenshot, 38 a four-column table. Both checked on the live canvas"
+  },
+  {
+   "id": "c9322c74-fe9c-4d6f-9001-0425a4696e59",
+   "title": "instagram - copy1",
+   "state": "idle",
+   "since": 1797021003248,
+   "last": 1797021003248,
+   "doing": "",
+   "step": "",
+   "recap": "The one reel (Aug 9, 2024, \"Help\", 12.9 s, 7 views) is now a tenth board on the Instagram page, showing its cover and 4 frames with timestamps. The video file w"
+  },
+  {
+   "id": "38b4f4c0-9d1d-4947-90e7-51405bdfbcbd",
+   "title": "sleep - boards1",
+   "state": "idle",
+   "since": 1797019506198,
+   "last": 1797019506198,
+   "doing": "",
+   "step": "",
+   "recap": "The Sleep tab now has every page of the three decks as its own board: 204 boards in rows of 10, one titled block per deck. Each board is a picture of the slide,"
+  },
+  {
+   "id": "d30381de-fb91-48db-938a-149dbf67c5c2",
+   "title": "Soft element styling",
+   "state": "idle",
+   "since": 1797019428762,
+   "last": 1797019431907,
+   "doing": "",
+   "step": "",
+   "recap": ""
+  },
+  {
+   "id": "40b51660-1592-4459-917c-a18a832be7ce",
+   "title": "sleep - sources1",
+   "state": "idle",
+   "since": 1797019047037,
+   "last": 1797019047038,
+   "doing": "",
+   "step": "",
+   "recap": "I sent both citations to sleep-boards. The Figure 5 source is confirmed; the insomnia factor table is only a probable match because its full text is paywalled. "
+  },
+  {
+   "id": "f3d6975e-ae85-4c8b-9eb7-8820fb1df40c",
+   "title": "slides - cat1",
+   "state": "idle",
+   "since": 1797019040196,
+   "last": 1797019040196,
+   "doing": "",
+   "step": "",
+   "recap": "The 76-slide deck \"Katės ir baltymai\" is published and private to you. It keeps the original's order, text and images in a cleaner dark theme. I checked every d"
+  },
+  {
+   "id": "15daa8f1-dc11-4470-ba10-10075821fedd",
+   "title": "slides - electricity1",
+   "state": "idle",
+   "since": 1797018498795,
+   "last": 1797018498799,
+   "doing": "",
+   "step": "",
+   "recap": "The Electricity deck now has 4 slides on claude.ai, built from your screenshot of the Google Slides deck. I couldn’t find the deck in any of the 3 Google accoun"
+  },
+  {
+   "id": "7271f21d-6a1b-486c-9739-173fa97e0a4e",
+   "title": "profile - replicas1",
+   "state": "idle",
+   "since": 1797015112075,
+   "last": 1797015112075,
+   "doing": "",
+   "step": "",
+   "recap": "The canvas has a new \"Live versions\" row: copies of the GitHub Pages site and the claude.ai artifact, each with a real screenshot underneath. The two live pages"
+  },
+  {
+   "id": "ed90576a-c98a-4d67-9d5c-16d855e406a5",
+   "title": "domain - prices1",
+   "state": "idle",
+   "since": 1797014689685,
+   "last": 1797014689685,
+   "doing": "",
+   "step": "",
+   "recap": "Hostinger lists all adomasgaudi domains I checked as available. On price over time, .lt ($9.99, then $11.99 a year) and .eu ($4.99, then $7.99) are the cheapest"
+  },
+  {
+   "id": "ad1fbcab-be78-40ee-83e8-fc6929bc30ac",
+   "title": "board - youtube1",
+   "state": "idle",
+   "since": 1797014683608,
+   "last": 1797014683608,
+   "doing": "",
+   "step": "",
+   "recap": "The sorter board now has 4 YouTube channels, each with a cropped screenshot and link, tagged youtube: Bad Guardian, Adomas Gaudi (@AdomasGaudi), \"Say it very cl"
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+⚠ [18250/18253] Replayed Vendor.MlgrahamDimitrov.FaberSum
+warning: Vendor\MlgrahamDimitrov\FaberSum.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18251/18253] Ran Vendor.MlgrahamDimitrov.FaberSum:irArts
+warning: Vendor\MlgrahamDimitrov\FaberSum.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18252/18253] Built Vendor.MlgrahamDimitrov.Faber (16s)
+warning: Vendor\MlgrahamDimitrov\Faber.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Vendor/MlgrahamDimitrov/Faber.lean:41:41: Variable name `hr` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hr
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [18253/18253] Ran Vendor.MlgrahamDimitrov.Faber:irArts
+warning: Vendor\MlgrahamDimitrov\Faber.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (18253 jobs).

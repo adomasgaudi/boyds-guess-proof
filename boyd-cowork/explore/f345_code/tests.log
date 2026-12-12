@@ -1,0 +1,21 @@
+T1. explicit polynomials C_n (schur_poly.py) against the Schur recursion on power series, 300 random points
+   points 300 max |difference| 1.08e-18
+T2. tightness at Boyd family x^(3m) + x^(2m) - 1 (k = m roots inside, I_n = O_n = 0 for n < m):
+   m 1: -I_m = 0.569840291 = F_-(x,0) = 0.569840291 = 2 m sinh x;  -O_m = 0.430160;  -S_m = 1.000000 = m
+   m 2: -I_m = 1.139680582 = F_-(x,0) = 1.139680582 = 2 m sinh x;  -O_m = 0.860319;  -S_m = 2.000000 = m
+   m 3: -I_m = 1.709520873 = F_-(x,0) = 1.709520873 = 2 m sinh x;  -O_m = 1.290479;  -S_m = 3.000000 = m
+   m 4: -I_m = 2.279361164 = F_-(x,0) = 2.279361164 = 2 m sinh x;  -O_m = 1.720639;  -S_m = 4.000000 = m
+   m 5: -I_m = 2.849201455 = F_-(x,0) = 2.849201455 = 2 m sinh x;  -O_m = 2.150799;  -S_m = 5.000000 = m
+T3. explicit polynomials (random height-1, degree 4..11, 2 <= k <= 5): I_m in [-F_-, F_+] for m <= k, endpoint for m = k
+   polynomials 400 violations 0  max distance of I_k from the nearer endpoint 1.4e-13
+T4. prove_box (schur_rig3) against the float supremum: must prove sup + tol, must not prove sup - tol
+   m 2 sig +1 x 0.390 box [0.15]: float sup 1.59985 = 2 m sinh x +0.00000 | sup+0.004 proved: True (1 boxes, 0.0s) | sup-0.004 proved: False (2 boxes, 0.0s)
+   m 2 sig -1 x 0.390 box [0.15]: float sup 1.60418 = 2 m sinh x +0.00433 | sup+0.004 proved: True (1 boxes, 0.0s) | sup-0.004 proved: False (2 boxes, 0.0s)
+   m 3 sig +1 x 0.390 box [0.15, 0.35]: float sup 2.41411 = 2 m sinh x +0.01434 | sup+0.006 proved: True (20 boxes, 0.0s) | sup-0.006 proved: False (28 boxes, 0.0s)
+   m 3 sig -1 x 0.390 box [0.15, 0.35]: float sup 2.41411 = 2 m sinh x +0.01434 | sup+0.006 proved: True (20 boxes, 0.0s) | sup-0.006 proved: False (28 boxes, 0.0s)
+   m 4 sig +1 x 0.380 box [0.17, 0.38, 0.62]: float sup 3.13621 = 2 m sinh x +0.02252 | sup+0.008 proved: True (245 boxes, 0.2s) | sup-0.008 proved: False (65 boxes, 0.0s)
+   m 4 sig -1 x 0.380 box [0.17, 0.38, 0.62]: float sup 3.15524 = 2 m sinh x +0.04154 | sup+0.008 proved: True (363 boxes, 0.2s) | sup-0.008 proved: False (533 boxes, 0.2s)
+   m 4 sig +1 x 0.292 box [0.292, 0.606, 0.9]: float sup 2.41976 = 2 m sinh x +0.05043 | sup+0.008 proved: True (1833 boxes, 0.8s) | sup-0.008 proved: False (293 boxes, 0.1s)
+   m 4 sig -1 x 0.292 box [0.292, 0.606, 0.9]: float sup 2.47000 = 2 m sinh x +0.10066 | sup+0.008 proved: True (3017 boxes, 1.4s) | sup-0.008 proved: False (2752 boxes, 1.3s)
+   m 5 sig +1 x 0.370 box [0.19, 0.42, 0.68, 0.97]: float sup 3.88156 = 2 m sinh x +0.09656 | sup+0.010 proved: True (9232 boxes, 13.8s) | sup-0.010 proved: False (3001 boxes, 4.2s)
+   m 5 sig -1 x 0.370 box [0.19, 0.42, 0.68, 0.97]: float sup 3.88156 = 2 m sinh x +0.09656 | sup+0.010 proved: True (9232 boxes, 12.8s) | sup-0.010 proved: False (3001 boxes, 4.1s)

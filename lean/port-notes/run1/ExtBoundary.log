@@ -1,0 +1,154 @@
+⚠ [18250/18259] Replayed Vendor.MlgrahamDimitrov.CircleProduct
+warning: Vendor\MlgrahamDimitrov\CircleProduct.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Vendor/MlgrahamDimitrov/CircleProduct.lean:106:19: Variable name `hzs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hzs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Vendor/MlgrahamDimitrov/CircleProduct.lean:128:71: Variable name `hz₀` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hz₀
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Vendor/MlgrahamDimitrov/CircleProduct.lean:275:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Vendor/MlgrahamDimitrov/CircleProduct.lean:286:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Vendor/MlgrahamDimitrov/CircleProduct.lean:332:51: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Vendor/MlgrahamDimitrov/CircleProduct.lean:342:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Vendor/MlgrahamDimitrov/CircleProduct.lean:347:17: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Vendor/MlgrahamDimitrov/CircleProduct.lean:365:13: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Vendor/MlgrahamDimitrov/CircleProduct.lean:389:17: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [18251/18259] Ran Vendor.MlgrahamDimitrov.CircleProduct:irArts
+warning: Vendor\MlgrahamDimitrov\CircleProduct.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18252/18259] Replayed Vendor.MlgrahamDimitrov.Starlike
+warning: Vendor\MlgrahamDimitrov\Starlike.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: Vendor/MlgrahamDimitrov/Starlike.lean:251:2: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+warning: Vendor/MlgrahamDimitrov/Starlike.lean:247:29: Variable name `hρ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hρ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Vendor/MlgrahamDimitrov/Starlike.lean:430:21: Variable name `hzs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hzs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Vendor/MlgrahamDimitrov/Starlike.lean:454:6: Unused tactic linter: `push_cast` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18253/18259] Ran Vendor.MlgrahamDimitrov.Starlike:irArts
+warning: Vendor\MlgrahamDimitrov\Starlike.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18254/18259] Replayed Vendor.MlgrahamDimitrov.BoundaryProfile
+warning: Vendor\MlgrahamDimitrov\BoundaryProfile.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Vendor/MlgrahamDimitrov/BoundaryProfile.lean:175:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Vendor/MlgrahamDimitrov/BoundaryProfile.lean:180:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Vendor/MlgrahamDimitrov/BoundaryProfile.lean:197:12: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+⚠ [18255/18259] Ran Vendor.MlgrahamDimitrov.BoundaryProfile:irArts
+warning: Vendor\MlgrahamDimitrov\BoundaryProfile.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18256/18259] Replayed Vendor.MlgrahamDimitrov.CircleBoundary
+warning: Vendor\MlgrahamDimitrov\CircleBoundary.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Vendor/MlgrahamDimitrov/CircleBoundary.lean:40:4: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Vendor/MlgrahamDimitrov/CircleBoundary.lean:90:4: Unused tactic linter: `push_cast` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Vendor/MlgrahamDimitrov/CircleBoundary.lean:184:4: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Vendor/MlgrahamDimitrov/CircleBoundary.lean:291:4: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Vendor/MlgrahamDimitrov/CircleBoundary.lean:324:4: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Vendor/MlgrahamDimitrov/CircleBoundary.lean:328:4: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Vendor/MlgrahamDimitrov/CircleBoundary.lean:369:4: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [18257/18259] Ran Vendor.MlgrahamDimitrov.CircleBoundary:irArts
+warning: Vendor\MlgrahamDimitrov\CircleBoundary.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18258/18259] Built Vendor.MlgrahamDimitrov.ExtBoundary (15s)
+warning: Vendor\MlgrahamDimitrov\ExtBoundary.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: Vendor/MlgrahamDimitrov/ExtBoundary.lean:48:2: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+⚠ [18259/18259] Ran Vendor.MlgrahamDimitrov.ExtBoundary:irArts
+warning: Vendor\MlgrahamDimitrov\ExtBoundary.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (18259 jobs).

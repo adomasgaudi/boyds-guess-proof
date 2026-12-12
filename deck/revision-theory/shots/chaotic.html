@@ -1,0 +1,108 @@
+<!doctype html><html><head><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400..700;1,400..700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"><style>*{margin:0;padding:0} /* System - style - Maths Video (board theme). Token values from project/ds/maths-video/tokens.json.
+   Type sizes are the system's half-scale styles doubled for the 1920x1080 frame. */
+:root {
+  --board: #222222; --plane: #11171d; --chalk: #ece9e2; --chalk-2: #a9a59c; --axis: #8c8a84; --fill-grid: #30363d;
+  --var-input: #b4d8f0; --var-a: #d8b4f0; --var-b: #90f090; --var-offset: #d8cc90; --param: #fc9c90; --index: #e48ce8;
+  --out-true: #7ee07e; --out-false: #f0a050; --curve: #e4a884; --highlight: #cfc48a;
+  --series-1: #f0a050; --series-2: #b89cf0; --series-3: #6ed07a; --series-4: #f08ab8; --series-5: #5cc8c0;
+  --main-term: #24e4e4; --error-term: #e07c22; --fill-region: #0b4a06; --data: #f59a3c;
+  --paper: #efe7d6; --paper-ink: #2a2620; --paper-ink-2: #5e574b;
+}
+section { box-sizing: border-box; background: #222222; color: #ece9e2; padding: 128px 128px 160px; display: flex; flex-direction: column; gap: 32px; font-family: 'STIX Two Text', 'Times New Roman', serif; counter-increment: page; }
+section.paper { background: #efe7d6; color: #2a2620; }
+section.std::after { content: counter(page); position: absolute; right: 128px; bottom: 64px; font: 400 24px 'JetBrains Mono', 'Courier New', monospace; color: #a9a59c; }
+section.cover { justify-content: center; }
+section.hook { justify-content: center; align-items: center; background: #11171d; }
+
+/* type: t-question 88, title 64, t-eq-hero 88, t-eq 60, t-label 40, t-caption 32, t-source 24 */
+h1 { font: 400 104px/1.05 'STIX Two Text', 'Times New Roman', serif; color: #ece9e2; width: 1400px; }
+h2 { font: 400 64px/1.12 'STIX Two Text', 'Times New Roman', serif; color: #ece9e2; width: 1664px; }
+.paper h2 { color: #2a2620; }
+.q { font: 400 88px/1.25 'STIX Two Text', 'Times New Roman', serif; color: #ece9e2; text-align: center; width: 1500px; }
+.step { font: 500 24px 'JetBrains Mono', 'Courier New', monospace; color: #a9a59c; letter-spacing: 1px; }
+.paper .step { color: #5e574b; }
+.eqh { font: 400 88px/1.15 'STIX Two Text', 'Times New Roman', serif; color: #ece9e2; }
+.eq { font: 400 60px/1.2 'STIX Two Text', 'Times New Roman', serif; color: #ece9e2; }
+.lbl { font: 400 40px/1.3 'STIX Two Text', 'Times New Roman', serif; color: #ece9e2; }
+.cap { font: 400 32px/1.35 'STIX Two Text', 'Times New Roman', serif; color: #a9a59c; }
+.paper .lbl { color: #2a2620; }
+.paper .cap { color: #5e574b; }
+.ety { font: 400 32px/1.35 'STIX Two Text', 'Times New Roman', serif; color: #a9a59c; }
+.ety b { color: #cfc48a; font-weight: 400; font-style: italic; }
+.paper .ety { color: #5e574b; }
+.paper .ety b { color: #635a1c; }
+.src { position: absolute; left: 128px; bottom: 64px; width: 1240px; font: 400 24px/1.3 'JetBrains Mono', 'Courier New', monospace; color: #a9a59c; }
+.paper .src { color: #5e574b; }
+.paper.std::after { color: #5e574b; }
+i.v { font-style: italic; }
+.vin { color: #b4d8f0; } .vpar { color: #fc9c90; } .vidx { color: #e48ce8; } .vcur { color: #e4a884; }
+.t { color: #7ee07e; } .f { color: #f0a050; } .hl { color: #cfc48a; }
+.box { border: 3px solid #cfc48a; border-radius: 8px; padding: 0 14px; }
+
+/* layouts */
+.split { display: flex; gap: 64px; align-items: flex-start; }
+.col { display: flex; flex-direction: column; gap: 24px; }
+.panel { background: #11171d; border: 2px solid #a9a59c; border-radius: 2px; position: relative; }
+.paper .panel { background: #e6dcc6; border-color: #5e574b; }
+
+/* tables (WhyTable / InputOutputMap) */
+.tbl { border-collapse: collapse; font: 400 36px/1.2 'STIX Two Text', 'Times New Roman', serif; color: #ece9e2; }
+.tbl th { font: 400 32px 'STIX Two Text', 'Times New Roman', serif; color: #a9a59c; text-align: center; padding: 12px 22px; border-bottom: 2px solid #8c8a84; }
+.tbl th.l, .tbl td.l { text-align: left; }
+.tbl td { padding: 14px 22px; text-align: center; border-bottom: 1px solid #30363d; }
+.paper .tbl { color: #2a2620; }
+.paper .tbl th { color: #5e574b; border-bottom-color: #7a7262; }
+.paper .tbl td { border-bottom-color: #d4c8ae; }
+.paper .t { color: #2c6e2f; } .paper .f { color: #8a4600; }
+
+/* history rows */
+.tl { display: flex; flex-direction: column; gap: 18px; }
+/* */ .tl p { display: flex; gap: 24px; font: 400 36px/1.3 'STIX Two Text', 'Times New Roman', serif; color: #2a2620; }
+.tl b { font: 500 28px 'JetBrains Mono', 'Courier New', monospace; color: #5e574b; flex: none; width: 110px; padding-top: 6px; }
+.quote { font: 400 italic 40px/1.35 'STIX Two Text', 'Times New Roman', serif; color: #2a2620; }
+
+/* labels table */
+.lab { display: inline-block; font: 400 26px/1.35 'JetBrains Mono', 'Courier New', monospace; padding: 4px 12px; border: 2px solid #a9a59c; border-radius: 8px; color: #ece9e2; }
+.lab.ours { border: 2px dashed #b4d8f0; color: #b4d8f0; }
+
+/* construction mark */
+.wip { position: absolute; left: 128px; top: 48px; font: 500 24px 'JetBrains Mono', 'Courier New', monospace; color: #f0a050; border: 3px dashed #f0a050; padding: 6px 16px; }
+
+/* motion: fade with a small rise (t-write-term 700ms); results after a beat (600ms) */
+@keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0px); } }
+@keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+.a1 { animation: rise 700ms cubic-bezier(.2,.8,.2,1) 100ms both; }
+.a2 { animation: rise 700ms cubic-bezier(.2,.8,.2,1) 500ms both; }
+.a3 { animation: rise 700ms cubic-bezier(.2,.8,.2,1) 900ms both; }
+.a4 { animation: fade 700ms ease-out 1500ms both; }
+
+/* voiceover tile: starts by itself in Present mode */
+.vo { position: absolute; left: 1504px; top: 948px; width: 192px; height: 108px; object-fit: cover; border-radius: 6px; }
+
+/* staged parts of a picture: fade in one after another (beat = 600ms between steps) */
+.d0 { animation: fade 500ms ease-out 900ms both; } .d1 { animation: fade 500ms ease-out 1500ms both; }
+.d2 { animation: fade 500ms ease-out 2100ms both; } .d3 { animation: fade 500ms ease-out 2700ms both; }
+.d4 { animation: fade 500ms ease-out 3300ms both; } .d5 { animation: fade 500ms ease-out 3900ms both; }
+.d6 { animation: fade 500ms ease-out 4500ms both; } .d7 { animation: fade 500ms ease-out 5100ms both; }
+.d8 { animation: fade 500ms ease-out 5700ms both; } .d9 { animation: fade 500ms ease-out 6300ms both; }
+.d10 { animation: fade 500ms ease-out 6900ms both; } .d11 { animation: fade 500ms ease-out 7500ms both; }
+
+.tbl.tight { font-size: 28px; } .tbl.tight td { padding: 9px 18px; } .tbl.tight th { font-size: 28px; padding: 8px 18px; }
+</style></head><body><section style="position:relative;width:1920px;height:1080px;overflow:hidden;counter-set:page 8;" id="chaotic" class="std" style="background:#222222;" data-transition="fade">
+<p class="step">Truth in degrees</p>
+<h2>Mar and Grim: a liar whose revision is chaotic</h2>
+<div class="split" style="gap:56px;">
+<div class="panel a2"><svg aria-label="Cobweb diagram of the tent map x goes to 1 minus the absolute value of 2x minus 1: the cobweb from 0.137 wanders over the whole square without settling" width="600" height="584" viewBox="0 0 600 584" xmlns="http://www.w3.org/2000/svg"><line x1="201" y1="520" x2="201" y2="20" stroke="#30363d" stroke-width="1.5"/><line x1="76" y1="395" x2="576" y2="395" stroke="#30363d" stroke-width="1.5"/><line x1="326" y1="520" x2="326" y2="20" stroke="#30363d" stroke-width="1.5"/><line x1="76" y1="270" x2="576" y2="270" stroke="#30363d" stroke-width="1.5"/><line x1="451" y1="520" x2="451" y2="20" stroke="#30363d" stroke-width="1.5"/><line x1="76" y1="145" x2="576" y2="145" stroke="#30363d" stroke-width="1.5"/><rect x="76" y="20" width="500" height="500" fill="none" stroke="#8c8a84" stroke-width="2"/><g font-family="STIX Two Text, Times New Roman, serif" font-size="28" fill="#a9a59c"><text x="76" y="556" text-anchor="middle">0</text><text x="62" y="529" text-anchor="end">0</text><text x="326" y="556" text-anchor="middle">½</text><text x="62" y="279" text-anchor="end">½</text><text x="576" y="556" text-anchor="middle">1</text><text x="62" y="29" text-anchor="end">1</text><text x="576" y="556" text-anchor="end" dx="-40" font-style="italic" fill="#b4d8f0">xₙ</text><text x="88" y="54" font-style="italic" fill="#b4d8f0">xₙ₊₁</text></g><line x1="76" y1="520" x2="576" y2="20" stroke="#a9a59c" stroke-width="2.5" stroke-dasharray="10 8"/><path d="M76,520 L76.8,518.3 L77.7,516.7 L78.5,515 L79.3,513.3 L80.2,511.7 L81,510 L81.8,508.3 L82.7,506.7 L83.5,505 L84.3,503.3 L85.2,501.7 L86,500 L86.8,498.3 L87.7,496.7 L88.5,495 L89.3,493.3 L90.2,491.7 L91,490 L91.8,488.3 L92.7,486.7 L93.5,485 L94.3,483.3 L95.2,481.7 L96,480 L96.8,478.3 L97.7,476.7 L98.5,475 L99.3,473.3 L100.2,471.7 L101,470 L101.8,468.3 L102.7,466.7 L103.5,465 L104.3,463.3 L105.2,461.7 L106,460 L106.8,458.3 L107.7,456.7 L108.5,455 L109.3,453.3 L110.2,451.7 L111,450 L111.8,448.3 L112.7,446.7 L113.5,445 L114.3,443.3 L115.2,441.7 L116,440 L116.8,438.3 L117.7,436.7 L118.5,435 L119.3,433.3 L120.2,431.7 L121,430 L121.8,428.3 L122.7,426.7 L123.5,425 L124.3,423.3 L125.2,421.7 L126,420 L126.8,418.3 L127.7,416.7 L128.5,415 L129.3,413.3 L130.2,411.7 L131,410 L131.8,408.3 L132.7,406.7 L133.5,405 L134.3,403.3 L135.2,401.7 L136,400 L136.8,398.3 L137.7,396.7 L138.5,395 L139.3,393.3 L140.2,391.7 L141,390 L141.8,388.3 L142.7,386.7 L143.5,385 L144.3,383.3 L145.2,381.7 L146,380 L146.8,378.3 L147.7,376.7 L148.5,375 L149.3,373.3 L150.2,371.7 L151,370 L151.8,368.3 L152.7,366.7 L153.5,365 L154.3,363.3 L155.2,361.7 L156,360 L156.8,358.3 L157.7,356.7 L158.5,355 L159.3,353.3 L160.2,351.7 L161,350 L161.8,348.3 L162.7,346.7 L163.5,345 L164.3,343.3 L165.2,341.7 L166,340 L166.8,338.3 L167.7,336.7 L168.5,335 L169.3,333.3 L170.2,331.7 L171,330 L171.8,328.3 L172.7,326.7 L173.5,325 L174.3,323.3 L175.2,321.7 L176,320 L176.8,318.3 L177.7,316.7 L178.5,315 L179.3,313.3 L180.2,311.7 L181,310 L181.8,308.3 L182.7,306.7 L183.5,305 L184.3,303.3 L185.2,301.7 L186,300 L186.8,298.3 L187.7,296.7 L188.5,295 L189.3,293.3 L190.2,291.7 L191,290 L191.8,288.3 L192.7,286.7 L193.5,285 L194.3,283.3 L195.2,281.7 L196,280 L196.8,278.3 L197.7,276.7 L198.5,275 L199.3,273.3 L200.2,271.7 L201,270 L201.8,268.3 L202.7,266.7 L203.5,265 L204.3,263.3 L205.2,261.7 L206,260 L206.8,258.3 L207.7,256.7 L208.5,255 L209.3,253.3 L210.2,251.7 L211,250 L211.8,248.3 L212.7,246.7 L213.5,245 L214.3,243.3 L215.2,241.7 L216,240 L216.8,238.3 L217.7,236.7 L218.5,235 L219.3,233.3 L220.2,231.7 L221,230 L221.8,228.3 L222.7,226.7 L223.5,225 L224.3,223.3 L225.2,221.7 L226,220 L226.8,218.3 L227.7,216.7 L228.5,215 L229.3,213.3 L230.2,211.7 L231,210 L231.8,208.3 L232.7,206.7 L233.5,205 L234.3,203.3 L235.2,201.7 L236,200 L236.8,198.3 L237.7,196.7 L238.5,195 L239.3,193.3 L240.2,191.7 L241,190 L241.8,188.3 L242.7,186.7 L243.5,185 L244.3,183.3 L245.2,181.7 L246,180 L246.8,178.3 L247.7,176.7 L248.5,175 L249.3,173.3 L250.2,171.7 L251,170 L251.8,168.3 L252.7,166.7 L253.5,165 L254.3,163.3 L255.2,161.7 L256,160 L256.8,158.3 L257.7,156.7 L258.5,155 L259.3,153.3 L260.2,151.7 L261,150 L261.8,148.3 L262.7,146.7 L263.5,145 L264.3,143.3 L265.2,141.7 L266,140 L266.8,138.3 L267.7,136.7 L268.5,135 L269.3,133.3 L270.2,131.7 L271,130 L271.8,128.3 L272.7,126.7 L273.5,125 L274.3,123.3 L275.2,121.7 L276,120 L276.8,118.3 L277.7,116.7 L278.5,115 L279.3,113.3 L280.2,111.7 L281,110 L281.8,108.3 L282.7,106.7 L283.5,105 L284.3,103.3 L285.2,101.7 L286,100 L286.8,98.3 L287.7,96.7 L288.5,95 L289.3,93.3 L290.2,91.7 L291,90 L291.8,88.3 L292.7,86.7 L293.5,85 L294.3,83.3 L295.2,81.7 L296,80 L296.8,78.3 L297.7,76.7 L298.5,75 L299.3,73.3 L300.2,71.7 L301,70 L301.8,68.3 L302.7,66.7 L303.5,65 L304.3,63.3 L305.2,61.7 L306,60 L306.8,58.3 L307.7,56.7 L308.5,55 L309.3,53.3 L310.2,51.7 L311,50 L311.8,48.3 L312.7,46.7 L313.5,45 L314.3,43.3 L315.2,41.7 L316,40 L316.8,38.3 L317.7,36.7 L318.5,35 L319.3,33.3 L320.2,31.7 L321,30 L321.8,28.3 L322.7,26.7 L323.5,25 L324.3,23.3 L325.2,21.7 L326,20 L326.8,21.7 L327.7,23.3 L328.5,25 L329.3,26.7 L330.2,28.3 L331,30 L331.8,31.7 L332.7,33.3 L333.5,35 L334.3,36.7 L335.2,38.3 L336,40 L336.8,41.7 L337.7,43.3 L338.5,45 L339.3,46.7 L340.2,48.3 L341,50 L341.8,51.7 L342.7,53.3 L343.5,55 L344.3,56.7 L345.2,58.3 L346,60 L346.8,61.7 L347.7,63.3 L348.5,65 L349.3,66.7 L350.2,68.3 L351,70 L351.8,71.7 L352.7,73.3 L353.5,75 L354.3,76.7 L355.2,78.3 L356,80 L356.8,81.7 L357.7,83.3 L358.5,85 L359.3,86.7 L360.2,88.3 L361,90 L361.8,91.7 L362.7,93.3 L363.5,95 L364.3,96.7 L365.2,98.3 L366,100 L366.8,101.7 L367.7,103.3 L368.5,105 L369.3,106.7 L370.2,108.3 L371,110 L371.8,111.7 L372.7,113.3 L373.5,115 L374.3,116.7 L375.2,118.3 L376,120 L376.8,121.7 L377.7,123.3 L378.5,125 L379.3,126.7 L380.2,128.3 L381,130 L381.8,131.7 L382.7,133.3 L383.5,135 L384.3,136.7 L385.2,138.3 L386,140 L386.8,141.7 L387.7,143.3 L388.5,145 L389.3,146.7 L390.2,148.3 L391,150 L391.8,151.7 L392.7,153.3 L393.5,155 L394.3,156.7 L395.2,158.3 L396,160 L396.8,161.7 L397.7,163.3 L398.5,165 L399.3,166.7 L400.2,168.3 L401,170 L401.8,171.7 L402.7,173.3 L403.5,175 L404.3,176.7 L405.2,178.3 L406,180 L406.8,181.7 L407.7,183.3 L408.5,185 L409.3,186.7 L410.2,188.3 L411,190 L411.8,191.7 L412.7,193.3 L413.5,195 L414.3,196.7 L415.2,198.3 L416,200 L416.8,201.7 L417.7,203.3 L418.5,205 L419.3,206.7 L420.2,208.3 L421,210 L421.8,211.7 L422.7,213.3 L423.5,215 L424.3,216.7 L425.2,218.3 L426,220 L426.8,221.7 L427.7,223.3 L428.5,225 L429.3,226.7 L430.2,228.3 L431,230 L431.8,231.7 L432.7,233.3 L433.5,235 L434.3,236.7 L435.2,238.3 L436,240 L436.8,241.7 L437.7,243.3 L438.5,245 L439.3,246.7 L440.2,248.3 L441,250 L441.8,251.7 L442.7,253.3 L443.5,255 L444.3,256.7 L445.2,258.3 L446,260 L446.8,261.7 L447.7,263.3 L448.5,265 L449.3,266.7 L450.2,268.3 L451,270 L451.8,271.7 L452.7,273.3 L453.5,275 L454.3,276.7 L455.2,278.3 L456,280 L456.8,281.7 L457.7,283.3 L458.5,285 L459.3,286.7 L460.2,288.3 L461,290 L461.8,291.7 L462.7,293.3 L463.5,295 L464.3,296.7 L465.2,298.3 L466,300 L466.8,301.7 L467.7,303.3 L468.5,305 L469.3,306.7 L470.2,308.3 L471,310 L471.8,311.7 L472.7,313.3 L473.5,315 L474.3,316.7 L475.2,318.3 L476,320 L476.8,321.7 L477.7,323.3 L478.5,325 L479.3,326.7 L480.2,328.3 L481,330 L481.8,331.7 L482.7,333.3 L483.5,335 L484.3,336.7 L485.2,338.3 L486,340 L486.8,341.7 L487.7,343.3 L488.5,345 L489.3,346.7 L490.2,348.3 L491,350 L491.8,351.7 L492.7,353.3 L493.5,355 L494.3,356.7 L495.2,358.3 L496,360 L496.8,361.7 L497.7,363.3 L498.5,365 L499.3,366.7 L500.2,368.3 L501,370 L501.8,371.7 L502.7,373.3 L503.5,375 L504.3,376.7 L505.2,378.3 L506,380 L506.8,381.7 L507.7,383.3 L508.5,385 L509.3,386.7 L510.2,388.3 L511,390 L511.8,391.7 L512.7,393.3 L513.5,395 L514.3,396.7 L515.2,398.3 L516,400 L516.8,401.7 L517.7,403.3 L518.5,405 L519.3,406.7 L520.2,408.3 L521,410 L521.8,411.7 L522.7,413.3 L523.5,415 L524.3,416.7 L525.2,418.3 L526,420 L526.8,421.7 L527.7,423.3 L528.5,425 L529.3,426.7 L530.2,428.3 L531,430 L531.8,431.7 L532.7,433.3 L533.5,435 L534.3,436.7 L535.2,438.3 L536,440 L536.8,441.7 L537.7,443.3 L538.5,445 L539.3,446.7 L540.2,448.3 L541,450 L541.8,451.7 L542.7,453.3 L543.5,455 L544.3,456.7 L545.2,458.3 L546,460 L546.8,461.7 L547.7,463.3 L548.5,465 L549.3,466.7 L550.2,468.3 L551,470 L551.8,471.7 L552.7,473.3 L553.5,475 L554.3,476.7 L555.2,478.3 L556,480 L556.8,481.7 L557.7,483.3 L558.5,485 L559.3,486.7 L560.2,488.3 L561,490 L561.8,491.7 L562.7,493.3 L563.5,495 L564.3,496.7 L565.2,498.3 L566,500 L566.8,501.7 L567.7,503.3 L568.5,505 L569.3,506.7 L570.2,508.3 L571,510 L571.8,511.7 L572.7,513.3 L573.5,515 L574.3,516.7 L575.2,518.3 L576,520" fill="none" stroke="#e4a884" stroke-width="5" stroke-linejoin="round"/><circle class="d0" cx="144.5" cy="451.5" r="9" fill="#b4d8f0"/><path class="d1" d="M144.5,451.5 L144.5,383 L213,383" fill="none" stroke="#b4d8f0" stroke-width="3.5" stroke-linejoin="round"/><path class="d2" d="M213,383 L213,246 L350,246" fill="none" stroke="#b4d8f0" stroke-width="3.5" stroke-linejoin="round"/><path class="d3" d="M350,246 L350,68 L528,68" fill="none" stroke="#b4d8f0" stroke-width="3.5" stroke-linejoin="round"/><path class="d4" d="M528,68 L528,424 L172,424" fill="none" stroke="#b4d8f0" stroke-width="3.5" stroke-linejoin="round"/><path class="d5" d="M172,424 L172,328 L268,328" fill="none" stroke="#b4d8f0" stroke-width="3.5" stroke-linejoin="round"/><path class="d6" d="M268,328 L268,136 L460,136" fill="none" stroke="#b4d8f0" stroke-width="3.5" stroke-linejoin="round"/><path class="d7" d="M460,136 L460,288 L308,288" fill="none" stroke="#b4d8f0" stroke-width="3.5" stroke-linejoin="round"/><path class="d8" d="M308,288 L308,56 L540,56" fill="none" stroke="#b4d8f0" stroke-width="3.5" stroke-linejoin="round"/><path class="d9" d="M540,56 L540,448 L148,448" fill="none" stroke="#b4d8f0" stroke-width="3.5" stroke-linejoin="round"/><path class="d10" d="M148,448 L148,376 L220,376" fill="none" stroke="#b4d8f0" stroke-width="3.5" stroke-linejoin="round"/></svg></div>
+<div class="col" style="width:880px;">
+<p class="eq a1"><i class="vin">x</i> ↦ 1 − |2<i class="vin">x</i> − 1|</p>
+<p class="lbl a3">Grim’s “Chaotic Liar”: truth in [0, 1], revision as an iterated map, and the map is the tent map.</p>
+<p class="lbl a3">Orbit from 0.137: 0.274, 0.548, 0.904, 0.192, 0.384, 0.768, … never settles.</p>
+<p class="cap a4">“Paradox behaves like chaos” is known: Mar and Grim, <i>Noûs</i> 1991; Grim, <i>IEEE Trans. Fuzzy Systems</i> 1993.</p>
+<p class="cap a4">⚠ The tent-map form is from the project’s notes; the paper’s own text was not read.</p>
+</div>
+</div>
+<p class="src">Noûs 25(5):659–693 · IEEE TFS 1(4):237–253 · math/CORE.md Prop 5.3a · lit/LITMAP.md A8–A9</p>
+<div class="vo" style="background:#3a3c43;color:#ece9e2;font:500 20px monospace;display:flex;align-items:center;justify-content:center;">narration ▶</div>
+
+</section>
+</body></html>

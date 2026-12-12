@@ -1,0 +1,475 @@
+<style>
+
+:host{color-scheme:light;}.wroot{--bg:light-dark(#ffffff,#0f0f10);--card:light-dark(#ffffff,#0f0f10);--rail:light-dark(#fafafa,#131315);--hover:light-dark(#f3f3f4,#1c1c1f);--ink:light-dark(#0b0b0c,#f2f2f2);--inkfg:light-dark(#ffffff,#0f0f10);--mute:light-dark(#4b4b4f,#b5b5ba);--fg3:light-dark(#8a8a90,#7f7f86);--line:light-dark(#e6e6e8,#26262a);--blue:light-dark(#2563eb,#60a5fa);--orange:light-dark(#b91c1c,#f87171);--faint:light-dark(#cfcfd3,#3a3a40);--soft:light-dark(#d9d9dc,#3a3a40);--sh1:0 1px 2px light-dark(rgba(11,11,12,.12),rgba(0,0,0,.5));--sh2:0 8px 24px light-dark(rgba(11,11,12,.14),rgba(0,0,0,.55));--lab:min(300px,36%)}
+
+*{box-sizing:border-box;min-width:0}
+.wroot{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Geist",Inter,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+.mono{font-family:"Geist Mono","JetBrains Mono",Consolas,monospace;font-variant-numeric:tabular-nums}
+.band{padding:clamp(16px,2.6vw,30px) max(4vw,16px)}
+.top{background:var(--bg);padding-bottom:14px}
+.wroot h1{margin:0;font-size:22px;line-height:1.25;font-weight:600;letter-spacing:-.02em}
+.stamp{font-size:clamp(20px,2.8vw,28px);font-weight:600;color:var(--ink);margin-top:6px;letter-spacing:-.01em}
+.lat{font-size:14px;color:var(--mute);margin-top:4px}
+.mode{display:inline-block;font-size:12px;padding:2px 8px;border:1px solid var(--faint);border-radius:999px;color:var(--mute);font-weight:400;letter-spacing:0;margin-left:8px;vertical-align:middle}
+button{font:inherit;font-size:14px;min-height:44px;padding:0 14px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;border-radius:6px}
+button:hover{border-color:var(--faint);background:var(--hover)}
+.grp[role=group]{background:var(--rail);border:1px solid var(--line);border-radius:8px;padding:3px;gap:2px}
+.grp[role=group] button{border:0;background:transparent;color:var(--mute);border-radius:5px;min-height:38px}
+.grp[role=group] button:hover{background:var(--hover);color:var(--ink)}
+.grp[role=group] button[aria-pressed=true]{background:var(--bg);color:var(--ink);font-weight:600;box-shadow:var(--sh1)}
+button[aria-pressed=true]{font-weight:600}
+button.pri{background:var(--ink);border-color:var(--ink);color:var(--inkfg);font-weight:600;min-width:92px}
+button.pri:hover{background:var(--ink);opacity:.88}
+button:focus-visible,input:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+
+.bar{position:sticky;top:0;z-index:10;background:var(--rail);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:10px max(4vw,16px) 0;box-shadow:var(--sh1)}
+.ctl{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
+.grp{display:flex;gap:4px;flex-wrap:wrap}
+.clock{font-size:clamp(24px,3.2vw,36px);font-weight:600;line-height:44px;white-space:nowrap}
+.clock small{font-size:14px;font-weight:400;color:var(--mute);margin-left:8px}
+#scrub{flex:1 1 220px;height:32px;accent-color:var(--ink)}
+.legend{display:grid;gap:6px;font-size:14px;margin:0}
+.legend i{display:inline-block;width:18px;height:10px;margin-right:8px;vertical-align:middle}
+.axis{position:relative;height:24px;margin-left:var(--lab);margin-top:6px}
+.axis span{position:absolute;top:3px;transform:translateX(-50%);font-size:11px;color:var(--fg3);white-space:nowrap}
+.axis span.now{color:var(--blue);font-weight:600}
+
+#tl{position:relative;padding:0 max(4vw,16px) 40px;overflow-anchor:none}
+.r{display:grid;grid-template-columns:var(--lab) minmax(0,1fr);align-items:center;border-bottom:1px solid var(--line);height:54px;background:var(--bg)}
+.ghost{z-index:1}
+.r.o{border-top:1px solid var(--faint);background:var(--rail)}
+.r.q .nm{color:var(--mute)}
+.nm{padding:4px 12px 4px 0;font-size:15px;line-height:1.3;white-space:nowrap;overflow:hidden;position:relative;align-self:stretch;display:flex;flex-direction:column;justify-content:center}
+.nt{overflow:hidden;text-overflow:ellipsis}
+.tg{position:absolute;width:0;border-left:1px solid var(--fg3)}
+.tgh{position:absolute;top:50%;height:0;border-top:1px solid var(--fg3)}
+.nm b{font-weight:600}
+.nm .lb{display:block;font-size:13px;color:var(--mute);overflow:hidden;text-overflow:ellipsis}
+.nm .lb.req{color:var(--ink)}
+.mk{display:inline-block;width:10px;height:10px;margin-right:7px;vertical-align:1px}
+.working{background:var(--blue)}.asking{background:var(--orange)}.silent{border:2px dashed var(--blue)}.idle{background:var(--ink)}.none{border:1px solid var(--faint)}
+.nm .mk.idle{background:transparent;border:2px solid var(--mute)}
+.tr{position:relative;height:44px;overflow:hidden}
+.tr>*{position:absolute}
+.base{top:21px;height:2px;background:var(--line)}
+.sg{top:13px;height:18px}
+.sg.w{background:var(--blue)}.sg.a{background:var(--orange)}
+.sg.qt{background:repeating-linear-gradient(45deg,var(--blue) 0 3px,transparent 3px 7px)}
+.wait{top:21px;height:0;border-top:2px dotted var(--mute)}
+.wait.pend{border-top:2px dashed var(--orange)}
+.gv{top:3px;width:0;height:0;margin-left:-6px;border:6px solid transparent;border-top:9px solid var(--ink);border-bottom:0}
+.rq{top:8px;width:2px;height:28px;margin-left:-1px;background:var(--ink)}
+.nowl{top:0;bottom:0;width:0;border-left:2px solid var(--blue);opacity:.55}
+.tk{top:0;bottom:0;width:0;border-left:1px solid var(--line)}
+.fold{display:block;height:44px;margin:5px 0;border-style:dashed;color:var(--mute)}
+.ask{max-width:640px;margin:28px 0;padding:24px;border:1px solid var(--line);border-radius:12px;background:var(--bg);box-shadow:var(--sh1)}
+.ask h2{margin:0 0 8px;font-size:26px;line-height:1.15}
+.ask p{margin:0 0 16px;font-size:16px}.ask .mute{color:var(--mute);margin:12px 0 0}
+button.big{font-size:20px;min-height:60px;padding:0 28px}
+.gh{font-size:14px;font-weight:600;color:var(--ink);height:40px;padding:15px 0 0;border-top:1px solid var(--faint)}
+.empty{color:var(--mute);padding:12px 0}
+.flash{animation:fl 1.2s ease-out}@keyframes fl{from{background:light-dark(#dbeafe,#172554)}to{background:transparent}}
+@media(prefers-reduced-motion:reduce){.flash{animation:none}}
+
+#lists{padding-top:0}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 36px}
+.hd{font-size:14px;font-weight:600;color:var(--ink);padding:16px 0 6px;border-bottom:1px solid var(--faint)}
+.hd.end{color:var(--ink)}
+.row{display:grid;grid-template-columns:12px minmax(0,1fr) auto;column-gap:10px;align-items:baseline;padding:7px 0;border-bottom:1px solid var(--line)}
+.row .mk{display:block;width:11px;height:11px;margin:0}
+.row b{font-weight:600}.row .d{color:var(--mute);font-size:14px}
+.t{font-size:13px;color:var(--mute);white-space:nowrap}
+.log{font-size:12px;color:var(--mute);max-height:180px;overflow:auto;border-top:1px solid var(--line);margin-top:20px;padding-top:6px}
+[hidden]{display:none!important}
+
+.tip{position:fixed;z-index:50;width:min(340px,calc(100vw - 32px));background:var(--bg);color:var(--ink);border:1px solid var(--faint);border-radius:12px;padding:14px 16px 12px;box-shadow:var(--sh2);transition:opacity .2s,top .3s,left .3s}
+.tip h3{margin:0 0 6px;font-size:17px}.tip p{margin:0 0 10px;font-size:14px}
+.tip .ft{display:flex;align-items:center;gap:6px}.tip .ft span{flex:1;font-size:13px;color:var(--mute)}
+.tip .ar{position:absolute;width:14px;height:14px;background:var(--bg);border:1px solid var(--faint);border-width:0;transform:rotate(45deg)}
+.tut-on{outline:2px solid var(--ink)!important;outline-offset:3px;position:relative;z-index:20}
+@media(max-width:760px){.bar button{padding:0 10px}.clock{font-size:24px}#scrub{flex-basis:100%}.cols{grid-template-columns:minmax(0,1fr)}.wroot{--lab:42%}.nm{font-size:14px}.nm .lb{font-size:12px}h1{font-size:26px}}
+</style>
+
+<div class="band top">
+  <h1>Who is working now <span class="mode" id="mode">connecting…</span></h1>
+  <div class="stamp mono" id="stamp">last change received: waiting for the first one</div>
+  <div class="lat" id="lat"></div>
+  <div id="act" style="margin-top:10px"></div>
+</div>
+<div class="bar" id="bar">
+  <div class="ctl">
+    <div class="grp" role="group" aria-label="View" id="views"><button type="button" id="vT" aria-pressed="true">Timeline</button><button type="button" id="vL" aria-pressed="false">Lists</button><button type="button" id="tut">Tutorial</button></div>
+    <span class="clock mono" id="clock">--:--:--</span>
+    <span class="tlc grp" id="pl"><button type="button" class="pri" id="play">Play</button><button type="button" id="live" aria-pressed="true">Live</button></span>
+    <input class="tlc" id="scrub" type="range" min="0" max="1" step="1000" value="1" aria-label="Clock: drag to look back">
+    <div class="tlc grp" role="group" aria-label="Playback speed" id="spd"></div>
+    <div class="tlc grp" role="group" aria-label="Zoom" id="zoom"></div>
+  </div>
+  <div class="tlc axis mono" id="axis"></div>
+</div>
+<div id="tl" role="list" aria-label="Agents on a timeline"></div>
+<div class="band" id="lists" hidden>
+  <div class="cols">
+    <div><div class="hd" id="h1">Working now</div><div id="live-list"></div></div>
+    <div><div class="hd end" id="h2">Turn ended in the last hour</div><div id="done"></div></div>
+  </div>
+  <div class="log mono" id="log" aria-label="Change log"></div>
+</div>
+<script>
+{
+const $ = (id) => root.getElementById(id);
+const fmt = (t) => { const d = new Date(t); return d.toLocaleTimeString("en-GB", { hour12: false }) + "." + String(d.getMilliseconds()).padStart(3, "0"); };
+const hm = (t) => new Date(t).toLocaleTimeString("en-GB", { hour12: false, hour: "2-digit", minute: "2-digit" });
+const hms = (t) => new Date(t).toLocaleTimeString("en-GB", { hour12: false });
+const dur = (ms) => { const s = Math.max(0, Math.round(ms / 1000)); if (s < 60) return s + " s"; const m = Math.floor(s / 60); if (m < 90) return m + " min " + String(s % 60).padStart(2, "0") + " s"; return (m / 60).toFixed(1) + " h"; };
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const name = (t) => String(t || "?").replace(/^(Godel|Gödel) - /, "");
+const store = { get(k, d) { try { const v = localStorage.getItem("las." + k); return v == null ? d : JSON.parse(v); } catch { return d; } }, set(k, v) { try { localStorage.setItem("las." + k, JSON.stringify(v)); } catch {} } };
+let ti = -1, tip = null, tgt = null;
+let doc = null, recvAt = 0, prevStates = new Map(), TL = [], askCard = null;
+
+// ---------- lists view (as before) ----------
+function row(x, flash) {
+  const r = el("div", "row" + (flash ? " flash" : ""));
+  r.appendChild(el("span", "mk " + (x.state || "idle")));
+  const m = el("span"); m.appendChild(el("b", "", x.title || "?"));
+  const what = x.state === "idle" ? (x.recap || "") : ((x.step ? "step " + x.step + ": " : "") + (x.doing || ""));
+  if (what) { m.appendChild(document.createTextNode(" · ")); m.appendChild(el("span", "d", what)); }
+  r.appendChild(m);
+  const t = el("span", "t mono"); t.dataset.since = x.since || 0; t.dataset.state = x.state; t.dataset.last = x.last || 0; r.appendChild(t);
+  return r;
+}
+function tick() {
+  const now = Date.now();
+  for (const t of root.querySelectorAll(".t")) {
+    const st = t.dataset.state, since = +t.dataset.since, last = +t.dataset.last;
+    t.textContent = st === "idle" ? "ended " + hm(since) : st === "silent" ? "quiet " + dur(now - last) : (st === "asking" ? "asking " : "") + dur(now - since);
+  }
+}
+function render(listOnly) {
+  if (!doc) return;
+  const ss = Array.isArray(doc.sessions) ? doc.sessions : [];
+  const now = Date.now();
+  const live = ss.filter((x) => x.state !== "idle"), done = ss.filter((x) => x.state === "idle" && now - (x.last || 0) < 3600e3).slice(0, 12);
+  const flash = (x) => prevStates.size && prevStates.get(x.id) !== x.state;
+  $("live-list").replaceChildren(...(live.length ? live.map((x) => row(x, flash(x))) : [el("div", "empty", "nobody")]));
+  $("done").replaceChildren(...done.map((x) => row(x, flash(x))));
+  $("h1").textContent = "Working now · " + live.length; $("h2").textContent = "Turn ended in the last hour · " + done.length;
+  for (const x of ss) if (prevStates.size && prevStates.get(x.id) !== x.state) flashUntil.set(x.id, Date.now() + 1200);
+  prevStates = new Map(ss.map((x) => [x.id, x.state]));
+  drawTL();
+  if (listOnly) { tick(); return; }
+  const isChange = (doc.changed || []).length > 0;
+  if (!isChange) { $("stamp").textContent = "loaded " + fmt(recvAt) + ", waiting for the next change"; $("lat").textContent = "snapshot taken on the PC " + fmt(doc.detected || recvAt); tick(); return; }
+  $("stamp").textContent = "last change received " + fmt(recvAt);
+  const lat = recvAt - (doc.detected || recvAt);
+  const what = (doc.changed || []).map((c) => c.title + ": " + c.from + " → " + c.to).join("; ");
+  $("lat").textContent = "detected on the PC " + fmt(doc.detected || recvAt) + " → shown here " + fmt(recvAt) + " = " + lat.toLocaleString("en") + " ms" + (doc.via ? " (via " + doc.via + ")" : "") + (what ? " · " + what : "");
+  $("log").prepend(el("div", "", fmt(recvAt) + "  " + lat + " ms  " + (doc.via || "") + "  " + (what || "(snapshot)")));
+  tick();
+}
+
+// ---------- timeline view ----------
+const ZOOMS = [["15 min", 15], ["30 min", 30], ["1 h", 60], ["3 h", 180], ["Day", 0]];
+const SPEEDS = [1, 10, 60];
+const st = { T: null, W: store.get("zoom", 60), playing: false, speed: store.get("speed", 10), tail: store.get("tail", false) };
+let lastFrame = 0;
+function stateAt(s, u) { let v = null; for (const h of s.hist || []) { if (h[0] > u) break; v = h[1]; } return v; }
+function dayStart() { let m = Infinity; for (const s of TL) if (s.first && s.first < m) m = s.first; return m === Infinity ? Date.now() - 3600e3 : m; }
+function windowAt(u) {
+  const W = st.W ? st.W * 60e3 : Math.max(30 * 60e3, u - dayStart() + 5 * 60e3);
+  const a = u - W * 0.93; return [a, a + W];
+}
+function niceStep(W) { const n = Math.max(2, Math.min(8, Math.floor(($("axis").clientWidth || 600) / 64))), m = W / 60e3; for (const s of [1, 2, 5, 10, 15, 30, 60, 120]) if (m / s <= n) return s * 60e3; return 240 * 60e3; }
+// what to draw for one session up to time u, inside window [a, b]
+function bars(s, u, a, b, tr) {
+  const X = (t) => ((Math.min(Math.max(t, a), b) - a) / (b - a) * 100).toFixed(3) + "%";
+  const W = (p, q) => ((Math.min(q, b) - Math.max(p, a)) / (b - a) * 100).toFixed(3) + "%";
+  const add = (cls, p, q) => { if (q <= a || p >= b || q <= p) return; const e = el("span", cls); e.style.left = X(p); e.style.width = W(p, q); tr.appendChild(e); };
+  const first = s.first || u;
+  add("base", first, u);
+  const H = (s.hist || []).filter((h) => h[0] <= u);
+  for (let i = 0; i < H.length; i++) {
+    const p = H[i][0], q = i + 1 < H.length ? H[i + 1][0] : u, k = H[i][1];
+    if (k === "working") add("sg w", p, q); else if (k === "asking") add("sg a", p, q);
+  }
+  for (const g of s.gaps || []) if (g[0] < u) add("sg qt", g[0], Math.min(g[1], u));
+  const last = H.length ? H[H.length - 1] : null;
+  const lastLine = Math.min(u, s.last || u);
+  if (last && last[1] !== "idle" && u - lastLine > 10 * 60e3 && (s.last || 0) <= u) add("sg qt", lastLine + 10 * 60e3 * 0, u);
+  if (s.given && s.given < first) add("wait", s.given, first);
+  if (s.given && s.given >= a && s.given <= b) { const g = el("span", "gv"); g.style.left = X(s.given); g.title = "task given " + hm(s.given); tr.appendChild(g); }
+}
+const TOP = 10, IND = 16;
+function pendingOf(o, u) {
+  const pending = [];
+  for (const r of o.reqs || []) {
+    if (r.t > u) continue;
+    const got = TL.some((s) => s.group === o.id && s.given === r.t && s.first <= u);
+    const ended = (o.hist || []).some((h) => h[0] > r.t + 1000 && h[0] <= u && h[1] === "idle");
+    if (!got && !ended) pending.push(r);
+  }
+  return pending.sort((p, q) => q.t - p.t);
+}
+function layout(u) {
+  // one tree: every session under the session that started or forked it (derive.js: "derived-from" line, or the
+  // parent's lines a fork repeats). Newest first at every level: a session's place is the newest start in its branch,
+  // so a parent rises with its newest child. Start times only, never state, so finishing moves nothing.
+  // Every session with a turn open or active in the last hour, the TOP newest, and their ancestors stay visible; the rest fold into the long tail.
+  const live = TL.filter((s) => s.first && s.first <= u);
+  const byId = new Map(live.map((s) => [s.id, s])), kids = new Map(), roots = [];
+  for (const s of live) { const p = s.parent && s.parent !== s.id ? byId.get(s.parent) : null; if (p) { if (!kids.has(p.id)) kids.set(p.id, []); kids.get(p.id).push(s); } else roots.push(s); }
+  const key = new Map();
+  const k = (s, d = 0) => { if (key.has(s.id)) return key.get(s.id); key.set(s.id, s.first); let m = s.first; if (d < 30) for (const c of kids.get(s.id) || []) m = Math.max(m, k(c, d + 1)); key.set(s.id, m); return m; };
+  const cmp = (p, q) => k(q) - k(p) || q.first - p.first || p.id.localeCompare(q.id);
+  const vis = new Set();
+  const keep = [...live].sort((p, q) => q.first - p.first || p.id.localeCompare(q.id)).filter((s, i) => i < TOP || /^(working|asking)$/.test(stateAt(s, u) || "") || (s.hist || []).some((h) => h[0] <= u && h[0] > u - 3600e3));
+  for (const s of keep) { let x = s, n = 0; while (x && !vis.has(x.id) && n++ < 30) { vis.add(x.id); x = x.parent ? byId.get(x.parent) : null; } }
+  const rows = [], done = new Set();
+  const walk = (s, depth, guides, last) => {
+    if (done.has(s.id)) return; done.add(s.id);
+    const cs = (kids.get(s.id) || []).slice().sort(cmp);
+    rows.push({ s, depth, guides, last, kids: cs.length > 0, pending: s.orch ? pendingOf(s, u) : [], hide: !vis.has(s.id) });
+    cs.forEach((c, i) => walk(c, depth + 1, depth ? guides.concat(!last) : [], i === cs.length - 1));
+  };
+  roots.sort(cmp).forEach((r) => walk(r, 0, [], true));
+  for (const s of live) if (!done.has(s.id)) walk(s, 0, [], true); // a parent loop (should not happen): still show it
+  return { rows, tail: live.length - vis.size, byId };
+}
+// tree guides in the name column: thin hairlines, an elbow into each child, a line down past siblings still to come
+function guides(c, r) {
+  const ln = (x, top, bottom) => { const g = el("span", "tg"); g.style.left = x + "px"; g.style.top = top; g.style.bottom = bottom; c.appendChild(g); };
+  const D = Math.min(r.depth, 8);
+  r.guides.slice(0, D - 1).forEach((on, j) => { if (on) ln(j * IND + 5, "0", "-1px"); });
+  if (D > 0) {
+    const x = (D - 1) * IND + 5;
+    ln(x, "0", r.last ? "50%" : "-1px");
+    const h = el("span", "tgh"); h.style.left = x + "px"; h.style.width = (IND - 7) + "px"; c.appendChild(h);
+  }
+  if (r.kids) ln(D * IND + 5, "50%", "-1px");
+}
+function nameCell(s, u, label, isOrch, r) {
+  const c = el("div", "nm");
+  const k = stateAt(s, u) || "none";
+  const quiet = k === "working" && u - Math.min(u, s.last || u) > 10 * 60e3;
+  if (r) { c.style.paddingLeft = Math.min(r.depth, 8) * IND + "px"; guides(c, r); }
+  const top = el("div", "nt");
+  top.appendChild(el("span", "mk " + (quiet ? "silent" : k)));
+  top.appendChild(el("b", "", name(s.title)));
+  c.appendChild(top);
+  if (label != null && label !== "") c.appendChild(el("span", "lb" + (isOrch ? "" : " req"), label));
+  c.title = name(s.title) + (label ? "\n" + label : "");
+  return c;
+}
+// keyed rows: each row element lives as long as its agent is shown; moves animate (FLIP, 1 s), new rows fade in,
+// rows that leave (into the long tail) fade out where they were.
+const rowEls = new Map(), flashUntil = new Map();
+const RM = matchMedia("(prefers-reduced-motion: reduce)");
+const MOVE = { duration: 1000, easing: "cubic-bezier(.2,.8,.2,1)" }; // LiMA's easing, stretched to the 1 s the user asked for
+let lastSeen = new Set();
+function ghost(tl, e, top) {
+  const g = e.cloneNode(true), tr = tl.getBoundingClientRect(), r = e.getBoundingClientRect();
+  g.classList.add("ghost"); g.removeAttribute("data-k"); g.removeAttribute("role"); g.setAttribute("aria-hidden", "true");
+  Object.assign(g.style, { position: "absolute", top: top + "px", left: (r.left - tr.left) + "px", width: r.width + "px", pointerEvents: "none", margin: 0 });
+  tl.appendChild(g);
+  g.animate([{ opacity: 1 }, { opacity: 0 }], MOVE).onfinish = () => g.remove();
+  setTimeout(() => g.remove(), 1100); // also when animations are paused (window in the background)
+}
+function drawTL() {
+  if ($("tl").hidden) return;
+  const now = Date.now(), u = st.T == null ? now : st.T;
+  const [a, b] = windowAt(u);
+  // axis
+  const step = niceStep(b - a), ax = [];
+  for (let t = Math.ceil(a / step) * step; t <= b; t += step) { const s = el("span", "", hm(t)); s.style.left = ((t - a) / (b - a) * 100) + "%"; ax.push(s); }
+  $("axis").replaceChildren(...ax);
+  $("clock").replaceChildren(document.createTextNode(hms(u)), el("small", "", st.T == null ? "live" : "looking back " + dur(now - u)));
+  const sc = $("scrub"); sc.min = Math.floor(dayStart()); sc.max = now; if (root.activeElement !== sc) sc.value = u;
+  $("live").setAttribute("aria-pressed", String(st.T == null)); $("play").textContent = st.playing ? "Pause" : "Play";
+  const tl = $("tl");
+  if (askCard) { rowEls.clear(); if (!tl.contains(askCard)) tl.replaceChildren(askCard); return; }
+  if (!TL.length) { rowEls.clear(); if (!tl.querySelector(".empty")) tl.replaceChildren(el("div", "empty", "waiting for the timeline from the PC…")); return; }
+  const ticks = []; for (let t = Math.ceil(a / step) * step; t <= b; t += step) ticks.push((t - a) / (b - a) * 100);
+  const byId = new Map(((doc && doc.sessions) || []).map((x) => [x.id, x]));
+  const titleOf = new Map(TL.map((s) => [s.id, s.title]));
+  const track = () => { const tr = el("div", "tr"); for (const p of ticks) { const k = el("span", "tk"); k.style.left = p + "%"; tr.appendChild(k); } return tr; };
+  const finish = (tr) => { const n = el("span", "nowl"); n.style.left = ((u - a) / (b - a) * 100) + "%"; tr.appendChild(n); return tr; };
+  const want = [], order = [];
+  const put = (key, tag, cls, fill) => {
+    let r = rowEls.get(key);
+    if (!r) { r = el(tag); r.dataset.k = key; if (tag === "div") r.setAttribute("role", "listitem"); rowEls.set(key, r); }
+    const fl = (flashUntil.get(key) || 0) > now;
+    const c = cls + (fl ? " flash" : ""); if (r.className !== c) r.className = c;
+    fill(r); want.push(r); order.push(key);
+  };
+  const L = layout(u);
+  const n = L.rows.length;
+  put("h:agents", "div", "gh", (h) => { const t = "Sessions · newest first · each under the session that started or forked it"; if (h.textContent !== t) h.textContent = t; });
+  for (const R of L.rows) {
+    if (R.hide && !st.tail) continue;
+    const s = R.s;
+    if (s.orch) {
+      const o = s, rs = (o.reqs || []).filter((q) => q.t <= u), lastReq = rs[rs.length - 1];
+      put(o.id, "div", "r o", (r) => {
+        const tr = track(); bars(o, u, a, b, tr);
+        for (const q of rs) if (q.t >= a && q.t <= b) { const m = el("span", "rq"); m.style.left = ((q.t - a) / (b - a) * 100) + "%"; m.title = hm(q.t) + " " + (q.label || "request, not labelled yet"); tr.appendChild(m); }
+        r.replaceChildren(nameCell(o, u, lastReq ? "latest request: " + (lastReq.label || "not labelled yet") + " · " + hm(lastReq.t) : "", true, R), finish(tr));
+      });
+      R.pending.forEach((q, i) => put("req:" + o.id + ":" + q.t, "div", "r q", (p) => {
+        const c = el("div", "nm"); guides(c, { depth: R.depth + 1, guides: R.depth ? R.guides.concat(!R.last) : [], last: !R.kids && i === R.pending.length - 1, kids: false });
+        c.style.paddingLeft = Math.min(R.depth + 1, 8) * IND + "px";
+        const t0 = el("div", "nt"); t0.appendChild(el("span", "mk none")); t0.appendChild(el("b", "", "No agent yet")); c.appendChild(t0); c.appendChild(el("span", "lb req", (q.label || "request, not labelled yet") + " · given " + hm(q.t)));
+        const t2 = track(); bars({ first: q.t, given: q.t, hist: [] }, u, a, b, t2);
+        const w = el("span", "wait pend"); w.style.left = ((Math.max(q.t, a) - a) / (b - a) * 100) + "%"; w.style.width = ((u - Math.max(q.t, a)) / (b - a) * 100) + "%"; t2.appendChild(w);
+        p.replaceChildren(c, finish(t2));
+      }));
+      continue;
+    }
+    put(s.id, "div", "r a", (r) => {
+      const how = s.parent && L.byId.has(s.parent) ? (s.via === "fork" ? "forked " : "started ") + hm(s.first) : "";
+      const lb = s.label || "";
+      r.replaceChildren(nameCell(s, u, [how, lb].filter(Boolean).join(" · "), false, R), finish((() => { const tr = track(); bars(s, u, a, b, tr); return tr; })()));
+      const x = byId.get(s.id); r.title = x && st.T == null && x.state !== "idle" ? (x.step ? "step " + x.step + ": " : "") + (x.doing || "") : "";
+    });
+  }
+  if (L.tail) put("fold", "button", "fold", (f) => {
+    f.type = "button"; f.id = "fold";
+    const t = st.tail ? "Hide the " + L.tail + " older " + (L.tail === 1 ? "session" : "sessions") : L.tail + " older " + (L.tail === 1 ? "session" : "sessions") + ": show";
+    if (f.textContent !== t) f.textContent = t;
+    f.setAttribute("aria-expanded", String(!!st.tail));
+    f.onclick = () => { st.tail = !st.tail; store.set("tail", st.tail); drawTL(); };
+  });
+  // apply: move only what is out of place (keeps focus), animate every row whose position changed
+  const cur = [...tl.children].filter((e) => !e.classList.contains("ghost"));
+  const same = cur.length === want.length && cur.every((e, i) => e === want[i]);
+  if (!same) {
+    const anim = !RM.matches && cur.length > 0 && cur.every((e) => e.dataset.k);
+    const tlTop = tl.getBoundingClientRect().top, keep = new Set(want), before = new Map();
+    if (anim) for (const e of cur) before.set(e, e.getBoundingClientRect().top);
+    for (const e of cur) if (!keep.has(e)) { if (anim) ghost(tl, e, before.get(e) - tlTop); e.remove(); if (e.dataset.k) rowEls.delete(e.dataset.k); }
+    let ref = tl.firstChild;
+    for (const e of want) { if (e === ref) { ref = ref.nextSibling; continue; } tl.insertBefore(e, ref); }
+    if (anim) for (const e of want) {
+      const old = before.get(e);
+      if (old == null) { e.animate([{ opacity: 0 }, { opacity: 1 }], MOVE); continue; }
+      for (const x of e.getAnimations()) if (x.id === "move") x.cancel();
+      const dy = old - e.getBoundingClientRect().top;
+      if (Math.abs(dy) > 0.5) e.animate([{ transform: "translateY(" + dy + "px)" }, { transform: "none" }], MOVE).id = "move";
+    }
+  }
+  if (tip) { const n = tutTarget(ti); if (n && n !== tgt) { if (tgt) tgt.classList.remove("tut-on"); tgt = n; } if (tgt) tgt.classList.add("tut-on"); tutPlace(); } // rows are redrawn: follow the target
+  window.__tlOrder = order;
+}
+function setLive() { st.T = null; st.playing = false; drawTL(); }
+$("live").onclick = setLive;
+$("play").onclick = () => {
+  if (st.playing) { st.playing = false; drawTL(); return; }
+  if (st.T == null) st.T = Math.max(dayStart(), Date.now() - (st.W || 60) * 60e3);
+  st.playing = true; lastFrame = performance.now(); drawTL();
+};
+const onScrub = (e) => { const v = +e.target.value; st.playing = false; st.T = v >= Date.now() - 2000 ? null : v; drawTL(); };
+$("scrub").oninput = onScrub; $("scrub").onchange = onScrub;
+$("spd").replaceChildren(...SPEEDS.map((v) => { const b = el("button", "", v + "×"); b.type = "button"; b.setAttribute("aria-pressed", String(st.speed === v)); b.onclick = () => { st.speed = v; store.set("speed", v); for (const x of $("spd").children) x.setAttribute("aria-pressed", String(x === b)); }; return b; }));
+$("zoom").replaceChildren(...ZOOMS.map(([l, v]) => { const b = el("button", "", l); b.type = "button"; b.setAttribute("aria-pressed", String(st.W === v)); b.onclick = () => { st.W = v; store.set("zoom", v); for (const x of $("zoom").children) x.setAttribute("aria-pressed", String(x === b)); drawTL(); }; return b; }));
+function setView(v) {
+  const t = v !== "lists";
+  $("tl").hidden = !t; $("lists").hidden = t;
+  for (const e of root.querySelectorAll(".tlc")) e.hidden = !t;
+  $("vT").setAttribute("aria-pressed", String(t)); $("vL").setAttribute("aria-pressed", String(!t));
+  try {
+  if (location.hash !== (t ? "" : "#lists") && !(t && location.hash === "#timeline")) history.replaceState(null, "", t ? location.pathname + location.search : "#lists");
+  } catch {}
+  drawTL();
+}
+$("vT").onclick = () => setView("timeline"); $("vL").onclick = () => setView("lists");
+
+setView("timeline");
+// ---------- tutorial: short popups pointing at each part ----------
+const LEG = '<div class="legend"><span><i class="working"></i>working (a turn is open)</span><span><i class="asking"></i>asked you a question</span><span><i style="background:repeating-linear-gradient(45deg,var(--blue) 0 3px,transparent 3px 7px)"></i>turn open, log quiet 10+ min</span><span><i style="height:2px;background:var(--line)"></i>idle: turn ended</span><span><i style="height:0;border-top:2px dotted var(--mute)"></i>task given, agent not started yet</span><span><i style="width:0;height:0;border:6px solid transparent;border-top:9px solid var(--ink);border-bottom:0;margin-left:3px;margin-right:11px"></i>task given</span><span><i style="width:2px;height:14px;background:var(--ink);margin-left:8px;margin-right:16px"></i>a request of yours (orchestrator rows)</span></div>';
+const TUT = [
+  ["#stamp", "Last change received", "When the newest change in any agent's state reached this window. The line under it: how long it took from the log on the PC to here."],
+  ["#mode", "Where it comes from", "Read automatically from the agents' Claude Code session logs on this PC by board/live/derive.js. Nothing is typed by hand."],
+  ["#views", "Timeline or Lists", "Timeline: one bar per agent over time. Lists: who is working now, and whose turn ended in the last hour."],
+  ["#clock", "The clock", "The moment the rows show: live, or how far back you are looking."],
+  ["#pl", "Play and Live", "Play replays from the start of the window at the chosen speed. Live jumps back to now."],
+  ["#scrub", "Look back", "Drag to any moment of today."],
+  ["#spd", "Replay speed", "1×, 10× or 60× real time."],
+  ["#zoom", "Time window", "How much time the bars span, from 15 minutes to the whole day."],
+  ["#tl .r.o:not(.ghost)", "Orchestrators", "Sessions that hand out the work (Exec, Orchestrator) have a shaded row. Under the name: your latest request to it."],
+  ["#tl .r.a:not(.ghost)", "Sessions, newest first", "One tree: each session sits under the session that started or forked it, joined by a thin line. Newest first at every level, so a parent rises with its newest child; finishing moves nothing. Every session active in the last hour, the ten newest, and their parents stay shown. A fork's bar starts at the fork, not at its parent's history."],
+  ["#tl .r.a:not(.ghost) .tr", "Reading a bar", LEG],
+  ["#fold", "Long tail", "Older sessions fold in here. Click to show or hide them."],
+  ["#tut", "That's all", "Press Tutorial to see this again."],
+];
+function tutTarget(i) { const e = root.querySelector(TUT[i][0]); return e && e.offsetParent !== null ? e : null; }
+function tutPlace() {
+  if (!tip || !tgt) return;
+  const r = tgt.getBoundingClientRect(), w = tip.offsetWidth, h = tip.offsetHeight, ar = tip.querySelector(".ar");
+  const below = r.bottom + 14 + h < innerHeight - 8 || r.top - 14 - h < 8;
+  const top = below ? Math.min(r.bottom + 14, innerHeight - h - 8) : r.top - 14 - h;
+  const cx = Math.max(r.left + 12, Math.min(r.left + Math.min(r.width, 400) / 2, r.right - 12));
+  const left = Math.max(16, Math.min(cx - w / 2, innerWidth - w - 16));
+  tip.style.top = Math.max(8, top) + "px"; tip.style.left = left + "px";
+  ar.style.left = Math.max(10, Math.min(cx - left - 7, w - 24)) + "px";
+  ar.style.top = below ? "-9px" : ""; ar.style.bottom = below ? "" : "-9px";
+  ar.style.borderWidth = below ? "1px 0 0 1px" : "0 1px 1px 0";
+}
+function tutShow(i, dir) {
+  while (i >= 0 && i < TUT.length && !tutTarget(i)) i += dir;
+  if (tgt) tgt.classList.remove("tut-on");
+  if (i < 0 || i >= TUT.length) return tutEnd();
+  ti = i; tgt = tutTarget(i);
+  if (!tip) { tip = el("div", "tip"); tip.setAttribute("role", "dialog"); tip.setAttribute("aria-live", "polite"); root.querySelector(".wroot").appendChild(tip); }
+  const [, h, t] = TUT[i];
+  tip.innerHTML = '<div class="ar"></div><h3></h3>' + (t.startsWith("<") ? t : "<p></p>") + '<div class="ft"><span></span><button type="button" data-a="-1">Back</button><button type="button" class="pri" data-a="1">Next</button><button type="button" data-a="0" aria-label="Close the tutorial">✕</button></div>';
+  tip.querySelector("h3").textContent = h; if (!t.startsWith("<")) tip.querySelector("p").textContent = t;
+  tip.querySelector(".ft span").textContent = (i + 1) + " / " + TUT.length;
+  tip.querySelector('[data-a="-1"]').disabled = i === 0;
+  if (i === TUT.length - 1) tip.querySelector('[data-a="1"]').textContent = "Done";
+  for (const b of tip.querySelectorAll("button")) b.onclick = () => { const a = +b.dataset.a; a ? tutShow(ti + a, a) : tutEnd(); };
+  tgt.classList.add("tut-on");
+  if (!tgt.closest("#bar") && !tgt.closest(".top")) tgt.scrollIntoView({ block: "center", behavior: RM.matches ? "auto" : "smooth" });
+  tutPlace(); tip.querySelector(".pri").focus({ preventScroll: true });
+}
+function tutEnd() { if (tgt) tgt.classList.remove("tut-on"); if (tip) tip.remove(); tip = tgt = null; ti = -1; }
+$("tut").onclick = () => { if (tip) return tutEnd(); if ($("tl").hidden) setView("timeline"); tutShow(0, 1); };
+addEventListener("scroll", tutPlace, { passive: true }); addEventListener("resize", tutPlace);
+root.addEventListener("keydown", (e) => { if (!tip) return; if (e.key === "Escape") tutEnd(); else if (e.key === "ArrowRight") tutShow(ti + 1, 1); else if (e.key === "ArrowLeft") tutShow(ti - 1, -1); });
+// playback steps by real elapsed time, so a throttled background window still keeps the right pace
+setInterval(() => {
+  const ts = performance.now(), dt = ts - lastFrame; lastFrame = ts;
+  if (!st.playing) return;
+  st.T += dt * st.speed;
+  if (st.T >= Date.now()) { st.T = null; st.playing = false; }
+  drawTL();
+}, 100);
+setInterval(() => { tick(); if (!st.playing) drawTL(); }, 1000);
+
+// ---------- data ----------
+let seenTop = null; const loadAt = Date.now();
+// a snapshot with no state change (only the order or a timeline detail moved) updates the rows but keeps the last-change stamp
+function show(d, via) { const key = d.detected + "|" + JSON.stringify(d.changed || []); if ((key === seenTop || !(d.changed || []).length) && doc) { doc = Object.assign({}, doc, { sessions: d.sessions }); render(true); return; } if ((d.detected || 0) < loadAt - 30000) d = Object.assign({}, d, { changed: [] }); seenTop = key; doc = d; recvAt = Date.now(); if (via && !doc.via) doc = Object.assign({}, doc, { via }); render(); }
+// browser: the timeline doc is written at most once a minute; bring it up to date with the newer per-session states
+let tlDoc = null;
+function mergeTL() {
+  if (!tlDoc) return;
+  const cur = new Map((((doc && doc.sessions) || [])).map((x) => [x.id, x]));
+  TL = (tlDoc.tl || []).map((s) => {
+    const x = cur.get(s.id); if (!x) return s;
+    const H = (s.hist || []).slice(), L = H[H.length - 1];
+    if (!L || L[1] !== x.state) H.push([Math.max(x.since || 0, L ? L[0] + 1 : 0) || Date.now(), x.state === "silent" ? "working" : x.state]);
+    return Object.assign({}, s, { hist: H, last: Math.max(s.last || 0, x.last || 0) });
+  });
+}
+
+// ---- board frame: the app's own code above; data = one real derive.js --tl snapshot, shifted so its last moment is now ----
+{
+  const SH = Date.now() - DATA.at, sh = (t) => (t == null ? t : t + SH);
+  TL = DATA.sessions.map((s) => ({ id: s.id, title: s.title, first: sh(s.first), last: sh(s.last), orch: s.orch, parent: s.parent, via: s.via, hist: s.hist.map((h) => [sh(h[0]), h[1]]), gaps: s.gaps.map((g) => [sh(g[0]), sh(g[1])]), reqs: s.reqs.map((t) => ({ t: sh(t), label: "" })) }));
+  const sessions = DATA.sessions.map((s) => ({ id: s.id, title: s.title, state: s.state, since: sh(s.since), last: sh(s.last), doing: s.doing, step: s.step, recap: s.recap }));
+  $("mode").textContent = "desktop app: reading the logs directly";
+  show({ detected: Date.now() - 40, changed: [{ title: "Board - Live Agent Status designs", from: "idle", to: "working" }], sessions }, "desktop app, direct");
+}
+
+}
+</script>

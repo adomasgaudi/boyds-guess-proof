@@ -1,0 +1,11 @@
+[33] ◀ Notes for the frame on the left
+[14] Agent timeline
+[131] Explanations moved here from that frame at 18:47 Vilnius time, 8 Dec 2026, so the frame shows only the tool. Nothing was rewritten.
+[12] What it says
+[58] TEAM & PROCESS · every agent so far · Vilnius time (UTC+2)
+[14] How to read it
+[17] all times Vilnius
+[18] Sources and method
+[144] Start = when the orchestrator launched the session · end = when its file was written or its result was reported · value from FINDINGS.md ratings
+[7] Caveats
+[24] difficulty: not measured

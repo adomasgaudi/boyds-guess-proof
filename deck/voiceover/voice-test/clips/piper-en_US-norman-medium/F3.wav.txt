@@ -1,0 +1,1 @@
+The integral from zero to rho of two over s times the arc sine of s ds.

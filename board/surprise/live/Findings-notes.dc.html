@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Notes · RESULTS · All findings</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;family=Geist+Mono:wght@400;500;600&amp;display=swap">
+<style>
+body{margin:0}
+.n p{margin:0}
+.n a{color:#60a5fa}
+.n ul,.n ol{margin:0;padding-left:18px}
+.n *{max-width:100%}
+
+/* notes style dark-1 */
+.nx, .nx *{scrollbar-color:#3a3a40 #0f0f10}
+.nx a{color:#60a5fa}
+.nx b, .nx strong{color:#f2f2f2}
+.nx code, .nx .mono{color:#f2f2f2}
+</style>
+</helmet>
+<div data-ds="lima-mc-1" data-notes-style="dark-1" class="nx" style="width: 100%; min-height: 1250px; box-sizing: border-box; padding: 24px 28px; background: #0f0f10; font-family: Geist, 'Helvetica Neue', system-ui, sans-serif; color: #b5b5ba; display: flex; flex-direction: column; gap: 20px; background-image: repeating-linear-gradient(135deg, #3a3a40 0 2px, transparent 2px 9px); background-size: 100% 16px; background-repeat: no-repeat; padding-top: 40px; box-shadow: inset 0 0 0 1px #26262a">
+<div style="display: flex; flex-direction: column; gap: 4px; border-bottom: 1px solid #26262a; padding-bottom: 10px">
+<div style="font-family: 'Geist Mono', monospace; font-size: 12px; line-height: 16px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: #b5b5ba">◀ Notes for the frame on the left</div>
+<div style="font-size: 16px; line-height: 22px; font-weight: 600; color: #f2f2f2">RESULTS · All findings</div>
+<div style="font-size: 11px; line-height: 15px; color: #b5b5ba">Explanations moved here from that frame at 18:52 Vilnius time, 8 Dec 2026, so the frame shows only the tool. Nothing was rewritten.</div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="font-size: 11px; line-height: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; font-family: 'Geist Mono', monospace; color: #b5b5ba">What it says</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba"><b>Updated 19:30 Vilnius, 9 Dec, from <span class="mono">godel-monodromy/RESULTS.md</span>.</b> The top of the frame is the curated results table: 10 results, each with a novelty label and a checking label. 5 are ours and new (rows 1–5); row 10 is ours with novelty unchecked; row 6 is He Qijun's result, not ours, which we machine-checked; rows 8–9 are known; row 7, the doubled Dimitrov constant, is NOT proved in Lean yet (44 of 76 ported files build). <b>No human mathematician has checked any of this.</b><br><br>Labels. Novelty: <b>ours, new</b> = prior-art search done, nothing found; <b>novelty unchecked</b>; <b>beaten</b> = a newer outside result is better; <b>known</b> = our wording of known work. Checking: <b>Lean</b> = compiled, no sorry, standard axioms only; <b>AI-refereed</b> = proof checked by AI agents only; <b>proved given J</b> = follows from Theorem J; <b>proved on paper</b>.<br><br>Theorem J's Lean statement and proof came from the same session, so a human should confirm the statement says what we claim. Row 2 is only about 2% above shou's unrefereed 0.3723. The findings list underneath is the 8 Dec log (335 rows) with its own audit labels; it was not rebuilt, so its "8 new" count is older than the table.</div></div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="font-size: 11px; line-height: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; font-family: 'Geist Mono', monospace; color: #b5b5ba">How to read it</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba">Both scales are base-10 logarithms, so one step is about ten times more. <b style="color: #f2f2f2">S</b> = odds against it, as an expert would have put them the day before. <b style="color: #f2f2f2">I</b> = how many mathematicians should change what they believe or do. Click a cell, an S row or an I column to list just those findings below; “All cells” resets. The list scrolls inside its box.</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba">Every row has one of six labels. <b>NEW · OUR DISCOVERY</b>: ours, not beaten, and a prior-art search did not find it. <b>OURS · NOVELTY NOT YET CHECKED</b>: a result of ours that no prior-art search has covered. <b>OURS · BEATEN BY NEWER WORK</b>: our proof, but an outside result is better. <b>OURS · ROUTINE</b>: checks, bookkeeping, decisions, small lemmas, dead ideas. <b>OURS · RESTATES KNOWN WORK</b>. <b>NOT OURS · OUTSIDE FACT</b>. The frame opens on new discoveries only. In the matrix: filled blue square = new discoveries in that cell · grey outlined square = other rows of ours · orange dashed text = outside news or facts, never counted as ours. Which rows are new, and why, is in board/gen3/status.json and board/FINDINGS-AUDIT.md; no human has checked any of them.</div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="font-size: 11px; line-height: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; font-family: 'Geist Mono', monospace; color: #b5b5ba">Sources and method</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba">(20:02 Vilnius build: 335 rows, absolute log scales S and I; labels from each row's Kind cell after applying correction rows, plus board/gen3/status.json for new versus novelty-unchecked)</div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="font-size: 11px; line-height: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; font-family: 'Geist Mono', monospace; color: #b5b5ba">Links</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba"><span style="font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: 0.06em; color: #fb923c">NOT OURS · OUTSIDE NEWS ON THE SAME SCALE, FOR COMPARISON · sources from FINDINGS.md, click to open</span></div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba"><div style="display: grid; grid-template-columns: 64px minmax(0, 1fr); column-gap: 8px; align-items: baseline"><span style="font-family: 'Geist Mono', monospace; font-size: 12px; font-weight: 600; color: #fb923c">S3 I5</span><span style="font-size: 13px; line-height: 18px"><a href="https://leanprover-community.github.io/blog/posts/riemann-hypothesis/" target="_blank" rel="noopener">Riemann Hypothesis proved in Lean (Alpöge–Claude)</a> <span style="color: #b5b5ba">· Nov 2026, certified by Lean FRO and Mathlib Initiative</span></span></div></div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba"><div style="display: grid; grid-template-columns: 64px minmax(0, 1fr); column-gap: 8px; align-items: baseline"><span style="font-family: 'Geist Mono', monospace; font-size: 12px; font-weight: 600; color: #fb923c">S3 I4</span><span style="font-size: 13px; line-height: 18px"><a href="https://thenextweb.com/news/openai-smooth-4d-poincare-conjecture-disproof" target="_blank" rel="noopener">Smooth 4D Poincaré disproof (claim)</a> <span style="color: #b5b5ba">· Dec 2026, existence part passed an outside Lean build</span></span></div></div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba"><div style="display: grid; grid-template-columns: 64px minmax(0, 1fr); column-gap: 8px; align-items: baseline"><span style="font-family: 'Geist Mono', monospace; font-size: 12px; font-weight: 600; color: #fb923c">S2 I3</span><span style="font-size: 13px; line-height: 18px"><a href="https://xenaproject.wordpress.com/2026/09/04/flt-anthropic-has-beaten-me-to-it/" target="_blank" rel="noopener">Fermat's Last Theorem formalized by an AI lab</a> <span style="color: #b5b5ba">· Sep 2026, ~13 M lines of Lean</span></span></div></div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba"><div style="display: grid; grid-template-columns: 64px minmax(0, 1fr); column-gap: 8px; align-items: baseline"><span style="font-family: 'Geist Mono', monospace; font-size: 12px; font-weight: 600; color: #fb923c">S2 I3</span><span style="font-size: 13px; line-height: 18px"><a href="https://retractionwatch.com/2026/10/08/openai-withdraws-preprints-722-manuscripts-unsolved-math-problems/" target="_blank" rel="noopener">OpenAI's 722-manuscript release</a> <span style="color: #b5b5ba">· Oct 2026, 3 withdrawn, boycott call</span></span></div></div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba"><div style="display: grid; grid-template-columns: 64px minmax(0, 1fr); column-gap: 8px; align-items: baseline"><span style="font-family: 'Geist Mono', monospace; font-size: 12px; font-weight: 600; color: #fb923c">S1 I2</span><span style="font-size: 13px; line-height: 18px"><a href="https://arxiv.org/abs/2601.07421" target="_blank" rel="noopener">Easy Erdős problems solved by AI</a> <span style="color: #b5b5ba">· Tao: “lowest hanging fruit”</span></span></div></div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba"><div style="display: grid; grid-template-columns: 64px minmax(0, 1fr); column-gap: 8px; align-items: baseline"><span style="font-family: 'Geist Mono', monospace; font-size: 12px; font-weight: 600; color: #fb923c">S1 I2</span><span style="font-size: 13px; line-height: 18px"><a href="https://arxiv.org/abs/1502.03097" target="_blank" rel="noopener">Abramsky et al. 2015: liar cycles as cohomology</a> <span style="color: #b5b5ba">· row F108</span></span></div></div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba"><div style="display: grid; grid-template-columns: 64px minmax(0, 1fr); column-gap: 8px; align-items: baseline"><span style="font-family: 'Geist Mono', monospace; font-size: 12px; font-weight: 600; color: #fb923c">S1 I2</span><span style="font-size: 13px; line-height: 18px"><a href="https://github.com/leanprover/lean4/issues/14576" target="_blank" rel="noopener">Lean kernel bug accepting False (lean4#14576)</a> <span style="color: #b5b5ba">· row F128</span></span></div></div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba"><div style="display: grid; grid-template-columns: 64px minmax(0, 1fr); column-gap: 8px; align-items: baseline"><span style="font-family: 'Geist Mono', monospace; font-size: 12px; font-weight: 600; color: #fb923c">S0 I1</span><span style="font-size: 13px; line-height: 18px"><a href="https://pgrim.org/articles/self-referenceandchaosinfuzzylogic.pdf" target="_blank" rel="noopener">Grim's Emphatic Liar</a> <span style="color: #b5b5ba">· Grim 1993, row F136</span></span></div></div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":440,"height":1250}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

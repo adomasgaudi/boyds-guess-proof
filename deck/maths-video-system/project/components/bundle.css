@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,600;1,400&family=JetBrains+Mono&display=swap');
+
+/* Shared stage for every component preview: a 16:9 board, chalk ink, one serif. */
+html, body { margin: 0; background: var(--board); }
+.mv-stage {
+  position: relative; box-sizing: border-box; width: 100%; aspect-ratio: 16 / 9; max-height: 100vh;
+  background: var(--board); color: var(--chalk); font-family: var(--font-math);
+  overflow: hidden;
+}
+.mv-stage svg { display: block; width: 100%; height: 100%; }
+.mv-stage text { font-family: var(--font-math); }
+.mv-i { font-style: italic; }
+.mv-in { color: var(--var-input); fill: var(--var-input); }
+.mv-a { color: var(--var-a); fill: var(--var-a); }
+.mv-b { color: var(--var-b); fill: var(--var-b); }
+.mv-c { color: var(--var-offset); fill: var(--var-offset); }
+.mv-p { color: var(--param); fill: var(--param); }
+.mv-m { color: var(--index); fill: var(--index); }
+.mv-yes { color: var(--out-true); fill: var(--out-true); }
+.mv-no { color: var(--out-false); fill: var(--out-false); }
+.mv-chalk { fill: var(--chalk); color: var(--chalk); }
+.mv-chalk2 { fill: var(--chalk-2); color: var(--chalk-2); }
+.mv-axis { stroke: var(--axis); stroke-width: 1.5; fill: none; }
+.mv-grid { stroke: var(--fill-grid); stroke-width: 1; fill: none; }
+.mv-panel { fill: var(--plane); stroke: var(--chalk-2); stroke-width: 1; }
+.mv-curve { stroke: var(--curve); stroke-width: 2.5; fill: none; }
+.mv-box { fill: none; stroke: var(--highlight); stroke-width: 2; }
+
+/* Reveal: everything enters by opacity (and a small rise), never by bouncing. */
+.mv-hide { opacity: 0; }
+.mv-show { opacity: 1; transition: opacity var(--t-write-term, 700ms) ease-out; }
+.mv-dim { opacity: .45; transition: opacity var(--t-move, 900ms) ease-out; }
+
+.mv-replay {
+  position: absolute; right: 10px; bottom: 8px; font: 12px/1 var(--font-mono);
+  color: var(--chalk-2); background: transparent; border: 1px solid var(--axis);
+  border-radius: 4px; padding: 5px 8px; cursor: pointer;
+}
+.mv-replay:focus-visible { outline: 2px solid var(--chalk); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) {
+  .mv-show, .mv-dim { transition: none; }
+}

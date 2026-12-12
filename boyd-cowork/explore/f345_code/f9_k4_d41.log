@@ -1,0 +1,6 @@
+k 4 d 41 x=1.00 top m 2 sig +1 | g_m base 0.9655  tilt 0.9655 (mu [0.])  [24s]
+k 4 d 41 x=1.00 top m 2 sig -1 | g_m base 0.9728  tilt 0.9728 (mu [0.])  [43s]
+k 4 d 41 x=1.00 top m 3 sig +1 | g_m base 0.9874  tilt 0.9870 (mu [-0.006  0.   ])  [87s]
+k 4 d 41 x=1.00 top m 3 sig -1 | g_m base 0.9886  tilt 0.9883 (mu [0.006 0.001])  [136s]
+k 4 d 41 x=1.00 top m 4 sig +1 | g_m base 1.0025  tilt 1.0025 (mu [0. 0. 0.]) | confine u in [0.023,0.166]: base 0.9919 tilt 0.9919  [271s]
+k 4 d 41 x=1.00 top m 4 sig -1 | g_m base 1.0071  tilt 1.0063 (mu [0.003 0.013 0.   ]) | confine u in [0.023,0.166]: base 0.9964 tilt 0.9958  [380s]

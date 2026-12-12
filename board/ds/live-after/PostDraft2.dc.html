@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Post draft 2</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<!--ds:lima-mc-1--><helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;family=Geist+Mono:wght@400;500;600&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="width: 100%; min-height: 4900px; box-sizing: border-box; padding: 40px 48px 56px; background: #ffffff; font-family: Geist, 'Helvetica Neue', system-ui, sans-serif; color: #0b0b0c; display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<span style="font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: 0.06em; color: #4b4b4f">POST DRAFT 2 · post/POST-DRAFT-2.md · <b style="color: #0b0b0c">notes ▶</b></span>
+<h1 style="margin: 0; font-size: 28px; line-height: 34px; font-weight: 600">LinkedIn post draft 2: a conjecture that would raise Dimitrov’s constant</h1>
+<div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border: 2px solid #b91c1c; border-radius: 6px">
+<div style="padding: 12px 16px;  display: flex; flex-direction: column; gap: 2px"><span style="font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: 0.06em; color: #4b4b4f">STATUS</span><span style="font-size: 16px; line-height: 22px; font-weight: 600; color: #b91c1c">Complete draft, version 3</span></div>
+<div style="padding: 12px 16px; border-left: 1px solid #cfcfd3; display: flex; flex-direction: column; gap: 2px"><span style="font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: 0.06em; color: #4b4b4f">POSTED?</span><span style="font-size: 16px; line-height: 22px; font-weight: 600; color: #0b0b0c">No, not posted anywhere</span></div>
+<div style="padding: 12px 16px; border-left: 1px solid #cfcfd3; display: flex; flex-direction: column; gap: 2px"><span style="font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: 0.06em; color: #4b4b4f">LAST UPDATED</span><span style="font-size: 16px; line-height: 22px; font-weight: 600; color: #0b0b0c">2026-12-08 18:18</span><span style="font-size: 13px; line-height: 18px; color: #4b4b4f">Vilnius time</span></div>
+<div style="padding: 12px 16px; border-left: 1px solid #cfcfd3; display: flex; flex-direction: column; gap: 2px"><span style="font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: 0.06em; color: #4b4b4f">THE MATH</span><span style="font-size: 16px; line-height: 22px; font-weight: 600; color: #0b0b0c">Conjecture, unproved</span></div>
+</div>
+</div>
+<div style="display: grid; grid-template-columns: 600px minmax(0, 1fr); gap: 40px; align-items: start">
+<div style="border: 1px solid #cfcfd3; border-radius: 8px; background: #ffffff; display: flex; flex-direction: column; overflow: hidden">
+<div style="display: flex; align-items: center; gap: 12px; padding: 16px 24px">
+<span style="width: 44px; height: 44px; border-radius: 22px; background: #d9d9dc"></span>
+<div style="display: flex; flex-direction: column"><span style="font-size: 15px; line-height: 20px; font-weight: 600">[Your name]</span><span style="font-size: 13px; line-height: 18px; color: #4b4b4f">draft 2 · not posted</span></div>
+</div>
+<div style="padding: 0 24px 20px; display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0; font-size: 18px; line-height: 26px; color: #0b0b0c"><strong>A conjectured two-length hedgehog inequality would raise the constant in Dimitrov's Schinzel–Zassenhaus theorem from (log 2)/4 to ½·log((√17 − 1)/2). Is it known?</strong></p>
+<p style="margin: 0; font-size: 16px; line-height: 24px; color: #0b0b0c">Where this came from: my first prompt to Claude was to prove Gödel's incompleteness theorem false using "the looping, rotational aspect of imaginary numbers". That was wrong, and the agents said so. But following what <em>was</em> true (self-reference as dynamics on the circle, then Mahler measure and Lehmer's problem) led, a few steps later, to Dimitrov's theorem, and to a concrete question about it.</p>
+<p style="margin: 0; font-size: 16px; line-height: 24px; color: #0b0b0c">The theorem. Dimitrov (2019, Annals) proved the Schinzel–Zassenhaus conjecture: if α is an algebraic integer of degree n and not a root of unity, its house (the largest modulus of a conjugate) satisfies house(α) ≥ 2^(1/(4n)), i.e. n·log house(α) ≥ (log 2)/4 ≈ 0.1733.</p>
+<p style="margin: 0; font-size: 16px; line-height: 24px; color: #0b0b0c">Where the constant comes from. The series √(P₂P₄) (P_m has the roots αᵢ^m) has integer coefficients in 1/X, because P₄ ≡ P₂ mod 4. It is single-valued off a hedgehog K: 2n radial spikes [0, αᵢ²] and [0, αᵢ⁴]. By Bertrandias's criterion, if the transfinite diameter d(K) &lt; 1 the series is rational, and then α is a root of unity. Dubinin's theorem bounds the hedgehog: d(K) ≤ (max|spike|^(2n)/4)^(1/(2n)) ≤ R⁴·4^(−1/(2n)), with R = house(α). That is &lt; 1 exactly when R &lt; 2^(1/(4n)).</p>
+<p style="margin: 0; font-size: 16px; line-height: 24px; color: #0b0b0c">The one lossy step. Dubinin's bound charges every spike at the longest length R⁴. But n of the 2n spikes go to αᵢ² and have length at most R².</p>
+<p style="margin: 0; font-size: 16px; line-height: 24px; color: #0b0b0c">Conjecture A (two-length Dubinin). A hedgehog with n spikes of length ≤ a and n spikes of length ≤ b, in arbitrary directions, has d(K) ≤ ((aⁿ + bⁿ)/4)^(1/n), with equality for the alternating regular 2n-star.</p>
+<p style="margin: 0; font-size: 16px; line-height: 24px; color: #0b0b0c">What it would imply. With a = R⁴ and b = R², d(K) &lt; 1 iff t² + t &lt; 4, where t = R^(2n). So every non-root-of-unity would have house(α) ≥ ((√17 − 1)/2)^(1/(2n)): c = 0.2228 instead of 0.1733 (+28.6%). For odd n, points of modulus R can be placed so that K is exactly the alternating star, so no argument that uses only |αᵢ| ≤ R can do better (those points need not be the conjugates of an actual algebraic integer). The same inequality would also give 0.4457 for reciprocal α with no conjugates on the unit circle, slightly above Pritsker's 0.4407 (2021). The constant only binds for reciprocal α with conjugates on |z| = 1; Smyth already covers the non-reciprocal case.</p>
+<p style="margin: 0; font-size: 16px; line-height: 24px; color: #0b0b0c">The evidence.<br>• Proved: equality for the alternating star (z ↦ zⁿ maps it onto the segment [−bⁿ, aⁿ], capacity (aⁿ + bⁿ)/4), and the chain from Conjecture A to the constant has no other gap (checked against the paper by a second agent).<br>• Proved on paper by one AI agent, not yet checked by anyone else: Conjecture A for n = 1; for every configuration whose 2n directions form a regular 2n-gon, with any choice of which n spikes are long; and for a wider family of "profile path" configurations, all via Dubinin's dissymmetrization. The same write-up proves an obstruction: dissymmetrizing the alternating star can only produce configurations in which every long spike is at least π/n from every short spike, so neither that method nor polarization reaches the configurations near the extremal star, which are exactly the ones Dimitrov's constant needs. None of this improves the constant.<br>• Computed, two independent solvers: a boundary-element solver (n = 2, 3, and two length ratios at n = 4) and an exact conformal-map solver for radial-slit hedgehogs. The exact search has finished for n = 1 to 3 (six length ratios, every cyclic order of long and short spikes): worst ratio of best capacity found to the formula 1 + 6.7·10⁻¹³, i.e. none above it. n = 4 to 6 are still running. Where the search has run, the maximiser is the alternating star and clustered orders stay strictly below.<br>• Not established: Conjecture A in general, and so any improvement of the constant. The numerics are local searches, finished up to n = 3. Nothing here is in Lean.</p>
+<p style="margin: 0; font-size: 16px; line-height: 24px; color: #0b0b0c">The open question, exactly. Through the exterior Schwarz–Christoffel map, Conjecture A is equivalent to a circle inequality (S_n). Take 2n points z_j on the unit circle with weights q_j &gt; 0 summing to 2n, and H(u) = ∏|e^(iu) − z_j|^(q_j). The points cut the circle into 2n arcs. Claim: for every split of these arcs into two groups of n, (max of H over the first group) + (max of H over the second group) ≥ 4. With a single group this is the Konyagin–Lev inequality max H ≥ 2, which a public Lean proof of Dimitrov's theorem uses; n = 1 is proved. What is missing is a comparison that lets short spikes slide towards long ones.</p>
+<p style="margin: 0; font-size: 16px; line-height: 24px; color: #0b0b0c">Is it known? We did not find Conjecture A or (S_n) in Dimitrov, Pritsker, van Ittersum–Ringeling–Zudilin (2022), Betsakos–Solynin–Vuorinen, Dubinin's 1984 paper, his 1994 survey, or Akhmedzyanova–Dubinin (1999), and no improvement of (log 2)/4 since 2019 turned up. Still unread: Dubinin's 2014 book (§4.4) and his 2018 chapter "Some unsolved problems about condenser capacities on the plane". If you know Dubinin's work, or recognise (S_n): is it known, an exercise, or false? I would genuinely like to know.</p>
+<p style="margin: 0; font-size: 16px; line-height: 24px; color: #0b0b0c">Cost so far, approximately: about 2.7 million output tokens (about 550 million counting cached re-reads), from the session logs. On my €200-a-month subscription that was about 5% of one week's usage limit at 17:10 Vilnius time, when the project stood at 1.9 million output tokens; it has grown since.</p>
+</div>
+<svg role="img" aria-label="Four computed panels: the hedgehog of Lehmer’s number, the alternating star and its image segment, best capacity found against the conjectured formula, and the known and conditional constants" viewBox="0 0 1600 2120" style="display: block; width: 100%; height: auto" font-family="Geist, Helvetica Neue, Arial, sans-serif"><rect width="1600" height="2120" fill="#ffffff"></rect>
+<text x="48.0" y="66.0" font-size="28" fill="#4b4b4f" font-weight="600" text-anchor="start">SCHINZEL–ZASSENHAUS · DIMITROV’S CONSTANT · AN OPEN CONJECTURE</text>
+<text x="48.0" y="136.0" font-size="54" fill="#0b0b0c" font-weight="600" text-anchor="start">Every spike is charged at the longest length.</text>
+<text x="48.0" y="198.0" font-size="54" fill="#0b0b0c" font-weight="600" text-anchor="start">Half of them are much shorter.</text>
+<text x="48.0" y="250.0" font-size="28" fill="#4b4b4f" font-weight="400" text-anchor="start">Dimitrov 2019: house(α) ≥ 2^(1/(4n)) unless α is a root of unity. All panels are computed.</text>
+<text x="48.0" y="330.0" font-size="30" fill="#0b0b0c" font-weight="600" text-anchor="start">A · The hedgehog of an actual α</text>
+<text x="48.0" y="366.0" font-size="24" fill="#4b4b4f" font-weight="400" text-anchor="start">Lehmer’s polynomial: n = 10, house 1.17628,</text>
+<text x="48.0" y="398.0" font-size="24" fill="#4b4b4f" font-weight="400" text-anchor="start">8 of 10 conjugates on |z| = 1 (the binding case)</text>
+<circle cx="400" cy="670" r="150" fill="none" stroke="#cfcfd3" stroke-width="2" stroke-dasharray="6 6"></circle>
+<line x1="400.0" y1="670.0" x2="478.4" y2="670.0" stroke="#2563eb" stroke-width="4"></line>
+<line x1="400.0" y1="670.0" x2="351.8" y2="812.0" stroke="#2563eb" stroke-width="4"></line>
+<line x1="400.0" y1="670.0" x2="456.2" y2="530.9" stroke="#2563eb" stroke-width="4"></line>
+<line x1="400.0" y1="670.0" x2="251.9" y2="693.6" stroke="#2563eb" stroke-width="4"></line>
+<line x1="400.0" y1="670.0" x2="432.4" y2="816.5" stroke="#2563eb" stroke-width="4"></line>
+<line x1="400.0" y1="670.0" x2="432.4" y2="523.5" stroke="#2563eb" stroke-width="4"></line>
+<line x1="400.0" y1="670.0" x2="456.2" y2="809.1" stroke="#2563eb" stroke-width="4"></line>
+<line x1="400.0" y1="670.0" x2="251.9" y2="646.4" stroke="#2563eb" stroke-width="4"></line>
+<line x1="400.0" y1="670.0" x2="351.8" y2="528.0" stroke="#2563eb" stroke-width="4"></line>
+<line x1="400.0" y1="670.0" x2="687.2" y2="670.0" stroke="#2563eb" stroke-width="4"></line>
+<line x1="400.0" y1="670.0" x2="508.4" y2="670.0" stroke="#b91c1c" stroke-width="4"></line>
+<line x1="400.0" y1="670.0" x2="312.6" y2="548.1" stroke="#b91c1c" stroke-width="4"></line>
+<line x1="400.0" y1="670.0" x2="275.6" y2="753.9" stroke="#b91c1c" stroke-width="4"></line>
+<line x1="400.0" y1="670.0" x2="411.8" y2="819.5" stroke="#b91c1c" stroke-width="4"></line>
+<line x1="400.0" y1="670.0" x2="516.9" y2="763.9" stroke="#b91c1c" stroke-width="4"></line>
+<line x1="400.0" y1="670.0" x2="516.9" y2="576.1" stroke="#b91c1c" stroke-width="4"></line>
+<line x1="400.0" y1="670.0" x2="275.6" y2="586.1" stroke="#b91c1c" stroke-width="4"></line>
+<line x1="400.0" y1="670.0" x2="411.8" y2="520.5" stroke="#b91c1c" stroke-width="4"></line>
+<line x1="400.0" y1="670.0" x2="312.6" y2="791.9" stroke="#b91c1c" stroke-width="4"></line>
+<line x1="400.0" y1="670.0" x2="607.5" y2="670.0" stroke="#b91c1c" stroke-width="4"></line>
+<rect x="521.5" y="664.0" width="12" height="12" fill="#0b0b0c" stroke="#ffffff" stroke-width="2"></rect>
+<rect x="462.5" y="530.6" width="12" height="12" fill="#0b0b0c" stroke="#ffffff" stroke-width="2"></rect>
+<rect x="350.2" y="520.6" width="12" height="12" fill="#0b0b0c" stroke="#ffffff" stroke-width="2"></rect>
+<rect x="283.8" y="562.2" width="12" height="12" fill="#0b0b0c" stroke="#ffffff" stroke-width="2"></rect>
+<rect x="252.5" y="614.2" width="12" height="12" fill="#0b0b0c" stroke="#ffffff" stroke-width="2"></rect>
+<rect x="252.5" y="713.8" width="12" height="12" fill="#0b0b0c" stroke="#ffffff" stroke-width="2"></rect>
+<rect x="350.2" y="807.4" width="12" height="12" fill="#0b0b0c" stroke="#ffffff" stroke-width="2"></rect>
+<rect x="283.8" y="765.8" width="12" height="12" fill="#0b0b0c" stroke="#ffffff" stroke-width="2"></rect>
+<rect x="462.5" y="797.4" width="12" height="12" fill="#0b0b0c" stroke="#ffffff" stroke-width="2"></rect>
+<rect x="570.4" y="664.0" width="12" height="12" fill="#0b0b0c" stroke="#ffffff" stroke-width="2"></rect>
+<rect x="396.0" y="666.0" width="8" height="8" fill="#0b0b0c" stroke="none" stroke-width="0"></rect>
+<line x1="60.0" y1="880.0" x2="100.0" y2="880.0" stroke="#2563eb" stroke-width="5"></line>
+<text x="112.0" y="888.0" font-size="24" fill="#0b0b0c" font-weight="400" text-anchor="start">spikes to αᵢ⁴ (length ≤ R⁴)</text>
+<line x1="60.0" y1="916.0" x2="100.0" y2="916.0" stroke="#b91c1c" stroke-width="5"></line>
+<text x="112.0" y="924.0" font-size="24" fill="#0b0b0c" font-weight="400" text-anchor="start">spikes to αᵢ² (length ≤ R²)</text>
+<rect x="74.0" y="946.0" width="12" height="12" fill="#0b0b0c" stroke="none" stroke-width="0"></rect>
+<text x="112.0" y="960.0" font-size="24" fill="#0b0b0c" font-weight="400" text-anchor="start">conjugates αᵢ · dashed: |z| = 1</text>
+<text x="60.0" y="1006.0" font-size="24" fill="#0b0b0c" font-weight="600" text-anchor="start">computed d(K) = 1.049 (≥ 1, as it must be)</text>
+<text x="60.0" y="1040.0" font-size="24" fill="#4b4b4f" font-weight="400" text-anchor="start">bounds: Dubinin 1.786 · Conjecture A 1.673</text>
+<text x="830.0" y="330.0" font-size="30" fill="#0b0b0c" font-weight="600" text-anchor="start">B · The extremal shape: an alternating star</text>
+<text x="830.0" y="366.0" font-size="24" fill="#4b4b4f" font-weight="400" text-anchor="start">5 long spikes (a) between 5 short ones (b = 0.72a)</text>
+<line x1="1110.0" y1="640.0" x2="1110.0" y2="440.0" stroke="#2563eb" stroke-width="5"></line>
+<line x1="1110.0" y1="640.0" x2="1025.4" y2="523.5" stroke="#b91c1c" stroke-width="5"></line>
+<line x1="1110.0" y1="640.0" x2="919.8" y2="578.2" stroke="#2563eb" stroke-width="5"></line>
+<line x1="1110.0" y1="640.0" x2="973.0" y2="684.5" stroke="#b91c1c" stroke-width="5"></line>
+<line x1="1110.0" y1="640.0" x2="992.4" y2="801.8" stroke="#2563eb" stroke-width="5"></line>
+<line x1="1110.0" y1="640.0" x2="1110.0" y2="784.0" stroke="#b91c1c" stroke-width="5"></line>
+<line x1="1110.0" y1="640.0" x2="1227.6" y2="801.8" stroke="#2563eb" stroke-width="5"></line>
+<line x1="1110.0" y1="640.0" x2="1247.0" y2="684.5" stroke="#b91c1c" stroke-width="5"></line>
+<line x1="1110.0" y1="640.0" x2="1300.2" y2="578.2" stroke="#2563eb" stroke-width="5"></line>
+<line x1="1110.0" y1="640.0" x2="1194.6" y2="523.5" stroke="#b91c1c" stroke-width="5"></line>
+<text x="1110.0" y="868.0" font-size="26" fill="#4b4b4f" font-weight="400" text-anchor="middle">z ↦ z⁵ folds it onto one segment ↓</text>
+<line x1="880.0" y1="920.0" x2="984.5" y2="920.0" stroke="#b91c1c" stroke-width="6"></line>
+<line x1="984.5" y1="920.0" x2="1524.5" y2="920.0" stroke="#2563eb" stroke-width="6"></line>
+<rect x="979.5" y="915.0" width="10" height="10" fill="#0b0b0c" stroke="none" stroke-width="0"></rect>
+<text x="984.5" y="954.0" font-size="22" fill="#4b4b4f" font-weight="400" text-anchor="middle">0</text>
+<text x="880.0" y="954.0" font-size="22" fill="#4b4b4f" font-weight="400" text-anchor="middle">−b⁵</text>
+<text x="1524.5" y="954.0" font-size="22" fill="#4b4b4f" font-weight="400" text-anchor="middle">a⁵</text>
+<text x="830.0" y="1006.0" font-size="24" fill="#4b4b4f" font-weight="400" text-anchor="start">segment capacity = length/4, so d(star)⁵ = (a⁵ + b⁵)/4</text>
+<text x="830.0" y="1040.0" font-size="24" fill="#0b0b0c" font-weight="600" text-anchor="start">Conjecture A: no arrangement of the lengths beats it</text>
+<text x="48.0" y="1120.0" font-size="30" fill="#0b0b0c" font-weight="600" text-anchor="start">C · Best capacity found vs the conjectured formula</text>
+<text x="48.0" y="1156.0" font-size="24" fill="#4b4b4f" font-weight="400" text-anchor="start">n spikes of length 1 and n of length b, all directions free; exact conformal-map solver, local search</text>
+<line x1="130.0" y1="1512.7" x2="760.0" y2="1512.7" stroke="#e6e6e8" stroke-width="1.5"></line>
+<text x="118.0" y="1520.7" font-size="22" fill="#4b4b4f" font-weight="400" text-anchor="end" font-family='Geist Mono', Menlo, monospace">0.5</text>
+<line x1="130.0" y1="1418.1" x2="760.0" y2="1418.1" stroke="#e6e6e8" stroke-width="1.5"></line>
+<text x="118.0" y="1426.1" font-size="22" fill="#4b4b4f" font-weight="400" text-anchor="end" font-family='Geist Mono', Menlo, monospace">0.6</text>
+<line x1="130.0" y1="1323.5" x2="760.0" y2="1323.5" stroke="#e6e6e8" stroke-width="1.5"></line>
+<text x="118.0" y="1331.5" font-size="22" fill="#4b4b4f" font-weight="400" text-anchor="end" font-family='Geist Mono', Menlo, monospace">0.7</text>
+<line x1="130.0" y1="1228.9" x2="760.0" y2="1228.9" stroke="#e6e6e8" stroke-width="1.5"></line>
+<text x="118.0" y="1236.9" font-size="22" fill="#4b4b4f" font-weight="400" text-anchor="end" font-family='Geist Mono', Menlo, monospace">0.8</text>
+<text x="130.0" y="1592.0" font-size="22" fill="#4b4b4f" font-weight="400" text-anchor="middle" font-family='Geist Mono', Menlo, monospace">0</text>
+<text x="445.0" y="1592.0" font-size="22" fill="#4b4b4f" font-weight="400" text-anchor="middle" font-family='Geist Mono', Menlo, monospace">0.5</text>
+<text x="760.0" y="1592.0" font-size="22" fill="#4b4b4f" font-weight="400" text-anchor="middle" font-family='Geist Mono', Menlo, monospace">1</text>
+<line x1="130.0" y1="1560.0" x2="760.0" y2="1560.0" stroke="#cfcfd3" stroke-width="2"></line>
+<text x="445.0" y="1622.0" font-size="22" fill="#4b4b4f" font-weight="400" text-anchor="middle">b (short / long)</text>
+<line x1="130.0" y1="1316.8" x2="760.0" y2="1316.8" stroke="#4b4b4f" stroke-width="2.5" stroke-dasharray="10 8"></line>
+<path d="M130.0 1512.7L136.3 1512.7L142.6 1512.6L148.9 1512.5L155.2 1512.3L161.5 1512.1L167.8 1511.9L174.1 1511.5L180.4 1511.2L186.7 1510.8L193.0 1510.3L199.3 1509.8L205.6 1509.3L211.9 1508.7L218.2 1508.1L224.5 1507.4L230.8 1506.7L237.1 1505.9L243.4 1505.1L249.7 1504.2L256.0 1503.3L262.3 1502.4L268.6 1501.4L274.9 1500.4L281.2 1499.3L287.5 1498.1L293.8 1497.0L300.1 1495.8L306.4 1494.5L312.7 1493.2L319.0 1491.9L325.3 1490.5L331.6 1489.1L337.9 1487.6L344.2 1486.1L350.5 1484.6L356.8 1483.0L363.1 1481.4L369.4 1479.7L375.7 1478.0L382.0 1476.3L388.3 1474.5L394.6 1472.7L400.9 1470.8L407.2 1468.9L413.5 1467.0L419.8 1465.1L426.1 1463.1L432.4 1461.0L438.7 1459.0L445.0 1456.9L451.3 1454.7L457.6 1452.6L463.9 1450.4L470.2 1448.1L476.5 1445.9L482.8 1443.6L489.1 1441.3L495.4 1438.9L501.7 1436.5L508.0 1434.1L514.3 1431.7L520.6 1429.2L526.9 1426.7L533.2 1424.1L539.5 1421.6L545.8 1419.0L552.1 1416.4L558.4 1413.7L564.7 1411.0L571.0 1408.3L577.3 1405.6L583.6 1402.9L589.9 1400.1L596.2 1397.3L602.5 1394.5L608.8 1391.6L615.1 1388.7L621.4 1385.8L627.7 1382.9L634.0 1380.0L640.3 1377.0L646.6 1374.0L652.9 1371.0L659.2 1368.0L665.5 1364.9L671.8 1361.9L678.1 1358.8L684.4 1355.6L690.7 1352.5L697.0 1349.4L703.3 1346.2L709.6 1343.0L715.9 1339.8L722.2 1336.5L728.5 1333.3L734.8 1330.0L741.1 1326.7L747.4 1323.4L753.7 1320.1L760.0 1316.8" fill="none" stroke="#2563eb" stroke-width="4"></path>
+<rect x="185.0" y="1502.3" width="16" height="16" fill="#2563eb" stroke="#ffffff" stroke-width="2"></rect>
+<rect x="248.0" y="1495.3" width="16" height="16" fill="#2563eb" stroke="#ffffff" stroke-width="2"></rect>
+<rect x="311.0" y="1483.9" width="16" height="16" fill="#2563eb" stroke="#ffffff" stroke-width="2"></rect>
+<rect x="374.0" y="1468.3" width="16" height="16" fill="#2563eb" stroke="#ffffff" stroke-width="2"></rect>
+<rect x="437.0" y="1448.9" width="16" height="16" fill="#2563eb" stroke="#ffffff" stroke-width="2"></rect>
+<rect x="500.0" y="1426.1" width="16" height="16" fill="#2563eb" stroke="#ffffff" stroke-width="2"></rect>
+<rect x="563.0" y="1400.3" width="16" height="16" fill="#2563eb" stroke="#ffffff" stroke-width="2"></rect>
+<rect x="626.0" y="1372.0" width="16" height="16" fill="#2563eb" stroke="#ffffff" stroke-width="2"></rect>
+<rect x="689.0" y="1341.4" width="16" height="16" fill="#2563eb" stroke="#ffffff" stroke-width="2"></rect>
+<text x="138.0" y="1306.8" font-size="20" fill="#4b4b4f" font-weight="400" text-anchor="start">Dubinin (longest spike only), n = 2</text>
+<line x1="130.0" y1="1234.9" x2="760.0" y2="1234.9" stroke="#4b4b4f" stroke-width="2.5" stroke-dasharray="10 8"></line>
+<path d="M130.0 1389.8L136.3 1389.8L142.6 1389.8L148.9 1389.8L155.2 1389.8L161.5 1389.7L167.8 1389.7L174.1 1389.7L180.4 1389.7L186.7 1389.6L193.0 1389.6L199.3 1389.5L205.6 1389.4L211.9 1389.3L218.2 1389.2L224.5 1389.1L230.8 1389.0L237.1 1388.8L243.4 1388.6L249.7 1388.4L256.0 1388.2L262.3 1387.9L268.6 1387.7L274.9 1387.4L281.2 1387.0L287.5 1386.7L293.8 1386.3L300.1 1385.9L306.4 1385.4L312.7 1385.0L319.0 1384.5L325.3 1383.9L331.6 1383.3L337.9 1382.7L344.2 1382.1L350.5 1381.4L356.8 1380.6L363.1 1379.9L369.4 1379.1L375.7 1378.2L382.0 1377.3L388.3 1376.4L394.6 1375.4L400.9 1374.4L407.2 1373.3L413.5 1372.2L419.8 1371.0L426.1 1369.8L432.4 1368.6L438.7 1367.3L445.0 1365.9L451.3 1364.5L457.6 1363.1L463.9 1361.6L470.2 1360.0L476.5 1358.4L482.8 1356.7L489.1 1355.0L495.4 1353.3L501.7 1351.5L508.0 1349.6L514.3 1347.7L520.6 1345.8L526.9 1343.7L533.2 1341.7L539.5 1339.6L545.8 1337.4L552.1 1335.2L558.4 1332.9L564.7 1330.6L571.0 1328.2L577.3 1325.8L583.6 1323.3L589.9 1320.8L596.2 1318.2L602.5 1315.6L608.8 1312.9L615.1 1310.2L621.4 1307.4L627.7 1304.6L634.0 1301.7L640.3 1298.8L646.6 1295.8L652.9 1292.8L659.2 1289.8L665.5 1286.7L671.8 1283.5L678.1 1280.3L684.4 1277.1L690.7 1273.8L697.0 1270.4L703.3 1267.1L709.6 1263.7L715.9 1260.2L722.2 1256.7L728.5 1253.2L734.8 1249.6L741.1 1246.0L747.4 1242.3L753.7 1238.6L760.0 1234.9" fill="none" stroke="#b91c1c" stroke-width="4"></path>
+<rect x="185.0" y="1381.6" width="16" height="16" fill="#b91c1c" stroke="#ffffff" stroke-width="2"></rect>
+<rect x="248.0" y="1380.2" width="16" height="16" fill="#b91c1c" stroke="#ffffff" stroke-width="2"></rect>
+<rect x="311.0" y="1376.5" width="16" height="16" fill="#b91c1c" stroke="#ffffff" stroke-width="2"></rect>
+<rect x="374.0" y="1369.3" width="16" height="16" fill="#b91c1c" stroke="#ffffff" stroke-width="2"></rect>
+<rect x="437.0" y="1357.9" width="16" height="16" fill="#b91c1c" stroke="#ffffff" stroke-width="2"></rect>
+<rect x="500.0" y="1341.6" width="16" height="16" fill="#b91c1c" stroke="#ffffff" stroke-width="2"></rect>
+<rect x="563.0" y="1320.2" width="16" height="16" fill="#b91c1c" stroke="#ffffff" stroke-width="2"></rect>
+<rect x="626.0" y="1293.7" width="16" height="16" fill="#b91c1c" stroke="#ffffff" stroke-width="2"></rect>
+<rect x="689.0" y="1262.4" width="16" height="16" fill="#b91c1c" stroke="#ffffff" stroke-width="2"></rect>
+<text x="138.0" y="1224.9" font-size="20" fill="#4b4b4f" font-weight="400" text-anchor="start">Dubinin (longest spike only), n = 3</text>
+<text x="319.0" y="1543.0" font-size="22" fill="#2563eb" font-weight="600" text-anchor="start">n = 2: ((1 + b²)/4)^(1/2)</text>
+<text x="142.6" y="1350.0" font-size="22" fill="#b91c1c" font-weight="600" text-anchor="start">n = 3: ((1 + b³)/4)^(1/3)</text>
+<text x="130.0" y="1656.0" font-size="22" fill="#0b0b0c" font-weight="400" text-anchor="start">squares: best found, alternating order: on the curve</text>
+<line x1="930.0" y1="1560.0" x2="1550.0" y2="1560.0" stroke="#e6e6e8" stroke-width="1.5"></line>
+<text x="918.0" y="1568.0" font-size="22" fill="#4b4b4f" font-weight="400" text-anchor="end" font-family='Geist Mono', Menlo, monospace">0.990</text>
+<line x1="930.0" y1="1407.8" x2="1550.0" y2="1407.8" stroke="#e6e6e8" stroke-width="1.5"></line>
+<text x="918.0" y="1415.8" font-size="22" fill="#4b4b4f" font-weight="400" text-anchor="end" font-family='Geist Mono', Menlo, monospace">0.995</text>
+<line x1="930.0" y1="1255.7" x2="1550.0" y2="1255.7" stroke="#0b0b0c" stroke-width="2.5"></line>
+<text x="918.0" y="1263.7" font-size="22" fill="#4b4b4f" font-weight="400" text-anchor="end" font-family='Geist Mono', Menlo, monospace">1.000</text>
+<text x="1550.0" y="1243.7" font-size="20" fill="#0b0b0c" font-weight="600" text-anchor="end">the formula</text>
+<text x="930.0" y="1592.0" font-size="22" fill="#4b4b4f" font-weight="400" text-anchor="middle" font-family='Geist Mono', Menlo, monospace">0</text>
+<text x="1240.0" y="1592.0" font-size="22" fill="#4b4b4f" font-weight="400" text-anchor="middle" font-family='Geist Mono', Menlo, monospace">0.5</text>
+<text x="1550.0" y="1592.0" font-size="22" fill="#4b4b4f" font-weight="400" text-anchor="middle" font-family='Geist Mono', Menlo, monospace">1</text>
+<line x1="930.0" y1="1560.0" x2="1550.0" y2="1560.0" stroke="#cfcfd3" stroke-width="2"></line>
+<text x="1240.0" y="1622.0" font-size="22" fill="#4b4b4f" font-weight="400" text-anchor="middle">b (short / long)</text>
+<path d="M992.0 1300.4L1054.0 1389.1L1116.0 1452.2L1178.0 1459.1L1240.0 1422.5L1302.0 1369.2L1364.0 1319.3L1426.0 1282.7L1488.0 1261.9" fill="none" stroke="#2563eb" stroke-width="2"></path>
+<rect x="985.0" y="1293.4" width="14" height="14" fill="#ffffff" stroke="#2563eb" stroke-width="3"></rect>
+<rect x="1047.0" y="1382.1" width="14" height="14" fill="#ffffff" stroke="#2563eb" stroke-width="3"></rect>
+<rect x="1109.0" y="1445.2" width="14" height="14" fill="#ffffff" stroke="#2563eb" stroke-width="3"></rect>
+<rect x="1171.0" y="1452.1" width="14" height="14" fill="#ffffff" stroke="#2563eb" stroke-width="3"></rect>
+<rect x="1233.0" y="1415.5" width="14" height="14" fill="#ffffff" stroke="#2563eb" stroke-width="3"></rect>
+<rect x="1295.0" y="1362.2" width="14" height="14" fill="#ffffff" stroke="#2563eb" stroke-width="3"></rect>
+<rect x="1357.0" y="1312.3" width="14" height="14" fill="#ffffff" stroke="#2563eb" stroke-width="3"></rect>
+<rect x="1419.0" y="1275.7" width="14" height="14" fill="#ffffff" stroke="#2563eb" stroke-width="3"></rect>
+<rect x="1481.0" y="1254.9" width="14" height="14" fill="#ffffff" stroke="#2563eb" stroke-width="3"></rect>
+<path d="M992.0 1260.7L1054.0 1293.0L1116.0 1362.8L1178.0 1444.0L1240.0 1482.5L1302.0 1453.5L1364.0 1384.4L1426.0 1315.1L1488.0 1270.1" fill="none" stroke="#b91c1c" stroke-width="2"></path>
+<rect x="985.0" y="1253.7" width="14" height="14" fill="#ffffff" stroke="#b91c1c" stroke-width="3"></rect>
+<rect x="1047.0" y="1286.0" width="14" height="14" fill="#ffffff" stroke="#b91c1c" stroke-width="3"></rect>
+<rect x="1109.0" y="1355.8" width="14" height="14" fill="#ffffff" stroke="#b91c1c" stroke-width="3"></rect>
+<rect x="1171.0" y="1437.0" width="14" height="14" fill="#ffffff" stroke="#b91c1c" stroke-width="3"></rect>
+<rect x="1233.0" y="1475.5" width="14" height="14" fill="#ffffff" stroke="#b91c1c" stroke-width="3"></rect>
+<rect x="1295.0" y="1446.5" width="14" height="14" fill="#ffffff" stroke="#b91c1c" stroke-width="3"></rect>
+<rect x="1357.0" y="1377.4" width="14" height="14" fill="#ffffff" stroke="#b91c1c" stroke-width="3"></rect>
+<rect x="1419.0" y="1308.1" width="14" height="14" fill="#ffffff" stroke="#b91c1c" stroke-width="3"></rect>
+<rect x="1481.0" y="1263.1" width="14" height="14" fill="#ffffff" stroke="#b91c1c" stroke-width="3"></rect>
+<text x="830.0" y="1200.0" font-size="22" fill="#4b4b4f" font-weight="400" text-anchor="start">best found ÷ formula, clustered order aa…bb…</text>
+<text x="930.0" y="1656.0" font-size="22" fill="#0b0b0c" font-weight="400" text-anchor="start">clustered orders stay strictly below (n = 2 blue, n = 3 orange)</text>
+<text x="48.0" y="1740.0" font-size="30" fill="#0b0b0c" font-weight="600" text-anchor="start">D · The constant c in house(α) ≥ e^(c/n)</text>
+<text x="48.0" y="1776.0" font-size="24" fill="#4b4b4f" font-weight="400" text-anchor="start">filled: proved · hollow: would follow from Conjecture A · grey: only for a subclass of α</text>
+<line x1="140.0" y1="1860.0" x2="1540.0" y2="1860.0" stroke="#cfcfd3" stroke-width="3"></line>
+<line x1="358.8" y1="1852.0" x2="358.8" y2="1868.0" stroke="#cfcfd3" stroke-width="2"></line>
+<text x="358.8" y="1896.0" font-size="20" fill="#4b4b4f" font-weight="400" text-anchor="middle" font-family='Geist Mono', Menlo, monospace">0.2</text>
+<line x1="796.3" y1="1852.0" x2="796.3" y2="1868.0" stroke="#cfcfd3" stroke-width="2"></line>
+<text x="796.3" y="1896.0" font-size="20" fill="#4b4b4f" font-weight="400" text-anchor="middle" font-family='Geist Mono', Menlo, monospace">0.3</text>
+<line x1="1233.8" y1="1852.0" x2="1233.8" y2="1868.0" stroke="#cfcfd3" stroke-width="2"></line>
+<text x="1233.8" y="1896.0" font-size="20" fill="#4b4b4f" font-weight="400" text-anchor="middle" font-family='Geist Mono', Menlo, monospace">0.4</text>
+<rect x="231.9" y="1850.0" width="20" height="20" fill="#0b0b0c" stroke="#ffffff" stroke-width="2"></rect>
+<text x="241.9" y="1834.0" font-size="22" fill="#0b0b0c" font-weight="600" text-anchor="start">0.1733 Dimitrov 2019, all α</text>
+<rect x="449.7" y="1851.0" width="18" height="18" fill="#ffffff" stroke="#b91c1c" stroke-width="4"></rect>
+<text x="458.7" y="1934.0" font-size="22" fill="#b91c1c" font-weight="600" text-anchor="middle">0.2228 if Conj. A, all α</text>
+<rect x="704.0" y="1850.0" width="20" height="20" fill="#d9d9dc" stroke="#ffffff" stroke-width="2"></rect>
+<text x="714.0" y="1834.0" font-size="22" fill="#4b4b4f" font-weight="400" text-anchor="middle">0.2812 Smyth, non-recip.</text>
+<rect x="828.3" y="1850.0" width="20" height="20" fill="#d9d9dc" stroke="#ffffff" stroke-width="2"></rect>
+<text x="838.3" y="1934.0" font-size="22" fill="#4b4b4f" font-weight="400" text-anchor="middle">0.3096 Dubickas, non-recip.</text>
+<rect x="1401.8" y="1850.0" width="20" height="20" fill="#d9d9dc" stroke="#ffffff" stroke-width="2"></rect>
+<text x="1411.8" y="1834.0" font-size="22" fill="#4b4b4f" font-weight="400" text-anchor="end">0.4407 Pritsker, recip. no circle roots</text>
+<rect x="1424.6" y="1851.0" width="18" height="18" fill="#ffffff" stroke="#d9d9dc" stroke-width="4"></rect>
+<text x="1433.6" y="1934.0" font-size="22" fill="#4b4b4f" font-weight="400" text-anchor="end">0.4457 if Conj. A, same class</text>
+<text x="48.0" y="2010.0" font-size="22" fill="#4b4b4f" font-weight="400" text-anchor="start">The binding case is reciprocal α with conjugates on |z| = 1 (like Lehmer’s): there only (log 2)/4 is known.</text>
+<text x="48.0" y="2086.0" font-size="22" fill="#4b4b4f" font-weight="400" text-anchor="start" font-family='Geist Mono', Menlo, monospace">2026-12-08</text>
+<text x="1552.0" y="2086.0" font-size="22" fill="#4b4b4f" font-weight="400" text-anchor="end" font-family='Geist Mono', Menlo, monospace">36 maximisations · 17-spike capacity solve · worst max/formula 1.000000</text></svg>
+</div>
+<div style="display: flex; flex-direction: column; gap: 32px">
+
+<div style="display: flex; flex-direction: column; gap: 12px">
+<span style="font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: 0.06em; color: #4b4b4f">HOW SURE EACH PART IS</span>
+<div style="display: grid; grid-template-columns: 22px minmax(0, 1fr); column-gap: 10px; align-items: start"><span style="width: 14px; height: 14px; box-sizing: border-box; flex: none; background: #0b0b0c; ; margin-top: 4px"></span><div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 15px; line-height: 21px; font-weight: 600">Proved</span></div></div>
+<div style="display: grid; grid-template-columns: 22px minmax(0, 1fr); column-gap: 10px; align-items: start"><span style="width: 14px; height: 14px; box-sizing: border-box; flex: none; background: #2563eb; ; margin-top: 4px"></span><div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 15px; line-height: 21px; font-weight: 600">Computed</span></div></div>
+<div style="display: grid; grid-template-columns: 22px minmax(0, 1fr); column-gap: 10px; align-items: start"><span style="width: 14px; height: 14px; box-sizing: border-box; flex: none;  border: 2px solid #0b0b0c;; margin-top: 4px"></span><div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 15px; line-height: 21px; font-weight: 600">Proved by one agent, not yet checked</span></div></div>
+<div style="display: grid; grid-template-columns: 22px minmax(0, 1fr); column-gap: 10px; align-items: start"><span style="width: 14px; height: 14px; box-sizing: border-box; flex: none;  border: 2px solid #b91c1c;; margin-top: 4px"></span><div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 15px; line-height: 21px; font-weight: 600">Conjecture, unproved</span></div></div>
+<div style="display: grid; grid-template-columns: 22px minmax(0, 1fr); column-gap: 10px; align-items: start"><span style="width: 14px; height: 14px; box-sizing: border-box; flex: none; background: #d9d9dc; ; margin-top: 4px"></span><div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 15px; line-height: 21px; font-weight: 600">Not checked</span></div></div>
+</div>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<span style="font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: 0.06em; color: #4b4b4f">THE VISUAL AT FULL SIZE</span>
+<svg role="img" aria-label="Full-size version of the same figure" viewBox="0 0 1600 2120" style="display: block; width: 100%; height: auto" font-family="Geist, Helvetica Neue, Arial, sans-serif"><rect width="1600" height="2120" fill="#ffffff"></rect>
+<text x="48.0" y="66.0" font-size="28" fill="#4b4b4f" font-weight="600" text-anchor="start">SCHINZEL–ZASSENHAUS · DIMITROV’S CONSTANT · AN OPEN CONJECTURE</text>
+<text x="48.0" y="136.0" font-size="54" fill="#0b0b0c" font-weight="600" text-anchor="start">Every spike is charged at the longest length.</text>
+<text x="48.0" y="198.0" font-size="54" fill="#0b0b0c" font-weight="600" text-anchor="start">Half of them are much shorter.</text>
+<text x="48.0" y="250.0" font-size="28" fill="#4b4b4f" font-weight="400" text-anchor="start">Dimitrov 2019: house(α) ≥ 2^(1/(4n)) unless α is a root of unity. All panels are computed.</text>
+<text x="48.0" y="330.0" font-size="30" fill="#0b0b0c" font-weight="600" text-anchor="start">A · The hedgehog of an actual α</text>
+<text x="48.0" y="366.0" font-size="24" fill="#4b4b4f" font-weight="400" text-anchor="start">Lehmer’s polynomial: n = 10, house 1.17628,</text>
+<text x="48.0" y="398.0" font-size="24" fill="#4b4b4f" font-weight="400" text-anchor="start">8 of 10 conjugates on |z| = 1 (the binding case)</text>
+<circle cx="400" cy="670" r="150" fill="none" stroke="#cfcfd3" stroke-width="2" stroke-dasharray="6 6"></circle>
+<line x1="400.0" y1="670.0" x2="478.4" y2="670.0" stroke="#2563eb" stroke-width="4"></line>
+<line x1="400.0" y1="670.0" x2="351.8" y2="812.0" stroke="#2563eb" stroke-width="4"></line>
+<line x1="400.0" y1="670.0" x2="456.2" y2="530.9" stroke="#2563eb" stroke-width="4"></line>
+<line x1="400.0" y1="670.0" x2="251.9" y2="693.6" stroke="#2563eb" stroke-width="4"></line>
+<line x1="400.0" y1="670.0" x2="432.4" y2="816.5" stroke="#2563eb" stroke-width="4"></line>
+<line x1="400.0" y1="670.0" x2="432.4" y2="523.5" stroke="#2563eb" stroke-width="4"></line>
+<line x1="400.0" y1="670.0" x2="456.2" y2="809.1" stroke="#2563eb" stroke-width="4"></line>
+<line x1="400.0" y1="670.0" x2="251.9" y2="646.4" stroke="#2563eb" stroke-width="4"></line>
+<line x1="400.0" y1="670.0" x2="351.8" y2="528.0" stroke="#2563eb" stroke-width="4"></line>
+<line x1="400.0" y1="670.0" x2="687.2" y2="670.0" stroke="#2563eb" stroke-width="4"></line>
+<line x1="400.0" y1="670.0" x2="508.4" y2="670.0" stroke="#b91c1c" stroke-width="4"></line>
+<line x1="400.0" y1="670.0" x2="312.6" y2="548.1" stroke="#b91c1c" stroke-width="4"></line>
+<line x1="400.0" y1="670.0" x2="275.6" y2="753.9" stroke="#b91c1c" stroke-width="4"></line>
+<line x1="400.0" y1="670.0" x2="411.8" y2="819.5" stroke="#b91c1c" stroke-width="4"></line>
+<line x1="400.0" y1="670.0" x2="516.9" y2="763.9" stroke="#b91c1c" stroke-width="4"></line>
+<line x1="400.0" y1="670.0" x2="516.9" y2="576.1" stroke="#b91c1c" stroke-width="4"></line>
+<line x1="400.0" y1="670.0" x2="275.6" y2="586.1" stroke="#b91c1c" stroke-width="4"></line>
+<line x1="400.0" y1="670.0" x2="411.8" y2="520.5" stroke="#b91c1c" stroke-width="4"></line>
+<line x1="400.0" y1="670.0" x2="312.6" y2="791.9" stroke="#b91c1c" stroke-width="4"></line>
+<line x1="400.0" y1="670.0" x2="607.5" y2="670.0" stroke="#b91c1c" stroke-width="4"></line>
+<rect x="521.5" y="664.0" width="12" height="12" fill="#0b0b0c" stroke="#ffffff" stroke-width="2"></rect>
+<rect x="462.5" y="530.6" width="12" height="12" fill="#0b0b0c" stroke="#ffffff" stroke-width="2"></rect>
+<rect x="350.2" y="520.6" width="12" height="12" fill="#0b0b0c" stroke="#ffffff" stroke-width="2"></rect>
+<rect x="283.8" y="562.2" width="12" height="12" fill="#0b0b0c" stroke="#ffffff" stroke-width="2"></rect>
+<rect x="252.5" y="614.2" width="12" height="12" fill="#0b0b0c" stroke="#ffffff" stroke-width="2"></rect>
+<rect x="252.5" y="713.8" width="12" height="12" fill="#0b0b0c" stroke="#ffffff" stroke-width="2"></rect>
+<rect x="350.2" y="807.4" width="12" height="12" fill="#0b0b0c" stroke="#ffffff" stroke-width="2"></rect>
+<rect x="283.8" y="765.8" width="12" height="12" fill="#0b0b0c" stroke="#ffffff" stroke-width="2"></rect>
+<rect x="462.5" y="797.4" width="12" height="12" fill="#0b0b0c" stroke="#ffffff" stroke-width="2"></rect>
+<rect x="570.4" y="664.0" width="12" height="12" fill="#0b0b0c" stroke="#ffffff" stroke-width="2"></rect>
+<rect x="396.0" y="666.0" width="8" height="8" fill="#0b0b0c" stroke="none" stroke-width="0"></rect>
+<line x1="60.0" y1="880.0" x2="100.0" y2="880.0" stroke="#2563eb" stroke-width="5"></line>
+<text x="112.0" y="888.0" font-size="24" fill="#0b0b0c" font-weight="400" text-anchor="start">spikes to αᵢ⁴ (length ≤ R⁴)</text>
+<line x1="60.0" y1="916.0" x2="100.0" y2="916.0" stroke="#b91c1c" stroke-width="5"></line>
+<text x="112.0" y="924.0" font-size="24" fill="#0b0b0c" font-weight="400" text-anchor="start">spikes to αᵢ² (length ≤ R²)</text>
+<rect x="74.0" y="946.0" width="12" height="12" fill="#0b0b0c" stroke="none" stroke-width="0"></rect>
+<text x="112.0" y="960.0" font-size="24" fill="#0b0b0c" font-weight="400" text-anchor="start">conjugates αᵢ · dashed: |z| = 1</text>
+<text x="60.0" y="1006.0" font-size="24" fill="#0b0b0c" font-weight="600" text-anchor="start">computed d(K) = 1.049 (≥ 1, as it must be)</text>
+<text x="60.0" y="1040.0" font-size="24" fill="#4b4b4f" font-weight="400" text-anchor="start">bounds: Dubinin 1.786 · Conjecture A 1.673</text>
+<text x="830.0" y="330.0" font-size="30" fill="#0b0b0c" font-weight="600" text-anchor="start">B · The extremal shape: an alternating star</text>
+<text x="830.0" y="366.0" font-size="24" fill="#4b4b4f" font-weight="400" text-anchor="start">5 long spikes (a) between 5 short ones (b = 0.72a)</text>
+<line x1="1110.0" y1="640.0" x2="1110.0" y2="440.0" stroke="#2563eb" stroke-width="5"></line>
+<line x1="1110.0" y1="640.0" x2="1025.4" y2="523.5" stroke="#b91c1c" stroke-width="5"></line>
+<line x1="1110.0" y1="640.0" x2="919.8" y2="578.2" stroke="#2563eb" stroke-width="5"></line>
+<line x1="1110.0" y1="640.0" x2="973.0" y2="684.5" stroke="#b91c1c" stroke-width="5"></line>
+<line x1="1110.0" y1="640.0" x2="992.4" y2="801.8" stroke="#2563eb" stroke-width="5"></line>
+<line x1="1110.0" y1="640.0" x2="1110.0" y2="784.0" stroke="#b91c1c" stroke-width="5"></line>
+<line x1="1110.0" y1="640.0" x2="1227.6" y2="801.8" stroke="#2563eb" stroke-width="5"></line>
+<line x1="1110.0" y1="640.0" x2="1247.0" y2="684.5" stroke="#b91c1c" stroke-width="5"></line>
+<line x1="1110.0" y1="640.0" x2="1300.2" y2="578.2" stroke="#2563eb" stroke-width="5"></line>
+<line x1="1110.0" y1="640.0" x2="1194.6" y2="523.5" stroke="#b91c1c" stroke-width="5"></line>
+<text x="1110.0" y="868.0" font-size="26" fill="#4b4b4f" font-weight="400" text-anchor="middle">z ↦ z⁵ folds it onto one segment ↓</text>
+<line x1="880.0" y1="920.0" x2="984.5" y2="920.0" stroke="#b91c1c" stroke-width="6"></line>
+<line x1="984.5" y1="920.0" x2="1524.5" y2="920.0" stroke="#2563eb" stroke-width="6"></line>
+<rect x="979.5" y="915.0" width="10" height="10" fill="#0b0b0c" stroke="none" stroke-width="0"></rect>
+<text x="984.5" y="954.0" font-size="22" fill="#4b4b4f" font-weight="400" text-anchor="middle">0</text>
+<text x="880.0" y="954.0" font-size="22" fill="#4b4b4f" font-weight="400" text-anchor="middle">−b⁵</text>
+<text x="1524.5" y="954.0" font-size="22" fill="#4b4b4f" font-weight="400" text-anchor="middle">a⁵</text>
+<text x="830.0" y="1006.0" font-size="24" fill="#4b4b4f" font-weight="400" text-anchor="start">segment capacity = length/4, so d(star)⁵ = (a⁵ + b⁵)/4</text>
+<text x="830.0" y="1040.0" font-size="24" fill="#0b0b0c" font-weight="600" text-anchor="start">Conjecture A: no arrangement of the lengths beats it</text>
+<text x="48.0" y="1120.0" font-size="30" fill="#0b0b0c" font-weight="600" text-anchor="start">C · Best capacity found vs the conjectured formula</text>
+<text x="48.0" y="1156.0" font-size="24" fill="#4b4b4f" font-weight="400" text-anchor="start">n spikes of length 1 and n of length b, all directions free; exact conformal-map solver, local search</text>
+<line x1="130.0" y1="1512.7" x2="760.0" y2="1512.7" stroke="#e6e6e8" stroke-width="1.5"></line>
+<text x="118.0" y="1520.7" font-size="22" fill="#4b4b4f" font-weight="400" text-anchor="end" font-family='Geist Mono', Menlo, monospace">0.5</text>
+<line x1="130.0" y1="1418.1" x2="760.0" y2="1418.1" stroke="#e6e6e8" stroke-width="1.5"></line>
+<text x="118.0" y="1426.1" font-size="22" fill="#4b4b4f" font-weight="400" text-anchor="end" font-family='Geist Mono', Menlo, monospace">0.6</text>
+<line x1="130.0" y1="1323.5" x2="760.0" y2="1323.5" stroke="#e6e6e8" stroke-width="1.5"></line>
+<text x="118.0" y="1331.5" font-size="22" fill="#4b4b4f" font-weight="400" text-anchor="end" font-family='Geist Mono', Menlo, monospace">0.7</text>
+<line x1="130.0" y1="1228.9" x2="760.0" y2="1228.9" stroke="#e6e6e8" stroke-width="1.5"></line>
+<text x="118.0" y="1236.9" font-size="22" fill="#4b4b4f" font-weight="400" text-anchor="end" font-family='Geist Mono', Menlo, monospace">0.8</text>
+<text x="130.0" y="1592.0" font-size="22" fill="#4b4b4f" font-weight="400" text-anchor="middle" font-family='Geist Mono', Menlo, monospace">0</text>
+<text x="445.0" y="1592.0" font-size="22" fill="#4b4b4f" font-weight="400" text-anchor="middle" font-family='Geist Mono', Menlo, monospace">0.5</text>
+<text x="760.0" y="1592.0" font-size="22" fill="#4b4b4f" font-weight="400" text-anchor="middle" font-family='Geist Mono', Menlo, monospace">1</text>
+<line x1="130.0" y1="1560.0" x2="760.0" y2="1560.0" stroke="#cfcfd3" stroke-width="2"></line>
+<text x="445.0" y="1622.0" font-size="22" fill="#4b4b4f" font-weight="400" text-anchor="middle">b (short / long)</text>
+<line x1="130.0" y1="1316.8" x2="760.0" y2="1316.8" stroke="#4b4b4f" stroke-width="2.5" stroke-dasharray="10 8"></line>
+<path d="M130.0 1512.7L136.3 1512.7L142.6 1512.6L148.9 1512.5L155.2 1512.3L161.5 1512.1L167.8 1511.9L174.1 1511.5L180.4 1511.2L186.7 1510.8L193.0 1510.3L199.3 1509.8L205.6 1509.3L211.9 1508.7L218.2 1508.1L224.5 1507.4L230.8 1506.7L237.1 1505.9L243.4 1505.1L249.7 1504.2L256.0 1503.3L262.3 1502.4L268.6 1501.4L274.9 1500.4L281.2 1499.3L287.5 1498.1L293.8 1497.0L300.1 1495.8L306.4 1494.5L312.7 1493.2L319.0 1491.9L325.3 1490.5L331.6 1489.1L337.9 1487.6L344.2 1486.1L350.5 1484.6L356.8 1483.0L363.1 1481.4L369.4 1479.7L375.7 1478.0L382.0 1476.3L388.3 1474.5L394.6 1472.7L400.9 1470.8L407.2 1468.9L413.5 1467.0L419.8 1465.1L426.1 1463.1L432.4 1461.0L438.7 1459.0L445.0 1456.9L451.3 1454.7L457.6 1452.6L463.9 1450.4L470.2 1448.1L476.5 1445.9L482.8 1443.6L489.1 1441.3L495.4 1438.9L501.7 1436.5L508.0 1434.1L514.3 1431.7L520.6 1429.2L526.9 1426.7L533.2 1424.1L539.5 1421.6L545.8 1419.0L552.1 1416.4L558.4 1413.7L564.7 1411.0L571.0 1408.3L577.3 1405.6L583.6 1402.9L589.9 1400.1L596.2 1397.3L602.5 1394.5L608.8 1391.6L615.1 1388.7L621.4 1385.8L627.7 1382.9L634.0 1380.0L640.3 1377.0L646.6 1374.0L652.9 1371.0L659.2 1368.0L665.5 1364.9L671.8 1361.9L678.1 1358.8L684.4 1355.6L690.7 1352.5L697.0 1349.4L703.3 1346.2L709.6 1343.0L715.9 1339.8L722.2 1336.5L728.5 1333.3L734.8 1330.0L741.1 1326.7L747.4 1323.4L753.7 1320.1L760.0 1316.8" fill="none" stroke="#2563eb" stroke-width="4"></path>
+<rect x="185.0" y="1502.3" width="16" height="16" fill="#2563eb" stroke="#ffffff" stroke-width="2"></rect>
+<rect x="248.0" y="1495.3" width="16" height="16" fill="#2563eb" stroke="#ffffff" stroke-width="2"></rect>
+<rect x="311.0" y="1483.9" width="16" height="16" fill="#2563eb" stroke="#ffffff" stroke-width="2"></rect>
+<rect x="374.0" y="1468.3" width="16" height="16" fill="#2563eb" stroke="#ffffff" stroke-width="2"></rect>
+<rect x="437.0" y="1448.9" width="16" height="16" fill="#2563eb" stroke="#ffffff" stroke-width="2"></rect>
+<rect x="500.0" y="1426.1" width="16" height="16" fill="#2563eb" stroke="#ffffff" stroke-width="2"></rect>
+<rect x="563.0" y="1400.3" width="16" height="16" fill="#2563eb" stroke="#ffffff" stroke-width="2"></rect>
+<rect x="626.0" y="1372.0" width="16" height="16" fill="#2563eb" stroke="#ffffff" stroke-width="2"></rect>
+<rect x="689.0" y="1341.4" width="16" height="16" fill="#2563eb" stroke="#ffffff" stroke-width="2"></rect>
+<text x="138.0" y="1306.8" font-size="20" fill="#4b4b4f" font-weight="400" text-anchor="start">Dubinin (longest spike only), n = 2</text>
+<line x1="130.0" y1="1234.9" x2="760.0" y2="1234.9" stroke="#4b4b4f" stroke-width="2.5" stroke-dasharray="10 8"></line>
+<path d="M130.0 1389.8L136.3 1389.8L142.6 1389.8L148.9 1389.8L155.2 1389.8L161.5 1389.7L167.8 1389.7L174.1 1389.7L180.4 1389.7L186.7 1389.6L193.0 1389.6L199.3 1389.5L205.6 1389.4L211.9 1389.3L218.2 1389.2L224.5 1389.1L230.8 1389.0L237.1 1388.8L243.4 1388.6L249.7 1388.4L256.0 1388.2L262.3 1387.9L268.6 1387.7L274.9 1387.4L281.2 1387.0L287.5 1386.7L293.8 1386.3L300.1 1385.9L306.4 1385.4L312.7 1385.0L319.0 1384.5L325.3 1383.9L331.6 1383.3L337.9 1382.7L344.2 1382.1L350.5 1381.4L356.8 1380.6L363.1 1379.9L369.4 1379.1L375.7 1378.2L382.0 1377.3L388.3 1376.4L394.6 1375.4L400.9 1374.4L407.2 1373.3L413.5 1372.2L419.8 1371.0L426.1 1369.8L432.4 1368.6L438.7 1367.3L445.0 1365.9L451.3 1364.5L457.6 1363.1L463.9 1361.6L470.2 1360.0L476.5 1358.4L482.8 1356.7L489.1 1355.0L495.4 1353.3L501.7 1351.5L508.0 1349.6L514.3 1347.7L520.6 1345.8L526.9 1343.7L533.2 1341.7L539.5 1339.6L545.8 1337.4L552.1 1335.2L558.4 1332.9L564.7 1330.6L571.0 1328.2L577.3 1325.8L583.6 1323.3L589.9 1320.8L596.2 1318.2L602.5 1315.6L608.8 1312.9L615.1 1310.2L621.4 1307.4L627.7 1304.6L634.0 1301.7L640.3 1298.8L646.6 1295.8L652.9 1292.8L659.2 1289.8L665.5 1286.7L671.8 1283.5L678.1 1280.3L684.4 1277.1L690.7 1273.8L697.0 1270.4L703.3 1267.1L709.6 1263.7L715.9 1260.2L722.2 1256.7L728.5 1253.2L734.8 1249.6L741.1 1246.0L747.4 1242.3L753.7 1238.6L760.0 1234.9" fill="none" stroke="#b91c1c" stroke-width="4"></path>
+<rect x="185.0" y="1381.6" width="16" height="16" fill="#b91c1c" stroke="#ffffff" stroke-width="2"></rect>
+<rect x="248.0" y="1380.2" width="16" height="16" fill="#b91c1c" stroke="#ffffff" stroke-width="2"></rect>
+<rect x="311.0" y="1376.5" width="16" height="16" fill="#b91c1c" stroke="#ffffff" stroke-width="2"></rect>
+<rect x="374.0" y="1369.3" width="16" height="16" fill="#b91c1c" stroke="#ffffff" stroke-width="2"></rect>
+<rect x="437.0" y="1357.9" width="16" height="16" fill="#b91c1c" stroke="#ffffff" stroke-width="2"></rect>
+<rect x="500.0" y="1341.6" width="16" height="16" fill="#b91c1c" stroke="#ffffff" stroke-width="2"></rect>
+<rect x="563.0" y="1320.2" width="16" height="16" fill="#b91c1c" stroke="#ffffff" stroke-width="2"></rect>
+<rect x="626.0" y="1293.7" width="16" height="16" fill="#b91c1c" stroke="#ffffff" stroke-width="2"></rect>
+<rect x="689.0" y="1262.4" width="16" height="16" fill="#b91c1c" stroke="#ffffff" stroke-width="2"></rect>
+<text x="138.0" y="1224.9" font-size="20" fill="#4b4b4f" font-weight="400" text-anchor="start">Dubinin (longest spike only), n = 3</text>
+<text x="319.0" y="1543.0" font-size="22" fill="#2563eb" font-weight="600" text-anchor="start">n = 2: ((1 + b²)/4)^(1/2)</text>
+<text x="142.6" y="1350.0" font-size="22" fill="#b91c1c" font-weight="600" text-anchor="start">n = 3: ((1 + b³)/4)^(1/3)</text>
+<text x="130.0" y="1656.0" font-size="22" fill="#0b0b0c" font-weight="400" text-anchor="start">squares: best found, alternating order: on the curve</text>
+<line x1="930.0" y1="1560.0" x2="1550.0" y2="1560.0" stroke="#e6e6e8" stroke-width="1.5"></line>
+<text x="918.0" y="1568.0" font-size="22" fill="#4b4b4f" font-weight="400" text-anchor="end" font-family='Geist Mono', Menlo, monospace">0.990</text>
+<line x1="930.0" y1="1407.8" x2="1550.0" y2="1407.8" stroke="#e6e6e8" stroke-width="1.5"></line>
+<text x="918.0" y="1415.8" font-size="22" fill="#4b4b4f" font-weight="400" text-anchor="end" font-family='Geist Mono', Menlo, monospace">0.995</text>
+<line x1="930.0" y1="1255.7" x2="1550.0" y2="1255.7" stroke="#0b0b0c" stroke-width="2.5"></line>
+<text x="918.0" y="1263.7" font-size="22" fill="#4b4b4f" font-weight="400" text-anchor="end" font-family='Geist Mono', Menlo, monospace">1.000</text>
+<text x="1550.0" y="1243.7" font-size="20" fill="#0b0b0c" font-weight="600" text-anchor="end">the formula</text>
+<text x="930.0" y="1592.0" font-size="22" fill="#4b4b4f" font-weight="400" text-anchor="middle" font-family='Geist Mono', Menlo, monospace">0</text>
+<text x="1240.0" y="1592.0" font-size="22" fill="#4b4b4f" font-weight="400" text-anchor="middle" font-family='Geist Mono', Menlo, monospace">0.5</text>
+<text x="1550.0" y="1592.0" font-size="22" fill="#4b4b4f" font-weight="400" text-anchor="middle" font-family='Geist Mono', Menlo, monospace">1</text>
+<line x1="930.0" y1="1560.0" x2="1550.0" y2="1560.0" stroke="#cfcfd3" stroke-width="2"></line>
+<text x="1240.0" y="1622.0" font-size="22" fill="#4b4b4f" font-weight="400" text-anchor="middle">b (short / long)</text>
+<path d="M992.0 1300.4L1054.0 1389.1L1116.0 1452.2L1178.0 1459.1L1240.0 1422.5L1302.0 1369.2L1364.0 1319.3L1426.0 1282.7L1488.0 1261.9" fill="none" stroke="#2563eb" stroke-width="2"></path>
+<rect x="985.0" y="1293.4" width="14" height="14" fill="#ffffff" stroke="#2563eb" stroke-width="3"></rect>
+<rect x="1047.0" y="1382.1" width="14" height="14" fill="#ffffff" stroke="#2563eb" stroke-width="3"></rect>
+<rect x="1109.0" y="1445.2" width="14" height="14" fill="#ffffff" stroke="#2563eb" stroke-width="3"></rect>
+<rect x="1171.0" y="1452.1" width="14" height="14" fill="#ffffff" stroke="#2563eb" stroke-width="3"></rect>
+<rect x="1233.0" y="1415.5" width="14" height="14" fill="#ffffff" stroke="#2563eb" stroke-width="3"></rect>
+<rect x="1295.0" y="1362.2" width="14" height="14" fill="#ffffff" stroke="#2563eb" stroke-width="3"></rect>
+<rect x="1357.0" y="1312.3" width="14" height="14" fill="#ffffff" stroke="#2563eb" stroke-width="3"></rect>
+<rect x="1419.0" y="1275.7" width="14" height="14" fill="#ffffff" stroke="#2563eb" stroke-width="3"></rect>
+<rect x="1481.0" y="1254.9" width="14" height="14" fill="#ffffff" stroke="#2563eb" stroke-width="3"></rect>
+<path d="M992.0 1260.7L1054.0 1293.0L1116.0 1362.8L1178.0 1444.0L1240.0 1482.5L1302.0 1453.5L1364.0 1384.4L1426.0 1315.1L1488.0 1270.1" fill="none" stroke="#b91c1c" stroke-width="2"></path>
+<rect x="985.0" y="1253.7" width="14" height="14" fill="#ffffff" stroke="#b91c1c" stroke-width="3"></rect>
+<rect x="1047.0" y="1286.0" width="14" height="14" fill="#ffffff" stroke="#b91c1c" stroke-width="3"></rect>
+<rect x="1109.0" y="1355.8" width="14" height="14" fill="#ffffff" stroke="#b91c1c" stroke-width="3"></rect>
+<rect x="1171.0" y="1437.0" width="14" height="14" fill="#ffffff" stroke="#b91c1c" stroke-width="3"></rect>
+<rect x="1233.0" y="1475.5" width="14" height="14" fill="#ffffff" stroke="#b91c1c" stroke-width="3"></rect>
+<rect x="1295.0" y="1446.5" width="14" height="14" fill="#ffffff" stroke="#b91c1c" stroke-width="3"></rect>
+<rect x="1357.0" y="1377.4" width="14" height="14" fill="#ffffff" stroke="#b91c1c" stroke-width="3"></rect>
+<rect x="1419.0" y="1308.1" width="14" height="14" fill="#ffffff" stroke="#b91c1c" stroke-width="3"></rect>
+<rect x="1481.0" y="1263.1" width="14" height="14" fill="#ffffff" stroke="#b91c1c" stroke-width="3"></rect>
+<text x="830.0" y="1200.0" font-size="22" fill="#4b4b4f" font-weight="400" text-anchor="start">best found ÷ formula, clustered order aa…bb…</text>
+<text x="930.0" y="1656.0" font-size="22" fill="#0b0b0c" font-weight="400" text-anchor="start">clustered orders stay strictly below (n = 2 blue, n = 3 orange)</text>
+<text x="48.0" y="1740.0" font-size="30" fill="#0b0b0c" font-weight="600" text-anchor="start">D · The constant c in house(α) ≥ e^(c/n)</text>
+<text x="48.0" y="1776.0" font-size="24" fill="#4b4b4f" font-weight="400" text-anchor="start">filled: proved · hollow: would follow from Conjecture A · grey: only for a subclass of α</text>
+<line x1="140.0" y1="1860.0" x2="1540.0" y2="1860.0" stroke="#cfcfd3" stroke-width="3"></line>
+<line x1="358.8" y1="1852.0" x2="358.8" y2="1868.0" stroke="#cfcfd3" stroke-width="2"></line>
+<text x="358.8" y="1896.0" font-size="20" fill="#4b4b4f" font-weight="400" text-anchor="middle" font-family='Geist Mono', Menlo, monospace">0.2</text>
+<line x1="796.3" y1="1852.0" x2="796.3" y2="1868.0" stroke="#cfcfd3" stroke-width="2"></line>
+<text x="796.3" y="1896.0" font-size="20" fill="#4b4b4f" font-weight="400" text-anchor="middle" font-family='Geist Mono', Menlo, monospace">0.3</text>
+<line x1="1233.8" y1="1852.0" x2="1233.8" y2="1868.0" stroke="#cfcfd3" stroke-width="2"></line>
+<text x="1233.8" y="1896.0" font-size="20" fill="#4b4b4f" font-weight="400" text-anchor="middle" font-family='Geist Mono', Menlo, monospace">0.4</text>
+<rect x="231.9" y="1850.0" width="20" height="20" fill="#0b0b0c" stroke="#ffffff" stroke-width="2"></rect>
+<text x="241.9" y="1834.0" font-size="22" fill="#0b0b0c" font-weight="600" text-anchor="start">0.1733 Dimitrov 2019, all α</text>
+<rect x="449.7" y="1851.0" width="18" height="18" fill="#ffffff" stroke="#b91c1c" stroke-width="4"></rect>
+<text x="458.7" y="1934.0" font-size="22" fill="#b91c1c" font-weight="600" text-anchor="middle">0.2228 if Conj. A, all α</text>
+<rect x="704.0" y="1850.0" width="20" height="20" fill="#d9d9dc" stroke="#ffffff" stroke-width="2"></rect>
+<text x="714.0" y="1834.0" font-size="22" fill="#4b4b4f" font-weight="400" text-anchor="middle">0.2812 Smyth, non-recip.</text>
+<rect x="828.3" y="1850.0" width="20" height="20" fill="#d9d9dc" stroke="#ffffff" stroke-width="2"></rect>
+<text x="838.3" y="1934.0" font-size="22" fill="#4b4b4f" font-weight="400" text-anchor="middle">0.3096 Dubickas, non-recip.</text>
+<rect x="1401.8" y="1850.0" width="20" height="20" fill="#d9d9dc" stroke="#ffffff" stroke-width="2"></rect>
+<text x="1411.8" y="1834.0" font-size="22" fill="#4b4b4f" font-weight="400" text-anchor="end">0.4407 Pritsker, recip. no circle roots</text>
+<rect x="1424.6" y="1851.0" width="18" height="18" fill="#ffffff" stroke="#d9d9dc" stroke-width="4"></rect>
+<text x="1433.6" y="1934.0" font-size="22" fill="#4b4b4f" font-weight="400" text-anchor="end">0.4457 if Conj. A, same class</text>
+<text x="48.0" y="2010.0" font-size="22" fill="#4b4b4f" font-weight="400" text-anchor="start">The binding case is reciprocal α with conjugates on |z| = 1 (like Lehmer’s): there only (log 2)/4 is known.</text>
+<text x="48.0" y="2086.0" font-size="22" fill="#4b4b4f" font-weight="400" text-anchor="start" font-family='Geist Mono', Menlo, monospace">2026-12-08</text>
+<text x="1552.0" y="2086.0" font-size="22" fill="#4b4b4f" font-weight="400" text-anchor="end" font-family='Geist Mono', Menlo, monospace">36 maximisations · 17-spike capacity solve · worst max/formula 1.000000</text></svg>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1200,"height":4900}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

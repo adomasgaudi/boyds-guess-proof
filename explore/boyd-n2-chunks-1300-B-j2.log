@@ -1,0 +1,25 @@
+[0,-1,0,0,-1,0,0,0,0,0] CLOSED nodes=3 pruned: budget=0 lemmaE=1 rouche=0 ell<=j=0 schur=0; float-prunes not re-proved=0; survivors=0; time=0.0s
+[0,-1,0,0,1,0,0,0,0,0] CLOSED nodes=3 pruned: budget=0 lemmaE=1 rouche=0 ell<=j=0 schur=0; float-prunes not re-proved=0; survivors=0; time=0.0s
+[-1,0,0,0,0,0,0,0,0,-1] CLOSED nodes=2 pruned: budget=0 lemmaE=1 rouche=0 ell<=j=0 schur=0; float-prunes not re-proved=0; survivors=0; time=0.0s
+[-1,0,0,0,0,0,0,0,-1,0] CLOSED nodes=3 pruned: budget=0 lemmaE=1 rouche=0 ell<=j=0 schur=0; float-prunes not re-proved=0; survivors=0; time=0.0s
+[-1,0,0,0,0,0,0,-1,0,0] CLOSED nodes=5 pruned: budget=0 lemmaE=1 rouche=0 ell<=j=0 schur=0; float-prunes not re-proved=0; survivors=0; time=0.0s
+[-1,0,0,0,0,0,-1,0,0,0] CLOSED nodes=9 pruned: budget=0 lemmaE=0 rouche=0 ell<=j=0 schur=1; float-prunes not re-proved=0; survivors=0; time=0.1s
+[-1,0,0,0,0,-1,0,0,0,0] CLOSED nodes=7 pruned: budget=0 lemmaE=0 rouche=0 ell<=j=0 schur=1; float-prunes not re-proved=0; survivors=0; time=0.1s
+[-1,0,0,0,-1,0,0,0,0,0] TIMEOUT -> SPLIT into 1
+[1,0,0,0,0,0,0,0,0,-1] CLOSED nodes=2 pruned: budget=0 lemmaE=1 rouche=0 ell<=j=0 schur=0; float-prunes not re-proved=0; survivors=0; time=0.0s
+[1,0,0,0,0,0,0,0,1,0] CLOSED nodes=3 pruned: budget=0 lemmaE=1 rouche=0 ell<=j=0 schur=0; float-prunes not re-proved=0; survivors=0; time=0.0s
+[1,0,0,0,0,0,0,-1,0,0] CLOSED nodes=5 pruned: budget=0 lemmaE=1 rouche=0 ell<=j=0 schur=0; float-prunes not re-proved=0; survivors=0; time=0.0s
+[1,0,0,0,0,0,1,0,0,0] CLOSED nodes=9 pruned: budget=0 lemmaE=0 rouche=0 ell<=j=0 schur=1; float-prunes not re-proved=0; survivors=0; time=0.1s
+[1,0,0,0,0,-1,0,0,0,0] CLOSED nodes=7 pruned: budget=0 lemmaE=0 rouche=0 ell<=j=0 schur=1; float-prunes not re-proved=0; survivors=0; time=0.1s
+[1,0,0,0,1,0,0,0,0,0] TIMEOUT -> SPLIT into 1
+[-1,0,0,0,-1,0,0,0,0,0,0,0,0,0,0,0] TIMEOUT -> SPLIT into 1
+[1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0] TIMEOUT -> SPLIT into 1
+[-1,0,0,0,-1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0] TIMEOUT -> SPLIT into 1
+[1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0] TIMEOUT -> SPLIT into 1
+[-1,0,0,0,-1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0] TIMEOUT -> SPLIT into 1
+[1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0] TIMEOUT -> SPLIT into 1
+[-1,0,0,0,-1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0] ERROR N1=1300 case=B t=19/20 kmax=80 rho=0.794608 PMIN=0.655865618 PMAX=0.754877666
+start prefix: [1, -1, 0, 0, 0, -1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+   .. nodes=500 depth=80 prefix=[(0, 1), (1, -1), (5, -1)] t=45s
+   .. nodes=1000 depth=80 prefix=[(0, 1), (1, -1), (5, -1)] t=88s
+

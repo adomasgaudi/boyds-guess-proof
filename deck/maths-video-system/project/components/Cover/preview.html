@@ -1,0 +1,25 @@
+<!-- @dsCard height=300 -->
+<div style="position:relative;width:960px;height:300px;background:var(--board);overflow:hidden">
+  <!--
+    blocks: plane (board ground's panel), var-input, var-a, var-b, param — widths in space-4 multiples (64px), height 100px.
+    arrangement: top band, unequal strips bleeding off the right edge (the name is too wide for the left zone).
+    pattern: literal motif — unit-circle arcs with one radius vector, the video's central picture (17:03, 22:20); stroke chalk on blocks.
+    steps and radii: space-4 = 64px pitch, space-3 = 32px insets, radius-panel 2px on blocks.
+  -->
+  <svg width="960" height="100" viewBox="0 0 960 100" style="position:absolute;left:0;top:0" aria-hidden="true">
+    <style>.b0{fill:var(--plane)}.b1{fill:var(--var-input)}.b2{fill:var(--var-a)}.b3{fill:var(--var-b)}.b4{fill:var(--param)}.blk{rx:var(--radius-panel)}.arc{fill:none;stroke:var(--board);stroke-width:2}.vec{stroke:var(--board);stroke-width:2.5}</style>
+    <rect class="b0 blk" x="0" y="0" width="320" height="100"/>
+    <rect class="b1 blk" x="320" y="0" width="256" height="100"/>
+    <rect class="b2 blk" x="576" y="0" width="128" height="100"/>
+    <rect class="b3 blk" x="704" y="0" width="64" height="100"/>
+    <rect class="b4 blk" x="768" y="0" width="192" height="100"/>
+    <circle cx="448" cy="50" r="36" class="arc"/><line x1="448" y1="50" x2="473" y2="25" class="vec"/>
+    <circle cx="864" cy="50" r="36" class="arc"/><line x1="864" y1="50" x2="900" y2="50" class="vec"/>
+    <circle cx="640" cy="50" r="36" class="arc"/><line x1="640" y1="50" x2="615" y2="75" class="vec"/>
+    <path d="M32 88 A64 64 0 0 1 96 24" style="fill:none;stroke:var(--chalk-2);stroke-width:2"/>
+  </svg>
+  <div style="position:absolute;left:32px;bottom:32px;max-width:900px">
+    <div style="font-family:var(--font-math);font-size:52px;line-height:.95;color:var(--chalk)">System - style -<br>Maths Video</div>
+    <div style="font-family:var(--font-math);font-size:14px;line-height:1.4;color:var(--chalk-2);margin-top:12px">One colour per variable, one idea per screen, the picture before the formula.</div>
+  </div>
+</div>

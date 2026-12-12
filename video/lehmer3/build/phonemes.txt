@@ -1,0 +1,55 @@
+s01.0	11.15s	lˈʊk æt ðɪs ɡlˈoʊɪŋ ɹˈɪŋ. ˈɛvɹi pˈɔɪnt ɪn ɪɾ ɪz ɐ ɹˈuːt əvə pˌɑːlɪnˈoʊmɪəl, ænd ˈɛvɹi pˌɑːlɪnˈoʊmɪəl ɪz æz plˈeɪn æz ðeɪ kˈʌm: ˈiːtʃ kˌoʊɪfˈɪʃənt ɪz mˈaɪnəs wˌʌn, zˈiəɹoʊ, ɔːɹ wˈʌn.
+s01.1	9.07s	juː kæn sˈiː wˌɛɹ ðə ɹˈuːts lˈaɪk tə bˈiː. ðeɪ kɹˈaʊd ˌɑːntʊ ðɪs dˈæʃt sˈɜːkəl, ðə sˈɜːkəl ʌv ɹˈeɪdɪəs wˌʌn. ænd ɚɹˈaʊnd ɐ fjˈuː spˈɑːts ˈɔn ɪt, ðɛɹˌɑːɹ dˈɑːɹk hˈoʊlz.
+s01.2	7.68s	hˈɪɹz ðə kwˈɛstʃən. hˌaʊ lˈɪɾəl kæn ɐ pˌɑːlɪnˈoʊmɪəlz ɹˈuːts stˈɪk ˈaʊt pˈæst ðɪs sˈɜːkəl, ˈɔːl təɡˈɛðɚ, wɪðˌaʊt ˈɛvɹi wˈʌn ʌv ðˌɛm sˈɪɾɪŋ ˈɔn ɪt?
+s01.3	10.41s	dˈɛɹɪk lˈeɪmɚ ˈæskt ðæt wɪð pˈɛnsəl ænd pˈeɪpɚ, ˈɔːlmoʊst ɐ sˈɛntʃɚɹi ɐɡˈoʊ. nˈoʊbɑːdi nˈoʊz ðɪ ˈænsɚ. baɪ ðɪ ˈɛnd, juːl sˈiː ðɪ ɛɡzˈækt plˈeɪs wˌɛɹ ðɪ ˈænsɚ wʊdhˌævtə bˈiː.
+s02.0	9.41s	fˈɜːst, wˌaɪ ɹˈuːts? bɪkˈʌz ɐ pˌɑːlɪnˈoʊmɪəl ɪz ɐ ɹˈuːl ɪn dɪsɡˈaɪz. tˈeɪk ðˈɪswˌʌn: ðə nˈɛkst nˈʌmbɚɹ ɪz θɹˈiː tˈaɪmz ðə kˈɜːɹənt wˌʌn, mˈaɪnəs ðə wˈʌn bᵻfˈoːɹ.
+s02.1	4.98s	ɹˈʌn ɪt, ænd juː ɡˈɛt wˌʌn, tˈuː, fˈaɪv, θˈɜːtiːn, θˈɜːɾifˈoːɹ. ðə nˈʌmbɚz klˈaɪm fˈæst.
+s02.2	11.78s	nˈaʊ dᵻvˈaɪd ˈiːtʃ nˈʌmbɚ baɪ ðə wˈʌn bᵻfˈoːɹ ɪt. juːd ɛkspˈɛkt ðə ɹˈeɪʃɪˌoʊ tə kˈiːp tʃˈeɪndʒɪŋ. ɪt dˈʌzənt. ɪt sˈɛɾəlz ˌɔn wˈʌn vˈæljuː, sˌoʊ ˈɛvɹi stˈɛp stɹˈɛtʃᵻz ðə hˈoʊl sˈiːkwəns baɪ ðə sˈeɪm fˈæktɚ.
+s02.3	8.87s	ðæt fˈæktɚɹ ɪz ɐ ɹˈuːt ʌvðə ɹˈuːlz pˌɑːlɪnˈoʊmɪəl. ɹˈaɪt ðə ɹˈuːl æz wˈʌn lˈaɪn ʌv ˈældʒᵻbɹə, ænd ɪts ɹˈuːts tˈɛl juː hˌaʊ ðə ɹˈuːl bᵻhˈeɪvz fɚɹˈɛvɚ.
+s03.0	10.84s	mˈoʊst ɹˈuːts ˌɑːɹnt ˈɔːɹdɪnˌɛɹi nˈʌmbɚz. tˈuː aʊtsˈaɪdɚz, ɐ sɚvˈeɪɚ kˈɔːld kˈæspɑːɹ wˈɛsəl ænd ɐ bˈʊkkiːpɚ kˈɔːld dʒˈiːnɹˈɑːbɚt ˈɑːɹɡænd, ʃˈoʊd hˌaʊ tə dɹˈɔː ðˌɛm æz pˈɔɪnts ɪn ɐ plˈeɪn.
+s03.1	10.29s	sˌoʊ ɹˈiːd ˈiːtʃ pˈɔɪnt æz ɐ mˈoʊʃən ðæt ɹᵻpˈiːts ˈɛvɹi tˈɪk əvə klˈɑːk. ɪts dˈɪstəns fɹʌmðə sˈɛntɚɹ ɪz hˌaʊ mˈʌtʃ ɪt stɹˈɛtʃᵻz pɜː tˈɪk. ɪts ˈæŋɡəl ɪz hˌaʊ fˈɑːɹ ɪt tˈɜːnz.
+s03.2	11.22s	ɐ pˈɔɪnt aʊtsˈaɪd ðə sˈɜːkəl spˈaɪɚɹəlz ˈaʊtwɚd. ɐ pˈɔɪnt ɪnsˈaɪd spˈaɪɚɹəlz ˈɪn, ænd fˈeɪdz. ɐ pˈɔɪnt ɹˈaɪt ɔnðə sˈɜːkəl ˈoʊnli tˈɜːnz, lˈaɪk ðə hˈænd əvə klˈɑːk, ænd nˈɛvɚ ɡɹˈoʊz.
+s04.0	12.47s	hˈɪɹz ˌaʊɚ fˈɜːst ɹˈuːl ˈæktɪŋ ˌɔn ɹˈiːəl spˈeɪs. ˈɛvɹi pˈɔɪnt ʌv ðɪs skwˈɛɹ mˈuːvz baɪ ðə sˈeɪm hˈoʊlnˈʌmbɚ ɹˈɛsᵻpˌiː ˈiːtʃ tˈɪk, ænd ɹˈæps ɚɹˈaʊnd ðɪ ˈɛdʒᵻz. vlˈædɪmˌɪɹ ˈɑːɹnəld mˌeɪd ðɪs ɛɡzˈæmpəl fˈeɪməs.
+s04.1	8.74s	wˈɑːtʃ ðə blˈɑːb. wˈʌn dᵻɹˈɛkʃən stɹˈɛtʃᵻz baɪ ɛɡzˈæktli ðə fˈæktɚ wiː fˈaʊnd. ðɪ ˈʌðɚ skwˈiːzᵻz baɪ ðə sˈeɪm fˈæktɚ, sˌoʊ nˈoʊ ˈɛɹiə ɪz lˈɔst.
+s04.2	7.25s	ˈæftɚɹ ɐ fjˈuː tˈɪks, jʊɹ nˈiːt blˈɑːb ɪz smˈɪɹd əkɹˌɑːs ðə hˈoʊl skwˈɛɹ. ðə stɹˈɛtʃ fˈæktɚɹ ɪz hˌaʊ fˈæst ðə ɹˈuːl mˈɪksᵻz spˈeɪs.
+s04.3	12.71s	mˌʌltɪplˈaɪ təɡˌɛðɚ ðə stɹˈɛtʃ ʌv ˈɛvɹi ˈaʊtwɚd dᵻɹˈɛkʃən, ænd ɪɡnˈoːɹ ðə wˈʌnz ðæt skwˈiːz. ðæt pɹˈɑːdʌkt ɪz ðə mˈɑːlɚ mˈɛʒɚ. ɪnðə pˈɪktʃɚɹ ʌv ɹˈuːts, ɪts hˌaʊ fˈɑːɹ ðə ɹˈuːts stˈɪk ˈaʊt pˈæst ðə sˈɜːkəl, ˈɔːl təɡˈɛðɚ.
+s05.0	7.46s	nˈaʊ ðɪ ˈʌðɚɹ ɛkstɹˈiːm. wˌʌt ɪf nˈʌθɪŋ stɹˈɛtʃᵻz æɾ ˈɔːl? ðˈɛn ˈɛvɹi ɹˈuːt sˈɪts ɔnðə sˈɜːkəl, ænd ˈɛvɹi dᵻɹˈɛkʃən ˈoʊnli tˈɜːnz.
+s05.1	12.30s	lˈiəpoʊld kɹˈoʊnɛkɚ pɹˈuːvd sˈʌmθɪŋ stɹˈaɪkɪŋ. ɪf ðə ɹˈuːl jˈuːsᵻz hˈoʊl nˈʌmbɚz ænd nˈʌθɪŋ stɹˈɛtʃᵻz, ðˈɛn ˈɛvɹi mˈoʊʃən ɪz ɐn ɛɡzˈækt klˈɑːk. ɪt kˈʌmz bˈæk tʊ wˌɛɹ ɪt stˈɑːɹɾᵻd ˈæftɚɹ ɐ hˈoʊl nˈʌmbɚɹ ʌv tˈɪks.
+s05.2	10.45s	bˈæk tʊ ˌaʊɚ klˈaʊd. ðiːz ˈæmbɚ pˈɔɪnts ɑːɹ ðə ɹˈuːts ʌv ˈɛvɹi pˌɑːlɪnˈoʊmɪəl ɪn ɪt ðæt dˈʌzənt stɹˈɛtʃ æɾ ˈɔːl. ðeɪ dˈoʊnt fˈɪl ðə sˈɜːkəl. ðeɪ sˈɪt ˈoʊnli æt ðɪ ˈaʊɚz ʌv ɛɡzˈækt klˈɑːks.
+s05.3	13.92s	ðæts wˌaɪ ðiːz pˌɑːlɪnˈoʊmɪəlz ɑːɹ kˈɔːld sˌaɪklətˈɑːmɪk, ɡɹˈiːk fɔːɹ sˈɜːkəl kˈʌɾɪŋ. ɐ jˈʌŋ ɡˈaʊs jˈuːzd ðˌɛm tə bˈɪld, wɪð ɹˈuːlɚ ænd kˈʌmpəs, ɐ ɹˈɛɡjʊlɚ sˈɛvəntˌiːnsˈaɪdᵻd pˈɑːlɪɡˌɑːn, sˈʌmθɪŋ ðɪ ˈeɪntʃənt ɡɹˈiːks nˈɛvɚ mˈænɪdʒd.
+s05.4	7.44s	sˌoʊ ɐ hˈoʊlnˈʌmbɚ ɹˈuːl ɪz ˈiːðɚɹ ɐn ɛɡzˈækt klˈɑːk, ɔːɹ ɪt stɹˈɛtʃᵻz. ænd ðə kwˈɛstʃən bɪkˈʌmz: hˌaʊ smˈɔːl kæn ðə stɹˈɛtʃ bˈiː?
+s06.0	10.75s	dˈɛɹɪk lˈeɪmɚ spˈɛnt hɪz lˈaɪf hˈʌntɪŋ pɹˈaɪm nˈʌmbɚz, ænd hiː bˈɪlt məʃˈiːnz tə dˈuː ɪt: ɐ sˈɪv mˌeɪd ʌv bˈaɪsɪkəl tʃˈeɪnz, ænd lˈeɪɾɚ wˈʌn ðæt jˈuːzd lˈaɪt ænd ɐ fˈoʊɾoʊᵻlˈɛktɹɪk sˈɛl.
+s06.1	10.07s	ɪn hɪz pˈeɪpɚɹ ˌɔn ðɪs kwˈɛstʃən, hiː bˈɪlt lˈɑːɹdʒ hˈoʊl nˈʌmbɚz fɹʌm ɹˈuːlz lˈaɪk aʊɚz, baɪ ˈæskɪŋ hˌaʊ fˈɑːɹ ˈiːtʃ mˈoʊʃən ɪz fɹʌm ɹᵻtˈɜːnɪŋ tʊ ɪts stˈɑːɹt ˈæftɚ mˈɛni tˈɪks.
+s06.2	10.88s	ðoʊz nˈʌmbɚz ɡɹˈoʊ æt ðə ɹˈeɪt ʌvðə mˈɑːlɚ mˈɛʒɚ. ɐ ɹˈuːl ðæt bˈɛɹli stɹˈɛtʃᵻz ɡˈɪvz nˈʌmbɚz ðæt ɡɹˈoʊ slˈoʊli, ænd hiː hˈoʊpt slˈoʊli ɡɹˈoʊɪŋ nˈʌmbɚz wʊd tˈɜːn ˌʌp pɹˈaɪmz mˈoːɹ ˈɔfən.
+s06.3	5.67s	sˌoʊ hiː ˈæskt: kæn ðə stɹˈɛtʃ biː mˌeɪd æz klˈoʊs tə nˈʌθɪŋ æz juː lˈaɪk? ɔːɹ ɪz ðɛɹ ɐ smˈɔːlɪst stɹˈɛtʃ?
+s07.0	8.92s	ænd baɪ hˈænd, hiː fˈaʊnd ðɪs ɹˈuːl. ɪt lˈʊks bˈæk ˌoʊvɚ tˈɛn ˈɜːlɪɚ vˈæljuːz, wɪð ðiːz hˈoʊlnˈʌmbɚ wˈeɪts. ɪts wˈʌn ʌvðə pˌɑːlɪnˈoʊmɪəlz ɪn ˌaʊɚ klˈaʊd.
+s07.1	8.10s	hˈɪɹ ɑːɹ ɪts tˈɛn ɹˈuːts, lˈɪt ˌʌp ɪnsˈaɪd ðə klˈaʊd. ˈeɪt sˈɪt ɛɡzˈæktli ɔnðə sˈɜːkəl: pjˈʊɹ tˈɜːnɪŋ, lˈaɪk klˈɑːks ðæt nˈɛvɚ kwˈaɪt lˈaɪn ˈʌp.
+s07.2	6.44s	wˈʌn sˈɪts dʒˈʌst aʊtsˈaɪd, ænd ɪts pˈɑːɹtnɚ dʒˈʌst ɪnsˈaɪd. zˈuːm ˈɪn, ænd juː kæn sˈiː hˌaʊ smˈɔːl ðə ɡˈæp ɪz.
+s07.3	12.06s	sˌoʊ ðə hˈoʊl ɹˈuːl stɹˈɛtʃᵻz baɪ ðə fˈæktɚɹ ʌv ðæt sˈɪŋɡəl aʊtsˈaɪd pˈɔɪnt, ˈoʊnli ɐ tˈaɪni ɐmˈaʊnt ˈiːtʃ tˈɪk. ɪn ˈɔːl ðə jˈɪɹz sˈɪns, nˈoʊbɑːdi hɐz fˈaʊnd ɐ ɹˈuːl ðæt stɹˈɛtʃᵻz lˈɛs, wɪðˌaʊt stˈændɪŋ stˈɪl.
+s07.4	9.85s	ɐ stɹˈɛtʃ fˈæktɚ lˈaɪk ðˈɪs, wɪð ˈɛvɹi pˈɑːɹtnɚɹ ˌɔn ɔːɹ ɪnsˈaɪd ðə sˈɜːkəl, ɪz kˈɔːld ˈeɪ səlˈɛm nˈʌmbɚ, ˈæftɚ ɹˈæfɐˌɛl səlˈɛm. lˈeɪmɚz ɪz ðə smˈɔːlɪst wˈʌn nˈoʊn.
+s08.0	5.66s	lˈeɪmɚz kəndʒˈɛktʃɚ sˈɛz ðɛɹ ɪz ɐ smˈɔːlɪst stɹˈɛtʃ əbˌʌv nˈʌn. mˈoʊst pˈiːpəl sˈʌspɛkt ɪts hɪz ˈoʊn.
+s08.1	11.92s	sˌoʊ wˌaɪ ɪz ɪt hˈɑːɹd? wˈɑːtʃ ðɪs fˈæmɪli. ˈiːtʃ ɹˈuːl tˈeɪks ɐ nˈʌmbɚ, ænd ɹᵻtˈɜːnz twˈaɪs ðə vˈæljuː fɹʌm mˈɛni tˈɪks bˈæk. æz juː ˈæd dᵻɹˈɛkʃənz, ɪts ɹˈuːts fˈɔːɹm ɐ ɹˈɪŋ ðæt ʃɹˈɪŋks təwˈɔːɹdz ðə sˈɜːkəl.
+s08.2	7.80s	ˈiːtʃ dᵻɹˈɛkʃən stɹˈɛtʃᵻz lˈɛs ænd lˈɛs. jˈɛt ðə tˈoʊɾəl stˈeɪz ɛɡzˈæktli dˈʌblɪŋ. ðə pˈiːsᵻz ɡɛt smˈɔːlɚ, bˌʌt ðɛɹˌɑːɹ mˈoːɹ ʌv ðˌɛm.
+s08.3	7.90s	ɐ ɹˈuːl wɪð ɐ tˈaɪni tˈoʊɾəl wʊdhˌævtə hˈaɪd ɪts stɹˈɛtʃ fˈɑːɹmˌoːɹ klˈɛvɚli ðɐn ðˈɪs. nˈoʊbɑːdi hɐz fˈaʊnd wˌʌn. nˈoʊbɑːdi hɐz ɹˈuːld wˈʌn ˈaʊt.
+s09.0	9.12s	ɪn sˌʌm ɹˈuːlz, ˈɛvɹi stɹˈɛtʃɪŋ dᵻɹˈɛkʃən hɐz ɐ pˈɑːɹtnɚ ðæt skwˈiːzᵻz baɪ ɛɡzˈæktli ðə sˈeɪm fˈæktɚ. ðə ɹˈuːts kˈʌm ɪn pˈɛɹz, mˈɪɹɚd θɹuː ðə sˈɜːkəl.
+s09.1	13.81s	fˈɪzɪks ɪz fˈʊl ʌv ðˈiːz. ɪn fɹˈɪkʃənləs mᵻkˈænɪks, ˈɛvɹi pəzˈɪʃən kˈʌmz wɪð ɐ moʊmˈɛntəm, ænd ðə mˈoʊʃən kˈiːps ðɪ ˈɛɹiə ðeɪ spˈæn təɡˈɛðɚ. fɔːɹ lˈɪnɪɹ mˈoʊʃənz, ðæt fˈoːɹsᵻz ðə stɹˈɛtʃ fˈæktɚz ˌɪntʊ ɛɡzˈæktli sˈʌtʃ pˈɛɹz.
+s09.2	9.82s	lˈeɪmɚz ɹˈuːl ɪz pˈɛɹd lˈaɪk ðˈɪs, ænd ðæts nˈoʊ ˈæksɪdənt. kɹˈɪs smˈɪθ pɹˈuːvd ðæt ˈɛvɹi ʌnpˈɛɹd ɹˈuːl stɹˈɛtʃᵻz baɪ æt lˈiːst ɐ dˈɛfɪnət ɐmˈaʊnt: ðə plˈæstɪk nˈʌmbɚ.
+s09.3	13.69s	ɪts ðə ɡɹˈoʊθ ɹˈeɪt ʌv ðɪs sˈɪmpəl ɹˈuːl, wˌɛɹ ˈiːtʃ vˈæljuː ɪz ðə sˈʌm ʌv tˈuː ˈɜːlɪɚ vˈæljuːz, skˈɪpɪŋ ðə wˈʌn dʒˈʌst bᵻfˈoːɹ. ðɪ ˈɑːɹkɪtˌɛkt ænd mˈʌŋk hˈænz vˈændɜː lˈɑːn nˈeɪmd ɪt plˈæstɪk, fɹʌmðə ɡɹˈiːk fɔːɹ sˈʌmθɪŋ ðæt kæn biː ʃˈeɪpt.
+s09.4	6.46s	sˌoʊ ɪf ɐ smˈɔːlɚ stɹˈɛtʃ ɛɡzˈɪsts, ɪt lˈɪvz ɐmˌʌŋ ðə pˈɛɹd ɹˈuːlz: ðə wˈʌnz ðæt lˈʊk lˈaɪk fɹˈɪkʃənləs fˈɪzɪks.
+s10.0	5.18s	fɔːɹ pˈɛɹd ɹˈuːlz, ðə bˈɛst ɡˌæɹəntˈiː hɐz ɐ ʃˈeɪp fˈɜːst fˈaʊnd baɪ ˈɛdwɚd dˌɑːbɹəvˈɔːlski.
+s10.1	10.29s	ɪt pɹˈɑːmɪsᵻz ɐ mˈɪnɪməm stɹˈɛtʃ ðæt dᵻpˈɛndz ˌɔn hˌaʊ mˈɛni dᵻɹˈɛkʃənz ðə ɹˈuːl hˈæz. ˈæd dᵻɹˈɛkʃənz, ænd ðə pɹˈɑːmɪs ɡˈɛts wˈiːkɚ, vˈɛɹi slˈoʊli, bˌʌt ɪt nˈɛvɚ stˈɑːps sˈɪŋkɪŋ.
+s10.2	6.60s	lˈeɪmɚz kəndʒˈɛktʃɚɹ ˈæsks fɚɹə flˈoːɹ ðæt nˈɛvɚ sˈɪŋks. bᵻtwˌiːn ðɪs kˈɜːv ænd ðæt lˈaɪn ɪz ðɪ ˈoʊpən kwˈɛstʃən.
+s11.0	10.99s	ðɛɹz ɐn ˈiːziɚ kˈʌzən. fɚɡˈɛt ðə tˈoʊɾəl. lˈʊk ˈoʊnli æt ðə sˈɪŋɡəl fˈæstɪst dᵻɹˈɛkʃən, ðə ɹˈuːt ðæt stˈɪks ˈaʊt fˈɜːðɪst. mˌæθɪmɐtˈɪʃənz kˈɔːl ɪts sˈaɪz ðə hˈaʊs ʌvðə nˈʌmbɚ.
+s11.1	10.39s	ˈɑːndʒeɪ ʃˈɪntsəl ænd hˈænz tsˈɑːsənhˌaʊs ɡˈɛst ðæt ɪf juː ɹˈʌn ðə fˈæstɪst dᵻɹˈɛkʃən fɔːɹ æz mˈɛni tˈɪks æz ðə ɹˈuːl hɐz dᵻɹˈɛkʃənz, ɪt mˈʌst ɡɹˈoʊ baɪ æt lˈiːst sˌʌm fˈɪkst ɐmˈaʊnt.
+s11.2	15.55s	vˈɛsɪlˌɪn dɪmˈiːtɹɔf pɹˈuːvd ɪt. hiː tˈʊk ðə ɹˈuːts, ðɛɹ skwˈɛɹz ænd ðɛɹ fˈoːɹθ pˈaʊɚz, ænd dɹˈuː ɐ spˈaɪk tʊ ˈiːtʃ wˌʌn: ɐ hˈɛdʒhɑːɡ. ɪf ðə spˈaɪks wɜː tˈuː ʃˈɔːɹt, ðə hˈɛdʒhɑːɡ wʊd biː tˈuː smˈɔːl, ænd ɐn ˈoʊld θˈiəɹəm ʌv pˈɑːlɪə wʊd fˈoːɹs ˈɛvɹi ɹˈuːt təbi ɐ klˈɑːk.
+s11.3	11.24s	bˌʌt ɪt dˈʌzənt sˈɛɾəl lˈeɪmɚ. fɚɹɚ ɹˈuːl wɪð wˈʌn stɹˈɛtʃɪŋ dᵻɹˈɛkʃən, lˈeɪmɚ wˈɔnts ɐ fˈɪkst stɹˈɛtʃ ˈɛvɹi sˈɪŋɡəl tˈɪk. dɪmˈiːtɹɔf ɡˌæɹəntˈiːz ðæt mˈʌtʃ ˈoʊnli əkɹˌɑːs ˈɔːl ðə tˈɪks təɡˈɛðɚ.
+s11.4	4.13s	ðə ɡˈæp bᵻtwˌiːn ðə tˈuː ɡɹˈoʊz wɪððə nˈʌmbɚɹ ʌv dᵻɹˈɛkʃənz. ðæts ðə wˈɔːl.
+s12.0	5.37s	ˌaʊɚɹ ˈoʊn pɹˈɑːdʒɛkt ɹˈʌnz ˌɪntʊ ðɪs ɪn θɹˈiː plˈeɪsᵻz. ˈiːtʃ ɪz lˈeɪbəld wɪð hˌaʊ wˈɛl ɪts tʃˈɛkt.
+s12.1	21.70s	fˈɜːst, wiː stˈʌdid sˈɛntənsᵻz lˈaɪk ðə lˈaɪɚ, hˌuːz tɹˈuːθ vˈæljuːz ɑːɹ pˈɔɪnts ˌɔn ɐ sˈɜːkəl, ɹᵻvˈaɪzd ˈiːtʃ tˈɪk baɪ ɐ hˈoʊlnˈʌmbɚ ɹˈuːl. ðɛɹ kˈeɪɑːs ɪz mˈɛʒɚd baɪ ðə mˈɑːlɚ mˈɛʒɚ. sˈoʊ lˈeɪmɚz kwˈɛstʃən bɪkˈʌmz: kæn ɐ pˈæɹədˌɑːks biː keɪˈɑːɾɪk, jˈɛt ˌɑːɹbɪtɹˈɛɹᵻli kˈɑːm? ðæt tɹænslˈeɪʃən ɪz nˈoʊn mˌæθɪmˈæɾɪks, fɹʌm dˈʌɡləz lˈɪnd. ˈoʊnli ðə lˈæŋɡwɪdʒ ɪz aʊɚz.
+s12.2	15.90s	sˈɛkənd, fɔːɹ pˈɛɹd ɹˈuːlz, ˌaʊɚɹ ˈoʊn hˈɛdʒhɑːɡ ɪniːkwˈɔlᵻɾi pˈʊʃᵻz ðə fˈæstɪst dᵻɹˈɛkʃən ɐ lˈɪɾəl pˈæst wʌt ɐ ɹˈiːsənt pɹɪpɹˈɪnt ʃˈoʊd. θˈɜːd, dˈʌblɪŋ dɪmˈiːtɹɔfz ɡˌæɹəntˈiː fɔːɹ ˈɛvɹi ɹˈuːl: tˈuː ɹˈiːsənt pɹɪpɹˈɪnts ɡɑːt ðɛɹ fˈɜːst, ænd aʊɚz ɪz ɐ sˈɛkənd ɹˈaʊt.
+s12.3	5.71s	nˈʌn ʌv ðɪs tˈʌtʃᵻz lˈeɪmɚz kəndʒˈɛktʃɚɹ ɪtsˈɛlf, ænd nˈoʊ hjˈuːmən mˌæθɪmɐtˈɪʃən hɐz tʃˈɛkt ˌaʊɚ wˈɜːk jˈɛt.
+s13.0	7.36s	nˈaʊ lˈɛts ɡˌoʊ bˈæk tə ðə klˈaʊd, wˈʌn lˈæst tˈaɪm. tˈeɪk ˈɛvɹi pˌɑːlɪnˈoʊmɪəl ɪn ɪt, ænd plˈeɪs ɪɾ ˌɔn ðɪs lˈaɪn æɾ ɪts tˈoʊɾəl stɹˈɛtʃ.
+s13.1	4.64s	ɐ hjˈuːdʒ pˈaɪl lˈændz æɾ ɛɡzˈæktli wˌʌn. ðoʊz ɑːɹ ðə klˈɑːks, ðɪ ˈæmbɚ pˈɔɪnts.
+s13.2	9.17s	ðˈɛn lˈʊk. ɹˈaɪt ˈæftɚ wˌʌn, ðɛɹz ɐ dˈɑːɹk bˈænd, wˌɛɹ nˌɑːɾə sˈɪŋɡəl pˌɑːlɪnˈoʊmɪəl lˈændz. ðə fˈɜːst lˈaɪt ˈæftɚɹ ɪɾ ˈɪz lˈeɪmɚz ɹˈuːl, fˈaʊnd baɪ hˈænd.
+s13.3	6.91s	kəmpjˈuːɾɚz hæv sˈɜːtʃt fˈɑːɹ bᵻjˌɔnd ðɪs klˈaʊd, θɹuː ɹˈuːlz wɪð mˈoːɹ ðɐn fˈɪfti dᵻɹˈɛkʃənz, ænd ðə bˈænd hɐz stˈeɪd dˈɑːɹk.
+s13.4	8.13s	ðæts ˈɔːl lˈeɪmɚz kwˈɛstʃən ɪz. dˈʌz ðɪs bˈænd stˈeɪ dˈɑːɹk fɚɹˈɛvɚ? ɪf juː ˈɛvɚ fˈaɪnd ɐ hˈoʊlnˈʌmbɚ ɹˈuːl ðæt lˈændz ɪnsˈaɪd ɪt, juːl hæv ˈænsɚd hˌɪm.

@@ -1,0 +1,5 @@
+kappa=0.350  J_G threshold c in [0.4303, 0.4311]   (LP on coarse grid; Theorem K: see KAPPA-BOUND)
+kappa=0.375  J_G threshold c in [0.4209, 0.4217]   (LP on coarse grid; Theorem K: see KAPPA-BOUND)
+kappa=0.400  J_G threshold c in [0.4131, 0.4139]   (LP on coarse grid; Theorem K: see KAPPA-BOUND)
+kappa=0.450  J_G threshold c in [0.3998, 0.4006]   (LP on coarse grid; Theorem K: see KAPPA-BOUND)
+kappa=0.500  J_G threshold c in [0.3881, 0.3889]   (LP on coarse grid; Theorem K: see KAPPA-BOUND)

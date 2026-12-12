@@ -1,0 +1,756 @@
+{
+ "sr": 24000,
+ "total": 42.402,
+ "words": 131,
+ "wpm_in_paragraphs": 195.0,
+ "settings": {
+  "engine": "kokoro",
+  "voice": "af_heart",
+  "speed": 1.0,
+  "max_pause": 0.4,
+  "para_gap": 0.65,
+  "lead": 0.3,
+  "tail": 0.5,
+  "tempo": 1.0,
+  "exaggeration": 0.5,
+  "cfg": 0.5,
+  "max_wer": 0.05,
+  "tries": 3,
+  "seed": 1234,
+  "device": null
+ },
+ "paragraphs": [
+  {
+   "start": 0.3,
+   "end": 15.389,
+   "text": "Each line here is one explainer video, every word of its transcript laid end to end. Twenty-six come from channels you probably know, and fifteen are ours. Before I light anything up, I'd like you to guess which fifteen are ours, because I couldn't tell either.",
+   "sentences": [
+    {
+     "text": "Each line here is one explainer video, every word of its transcript laid end to end.",
+     "start": 0.3,
+     "end": 5.82,
+     "words": [
+      {
+       "w": "Each",
+       "start": 0.3,
+       "end": 0.568
+      },
+      {
+       "w": "line",
+       "start": 0.568,
+       "end": 0.893
+      },
+      {
+       "w": "here",
+       "start": 0.893,
+       "end": 1.18
+      },
+      {
+       "w": "is",
+       "start": 1.18,
+       "end": 1.368
+      },
+      {
+       "w": "one",
+       "start": 1.368,
+       "end": 1.643
+      },
+      {
+       "w": "explainer",
+       "start": 1.643,
+       "end": 2.218
+      },
+      {
+       "w": "video",
+       "start": 2.218,
+       "end": 2.843
+      },
+      {
+       "w": "every",
+       "start": 2.98,
+       "end": 3.318
+      },
+      {
+       "w": "word",
+       "start": 3.318,
+       "end": 3.555
+      },
+      {
+       "w": "of",
+       "start": 3.555,
+       "end": 3.63
+      },
+      {
+       "w": "its",
+       "start": 3.63,
+       "end": 3.818
+      },
+      {
+       "w": "transcript",
+       "start": 3.818,
+       "end": 4.505
+      },
+      {
+       "w": "laid",
+       "start": 4.505,
+       "end": 4.88
+      },
+      {
+       "w": "end",
+       "start": 4.88,
+       "end": 5.118
+      },
+      {
+       "w": "to",
+       "start": 5.118,
+       "end": 5.268
+      },
+      {
+       "w": "end",
+       "start": 5.268,
+       "end": 5.82
+      }
+     ]
+    },
+    {
+     "text": "Twenty-six come from channels you probably know, and fifteen are ours.",
+     "start": 5.95,
+     "end": 10.183,
+     "words": [
+      {
+       "w": "Twenty-six",
+       "start": 5.95,
+       "end": 6.588
+      },
+      {
+       "w": "come",
+       "start": 6.588,
+       "end": 6.838
+      },
+      {
+       "w": "from",
+       "start": 6.838,
+       "end": 7.05
+      },
+      {
+       "w": "channels",
+       "start": 7.05,
+       "end": 7.488
+      },
+      {
+       "w": "you",
+       "start": 7.488,
+       "end": 7.613
+      },
+      {
+       "w": "probably",
+       "start": 7.613,
+       "end": 8.088
+      },
+      {
+       "w": "know",
+       "start": 8.088,
+       "end": 8.538
+      },
+      {
+       "w": "and",
+       "start": 8.638,
+       "end": 8.813
+      },
+      {
+       "w": "fifteen",
+       "start": 8.813,
+       "end": 9.338
+      },
+      {
+       "w": "are",
+       "start": 9.338,
+       "end": 9.488
+      },
+      {
+       "w": "ours",
+       "start": 9.488,
+       "end": 10.183
+      }
+     ]
+    },
+    {
+     "text": "Before I light anything up, I'd like you to guess which fifteen are ours, because I couldn't tell either.",
+     "start": 10.283,
+     "end": 15.389,
+     "words": [
+      {
+       "w": "Before",
+       "start": 10.283,
+       "end": 10.595
+      },
+      {
+       "w": "I",
+       "start": 10.595,
+       "end": 10.733
+      },
+      {
+       "w": "light",
+       "start": 10.733,
+       "end": 10.933
+      },
+      {
+       "w": "anything",
+       "start": 10.933,
+       "end": 11.283
+      },
+      {
+       "w": "up",
+       "start": 11.283,
+       "end": 11.658
+      },
+      {
+       "w": "I'd",
+       "start": 11.758,
+       "end": 11.92
+      },
+      {
+       "w": "like",
+       "start": 11.92,
+       "end": 12.108
+      },
+      {
+       "w": "you",
+       "start": 12.108,
+       "end": 12.208
+      },
+      {
+       "w": "to",
+       "start": 12.208,
+       "end": 12.333
+      },
+      {
+       "w": "guess",
+       "start": 12.333,
+       "end": 12.683
+      },
+      {
+       "w": "which",
+       "start": 12.683,
+       "end": 12.92
+      },
+      {
+       "w": "fifteen",
+       "start": 12.92,
+       "end": 13.383
+      },
+      {
+       "w": "are",
+       "start": 13.383,
+       "end": 13.533
+      },
+      {
+       "w": "ours",
+       "start": 13.533,
+       "end": 14.058
+      },
+      {
+       "w": "because",
+       "start": 14.133,
+       "end": 14.408
+      },
+      {
+       "w": "I",
+       "start": 14.408,
+       "end": 14.558
+      },
+      {
+       "w": "couldn't",
+       "start": 14.558,
+       "end": 14.783
+      },
+      {
+       "w": "tell",
+       "start": 14.783,
+       "end": 15.033
+      },
+      {
+       "w": "either",
+       "start": 15.033,
+       "end": 15.389
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 16.039,
+   "end": 30.97,
+   "text": "You'd probably guess that ours were too hard, and that's the guess I made too. But when you measure it, ours are easier to read than theirs, at about a sixth-grade level against their eighth, and their sentences are longer, because each one carries a because, a but or a so.",
+   "sentences": [
+    {
+     "text": "You'd probably guess that ours were too hard, and that's the guess I made too.",
+     "start": 16.039,
+     "end": 20.169,
+     "words": [
+      {
+       "w": "You'd",
+       "start": 16.039,
+       "end": 16.133
+      },
+      {
+       "w": "probably",
+       "start": 16.133,
+       "end": 16.608
+      },
+      {
+       "w": "guess",
+       "start": 16.608,
+       "end": 16.883
+      },
+      {
+       "w": "that",
+       "start": 16.883,
+       "end": 17.083
+      },
+      {
+       "w": "ours",
+       "start": 17.083,
+       "end": 17.37
+      },
+      {
+       "w": "were",
+       "start": 17.37,
+       "end": 17.52
+      },
+      {
+       "w": "too",
+       "start": 17.52,
+       "end": 17.745
+      },
+      {
+       "w": "hard",
+       "start": 17.745,
+       "end": 18.333
+      },
+      {
+       "w": "and",
+       "start": 18.433,
+       "end": 18.545
+      },
+      {
+       "w": "that's",
+       "start": 18.545,
+       "end": 18.808
+      },
+      {
+       "w": "the",
+       "start": 18.808,
+       "end": 18.908
+      },
+      {
+       "w": "guess",
+       "start": 18.908,
+       "end": 19.195
+      },
+      {
+       "w": "I",
+       "start": 19.195,
+       "end": 19.333
+      },
+      {
+       "w": "made",
+       "start": 19.333,
+       "end": 19.595
+      },
+      {
+       "w": "too",
+       "start": 19.595,
+       "end": 20.169
+      }
+     ]
+    },
+    {
+     "text": "But when you measure it, ours are easier to read than theirs, at about a sixth-grade level against their eighth, and their sentences are longer, because each one carries a because, a but or a so.",
+     "start": 20.278,
+     "end": 30.97,
+     "words": [
+      {
+       "w": "But",
+       "start": 20.278,
+       "end": 20.415
+      },
+      {
+       "w": "when",
+       "start": 20.415,
+       "end": 20.54
+      },
+      {
+       "w": "you",
+       "start": 20.54,
+       "end": 20.628
+      },
+      {
+       "w": "measure",
+       "start": 20.628,
+       "end": 20.99
+      },
+      {
+       "w": "it",
+       "start": 20.99,
+       "end": 21.278
+      },
+      {
+       "w": "ours",
+       "start": 21.39,
+       "end": 21.803
+      },
+      {
+       "w": "are",
+       "start": 21.803,
+       "end": 21.965
+      },
+      {
+       "w": "easier",
+       "start": 21.965,
+       "end": 22.403
+      },
+      {
+       "w": "to",
+       "start": 22.403,
+       "end": 22.528
+      },
+      {
+       "w": "read",
+       "start": 22.528,
+       "end": 22.828
+      },
+      {
+       "w": "than",
+       "start": 22.828,
+       "end": 22.978
+      },
+      {
+       "w": "theirs",
+       "start": 22.978,
+       "end": 23.603
+      },
+      {
+       "w": "at",
+       "start": 23.715,
+       "end": 23.815
+      },
+      {
+       "w": "about",
+       "start": 23.815,
+       "end": 24.103
+      },
+      {
+       "w": "a",
+       "start": 24.103,
+       "end": 24.24
+      },
+      {
+       "w": "sixth-grade",
+       "start": 24.24,
+       "end": 25.003
+      },
+      {
+       "w": "level",
+       "start": 25.003,
+       "end": 25.328
+      },
+      {
+       "w": "against",
+       "start": 25.328,
+       "end": 25.665
+      },
+      {
+       "w": "their",
+       "start": 25.665,
+       "end": 25.828
+      },
+      {
+       "w": "eighth",
+       "start": 25.828,
+       "end": 26.278
+      },
+      {
+       "w": "and",
+       "start": 26.378,
+       "end": 26.49
+      },
+      {
+       "w": "their",
+       "start": 26.49,
+       "end": 26.665
+      },
+      {
+       "w": "sentences",
+       "start": 26.665,
+       "end": 27.278
+      },
+      {
+       "w": "are",
+       "start": 27.278,
+       "end": 27.428
+      },
+      {
+       "w": "longer",
+       "start": 27.428,
+       "end": 28.053
+      },
+      {
+       "w": "because",
+       "start": 28.128,
+       "end": 28.465
+      },
+      {
+       "w": "each",
+       "start": 28.465,
+       "end": 28.69
+      },
+      {
+       "w": "one",
+       "start": 28.69,
+       "end": 28.878
+      },
+      {
+       "w": "carries",
+       "start": 28.878,
+       "end": 29.265
+      },
+      {
+       "w": "a",
+       "start": 29.265,
+       "end": 29.315
+      },
+      {
+       "w": "because",
+       "start": 29.315,
+       "end": 29.928
+      },
+      {
+       "w": "a",
+       "start": 30.028,
+       "end": 30.128
+      },
+      {
+       "w": "but",
+       "start": 30.128,
+       "end": 30.34
+      },
+      {
+       "w": "or",
+       "start": 30.34,
+       "end": 30.503
+      },
+      {
+       "w": "a",
+       "start": 30.503,
+       "end": 30.615
+      },
+      {
+       "w": "so",
+       "start": 30.615,
+       "end": 30.97
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 31.619,
+   "end": 41.902,
+   "text": "So what actually separates them? It isn't the maths, and it isn't the budget. It's that somebody is talking to you, about one question, and the picture moves at the moment the sentence does.",
+   "sentences": [
+    {
+     "text": "So what actually separates them?",
+     "start": 31.659,
+     "end": 33.474,
+     "words": [
+      {
+       "w": "So",
+       "start": 31.659,
+       "end": 31.834
+      },
+      {
+       "w": "what",
+       "start": 31.834,
+       "end": 31.984
+      },
+      {
+       "w": "actually",
+       "start": 31.984,
+       "end": 32.422
+      },
+      {
+       "w": "separates",
+       "start": 32.422,
+       "end": 32.96
+      },
+      {
+       "w": "them",
+       "start": 32.96,
+       "end": 33.474
+      }
+     ]
+    },
+    {
+     "text": "It isn't the maths, and it isn't the budget.",
+     "start": 33.574,
+     "end": 35.88,
+     "words": [
+      {
+       "w": "It",
+       "start": 33.574,
+       "end": 33.724
+      },
+      {
+       "w": "isn't",
+       "start": 33.724,
+       "end": 33.962
+      },
+      {
+       "w": "the",
+       "start": 33.962,
+       "end": 34.05
+      },
+      {
+       "w": "maths",
+       "start": 34.05,
+       "end": 34.574
+      },
+      {
+       "w": "and",
+       "start": 34.649,
+       "end": 34.774
+      },
+      {
+       "w": "it",
+       "start": 34.774,
+       "end": 34.899
+      },
+      {
+       "w": "isn't",
+       "start": 34.899,
+       "end": 35.162
+      },
+      {
+       "w": "the",
+       "start": 35.162,
+       "end": 35.25
+      },
+      {
+       "w": "budget",
+       "start": 35.25,
+       "end": 35.88
+      }
+     ]
+    },
+    {
+     "text": "It's that somebody is talking to you, about one question, and the picture moves at the moment the sentence does.",
+     "start": 35.994,
+     "end": 41.902,
+     "words": [
+      {
+       "w": "It's",
+       "start": 35.994,
+       "end": 36.244
+      },
+      {
+       "w": "that",
+       "start": 36.244,
+       "end": 36.482
+      },
+      {
+       "w": "somebody",
+       "start": 36.482,
+       "end": 36.844
+      },
+      {
+       "w": "is",
+       "start": 36.844,
+       "end": 36.994
+      },
+      {
+       "w": "talking",
+       "start": 36.994,
+       "end": 37.42
+      },
+      {
+       "w": "to",
+       "start": 37.42,
+       "end": 37.544
+      },
+      {
+       "w": "you",
+       "start": 37.544,
+       "end": 37.894
+      },
+      {
+       "w": "about",
+       "start": 38.02,
+       "end": 38.32
+      },
+      {
+       "w": "one",
+       "start": 38.32,
+       "end": 38.544
+      },
+      {
+       "w": "question",
+       "start": 38.544,
+       "end": 39.294
+      },
+      {
+       "w": "and",
+       "start": 39.394,
+       "end": 39.508
+      },
+      {
+       "w": "the",
+       "start": 39.508,
+       "end": 39.594
+      },
+      {
+       "w": "picture",
+       "start": 39.594,
+       "end": 40.032
+      },
+      {
+       "w": "moves",
+       "start": 40.032,
+       "end": 40.332
+      },
+      {
+       "w": "at",
+       "start": 40.332,
+       "end": 40.408
+      },
+      {
+       "w": "the",
+       "start": 40.408,
+       "end": 40.494
+      },
+      {
+       "w": "moment",
+       "start": 40.494,
+       "end": 40.894
+      },
+      {
+       "w": "the",
+       "start": 40.894,
+       "end": 41.032
+      },
+      {
+       "w": "sentence",
+       "start": 41.032,
+       "end": 41.494
+      },
+      {
+       "w": "does",
+       "start": 41.494,
+       "end": 41.902
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

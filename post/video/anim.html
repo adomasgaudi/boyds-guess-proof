@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Post video frames</title>
+<style>html,body{margin:0;background:#fff}canvas{display:block}</style></head>
+<body><canvas id="c" width="1280" height="720"></canvas>
+<script>
+// Post draft 5 video: every frame is drawn by renderAt(t) from timeline.json (set by capture.mjs via setTimeline).
+// Deterministic: no randomness, no wall clock. Colours: ours = blue, theirs = orange dashed, known = grey (Marks & Channels board convention).
+{
+const W = 1280, H = 720, cv = document.getElementById('c'), g = cv.getContext('2d');
+const C = { bg: '#fbfaf7', ink: '#1b1c20', mut: '#575a63', rule: '#d9dade', ours: '#0b6aa6', oursSoft: '#e3f0f8', theirs: '#c45a0c', theirsSoft: '#fbeee4', ok: '#1d7a46', warn: '#9a6200', grey: '#8a8d96', red: '#b3261e' };
+const F = (s, w = 400) => `${w} ${s}px "Segoe UI", Inter, Arial, sans-serif`;
+const RESOURCES = 'claude.ai/artifact/6aujgWe8SRsvznFdf3RGH9';
+let TL = null;
+window.setTimeline = (tl) => { TL = tl; };
+
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const ss = (a, b, x) => { const t = clamp((x - a) / (b - a)); return t * t * (3 - 2 * t); };
+const lerp = (a, b, t) => a + (b - a) * t;
+
+function text(s, x, y, size, col = C.ink, w = 400, align = 'left', alpha = 1) {
+  g.save(); g.globalAlpha *= alpha; g.font = F(size, w); g.fillStyle = col; g.textAlign = align; g.textBaseline = 'alphabetic'; g.fillText(s, x, y); g.restore();
+}
+function wrapWords(s, maxW, size, w = 400) {
+  g.save(); g.font = F(size, w); const sp = g.measureText(' ').width;
+  const words = s.split(' '), out = []; let x = 0, line = 0;
+  for (const wd of words) { const ww = g.measureText(wd).width; if (x > 0 && x + ww > maxW) { x = 0; line++; } out.push({ wd, x, line, w: ww }); x += ww + sp; }
+  g.restore(); return out;
+}
+function para(s, x, y, maxW, size, col = C.ink, w = 400, lh = 1.3, alpha = 1, align = 'left') {
+  const ws = wrapWords(s, maxW, size, w); const lines = [];
+  for (const o of ws) (lines[o.line] ||= []).push(o.wd);
+  lines.forEach((l, i) => text(l.join(' '), x, y + i * size * lh, size, col, w, align, alpha));
+  return lines.length;
+}
+// base with a raised exponent, e.g. pow('2', '1/(4n)')
+function pow(base, exp, x, y, size, col = C.ink, w = 400, alpha = 1, align = 'left') {
+  g.save(); g.font = F(size, w); const bw = g.measureText(base).width; g.font = F(size * 0.62, w); const ew = g.measureText(exp).width; g.restore();
+  const x0 = align === 'center' ? x - (bw + ew + 2) / 2 : x;
+  text(base, x0, y, size, col, w, 'left', alpha); text(exp, x0 + bw + 2, y - size * 0.42, size * 0.62, col, w, 'left', alpha);
+  return bw + ew + 2;
+}
+function rrect(x, y, w, h, r) { g.beginPath(); g.roundRect(x, y, w, h, r); }
+function chip(kind, label, alpha = 1) {
+  g.save(); g.globalAlpha *= alpha; g.font = F(15, 600); const tw = g.measureText(label).width; const w = tw + 28, x = W - 64 - w, y = 34;
+  rrect(x, y, w, 30, 15);
+  if (kind === 'ours') { g.fillStyle = C.ours; g.fill(); g.fillStyle = '#fff'; }
+  else if (kind === 'theirs') { g.fillStyle = C.theirsSoft; g.fill(); g.setLineDash([6, 4]); g.lineWidth = 2; g.strokeStyle = C.theirs; g.stroke(); g.fillStyle = C.theirs; }
+  else { g.fillStyle = '#eceded'; g.fill(); g.fillStyle = C.mut; }
+  g.textBaseline = 'middle'; g.fillText(label, x + 14, y + 16); g.restore();
+}
+function kicker(s, alpha = 1) { g.save(); g.globalAlpha *= alpha; g.font = F(16, 600); g.fillStyle = C.mut; g.letterSpacing = '1.5px'; g.fillText(s, 64, 56); g.restore(); }
+function dot(x, y, r, fill, stroke, lw = 2, dash) { g.beginPath(); g.arc(x, y, r, 0, Math.PI * 2); if (fill) { g.fillStyle = fill; g.fill(); } if (stroke) { g.save(); if (dash) g.setLineDash(dash); g.lineWidth = lw; g.strokeStyle = stroke; g.stroke(); g.restore(); } }
+function line(x1, y1, x2, y2, col, lw = 2, dash) { g.save(); g.beginPath(); g.moveTo(x1, y1); g.lineTo(x2, y2); g.strokeStyle = col; g.lineWidth = lw; if (dash) g.setLineDash(dash); g.stroke(); g.restore(); }
+
+// ---------- data ----------
+// Lehmer's polynomial x^10 + x^9 - x^7 - x^6 - x^5 - x^4 - x^3 + x + 1 (house 1.17628), roots by Durand–Kerner.
+const lehmer = (() => {
+  const a = [1, 1, 0, -1, -1, -1, -1, -1, 0, 1, 1]; // highest degree first
+  const n = 10; let z = []; for (let k = 0; k < n; k++) { const r = 0.9, th = 2 * Math.PI * k / n + 0.4; z.push([r * Math.cos(th), r * Math.sin(th)]); }
+  const mul = (p, q) => [p[0] * q[0] - p[1] * q[1], p[0] * q[1] + p[1] * q[0]];
+  const div = (p, q) => { const d = q[0] * q[0] + q[1] * q[1]; return [(p[0] * q[0] + p[1] * q[1]) / d, (p[1] * q[0] - p[0] * q[1]) / d]; };
+  const ev = (x) => { let r = [0, 0]; for (const c of a) { r = mul(r, x); r[0] += c; } return r; };
+  for (let it = 0; it < 500; it++) z = z.map((zi, i) => { let den = [1, 0]; z.forEach((zj, j) => { if (j !== i) den = mul(den, [zi[0] - zj[0], zi[1] - zj[1]]); }); const q = div(ev(zi), den); return [zi[0] - q[0], zi[1] - q[1]]; });
+  return z.sort((p, q) => Math.atan2(p[1], p[0]) - Math.atan2(q[1], q[0]));
+})();
+window.__lehmerHouse = Math.max(...lehmer.map((p) => Math.hypot(p[0], p[1])));
+
+// Mandelbrot into an offscreen canvas for a given view.
+const mW = 760, mH = 500, mc = document.createElement('canvas'); mc.width = mW; mc.height = mH; const mg = mc.getContext('2d'); const mimg = mg.createImageData(mW, mH);
+function mandel(cx, cy, width) {
+  const d = mimg.data, sc = width / mW, maxIt = 160;
+  for (let j = 0; j < mH; j++) for (let i = 0; i < mW; i++) {
+    const x0 = cx + (i - mW / 2) * sc, y0 = cy + (j - mH / 2) * sc; let x = 0, y = 0, k = 0;
+    while (k < maxIt && x * x + y * y < 16) { const xt = x * x - y * y + x0; y = 2 * x * y + y0; x = xt; k++; }
+    const p = (j * mW + i) * 4;
+    if (k === maxIt) { d[p] = 27; d[p + 1] = 28; d[p + 2] = 32; }
+    else { const s = Math.sqrt(k / maxIt); d[p] = lerp(246, 120, s); d[p + 1] = lerp(245, 150, s); d[p + 2] = lerp(240, 190, s); }
+    d[p + 3] = 255;
+  }
+  mg.putImageData(mimg, 0, 0);
+}
+
+// ---------- scenes ----------
+const PROMPT = 'ok now big task - lets try to prove that godel incompleteness theorem is false by showing that godels coded mathematics is missing the looping, rotational aspect of imaginary numbers like rhiemans surfases that causes paradoxes …';
+const STRIKE = [8, 14]; // word indices "prove … false" (prove that godel incompleteness theorem is false)
+function lineStart(scene, i) { const ls = TL.lines.filter((l) => l.scene === scene); return ls[Math.min(i, ls.length - 1)].start; }
+
+const S = {
+  origin(u, s0) {
+    kicker('WHERE IT BEGAN · 8 DECEMBER 2026');
+    chip('known', 'THE USER’S FIRST PROMPT, VERBATIM');
+    // prompt bubble
+    const bx = 64, by = 100, bw = 760, bh = 300;
+    g.save(); g.globalAlpha = ss(0.2, 0.8, u); rrect(bx, by, bw, bh, 18); g.fillStyle = '#efeff1'; g.fill(); g.restore();
+    text('First prompt to Claude', bx + 28, by + 40, 16, C.mut, 600, 'left', ss(0.2, 0.8, u));
+    const tEnd = lineStart('origin', 2) - s0 - 0.3, tBeg = 1.0;
+    const nChars = Math.floor(PROMPT.length * clamp((u - tBeg) / (tEnd - tBeg)));
+    const ws = wrapWords(PROMPT, bw - 56, 25, 400); let used = 0;
+    for (const [i, o] of ws.entries()) {
+      if (used >= nChars) break; const part = o.wd.slice(0, nChars - used); used += o.wd.length + 1;
+      text(part, bx + 28 + o.x, by + 82 + o.line * 34, 25, C.ink);
+    }
+    // strike "prove … false" when the agents say no
+    const tNo = lineStart('origin', 2) - s0, k = ss(tNo, tNo + 0.9, u);
+    if (k > 0) {
+      const seg = ws.slice(STRIKE[0], STRIKE[1] + 1); const byLine = {};
+      for (const o of seg) { const L = (byLine[o.line] ||= { x1: 1e9, x2: -1e9 }); L.x1 = Math.min(L.x1, o.x); L.x2 = Math.max(L.x2, o.x + o.w); }
+      const lines = Object.entries(byLine); const total = lines.reduce((a, [, L]) => a + L.x2 - L.x1, 0); let left = k * total;
+      for (const [ln, L] of lines) { const len = Math.min(left, L.x2 - L.x1); if (len <= 0) break; line(bx + 28 + L.x1, by + 82 + ln * 34 - 8, bx + 28 + L.x1 + len, by + 82 + ln * 34 - 8, C.red, 3.5); left -= len; }
+      // reply bubble
+      const a = ss(tNo + 0.1, tNo + 0.7, u), rx = 420, ry = 430 + (1 - a) * 20;
+      g.save(); g.globalAlpha = a; rrect(rx, ry, 760, 120, 18); g.fillStyle = C.ink; g.fill(); g.restore();
+      text('The agents', rx + 28, ry + 38, 16, '#c9cbd1', 600, 'left', a);
+      text('No: incompleteness is a proven theorem,', rx + 28, ry + 72, 25, '#fff', 400, 'left', a);
+      text('and no choice of truth values escapes it.', rx + 28, ry + 104, 25, '#fff', 400, 'left', a);
+    }
+    // the "looping, rotational aspect": a point going round the unit circle
+    const cx = 1030, cy = 250, r = 110, th = u * 1.6, a2 = ss(0.5, 1.5, u) * (1 - 0.6 * k);
+    g.save(); g.globalAlpha = a2;
+    line(cx - 150, cy, cx + 150, cy, C.rule, 1.5); line(cx, cy - 150, cx, cy + 150, C.rule, 1.5);
+    dot(cx, cy, r, null, C.grey, 2, [5, 5]);
+    g.beginPath(); g.arc(cx, cy, r, 0, -th, true); g.strokeStyle = C.ink; g.lineWidth = 3; g.stroke();
+    dot(cx + r * Math.cos(th), cy - r * Math.sin(th), 8, C.ink);
+    text('i', cx + 8, cy - r - 10, 20, C.mut, 400); text('1', cx + r + 8, cy + 22, 20, C.mut, 400);
+    g.restore();
+  },
+
+  mandel(u, s0, d) {
+    kicker('STEP 1 · THE LIAR IN THE MANDELBROT SET');
+    chip('known', 'KNOWN MATHEMATICS · CHECKED IN LEAN');
+    const z = ss(1.0, d - 2.5, u);
+    mandel(lerp(-0.62, -1.0, z), 0, lerp(3.1, 1.15, z));
+    const ox = 48, oy = 90; g.drawImage(mc, ox, oy);
+    g.save(); g.strokeStyle = C.rule; g.lineWidth = 1; g.strokeRect(ox + 0.5, oy + 0.5, mW - 1, mH - 1); g.restore();
+    // marker at c = -1
+    const cxv = lerp(-0.62, -1.0, z), wv = lerp(3.1, 1.15, z), px = ox + mW / 2 + (-1 - cxv) / (wv / mW), py = oy + mH / 2;
+    const tMark = lineStart('mandel', 1) - s0, a = ss(tMark - 0.2, tMark + 0.5, u), pulse = 1 + 0.25 * Math.sin(u * 5);
+    if (a > 0) { dot(px, py, 16 * pulse, null, '#e8a33d', 3); dot(px, py, 6, '#e8a33d'); }
+    g.save(); g.globalAlpha = a; rrect(px - 120, py + 40, 240, 34, 8); g.fillStyle = 'rgba(255,255,255,0.92)'; g.fill(); g.restore();
+    text('c = −1: the classical liar', px, py + 63, 18, C.ink, 600, 'center', a);
+    // right panel
+    const rx = 860;
+    text('Write the liar twice,', rx, 140, 24, C.ink, 400, 'left', ss(0.3, 1, u));
+    text('with probabilities:', rx, 172, 24, C.ink, 400, 'left', ss(0.3, 1, u));
+    const k1 = ss(0.8, 1.6, u);
+    // formula "z ↦ z² + c"
+    g.save(); g.globalAlpha = k1; g.font = F(52, 600); g.fillStyle = C.ink; let x = rx; g.fillText('z  ↦  z', x, 250); x += g.measureText('z  ↦  z').width; g.font = F(32, 600); g.fillText('2', x + 2, 226); x += g.measureText('2').width + 4; g.font = F(52, 600); g.fillText(' + c', x, 250); g.restore();
+    // 2-cycle strip
+    const k2 = ss(tMark + 0.6, tMark + 1.4, u);
+    text('At c = −1 the orbit of 0 is a 2-cycle:', rx, 320, 20, C.mut, 400, 'left', k2);
+    for (let i = 0; i < 6; i++) { const yy = i % 2 ? 400 : 360; const on = ss(tMark + 0.8 + i * 0.25, tMark + 1.0 + i * 0.25, u); dot(rx + 20 + i * 62, yy, 9, i % 2 ? C.ink : '#fff', C.ink, 2.5); g.save(); g.globalAlpha = on * k2; if (i < 5) line(rx + 20 + i * 62, yy, rx + 20 + (i + 1) * 62, i % 2 ? 360 : 400, C.grey, 1.5); g.restore(); }
+    text('0', rx - 12, 366, 18, C.mut, 400, 'right', k2); text('−1', rx - 12, 406, 18, C.mut, 400, 'right', k2);
+    text('the liar’s endless flip, true ↔ false', rx, 450, 20, C.ink, 400, 'left', k2);
+    const k3 = ss(lineStart('mandel', 1) - s0 + 3.4, lineStart('mandel', 1) - s0 + 4.2, u);
+    text('Checked in Lean (ProductLiar.lean).', rx, 520, 19, C.ink, 600, 'left', k3);
+    text('Known in other words (Grim and co-authors).', rx, 548, 19, C.mut, 400, 'left', k3);
+  },
+
+  dimitrov(u, s0, d) {
+    kicker('THE SCHINZEL–ZASSENHAUS CONJECTURE, PROVED');
+    chip('theirs', 'NOT OURS · DIMITROV 2019');
+    const cx = 330, cy = 340, R = 170;
+    line(cx - 250, cy, cx + 250, cy, C.rule, 1.5); line(cx, cy - 230, cx, cy + 230, C.rule, 1.5);
+    g.save(); g.globalAlpha = ss(0.2, 0.9, u); dot(cx, cy, R, null, C.grey, 2, [6, 6]); g.restore();
+    text('|z| = 1', cx + R * 0.72 + 8, cy - R * 0.72 - 8, 17, C.mut, 400, 'left', ss(0.2, 0.9, u));
+    let hi = null;
+    lehmer.forEach((p, i) => { const a = ss(0.8 + i * 0.28, 1.1 + i * 0.28, u), x = cx + p[0] * R, y = cy - p[1] * R; if (a <= 0) return; g.save(); g.globalAlpha = a; dot(x, y, 7, C.ink); g.restore(); if (Math.hypot(p[0], p[1]) > 1.1) hi = [x, y]; });
+    const kH = ss(4.4, 5.2, u);
+    if (hi && kH > 0) { g.save(); g.globalAlpha = kH; dot(hi[0], hi[1], 15, null, C.theirs, 3); line(cx, cy, hi[0], hi[1], C.theirs, 2.5); g.restore();
+      text('house(α) = 1.176…', hi[0] + 6, hi[1] + 44, 18, C.theirs, 600, 'left', kH); }
+    text('Lehmer’s polynomial, n = 10: 8 of 10 conjugates on |z| = 1', 80, 610 - 24, 16, C.mut, 400, 'left', ss(1, 2, u));
+    // statement
+    const rx = 680;
+    text('α an algebraic integer of degree n,', rx, 150, 25, C.ink, 400, 'left', ss(0.4, 1.2, u));
+    text('not a root of unity. Then some conjugate', rx, 184, 25, C.ink, 400, 'left', ss(0.4, 1.2, u));
+    text('has size at least', rx, 218, 25, C.ink, 400, 'left', ss(0.4, 1.2, u));
+    const L2 = lineStart('dimitrov', 1) - s0, kF = ss(L2 + 4.2, L2 + 5.0, u);
+    g.save(); g.globalAlpha = kF; rrect(rx - 8, 250, 520, 110, 12); g.fillStyle = C.theirsSoft; g.fill(); g.setLineDash([7, 5]); g.lineWidth = 2; g.strokeStyle = C.theirs; g.stroke(); g.restore();
+    g.save(); g.globalAlpha = kF; g.font = F(40, 600); g.fillStyle = C.ink; let x = rx + 20; g.fillText('house(α)  ≥  2', x, 322); x += g.measureText('house(α)  ≥  2').width + 3; g.font = F(26, 600); g.fillText('1/(4n)', x, 300); g.restore();
+    const kG = ss(L2 + 5.6, L2 + 6.4, u);
+    text('equivalently  n · log house(α)  ≥  ¼ · log 2  ≈  0.173', rx, 410, 22, C.ink, 400, 'left', kG);
+    text('V. Dimitrov, arXiv 1912.12545 (2019)', rx, 450, 18, C.mut, 400, 'left', kG);
+  },
+
+  hedgehog(u, s0, d) {
+    kicker('WHERE THE CONSTANT COMES FROM');
+    chip('theirs', 'NOT OURS · DUBININ’S HEDGEHOG BOUND');
+    const cx = 340, cy = 335, Lg = 220, Sh = 95;
+    const grow = ss(0.2, 2.0, u), ext = ss(d * 0.55, d * 0.55 + 1.6, u);
+    for (let k = 0; k < 10; k++) {
+      const th = Math.PI / 2 + k * Math.PI / 5, L = k % 2 ? Sh : Lg, ex = Math.cos(th), ey = -Math.sin(th);
+      if (k % 2 && ext > 0) line(cx, cy, cx + ex * lerp(L, Lg, ext), cy + ey * lerp(L, Lg, ext), C.theirs, 3, [8, 7]);
+      line(cx, cy, cx + ex * L * grow, cy + ey * L * grow, C.ink, 5);
+    }
+    dot(cx, cy, 6, C.ink);
+    const rx = 680;
+    text('A hedgehog: a star of segments,', rx, 160, 26, C.ink, 400, 'left', ss(0.3, 1.1, u));
+    text('(spikes) out of one point.', rx, 196, 26, C.ink, 400, 'left', ss(0.3, 1.1, u));
+    const k2 = ss(2.2, 3.0, u);
+    text('Dubinin’s bound on its capacity', rx, 270, 26, C.ink, 400, 'left', k2);
+    text('counts every spike', rx, 306, 26, C.ink, 400, 'left', k2);
+    text('at the longest length.', rx, 342, 26, C.theirs, 600, 'left', ext > 0 ? Math.max(k2 * 0.5, ext) : k2 * 0.5);
+    line(rx, 402, rx + 46, 402, C.theirs, 3, [8, 7]); text('charged, though much shorter', rx + 60, 409, 20, C.mut, 400, 'left', ext);
+    text('This step fixes Dimitrov’s ¼ · log 2.', rx, 470, 22, C.ink, 600, 'left', ss(d - 2.4, d - 1.6, u));
+  },
+
+  preprints(u, s0, d) {
+    kicker('NOVEMBER 2026 · TWO PREPRINTS');
+    chip('theirs', 'NOT OURS · UNREFEREED PREPRINTS');
+    const x0 = 110, x1 = 1170, v0 = 0, v1 = 0.42, X = (v) => x0 + (v - v0) / (v1 - v0) * (x1 - x0), y = 300;
+    line(x0, y, x1, y, C.ink, 2);
+    for (const v of [0, 0.1, 0.2, 0.3, 0.4]) { line(X(v), y - 6, X(v), y + 6, C.ink, 2); text(v.toFixed(1), X(v), y + 30, 17, C.mut, 400, 'center'); }
+    text('c  in  n · log house(α) ≥ c, for every α', x1, y + 58, 16, C.mut, 400, 'right');
+    // Dimitrov
+    dot(X(0.1733), y, 10, C.grey);
+    text('Dimitrov 2019: ¼ · log 2 ≈ 0.173', X(0.1733), y - 26, 18, C.mut, 600, 'center');
+    // arrow to 0.3466
+    const k = ss(0.6, 2.6, u), xe = lerp(X(0.1733), X(0.3466), k);
+    if (k > 0) { line(X(0.1733) + 12, y, xe - 4, y, C.theirs, 5); }
+    if (k > 0.98) { g.save(); rrect(X(0.3466) - 11, y - 11, 22, 22, 4); g.fillStyle = C.theirsSoft; g.fill(); g.setLineDash([4, 3]); g.strokeStyle = C.theirs; g.lineWidth = 2.5; g.stroke(); g.restore(); }
+    text('He + shou: ½ · log 2 ≈ 0.347', X(0.3466), y - 26, 18, C.theirs, 600, 'center', ss(2.4, 3.0, u));
+    text('twice Dimitrov’s constant', X(0.3466), y - 50, 16, C.theirs, 400, 'center', ss(2.4, 3.0, u));
+    // two cards
+    const card = (x, a, title, l1, l2) => { g.save(); g.globalAlpha = a; rrect(x, 400, 500, 116, 12); g.fillStyle = C.theirsSoft; g.fill(); g.setLineDash([7, 5]); g.lineWidth = 2; g.strokeStyle = C.theirs; g.stroke(); g.restore();
+      text(title, x + 20, 434, 19, C.theirs, 600, 'left', a); text(l1, x + 20, 466, 19, C.ink, 400, 'left', a); text(l2, x + 20, 494, 17, C.mut, 400, 'left', a); };
+    card(110, ss(1.0, 1.8, u), 'He Qijun · Zenodo 24225091 · 14 Nov', 'non-reciprocal α: house(α) ≥ 2^(1/(2n))', 'a five-page determinant inequality');
+    card(670, ss(1.6, 2.4, u), 'shou · Zenodo 24143384 · v2, 12 Nov', 'reciprocal α: n · log house(α) ≥ 0.372', 'an L2-height bound');
+    // ours, earlier, withdrawn
+    const tW = lineStart('preprints', 1) - s0 + 2.6, kw = ss(tW, tW + 0.6, u), ks = ss(tW + 1.2, tW + 2.0, u);
+    for (const v of [0.2114, 0.2812]) { g.save(); g.globalAlpha = kw; dot(X(v), y - 108, 9, '#fff', C.ours, 2.5); if (ks > 0) { line(X(v) - 14 * ks, y - 122 * 1 + 0, X(v) + 14 * ks, y - 94, C.red, 3); line(X(v) - 14 * ks, y - 94, X(v) + 14 * ks, y - 122, C.red, 3); } g.restore(); }
+    text('ours, earlier: 0.211, 0.281 — beaten, withdrawn', X(0.2463), y - 136, 17, C.ours, 600, 'center', kw);
+  },
+
+  ours(u, s0, d) {
+    kicker('WHAT IS ADDED HERE');
+    chip('ours', 'OURS · CLAIMED, NOT YET CHECKED BY A SPECIALIST');
+    const lx = 64;
+    const a1 = ss(0.8, 1.6, u);
+    g.save(); g.globalAlpha = a1; rrect(lx, 110, 520, 150, 12); g.fillStyle = C.oursSoft; g.fill(); g.restore();
+    text('A line-by-line check', lx + 24, 150, 24, C.ink, 600, 'left', a1);
+    text('of both proofs, with numerical tests.', lx + 24, 182, 22, C.ink, 400, 'left', a1);
+    text('No error found. Evidence, not a referee report.', lx + 24, 226, 19, C.ours, 600, 'left', a1);
+    const t2 = lineStart('ours', 1) - s0, a2 = ss(t2, t2 + 0.8, u);
+    g.save(); g.globalAlpha = a2; rrect(lx, 290, 520, 190, 12); g.fillStyle = C.ours; g.fill(); g.restore();
+    text('Theorem J (claimed)', lx + 24, 332, 26, '#fff', 600, 'left', a2);
+    text('a multi-length version of Dubinin’s', lx + 24, 368, 21, '#fff', 400, 'left', a2);
+    text('hedgehog bound, for spikes of', lx + 24, 398, 21, '#fff', 400, 'left', a2);
+    text('different lengths', lx + 24, 428, 21, '#fff', 400, 'left', a2);
+    text('a route sharing no step with shou’s', lx + 24, 462, 17, '#d8eaf6', 400, 'left', a2);
+    // two-length hedgehog, blue
+    const cx = 790, cy = 250, gr = ss(t2 + 0.3, t2 + 1.8, u);
+    for (let k = 0; k < 10; k++) { const th = Math.PI / 2 + k * Math.PI / 5, L = k % 2 ? 60 : 135; line(cx, cy, cx + Math.cos(th) * L * gr, cy - Math.sin(th) * L * gr, C.ours, 5); }
+    if (gr > 0) dot(cx, cy, 5, C.ours);
+    // number line for reciprocal α
+    const x0 = 660, x1 = 1210, v0 = 0.36, v1 = 0.39, X = (v) => x0 + (v - v0) / (v1 - v0) * (x1 - x0), y = 470, a3 = ss(t2 + 2.5, t2 + 3.3, u);
+    g.save(); g.globalAlpha = a3; line(x0, y, x1, y, C.ink, 2); for (const v of [0.36, 0.37, 0.38, 0.39]) { line(X(v), y - 6, X(v), y + 6, C.ink, 2); text(v.toFixed(2), X(v), y + 28, 16, C.mut, 400, 'center'); } g.restore();
+    text('reciprocal α:  n · log house(α) ≥ c', x0, y + 62, 16, C.mut, 400, 'left', a3);
+    g.save(); g.globalAlpha = a3; rrect(X(0.3723) - 10, y - 10, 20, 20, 4); g.fillStyle = C.theirsSoft; g.fill(); g.setLineDash([4, 3]); g.strokeStyle = C.theirs; g.lineWidth = 2.5; g.stroke(); g.restore();
+    text('shou 0.372', X(0.3723), y - 22, 17, C.theirs, 600, 'center', a3);
+    const a4 = ss(t2 + 4.6, t2 + 5.4, u); g.save(); g.globalAlpha = a4; dot(X(0.3781), y, 11, C.ours); g.restore();
+    text('Theorem J 0.378', X(0.3781) + 10, y - 50, 18, C.ours, 600, 'center', a4);
+  },
+
+  checked(u, s0, d) {
+    kicker('HOW FAR IT IS CHECKED');
+    chip('known', 'STATUS · 8 DECEMBER 2026');
+    const t2 = lineStart('checked', 1) - s0;
+    const rows = [
+      { t: 0.3, k: 'He’s inequality and his bound for non-reciprocal α', who: 'theirs', st: 'Formally verified in Lean', col: C.ok, fill: 1 },
+      { t: t2 - 2.2, k: 'Both preprints, line by line', who: 'theirs', st: 'Our check: no error found', col: C.warn, fill: 0.6 },
+      { t: t2 + 0.3, k: 'Theorem J and 0.378 (ours)', who: 'ours', st: 'Claimed · Lean proof unfinished', col: C.warn, fill: 0.35 },
+      { t: t2 + 2.6, k: 'Specialist check, refereeing', who: 'none', st: 'None yet', col: C.grey, fill: 0 },
+    ];
+    rows.forEach((r, i) => {
+      const a = ss(r.t, r.t + 0.6, u), y = 120 + i * 108;
+      g.save(); g.globalAlpha = a;
+      rrect(64, y, 1152, 88, 12); g.fillStyle = '#fff'; g.fill(); g.lineWidth = 1.5; g.strokeStyle = C.rule; g.stroke();
+      if (r.who === 'ours') { g.fillStyle = C.ours; g.fillRect(64, y, 8, 88); }
+      else if (r.who === 'theirs') { g.setLineDash([6, 4]); line(68, y + 6, 68, y + 82, C.theirs, 5, [6, 4]); }
+      g.restore();
+      text(r.k, 96, y + 54, 24, C.ink, 600, 'left', a);
+      // status meter
+      const mx = 820, mw = 360; g.save(); g.globalAlpha = a; rrect(mx, y + 58, mw, 10, 5); g.fillStyle = '#ececee'; g.fill();
+      if (r.fill > 0) { rrect(mx, y + 58, mw * r.fill * ss(r.t + 0.2, r.t + 1.2, u), 10, 5); g.fillStyle = r.col; g.fill(); } g.restore();
+      text(r.st, mx, y + 42, 20, r.col, 600, 'left', a);
+    });
+  },
+
+  end(u) {
+    const a = ss(0.1, 0.8, u);
+    text('More detail, finished and unfinished:', W / 2, 250, 30, C.ink, 400, 'center', a);
+    g.save(); g.globalAlpha = a; g.font = F(38, 600); const tw = g.measureText(RESOURCES).width; rrect(W / 2 - tw / 2 - 28, 290, tw + 56, 76, 14); g.fillStyle = C.ours; g.fill(); g.restore();
+    text(RESOURCES, W / 2, 342, 38, '#fff', 600, 'center', a);
+    text('Paper draft · decks · progress board · Lean files', W / 2, 420, 22, C.mut, 400, 'center', a);
+    text('Nothing here is refereed. Theorem J is a claim.', W / 2, 470, 22, C.ink, 600, 'center', a);
+  },
+};
+
+function caption(t) {
+  let cur = null; for (const l of TL.lines) if (t >= l.start - 0.05) cur = l;
+  if (!cur || t > cur.end + 0.6) return;
+  const nxt = TL.lines[TL.lines.indexOf(cur) + 1]; if (nxt && t >= nxt.start - 0.05) return;
+  const size = 24, maxW = 1120, ws = wrapWords(cur.cap, maxW, size, 400), nL = ws[ws.length - 1].line + 1;
+  const lh = 32, h = nL * lh + 24, y0 = H - 18 - h;
+  const lines = []; for (const o of ws) (lines[o.line] ||= []).push(o.wd);
+  g.save(); g.font = F(size); const widest = Math.max(...lines.map((l) => g.measureText(l.join(' ')).width)); g.restore();
+  g.save(); rrect(W / 2 - widest / 2 - 22, y0, widest + 44, h, 10); g.fillStyle = 'rgba(27,28,32,0.88)'; g.fill(); g.restore();
+  lines.forEach((l, i) => text(l.join(' '), W / 2, y0 + 12 + 24 + i * lh - 2, size, '#fff', 400, 'center'));
+}
+
+window.renderAt = (t) => {
+  g.setTransform(1, 0, 0, 1, 0, 0); g.fillStyle = C.bg; g.fillRect(0, 0, W, H);
+  const sc = TL.scenes; let i = 0; while (i + 1 < sc.length && t >= sc[i + 1].start) i++;
+  const s0 = sc[i].start, s1 = i + 1 < sc.length ? sc[i + 1].start : TL.total, u = t - s0, d = s1 - s0;
+  const a = Math.min(clamp(u / 0.35), i + 1 < sc.length ? clamp((s1 - t) / 0.35) : 1);
+  g.save(); g.globalAlpha = a; S[sc[i].id](u, s0, d); g.restore();
+  // progress line
+  g.fillStyle = C.rule; g.fillRect(0, H - 4, W, 4); g.fillStyle = C.ink; g.fillRect(0, H - 4, W * t / TL.total, 4);
+  if (sc[i].id !== 'end') caption(t);
+};
+}
+</script></body></html>

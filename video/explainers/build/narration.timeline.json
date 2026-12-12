@@ -1,0 +1,2216 @@
+{
+ "sr": 24000,
+ "total": 125.337,
+ "words": 395,
+ "wpm_in_paragraphs": 204.3,
+ "settings": {
+  "engine": "kokoro",
+  "voice": "af_heart",
+  "speed": 1.0,
+  "max_pause": 0.4,
+  "para_gap": 0.65,
+  "lead": 0.3,
+  "tail": 0.5,
+  "tempo": 1.0,
+  "exaggeration": 0.5,
+  "cfg": 0.5,
+  "max_wer": 0.05,
+  "tries": 3,
+  "seed": 1234,
+  "device": null
+ },
+ "paragraphs": [
+  {
+   "start": 0.3,
+   "end": 9.388,
+   "text": "Fifteen of these forty-one maths and physics explainers are ours, and we had an AI draft every one of them. Each line is one script, from start to finish.",
+   "sentences": [
+    {
+     "text": "Fifteen of these forty-one maths and physics explainers are ours, and we had an AI draft every one of them.",
+     "start": 0.3,
+     "end": 6.43,
+     "words": [
+      {
+       "w": "Fifteen",
+       "start": 0.3,
+       "end": 0.677
+      },
+      {
+       "w": "of",
+       "start": 0.677,
+       "end": 0.752
+      },
+      {
+       "w": "these",
+       "start": 0.752,
+       "end": 1.002
+      },
+      {
+       "w": "forty-one",
+       "start": 1.002,
+       "end": 1.514
+      },
+      {
+       "w": "maths",
+       "start": 1.514,
+       "end": 1.927
+      },
+      {
+       "w": "and",
+       "start": 1.927,
+       "end": 2.052
+      },
+      {
+       "w": "physics",
+       "start": 2.052,
+       "end": 2.464
+      },
+      {
+       "w": "explainers",
+       "start": 2.464,
+       "end": 3.089
+      },
+      {
+       "w": "are",
+       "start": 3.089,
+       "end": 3.252
+      },
+      {
+       "w": "ours",
+       "start": 3.252,
+       "end": 3.964
+      },
+      {
+       "w": "and",
+       "start": 4.064,
+       "end": 4.177
+      },
+      {
+       "w": "we",
+       "start": 4.177,
+       "end": 4.264
+      },
+      {
+       "w": "had",
+       "start": 4.264,
+       "end": 4.402
+      },
+      {
+       "w": "an",
+       "start": 4.402,
+       "end": 4.527
+      },
+      {
+       "w": "AI",
+       "start": 4.527,
+       "end": 4.977
+      },
+      {
+       "w": "draft",
+       "start": 4.977,
+       "end": 5.427
+      },
+      {
+       "w": "every",
+       "start": 5.427,
+       "end": 5.739
+      },
+      {
+       "w": "one",
+       "start": 5.739,
+       "end": 5.877
+      },
+      {
+       "w": "of",
+       "start": 5.877,
+       "end": 5.952
+      },
+      {
+       "w": "them",
+       "start": 5.952,
+       "end": 6.43
+      }
+     ]
+    },
+    {
+     "text": "Each line is one script, from start to finish.",
+     "start": 6.562,
+     "end": 9.388,
+     "words": [
+      {
+       "w": "Each",
+       "start": 6.562,
+       "end": 6.874
+      },
+      {
+       "w": "line",
+       "start": 6.874,
+       "end": 7.274
+      },
+      {
+       "w": "is",
+       "start": 7.274,
+       "end": 7.437
+      },
+      {
+       "w": "one",
+       "start": 7.437,
+       "end": 7.687
+      },
+      {
+       "w": "script",
+       "start": 7.687,
+       "end": 8.249
+      },
+      {
+       "w": "from",
+       "start": 8.324,
+       "end": 8.524
+      },
+      {
+       "w": "start",
+       "start": 8.524,
+       "end": 8.824
+      },
+      {
+       "w": "to",
+       "start": 8.824,
+       "end": 8.924
+      },
+      {
+       "w": "finish",
+       "start": 8.924,
+       "end": 9.388
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 9.838,
+   "end": 13.181,
+   "text": "One kind of word gives them away, and I'd like you to guess which.",
+   "sentences": [
+    {
+     "text": "One kind of word gives them away, and I'd like you to guess which.",
+     "start": 9.844,
+     "end": 13.181,
+     "words": [
+      {
+       "w": "One",
+       "start": 9.844,
+       "end": 10.069
+      },
+      {
+       "w": "kind",
+       "start": 10.069,
+       "end": 10.282
+      },
+      {
+       "w": "of",
+       "start": 10.282,
+       "end": 10.369
+      },
+      {
+       "w": "word",
+       "start": 10.369,
+       "end": 10.694
+      },
+      {
+       "w": "gives",
+       "start": 10.694,
+       "end": 10.932
+      },
+      {
+       "w": "them",
+       "start": 10.932,
+       "end": 11.069
+      },
+      {
+       "w": "away",
+       "start": 11.069,
+       "end": 11.669
+      },
+      {
+       "w": "and",
+       "start": 11.794,
+       "end": 11.919
+      },
+      {
+       "w": "I'd",
+       "start": 11.919,
+       "end": 12.094
+      },
+      {
+       "w": "like",
+       "start": 12.094,
+       "end": 12.319
+      },
+      {
+       "w": "you",
+       "start": 12.319,
+       "end": 12.407
+      },
+      {
+       "w": "to",
+       "start": 12.407,
+       "end": 12.494
+      },
+      {
+       "w": "guess",
+       "start": 12.494,
+       "end": 12.794
+      },
+      {
+       "w": "which",
+       "start": 12.794,
+       "end": 13.181
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 14.081,
+   "end": 22.323,
+   "text": "It isn't the usual AI tells, like it's not this, it's that, because when we counted, ours used those about as often as the channels do.",
+   "sentences": [
+    {
+     "text": "It isn't the usual AI tells, like it's not this, it's that, because when we counted, ours used those about as often as the channels do.",
+     "start": 14.081,
+     "end": 22.323,
+     "words": [
+      {
+       "w": "It",
+       "start": 14.081,
+       "end": 14.17
+      },
+      {
+       "w": "isn't",
+       "start": 14.17,
+       "end": 14.408
+      },
+      {
+       "w": "the",
+       "start": 14.408,
+       "end": 14.508
+      },
+      {
+       "w": "usual",
+       "start": 14.508,
+       "end": 14.983
+      },
+      {
+       "w": "AI",
+       "start": 14.983,
+       "end": 15.395
+      },
+      {
+       "w": "tells",
+       "start": 15.395,
+       "end": 15.97
+      },
+      {
+       "w": "like",
+       "start": 16.07,
+       "end": 16.258
+      },
+      {
+       "w": "it's",
+       "start": 16.258,
+       "end": 16.445
+      },
+      {
+       "w": "not",
+       "start": 16.445,
+       "end": 16.67
+      },
+      {
+       "w": "this",
+       "start": 16.67,
+       "end": 17.305
+      },
+      {
+       "w": "it's",
+       "start": 17.443,
+       "end": 17.655
+      },
+      {
+       "w": "that",
+       "start": 17.655,
+       "end": 18.155
+      },
+      {
+       "w": "because",
+       "start": 18.23,
+       "end": 18.493
+      },
+      {
+       "w": "when",
+       "start": 18.493,
+       "end": 18.618
+      },
+      {
+       "w": "we",
+       "start": 18.618,
+       "end": 18.768
+      },
+      {
+       "w": "counted",
+       "start": 18.768,
+       "end": 19.43
+      },
+      {
+       "w": "ours",
+       "start": 19.53,
+       "end": 19.855
+      },
+      {
+       "w": "used",
+       "start": 19.855,
+       "end": 20.13
+      },
+      {
+       "w": "those",
+       "start": 20.13,
+       "end": 20.455
+      },
+      {
+       "w": "about",
+       "start": 20.455,
+       "end": 20.718
+      },
+      {
+       "w": "as",
+       "start": 20.718,
+       "end": 20.88
+      },
+      {
+       "w": "often",
+       "start": 20.88,
+       "end": 21.33
+      },
+      {
+       "w": "as",
+       "start": 21.33,
+       "end": 21.468
+      },
+      {
+       "w": "the",
+       "start": 21.468,
+       "end": 21.568
+      },
+      {
+       "w": "channels",
+       "start": 21.568,
+       "end": 22.005
+      },
+      {
+       "w": "do",
+       "start": 22.005,
+       "end": 22.323
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 23.223,
+   "end": 37.388,
+   "text": "You might guess the word is you, and so did I. The channels say it about thirteen times in every thousand words and ours say it about once, but that's not a clean split, because Science Click hardly says it either and still scores near the channels' median.",
+   "sentences": [
+    {
+     "text": "You might guess the word is you, and so did I.",
+     "start": 23.223,
+     "end": 25.625,
+     "words": [
+      {
+       "w": "You",
+       "start": 23.223,
+       "end": 23.289
+      },
+      {
+       "w": "might",
+       "start": 23.289,
+       "end": 23.489
+      },
+      {
+       "w": "guess",
+       "start": 23.489,
+       "end": 23.715
+      },
+      {
+       "w": "the",
+       "start": 23.715,
+       "end": 23.815
+      },
+      {
+       "w": "word",
+       "start": 23.815,
+       "end": 24.039
+      },
+      {
+       "w": "is",
+       "start": 24.039,
+       "end": 24.252
+      },
+      {
+       "w": "you",
+       "start": 24.252,
+       "end": 24.733
+      },
+      {
+       "w": "and",
+       "start": 24.887,
+       "end": 25.037
+      },
+      {
+       "w": "so",
+       "start": 25.037,
+       "end": 25.299
+      },
+      {
+       "w": "did",
+       "start": 25.299,
+       "end": 25.449
+      },
+      {
+       "w": "I.",
+       "start": 25.449,
+       "end": 25.625
+      }
+     ]
+    },
+    {
+     "text": "The channels say it about thirteen times in every thousand words and ours say it about once, but that's not a clean split, because Science Click hardly says it either and still scores near the channels' median.",
+     "start": 25.625,
+     "end": 37.388,
+     "words": [
+      {
+       "w": "The",
+       "start": 25.625,
+       "end": 25.737
+      },
+      {
+       "w": "channels",
+       "start": 25.737,
+       "end": 26.162
+      },
+      {
+       "w": "say",
+       "start": 26.162,
+       "end": 26.399
+      },
+      {
+       "w": "it",
+       "start": 26.399,
+       "end": 26.487
+      },
+      {
+       "w": "about",
+       "start": 26.487,
+       "end": 26.812
+      },
+      {
+       "w": "thirteen",
+       "start": 26.812,
+       "end": 27.349
+      },
+      {
+       "w": "times",
+       "start": 27.349,
+       "end": 27.825
+      },
+      {
+       "w": "in",
+       "start": 27.825,
+       "end": 27.987
+      },
+      {
+       "w": "every",
+       "start": 27.987,
+       "end": 28.337
+      },
+      {
+       "w": "thousand",
+       "start": 28.337,
+       "end": 28.775
+      },
+      {
+       "w": "words",
+       "start": 28.775,
+       "end": 29.362
+      },
+      {
+       "w": "and",
+       "start": 29.362,
+       "end": 29.537
+      },
+      {
+       "w": "ours",
+       "start": 29.537,
+       "end": 29.912
+      },
+      {
+       "w": "say",
+       "start": 29.912,
+       "end": 30.137
+      },
+      {
+       "w": "it",
+       "start": 30.137,
+       "end": 30.212
+      },
+      {
+       "w": "about",
+       "start": 30.212,
+       "end": 30.45
+      },
+      {
+       "w": "once",
+       "start": 30.45,
+       "end": 31.094
+      },
+      {
+       "w": "but",
+       "start": 31.194,
+       "end": 31.344
+      },
+      {
+       "w": "that's",
+       "start": 31.344,
+       "end": 31.645
+      },
+      {
+       "w": "not",
+       "start": 31.645,
+       "end": 31.807
+      },
+      {
+       "w": "a",
+       "start": 31.807,
+       "end": 31.869
+      },
+      {
+       "w": "clean",
+       "start": 31.869,
+       "end": 32.207
+      },
+      {
+       "w": "split",
+       "start": 32.207,
+       "end": 32.825
+      },
+      {
+       "w": "because",
+       "start": 32.925,
+       "end": 33.237
+      },
+      {
+       "w": "Science",
+       "start": 33.237,
+       "end": 33.712
+      },
+      {
+       "w": "Click",
+       "start": 33.712,
+       "end": 34.012
+      },
+      {
+       "w": "hardly",
+       "start": 34.012,
+       "end": 34.399
+      },
+      {
+       "w": "says",
+       "start": 34.399,
+       "end": 34.625
+      },
+      {
+       "w": "it",
+       "start": 34.625,
+       "end": 34.787
+      },
+      {
+       "w": "either",
+       "start": 34.787,
+       "end": 35.212
+      },
+      {
+       "w": "and",
+       "start": 35.212,
+       "end": 35.387
+      },
+      {
+       "w": "still",
+       "start": 35.387,
+       "end": 35.712
+      },
+      {
+       "w": "scores",
+       "start": 35.712,
+       "end": 36.175
+      },
+      {
+       "w": "near",
+       "start": 36.175,
+       "end": 36.387
+      },
+      {
+       "w": "the",
+       "start": 36.387,
+       "end": 36.475
+      },
+      {
+       "w": "channels'",
+       "start": 36.475,
+       "end": 36.899
+      },
+      {
+       "w": "median",
+       "start": 36.899,
+       "end": 37.388
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 38.288,
+   "end": 48.716,
+   "text": "The clean split, as far as we can tell, is I and we, the words of a person who's actually there: every one of the twenty-six channel videos says them more often than any of ours.",
+   "sentences": [
+    {
+     "text": "The clean split, as far as we can tell, is I and we, the words of a person who's actually there: every one of the twenty-six channel videos says them more often than any of ours.",
+     "start": 38.288,
+     "end": 48.716,
+     "words": [
+      {
+       "w": "The",
+       "start": 38.288,
+       "end": 38.377
+      },
+      {
+       "w": "clean",
+       "start": 38.377,
+       "end": 38.727
+      },
+      {
+       "w": "split",
+       "start": 38.727,
+       "end": 39.164
+      },
+      {
+       "w": "as",
+       "start": 39.239,
+       "end": 39.389
+      },
+      {
+       "w": "far",
+       "start": 39.389,
+       "end": 39.602
+      },
+      {
+       "w": "as",
+       "start": 39.602,
+       "end": 39.714
+      },
+      {
+       "w": "we",
+       "start": 39.714,
+       "end": 39.864
+      },
+      {
+       "w": "can",
+       "start": 39.864,
+       "end": 40.052
+      },
+      {
+       "w": "tell",
+       "start": 40.052,
+       "end": 40.564
+      },
+      {
+       "w": "is",
+       "start": 40.677,
+       "end": 40.852
+      },
+      {
+       "w": "I",
+       "start": 40.852,
+       "end": 41.114
+      },
+      {
+       "w": "and",
+       "start": 41.114,
+       "end": 41.239
+      },
+      {
+       "w": "we",
+       "start": 41.239,
+       "end": 41.589
+      },
+      {
+       "w": "the",
+       "start": 41.889,
+       "end": 42.027
+      },
+      {
+       "w": "words",
+       "start": 42.027,
+       "end": 42.352
+      },
+      {
+       "w": "of",
+       "start": 42.352,
+       "end": 42.427
+      },
+      {
+       "w": "a",
+       "start": 42.427,
+       "end": 42.489
+      },
+      {
+       "w": "person",
+       "start": 42.489,
+       "end": 42.989
+      },
+      {
+       "w": "who's",
+       "start": 42.989,
+       "end": 43.252
+      },
+      {
+       "w": "actually",
+       "start": 43.252,
+       "end": 43.689
+      },
+      {
+       "w": "there",
+       "start": 43.689,
+       "end": 44.248
+      },
+      {
+       "w": "every",
+       "start": 44.377,
+       "end": 44.689
+      },
+      {
+       "w": "one",
+       "start": 44.689,
+       "end": 44.852
+      },
+      {
+       "w": "of",
+       "start": 44.852,
+       "end": 44.927
+      },
+      {
+       "w": "the",
+       "start": 44.927,
+       "end": 45.027
+      },
+      {
+       "w": "twenty-six",
+       "start": 45.027,
+       "end": 45.652
+      },
+      {
+       "w": "channel",
+       "start": 45.652,
+       "end": 46.014
+      },
+      {
+       "w": "videos",
+       "start": 46.014,
+       "end": 46.677
+      },
+      {
+       "w": "says",
+       "start": 46.677,
+       "end": 46.927
+      },
+      {
+       "w": "them",
+       "start": 46.927,
+       "end": 47.127
+      },
+      {
+       "w": "more",
+       "start": 47.127,
+       "end": 47.364
+      },
+      {
+       "w": "often",
+       "start": 47.364,
+       "end": 47.739
+      },
+      {
+       "w": "than",
+       "start": 47.739,
+       "end": 47.902
+      },
+      {
+       "w": "any",
+       "start": 47.902,
+       "end": 48.152
+      },
+      {
+       "w": "of",
+       "start": 48.152,
+       "end": 48.239
+      },
+      {
+       "w": "ours",
+       "start": 48.239,
+       "end": 48.716
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 49.616,
+   "end": 56.448,
+   "text": "You can see it in a single line. Veritasium asks you to pick a number, then says, okay, we're gonna apply two rules.",
+   "sentences": [
+    {
+     "text": "You can see it in a single line.",
+     "start": 49.616,
+     "end": 51.466,
+     "words": [
+      {
+       "w": "You",
+       "start": 49.616,
+       "end": 49.7
+      },
+      {
+       "w": "can",
+       "start": 49.7,
+       "end": 49.887
+      },
+      {
+       "w": "see",
+       "start": 49.887,
+       "end": 50.1
+      },
+      {
+       "w": "it",
+       "start": 50.1,
+       "end": 50.25
+      },
+      {
+       "w": "in",
+       "start": 50.25,
+       "end": 50.337
+      },
+      {
+       "w": "a",
+       "start": 50.337,
+       "end": 50.45
+      },
+      {
+       "w": "single",
+       "start": 50.45,
+       "end": 50.85
+      },
+      {
+       "w": "line",
+       "start": 50.85,
+       "end": 51.466
+      }
+     ]
+    },
+    {
+     "text": "Veritasium asks you to pick a number, then says, okay, we're gonna apply two rules.",
+     "start": 51.622,
+     "end": 56.448,
+     "words": [
+      {
+       "w": "Veritasium",
+       "start": 51.622,
+       "end": 52.397
+      },
+      {
+       "w": "asks",
+       "start": 52.397,
+       "end": 52.697
+      },
+      {
+       "w": "you",
+       "start": 52.697,
+       "end": 52.772
+      },
+      {
+       "w": "to",
+       "start": 52.772,
+       "end": 52.86
+      },
+      {
+       "w": "pick",
+       "start": 52.86,
+       "end": 53.072
+      },
+      {
+       "w": "a",
+       "start": 53.072,
+       "end": 53.135
+      },
+      {
+       "w": "number",
+       "start": 53.135,
+       "end": 53.535
+      },
+      {
+       "w": "then",
+       "start": 53.61,
+       "end": 53.81
+      },
+      {
+       "w": "says",
+       "start": 53.81,
+       "end": 54.11
+      },
+      {
+       "w": "okay",
+       "start": 54.147,
+       "end": 54.735
+      },
+      {
+       "w": "we're",
+       "start": 54.86,
+       "end": 55.035
+      },
+      {
+       "w": "gonna",
+       "start": 55.035,
+       "end": 55.335
+      },
+      {
+       "w": "apply",
+       "start": 55.335,
+       "end": 55.697
+      },
+      {
+       "w": "two",
+       "start": 55.697,
+       "end": 55.91
+      },
+      {
+       "w": "rules",
+       "start": 55.91,
+       "end": 56.448
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 56.898,
+   "end": 61.976,
+   "text": "Ours says, solutions of one equation move as a team, and nobody is in that sentence.",
+   "sentences": [
+    {
+     "text": "Ours says, solutions of one equation move as a team, and nobody is in that sentence.",
+     "start": 56.898,
+     "end": 61.976,
+     "words": [
+      {
+       "w": "Ours",
+       "start": 56.898,
+       "end": 57.166
+      },
+      {
+       "w": "says",
+       "start": 57.166,
+       "end": 57.616
+      },
+      {
+       "w": "solutions",
+       "start": 57.73,
+       "end": 58.304
+      },
+      {
+       "w": "of",
+       "start": 58.304,
+       "end": 58.416
+      },
+      {
+       "w": "one",
+       "start": 58.416,
+       "end": 58.592
+      },
+      {
+       "w": "equation",
+       "start": 58.592,
+       "end": 59.104
+      },
+      {
+       "w": "move",
+       "start": 59.104,
+       "end": 59.416
+      },
+      {
+       "w": "as",
+       "start": 59.416,
+       "end": 59.53
+      },
+      {
+       "w": "a",
+       "start": 59.53,
+       "end": 59.63
+      },
+      {
+       "w": "team",
+       "start": 59.63,
+       "end": 60.292
+      },
+      {
+       "w": "and",
+       "start": 60.392,
+       "end": 60.516
+      },
+      {
+       "w": "nobody",
+       "start": 60.516,
+       "end": 60.942
+      },
+      {
+       "w": "is",
+       "start": 60.942,
+       "end": 61.066
+      },
+      {
+       "w": "in",
+       "start": 61.066,
+       "end": 61.18
+      },
+      {
+       "w": "that",
+       "start": 61.18,
+       "end": 61.392
+      },
+      {
+       "w": "sentence",
+       "start": 61.392,
+       "end": 61.976
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 62.876,
+   "end": 72.322,
+   "text": "Our pictures were fine. This one plots more than half a million roots, and its pictures scored four and a half out of five, while the video as a whole scored two and a quarter.",
+   "sentences": [
+    {
+     "text": "Our pictures were fine.",
+     "start": 62.876,
+     "end": 64.312,
+     "words": [
+      {
+       "w": "Our",
+       "start": 62.876,
+       "end": 63.002
+      },
+      {
+       "w": "pictures",
+       "start": 63.002,
+       "end": 63.49
+      },
+      {
+       "w": "were",
+       "start": 63.49,
+       "end": 63.64
+      },
+      {
+       "w": "fine",
+       "start": 63.64,
+       "end": 64.312
+      }
+     ]
+    },
+    {
+     "text": "This one plots more than half a million roots, and its pictures scored four and a half out of five, while the video as a whole scored two and a quarter.",
+     "start": 64.45,
+     "end": 72.322,
+     "words": [
+      {
+       "w": "This",
+       "start": 64.45,
+       "end": 64.687
+      },
+      {
+       "w": "one",
+       "start": 64.687,
+       "end": 64.912
+      },
+      {
+       "w": "plots",
+       "start": 64.912,
+       "end": 65.275
+      },
+      {
+       "w": "more",
+       "start": 65.275,
+       "end": 65.5
+      },
+      {
+       "w": "than",
+       "start": 65.5,
+       "end": 65.65
+      },
+      {
+       "w": "half",
+       "start": 65.65,
+       "end": 65.925
+      },
+      {
+       "w": "a",
+       "start": 65.925,
+       "end": 66.012
+      },
+      {
+       "w": "million",
+       "start": 66.012,
+       "end": 66.387
+      },
+      {
+       "w": "roots",
+       "start": 66.387,
+       "end": 67.012
+      },
+      {
+       "w": "and",
+       "start": 67.112,
+       "end": 67.225
+      },
+      {
+       "w": "its",
+       "start": 67.225,
+       "end": 67.362
+      },
+      {
+       "w": "pictures",
+       "start": 67.362,
+       "end": 67.812
+      },
+      {
+       "w": "scored",
+       "start": 67.812,
+       "end": 68.175
+      },
+      {
+       "w": "four",
+       "start": 68.175,
+       "end": 68.375
+      },
+      {
+       "w": "and",
+       "start": 68.375,
+       "end": 68.475
+      },
+      {
+       "w": "a",
+       "start": 68.475,
+       "end": 68.537
+      },
+      {
+       "w": "half",
+       "start": 68.537,
+       "end": 68.75
+      },
+      {
+       "w": "out",
+       "start": 68.75,
+       "end": 68.875
+      },
+      {
+       "w": "of",
+       "start": 68.875,
+       "end": 68.962
+      },
+      {
+       "w": "five",
+       "start": 68.962,
+       "end": 69.612
+      },
+      {
+       "w": "while",
+       "start": 69.712,
+       "end": 69.9
+      },
+      {
+       "w": "the",
+       "start": 69.9,
+       "end": 69.987
+      },
+      {
+       "w": "video",
+       "start": 69.987,
+       "end": 70.412
+      },
+      {
+       "w": "as",
+       "start": 70.412,
+       "end": 70.525
+      },
+      {
+       "w": "a",
+       "start": 70.525,
+       "end": 70.587
+      },
+      {
+       "w": "whole",
+       "start": 70.587,
+       "end": 70.9
+      },
+      {
+       "w": "scored",
+       "start": 70.9,
+       "end": 71.287
+      },
+      {
+       "w": "two",
+       "start": 71.287,
+       "end": 71.675
+      },
+      {
+       "w": "and",
+       "start": 71.675,
+       "end": 71.8
+      },
+      {
+       "w": "a",
+       "start": 71.8,
+       "end": 71.862
+      },
+      {
+       "w": "quarter",
+       "start": 71.862,
+       "end": 72.322
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 73.222,
+   "end": 80.968,
+   "text": "An AI did all the scoring, from transcripts and stills, so I'd treat a one-point gap as noise, and this gap is nearly two points.",
+   "sentences": [
+    {
+     "text": "An AI did all the scoring, from transcripts and stills, so I'd treat a one-point gap as noise, and this gap is nearly two points.",
+     "start": 73.222,
+     "end": 80.968,
+     "words": [
+      {
+       "w": "An",
+       "start": 73.222,
+       "end": 73.345
+      },
+      {
+       "w": "AI",
+       "start": 73.345,
+       "end": 73.782
+      },
+      {
+       "w": "did",
+       "start": 73.782,
+       "end": 73.932
+      },
+      {
+       "w": "all",
+       "start": 73.932,
+       "end": 74.095
+      },
+      {
+       "w": "the",
+       "start": 74.095,
+       "end": 74.195
+      },
+      {
+       "w": "scoring",
+       "start": 74.195,
+       "end": 74.782
+      },
+      {
+       "w": "from",
+       "start": 74.832,
+       "end": 74.982
+      },
+      {
+       "w": "transcripts",
+       "start": 74.982,
+       "end": 75.632
+      },
+      {
+       "w": "and",
+       "start": 75.632,
+       "end": 75.757
+      },
+      {
+       "w": "stills",
+       "start": 75.757,
+       "end": 76.507
+      },
+      {
+       "w": "so",
+       "start": 76.607,
+       "end": 76.782
+      },
+      {
+       "w": "I'd",
+       "start": 76.782,
+       "end": 76.957
+      },
+      {
+       "w": "treat",
+       "start": 76.957,
+       "end": 77.207
+      },
+      {
+       "w": "a",
+       "start": 77.207,
+       "end": 77.32
+      },
+      {
+       "w": "one-point",
+       "start": 77.32,
+       "end": 77.832
+      },
+      {
+       "w": "gap",
+       "start": 77.832,
+       "end": 78.132
+      },
+      {
+       "w": "as",
+       "start": 78.132,
+       "end": 78.282
+      },
+      {
+       "w": "noise",
+       "start": 78.282,
+       "end": 79.007
+      },
+      {
+       "w": "and",
+       "start": 79.107,
+       "end": 79.22
+      },
+      {
+       "w": "this",
+       "start": 79.22,
+       "end": 79.407
+      },
+      {
+       "w": "gap",
+       "start": 79.407,
+       "end": 79.732
+      },
+      {
+       "w": "is",
+       "start": 79.732,
+       "end": 79.882
+      },
+      {
+       "w": "nearly",
+       "start": 79.882,
+       "end": 80.245
+      },
+      {
+       "w": "two",
+       "start": 80.245,
+       "end": 80.457
+      },
+      {
+       "w": "points",
+       "start": 80.457,
+       "end": 80.968
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 81.418,
+   "end": 93.447,
+   "text": "We rebuilt one of ours over ten drafts, against this same rubric, opening with a question for you, and a different AI reviewer scored it three point six five, so I'd take that as a hint, not a result.",
+   "sentences": [
+    {
+     "text": "We rebuilt one of ours over ten drafts, against this same rubric, opening with a question for you, and a different AI reviewer scored it three point six five, so I'd take that as a hint, not a result.",
+     "start": 81.418,
+     "end": 93.447,
+     "words": [
+      {
+       "w": "We",
+       "start": 81.418,
+       "end": 81.51
+      },
+      {
+       "w": "rebuilt",
+       "start": 81.51,
+       "end": 81.935
+      },
+      {
+       "w": "one",
+       "start": 81.935,
+       "end": 82.072
+      },
+      {
+       "w": "of",
+       "start": 82.072,
+       "end": 82.185
+      },
+      {
+       "w": "ours",
+       "start": 82.185,
+       "end": 82.56
+      },
+      {
+       "w": "over",
+       "start": 82.56,
+       "end": 82.822
+      },
+      {
+       "w": "ten",
+       "start": 82.822,
+       "end": 83.084
+      },
+      {
+       "w": "drafts",
+       "start": 83.084,
+       "end": 83.784
+      },
+      {
+       "w": "against",
+       "start": 83.897,
+       "end": 84.334
+      },
+      {
+       "w": "this",
+       "start": 84.334,
+       "end": 84.522
+      },
+      {
+       "w": "same",
+       "start": 84.522,
+       "end": 84.834
+      },
+      {
+       "w": "rubric",
+       "start": 84.834,
+       "end": 85.46
+      },
+      {
+       "w": "opening",
+       "start": 85.56,
+       "end": 85.922
+      },
+      {
+       "w": "with",
+       "start": 85.922,
+       "end": 86.047
+      },
+      {
+       "w": "a",
+       "start": 86.047,
+       "end": 86.11
+      },
+      {
+       "w": "question",
+       "start": 86.11,
+       "end": 86.56
+      },
+      {
+       "w": "for",
+       "start": 86.56,
+       "end": 86.684
+      },
+      {
+       "w": "you",
+       "start": 86.684,
+       "end": 87.21
+      },
+      {
+       "w": "and",
+       "start": 87.334,
+       "end": 87.447
+      },
+      {
+       "w": "a",
+       "start": 87.447,
+       "end": 87.51
+      },
+      {
+       "w": "different",
+       "start": 87.51,
+       "end": 87.847
+      },
+      {
+       "w": "AI",
+       "start": 87.847,
+       "end": 88.284
+      },
+      {
+       "w": "reviewer",
+       "start": 88.284,
+       "end": 88.747
+      },
+      {
+       "w": "scored",
+       "start": 88.747,
+       "end": 89.084
+      },
+      {
+       "w": "it",
+       "start": 89.084,
+       "end": 89.26
+      },
+      {
+       "w": "three",
+       "start": 89.26,
+       "end": 89.584
+      },
+      {
+       "w": "point",
+       "start": 89.584,
+       "end": 89.897
+      },
+      {
+       "w": "six",
+       "start": 89.897,
+       "end": 90.184
+      },
+      {
+       "w": "five",
+       "start": 90.184,
+       "end": 90.84
+      },
+      {
+       "w": "so",
+       "start": 91.002,
+       "end": 91.164
+      },
+      {
+       "w": "I'd",
+       "start": 91.164,
+       "end": 91.34
+      },
+      {
+       "w": "take",
+       "start": 91.34,
+       "end": 91.564
+      },
+      {
+       "w": "that",
+       "start": 91.564,
+       "end": 91.764
+      },
+      {
+       "w": "as",
+       "start": 91.764,
+       "end": 91.889
+      },
+      {
+       "w": "a",
+       "start": 91.889,
+       "end": 92.002
+      },
+      {
+       "w": "hint",
+       "start": 92.002,
+       "end": 92.464
+      },
+      {
+       "w": "not",
+       "start": 92.602,
+       "end": 92.827
+      },
+      {
+       "w": "a",
+       "start": 92.827,
+       "end": 92.889
+      },
+      {
+       "w": "result",
+       "start": 92.889,
+       "end": 93.447
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 93.897,
+   "end": 100.581,
+   "text": "It says you fourteen times as often as before, but it still hardly says I or we, and that's what we're fixing next.",
+   "sentences": [
+    {
+     "text": "It says you fourteen times as often as before, but it still hardly says I or we, and that's what we're fixing next.",
+     "start": 93.897,
+     "end": 100.581,
+     "words": [
+      {
+       "w": "It",
+       "start": 93.897,
+       "end": 94.007
+      },
+      {
+       "w": "says",
+       "start": 94.007,
+       "end": 94.232
+      },
+      {
+       "w": "you",
+       "start": 94.232,
+       "end": 94.407
+      },
+      {
+       "w": "fourteen",
+       "start": 94.407,
+       "end": 94.957
+      },
+      {
+       "w": "times",
+       "start": 94.957,
+       "end": 95.407
+      },
+      {
+       "w": "as",
+       "start": 95.407,
+       "end": 95.569
+      },
+      {
+       "w": "often",
+       "start": 95.569,
+       "end": 95.932
+      },
+      {
+       "w": "as",
+       "start": 95.932,
+       "end": 96.082
+      },
+      {
+       "w": "before",
+       "start": 96.082,
+       "end": 96.842
+      },
+      {
+       "w": "but",
+       "start": 96.942,
+       "end": 97.079
+      },
+      {
+       "w": "it",
+       "start": 97.079,
+       "end": 97.167
+      },
+      {
+       "w": "still",
+       "start": 97.167,
+       "end": 97.479
+      },
+      {
+       "w": "hardly",
+       "start": 97.479,
+       "end": 97.867
+      },
+      {
+       "w": "says",
+       "start": 97.867,
+       "end": 98.117
+      },
+      {
+       "w": "I",
+       "start": 98.117,
+       "end": 98.355
+      },
+      {
+       "w": "or",
+       "start": 98.355,
+       "end": 98.517
+      },
+      {
+       "w": "we",
+       "start": 98.517,
+       "end": 98.892
+      },
+      {
+       "w": "and",
+       "start": 99.105,
+       "end": 99.242
+      },
+      {
+       "w": "that's",
+       "start": 99.242,
+       "end": 99.479
+      },
+      {
+       "w": "what",
+       "start": 99.479,
+       "end": 99.605
+      },
+      {
+       "w": "we're",
+       "start": 99.605,
+       "end": 99.729
+      },
+      {
+       "w": "fixing",
+       "start": 99.729,
+       "end": 100.117
+      },
+      {
+       "w": "next",
+       "start": 100.117,
+       "end": 100.581
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 101.481,
+   "end": 116.757,
+   "text": "This script was drafted by an AI too, but this time we told it who it's talking to, and we asked it to speak as us, so it uses I and we more often than the channels' median of twenty-eight in every thousand words, where ours used to use them five times.",
+   "sentences": [
+    {
+     "text": "This script was drafted by an AI too, but this time we told it who it's talking to, and we asked it to speak as us, so it uses I and we more often than the channels' median of twenty-eight in every thousand words, where ours used to use them five times.",
+     "start": 101.489,
+     "end": 116.757,
+     "words": [
+      {
+       "w": "This",
+       "start": 101.489,
+       "end": 101.701
+      },
+      {
+       "w": "script",
+       "start": 101.701,
+       "end": 102.076
+      },
+      {
+       "w": "was",
+       "start": 102.076,
+       "end": 102.239
+      },
+      {
+       "w": "drafted",
+       "start": 102.239,
+       "end": 102.713
+      },
+      {
+       "w": "by",
+       "start": 102.713,
+       "end": 102.889
+      },
+      {
+       "w": "an",
+       "start": 102.889,
+       "end": 103.026
+      },
+      {
+       "w": "AI",
+       "start": 103.026,
+       "end": 103.451
+      },
+      {
+       "w": "too",
+       "start": 103.451,
+       "end": 104.031
+      },
+      {
+       "w": "but",
+       "start": 104.153,
+       "end": 104.303
+      },
+      {
+       "w": "this",
+       "start": 104.303,
+       "end": 104.503
+      },
+      {
+       "w": "time",
+       "start": 104.503,
+       "end": 104.853
+      },
+      {
+       "w": "we",
+       "start": 104.853,
+       "end": 105.016
+      },
+      {
+       "w": "told",
+       "start": 105.016,
+       "end": 105.303
+      },
+      {
+       "w": "it",
+       "start": 105.303,
+       "end": 105.454
+      },
+      {
+       "w": "who",
+       "start": 105.454,
+       "end": 105.628
+      },
+      {
+       "w": "it's",
+       "start": 105.628,
+       "end": 105.829
+      },
+      {
+       "w": "talking",
+       "start": 105.829,
+       "end": 106.266
+      },
+      {
+       "w": "to",
+       "start": 106.266,
+       "end": 106.703
+      },
+      {
+       "w": "and",
+       "start": 106.941,
+       "end": 107.066
+      },
+      {
+       "w": "we",
+       "start": 107.066,
+       "end": 107.216
+      },
+      {
+       "w": "asked",
+       "start": 107.216,
+       "end": 107.516
+      },
+      {
+       "w": "it",
+       "start": 107.516,
+       "end": 107.628
+      },
+      {
+       "w": "to",
+       "start": 107.628,
+       "end": 107.753
+      },
+      {
+       "w": "speak",
+       "start": 107.753,
+       "end": 108.003
+      },
+      {
+       "w": "as",
+       "start": 108.003,
+       "end": 108.128
+      },
+      {
+       "w": "us",
+       "start": 108.128,
+       "end": 108.703
+      },
+      {
+       "w": "so",
+       "start": 108.816,
+       "end": 109.079
+      },
+      {
+       "w": "it",
+       "start": 109.079,
+       "end": 109.179
+      },
+      {
+       "w": "uses",
+       "start": 109.179,
+       "end": 109.603
+      },
+      {
+       "w": "I",
+       "start": 109.603,
+       "end": 110.016
+      },
+      {
+       "w": "and",
+       "start": 110.016,
+       "end": 110.141
+      },
+      {
+       "w": "we",
+       "start": 110.141,
+       "end": 110.291
+      },
+      {
+       "w": "more",
+       "start": 110.291,
+       "end": 110.541
+      },
+      {
+       "w": "often",
+       "start": 110.541,
+       "end": 110.929
+      },
+      {
+       "w": "than",
+       "start": 110.929,
+       "end": 111.041
+      },
+      {
+       "w": "the",
+       "start": 111.041,
+       "end": 111.141
+      },
+      {
+       "w": "channels'",
+       "start": 111.141,
+       "end": 111.603
+      },
+      {
+       "w": "median",
+       "start": 111.603,
+       "end": 111.991
+      },
+      {
+       "w": "of",
+       "start": 111.991,
+       "end": 112.078
+      },
+      {
+       "w": "twenty-eight",
+       "start": 112.078,
+       "end": 112.716
+      },
+      {
+       "w": "in",
+       "start": 112.716,
+       "end": 112.891
+      },
+      {
+       "w": "every",
+       "start": 112.891,
+       "end": 113.266
+      },
+      {
+       "w": "thousand",
+       "start": 113.266,
+       "end": 113.703
+      },
+      {
+       "w": "words",
+       "start": 113.703,
+       "end": 114.423
+      },
+      {
+       "w": "where",
+       "start": 114.523,
+       "end": 114.736
+      },
+      {
+       "w": "ours",
+       "start": 114.736,
+       "end": 115.073
+      },
+      {
+       "w": "used",
+       "start": 115.073,
+       "end": 115.261
+      },
+      {
+       "w": "to",
+       "start": 115.261,
+       "end": 115.373
+      },
+      {
+       "w": "use",
+       "start": 115.373,
+       "end": 115.611
+      },
+      {
+       "w": "them",
+       "start": 115.611,
+       "end": 115.823
+      },
+      {
+       "w": "five",
+       "start": 115.823,
+       "end": 116.199
+      },
+      {
+       "w": "times",
+       "start": 116.199,
+       "end": 116.757
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 117.207,
+   "end": 124.837,
+   "text": "The voice is synthetic as well, so the words are doing all the work. If an AI drafts for you, count the eyes and wees in what it writes.",
+   "sentences": [
+    {
+     "text": "The voice is synthetic as well, so the words are doing all the work.",
+     "start": 117.207,
+     "end": 120.857,
+     "words": [
+      {
+       "w": "The",
+       "start": 117.207,
+       "end": 117.288
+      },
+      {
+       "w": "voice",
+       "start": 117.288,
+       "end": 117.663
+      },
+      {
+       "w": "is",
+       "start": 117.663,
+       "end": 117.788
+      },
+      {
+       "w": "synthetic",
+       "start": 117.788,
+       "end": 118.363
+      },
+      {
+       "w": "as",
+       "start": 118.363,
+       "end": 118.513
+      },
+      {
+       "w": "well",
+       "start": 118.513,
+       "end": 118.938
+      },
+      {
+       "w": "so",
+       "start": 119.038,
+       "end": 119.163
+      },
+      {
+       "w": "the",
+       "start": 119.163,
+       "end": 119.288
+      },
+      {
+       "w": "words",
+       "start": 119.288,
+       "end": 119.6
+      },
+      {
+       "w": "are",
+       "start": 119.6,
+       "end": 119.688
+      },
+      {
+       "w": "doing",
+       "start": 119.688,
+       "end": 119.988
+      },
+      {
+       "w": "all",
+       "start": 119.988,
+       "end": 120.175
+      },
+      {
+       "w": "the",
+       "start": 120.175,
+       "end": 120.263
+      },
+      {
+       "w": "work",
+       "start": 120.263,
+       "end": 120.857
+      }
+     ]
+    },
+    {
+     "text": "If an AI drafts for you, count the eyes and wees in what it writes.",
+     "start": 120.978,
+     "end": 124.837,
+     "words": [
+      {
+       "w": "If",
+       "start": 120.978,
+       "end": 121.14
+      },
+      {
+       "w": "an",
+       "start": 121.14,
+       "end": 121.265
+      },
+      {
+       "w": "AI",
+       "start": 121.265,
+       "end": 121.678
+      },
+      {
+       "w": "drafts",
+       "start": 121.678,
+       "end": 122.078
+      },
+      {
+       "w": "for",
+       "start": 122.078,
+       "end": 122.203
+      },
+      {
+       "w": "you",
+       "start": 122.203,
+       "end": 122.578
+      },
+      {
+       "w": "count",
+       "start": 122.715,
+       "end": 122.99
+      },
+      {
+       "w": "the",
+       "start": 122.99,
+       "end": 123.14
+      },
+      {
+       "w": "eyes",
+       "start": 123.14,
+       "end": 123.528
+      },
+      {
+       "w": "and",
+       "start": 123.528,
+       "end": 123.665
+      },
+      {
+       "w": "wees",
+       "start": 123.665,
+       "end": 124.053
+      },
+      {
+       "w": "in",
+       "start": 124.053,
+       "end": 124.14
+      },
+      {
+       "w": "what",
+       "start": 124.14,
+       "end": 124.265
+      },
+      {
+       "w": "it",
+       "start": 124.265,
+       "end": 124.353
+      },
+      {
+       "w": "writes",
+       "start": 124.353,
+       "end": 124.837
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+⚠ [18250/18257] Replayed Vendor.MlgrahamDimitrov.CotIndep
+warning: Vendor\MlgrahamDimitrov\CotIndep.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18251/18257] Ran Vendor.MlgrahamDimitrov.CotIndep:irArts
+warning: Vendor\MlgrahamDimitrov\CotIndep.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18254/18257] Replayed Vendor.MlgrahamDimitrov.MaxMin
+warning: Vendor\MlgrahamDimitrov\MaxMin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18255/18257] Ran Vendor.MlgrahamDimitrov.MaxMin:irArts
+warning: Vendor\MlgrahamDimitrov\MaxMin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [18256/18257] Built Vendor.MlgrahamDimitrov.Equalize (18s)
+Build completed successfully (18257 jobs).

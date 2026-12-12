@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Notes · TECHNICAL · Lean code and tooling</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
+<style>
+body{margin:0}
+.n p{margin:0}
+.n a{color:#0b4a86}
+.n ul,.n ol{margin:0;padding-left:18px}
+.n *{max-width:100%}
+</style>
+</helmet>
+<div style="width: 100%; min-height: 780px; box-sizing: border-box; padding: 24px 28px; background: #f2f0ea; border-left: 4px solid #c4c2bb; font-family: Inter, 'Helvetica Neue', system-ui, sans-serif; color: #575a63; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; flex-direction: column; gap: 4px; border-bottom: 1px solid #d8d6cf; padding-bottom: 10px">
+<div style="font-size: 12px; line-height: 16px; color: #8a8c93">◀ Notes for the frame on the left</div>
+<div style="font-size: 16px; line-height: 22px; font-weight: 600; color: #1b1c20">TECHNICAL · Lean code and tooling</div>
+<div style="font-size: 11px; line-height: 15px; color: #8a8c93">Explanations moved here from that frame at 18:49 Vilnius time, 8 Dec 2026, so the frame shows only the tool. Nothing was rewritten.</div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="font-size: 11px; line-height: 14px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #8a8c93">What it says</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #575a63">Headline: the liar inside the Mandelbrot family, checked in Lean. It is the project's best finished result, but known in other words (<a href="https://pgrim.org/articles/self-referenceandchaosinfuzzylogic.pdf" target="_blank" rel="noopener" style="color: #0b4a86; font-weight: 600; text-decoration: underline; text-underline-offset: 2px">Grim 1993</a>).</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #575a63"><b>Lean and the live lead (Dimitrov's constant): not used yet, on purpose.</b> Dimitrov's theorem is already <a href="https://github.com/mlgraham/lean-eval-dimitrov-submission" target="_blank" rel="noopener" style="color: #0b4a86; font-weight: 600; text-decoration: underline; text-underline-offset: 2px">proved in Lean by others</a> (<a href="https://github.com/leanprover/lean-eval-submissions/tree/main/results" target="_blank" rel="noopener" style="color: #0b4a86; font-weight: 600; text-decoration: underline; text-underline-offset: 2px">solved on lean-eval</a>). That proof never defines capacity; it uses an explicit construction for one spike length. A Lean version of the improvement would need a new two-length construction, and only after Conjecture A is proved on paper.</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #575a63">In words: below p = 3/4 the doubled liar settles on one value; above it, it ends on a genuine 2-cycle; at p = 1 it becomes the classical true/false oscillation. Every affine paradox hides a liar, so it has no odd revision cycle.</div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="font-size: 11px; line-height: 14px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #8a8c93">How to read it</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #575a63">Statements are shown as written; proofs omitted.</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #575a63">bar ticks = theorems (blue) and definitions (grey)</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #575a63">Black = compiles. Frozen challenge files (lean/Challenge/) hold the 13 statements the comparator checks; their proofs are sorry on purpose.</div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="font-size: 11px; line-height: 14px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #8a8c93">Sources and method</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #575a63">No Lean file changed since 16:59.</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #575a63"><span style="font-family: 'IBM Plex Mono', monospace; font-size: 0.9em; color: #575a63">lean/RUNLOG.md</span> (17:56, unchanged since)</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #575a63"><span style="font-family: 'IBM Plex Mono', monospace; font-size: 0.9em; color: #575a63">lean/GodelMonodromy/*.lean</span> (unchanged since 16:59)</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #575a63">Project files are local, so they are named, not linked.</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":440,"height":780}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

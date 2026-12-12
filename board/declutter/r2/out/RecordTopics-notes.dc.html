@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Notes · RECORD · BY TOPIC · Five topics</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
+<style>
+body{margin:0}
+.n p{margin:0}
+.n a{color:#0b4a86}
+.n ul,.n ol{margin:0;padding-left:18px}
+.n *{max-width:100%}
+</style>
+</helmet>
+<div style="width: 100%; min-height: 1420px; box-sizing: border-box; padding: 24px 28px; background: #f2f0ea; border-left: 4px solid #c4c2bb; font-family: Inter, 'Helvetica Neue', system-ui, sans-serif; color: #575a63; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; flex-direction: column; gap: 4px; border-bottom: 1px solid #d8d6cf; padding-bottom: 10px">
+<div style="font-size: 12px; line-height: 16px; color: #8a8c93">◀ Notes for the frame on the left</div>
+<div style="font-size: 16px; line-height: 22px; font-weight: 600; color: #1b1c20">RECORD · BY TOPIC · Five topics</div>
+<div style="font-size: 11px; line-height: 15px; color: #8a8c93">Explanations moved here from that frame at 19:04 Vilnius time, 8 Dec 2026, so the frame shows only the tool. Nothing was rewritten.</div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="font-size: 11px; line-height: 14px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #8a8c93">What it says</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #575a63">Every row of the Record, placed by the words in its full text: your message for what you asked or decided, the agent's brief for an agent task. The two axes together carry only <b>7.1%</b> of the variation in wording, a little more than shuffled text gives. Read the picture as a rough map, not as clean clusters.</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #575a63">Gödel mathematics and the hunt for a result share their vocabulary and overlap on the left. Running the team has no words of its own and sits in the middle.</div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="font-size: 11px; line-height: 14px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #8a8c93">How to read it</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #575a63"><b>Gödel mathematics</b>: The original question and its tools: plan, core maths, Lean, literature, reviews, ledger.</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #575a63"><b>Hunt for a result</b>: Looking for something new: goal, strategy, explorations, targets, prior art, research on the field, the Dimitrov lead.</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #575a63"><b>Progress board</b>: The canvas itself: frames, layout, design rules, scrolling and height, links, merges, the Record.</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #575a63"><b>Decks, post, paper</b>: What is made for other people: slide decks and their voiceover, LinkedIn post drafts, the write-up and paper.</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #575a63"><b>Running the team</b>: How the agents are run: language, which model, how many agents, handoffs, audits, cost.</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #575a63">· hover a mark in Play for its row</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #575a63">WHAT THE AXES MEAN</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #575a63"><b>PC1</b>, left to right: from mathematics (words like <i>math, lawvere, core, lean, verdict</i>) to board work (<i>frame, scroll, board, long, canva</i>). This is the clearest split: the board rows sit on the right.</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #575a63"><b>PC2</b>, bottom to top: from internal notes and frames (<i>frame, math, core, finding, paper</i>) to what is shown to others (<i>voice, natural, kokoro, voiceover, post</i>). It lifts the voiceover and post rows; most rows stay near the middle.</div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="font-size: 11px; line-height: 14px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #8a8c93">Sources and method</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #575a63">from the Record's 96 rows (board/gen2/build-record.js), your messages in the orchestrator log and each agent's brief</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #575a63">Method: TF-IDF word weights (words in at least 3 and at most half of the rows), each row scaled to length 1, principal components computed in Node by eigen-decomposition (board/topics/pca.js). Categories assigned by hand from the full texts (board/topics/categories.js). Orchestrator decisions with no message of yours behind them are placed by their one-line text only.</div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="font-size: 11px; line-height: 14px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #8a8c93">Caveats</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #575a63">From its position on these two axes alone, a row's category is guessed right 48% of the time (always guessing the largest category: 26%).</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #575a63">Letting the computer cluster the rows into five groups (k-means) matches these hand-made categories on 53% of rows.</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #575a63">96 short texts and 552 words: weak structure is expected. The categories are a reading aid chosen by hand, not something the analysis proved.</div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="font-size: 11px; line-height: 14px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #8a8c93">Links</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #575a63">companion to the Record frame</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":440,"height":1420}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

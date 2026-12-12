@@ -1,0 +1,1 @@
+Dimitrov's bound n times the log of the house of alpha is greater than or equal to one quarter of log 2.

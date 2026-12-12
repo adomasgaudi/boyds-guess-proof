@@ -1,0 +1,17 @@
+PASS	Video and audio streams	h264 1280x720 30/1; aac 48000 Hz 1 ch
+PASS	Length 60–90 s	75.87 s
+PASS	Audio and video end together	video 75.87 s, audio 75.87 s
+PASS	Decodes to the end, no errors	exit 0; 2276 video frames decoded (expected ≈ 2276)
+PASS	Has sound (levels)	mean -19.5 dB, max -0.4 dB
+PASS	No silence ≥ 1.5 s inside any narration line	silences ≥ 1.5 s: 72.4–75.9; open tail from – s (closing card)
+PASS	Narration carries every honesty phrase	theirs · refereed yet · not a referee report · claim · no specialist has checked it · unfinished · withdrawn · Lean · 0.378 · double
+PASS	Numbers in the narration all in the fact table	numbers: 2019, 2, 1, 4, 0.378
+PASS	No superseded constant presented in the narration	0.2114, 0.2812, 0.2228 absent from the voice and captions
+PASS	Mathematics only: voice	no user, Claude, AI, agents, prompt, tokens or cost
+PASS	Mathematics only: captions	no user, Claude, AI, agents, prompt, tokens or cost
+PASS	Mathematics only: on-screen text	no user, Claude, AI, agents, prompt, tokens or cost
+PASS	Mathematics only: post text	no user, Claude, AI, agents, prompt, tokens or cost
+PASS	Post text short (≤ 100 words, ≤ 5 lines)	97 words in 4 lines
+PASS	Post text has exactly one link	https://claude.ai/artifact/6aujgWe8SRsvznFdf3RGH9
+PASS	Resources link works	get_artifact resolves https://claude.ai/artifact/6aujgWe8SRsvznFdf3RGH9 (version 1796758571-b37b, title "More detail: resources"); private: opens for the owner only until shared
+PASS	Links on the resources page	6 claude.ai artifacts all exist (list_artifacts); arXiv 1912.12545, Zenodo 24225091 and 24143384 answer HTTP 200

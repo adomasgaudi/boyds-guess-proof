@@ -1,0 +1,150 @@
+<!DOCTYPE html><html data-theme="paper"><head><meta charset="utf-8"><style>@import url('https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,600;1,400&family=JetBrains+Mono&display=swap');
+
+/* Shared stage for every component preview: a 16:9 board, chalk ink, one serif. */
+html, body { margin: 0; background: var(--board); }
+.mv-stage {
+  position: relative; box-sizing: border-box; width: 100%; aspect-ratio: 16 / 9; max-height: 100vh;
+  background: var(--board); color: var(--chalk); font-family: var(--font-math);
+  overflow: hidden;
+}
+.mv-stage svg { display: block; width: 100%; height: 100%; }
+.mv-stage text { font-family: var(--font-math); }
+.mv-i { font-style: italic; }
+.mv-in { color: var(--var-input); fill: var(--var-input); }
+.mv-a { color: var(--var-a); fill: var(--var-a); }
+.mv-b { color: var(--var-b); fill: var(--var-b); }
+.mv-c { color: var(--var-offset); fill: var(--var-offset); }
+.mv-p { color: var(--param); fill: var(--param); }
+.mv-m { color: var(--index); fill: var(--index); }
+.mv-yes { color: var(--out-true); fill: var(--out-true); }
+.mv-no { color: var(--out-false); fill: var(--out-false); }
+.mv-chalk { fill: var(--chalk); color: var(--chalk); }
+.mv-chalk2 { fill: var(--chalk-2); color: var(--chalk-2); }
+.mv-axis { stroke: var(--axis); stroke-width: 1.5; fill: none; }
+.mv-grid { stroke: var(--fill-grid); stroke-width: 1; fill: none; }
+.mv-panel { fill: var(--plane); stroke: var(--chalk-2); stroke-width: 1; }
+.mv-curve { stroke: var(--curve); stroke-width: 2.5; fill: none; }
+.mv-box { fill: none; stroke: var(--highlight); stroke-width: 2; }
+
+/* Reveal: everything enters by opacity (and a small rise), never by bouncing. */
+.mv-hide { opacity: 0; }
+.mv-show { opacity: 1; transition: opacity var(--t-write-term, 700ms) ease-out; }
+.mv-dim { opacity: .45; transition: opacity var(--t-move, 900ms) ease-out; }
+
+.mv-replay {
+  position: absolute; right: 10px; bottom: 8px; font: 12px/1 var(--font-mono);
+  color: var(--chalk-2); background: transparent; border: 1px solid var(--axis);
+  border-radius: 4px; padding: 5px 8px; cursor: pointer;
+}
+.mv-replay:focus-visible { outline: 2px solid var(--chalk); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) {
+  .mv-show, .mv-dim { transition: none; }
+}
+
+:root{
+--board:#efe7d6;
+--plane:#e6dcc6;
+--chalk:#2a2620;
+--chalk-2:#5e574b;
+--axis:#7a7262;
+--fill-grid:#d4c8ae;
+--var-input:#245a80;
+--var-a:#6c3f96;
+--var-b:#2c6e2f;
+--var-offset:#6c5f1c;
+--param:#9c3a2a;
+--index:#8a2f8e;
+--out-true:#2c6e2f;
+--out-false:#8a4600;
+--curve:#9c4a22;
+--highlight:#635a1c;
+--series-1:#8a4600;
+--series-2:#5d3fa0;
+--series-3:#276b31;
+--series-4:#9a2f62;
+--series-5:#1f6b66;
+--main-term:#00686b;
+--error-term:#9a4600;
+--fill-region:#d3e6c8;
+--data:#8a4600;
+--space-1:8px;
+--space-2:16px;
+--space-3:32px;
+--space-4:64px;
+--radius-box:8px;
+--radius-panel:2px;
+--radius-dot:50%;
+--pace-story:150;
+--pace-maths:140;
+--t-write-term:700ms;
+--t-move:900ms;
+--t-draw-curve:2400ms;
+--t-sweep:4000ms;
+--t-highlight:400ms;
+--beat:600ms;
+--hold:1200ms;
+--hold-question:2000ms;
+--idea-length:60s;
+--font-math:"STIX Two Text", "Latin Modern Roman", "CMU Serif", "Times New Roman", serif;
+--font-mono:"JetBrains Mono", ui-monospace, Consolas, monospace;
+}</style><script>window.onerror=function(m){document.title="ERR "+m};</script><script>/* @ds-bundle: {"format":4,"namespace":"MathsVideo","components":[]} */
+/* Helpers shared by the component previews: read timing tokens, run a step timeline, add a replay button. */
+window.MathsVideo = (function () {
+  function ms(name, fallback) {
+    var v = getComputedStyle(document.documentElement).getPropertyValue('--' + name).trim();
+    if (!v) return fallback;
+    if (/ms$/.test(v)) return parseFloat(v);
+    if (/s$/.test(v)) return parseFloat(v) * 1000;
+    return parseFloat(v) || fallback;
+  }
+  var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  /* steps: [[waitBeforeMs, fn], ...]. Runs once; reset() is called before a replay. */
+  function timeline(stage, steps, reset) {
+    var timers = [];
+    function run() {
+      timers.forEach(clearTimeout); timers = [];
+      if (reset) reset();
+      if (reduced) { steps.forEach(function (s) { s[1](); }); return; }
+      var t = 0;
+      steps.forEach(function (s) { t += s[0]; timers.push(setTimeout(s[1], t)); });
+    }
+    var b = document.createElement('button');
+    b.className = 'mv-replay'; b.type = 'button'; b.textContent = 'Replay';
+    b.addEventListener('click', run);
+    stage.appendChild(b);
+    run();
+    return run;
+  }
+  function show(el) { if (typeof el === 'string') el = document.querySelectorAll(el); (el.length !== undefined ? Array.prototype.slice.call(el) : [el]).forEach(function (e) { e.classList.remove('mv-hide', 'mv-dim'); e.classList.add('mv-show'); }); }
+  function hide(el) { if (typeof el === 'string') el = document.querySelectorAll(el); (el.length !== undefined ? Array.prototype.slice.call(el) : [el]).forEach(function (e) { e.classList.remove('mv-show', 'mv-dim'); e.classList.add('mv-hide'); }); }
+  function dim(el) { if (typeof el === 'string') el = document.querySelectorAll(el); (el.length !== undefined ? Array.prototype.slice.call(el) : [el]).forEach(function (e) { e.classList.remove('mv-hide', 'mv-show'); e.classList.add('mv-dim'); }); }
+  return { ms: ms, timeline: timeline, show: show, hide: hide, dim: dim, reduced: reduced };
+})();
+</script></head><body><!-- @dsCard group="Functions" height=300 subtitle="Two functions on one axis: the winner in cyan, the loser in orange, shade where the claim holds" -->
+<div class="mv-stage" id="s">
+  <svg viewBox="0 0 960 540" role="img" aria-label="Main term and error term plotted together; beyond K the main term stays above">
+    <rect id="reg" x="560" y="40" width="360" height="400" fill="var(--fill-region)" class="mv-hide"/>
+    <line x1="80" y1="440" x2="920" y2="440" class="mv-axis"/><line x1="80" y1="40" x2="80" y2="440" class="mv-axis"/>
+    <text x="910" y="466" text-anchor="end" font-size="20" class="mv-i mv-in">N</text>
+    <path id="f" class="mv-curve" style="stroke:var(--main-term)" d=""/>
+    <path id="e" class="mv-curve" style="stroke:var(--error-term)" d=""/>
+    <line id="kl" x1="560" y1="40" x2="560" y2="440" stroke="var(--chalk-2)" stroke-dasharray="5 5" class="mv-hide"/>
+    <text id="kt" x="575" y="80" font-size="26" class="mv-i mv-chalk mv-hide">K</text>
+    <text id="claim" x="580" y="470" font-size="18" class="mv-chalk mv-hide"><tspan class="mv-i">h</tspan>(<tspan class="mv-i mv-in">N</tspan>) ≥ 1</text>
+    <g font-size="18"><line x1="700" y1="370" x2="730" y2="370" stroke="var(--main-term)" stroke-width="3"/><text x="740" y="376" class="mv-chalk">Main term <tspan class="mv-i">f</tspan>(<tspan class="mv-i">N</tspan>)</text>
+      <line x1="700" y1="400" x2="730" y2="400" stroke="var(--error-term)" stroke-width="3"/><text x="740" y="406" class="mv-chalk">Error term <tspan class="mv-i">e</tspan>(<tspan class="mv-i">N</tspan>)</text></g>
+    <text x="24" y="520" font-size="13" class="mv-chalk2" style="font-family:var(--font-mono)">ref 27:15–27:31 · legend sits inside the plot, labels say what each curve is</text>
+  </svg>
+</div>
+<script>
+  var M = window.MathsVideo, s = document.getElementById('s');
+  function path(fn){ var d=''; for (var i=0;i<=200;i++){ var x=i/200, y=fn(x); d += (i?'L':'M') + (90+820*x).toFixed(1) + ' ' + (440 - 390*Math.min(1,y)).toFixed(1); } return d; }
+  var f = document.getElementById('f'), e = document.getElementById('e');
+  f.setAttribute('d', path(function(x){ return .03 + .95*x*x*1.05; })); e.setAttribute('d', path(function(x){ return .12 + .55*x*x + .2*x; }));
+  [f,e].forEach(function(p){ var L=p.getTotalLength(); p.style.strokeDasharray=L; p.dataset.l=L; });
+  function draw(p){ p.getBoundingClientRect(); p.style.transition='stroke-dashoffset '+M.ms('t-draw-curve',2400)+'ms ease-in-out'; p.style.strokeDashoffset=0; }
+  M.timeline(s, [[300, function(){ draw(f); }], [M.ms('t-draw-curve',2400)+M.ms('beat',600), function(){ draw(e); }],
+    [M.ms('t-draw-curve',2400)+M.ms('hold',1200), function(){ M.show('#kl,#kt'); }], [M.ms('beat',600)*2, function(){ M.show('#reg,#claim'); }]],
+    function(){ [f,e].forEach(function(p){ p.style.transition='none'; p.style.strokeDashoffset=p.dataset.l; }); M.hide('#reg,#kl,#kt,#claim'); });
+</script>
+</body></html>

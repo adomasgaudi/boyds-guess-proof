@@ -1,0 +1,6 @@
+⚠ [18250/18253] Replayed Vendor.MlgrahamDimitrov.CotIndep
+warning: Vendor\MlgrahamDimitrov\CotIndep.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18251/18253] Ran Vendor.MlgrahamDimitrov.CotIndep:irArts
+warning: Vendor\MlgrahamDimitrov\CotIndep.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [18252/18253] Built Vendor.MlgrahamDimitrov.CotRows (14s)
+Build completed successfully (18253 jobs).

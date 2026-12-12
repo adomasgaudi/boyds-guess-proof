@@ -1,0 +1,1145 @@
+{
+ "asOf": "2026-12-08T17:00+02:00 (files read 16:59-17:10 local)",
+ "goal": {
+  "current": "Find one small, true, checkable fact about self-reference that mathematicians would stop for.",
+  "standing": "Exploring complex-plane leads; post draft ready; no new result yet beyond known pieces.",
+  "source": "STRATEGY.md goal line; post/POST-DRAFT-1.md; explore/MANDELBROT-LIAR.md verdict"
+ },
+ "phase": {
+  "structureStillUsed": false,
+  "currentStage": "Open exploration of leads; P-track closed; write-up draft; post draft not posted.",
+  "note": "Organised by ranked leads, tracks and outside targets; P0-P4 gates no longer referenced.",
+  "source": "STRATEGY.md lead table; HANDOFF.md §1, §3; PLAN.md §4 unchanged since 16:24"
+ },
+ "nextSteps": [
+  {
+   "text": "Read re-proof, scout, post reports; keep surviving leads; update STRATEGY goal line.",
+   "source": "HANDOFF.md §3 item 1"
+  },
+  {
+   "text": "Characterise formulas with in-range branch points; MANDELBROT-LIAR §4 gave partial answer.",
+   "source": "HANDOFF.md §3 item 2; explore/MANDELBROT-LIAR.md §4"
+  },
+  {
+   "text": "Read The Philosophical Computer (1998) chaotic liar chapter before any Mandelbrot claim.",
+   "source": "HANDOFF.md §3 item 3; explore/PRIOR-ART-1.md"
+  },
+  {
+   "text": "Any post cites Grim 1993, Mar and Grim 1991, Lind; known pieces, new arrangement.",
+   "source": "HANDOFF.md §3 item 4"
+  },
+  {
+   "text": "O-4 residue: U-1, U-2, novelty of Thm 2 versus Lauwers 1997.",
+   "source": "HANDOFF.md §3 item 5; math/O4.md §7"
+  },
+  {
+   "text": "Berry-phase direction: literature check first (Deutsch 1991, quantum liar, Abramsky).",
+   "source": "HANDOFF.md §3 item 6"
+  },
+  {
+   "text": "Lean: claim-carrying targets, e.g. periodic count |det(I − Kᵖ)|, Thm 2.1, COVER theorem.",
+   "source": "HANDOFF.md §3 item 7"
+  },
+  {
+   "text": "Run lake comparator and lake check --paranoid; create lean/RUNLOG.md (still missing).",
+   "source": "HANDOFF.md §3 item 8; tooling/ADOPTION.md #1"
+  },
+  {
+   "text": "CORE §4: point O-4 paragraph to math/O4.md; add quantifier row to §5.1.",
+   "source": "HANDOFF.md §3 item 9"
+  },
+  {
+   "text": "LITMAP: add rows from CORE §7, O4 §8, PRIOR-ART-1; fix C7.",
+   "source": "HANDOFF.md §3 item 10"
+  },
+  {
+   "text": "WRITEUP: mark thesis provisional; fill §1.3 placeholder and §7 from O4.",
+   "source": "HANDOFF.md §3 item 11"
+  },
+  {
+   "text": "Housekeeping: archive finished sessions, save briefs, Opus for ledger and review work.",
+   "source": "HANDOFF.md §3 item 13"
+  },
+  {
+   "text": "Ledger: Craig's trick and conservativity rows; theorem-to-row map; auto axiom list.",
+   "source": "HANDOFF.md §3 item 14"
+  },
+  {
+   "text": "Before any lean-eval target, check solved status in lean-eval-submissions results files.",
+   "source": "dimitrov/STATUS.md lesson"
+  }
+ ],
+ "decisions": [
+  {
+   "when": "2026-12-08 P0 start",
+   "text": "D1-D7 all option a: install Lean, continue as formalization, both tracks separate.",
+   "source": "PLAN.md §5 decided line"
+  },
+  {
+   "when": "2026-12-08 ~14:05",
+   "text": "Ask before any Fable use; agents pinned to Opus by default.",
+   "source": "archive/TRANSCRIPT.md msgs 213-225, 330"
+  },
+  {
+   "when": "2026-12-08 ~14:10",
+   "text": "Sonnet only for dumb repetitive tasks; Opus for everything else.",
+   "source": "archive/TRANSCRIPT.md msgs 334-338"
+  },
+  {
+   "when": "2026-12-08 14:23",
+   "text": "Provability track closed as answered: no escape (CORE Thm 6.1).",
+   "source": "PLAN.md §5 post-RETHINK line"
+  },
+  {
+   "when": "2026-12-08 14:23",
+   "text": "Start the write-up now; WRITEUP.md draft created.",
+   "source": "PLAN.md §5 post-RETHINK line"
+  },
+  {
+   "when": "2026-12-08 14:23",
+   "text": "O-4 gets one attempt on Fable; if it fails, stop.",
+   "source": "PLAN.md §5 post-RETHINK line"
+  },
+  {
+   "when": "2026-12-08 14:23",
+   "text": "Progress board stays live, updated on every change, not only at gates.",
+   "source": "PLAN.md §5; archive/TRANSCRIPT.md msg 594"
+  },
+  {
+   "when": "2026-12-08 14:32",
+   "text": "Exploration stance: not proving anything; goals provisional and keep updating.",
+   "source": "HANDOFF.md §1.1; STRATEGY.md stance"
+  },
+  {
+   "when": "2026-12-08",
+   "text": "Adopt all frontier Lean tooling (comparator, Challenge files, statement graph, Lib/New).",
+   "source": "tooling/ADOPTION.md user request"
+  },
+  {
+   "when": "2026-12-08 after O-4/EXPLORE-1",
+   "text": "New goal line: self-reference in the complex plane, checked against prior art.",
+   "source": "STRATEGY.md goal history"
+  },
+  {
+   "when": "2026-12-08",
+   "text": "Lean split: Defs, frozen Challenge statements, proofs; Lib/New as a table column.",
+   "source": "lean/GUIDE.md §1-§2"
+  },
+  {
+   "when": "2026-12-08 16:51",
+   "text": "Dimitrov dropped as headline target: already solved in lean-eval.",
+   "source": "dimitrov/STATUS.md verdict"
+  },
+  {
+   "when": "2026-12-08 ~16:57",
+   "text": "Post subject chosen: liar at centre of Mandelbrot period-2 bulb; not posted.",
+   "source": "post/POST-DRAFT-1.md"
+  }
+ ],
+ "lean": {
+  "buildState": "README: green, axioms clean, no sorry (starter). ProductLiar proved per STATEMENTS.md; RUNLOG missing.",
+  "buildStateSource": "lean/README.md; lean/STATEMENTS.md; explore/MANDELBROT-LIAR.md §6",
+  "files": [
+   {
+    "file": "lean/GodelMonodromy/Starter.lean",
+    "compiles": true,
+    "compilesSource": "lean/README.md",
+    "items": [
+     {
+      "name": "no_bool_liar",
+      "kind": "theorem",
+      "meaning": "No true/false value equals its own negation."
+     },
+     {
+      "name": "no_static_liar",
+      "kind": "theorem",
+      "meaning": "No unit complex number equals its own negative."
+     },
+     {
+      "name": "no_static_liar_circle",
+      "kind": "theorem",
+      "meaning": "Same, stated for Mathlib's Circle type."
+     },
+     {
+      "name": "liar_revision_step",
+      "kind": "theorem",
+      "meaning": "Each revision step of the liar flips its sign."
+     }
+    ]
+   },
+   {
+    "file": "lean/GodelMonodromy/Defs/Starter.lean",
+    "compiles": true,
+    "compilesSource": "lean/STATEMENTS.md (generated from compiled env)",
+    "items": [
+     {
+      "name": "liarRevision",
+      "kind": "def",
+      "meaning": "Liar's value at stage n is (−1)ⁿ."
+     }
+    ]
+   },
+   {
+    "file": "lean/GodelMonodromy/Defs/ProductLiar.lean",
+    "compiles": true,
+    "compilesSource": "lean/STATEMENTS.md; not in README",
+    "items": [
+     {
+      "name": "f",
+      "kind": "def",
+      "meaning": "One revision step of the doubled liar: x goes to 1 − p x²."
+     },
+     {
+      "name": "g",
+      "kind": "def",
+      "meaning": "Two revision steps, f applied twice."
+     },
+     {
+      "name": "A",
+      "kind": "def",
+      "meaning": "p x² + x − 1; its zeros are the static values."
+     },
+     {
+      "name": "B",
+      "kind": "def",
+      "meaning": "p² x² − p x + 1 − p; its zeros form the 2-cycle."
+     },
+     {
+      "name": "ev",
+      "kind": "def",
+      "meaning": "Even revision stages: g applied n times to the start value."
+     }
+    ]
+   },
+   {
+    "file": "lean/GodelMonodromy/ProductLiar.lean",
+    "compiles": true,
+    "compilesSource": "explore/MANDELBROT-LIAR.md §6; lean/STATEMENTS.md; not in README",
+    "items": [
+     {
+      "name": "conj",
+      "kind": "theorem",
+      "meaning": "Substituting z = −p x turns the step into z² + c, c = −p."
+     },
+     {
+      "name": "two_step",
+      "kind": "theorem",
+      "meaning": "Two steps minus identity factor as −A times B."
+     },
+     {
+      "name": "f_fixed_iff",
+      "kind": "theorem",
+      "meaning": "Static values are exactly the zeros of A."
+     },
+     {
+      "name": "boolean_cycle",
+      "kind": "theorem",
+      "meaning": "At p = 1, false goes to true and true to false."
+     },
+     {
+      "name": "f_mem",
+      "kind": "theorem",
+      "meaning": "For p in [0,1], one step keeps values in [0,1]."
+     },
+     {
+      "name": "g_mem",
+      "kind": "theorem",
+      "meaning": "For p in [0,1], two steps keep values in [0,1]."
+     },
+     {
+      "name": "f_anti",
+      "kind": "theorem",
+      "meaning": "One step is decreasing on nonnegative values."
+     },
+     {
+      "name": "f_strictAnti",
+      "kind": "theorem",
+      "meaning": "One step is strictly decreasing when p > 0."
+     },
+     {
+      "name": "g_mono",
+      "kind": "theorem",
+      "meaning": "Two steps form an increasing map on [0,1]."
+     },
+     {
+      "name": "g_strictMono",
+      "kind": "theorem",
+      "meaning": "Two steps strictly increasing on [0,1] when p > 0."
+     },
+     {
+      "name": "g_continuous",
+      "kind": "theorem",
+      "meaning": "Two steps form a continuous map."
+     },
+     {
+      "name": "ev_succ",
+      "kind": "theorem",
+      "meaning": "Next even stage is g of the current one."
+     },
+     {
+      "name": "ev_mem",
+      "kind": "theorem",
+      "meaning": "Every even stage stays in [0,1]."
+     },
+     {
+      "name": "ev_monotone_or_antitone",
+      "kind": "theorem",
+      "meaning": "Even stages move monotonically, up or down."
+     },
+     {
+      "name": "even_converge",
+      "kind": "theorem",
+      "meaning": "Even stages converge to a two-step fixed point in [0,1]."
+     },
+     {
+      "name": "below_threshold",
+      "kind": "theorem",
+      "meaning": "For p ≤ 3/4 revision converges to the static value."
+     },
+     {
+      "name": "above_threshold",
+      "kind": "theorem",
+      "meaning": "For 3/4 < p ≤ 1 revision ends in a genuine 2-cycle."
+     },
+     {
+      "name": "classical_liar_low",
+      "kind": "theorem",
+      "meaning": "At p = 1, starts below 1/φ: even stages to false."
+     },
+     {
+      "name": "classical_liar_high",
+      "kind": "theorem",
+      "meaning": "At p = 1, starts above 1/φ: even stages to true."
+     }
+    ]
+   },
+   {
+    "file": "lean/GodelMonodromy/LehmerParadox.lean",
+    "compiles": true,
+    "compilesSource": "explore/LEHMER-PARADOX.md (lake env lean); not imported, not in README or STATEMENTS",
+    "items": [
+     {
+      "name": "rev",
+      "kind": "def",
+      "meaning": "One revision step of an affine system x to Kx + c."
+     },
+     {
+      "name": "comb",
+      "kind": "def",
+      "meaning": "Integer-weighted combination of the sentences' values."
+     },
+     {
+      "name": "comb_rev",
+      "kind": "theorem",
+      "meaning": "If yK = y, the combination shifts by y·c each step."
+     },
+     {
+      "name": "comb_rev_iterate",
+      "kind": "theorem",
+      "meaning": "After p steps the combination shifts by p times y·c."
+     },
+     {
+      "name": "no_odd_period",
+      "kind": "theorem",
+      "meaning": "Hidden liar: no revision cycle of odd length."
+     },
+     {
+      "name": "no_static",
+      "kind": "theorem",
+      "meaning": "Corollary: such a system has no static valuation."
+     },
+     {
+      "name": "lehmer",
+      "kind": "def",
+      "meaning": "Lehmer's degree-10 polynomial."
+     },
+     {
+      "name": "lehmer_identity",
+      "kind": "theorem",
+      "meaning": "Lehmer's polynomial equals (X+1)(X³−1)(X⁶−1) − X⁵."
+     },
+     {
+      "name": "lehmerSystem",
+      "kind": "def",
+      "meaning": "10-sentence, 13-reference system; char polynomial not checked in Lean."
+     }
+    ]
+   },
+   {
+    "file": "lean/Challenge/Starter.lean",
+    "compiles": true,
+    "compilesSource": "lean/STATEMENTS.md marks +Challenge; comparator not yet run per ADOPTION",
+    "items": [
+     {
+      "name": "no_bool_liar etc. (4)",
+      "kind": "theorem",
+      "meaning": "Frozen statements of the starter theorems, proofs sorry on purpose."
+     }
+    ]
+   },
+   {
+    "file": "lean/Challenge/ProductLiar.lean",
+    "compiles": true,
+    "compilesSource": "lean/STATEMENTS.md marks +Challenge; edited 16:58",
+    "items": [
+     {
+      "name": "conj ... classical_liar_high (9)",
+      "kind": "theorem",
+      "meaning": "Frozen statements of the nine headline ProductLiar theorems, sorry on purpose."
+     }
+    ]
+   },
+   {
+    "file": "lean/Smoke.lean",
+    "compiles": true,
+    "compilesSource": "lean/README.md",
+    "items": [
+     {
+      "name": "#check incomplete",
+      "kind": "def",
+      "meaning": "Smoke test: Foundation's incompleteness theorem is importable."
+     }
+    ]
+   }
+  ],
+  "tooling": [
+   {
+    "text": "lake comparator and lake check --paranoid present; not yet run (Linux sandbox issue).",
+    "status": "in progress",
+    "source": "tooling/ADOPTION.md"
+   },
+   {
+    "text": "Challenge files plus comparator.json; ADOPTION says not started, files now exist.",
+    "status": "in progress",
+    "source": "tooling/ADOPTION.md; lean/Challenge/; lean/comparator.json"
+   },
+   {
+    "text": "lean-lsp-mcp for Lean-writing agents: needs the user's OK.",
+    "status": "planned",
+    "source": "tooling/ADOPTION.md"
+   },
+   {
+    "text": "Statement graph; ADOPTION says not started, but STATEMENTS.md generator exists.",
+    "status": "in progress",
+    "source": "tooling/ADOPTION.md; lean/STATEMENTS.md"
+   },
+   {
+    "text": "Mechanical check that frozen statements don't change; check_frozen.sh now exists.",
+    "status": "in progress",
+    "source": "tooling/ADOPTION.md; lean/scripts/check_frozen.sh"
+   },
+   {
+    "text": "Human audit card for statements and definitions: needs the user.",
+    "status": "planned",
+    "source": "tooling/ADOPTION.md"
+   },
+   {
+    "text": "lean4-skills: needs the user's OK.",
+    "status": "planned",
+    "source": "tooling/ADOPTION.md"
+   },
+   {
+    "text": "Blueprint linking paper math to Lean names.",
+    "status": "planned",
+    "source": "tooling/ADOPTION.md"
+   },
+   {
+    "text": "External provers (Aristotle, Gauss): user decision, need sign-up and upload.",
+    "status": "planned",
+    "source": "tooling/ADOPTION.md"
+   },
+   {
+    "text": "Lib/New split; ADOPTION says not started, GUIDE keeps it as a column.",
+    "status": "in progress",
+    "source": "tooling/ADOPTION.md; lean/GUIDE.md §2"
+   },
+   {
+    "text": "Axiom print restricted to three standard axioms; done for starter.",
+    "status": "done",
+    "source": "tooling/ADOPTION.md"
+   }
+  ]
+ },
+ "results": [
+  {
+   "title": "G1: circle-valued truth system",
+   "verdict": "Exists and consistent, but restates revision theory; formalization only.",
+   "kind": "restatement",
+   "source": "math/CORE.md verdict line"
+  },
+  {
+   "title": "Static circle with rotation negation",
+   "verdict": "Trivial: the rotation liar proves false (Post, Lawvere).",
+   "kind": "negative",
+   "source": "math/CORE.md Thm 2.1"
+  },
+  {
+   "title": "What S¹ adds statically",
+   "verdict": "Only divisibility; ℚ/ℤ suffices, never topology.",
+   "kind": "restatement",
+   "source": "math/CORE.md verdict line"
+  },
+  {
+   "title": "Conj 3.3 (nothing beyond FOUR)",
+   "verdict": "Refuted by an 8th-root-of-unity example.",
+   "kind": "negative",
+   "source": "math/CORE.md Thm 3.3"
+  },
+  {
+   "title": "P-track: escape from Gödel",
+   "verdict": "No escape in any logic for r.e. Π₁-sound S.",
+   "kind": "negative",
+   "source": "math/CORE.md Thm 6.1, 6.3"
+  },
+  {
+   "title": "Lawvere fixed-point theorem",
+   "verdict": "Applies everywhere; Gödel's diagonal lemma never touches truth values.",
+   "kind": "restatement",
+   "source": "math/LAWVERE.md verdict"
+  },
+  {
+   "title": "Covering reading of self-reference",
+   "verdict": "Real but thin: unbranched, abelian covers; liar with parameter is √z.",
+   "kind": "restatement",
+   "source": "math/COVER.md verdict"
+  },
+  {
+   "title": "Monodromy versus paradox",
+   "verdict": "Orthogonal: paradox in free part, monodromy in torsion of coker(I−K).",
+   "kind": "positive",
+   "source": "math/COVER.md Thm 3.1"
+  },
+  {
+   "title": "O-4 circle quantifier",
+   "verdict": "Closed negatively: any reasonable circle quantifier is the Kleene/Łukasiewicz one.",
+   "kind": "negative",
+   "source": "math/O4.md verdict, Thm 2, Thm 4"
+  },
+  {
+   "title": "O-4 residual unknown U-1",
+   "verdict": "Open; one named gap.",
+   "kind": "open",
+   "source": "math/O4.md §7"
+  },
+  {
+   "title": "REVIEW-1 reconciliation",
+   "verdict": "21 fixed, 2 already fixed, 0 rejected; G1 now restatement branch.",
+   "kind": "restatement",
+   "source": "review/REVIEW-1-response.md"
+  },
+  {
+   "title": "Liar in the Mandelbrot set",
+   "verdict": "Doubled liar is z² + c; classical liar is period-2 bulb centre.",
+   "kind": "positive",
+   "source": "explore/EXPLORE-1.md §1; explore/MANDELBROT-LIAR.md verdict"
+  },
+  {
+   "title": "Mandelbrot liar prior art",
+   "verdict": "Known in other words (Grim 1993 Emphatic Liar); dictionary framing thin.",
+   "kind": "restatement",
+   "source": "explore/PRIOR-ART-1.md Dir. 1"
+  },
+  {
+   "title": "Theorem A (product liar) in Lean",
+   "verdict": "All p, all starts in [0,1]: converge below 3/4, 2-cycle above.",
+   "kind": "positive",
+   "source": "explore/MANDELBROT-LIAR.md verdict; lean ProductLiar.lean"
+  },
+  {
+   "title": "n-fold liar monodromy",
+   "verdict": "Group Sₙ for every n; all branch points outside [0,1].",
+   "kind": "positive",
+   "source": "explore/MANDELBROT-LIAR.md §3"
+  },
+  {
+   "title": "In-range branch points",
+   "verdict": "Sufficient criterion found; natural iff fails at 5 occurrences.",
+   "kind": "open",
+   "source": "explore/MANDELBROT-LIAR.md §4"
+  },
+  {
+   "title": "Branch-point direction novelty",
+   "verdict": "Partly new as a claim about paradoxes; maths classical.",
+   "kind": "open",
+   "source": "explore/PRIOR-ART-1.md Dir. 2"
+  },
+  {
+   "title": "Mandelbrot direction honesty rating",
+   "verdict": "2/10 for dynamicist, 3/10 for logician; picture comes from a semantic choice.",
+   "kind": "restatement",
+   "source": "explore/MANDELBROT-LIAR.md verdict"
+  },
+  {
+   "title": "Hidden liar (affine paradoxes)",
+   "verdict": "Every affine paradox hides a liar; no odd-length revision cycles.",
+   "kind": "positive",
+   "source": "explore/LEHMER-PARADOX.md Theorem A; LehmerParadox.lean"
+  },
+  {
+   "title": "Least chaotic paradox and Lehmer",
+   "verdict": "Lehmer system needs 10 sentences, 13 references; relabelling of Lind.",
+   "kind": "restatement",
+   "source": "explore/LEHMER-PARADOX.md Theorem B; PRIOR-ART-1 Dir. 3"
+  },
+  {
+   "title": "Berry phase of the liar",
+   "verdict": "Speculative; literature check needed first.",
+   "kind": "open",
+   "source": "explore/EXPLORE-1.md §4"
+  },
+  {
+   "title": "Killed ideas",
+   "verdict": "Multilinear extension, half-negation, Yablo on circle, any P-track escape.",
+   "kind": "negative",
+   "source": "explore/EXPLORE-1.md §6"
+  },
+  {
+   "title": "Dimitrov target",
+   "verdict": "Already solved in lean-eval (accepted 2026-09-19); not a first.",
+   "kind": "negative",
+   "source": "dimitrov/STATUS.md"
+  }
+ ],
+ "targets": [
+  {
+   "name": "Dimitrov / Schinzel–Zassenhaus Lean proof",
+   "status": "Dropped",
+   "note": "Scout ranked first (25-35%); later found already solved.",
+   "source": "explore/TARGETS-1.md #1; dimitrov/STATUS.md"
+  },
+  {
+   "name": "One AnnalsChallenge theorem",
+   "status": "Proposed, not started",
+   "note": "Triage 50 Buzzard statements; odds 30-45%; check solved status first.",
+   "source": "explore/TARGETS-1.md #2"
+  },
+  {
+   "name": "Dobrowolski bound in Lean",
+   "status": "Proposed, not started",
+   "note": "Best general Lehmer bound; odds 50-60%; low notability alone.",
+   "source": "explore/TARGETS-1.md #3"
+  },
+  {
+   "name": "FrontierMath-Erdős problem",
+   "status": "Proposed (lottery ticket)",
+   "note": "Open problems, labs sweeping them; 5-10% per month.",
+   "source": "explore/TARGETS-1.md #4"
+  },
+  {
+   "name": "Smyth's theorem",
+   "status": "Low credit",
+   "note": "External Lean proof claimed 2026-11-20, unverified.",
+   "source": "explore/TARGETS-1.md #5"
+  },
+  {
+   "name": "Lehmer–paradox dictionary in Lean",
+   "status": "Partly done",
+   "note": "Hidden-liar theorems and Lehmer identity in Lean; count formula not yet.",
+   "source": "explore/TARGETS-1.md #6; explore/LEHMER-PARADOX.md"
+  },
+  {
+   "name": "Certified Lehmer minimum in degree ≤ 10",
+   "status": "Proposed",
+   "note": "Needs clever certificate; native_decide banned; odds 20-30%.",
+   "source": "explore/TARGETS-1.md #7"
+  },
+  {
+   "name": "Mandelbrot liar as a theorem",
+   "status": "Done in Lean",
+   "note": "ProductLiar.lean; prior art Grim; write-up and post material only.",
+   "source": "explore/TARGETS-1.md #8; explore/MANDELBROT-LIAR.md"
+  },
+  {
+   "name": "Mandelbrot set connected",
+   "status": "Rejected",
+   "note": "Already done in Lean by Geoffrey Irving.",
+   "source": "explore/TARGETS-1.md #9"
+  },
+  {
+   "name": "MLC (local connectivity)",
+   "status": "Rejected",
+   "note": "Far beyond this setup, under 1%.",
+   "source": "explore/TARGETS-1.md #10"
+  },
+  {
+   "name": "Lehmer's conjecture itself",
+   "status": "Rejected",
+   "note": "Lab-scale; under 2%.",
+   "source": "explore/TARGETS-1.md #11"
+  },
+  {
+   "name": "Lehmer for new restricted families",
+   "status": "Rejected for now",
+   "note": "Incremental; Bilu equidistribution not in Mathlib.",
+   "source": "explore/TARGETS-1.md #12"
+  },
+  {
+   "name": "Formalize Lehmer-number search results",
+   "status": "Rejected",
+   "note": "Not interesting enough.",
+   "source": "explore/TARGETS-1.md #13"
+  },
+  {
+   "name": "Missing 100-theorems entry",
+   "status": "Rejected",
+   "note": "Wrong audience: Lean community only.",
+   "source": "explore/TARGETS-1.md #14"
+  },
+  {
+   "name": "Easy Erdős / OEIS problems",
+   "status": "Rejected",
+   "note": "No news value left in Dec 2026.",
+   "source": "explore/TARGETS-1.md #15"
+  },
+  {
+   "name": "Gödel escape via circle truth",
+   "status": "Rejected as news",
+   "note": "Answered negatively; kept as honest negative result.",
+   "source": "explore/TARGETS-1.md #16"
+  }
+ ],
+ "dimitrov": {
+  "summary": "lean-eval dimitrov problem already has an accepted solution (Bogatyy, 2026-09-19, adapted from mlgraham).",
+  "status": "Dropped as headline target; Dobrowolski and Smyth Lean status unchecked.",
+  "source": "dimitrov/STATUS.md"
+ },
+ "agents": [
+  {
+   "name": "Plan",
+   "model": "unknown",
+   "status": "done",
+   "task": "Investigation plan and decisions",
+   "output": "PLAN.md"
+  },
+  {
+   "name": "Lean Setup (WS-B)",
+   "model": "Opus",
+   "status": "done",
+   "task": "Install Lean, build starter",
+   "output": "lean/README.md"
+  },
+  {
+   "name": "Literature",
+   "model": "unknown",
+   "status": "done",
+   "task": "Literature map, 76 rows",
+   "output": "lit/LITMAP.md"
+  },
+  {
+   "name": "Core Math (Core Final)",
+   "model": "Opus",
+   "status": "done",
+   "task": "Core math on paper",
+   "output": "math/CORE.md"
+  },
+  {
+   "name": "Lawvere",
+   "model": "Opus",
+   "status": "done",
+   "task": "Does Lawvere apply",
+   "output": "math/LAWVERE.md"
+  },
+  {
+   "name": "Cover",
+   "model": "unknown",
+   "status": "done",
+   "task": "Covering reading of self-reference",
+   "output": "math/COVER.md"
+  },
+  {
+   "name": "Review 1",
+   "model": "Opus",
+   "status": "done",
+   "task": "Adversarial review of lit, core",
+   "output": "review/REVIEW-1-lit-core.md"
+  },
+  {
+   "name": "Review Fixes",
+   "model": "unknown",
+   "status": "done",
+   "task": "Apply review to CORE",
+   "output": "review/REVIEW-1-response.md"
+  },
+  {
+   "name": "Rethink 1",
+   "model": "Opus",
+   "status": "done",
+   "task": "Challenge plan, strategy, workflow",
+   "output": "rethink/RETHINK-1.md"
+  },
+  {
+   "name": "O-4 Attempt",
+   "model": "Fable",
+   "status": "done",
+   "task": "One try at circle quantifier",
+   "output": "math/O4.md"
+  },
+  {
+   "name": "Idea Explorer",
+   "model": "unknown",
+   "status": "done",
+   "task": "Find cool and real directions",
+   "output": "explore/EXPLORE-1.md"
+  },
+  {
+   "name": "Prior Art 1",
+   "model": "unknown",
+   "status": "done",
+   "task": "Novelty check of EXPLORE-1",
+   "output": "explore/PRIOR-ART-1.md"
+  },
+  {
+   "name": "Research Alpöge",
+   "model": "unknown",
+   "status": "done",
+   "task": "Study Alpöge's methods",
+   "output": "research/ALPOGE.md"
+  },
+  {
+   "name": "Research Mathpocalypse",
+   "model": "unknown",
+   "status": "done",
+   "task": "Recent AI math news",
+   "output": "research/MATHPOCALYPSE.md"
+  },
+  {
+   "name": "Research Tools",
+   "model": "unknown",
+   "status": "done",
+   "task": "Agentic mathematician tooling",
+   "output": "research/TOOLS.md"
+  },
+  {
+   "name": "Ledger Update",
+   "model": "Sonnet",
+   "status": "done",
+   "task": "Assumption ledger housekeeping",
+   "output": "ledger/LEDGER.md"
+  },
+  {
+   "name": "Findings Log",
+   "model": "unknown",
+   "status": "done",
+   "task": "Append-only list of findings",
+   "output": "FINDINGS.md"
+  },
+  {
+   "name": "Video Insights",
+   "model": "unknown",
+   "status": "done",
+   "task": "Verification standard from video",
+   "output": "insights/VIDEO-vthcxnTMSe4.md"
+  },
+  {
+   "name": "Advice Audit 1",
+   "model": "unknown",
+   "status": "done",
+   "task": "Check user advice is followed",
+   "output": "audit/ADVICE-AUDIT-1.md"
+  },
+  {
+   "name": "Write-up Draft",
+   "model": "unknown",
+   "status": "done",
+   "task": "Draft the write-up",
+   "output": "WRITEUP.md"
+  },
+  {
+   "name": "godel-mandel (re-proof)",
+   "model": "unknown",
+   "status": "done",
+   "task": "Re-prove Mandelbrot and branch claims",
+   "output": "explore/MANDELBROT-LIAR.md",
+   "note": "HANDOFF says working; report written 16:52"
+  },
+  {
+   "name": "godel-lehmer (re-proof)",
+   "model": "unknown",
+   "status": "done",
+   "task": "Re-prove Lehmer dictionary",
+   "output": "explore/LEHMER-PARADOX.md",
+   "note": "HANDOFF says working; report written 16:54"
+  },
+  {
+   "name": "godel-scout (target scout)",
+   "model": "unknown",
+   "status": "done",
+   "task": "Scout notable finishable targets",
+   "output": "explore/TARGETS-1.md",
+   "note": "HANDOFF says working; file written 16:47"
+  },
+  {
+   "name": "godel-post (LinkedIn draft)",
+   "model": "unknown",
+   "status": "done",
+   "task": "Draft LinkedIn post",
+   "output": "post/POST-DRAFT-1.md",
+   "note": "HANDOFF says working; draft v3 complete 16:57"
+  },
+  {
+   "name": "Progress Board",
+   "model": "Opus",
+   "status": "running",
+   "task": "Keep design board live",
+   "output": "board/NOTES.md"
+  }
+ ],
+ "agentsNote": "Model unknown unless files state it; four done statuses inferred from file times.",
+ "agentsNotInHandoff": [
+  {
+   "name": "Citation Check",
+   "output": "unknown",
+   "source": "archive/TRANSCRIPT.md msg 85"
+  },
+  {
+   "name": "Lean tooling / Challenge session",
+   "output": "tooling/ADOPTION.md, lean/GUIDE.md, lean/Challenge/",
+   "source": "file times 16:52-16:59"
+  },
+  {
+   "name": "Dimitrov status check",
+   "output": "dimitrov/STATUS.md",
+   "source": "file time 16:51"
+  }
+ ],
+ "audit": {
+  "summary": "41 advice items: 17 followed, 18 partly, 3 not (board queue), 3 can't tell.",
+  "items": [
+   {
+    "text": "Board: show whole growing findings list (#39)",
+    "verdict": "Not followed, queued"
+   },
+   {
+    "text": "Archive page should hold condensed findings, not verbatim transcript (#40)",
+    "verdict": "Not followed, queued"
+   },
+   {
+    "text": "Bertin encoding: time, difficulty, value (#41)",
+    "verdict": "Not followed, queued; difficulty data missing"
+   },
+   {
+    "text": "Archive finished agents (#12)",
+    "verdict": "Partly: 11 finished sessions unarchived"
+   },
+   {
+    "text": "Sonnet only for dumb tasks (#8)",
+    "verdict": "Partly: Ledger Update ran on Sonnet"
+   },
+   {
+    "text": "Keep HANDOFF and STRATEGY current (#11, #23)",
+    "verdict": "Partly; both since refreshed"
+   },
+   {
+    "text": "Report wins and show technical results (#14, #15)",
+    "verdict": "Partly"
+   },
+   {
+    "text": "Goals keep updating, not a fixed thesis (#17)",
+    "verdict": "Partly; WRITEUP thesis still fixed"
+   },
+   {
+    "text": "Sort by surprise and importance separately (#19)",
+    "verdict": "Partly: board merges S and I"
+   },
+   {
+    "text": "Delegate, up to 10 agents (#10)",
+    "verdict": "Partly: ready tasks were idle"
+   },
+   {
+    "text": "Eight conflicts listed for user or rule file",
+    "verdict": "Open"
+   }
+  ],
+  "source": "audit/ADVICE-AUDIT-1.md"
+ },
+ "cost": {
+  "summary": "API list-price equivalent, not a bill; snapshot 2026-12-08 about 16:55, 57 session logs.",
+  "numbers": [
+   {
+    "label": "Opus 5.5",
+    "value": "USD 70.91-83.09"
+   },
+   {
+    "label": "Fable 5.2",
+    "value": "USD 22.69-26.46"
+   },
+   {
+    "label": "Sonnet 5.5",
+    "value": "USD 0.67-0.86"
+   },
+   {
+    "label": "Haiku 5.5",
+    "value": "USD 0.25-0.34"
+   },
+   {
+    "label": "Total",
+    "value": "USD 94.52-110.76"
+   },
+   {
+    "label": "Output tokens",
+    "value": "1,515,837"
+   },
+   {
+    "label": "Cache-read tokens",
+    "value": "182,236,407"
+   }
+  ],
+  "source": "cost/README.md"
+ },
+ "rethink": {
+  "summary": "Scepticism right; plan lost covering picture, P-track already answered, process outweighed math.",
+  "source": "rethink/RETHINK-1.md; no RETHINK-2 exists",
+  "proposalsStatus": [
+   {
+    "n": 1,
+    "text": "Restore covering reading over parameter space",
+    "status": "done"
+   },
+   {
+    "n": 2,
+    "text": "Close P-track, write first, one O-4 try",
+    "status": "done"
+   },
+   {
+    "n": 3,
+    "text": "Proportional verification plus computational checks",
+    "status": "partly"
+   },
+   {
+    "n": 4,
+    "text": "GL fixed-point uniqueness explains P-track",
+    "status": "unknown"
+   },
+   {
+    "n": 5,
+    "text": "Fill neighbours: half-negation, Yablo, Deutsch CTC",
+    "status": "partly"
+   },
+   {
+    "n": 6,
+    "text": "Cut process overhead; board only at gates",
+    "status": "not done"
+   },
+   {
+    "n": 7,
+    "text": "Re-pick Lean targets toward claim-carrying theorems",
+    "status": "partly"
+   },
+   {
+    "n": 8,
+    "text": "One outside expert read of a summary",
+    "status": "not done"
+   }
+  ],
+  "statusSources": "P1 math/COVER.md; P2 PLAN.md §5; P3 lean/GUIDE.md, explore scripts; P5 EXPLORE-1 §6; P6 user kept board live; P7 ProductLiar instead of Thm 2.1"
+ },
+ "findingsScale": {
+  "isNewScale": false,
+  "note": "Relative scale judged against the whole list; no absolute or log scale.",
+  "surpriseLevels": [
+   {
+    "level": "S0",
+    "meaning": "Expected",
+    "anchor": "Predicted by PLAN.md, textbook, or anyone in the area"
+   },
+   {
+    "level": "S1",
+    "meaning": "Mildly unexpected",
+    "anchor": "Detail or correction nobody predicted; no belief changed"
+   },
+   {
+    "level": "S2",
+    "meaning": "Changed a project belief",
+    "anchor": "A plan, claim or framing moved"
+   },
+   {
+    "level": "S3",
+    "meaning": "Truly surprising",
+    "anchor": "Would surprise an expert in the field; rare"
+   }
+  ],
+  "importanceLevels": [
+   {
+    "level": "I0",
+    "meaning": "Bookkeeping",
+    "anchor": "No conclusion depends on it"
+   },
+   {
+    "level": "I1",
+    "meaning": "Local",
+    "anchor": "One claim, proof or section"
+   },
+   {
+    "level": "I2",
+    "meaning": "Shapes a verdict",
+    "anchor": "A verdict, gate, track or the plan"
+   },
+   {
+    "level": "I3",
+    "meaning": "Decides a headline answer",
+    "anchor": "G1 verdict, P-track verdict, novelty question"
+   }
+  ],
+  "rowCount": 223,
+  "columns": "# | Date | Finding | Source | Kind | S | I",
+  "source": "FINDINGS.md Scales section and log (F001-F223)"
+ },
+ "needsUser": [
+  {
+   "text": "Approve or reject posting the LinkedIn draft; cost line still unfilled.",
+   "source": "post/POST-DRAFT-1.md (NOT POSTED); HANDOFF.md §3 item 4"
+  },
+  {
+   "text": "G-1.1: is COVER's parameter-space base the picture you meant?",
+   "source": "rethink/RETHINK-1.md §5; HANDOFF.md §3 item 12"
+  },
+  {
+   "text": "P8: send a short summary to an outside expert?",
+   "source": "rethink/RETHINK-1.md §5"
+  },
+  {
+   "text": "OK to install lean-lsp-mcp (third-party via uv)?",
+   "source": "tooling/ADOPTION.md #3"
+  },
+  {
+   "text": "OK to install lean4-skills?",
+   "source": "tooling/ADOPTION.md #7"
+  },
+  {
+   "text": "Use external provers (Aristotle, Gauss)? Needs sign-up and data upload.",
+   "source": "tooling/ADOPTION.md #9"
+  },
+  {
+   "text": "Human audit card: read Defs and Challenge docstrings against the paper.",
+   "source": "tooling/ADOPTION.md #6; lean/GUIDE.md §3.5"
+  },
+  {
+   "text": "Install check-lean-claim?",
+   "source": "HANDOFF.md §3 item 12"
+  },
+  {
+   "text": "Rule conflicts: DONE/ARCHIVE renaming, live link vs no artifacts, Map frame width.",
+   "source": "audit/ADVICE-AUDIT-1.md conflicts 7-8"
+  },
+  {
+   "text": "Pick next headline target now that Dimitrov is taken.",
+   "source": "dimitrov/STATUS.md; explore/TARGETS-1.md"
+  }
+ ],
+ "staleNotes": [
+  "HANDOFF: 'no lean/Challenge files yet' is wrong; Starter and ProductLiar Challenge files exist.",
+  "HANDOFF/STRATEGY: 'only four starter theorems checked' is wrong; ProductLiar adds 19 proved theorems.",
+  "HANDOFF: post folder 'not created yet' is wrong; post draft v3 and figure exist.",
+  "HANDOFF: mandel and lehmer re-proofs 'no report yet' is wrong; both reports exist.",
+  "HANDOFF open item 2 (in-range branch points) is now partly answered.",
+  "lean/README.md only covers the starter; silent on ProductLiar, LehmerParadox, Challenge.",
+  "ADOPTION #2, #4, #5, A say not started; files now exist.",
+  "LehmerParadox.lean is not imported in GodelMonodromy.lean, so lake build skips it.",
+  "STATEMENTS.md cites RUNLOG.md for comparator runs; RUNLOG.md does not exist.",
+  "Board NeedsYou frame 'Lean install' blocker is long resolved.",
+  "Board Timeline P0-P4 phase flag no longer reflects how the project runs.",
+  "Board findings frame top-5 is stale; log now has 223 rows.",
+  "Dimitrov as scout's top target is stale; already solved.",
+  "HANDOFF lists P6 board cadence as open; user decided keep the board live."
+ ]
+}

@@ -1,0 +1,93 @@
+✖ [5642/5643] Building Vendor.MlgrahamDimitrov.Hadamard (37s)
+warning: Vendor\MlgrahamDimitrov\Hadamard.lean: imports `Mathlib.Analysis.Matrix.Order` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Vendor\MlgrahamDimitrov\Hadamard.lean: imports `Mathlib.Analysis.Matrix.Spectrum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Vendor\MlgrahamDimitrov\Hadamard.lean: imports `Mathlib.LinearAlgebra.Matrix.SchurComplement` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+trace: .> LEAN_PATH=C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\batteries\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\Qq\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\aesop\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\proofwidgets\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\importGraph\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\LeanSearchClient\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\plausible\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\MD4Lean\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\BibtexQuery\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\UnicodeBasic\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\Cli\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\leansqlite\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\mathlib\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\doc-gen4\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\Foundation\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\build\lib\lean c:\Users\fresh prince\.elan\toolchains\leanprover--lean4---v4.36.0\bin\lean.exe C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\Vendor\MlgrahamDimitrov\Hadamard.lean -o C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\build\lib\lean\Vendor\MlgrahamDimitrov\Hadamard.olean -i C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\build\lib\lean\Vendor\MlgrahamDimitrov\Hadamard.ilean -c C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\build\ir\Vendor\MlgrahamDimitrov\Hadamard.c --setup C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\build\ir\Vendor\MlgrahamDimitrov\Hadamard.setup.json --json
+warning: Vendor/MlgrahamDimitrov/Hadamard.lean:46:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+error: Vendor/MlgrahamDimitrov/Hadamard.lean:66:8: Function expected at
+  Finset.prod_le_prod fun x x_1 ↦ zero_le_one
+but this term has type
+  ∏ i ∈ ?m.100, 0 ≤ ∏ i ∈ ?m.100, 1
+
+Note: Expected a function because this term is being applied to the argument
+  (fun i _ => one_le_eigenvalues_one_add hZ i)
+error: Vendor/MlgrahamDimitrov/Hadamard.lean:121:77: unsolved goals
+𝕜 : Type u_1
+inst✝³ : RCLike 𝕜
+m : Type u_2
+inst✝² : Fintype m
+inst✝¹ : DecidableEq m
+inst✝ : Unique m
+p : Type u_3
+X : Matrix p m 𝕜
+M : Matrix m m 𝕜
+Y : Matrix m p 𝕜
+i j : p
+⊢ ((X * diagonal fun i ↦ (M i i)⁻¹) * Y) i j = X i default * (M default default)⁻¹ * Y default j
+warning: Vendor/MlgrahamDimitrov/Hadamard.lean:122:8: This simp argument is unused:
+  mul_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [inv_unique_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Vendor/MlgrahamDimitrov/Hadamard.lean:122:19: This simp argument is unused:
+  inv_unique_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [mul_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Vendor/MlgrahamDimitrov/Hadamard.lean:145:4: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Vendor/MlgrahamDimitrov/Hadamard.lean:172:4: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+error: Vendor/MlgrahamDimitrov/Hadamard.lean:190:8: `ring_nf` made no progress on the goal
+warning: Vendor/MlgrahamDimitrov/Hadamard.lean:188:57: This simp argument is unused:
+  mul_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mul_inv_mul_apply, Matrix.smul_apply, Fintype.sum_unique, this, conjTranspose_apply, smul_eq_mul,
+    inv_unique_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Vendor/MlgrahamDimitrov/Hadamard.lean:188:68: This simp argument is unused:
+  Fintype.sum_unique
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mul_inv_mul_apply, Matrix.smul_apply, mul_apply, this, conjTranspose_apply, smul_eq_mul,
+    inv_unique_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Vendor/MlgrahamDimitrov/Hadamard.lean:189:44: This simp argument is unused:
+  inv_unique_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mul_inv_mul_apply, Matrix.smul_apply, mul_apply, Fintype.sum_unique, this, conjTranspose_apply,
+    smul_eq_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+error: Vendor/MlgrahamDimitrov/Hadamard.lean:232:4: `simp` made no progress
+
+Note: The target expression is not type-correct under the `implicit` transparency level, which may have triggered the failure. This is usually caused by unfolding of semireducible definitions in prior tactic steps. Use `set_option linter.tacticCheckInstances true` to investigate the source of the issue.
+Full error:
+  function expected
+    (M * Mᴴ) i
+Some required targets logged failures:
+- Vendor.MlgrahamDimitrov.Hadamard
+error: build failed

@@ -1,0 +1,2 @@
+largest ratio superlevel-length / Lambda(h - s): (np.float64(5.748227148472291), {'N': 20, 'n': 11.54, 'h': np.float64(0.5544), 's_frac': 0.1, 'L': np.float64(8.299), 'Lam': np.float64(1.444), 'mode': 0})
+largest ratio superlevel-length / Lambda(h - s): (np.float64(5.269784240688607), {'N': 2, 'n': 12.98, 'h': np.float64(1.0146), 's_frac': 0.1, 'L': np.float64(10.5), 'Lam': np.float64(1.993), 'mode': 0})

@@ -1,0 +1,11 @@
+PASS ArmWeights 57s
+PASS CotIndep 9s
+PASS Descent 8s
+PASS DetLimit 12s
+PASS FaberSum 9s
+PASS Hadamard 4s
+PASS HankelTransform 9s
+PASS Helpers 3s
+PASS HoloInverse 9s
+PASS HoloLog 9s
+PASS Kronecker 4s

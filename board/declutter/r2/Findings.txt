@@ -1,0 +1,1158 @@
+[62] Updated 18:45 Vilnius time, 8 Dec · from FINDINGS.md · notes ▶
+[42] FINDINGS · EVERY ROW · ABSOLUTE LOG SCALES
+[103] 285 findings: 226 are ours (186 our own work, 40 restating known work) · 59 are outside facts, not ours
+[158] OURS proved, computed, checked or decided here OURS · RESTATES KNOWN WORK our wording of a known result NOT OURS · OUTSIDE FACT literature or news we recorded
+[5] Show:
+[17] ● Ours only (226)
+[28] Ours and outside facts (285)
+[33] Outside facts only, not ours (59)
+[30] All cellsreset the cell filter
+[26] I0~1 people · this project
+[26] I1~10 people · specialists
+[27] I2~100 people · solid paper
+[29] I3~1,000 people · top journal
+[33] I4~10,000 people · famous problem
+[32] I5~100,000 people · all of maths
+[50] S4≥ 10,000 : 1 · overturns a near-universal belief
+[39] S3~1,000 : 1 · shock across mathematics
+[30] not ours: 4D Poincaré disproof
+[18] not ours: RH proof
+[34] S2~100 : 1 · a field changes plans
+[40] not ours: FLT in Lean, 722-paper release
+[23] S1~10 : 1 · “huh, nice”
+[7] 51 ours
+[65] 3 ours not ours: easy Erdős by AI, Abramsky 2015, Lean kernel bug
+[47] S0under 3 : 1 · expected, textbook, restatement
+[10] 16534 ours
+[30] 135 ours not ours: Grim's liar
+[51] Showing our rows, all cells · 226 rows bold = W ≥ 2
+[63] S1 · I2 W = 3 · 3 our own · odds against ~10 : 1, audience ~100
+[4] F227
+[4] OURS
+[173] 41 of the 50 AnnalsChallenge statements (the annals-tagged lean-eval entries) have accepted Lean proofs; 9 remain, almost all needing CFSG, Floer theory or étale cohomology.
+[34] observed · explore/TARGETS-2.md §1
+[63] S1 · I2 W = 3 · 3 our own · odds against ~10 : 1, audience ~100
+[4] F271
+[4] OURS
+[289] Dimitrov's hedgehog step improves from (log 2)/4 = 0.1733 to n·log house(α) ≥ 0.211427 for every non-cyclotomic algebraic integer (x* = 2.3296276); the γ-power variant gives 0.21166 (computed only). Novelty not yet checked by a specialist; a literature search found no earlier improvement.
+[92] proved · ≥ anchor I2 (easy Erdős problems) · explore/SN-ATTEMPT.md §3.4; explore/sn-gamma.js
+[63] S1 · I2 W = 3 · 3 our own · odds against ~10 : 1, audience ~100
+[4] F273
+[4] OURS
+[249] With Smyth's non-reciprocal bound, every algebraic integer α ≠ 0 that is not a root of unity has n·log house(α) ≥ log θ₀ = 0.281200, +62% over Dimitrov's (log 2)/4; the binding case is now Smyth's, not the hedgehog. Pending specialist novelty check.
+[77] proved · ≥ anchor I2 (easy Erdős problems) · explore/SN-ATTEMPT.md §3.5 Cor G
+[82] S1 · I1 W = 2 · 5 our own · 1 our restatement · odds against ~10 : 1, audience ~10
+[4] F159
+[4] OURS
+[269] On [0,1], naive truth with any sup-nonexpansive connectives and quantifiers has an ω-model by hyperconvexity rather than Kripke monotonicity; Łukasiewicz ⊕ is 2-Lipschitz, consistent with Restall. Novelty not checked (Bacon uses Banach's theorem for a related purpose).
+[58] proved (mod cite) · opinion · math/O4.md §5 Remark 5.2, §0
+[82] S1 · I1 W = 2 · 5 our own · 1 our restatement · odds against ~10 : 1, audience ~10
+[4] F160
+[4] OURS
+[190] Lipschitz constant 1 is a sharp threshold: an expanding quantifier k∘sup with no interior fixed point of k (e.g. min(λ·sup, ½), λ > 1) has no ω-model, though every finite truncation has one.
+[31] proved · math/O4.md §6 Thm 6(a)
+[82] S1 · I1 W = 2 · 5 our own · 1 our restatement · odds against ~10 : 1, audience ~10
+[4] F269
+[4] OURS
+[303] Refining fedja's Jensen-formula proof of the Konyagin–Lev/Dubinin inequality with a per-arc layer-cake bound gives a multi-length hedgehog inequality (Theorem J): (1/n)·Σ m(h_k/λ) ≥ 2π log(λ/(λ−1)) for all λ above the arc maxima, with m(ρ) = 2∫₀^ρ arcsin(s)/s ds; independently refereed, no error found.
+[90] proved · explore/SN-ATTEMPT.md §3.1–3.2; explore/sn-jensen.js; explore/sn-referee-check.js
+[82] S1 · I1 W = 2 · 5 our own · 1 our restatement · odds against ~10 : 1, audience ~10
+[4] F270
+[4] OURS
+[201] Two-length Dubinin inequality (weaker than Conjecture A, sharp at equal lengths): n spikes ≤ a and n ≤ b give d(K)ⁿ ≤ aⁿ(1 − 2^{−1/2}e^{−m(r)/(2π)}), r = (b/a)ⁿ; adversarial numerics find no violation.
+[62] proved · explore/SN-ATTEMPT.md §3.3; explore/sn-jensen-test.js
+[82] S1 · I1 W = 2 · 5 our own · 1 our restatement · odds against ~10 : 1, audience ~10
+[4] F272
+[4] OURS
+[223] Because Theorem J charges unit-circle conjugates at their true length, reciprocal non-cyclotomic α satisfy n·log house(α) ≥ 0.378072 (above Dimitrov's Thm 6 value 0.3466, below Pritsker's 0.4407 for the no-circle subclass).
+[67] proved · explore/SN-ATTEMPT.md §3.5 Thm R; explore/sn-reciprocal.js
+[82] S1 · I1 W = 2 · 5 our own · 1 our restatement · odds against ~10 : 1, audience ~10
+[4] F201
+[26] OURS · RESTATES KNOWN WORK
+[215] In-range branch points (8/9 for majority) are the fold thresholds of Moore–Shannon amplifiers under one-sided noise, the analogue of von Neumann's ε = 1/6 for noisy majority; independent-copy revision is x ↦ μ_x(F).
+[101] restatement (Moore–Shannon 1956, von Neumann 1956; cited from memory) · explore/MANDELBROT-LIAR.md §4
+[88] S0 · I1 W = 1 · 13 our own · 5 our restatements · odds against under 3 : 1, audience ~10
+[4] F035
+[4] OURS
+[163] McGee's ω-inconsistency proof uses contraction exactly once (on P = ∀n T^{n+1}γ), so it transfers exactly to quantifiers whose universal formulas are contractible.
+[32] proved · math/CORE.md §4 Thm 4.4
+[88] S0 · I1 W = 1 · 13 our own · 5 our restatements · odds against under 3 : 1, audience ~10
+[4] F092
+[4] OURS
+[184] Paradox lives in the free part of coker(I − K) and monodromy in its torsion part: a ℤ/m contextuality obstruction splits into "still a paradox" and "becomes monodromy" over the circle.
+[33] proved · math/COVER.md §3 Thm 3.1
+[88] S0 · I1 W = 1 · 13 our own · 5 our restatements · odds against under 3 : 1, audience ~10
+[4] F150
+[4] OURS
+[211] Winding collapse: every sup-continuous, fully symmetric Q from circle sequences to the circle has degree 0 on every block and lifts to a real-valued function, so any circle quantifier is real-valued in disguise.
+[28] proved · math/O4.md §2 Thm 2
+[88] S0 · I1 W = 1 · 13 our own · 5 our restatements · odds against under 3 : 1, audience ~10
+[4] F157
+[4] OURS
+[217] Every symmetric nonexpansive Q gives an ω-model of naive truth (transparent T, reflection negation, Q over all T-formulas, standard ℕ), via the real lift and Sine–Soardi on an ℓ∞ ball; Sine–Soardi was cited, not read.
+[39] proved (mod cite) · math/O4.md §5 Thm 5
+[88] S0 · I1 W = 1 · 13 our own · 5 our restatements · odds against under 3 : 1, audience ~10
+[4] F165
+[4] OURS
+[303] Conj 4.3 holds in corrected form and is now a theorem: its clause "then HPS/Restall transfers" is false for the canonical quantifier over negation alone and true for expanding quantifiers or quantified powers; with any reasonable quantifier the circle is [0,1], so the O-4 novelty bet closed negatively.
+[42] proved · negative · math/O4.md verdict, §7
+[88] S0 · I1 W = 1 · 13 our own · 5 our restatements · odds against under 3 : 1, audience ~10
+[4] F173
+[4] OURS
+[248] The product truth-teller T∧T is z², whose Julia set is the unit circle: the project's circle is the Julia set of the product truth-teller and CORE Prop 5.3's doubling map is its restriction (20 000 random seeds: none stayed bounded off the circle).
+[43] proved · observed · explore/EXPLORE-1.md §1
+[88] S0 · I1 W = 1 · 13 our own · 5 our restatements · odds against under 3 : 1, audience ~10
+[4] F199
+[4] OURS
+[195] For coin_a ∧ F with F monotone: an in-range branch point exists if no occurrence is individually necessary and at most one is individually sufficient; none exists if some occurrence is necessary.
+[45] proved · explore/MANDELBROT-LIAR.md §4 Prop D
+[88] S0 · I1 W = 1 · 13 our own · 5 our restatements · odds against under 3 : 1, audience ~10
+[4] F210
+[4] OURS
+[245] Hidden liar: for finite affine systems (circle, ℚ/ℤ or ℤ/2), no static valuation ⟺ no revision cycle of odd length ⟺ some ⊗-combination λ of the sentences flips by ½ at every revision step; S_mon derives λ ⊣⊢ ρT⌜λ⌝, and even cycles always exist.
+[98] proved · lean (the ⇐ directions, any abelian group) · explore/LEHMER-PARADOX.md Verdict, §3 item 1
+[88] S0 · I1 W = 1 · 13 our own · 5 our restatements · odds against under 3 : 1, audience ~10
+[4] F226
+[4] OURS
+[144] Of 367 lean-eval problems, 277 are solved; 38 active problems remain unsolved, and first-ever solves fell from 83 in June to 2 in November 2026.
+[34] observed · explore/TARGETS-2.md §1
+[88] S0 · I1 W = 1 · 13 our own · 5 our restatements · odds against under 3 : 1, audience ~10
+[4] F242
+[4] OURS
+[304] Honest publishability verdict for the paper: not submittable to a journal or arXiv yet; it needs a human author who checks every proof, independent checking of the quantifier theorems, the unread novelty sources read, and complete references, then is at most an arXiv report; best own results rate S1 I1.
+[59] opinion · paper/main.tex "How far this is from publishable"
+[88] S0 · I1 W = 1 · 13 our own · 5 our restatements · odds against under 3 : 1, audience ~10
+[4] F245
+[4] OURS
+[265] Two-length hedgehog bound (n spikes ≤ a, n ≤ b ⇒ capacity ≤ ((aⁿ+bⁿ)/4)^{1/n}) is exact for the alternating star and unbeaten numerically for n = 2, 3, 4; it would lift Dimitrov's uniform constant to ½·log((√17−1)/2) = 0.2229, which is also that argument's ceiling.
+[68] observed · proved (symmetric case) · explore/DIMITROV-CONSTANT.md §2
+[88] S0 · I1 W = 1 · 13 our own · 5 our restatements · odds against under 3 : 1, audience ~10
+[4] F246
+[4] OURS
+[279] With sharp multi-length hedgehog capacities in k-fold symmetric models, every reciprocal α would get c ≈ 0.4457 (worst with no circle roots), so the general constant would become Dubickas's 0.3096; unproved, rests on a multi-length Dubinin inequality not found in the literature.
+[53] observed · explore/DIMITROV-CONSTANT.md Verdict 3, §3
+[88] S0 · I1 W = 1 · 13 our own · 5 our restatements · odds against under 3 : 1, audience ~10
+[4] F261
+[4] OURS
+[259] Obstruction: every dissymmetrization of the alternating star (the only admissible symmetric source) keeps each long ray at angular distance at least π/n from each short ray, so in alternating order it reaches only the regular star and no nearby configuration.
+[56] proved · negative · explore/TWO-LENGTH-PROOF.md §5 Thm 5
+[88] S0 · I1 W = 1 · 13 our own · 5 our restatements · odds against under 3 : 1, audience ~10
+[4] F015
+[26] OURS · RESTATES KNOWN WORK
+[181] Paradoxical sentence systems over the circle are exactly All-versus-Nothing systems in the sense of Abramsky et al.; finite ones are cohomologically strongly contextual (H1 Thm 21).
+[88] proved · restatement (Abramsky et al. 2015) · math/CORE.md §2, restatement after Thm 2.4
+[88] S0 · I1 W = 1 · 13 our own · 5 our restatements · odds against under 3 : 1, audience ~10
+[4] F019
+[26] OURS · RESTATES KNOWN WORK
+[216] As a set of tautologies the circle is invisible: the implicational fragment equals Meyer–Slaney abelian logic, and with ⊥ the tautologies are those of ℤ × ℤ/2; the circle differs only in consequence and fixed points.
+[71] proved · restatement (Meyer–Slaney, Casari) · math/CORE.md §3 Prop 3.1a
+[88] S0 · I1 W = 1 · 13 our own · 5 our restatements · odds against under 3 : 1, audience ~10
+[4] F169
+[26] OURS · RESTATES KNOWN WORK
+[185] Under independent-copy (product) semantics the biased doubled liar x ↦ 1 − p x² is conjugate to z² + c with c = −p, so p in [0,1] is the real segment c in [−1, 0] of the Mandelbrot set.
+[68] proved · restatement (Grim 1993, see F136) · explore/EXPLORE-1.md §1
+[88] S0 · I1 W = 1 · 13 our own · 5 our restatements · odds against under 3 : 1, audience ~10
+[4] F170
+[26] OURS · RESTATES KNOWN WORK
+[165] The Boolean liar (p = 1) is the superattracting 2-cycle {0, −1} of z² − 1, the centre of the period-2 bulb, and liar oscillation is born by period doubling at p = ¾.
+[70] proved · restatement (standard z² + c facts) · explore/EXPLORE-1.md §1
+[88] S0 · I1 W = 1 · 13 our own · 5 our restatements · odds against under 3 : 1, audience ~10
+[4] F180
+[26] OURS · RESTATES KNOWN WORK
+[199] Hence the least chaotic chaotic n-sentence affine paradox has entropy log of the minimal Mahler measure > 1, and Lehmer's conjecture is equivalent to a universal positive lower bound on that entropy.
+[98] proved · restatement (Lind; Chervonyi–Gukov–Luong 2026, see F140) · explore/EXPLORE-1.md §3 item 5
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F001
+[4] OURS
+[182] The Gödel sentence is T-free, so every change of truth-value space (ℤ/2, circle, [0,1], FOUR, monodromic) still gives it a plain Boolean value: solving the liar says nothing about G.
+[38] proved · math/CORE.md §1.1, Remark 6.0
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F002
+[4] OURS
+[146] "Negation as rotation" is ambiguous: on ℤ/2 rotation and reflection coincide, on the circle rotation has no fixed point while reflection fixes ±i.
+[34] proved · math/CORE.md §1.2 Obs 1.1
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F007
+[4] OURS
+[146] Rotation is not even needed for triviality: fusion with any false sentence, or fusion with reflection negation, already defines the rotation liar.
+[32] proved · math/CORE.md §2 Thm 2.1
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F009
+[4] OURS
+[182] inf over ℕ is only upper semicontinuous on [0,1]^ℕ, so a Brouwer/Schauder argument cannot give models for quantified sentences; CORE P0 had paraphrased HPS with this false mechanism.
+[73] proved · negative · math/CORE.md §2 G-2.2; review/REVIEW-1-lit-core.md F6
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F011
+[4] OURS
+[177] Thm 2.3 hides restrictions: transparency holds only for fragment codes, classical sequent rules on T-formulas are unsound there, and S_un is just a conservative extension of PA.
+[41] negative · review/REVIEW-1-lit-core.md F5
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F014
+[4] OURS
+[132] Finite solvable systems are already solvable in a finite cyclic group ℤ/n; only infinite systems need the compactness of the circle.
+[41] proved · math/CORE.md §2 Thm 2.4 Remark 2
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F016
+[4] OURS
+[167] The liar-cycle obstruction over ℤ/2 disappears under the coefficient change ℤ/2 → ℤ/4 inside the circle (solutions ±¼): the cohomological content of "the liar gets i".
+[55] proved · math/CORE.md §2, consequence (i) after Thm 2.4
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F018
+[4] OURS
+[111] The circle group logic is MLL-like: exchange and associativity hold, contraction and weakening fail internally.
+[33] proved · math/CORE.md §3 Prop 3.1
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F020
+[4] OURS
+[136] Each single Curry sentence has a circle value by divisibility (x = v(B)/2); the classical Curry derivation fails exactly at contraction.
+[36] proved · math/CORE.md §3 Curry check
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F021
+[4] OURS
+[149] But any language with Curry sentences for both a true and a false consequent is trivial, so "Curry is solvable" holds per sentence, not per language.
+[42] negative · review/REVIEW-1-lit-core.md F12
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F022
+[4] OURS
+[125] Two reflections about different axes compose to a rotation, so any static fragment expressing two reflection axes is trivial.
+[32] proved · math/CORE.md §3 Thm 3.2
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F023
+[4] OURS
+[108] Dead idea: "drop contraction and transparent truth becomes consistent" works on [0,1] but not on the circle.
+[65] negative · math/CORE.md §3 (consequence for D4); WRITEUP.md §10.1
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F024
+[4] OURS
+[140] Dead idea: Conj 3.3 ("static circle gives nothing beyond FOUR") is false: the g-liar with g(x) = ½ − 3x needs a primitive 8th root of unity.
+[98] proved · negative · math/CORE.md §3 Thm 3.3; review/REVIEW-1-lit-core.md F11 (found independently)
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F025
+[4] OURS
+[172] A unary affine fragment has a static model iff the rotation x ↦ x + ½ is not in its generated monoid; values in ℤ/4 iff no map Kx + ½ with K ≡ 1 mod 4; ℚ/ℤ always suffices.
+[32] proved · math/CORE.md §3 Thm 3.4
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F026
+[4] OURS
+[141] Static circle content never needs an irrational point: it is Post-style cyclic-group logic glued along ℚ/ℤ, using divisibility, not topology.
+[59] proved · math/CORE.md §3 reading of Thm 3.3–3.4; §5 verdict
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F027
+[4] OURS
+[190] The "π₁ ≠ 0" (topological) explanation of the obstruction is wrong: ℤ/2 and the 2-sphere also have fixed-point-free involutions; the real obstruction is that a translation by ½ is definable.
+[41] negative · review/REVIEW-1-lit-core.md F2
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F028
+[4] OURS
+[164] Fragments with a genuinely binary T-argument (fusion, linear implication, par) are trivial once a coefficient-1 and another odd-coefficient argument occur together.
+[47] proved · math/CORE.md §3 reading of Thm 3.3–3.4
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F030
+[4] OURS
+[82] With no quantifiers into T, ω-consistency is vacuous for T-formulas: not a result.
+[30] observed · math/CORE.md §4 (a)
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F033
+[4] OURS
+[95] FOUR is the only lattice order on the single axis compatible with reflection and Boolean order.
+[34] proved · math/CORE.md §4 Prop 4.2a
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F036
+[4] OURS
+[144] So a monodromic circle system with a Boolean-output quantifier and McGee's rules is ω-inconsistent (internal/external calculus not yet written).
+[59] proved (sketch, gap marked) · math/CORE.md §4 after Thm 4.4
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F037
+[4] OURS
+[241] Dead idea: O-4 as posed ("the only place left for a new theorem") is ill-posed: Boolean ∀ is discontinuous on Cantor space, so no continuous aggregation Q exists; in the sup topology the condition is empty and compactness is lost. → see F149
+[41] negative · review/REVIEW-1-lit-core.md F1
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F042
+[4] OURS
+[162] For a phase outside {0, ½} the monodromic liar is never designated at any stage, whereas on ℤ/2 it alternates; the difference comes from the phase, not the logic.
+[43] proved · math/CORE.md §5 reading of Thm 5.1
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F043
+[4] OURS
+[98] Thm 5.1 is a one-line recursion and the "free phase" is just revision theory's initial hypothesis.
+[43] negative · review/REVIEW-1-lit-core.md F7.3
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F045
+[4] OURS
+[154] The doubled truth-teller D ≡ T⌜D⌝ ⊗ T⌜D⌝ has the doubling map as revision map on the circle: periodic orbits of every period, dense orbits, entropy log 2.
+[33] proved · math/CORE.md §5 Prop 5.3
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F047
+[4] OURS
+[180] The dynamic separation lives in irrational seeds: every logically forced value is torsion and its orbit is eventually periodic, and the comparison used three different connectives.
+[41] negative · review/REVIEW-1-lit-core.md F7
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F049
+[4] OURS
+[166] Hence changing truth values or the logic cannot remove "misses an arithmetic truth"; only r.e. or soundness can go, so classical logic is not an essential hypothesis.
+[32] proved · math/CORE.md §6 Cor 6.2
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F050
+[4] OURS
+[162] Thm 6.1 swaps Gödel's consistency for the stronger Π₁-soundness, so it is silent on consistent but unsound non-classical S; "settles what matters" was overstated.
+[41] negative · review/REVIEW-1-lit-core.md F8
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F051
+[4] OURS
+[99] Formally, "any logic" in Thm 6.1 means "any r.e. set of sentences": the logic plays no role at all.
+[77] observed · review/REVIEW-1-lit-core.md F8.3; math/CORE.md §6 formal statement
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F052
+[4] OURS
+[122] Syntactic incompleteness (neither φ nor ∼φ provable) survives for any computable "negation", given two-sided Π₁-soundness.
+[32] proved · math/CORE.md §6 Thm 6.3
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F053
+[4] OURS
+[160] Łukasiewicz naive truth is Π₁-sound (given HPS consistency with crisp arithmetic), hence incomplete: its ω-inconsistency does not help on the provability track.
+[32] proved · math/CORE.md §6 Cor 6.4
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F055
+[4] OURS
+[153] Each candidate S either is incomplete (the calculi) or "escapes" only trivially: by proving 0 = 1, or by not being r.e. (semantic consequence relations).
+[32] observed · math/CORE.md §6 table
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F057
+[4] OURS
+[109] Thm 6.1 can be stated in Mathlib alone as a halting-set fact (Level A); the Foundation version reduces to it.
+[43] observed · math/CORE.md §6 formal statement
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F059
+[4] OURS
+[143] Predicted bridge result: the T-free shadow of S_un is a classical r.e. theory, so Foundation's incomplete applies and "S is incomplete anyway".
+[39] opinion · math/CORE.md §6 bridge advice
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F060
+[4] OURS
+[158] The bridge needs Craig's trick (present in pinned Foundation), and if S_un is conservative over PA the shadow is just PA, so the bridge is trivial in content.
+[42] observed · review/REVIEW-1-lit-core.md F19
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F067
+[4] OURS
+[143] The G1 verdict line attacked the proposal's foil: the proposal expected the static liar to fail, and its intended system is the monodromic one.
+[51] negative · opinion · review/REVIEW-1-lit-core.md F3
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F068
+[4] OURS
+[144] No proof system S is actually specified: the rule linking classical arithmetic to the T-part is missing, so the §6 "r.e." column is unsupported.
+[41] negative · review/REVIEW-1-lit-core.md F4
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F069
+[4] OURS
+[114] With group connectives, ℤ/2-valued S_mon is not FS (no ∧ or →), so McGee's hypotheses cannot even be stated there.
+[42] negative · review/REVIEW-1-lit-core.md F13
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F071
+[4] OURS
+[117] "The circle has no lattice order" is overstated: the true fact is that it carries no lattice-ordered-group structure.
+[42] negative · review/REVIEW-1-lit-core.md F17
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F073
+[4] OURS
+[89] On [0,1] every continuous negation extending Boolean ¬ has a fixed point, not only 1 − v.
+[40] proved · review/REVIEW-1-lit-core.md F21
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F074
+[4] OURS
+[102] Prop 2.5's sketch skipped the hard part (NEC soundness at stage 0); later fixed by NEC-depth counting.
+[64] negative · review/REVIEW-1-lit-core.md F22; math/CORE.md Thm 1.3
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F075
+[4] OURS
+[114] CORE cited several works that LITMAP lacked (Fitting, Meyer–Slaney, Casari, Kleene/Post, Scarpellini, AvN papers).
+[42] observed · review/REVIEW-1-lit-core.md F23
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F076
+[4] OURS
+[150] The reviewer's draft Challenge statements (C-0 to C-3, C-5) elaborate on Lean v4.36.0 with Mathlib and Foundation (sorry bodies only; nothing proved).
+[73] lean (type-check only) · review/REVIEW-1-lit-core.md, Challenge proposals
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F077
+[4] OURS
+[184] The obvious diagonal hypothesis "every F : ℕ → TForm has a code decoding to F c" is contradictory, so a Challenge using it would be provable by anything; it must quantify over schemes.
+[54] proved · review/REVIEW-1-lit-core.md silly-case hunt 1
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F078
+[4] OURS
+[146] Overall review verdict: CORE's mathematics is mostly correct, but nearly every theorem is a restatement or trivial (1 fatal, 7 serious, 15 minor).
+[50] opinion · review/REVIEW-1-lit-core.md verdict line
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F080
+[4] OURS
+[142] Full weak point-surjectivity fails for every truth semantics by cardinality alone, so "point-surjectivity is the failing hypothesis" is empty.
+[44] proved · math/LAWVERE.md §1 silly-case check
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F081
+[4] OURS
+[95] The copy map in Lawvere acts on codes, so dropping contraction on T-formulas does not block it.
+[27] proved · math/LAWVERE.md §1
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F082
+[4] OURS
+[131] What decides is the set of expressible endomorphisms of the value object, not the category (Set, Top, sheaves all behave the same).
+[27] proved · math/LAWVERE.md §2
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F084
+[4] OURS
+[161] Dead idea: "a covering or sheaf category where Lawvere provably fails" does not occur; in ℤ-Set the liar has no global section but has one over the double cover.
+[29] negative · math/LAWVERE.md §3
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F085
+[4] OURS
+[164] Gödel's diagonal lemma is Lawvere in the category of syntax and never passes through a truth-value object; Prov is not truth-functional, so rotation cannot reach G.
+[36] proved · math/LAWVERE.md §4 Prop 4.1
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F086
+[4] OURS
+[182] A geometric reading exists after all: base = parameter space of a sentence system, total space = its static valuations; the liar over a truth-teller is z² = w inside CORE's language.
+[46] proved · math/COVER.md Answer to G-1.1, Ex 1.3
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F087
+[4] OURS
+[180] The covering is never branched on the value circle: continuous affine families give locally trivial bundles; a branch point appears only after extending connectives off the circle.
+[46] proved · negative · math/COVER.md §2 Lemma 2.1
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F088
+[4] OURS
+[149] The reflection liar with a parameter is √z, and its deck transformation is the rotation ρ: rotation negation is the monodromy of the reflection liar.
+[33] proved · math/COVER.md §2 Thm 2.2
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F090
+[4] OURS
+[149] The proposal's own liar (rotation negation), the half-liar and every translation liar have no monodromy at all: fibres are empty or the whole circle.
+[44] proved · negative · math/COVER.md §2 Cor 2.5
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F091
+[4] OURS
+[183] The consistent unary fragment has no monodromy; monodromy needs a binary connective, which kills global semantics, so the covering picture holds per sentence system, not per language.
+[45] proved · negative · math/COVER.md §2 Prop 2.6
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F093
+[4] OURS
+[152] Monodromy never replaces inconsistency: the proposal's "monodromy rather than inconsistency" holds only weakly, as a by-product for the reflection liar.
+[44] proved · negative · math/COVER.md §3 Cor 3.2
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F095
+[4] OURS
+[148] Covering monodromy is not revision theory: revision of x = c − x fixes both fibre points, monodromy swaps them; they share only the group element ρ.
+[31] proved · math/COVER.md §5 table
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F097
+[4] OURS
+[151] A brute-force script confirmed the certificate-count formula on 500 random integer matrices and the predicted path-lifting cycles (lengths 2, 3, 4, 2).
+[27] observed · math/COVER.md §0
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F098
+[4] OURS
+[129] Novelty of the covering reading is low: elementary mathematics, new at most as framing, "one section of a write-up, not a paper".
+[40] opinion · math/COVER.md §5 novelty prior
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F099
+[4] OURS
+[148] The plan collapsed the proposal's branched-cover picture into a ℤ-indexed sequence, so the restatement verdict was partly built into the definition.
+[35] opinion · rethink/RETHINK-1.md §1.3
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F100
+[4] OURS
+[127] The live question has shifted from "does S¹ escape Gödel" to "what does the topology of the truth value add to self-reference".
+[52] opinion · rethink/RETHINK-1.md §1.2; WRITEUP.md §1.3
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F101
+[4] OURS
+[121] The provability track is already answered, so Lean effort aimed at it (the Foundation bridge) is the lowest-value target.
+[35] opinion · rethink/RETHINK-1.md §2.2
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F102
+[4] OURS
+[126] Process outweighed the math at P0: seven parallel sessions and four drifting status documents for a handful of short theorems.
+[35] opinion · rethink/RETHINK-1.md §3.2
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F104
+[4] OURS
+[144] "Statement author is not the prover" is weak independence when both are the same model family; brute-force checks give a different failure mode.
+[35] opinion · rethink/RETHINK-1.md §3.2
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F105
+[4] OURS
+[77] The user closed the provability track on 2026-12-08 as "answered: no escape".
+[37] observed (decision) · WRITEUP.md §1.3
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F115
+[4] OURS
+[155] Dead idea W5: changing the semantics alone cannot escape incompleteness (completeness theorem); only changing the logic could, and Thm 6.1 closes that too.
+[51] negative · ledger/LEDGER.md W5, D5; math/CORE.md §6
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F116
+[4] OURS
+[113] Dead idea W4: the liar and the Gödel sentence are the same phenomenon. G is true but unprovable, not paradoxical.
+[42] negative · ledger/LEDGER.md W4; PLAN.md W4
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F117
+[4] OURS
+[131] Dead idea W6: Tarski's decidability of the complex field does not support escaping incompleteness, because ℕ is not definable in ℂ.
+[30] negative · ledger/LEDGER.md W6
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F118
+[4] OURS
+[143] Dead idea W7: a non-classical escape is not new (intuitionistic HA is incomplete; Grishin, Field, Zardini already give consistent naive truth).
+[30] negative · ledger/LEDGER.md W7
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F119
+[4] OURS
+[153] no_static_liar (v ≠ −v on the unit circle) only says −1 has no fixed point; true for every nonzero complex v, so it has no content beyond a sanity check.
+[30] negative · ledger/LEDGER.md W1
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F120
+[4] OURS
+[135] "S fails Gödel hypothesis H" risks being a Lean type mismatch, since Foundation's theorem types only for classical arithmetic theories.
+[29] opinion · ledger/LEDGER.md W8
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F121
+[4] OURS
+[144] "Sound for some proof system" has no content on its own (every semantics is sound for the empty system); S must contain Q and close under rules.
+[30] observed · ledger/LEDGER.md W9
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F122
+[4] OURS
+[147] Foundation's Gödel hypotheses (Δ₁, contains R₀, Σ₁-sound) are sufficient, not necessary: failing one does not show an escape (test against Rosser).
+[30] observed · ledger/LEDGER.md G1
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F123
+[4] OURS
+[213] The proposal's starter theorems (no_bool_liar, no_static_liar, its Circle version, liar_revision_step) compile on Lean v4.36.0 first try, with no sorry and axioms within the standard three; no_bool_liar uses none.
+[55] lean · lean/README.md; lean/GodelMonodromy/Starter.lean
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F124
+[4] OURS
+[122] Foundation builds from source on the pinned toolchain and incomplete is available; setup costs about 11 GB and 24 minutes.
+[25] observed · lean/README.md
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F125
+[4] OURS
+[102] G0 go criteria are met: the starter compiles, and no prior circle-valued or monodromy truth was found.
+[24] observed · HANDOFF.md §1
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F126
+[4] OURS
+[97] The plan's prior: the realistic outcome is a clarifying, mostly negative, machine-checked result.
+[42] opinion · PLAN.md (key result, HANDOFF §2)
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F135
+[4] OURS
+[158] The project's Lean loop (158 s lake build through the shell) is the largest tooling gap; lean-lsp-mcp would give goal states and search (needs the user's OK).
+[34] opinion · research/TOOLS.md §4, §5
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F142
+[4] OURS
+[243] The project's pinned Mathlib already has Mahler measure, Northcott, Kronecker's theorem, house, Siegel's lemma, Jensen's formula and the Riemann mapping theorem, but nothing on logarithmic capacity, transfinite diameter or Hankel determinants.
+[53] observed · explore/TARGETS-1.md Top 3 #1 (local grep)
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F144
+[4] OURS
+[159] The Dobrowolski bound toward Lehmer appears unformalized and is reachable on existing Mathlib pieces (odds ~50–60%), but is notable mainly as a stepping stone.
+[39] opinion · explore/TARGETS-1.md Top 3 #3
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F147
+[4] OURS
+[172] Famous open problems (Lehmer's conjecture, MLC) and easy Erdős/OEIS problems are rejected as targets: labs sweep the first, the second no longer draw attention in Dec 2026.
+[60] opinion · negative · explore/TARGETS-1.md list #10, #11, #15
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F148
+[4] OURS
+[189] If the product topology is used, a continuous quantifier on the circle that is invariant under finite permutations is constant, with no Boolean condition needed (stronger than REVIEW-1 F1).
+[31] proved · math/O4.md §1 Thm 1(b)
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F149
+[4] OURS
+[240] Corrects F037: in the sup metric the Boolean condition is not empty and continuity does give leverage (it pins Q under a Lipschitz bound, and lifting makes Brouwer and Sine–Soardi apply); REVIEW-1 F1 is right only for the residual case U-1.
+[53] proved · negative · math/O4.md §0 "Where F1 is wrong"
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F151
+[4] OURS
+[202] Hence no continuous symmetric circle quantifier is idempotent or rotation-equivariant: vacuous quantification (∀y A ≡ A) fails, and no quantifier commutes with the monodromy/deck action of CORE Thm 5.1.
+[30] proved · math/O4.md §2 Cor 2.1
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F152
+[4] OURS
+[187] Theorem 2 needs full symmetry: with invariance under finitely supported permutations only, an ultrafilter limit gives an idempotent, homomorphic (and a Boolean variant exists) quantifier.
+[33] proved · math/O4.md §2 Remark 2.2
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F153
+[4] OURS
+[204] Finite systems are always solvable: with reflection negation and a uniformly continuous symmetric Q, every finitely referential system of T-sentences has a static circle valuation (Brouwer after lifting).
+[28] proved · math/O4.md §3 Thm 3
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F154
+[4] OURS
+[179] So every single diagonal sentence over negation, T and Q has a static value, and CORE Prop 4.1's Field-style revenge is an artifact of the discontinuous Boolean-output quantifier.
+[30] proved · math/O4.md §3 Cor 3.1
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F155
+[4] OURS
+[236] Rigidity: a nonexpansive admissible quantifier puts every quantified sentence in one half-circle, and if a false instance makes ∀ false it is exactly sup of the distances to true, the Kleene/Łukasiewicz quantifier on the falsity shadow.
+[28] proved · math/O4.md §4 Thm 4
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F156
+[4] OURS
+[97] Without the absorbing axiom the nonexpansive quantifier is not unique (the counterexample Q_low).
+[33] proved · math/O4.md §4 Remark 4.1
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F161
+[4] OURS
+[201] With the canonical quantifier and all fusion powers, the sentence β ≡ ¬∀k T(a(k)) has no static value (parity of denominators plus Kronecker density), although the quantifier-free fragment has a model.
+[31] proved · math/O4.md §6 Thm 6(b)
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F162
+[4] OURS
+[136] Criterion: β has a static value iff for some odd q the quantifier's value c_q on the q-th roots equals r/2q with r odd and coprime to q.
+[31] proved · math/O4.md §6 Thm 6(c)
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F163
+[4] OURS
+[271] Bacon's language with the group conditional is trivial before any quantifier; on the unary fragment his sentence is β, so the canonical quantifier fails Bacon's test, but by arithmetic wrap-around, not by Bacon's weakening step; a proof-theoretic derivation is unsettled.
+[52] proved · negative · math/O4.md §6 Test against Bacon
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F164
+[4] OURS
+[232] With doubling only, every ∀ / ¬∀ diagonal sentence has a value (one of 0, 1/6, 1/4, 1/3, 1/2 solves it): on the circle the HPS mechanism needs all multiples or an expanding quantifier, not one expanding connective as in Łukasiewicz.
+[31] proved · math/O4.md §6 Contrast
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F166
+[4] OURS
+[239] Residual unknowns: U-1 (does a uniformly continuous, absorbing, non-nonexpansive Q not of Thm 6(a) shape have an ω-model? the ℓ∞ cube lacks the fixed-point property) and U-2 (revenge for the canonical quantifier with finitely many powers).
+[31] observed (open) · math/O4.md §7
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F167
+[4] OURS
+[150] O4's results are semantic only (no proof calculus for Q), rest on unread Sine–Soardi for Thm 5, and nothing is machine-checked or touches the P-track.
+[53] observed · math/O4.md §7 explicit gaps G-O4.1, G-O4.2
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F171
+[4] OURS
+[192] Numerics: attractor periods 1, 1, 2, 2, 2, 4, 8, 32, chaos for p from 0.5 to 1.42; bisection finds 1→2 at p ≈ 0.749 and 2→4 at p ≈ 1.2496; the cascade lies at p > 1, outside the probabilities.
+[40] observed · explore/EXPLORE-1.md §1 table
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F174
+[4] OURS
+[223] Disk picture: multiplication on the closed unit disk splits into the product t-norm on the modulus and the group logic on the phase; the rotation liar's only solution is the centre 0 (a picture, not a theorem with content).
+[45] proved · explore/EXPLORE-1.md §1 Disk picture
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F177
+[4] OURS
+[210] Branch points of the doubled and tripled liar lie at negative p, and the positive monotone one-sentence formulas tried had saddle-nodes on the boundary p = 1; which formulas have in-range branch points is open.
+[41] observed (open) · explore/EXPLORE-1.md §2
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F178
+[4] OURS
+[215] Slogan and answer to G-1.1: the phase gives deck groups, the modulus gives branch points; the branched cover the proposal pictured comes from the modulus direction, the circle gives only the unbranched abelian part.
+[52] opinion · explore/EXPLORE-1.md §2 "Why this matters"
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F181
+[4] OURS
+[212] Checks: brute-force periodic counts match the determinant formula (Fibonacci liar 1, 1, 4, 5, 11, 16; cat map 1, 5, 16, 45, 121, 320), and the Fibonacci liar's Lyapunov exponent 0.481131 matches log φ = 0.481212.
+[41] observed · explore/EXPLORE-1.md §3 checks
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F182
+[4] OURS
+[209] Minimum Mahler measure over characteristic polynomials with coefficients in {−1, 0, 1}: φ (2 sentences), plastic 1.3247 (3–7), 1.2806 (8–9), Lehmer's 1.17628 (10); the zero-entropy share is 88 of 39 366 at 10.
+[40] observed · explore/EXPLORE-1.md §3 table
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F183
+[4] OURS
+[133] The periodic-cycle count (determinant of I − Kᵖ) is proposed as a clean, non-trivial, finite Lean target, better than no_static_liar.
+[45] opinion · explore/EXPLORE-1.md §3 Lean target
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F184
+[4] OURS
+[185] Quantum truth object (rays in ℂ², negation = Pauli X): every unitary has an eigenray, so the liar has the static value |+⟩ and Lawvere's obstruction never bites for unitary connectives.
+[43] proved (textbook) · explore/EXPLORE-1.md §4
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F185
+[4] OURS
+[264] Transporting the liar's value round a loop of negations N(θ, φ) gives Berry phase π(1 − cos θ) (numerics match): the first non-torsion circle value forced by geometry rather than chosen as a seed; its logical content is speculative and the literature is unchecked.
+[50] observed · opinion · explore/EXPLORE-1.md §4 table
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F186
+[4] OURS
+[137] The doubling sentence seeded at 1/q has revision period ord_q(2); infinitely many q with maximal period is Artin's conjecture for base 2.
+[43] proved (standard) · explore/EXPLORE-1.md §5
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F187
+[4] OURS
+[155] The doubling sentence's designation history is the binary expansion of its seed, so every 0/1 history occurs, the halting set's at one non-computable seed.
+[43] proved (standard) · explore/EXPLORE-1.md §5
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F188
+[4] OURS
+[172] Dead idea: extending the connectives multilinearly over ℂ gives nothing, since Brouwer on [0,1]ⁿ already gives a real fixed point (probabilistic truth / Deutsch CTC again).
+[34] negative · explore/EXPLORE-1.md §6
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F189
+[4] OURS
+[139] Dead idea: Yablo on the circle; without quantifiers affine Yablo is always solvable, and the paradox needs a ∀ the circle cannot aggregate.
+[34] negative · explore/EXPLORE-1.md §6
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F190
+[4] OURS
+[131] EXPLORE-1 also re-killed half-negation, O-4 with a continuous Q, and any P-track escape, adding nothing beyond F072, F037 and F049.
+[34] negative · explore/EXPLORE-1.md §6
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F191
+[4] OURS
+[248] Suggested goal: stop asking what the circle adds and ask what self-reference looks like in the complex plane (phase: deck groups and entropy; modulus: branch points, Galois monodromy, Mandelbrot), checking each against the fuzzy-paradox literature.
+[52] opinion · explore/EXPLORE-1.md "Suggested goal line"
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F192
+[4] OURS
+[246] Independent-copies semantics is not probability semantics (P(σ∧σ)=P(σ)); it is ŁΠ strong conjunction or a mean-field polling revision, and the Mandelbrot picture exists only because it drops contraction (idempotent readings give the affine liar).
+[64] opinion · proved · explore/MANDELBROT-LIAR.md Verdict, semantics
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F194
+[4] OURS
+[136] EXPLORE-1 table entry p = 0.75 "chaos/long" is a script artifact: the orbit converges to 2/3 at rate about 0.94/√n (neutral multiplier).
+[51] observed · negative · explore/MANDELBROT-LIAR.md §1
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F195
+[4] OURS
+[172] In product semantics every Boolean revision cycle has an integer multiplier (signed pivotal count), so it is superattracting, neutral or repelling, never merely attracting.
+[45] proved · explore/MANDELBROT-LIAR.md §2 Prop C
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F196
+[4] OURS
+[189] The plain liar 1 − x is neutral (a continuum of 2-cycles), while the doubled liar 1 − x² makes the Boolean oscillation superattracting: redundancy is what selects the classical oscillation.
+[45] proved · explore/MANDELBROT-LIAR.md §2 Prop C
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F200
+[4] OURS
+[170] The natural iff version of that criterion holds for all monotone F with ≤ 4 occurrences but fails at 5: x₁ ∨ x₂ ∨ Maj(x₃,x₄,x₅) has an in-range branch point at a ≈ 0.467.
+[60] observed · proved · negative · explore/MANDELBROT-LIAR.md §4
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F202
+[4] OURS
+[219] EXPLORE-1's claim that CORE Prop 5.3 is the product truth-teller restricted to its Julia set holds only for negation-free sentences: product negation 1 − z does not preserve the circle, the project's negation is z ↦ −z.
+[40] negative · explore/MANDELBROT-LIAR.md §1
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F203
+[4] OURS
+[147] Two-occurrence monotone formulas have no in-range branch point; the OR case is a transcritical crossing with trivial monodromy, not a branch point.
+[42] proved · explore/MANDELBROT-LIAR.md §1, §4
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F204
+[4] OURS
+[159] Verdict on EXPLORE-1 directions 1–2: no new mathematics; at most a new dictionary (pending prior art); interest about 2/10 for dynamicists, 3/10 for logicians.
+[44] opinion · explore/MANDELBROT-LIAR.md Verdict
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F205
+[4] OURS
+[267] Every integer matrix K and every constant vector c in {0, ½}ⁿ is the revision map of some finite closed sentence system (negative coefficients via ⊸ 𝟏 or ¬ ⊗ ⊥), and no other constants occur, so every monic integer polynomial is a system's characteristic polynomial.
+[48] proved · explore/LEHMER-PARADOX.md §1.1 Prop 1.1
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F206
+[4] OURS
+[244] Corrects F179: the count of det(I − Kᵖ) in absolute value is the number of valuations of period dividing p, not of p-cycles; static counts concern the finite subsystem only, since the full static language with ⊗ and ⊥ is trivial (CORE Thm 2.1).
+[56] proved · negative · explore/LEHMER-PARADOX.md §1.2 D1–D2
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F207
+[4] OURS
+[229] Corrects F179: zero entropy (P cyclotomic) does not mean every orbit is eventually periodic (K = [[1,1],[0,1]] is a zero-entropy skew rotation); for c = 0 the latter holds exactly when the minimal polynomial divides z^a(z^p − 1).
+[54] proved · negative · explore/LEHMER-PARADOX.md §1.2 D4′
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F209
+[4] OURS
+[125] EXPLORE-1's "Fibonacci liar" has no negation and a unique static valuation (all true): it is a truth-teller pair, not a liar.
+[41] negative · explore/LEHMER-PARADOX.md §1.2
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F211
+[4] OURS
+[131] The odd-period ban is special to the affine fragment: with ∧, Boolean revision can realise a paradox whose only cycle has length 3.
+[44] proved · explore/LEHMER-PARADOX.md §3 item 1
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F213
+[4] OURS
+[197] The fewest T-occurrences in a 10-sentence system with characteristic polynomial Lehmer's is exactly 13 (cycle-cover lower bound plus an explicit system with reference cycles of lengths 1, 3, 5, 6).
+[48] proved · observed · explore/LEHMER-PARADOX.md §2
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F214
+[4] OURS
+[231] Reading off that system's cycles gives Lehmer's polynomial = (z+1)(z³−1)(z⁶−1) − z⁵ (identity checked in Lean; the 10×10 charpoly only by exact computation and by hand); probably known among Salem-number constructions, not checked.
+[86] lean · observed · explore/LEHMER-PARADOX.md §2; lean/GodelMonodromy/LehmerParadox.lean
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F217
+[4] OURS
+[149] A naive Lean proof of the 10×10 characteristic polynomial by Laplace expansion fails (recursion limit); a cycle-cover or block lemma would be needed.
+[39] negative · explore/LEHMER-PARADOX.md §4
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F218
+[4] OURS
+[237] Verdict on direction 3: the Lehmer dictionary is toral dynamics relabelled (interest 2/10 for number theorists); the hidden-liar theorem is the only new statement about paradoxes (3/10 for logicians, revision-period prior art unchecked).
+[43] opinion · explore/LEHMER-PARADOX.md Verdict
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F219
+[4] OURS
+[275] An independent recheck (lake env lean on a copy with #print axioms appended) confirms that ProductLiar.lean compiles on Lean v4.36.0 and that conj, below_threshold, above_threshold, classical_liar_low and classical_liar_high use only propext, Classical.choice and Quot.sound.
+[46] lean · paper/main.tex §6.1 Verification record
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F220
+[4] OURS
+[172] The in-progress file LehmerParadox.lean also compiled with exit code 0 when checked on 2026-12-08 (its axioms were not printed, and it is not used in the paper). → see F224
+[64] lean (compile only) · paper/main.tex §7 What was machine-checked
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F221
+[4] OURS
+[317] Framing verdict for a paper: the material supports only a modest report (a map of restatements, the O4 quantifier theorems, a machine-checked product liar and a method record); "escape from Gödel", "liar in the Mandelbrot set", "Lehmer is about paradoxes" and "first Dimitrov formalization" were rejected as framings.
+[40] opinion · paper/main.tex Note on framing
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F222
+[4] OURS
+[198] The O4 quantifier theorems, the best candidates for new mathematics, have had no adversarial review and no machine check, and their novelty against infinite-population aggregation results is unread.
+[44] observed · paper/main.tex §5 and Limitations
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F223
+[4] OURS
+[170] No LaTeX toolchain is installed on this machine, so the paper draft was checked only by script (braces, environments, references, citation keys) and by eye, not compiled.
+[32] observed · paper/main.tex header
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F224
+[4] OURS
+[280] Corrects F220: once explore/LEHMER-PARADOX.md appeared, the paper does use LehmerParadox.lean (hidden-liar theorem, one direction, and the Lehmer identity), and an axiom print confirms no_odd_period, no_static and lehmer_identity use only propext, Classical.choice and Quot.sound.
+[26] lean · paper/main.tex §4.1
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F228
+[4] OURS
+[273] The public GRH Lean proof states non-vanishing for Mathlib's own DirichletCharacter.LFunction, so the unsolved Petrow–Young Weyl-bound Annals problem reduces to formalizing GRH implies Lindelöf plus a port to Lean 4.37; this is the new top target (odds ~30–40%). → see F233
+[50] observed · opinion · explore/TARGETS-2.md Top 3 #1
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F229
+[4] OURS
+[129] The public Dimitrov Lean proof contains the Arnold–Smyth mod-4 congruence but neither Smyth's 1971 bound nor Dobrowolski's bound.
+[34] observed · explore/TARGETS-2.md §2
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F230
+[4] OURS
+[195] Improving Dimitrov's general constant toward Boyd's conjecture (Pritsker did only the reciprocal case) is an off-benchmark open target that can reuse the public Dimitrov Lean code (odds ~10–20%).
+[39] opinion · explore/TARGETS-2.md Top 3 #2
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F231
+[4] OURS
+[221] With certified Dirichlet GRH, an unconditional Lean proof of Ankeny/Bach (deterministic Miller test) is an off-benchmark target (odds ~20–30%); Artin's conjecture is not reachable because it needs Dedekind GRH. → see F236
+[39] opinion · explore/TARGETS-2.md Top 3 #3
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F235
+[4] OURS
+[194] lean-eval's stacks configuration uses Lean v4.35.0 with Mathlib 56a00585, exactly grh-lean's pin, so grh-lean could likely be inlined into a submission without porting (unconfirmed until built).
+[41] observed · explore/WEYL-FEASIBILITY.md §3
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F237
+[4] OURS
+[157] This PC has 16 logical CPUs, 31.6 GB RAM and no WSL distribution: enough to build grh-lean, not enough to run lean-eval's comparator (Linux sandbox, ~64 GB).
+[41] observed · explore/WEYL-FEASIBILITY.md §5
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F238
+[4] OURS
+[212] lean-eval rules neither allow nor forbid reusing others' Apache-2.0 proofs, but accepted entries openly do (an attributed Dimitrov adaptation), and the trusted lakefile cannot raise the stack size grh-lean needs.
+[41] observed · explore/WEYL-FEASIBILITY.md §3
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F239
+[4] OURS
+[248] The paper draft is now typeset without LaTeX: paper/build-html.js renders main.tex and refs.bib to HTML with all 597 formulas as inline SVG (MathJax), and the board page "6 · Research paper draft" shows it; the maths was checked on the live canvas.
+[77] observed · paper/build-html.js; paper/paper.html; board project/Paper.dc.html
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F240
+[4] OURS
+[150] The design canvas caps a frame at 8000 px, so a long document shows only its first part on the canvas and must be read in Play view, where it scrolls.
+[88] observed · board project/canvas.json (Paper.dc.html entry); live canvas check 2026-12-08
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F241
+[4] OURS
+[193] lean/README.md and tooling/ADOPTION.md point to lean/RUNLOG.md for the comparator and lake check runs, but the file does not exist, so the lake check --paranoid result is not recorded anywhere.
+[70] observed · negative · lean/ (file listing); tooling/ADOPTION.md item 1
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F247
+[4] OURS
+[302] WLOG α is a unit (else c ≥ log 2), so √(P₂P₄) is integral at 0 too and Robinson's criterion applies without reciprocity; but for inversion-symmetric cut sets the weighted constant equals capacity, and arc pairings lose to the hedgehog, so Pritsker's weighting gives no visible gain in the general case.
+[58] proved · negative · explore/DIMITROV-CONSTANT.md Verdict 4
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F248
+[4] OURS
+[193] Falsification scans: reciprocal non-cyclotomic polynomials (small coefficients, degree ≤ 16) have n·log(house) ≥ 1.184; non-reciprocal ones reach 0.42180 (x¹² − x⁸ + 1), matching Boyd's 0.4217.
+[42] observed · explore/DIMITROV-CONSTANT.md §3
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F249
+[4] OURS
+[145] Using prime 3 or √(P₁P₂) in Dimitrov's function is worse (c ≈ 0.107, or impossible via a 2-adic radius ½), so P₂P₄ is the right auxiliary choice.
+[51] proved · negative · explore/DIMITROV-CONSTANT.md §1
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F251
+[4] OURS
+[195] Verdict on TARGETS-2 target 2: not killed; a concrete gap exists, but every gain needs a new Dubinin-type extremal capacity inequality (first check Dubinin's book and Akhmedzyanova–Dubinin 1999).
+[46] opinion · explore/DIMITROV-CONSTANT.md Verdict
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F257
+[4] OURS
+[103] DIMITROV-CONSTANT side remark that Salem numbers have n·log λ of about 1.6 or more has no source found.
+[36] negative · explore/PRIOR-ART-2.md Q3
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F258
+[4] OURS
+[252] Conjecture A (two-length hedgehog bound) is equivalent to a two-group Konyagin–Lev inequality: for 2n weighted points on the circle (weights summing to 2n), the maxima of the weighted product over any n arcs and over the other n arcs sum to at least 4.
+[60] proved · observed · explore/TWO-LENGTH-PROOF.md §1 Lemma 1.4
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F259
+[4] OURS
+[144] Conjecture A holds for n = 1 (two spikes at any angle have transfinite diameter at most (a+b)/4), by a 1-Lipschitz map from the segment [−b, a].
+[45] proved · explore/TWO-LENGTH-PROOF.md §2 Thm 1
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F260
+[4] OURS
+[227] Conjecture A holds whenever the 2n spike directions form a regular 2n-gon, for any choice of which n spikes are long, and more generally whenever a "profile path" exists, via Dubinin's dissymmetrization of the alternating star.
+[48] proved · explore/TWO-LENGTH-PROOF.md §4 Thms 3–4
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F262
+[4] OURS
+[154] Axis polarizations of the alternating star reach only the alternating and fully clustered assignments on the regular 2n-gon (2n + 1 of C(2n, n), n = 2…7).
+[84] observed · negative · explore/TWO-LENGTH-PROOF.md §6; explore/twolength-polar-bfs.js
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F263
+[4] OURS
+[203] Near-regular alternating perturbations stay below the two-length bound numerically (n = 2: 0.60982 and 0.60643 vs 0.61033), but no available tool (dissymmetrization, polarization, contraction) proves it.
+[41] observed · explore/TWO-LENGTH-PROOF.md §5
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F264
+[4] OURS
+[187] Verdict of the proof attempt: Conjecture A is not proved and no improvement of Dimitrov's constant is proved; the missing step is a comparison that lets short rays slide toward long rays.
+[56] negative · opinion · explore/TWO-LENGTH-PROOF.md Verdict
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F265
+[4] OURS
+[226] The circle inequality (S_n) of TWO-LENGTH-PROOF §1 is a correct equivalent of Conjecture A, and in the form "at most n arcs with maximum ≤ x, the rest ≤ √x" it covers Dimitrov's hedgehogs with coinciding or overlapping spikes.
+[39] proved · explore/SN-ATTEMPT.md §1.1–1.2
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F266
+[4] OURS
+[259] With equal gaps the circle inequality becomes a statement about monic polynomials with all roots on the circle (max over n root-arcs plus max over the other n is at least 4), which is exactly TWO-LENGTH-PROOF Theorem 3; all difficulty lies in unequal weights.
+[35] proved · explore/SN-ATTEMPT.md §1.3
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F267
+[4] OURS
+[209] Conjecture A for n′ spikes of each length implies it for every configuration of n spikes with n/n′-fold rotational symmetry (pull back by z ↦ z^{n/n′}); with n′ = 1 every Z_n-symmetric configuration is proved.
+[41] proved · explore/SN-ATTEMPT.md §1.4, §5.1
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F268
+[4] OURS
+[240] Numerically the alternating star is a strict local maximum of capacity at fixed lengths: the Hessian in the angular gaps is negative definite for n = 2…6, b ∈ {0.5, 0.9}, with n soft modes at b = 0.5 shrinking about threefold per step in n.
+[60] observed · explore/SN-ATTEMPT.md §5.2; explore/sn-hessian.js
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F274
+[4] OURS
+[248] Outsider check of SN-ATTEMPT-PRELIM.md: its reduction (S_n) ⇔ M₍₁₎ + M₍ₙ₊₁₎ ≥ 4, the chart converse, the symmetric-configuration proposition and its Hessian numerics all hold; its own sn-hessian.js was accidentally overwritten and is lost (no git).
+[47] observed · negative · explore/SN-ATTEMPT.md §6b
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F275
+[4] OURS
+[253] The sharp circle inequality (S_n) (equivalently Conjecture A) is still open: Theorem J loses near the alternating star because it charges the shorter arcs against a level only the longer ones reach (it proves α+β ≥ 3.85 where 4 is wanted at β/α = 0.64).
+[39] negative · explore/SN-ATTEMPT.md §4, §6
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F276
+[4] OURS
+[359] Second independent re-derivation (paper session) of Theorem J, its two-length corollary, Theorem D (0.211427), Theorem R (0.378072) and Corollary G (log θ₀ = 0.281200): every step holds; an independent script reproduces m(1) = π log 2, x* = 2.3296276, x_r* = 4.5370987 and finds no violation of (J) on 3000 random configurations (n ≤ 6). Still no human check.
+[83] proved · observed · paper/main.tex §5; paper/numerics/thmJ-check.js, thmJ-check.log
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F277
+[4] OURS
+[313] explore/DIMITROV-CONSTANT-CHECK.md still contains unfilled placeholders (__WORST__, __TABLE__, __RUNTIME__), so its "n ≤ 6 to machine precision" counterexample search is not recorded in the file; a re-run of its script reproduces n ≤ 3 (excess over the Conjecture A bound ≤ 7·10⁻¹³, always the alternating order).
+[88] observed · negative · paper/main.tex Note (1), §9 (N3); paper/numerics/check-sc-full.log
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F278
+[4] OURS
+[203] The rotation reduction (Conjecture A for n/m implies it for z ↦ e^{2πi/m}z-invariant configurations) needs a relabelling step when spikes coincide or long spikes are short; with it the proof is complete.
+[45] proved · paper/main.tex Prop 7.3 and Note (3)
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F279
+[4] OURS
+[227] Direct Nelder–Mead minimisation of h₍₁₎ + h₍ₙ₊₁₎ in the circle chart reaches the infimum 4 for n = 1, 2 but stalls above 4 for n ≥ 3 (4.008 at n = 3, 4.068 at n = 4), so it is weak evidence beyond n = 2; no value below 4 found.
+[77] observed · paper/main.tex §9 (N2); paper/numerics/sn-direct.js, sn-direct.log
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F280
+[4] OURS
+[323] The paper draft was rebuilt around Dimitrov's constant: main theorem n·log house ≥ log θ₀ (via Theorem J and Smyth), the two-length conjecture with proved cases and the dissymmetrization obstruction as second half; the Gödel and circle-valued-truth material was moved out (old draft kept as paper/main-v1-godel-report.tex).
+[30] observed · paper/main.tex Note
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F281
+[4] OURS
+[416] Flags F227 for re-rating: F227 (a count of outside Lean benchmark proofs, kind observed) is rated S1 I2, but the “Where we stand” summary at the top of this file says nothing of ours reaches I2; F227 is a fact about other people’s work, so either tag it external or lower its I. The same summary is also out of date since F271 and F273 (proved, S1 I2), and the numbers F265–F268 are each used for two different rows.
+[123] observed · board/gen3/README.md (Findings frame build); FINDINGS.md rows F227, F265–F268, F271, F273 and the Scales summary
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F003
+[26] OURS · RESTATES KNOWN WORK
+[185] Group connectives on ℤ/2 give only Post's affine clone L (no ∧); on the circle every T-formula is an integer-affine map, and there is no ∧, ∨ or ∀ on T-formulas (the "aggregation gap").
+[63] proved · restatement (Post clone L) · math/CORE.md §1.2 Obs 1.2
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F004
+[26] OURS · RESTATES KNOWN WORK
+[150] The proposal's "monodromic valuation", read literally, is a revision sequence with values in K: the restatement worry W2 is built into the definition.
+[69] observed · restatement (Gupta–Belnap, Herzberger) · math/CORE.md §1.3
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F005
+[26] OURS · RESTATES KNOWN WORK
+[150] The monodromic system S_mon is sound from stage 1 + (number of NEC uses), hence consistent, for every value space K; nothing about the circle is used.
+[66] proved · restatement (Halbach 1994 FS) · math/CORE.md §1.4 Thm 1.3
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F006
+[26] OURS · RESTATES KNOWN WORK
+[154] The proposal's intended system (static circle values, rotation negation, transparent truth) is trivial: the rotation liar needs x = x + ½, so it proves ⊥.
+[78] proved · restatement (Post cyclic negation, Lawvere) · math/CORE.md §2 Thm 2.1
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F010
+[26] OURS · RESTATES KNOWN WORK
+[119] The unary reflection fragment S_un has a static model over ℕ, giving the liar the value i (¼): consistent, contains PA.
+[87] proved · restatement (Kripke least fixed point, Kauffman's i) · math/CORE.md §2 Thm 2.3
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F012
+[26] OURS · RESTATES KNOWN WORK
+[187] Exact solvability criterion: an affine sentence system has a static circle valuation iff every integer row relation y with yM = 0 kills the constants (Smith normal form plus compactness).
+[67] proved · restatement (Pontryagin duality) · math/CORE.md §2 Thm 2.4
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F013
+[26] OURS · RESTATES KNOWN WORK
+[122] The criterion is a two-line consequence of injectivity of divisible groups (Baer) and holds over ℚ/ℤ, without compactness.
+[62] restatement (Baer criterion) · review/REVIEW-1-lit-core.md F18
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F017
+[26] OURS · RESTATES KNOWN WORK
+[141] In S_mon the rotation liar's T-biconditional has value ½ at every stage of every sequence, so naive truth is given up, as in revision theory.
+[64] proved · restatement (revision theory) · math/CORE.md §2 Thm 2.5
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F029
+[26] OURS · RESTATES KNOWN WORK
+[122] Monodromic Curry sentences have revision period at most 2: revision blocks Curry by instability, not by a structural rule.
+[70] proved · restatement (Gupta–Belnap) · math/CORE.md §3 Monodromic Curry
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F031
+[26] OURS · RESTATES KNOWN WORK
+[89] A Boolean-output quantifier on the circle admits a revenge sentence with no static value.
+[77] proved · restatement (Field's determinacy revenge) · math/CORE.md §4 Prop 4.1
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F032
+[26] OURS · RESTATES KNOWN WORK
+[137] On the single axis {1, −1, i, −i} with reflection, the logic is Belnap–Dunn FOUR relabelled; Kripke/Visser gives an ω-consistent ℕ-model.
+[71] restatement (Belnap–Dunn, Visser 1984) · math/CORE.md §4 (c), Prop† 4.2
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F034
+[26] OURS · RESTATES KNOWN WORK
+[82] With only 0 designated, that logic is strong Kleene / Exactly True Logic, not FDE.
+[70] restatement (Pietz–Rivieccio ETL, K3) · review/REVIEW-1-lit-core.md F9
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F041
+[26] OURS · RESTATES KNOWN WORK
+[141] The monodromic rotation liar is exactly period-2 revision plus a free phase θ; the circle contributes only the revision index (W2 confirmed).
+[78] proved · restatement (Gupta–Belnap, Kauffman–Varela) · math/CORE.md §5 Thm 5.1
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F044
+[26] OURS · RESTATES KNOWN WORK
+[132] The reflection liar has a static circle value (±i) and none on ℤ/2, but [0,1] also solves it (½): stronger than ℤ/2, not than [0,1].
+[62] proved · restatement (Kleene, FOUR) · math/CORE.md §5 Prop 5.2
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F046
+[26] OURS · RESTATES KNOWN WORK
+[123] Doubling on the circle is a 2:1 lift of the tent map (Grim's Chaotic Liar) through the distance shadow d(θ) = 2·dist(θ, 0).
+[70] proved · restatement (Mar–Grim, Grim 1993) · math/CORE.md §5 Prop 5.3a
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F048
+[26] OURS · RESTATES KNOWN WORK
+[120] Any r.e., Π₁-sound S, in any logic, misses a true Π₁ sentence; no diagonal lemma, Q, negation or structural rule needed.
+[61] proved · restatement (Kleene, Post) · math/CORE.md §6 Thm 6.1
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F054
+[26] OURS · RESTATES KNOWN WORK
+[99] Priest-style paraconsistent arithmetic fails two-sided soundness, so Thm 6.3 says nothing about it.
+[61] observed · restatement (Priest) · math/CORE.md §6 Thm 6.3 (d)
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F058
+[26] OURS · RESTATES KNOWN WORK
+[148] On the truth track the hypothesis that fails for Tarski is classical logic on T-formulas, available on the circle only for the single-axis fragment.
+[82] restatement (Kripke, Field, Łukasiewicz) · math/CORE.md §6 truth-track counterpart
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F072
+[26] OURS · RESTATES KNOWN WORK
+[101] Half-negation (rotation by ¼) has no static liar value and period-4 revision: a ℤ/4 Post restatement.
+[65] restatement (Post cyclic logic) · review/REVIEW-1-lit-core.md F20
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F079
+[26] OURS · RESTATES KNOWN WORK
+[163] Lawvere's theorem applies to static circle truth; its contrapositive is exactly Thm 2.1. What fails is the existence of the valuation, not a hypothesis of Lawvere.
+[70] proved · restatement (Lawvere, Yanofsky) · math/LAWVERE.md §2 Prop 2.1
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F083
+[26] OURS · RESTATES KNOWN WORK
+[128] Monodromic: Lawvere holds and its fixed points are the revision sequences; the shift turns x = ρx into a well-founded recursion.
+[68] proved · restatement (revision theory) · math/LAWVERE.md §3 Prop 3.1
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F089
+[26] OURS · RESTATES KNOWN WORK
+[136] Monodromy groups of affine sentence systems are exactly the finite abelian groups (products of power maps); no non-abelian group occurs.
+[67] proved · restatement (isogenies of tori) · math/COVER.md §2 Thm 2.3
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F094
+[26] OURS · RESTATES KNOWN WORK
+[105] The covering dictionary is Nielsen–Reidemeister fixed-point theory on tori (Lefschetz number det(I − K)).
+[86] restatement (Nielsen–Reidemeister, Brooks–Brown–Pak–Taylor) · math/COVER.md §4 Thm 4.1
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F096
+[26] OURS · RESTATES KNOWN WORK
+[84] On the liar fibre {±i} the monodromy is the gap/glut swap of FOUR, a known symmetry.
+[59] restatement (bilattice conflation) · math/COVER.md §5 table
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F158
+[26] OURS · RESTATES KNOWN WORK
+[104] For the canonical quantifier that ω-model is Kripke's strong-Kleene fixed point with ¼ as the gap value.
+[56] restatement (Kripke, CORE §4(c)) · math/O4.md §5 Cor 5.1
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F172
+[26] OURS · RESTATES KNOWN WORK
+[61] The doubled liar's unstable consistent value at p = 1 is 1/φ.
+[81] proved · restatement (Grim's golden repeller, see F136) · explore/EXPLORE-1.md §1
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F175
+[26] OURS · RESTATES KNOWN WORK
+[175] Tripled liar p x³ + x − 1 = 0: path-lifting gives two transpositions generating S₃, non-abelian monodromy, which circle semantics can never produce (COVER Lemma 2.1, Thm 2.3).
+[69] observed · restatement (Galois = monodromy) · explore/EXPLORE-1.md §2
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F176
+[26] OURS · RESTATES KNOWN WORK
+[241] The biased-majority truth-teller x = a(3x² − 2x³) has a branch point inside the probability range at a = 8/9: below it the stable "mostly true" value collides with the unstable one and becomes a complex pair ("truth dies at a branch point").
+[82] proved · observed · restatement (saddle-node fold) · explore/EXPLORE-1.md §2 table
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F179
+[26] OURS · RESTATES KNOWN WORK
+[275] Spectral dictionary for x ↦ Kx + c on the n-torus: static count det(I − K) in absolute value, period-p count det(I − Kᵖ) in absolute value, revision entropy = log Mahler measure, zero entropy iff the characteristic polynomial is cyclotomic times powers of z. → see F206, F207
+[103] proved · restatement (Sinai, Yuzvinskii, Lind, Kronecker; see F140) · explore/EXPLORE-1.md §3 items 1–4
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F193
+[26] OURS · RESTATES KNOWN WORK
+[231] Doubled liar 1 − p x² on [0,1], 0 ≤ p ≤ 1: every revision sequence converges, to the consistent value if p ≤ 3/4, else (off the fixed point) to the 2-cycle, which at p = 1 is the Boolean oscillation, phase set by x₀ < 1/φ or > 1/φ.
+[118] lean · restatement (real quadratic family) · lean/GodelMonodromy/ProductLiar.lean; explore/MANDELBROT-LIAR.md §2 Thm A
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F197
+[26] OURS · RESTATES KNOWN WORK
+[143] The n-fold liar x = 1 − p xⁿ has monodromy group Sₙ for all n ≥ 2, with branch points −(n−1)^(n−1)/nⁿ, 0, ∞, all outside the probability range.
+[81] proved · restatement (trinomial monodromy) · explore/MANDELBROT-LIAR.md §3 Prop B
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F198
+[26] OURS · RESTATES KNOWN WORK
+[210] At p = 1 the n-fold liar polynomial xⁿ + x − 1 has Galois group Sₙ, except n ≡ 5 mod 6 where x² − x + 1 splits off; so the 5-fold liar value is a radical expression but the 6-fold is not (certified for n ≤ 20).
+[99] proved (Dedekind certificate) · restatement (Selmer, Osada) · explore/MANDELBROT-LIAR.md §3 Curio E
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F215
+[26] OURS · RESTATES KNOWN WORK
+[248] Lehmer's 10-sentence system has a unique static valuation and no genuine revision cycle of length 2, 3, 5, 6, 7, 9, 10, 11, 13, 17 or 18; its periodic counts are the Pierce–Lehmer numbers (all squares here), the very numbers Lehmer studied in 1933.
+[67] observed · restatement (Lehmer 1933) · explore/LEHMER-PARADOX.md §2
+[89] S0 · I0 W = 0 · 165 our own · 34 our restatements · odds against under 3 : 1, audience ~1
+[4] F216
+[26] OURS · RESTATES KNOWN WORK
+[236] Sentences on the tree T(2,3,n−3) saying "neighbours minus me", revised in order, give the E_n Coxeter element: zero entropy up to n = 9, Lehmer's entropy at n = 10 (McMullen 2002); the simultaneous version is not Lehmer (measure 41.46).
+[64] observed · restatement (McMullen) · explore/LEHMER-PARADOX.md §2

@@ -1,0 +1,1 @@
+How far out must the house be? Here is the fair way to measure it. Take the stretch of the farthest point, and apply it again and again, once for every solution. Like money growing at a fixed rate, one tick at a time. More solutions mean more ticks, so each tick may be smaller. The question becomes: after all the ticks, how much has it grown, at the very least?

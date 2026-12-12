@@ -1,0 +1,17 @@
+PASS	Video and audio streams	h264 1080x1080 24/1; aac 48000 Hz
+PASS	Length 90–120 s	118.12 s
+PASS	Audio and video end together	video 118.08 s, audio 118.12 s
+PASS	Decodes to the end, no errors	exit 0; 2834 frames decoded, expected ≈ 2835
+PASS	Has sound (levels)	mean -19.5 dB, max -0.5 dB
+PASS	Speech inside every narration line (≥ 55 % of 10 ms windows above −40 dB)	lowest line 64 %, 25 lines
+PASS	Quiet in the pauses between lines (sync: no speech where the timeline has none)	loudest pause 0 % of windows above −40 dB, 24 pauses
+PASS	Slide changes at every scene start	layers 10.4, fresh 16.1, checks 7.2, visible 10.5, wrong1 7.6, wrong2 6.1, limits 10.7, close 13.3
+PASS	Each slide appears before its first spoken line (0–0.6 s)	leads 0.3, 0.3, 0.3, 0.3, 0.3, 0.3, 0.3, 0.3 s
+PASS	Last line ends before the video ends	last line ends 114.72 s, video 118.12 s
+PASS	No numbers read aloud	digits: none; number words: first ("first turn" kept: it is the rule)
+PASS	No token counts, no hype words	voice and post text
+PASS	Text ≥ 30 px on every slide (phone ≥ 10.8 px)	title 30, layers 30, fresh 30, checks 30, visible 30, wrong1 30, wrong2 30, limits 30, close 30
+PASS	Short slides (≤ 60 words, and ≤ 3 words per second on screen: subtitle pace, 180 a minute)	title 23 w / 8 s, layers 48 w / 22 s, fresh 25 w / 8 s, checks 27 w / 9 s, visible 21 w / 8 s, wrong1 48 w / 17 s, wrong2 46 w / 16 s, limits 51 w / 17 s, close 23 w / 12 s
+PASS	Nothing runs off the frame	none
+PASS	Post text short (≤ 80 words, ≤ 5 lines)	63 words in 3 lines
+PASS	Post text has exactly one link (the resources page)	RESOURCES-LINK (placeholder until resources.html is published)

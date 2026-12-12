@@ -1,0 +1,34 @@
+<section id="period2" data-transition="fade">
+<p class="eyebrow">TRUTH OVER TIME · 2</p>
+<h2>The moving liar just flips, from any starting angle</h2>
+<div class="body">
+<div class="col rise">
+<p class="stmt"><b>Thm 5.1.</b> The revision solutions of the rotation liar are exactly vₙ(λ) = θ + n/2, with θ ∈ 𝕋 free. The phase θ is the initial guess.</p>
+<div class="chips"><p class="chip c-res">known</p><p class="chip s-open">core step in Lean</p></div>
+<p class="who">Kauffman–Varela 1980 waveforms. Lean checks one revision step.</p>
+</div>
+<div class="viz rise2">
+<svg aria-label="Liar's value over stages 0 to 6, alternating between theta and theta plus one half" width="800" height="560" viewBox="0 0 800 560">
+<line x1="80" y1="150" x2="760" y2="150" stroke="#ebe9e3" stroke-width="2"/>
+<line x1="80" y1="370" x2="760" y2="370" stroke="#ebe9e3" stroke-width="2"/>
+<polyline points="120,150 220,370 320,150 420,370 520,150 620,370 720,150" fill="none" stroke="#0072b2" stroke-width="3"/>
+<g fill="#0072b2"><circle cx="120" cy="150" r="13"/><circle cx="320" cy="150" r="13"/><circle cx="520" cy="150" r="13"/><circle cx="720" cy="150" r="13"/></g>
+<g fill="#fbfaf7" stroke="#0072b2" stroke-width="4"><circle cx="220" cy="370" r="12"/><circle cx="420" cy="370" r="12"/><circle cx="620" cy="370" r="12"/></g>
+<line x1="80" y1="450" x2="760" y2="450" stroke="#d8d6cf" stroke-width="2"/>
+</svg>
+<p class="lab" style="left:0px; top:136px;">θ</p>
+<p class="lab" style="left:0px; top:356px;">θ+½</p>
+<p class="lab m" style="left:108px; top:470px;">0</p>
+<p class="lab m" style="left:208px; top:470px;">1</p>
+<p class="lab m" style="left:308px; top:470px;">2</p>
+<p class="lab m" style="left:408px; top:470px;">3</p>
+<p class="lab m" style="left:508px; top:470px;">4</p>
+<p class="lab m" style="left:608px; top:470px;">5</p>
+<p class="lab m" style="left:708px; top:470px;">6</p>
+<p class="lab m" style="left:330px; top:510px;">stage n</p>
+</div>
+</div>
+<div class="foot"><p>Source: math/CORE.md Thm 5.1 · math/LAWVERE.md Prop 3.1 · review F7</p></div>
+<img class="vo" src="/_blob/492c7373ae50efcec23461c4ebdf96c4" data-video="/_blob/b59a97e11141234bce6c524654e60bfd" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+<aside>Period comes from the Greek periodos, a going round. Run the rotation liar through the stages. Its value jumps to the opposite point, then back, forever. The only freedom is the starting angle. Kauffman and Varela described the same flipping as a waveform, with i as the oscillation itself. Known. The single revision step is checked in Lean.</aside>
+</section>

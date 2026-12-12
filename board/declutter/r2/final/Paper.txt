@@ -1,0 +1,77 @@
+[112] WORKING DRAFT · generated from paper/main.tex by paper/build-html.js on 08/12/2026, 18:54 Vilnius time · notes ▶
+[42] Part 1 of 4 · continues in the frame below
+[144] Spike lengths in Dimitrov’s proof of the Schinzel–Zassenhaus conjecture: a claimed improvement of the constant and a sharp two-length conjecture
+[42] [TODO: author name(s)] [TODO: affiliation]
+[30] Working draft, 8 December 2026
+[48] Note for the authors (remove before circulation)
+[644] What this paper now is, and why. The earlier draft (kept as paper/main-v1-godel-report.tex) was a report on circle-valued truth and self-reference; almost all of it restated named prior work. Since then the project produced mathematics that a number theorist would read: Dimitrov’s proof of the Schinzel–Zassenhaus conjecture throws away the lengths of the spikes of a hedgehog, and keeping them improves the constant. So we rebuilt the paper around Dimitrov’s constant and moved the Gödel and circle-valued-truth material out entirely; the question’s origin is one sentence in the acknowledgements, because it does not bear on the mathematics.
+[1323] The headline changed during this rewrite. When the rewrite began, the project’s best material was a conjecture (the two-length hedgehog inequality, Section 6) with partial results. At about 18:37 Vilnius time a parallel session finished explore/SN-ATTEMPT.md, which claims a proof of a weaker but unconditional multi-length inequality by refining a Jensen-formula argument (Claimed result 5.2). With Smyth’s theorem it gives for every algebraic integer that is not a root of unity, against Dimitrov’s . A second file, explore/PROVABLE-GAIN.md, claims the same headline by another route ( for reciprocal ); this draft does not use or re-check it. We re-derived every step of the Jensen-route proof (Section 5) and reproduced its constants with an independent script, and found no error. It is nevertheless stated here only as a claimed result under verification, never as a theorem: independent checks are being written (explore/REFEREE-SN.md, explore/STRESS-SN.md), and no human has read the proof. [TODO: When those checks pass, change the Claimed result environments back to theorems and update the title, abstract and this note; if they fail, remove Section 5 and restore the conjecture as the headline.] A claimed improvement of a recent, celebrated theorem must be checked by a human expert before anyone else sees it.
+[42] Errors and gaps found in the source files.
+[3] (1)
+[306] explore/DIMITROV-CONSTANT-CHECK.md still contains template placeholders (__WORST__, __TABLE__, __RUNTIME__); its claim of a counterexample search for “to machine precision” is not supported by the file. (The project status says a session is still running the jobs.) We report only runs we made (Section 9).
+[3] (2)
+[72] explore/DIMITROV-CONSTANT.md gives the conditional constant as ; it is .
+[3] (3)
+[286] The rotation reduction (explore/SN-ATTEMPT-PRELIM.md Prop. 2, explore/SN-ATTEMPT.md §1.4) asserts that maps the hedgehog to one with exactly long and short spikes; when spikes coincide or “long” spikes are short, a relabelling is needed. Supplied in Proposition 7.3; the claim is right.
+[3] (4)
+[162] The critical-point claim (SN-ATTEMPT-PRELIM.md Lemma 3.1) assumes differentiability of capacity in the directions without proof; Remark 8.3 states the hypothesis.
+[3] (5)
+[204] The Hessian table of SN-ATTEMPT-PRELIM.md §3 is not what the current explore/sn-hessian.js computes (other length ratios and coordinates); the table in SN-ATTEMPT.md §5.2 is, and our re-run reproduces it.
+[3] (6)
+[198] In Claimed result 5.4 the source states the threshold through a limit in a non-strict inequality; the contradiction needs strictly, which holds on . Not an error, but the strictness is now explicit.
+[41] What stands between this draft and arXiv.
+[3] (a)
+[134] A human check of Section 5 by a specialist (potential theory or Mahler measure), and a named human author who answers for every proof.
+[3] (b)
+[368] Novelty of Claimed result 5.2. Its ingredients are public: the one-length Jensen argument attributed to “fedja” on MathOverflow (2011), which nobody in the project read directly, and Dimitrov’s 2019 reduction. The new step is to keep one arc maximum per arc. A specialist must confirm nobody has done this since 2019; our searches found no improvement of (Section 10).
+[3] (c)
+[333] Novelty of Conjecture 1.2. Dubinin’s 2014 book and 2018 unsolved-problems chapter were searched only through Google Books snippets and the public chapter pages (explore/DUBININ-SOURCES.md): no statement of the conjecture was found, with a residual risk confined to about 25 named pages that a reader with library access should check.
+[3] (d)
+[71] References: several entries are incomplete (see the notes in refs.bib).
+[3] (e)
+[144] Practicalities: arXiv math.NT, cross-list math.CV; a first-time submitter may need an endorsement; disclose AI assistance as the venue requires.
+[122] [TODO: The user decides whether to pursue publication, and who the human author is. Nothing has been submitted or posted.]
+[8] Abstract
+[1386] Dimitrov proved the Schinzel–Zassenhaus conjecture: an algebraic integer of degree that is not a root of unity has a conjugate of modulus at least . The constant comes from bounding the transfinite diameter of a hedgehog with spikes by Dubinin’s theorem, which uses only the longest spike. Keeping one maximum per spike in a Jensen-formula proof of Dubinin’s bound gives a multi-length inequality for hedgehogs, which we state as a claimed result whose proof is written out here and is under independent verification. It would give for every such , and when is reciprocal, the case that was binding. Together with Smyth’s theorem this would yield for all , where is the plastic number. We then state the sharp two-length inequality: spikes of length at most and of length at most have transfinite diameter at most . It would give from the hedgehog alone, which is the limit of the method, and for reciprocal without conjugates on the unit circle, above Pritsker’s . We prove it for , for spike directions on a regular -gon with any assignment of lengths, for all configurations invariant under rotation by , and for a family described by profile paths. We show that Dubinin’s dissymmetrization cannot reach any other configuration near the extremal one, reduce the conjecture to an inequality for weighted points on the circle, and report numerical searches that find no counterexample.
+[14] 1 Introduction
+[177] For an algebraic integer with conjugates , the house is . By Kronecker, only for roots of unity. Schinzel and Zassenhaus [16]† conjectured in 1965 that there is an absolute with
+[662] Dimitrov [5] proved this with . His proof combines an arithmetic input (the function , where has roots , has an expansion with integer coefficients at ), a rationality criterion of Bertrandias, and an Archimedean input: an upper bound for the transfinite diameter of the hedgehog . For the last step he uses a theorem of Dubinin [7]: a hedgehog with spikes has transfinite diameter at most times its longest spike. That bound charges every spike at the length of the longest. Half of the spikes have length at most rather than (where ), and for reciprocal the conjugates on the unit circle give spikes of length exactly . This paper is about using those lengths.
+[113] Claimed result 1.1 (main claimed result). Let be an algebraic integer of degree that is not a root of unity. Then
+[3] (i)
+[34] , where is the root in of , with ;
+[4] (ii)
+[45] if is reciprocal, , where is the root in of ;
+[5] (iii)
+[63] consequently, by Smyth’s theorem, , where is the real root of .
+[207] [Claimed: proof written out below, re-derived by a second AI session; independent verification in progress (explore/REFEREE-SN.md, explore/STRESS-SN.md); not checked by a human; not to be cited as a theorem]
+[380] If the claim is confirmed, part (iii) improves Dimitrov’s constant by , and the constant is no longer limited by the hedgehog: the binding case becomes non-reciprocal , where Smyth’s bound on the Mahler measure is used as it stands. (Dubickas’s improvement of that bound [6]†, quoted as in [5, 14], would raise (iii) further; we have not checked its exact form and do not use it.)
+[412] The proof (Section 5) refines a proof of Dubinin’s bound by Jensen’s formula, attributed to “fedja” on MathOverflow and formalized in the public Lean proof of Dimitrov’s theorem [13]. The refinement keeps the maximum of the boundary function on each arc separately (Claimed result 5.2). The resulting inequality is sharp only when all spikes have the same length. The sharp two-length statement is the following.
+[141] Conjecture 1.2 (two-length hedgehog inequality). Let and . If is the union of segments with and segments with , in arbitrary directions, then
+[112] with equality for the alternating regular star (long spikes at angles , short spikes at , lengths exactly and ).
+[103] For this is Dubinin’s theorem for spikes; equality for the alternating star is immediate (Theorem 7.2).
+[81] <strong class="para">Contributions.</strong> The labels are defined in Section 2.
+[4] (C1)
+[196] A multi-length inequality for hedgehogs (Claimed result 5.2) and its two-length form (Claimed result 5.3): with , which equals Dubinin’s at and is smaller for every . [Claimed, under verification]
+[4] (C2)
+[97] The improved constants of Claimed result 1.1. [Claimed, under verification; given cited theorems]
+[4] (C3)
+[245] The sharp conjecture and its consequences (Section 6): Conjecture 1.2 would give from the hedgehog alone, the limit of the radial-cut argument (Proposition 6.2), and for reciprocal without conjugates on the circle. [Proved, given the conjecture]
+[4] (C4)
+[166] An equivalent circle inequality (Section 4): the conjecture for is equivalent to for the ordered arc maxima of a weighted product of distances on the circle. [Proved]
+[4] (C5)
+[312] Proved cases and an obstruction (Sections 7–8): ; regular directions with any assignment; every configuration invariant under rotation by , whatever the angle between long and short spikes; profile paths; and a proof that Dubinin’s dissymmetrization reaches no other configuration near the extremal one. [Proved]
+[4] (C6)
+[42] Numerical evidence (Section 9). [Computed]
+[47] 2 Status labels, conventions and standard facts
+[304] <strong class="para">Labels.</strong> [Proved]: a complete proof is given here. [Cited]: from the literature, with the source; † marks a source we did not read, cited through one we did. [Proved, given X]: complete apart from the named input X. [Computed]: numerical, with the script named. [Conjecture].
+[139] <strong class="para">Capacity.</strong> For compact , is the transfinite diameter, equal to the logarithmic capacity. Standard facts [15]†:
+[4] (F1)
+[15] implies , and .
+[4] (F2)
+[25] A segment of length has .
+[4] (F3)
+[43] If is a monic polynomial of degree , then .
+[4] (F4)
+[116] If satisfies , then . (If are Fekete points of with preimages , then , which is at most the -th Fekete product of .)
+[419] <strong class="para">Hedgehogs.</strong> For write . A spike’s length is . Where several spikes share a direction, only the longest matters. In Conjecture 1.2 we may assume exact lengths and (by (F1)) and distinct directions: if a spike shares its direction with a longer one, replace it by a spike of length in an unused direction; this enlarges and the bound does not depend on . denotes the alternating regular star.
+[146] Theorem 2.1 (Dubinin [7]; as stated in [5], Theorem 3). , with equality if and only if the are the vertices of a regular -gon centred at . [Cited]

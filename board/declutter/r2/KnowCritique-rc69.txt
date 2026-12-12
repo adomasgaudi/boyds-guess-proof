@@ -1,0 +1,80 @@
+[282] Updated 18:33 Vilnius time, 8 Dec 2026 · from review/REVIEW-1-lit-core.md (16:30), review/REVIEW-1-response.md (16:39), rethink/RETHINK-1.md (16:19) with status from HANDOFF.md, ledger/LEDGER.md (16:33), audit/ADVICE-AUDIT-1.md (16:42), tooling/ADOPTION.md, lean/RUNLOG.md · notes ▶
+[50] KNOWLEDGE ARCHIVE · CRITIQUE, ASSUMPTIONS, METHODS
+[89] Review: 23 findings, all answered · most of our theorems are restatements, and now say so
+[50] REVIEW-1 AND THE RESPONSE · square size = severity
+[17] fatalseriousminor
+[2] F1
+[74] O-4 is ill-posed: Boolean ∀ is discontinuous, so no continuous quantifier.
+[5] fixed
+[36] now a theorem; reformulations listed
+[2] F2
+[62] Static circle results use no circle; ℤ/4 or ℚ/ℤ give the same.
+[5] fixed
+[37] claim reworded; a ℚ/ℤ error fixed too
+[2] F3
+[40] The Gödel verdict attacks a static foil.
+[5] fixed
+[60] verdict now "restatement of revision theory + formalization"
+[2] F4
+[26] No proof system specified.
+[5] fixed
+[34] bridge rules added; soundness only
+[2] F5
+[54] Thm 2.3 has hidden restrictions; a Kripke restatement.
+[5] fixed
+[25] one point partly rebutted
+[2] F6
+[27] Thm 2.2 contradicts itself.
+[5] fixed
+[31] split into a model + a citation
+[2] F7
+[56] Dynamic separations come from real seeds, not sentences.
+[5] fixed
+[32] relabelled trivial / restatement
+[2] F8
+[43] Thm 6.1 swaps consistency for Π₁-soundness.
+[5] fixed
+[34] labelled a Kleene/Post restatement
+[6] F9–F23
+[18] 15 minor findings.
+[5] fixed
+[54] 13 fixed, 2 already fixed earlier; F10 partly rebutted
+[36] RETHINK-1 · 8 proposals · status now
+[117] 1Restore the geometric reading: solutions as a coveringdonemath/COVER.md; your confirmation of the picture still open
+[91] 2Close the provability track, write up, time-box O-4doneyou said yes; O-4 closed negatively
+[73] 3Proportional verification plus computational checksdoneadopted as a rule
+[79] 4Use GL's unique fixed points to explain Gödel sentencespartlynoted in COVER §6
+[98] 5Fill missing neighbours: half-negation, Yablo, Deutschpartlyhalf-negation added; the rest pending
+[82] 6Cut process overhead, board only at gatesdeclinedyou chose to keep the board live
+[78] 7Re-pick Lean targetspendingLean went to Mandelbrot and Lehmer results instead
+[73] 8One outside human read of a 2-page summaryneeds youpending your decision
+[27] ASSUMPTION LEDGER · 40 rows
+[9] by status
+[7] 17 open
+[11] 12 accepted
+[11] 6 mitigated
+[11] 3 to verify
+[8] 2 closed
+[7] by kind
+[10] 13 framing
+[13] 10 definition
+[14] 7 trusted code
+[8] 4 policy
+[7] 3 axiom
+[12] 3 metatheory
+[29] MOST LOAD-BEARING ASSUMPTIONS
+[68] W5Escaping incompleteness needs a change of logic, not of semantics.
+[69] D5Connectives on the circle decide the logic; quantifiers still open.
+[40] D1Truth values are points of the circle.
+[74] S1The circle earns its place only if a theorem uses winding or continuity.
+[81] W8Proving in Lean that the system fails a Gödel hypothesis risks a type mismatch.
+[77] T4The Foundation library's Gödel formalization matches the standard theorems.
+[41] METHODS LEARNED · and whether we use them
+[125] Build passing is the weakest check; only the comparator caught every fakedonecomparator PASS; a changed statement is rejected
+[115] Statement author must not be the prover; freeze statements firstpartlyfrozen, but after proving; your audit pending
+[98] No custom notation in statement files; plain-words docstringsdoneevery Challenge statement has one
+[93] Second-kernel step: lake check --paranoidpartlyplain lake check PASS; paranoid result missing
+[38] Give Lean agents lean-lsp-mcpneeds you
+[63] Ledger → statement graphdonelean/STATEMENTS.md, 29 declarations
+[95] Split known results from the new argument; readable write-updoneSide column, GUIDE, paper draft
+[53] Check novelty before claimingdonetwo prior-art passes

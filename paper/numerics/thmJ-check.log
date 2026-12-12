@@ -1,0 +1,6 @@
+(1) m(1) = 2.177586090304, pi log 2 = 2.177586090304
+(2) D(2) = 0.717224;  x* = 2.3296276081,  (1/4) log x* = 0.21142711
+    x_r* = 4.5370987117,  (1/4) log x_r* = 0.37807194;  log theta0 = 0.28119957
+    grid: min D on [2,x*) = 2.838e-5 (>0), max x*D'(x) = -4.0111 (<0); min D_r on (1,x_r*) = 5.972e-5, max x*D_r' = -1.5320
+(3) 3000 random configurations, n = 1..6: min slack of (J) = 1.184e-2 (at n=1 lambda/max=1.000); min slack of the two-length corollary = 1.184e-2
+no violation

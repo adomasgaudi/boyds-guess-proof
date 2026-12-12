@@ -1,0 +1,68 @@
+PASS F227 shown as outside fact (class 2)
+PASS all 335 rows present (frame has 335)
+PASS F226 shows corrected kind/rating (external, S0 I1)
+PASS F227 shows corrected kind/rating (external, S1 I2)
+PASS F229 shows corrected kind/rating (external, S0 I0)
+PASS F235 shows corrected kind/rating (external, S0 I0)
+PASS F238 shows corrected kind/rating (external, S0 I0)
+PASS F142 shows corrected kind/rating (external, S0 I0)
+PASS F271 shows corrected kind/rating (restatement (superseded by the, S0 I0)
+PASS F273 shows corrected kind/rating (restatement (superseded by the, S0 I0)
+PASS F285 shows corrected kind/rating (restatement (superseded by the, S0 I0)
+PASS F286 shows corrected kind/rating (restatement (superseded by the, S0 I0)
+PASS F272 shows corrected kind/rating (proved, S0 I1)
+PASS F270 shows corrected kind/rating (proved, S0 I1)
+PASS F201 shows corrected kind/rating (restatement (Moore–Shannon 195, S0 I1)
+PASS F159 shows corrected kind/rating (proved (mod cite) · opinion, S0 I1)
+PASS F184 shows corrected kind/rating (restatement (textbook: every u, S0 I0)
+PASS F212 shows corrected kind/rating (proved, S0 I0)
+PASS F092 shows corrected kind/rating (proved · restatement (likely: , S0 I1)
+PASS F173 shows corrected kind/rating (proved · restatement (textbook, S0 I1)
+INFO ours rows mentioning outside work (each read by hand in FINDINGS-AUDIT.md): F299, F228, F230, F237, F300, F303, F289
+PASS F299 (ours, mentions outside work) is accounted for in FINDINGS-AUDIT.md
+PASS F228 (ours, mentions outside work) is accounted for in FINDINGS-AUDIT.md
+PASS F230 (ours, mentions outside work) is accounted for in FINDINGS-AUDIT.md
+PASS F237 (ours, mentions outside work) is accounted for in FINDINGS-AUDIT.md
+PASS F300 (ours, mentions outside work) is accounted for in FINDINGS-AUDIT.md
+PASS F303 (ours, mentions outside work) is accounted for in FINDINGS-AUDIT.md
+PASS F289 (ours, mentions outside work) is accounted for in FINDINGS-AUDIT.md
+PASS top view present with 5 rows: F269, F270, F272, F282, F305
+PASS F269 is ours and not superseded
+PASS F269 top-view rating S1 I1 matches its row
+PASS F269 backed by files (9 found)
+PASS F269 not named as superseded or known in the prior-art files
+PASS F270 is ours and not superseded
+PASS F270 top-view rating S0 I1 matches its row
+PASS F270 backed by files (6 found)
+PASS F270 not named as superseded or known in the prior-art files
+PASS F272 is ours and not superseded
+PASS F272 top-view rating S0 I1 matches its row
+PASS F272 backed by files (5 found)
+PASS F272 not named as superseded or known in the prior-art files
+PASS F282 is ours and not superseded
+PASS F282 top-view rating S0 I1 matches its row
+PASS F282 backed by files (1 found)
+PASS F282 not named as superseded or known in the prior-art files
+PASS F305 is ours and not superseded
+PASS F305 top-view rating S0 I1 matches its row
+PASS F305 backed by files (1 found)
+PASS F305 not named as superseded or known in the prior-art files
+PASS every row carries one of the six labels
+PASS all six label texts appear in the frame
+PASS frame opens on the new-discoveries view
+PASS F227 labelled outside fact; F271 and F273 labelled beaten
+PASS outside facts, and only they, carry the outside label
+PASS every NEW row is ours, not beaten, and has a recorded novelty search (F269, F199, F245, F246, F270, F272, F282, F305)
+PASS NEW F269 backed by existing files
+PASS NEW F199 backed by existing files
+PASS NEW F245 backed by existing files
+PASS NEW F246 backed by existing files
+PASS NEW F270 backed by existing files
+PASS NEW F272 backed by existing files
+PASS NEW F282 backed by existing files
+PASS NEW F305 backed by existing files
+PASS every proved result of ours with W ≥ 1 is judged new or novelty-unchecked in status.json
+PASS the top box shows NEW rows only
+PASS top view ranked by S + I
+PASS no ours row above the top view's lowest W is missing from it
+ALL PASS

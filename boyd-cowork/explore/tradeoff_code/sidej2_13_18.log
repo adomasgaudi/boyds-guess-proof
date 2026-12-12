@@ -1,0 +1,8 @@
+side branches alive at their first node: 6
+Brev N=14 dev=+3 first bound 1.447168 | dead at depth 26 (12 nodes)
+Brev N=18 dev=+6 first bound 1.460383 | dead at depth 28 (10 nodes)
+B    N=13 dev=-1 first bound 1.464184 | dead at depth 17 (4 nodes)
+B    N=13 dev=+1 first bound 1.464184 | dead at depth 17 (4 nodes)
+B    N=14 dev=-1 first bound 1.447168 | dead at depth 26 (12 nodes)
+B    N=18 dev=+1 first bound 1.460383 | dead at depth 28 (10 nodes)
+time 406s

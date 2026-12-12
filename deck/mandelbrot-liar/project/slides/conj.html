@@ -1,0 +1,26 @@
+<section id="conj" class="std">
+<p class="eyebrow">Change of variables</p>
+<h2>Substitute z = −p·x and the map becomes z² + c</h2>
+<div class="split">
+<div class="col">
+<p class="body">Set zₙ = −p·xₙ. Then</p>
+<p class="big">zₙ₊₁ = −p(1 − p xₙ²)</p>
+<p class="big">&#160;&#160;&#160;&#160;&#160;&#160;&#160;= (p xₙ)² − p</p>
+<p class="big">&#160;&#160;&#160;&#160;&#160;&#160;&#160;= zₙ² + c, &#160;with c = −p</p>
+<p class="body">Lean: <span class="code">conj</span>.</p>
+</div>
+<div class="numlines">
+<p class="nl-title">liar bias p</p>
+<div class="nl"><div class="nl-bar"></div>
+<p class="nl-t" style="left:0px">0</p><p class="nl-t" style="left:420px">¾</p><p class="nl-t" style="left:560px">1</p></div>
+<p class="nl-arrow">z = −p·x &#160;↓&#160; c = −p</p>
+<div class="nl"><div class="nl-bar verm"></div>
+<p class="nl-t" style="left:0px">−1</p><p class="nl-t" style="left:140px">−¾</p><p class="nl-t" style="left:560px">0</p></div>
+<p class="nl-title">Mandelbrot parameter c</p>
+<p class="body">p = 0, ¾, 1 &#160;become&#160; c = 0, −¾, −1.</p>
+</div>
+</div>
+
+<img class="vo" src="/_blob/5e729ceebcbd95cae2c63fbf517632e0" data-video="/_blob/3a7626df52976c4736ec7ad56a24c120" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+<aside>This slide is the bridge. Multiply the degree by minus p, and call the result z. A short computation turns the revision map into z goes to z squared plus c, with c equal to minus p. Whenever p is positive, this is only a rescaling, so both maps behave the same at every step. Mathematicians call this a conjugacy, from the Latin for yoked together. The Lean theorem called conj checks it. The bias runs along the real axis, and c runs the same way, reversed.</aside>
+</section>

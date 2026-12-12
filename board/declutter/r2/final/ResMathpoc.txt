@@ -1,0 +1,40 @@
+[173] Updated 18:33 Vilnius time, 8 Dec 2026 · from research/MATHPOCALYPSE.md (16:31), project status from lean/RUNLOG.md (17:56), explore/PRIOR-ART-1.md, -2.md (17:54). · notes ▶
+[24] RESEARCH REPORT · 2 of 3
+[64] RH machine-checked · a 722-paper dump · a weekly flood of claims
+[33] TIMELINE · mark size = importance
+[31] factclaim, uncheckedweak source
+[10] 2026-10-06
+[116] OpenAI posts 722 AI manuscripts on ~372 open problemsthe original "mathpocalypse" · about half with Lean · Wikipedia
+[10] 2026-10-07
+[99] 3 withdrawn, 14 revised · boycott call by the AHMa sign error broke one argument · Retraction Watch
+[10] 2026-10-15
+[72] Lean ships verified kernelslake check --paranoid · we have it in v4.36.0
+[10] 2026-10-26
+[71] More OpenAI claims: local smoothing, Yang–Mills existenceWikipedia list
+[10] 2026-11-20
+[95] Alpöge + Claude release a ~17 M-line Lean proof of RHGRH only for Dirichlet L-functions · SciAm
+[10] 2026-11-21
+[93] Lean FRO + Mathlib certify statement and proofcomparator + several kernels · TNW · Sutherland
+[10] 2026-11-27
+[103] Schiller audit: "not a certification of the claimed proof"degenerate witnesses? open · arXiv 2611.37492
+[10] 2026-12-02
+[105] Anthropic: invariant subspace problem, negative answerno outside expert verdict · Interesting Engineering
+[10] 2026-12-03
+[75] DeepMind + Pagano: Cohen–Lenstra 5-torsionLean not public · Crypto Briefing
+[10] 2026-12-04
+[94] OpenAI: smooth 4D Poincaré disprovedoutside build checks existence of one exotic S⁴ only · TNW
+[10] 2026-12-07
+[65] Alpöge: abc and Vojta announcedstatements only so far · AI Weekly
+[10] 2026-12-08
+[34] CNN: "Did AI kill math?"KEYT / CNN
+[25] WHAT IS ACTUALLY VERIFIED
+[137] FORMALLY CHECKEDRH (Mathlib statement), many kernelsOne exotic S⁴ exists (existence only)RH: "trivial True predicate" question still open
+[95] CLAIMS ONLYInvariant subspace · Cohen–Lenstra · abc/Vojta · VP≠VNP · ω = 9/4 · Navier–Stokes ×2
+[89] PULLED BACKOpenAI October dump: 3 withdrawn, 14 revisedsome Lean proved weaker statements
+[48] WHAT THIS PROJECT TOOK FROM IT · status at 18:30
+[132] Compiling is not enough: the statement is the riskdoneChallenge files + comparator; a changed statement is rejected (lean/RUNLOG.md)
+[104] Report scope honestly, as Sutherland did for GRHdoneevery claim labelled; Lean covers 13 statements only
+[106] Multiple kernels are now normal practicepartlylake check PASS (49 min); --paranoid result not recorded yet
+[86] Keep a short human write-up beside the Leandoneexplore/MANDELBROT-LIAR.md, paper draft
+[127] Check the AI-discoveries list before calling anything newdonetwo prior-art passes; our best result turned out known (Grim 1993)
+[115] Check solved status before picking a targetdonelearned the hard way: two targets were already solved (see report 3)

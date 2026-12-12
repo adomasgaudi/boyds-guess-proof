@@ -1,0 +1,21 @@
+⚠ [18248/18255] Replayed Vendor.MlgrahamDimitrov.SquaringLemma
+warning: Vendor\MlgrahamDimitrov\SquaringLemma.lean: imports `Mathlib.GroupTheory.OrderOfElement` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Vendor\MlgrahamDimitrov\SquaringLemma.lean: imports `Mathlib.Algebra.Polynomial.Roots` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Vendor\MlgrahamDimitrov\SquaringLemma.lean: imports `Mathlib.Algebra.Polynomial.Div` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Vendor\MlgrahamDimitrov\SquaringLemma.lean: imports `Mathlib.RingTheory.Polynomial.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Vendor\MlgrahamDimitrov\SquaringLemma.lean: imports `Mathlib.Algebra.Polynomial.FieldDivision` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18249/18255] Ran Vendor.MlgrahamDimitrov.SquaringLemma:irArts
+warning: Vendor\MlgrahamDimitrov\SquaringLemma.lean: imports `Mathlib.GroupTheory.OrderOfElement` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Vendor\MlgrahamDimitrov\SquaringLemma.lean: imports `Mathlib.Algebra.Polynomial.Roots` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Vendor\MlgrahamDimitrov\SquaringLemma.lean: imports `Mathlib.Algebra.Polynomial.Div` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Vendor\MlgrahamDimitrov\SquaringLemma.lean: imports `Mathlib.RingTheory.Polynomial.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Vendor\MlgrahamDimitrov\SquaringLemma.lean: imports `Mathlib.Algebra.Polynomial.FieldDivision` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18252/18255] Replayed Vendor.MlgrahamDimitrov.RationalSquare
+warning: Vendor\MlgrahamDimitrov\RationalSquare.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18253/18255] Ran Vendor.MlgrahamDimitrov.RationalSquare:irArts
+warning: Vendor\MlgrahamDimitrov\RationalSquare.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18254/18255] Built Vendor.MlgrahamDimitrov.Endgame (13s)
+warning: Vendor\MlgrahamDimitrov\Endgame.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18255/18255] Ran Vendor.MlgrahamDimitrov.Endgame:irArts
+warning: Vendor\MlgrahamDimitrov\Endgame.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (18255 jobs).

@@ -1,0 +1,85 @@
+[156] Updated 18:33 Vilnius time, 8 Dec 2026 · from lit/LITMAP.md, lit/refs.bib (16:20), explore/PRIOR-ART-1.md (16:45), explore/PRIOR-ART-2.md (17:54). · notes ▶
+[67] KNOWLEDGE ARCHIVE · LITERATURE · 71+ works mapped, 2 novelty checks
+[86] Our best results are known in other words · the live conjecture was not found in print
+[49] NOVELTY CHECKS · what each claim turned out to be
+[71] knownpartly knownnot found (apparently new)unread: needs library access
+[27] explore/PRIOR-ART-1 · 16:45
+[53] Doubled liar = x ↦ 1 − x², the logistic liarGrim 1993
+[48] Escape-time pictures of paradoxesMar & Grim 1991
+[65] Product ∧ for self-referential sentencesVezerides & Kehagias 2003
+[78] The liar family as a segment of the Mandelbrot setnot found; trivial once seen
+[61] Galois group = monodromy of moving rootsSottile & Yahl survey
+[103] Consistent values as a branched cover (S₃ for the tripled liar)no hit; application new, maths classical
+[66] Entropy = log Mahler measure; Lehmer ⇔ small entropyLind & Schmidt
+[58] "Chaos is quantised" phrasingChervonyi, Gukov & Luong 2026
+[43] explore/PRIOR-ART-2 · 17:54 · the live lead
+[122] Conjectures A/B (two- and many-length hedgehog bounds)not found in Dimitrov 2019, van Ittersum–Ringeling–Zudilin, Pritsker
+[97] (log 2)/4 binds only for reciprocal α with circle conjugatesSmyth; Dimitrov Thm 6; Pritsker Thm 1
+[82] Any improvement of (log 2)/4 since 2019none found (Habegger–Schmidt, Cangini 2026)
+[96] Dubinin 2014 book §4.4; 2018 open-problems chapterSpringer login; "the single most likely place"
+[70] Akhmedzyanova–Dubinin 1999Russian; inequality signs lost in extraction
+[77] THE FOUR ORIGINAL QUESTIONS · bar = how far the literature already answers it
+[2] Q1
+[6] partly
+[106] Static values known (Kripke, Priest, Łukasiewicz, Field); the monodromic version restates revision theory.
+[2] Q2
+[6] partly
+[88] Lawvere/Yanofsky give the generic answer; no paper treats a covering-space truth object.
+[2] Q3
+[6] partly
+[62] Known cases drop consistency, Q-content, ω-consistency or LEM.
+[2] Q4
+[8] answered
+[82] Spencer-Brown, Kauffman and revision theory: liar = oscillation = imaginary value.
+[68] PRIOR-WORK CLUSTERS · bar = works mapped · right: one representative
+[1] A
+[85] Revision theory and dynamical semanticsPeriod-2 baseline; our liar results restate it
+[2] 12
+[9] Grim 1993
+[1] B
+[76] Kripke-style fixed points, grounded truthStatic gap value already answers Q1
+[1] 8
+[30] Kripke 1975 (no link in files)
+[1] C
+[77] Imaginary values, cyclic negationLiar as i; Post's cyclic negation = rotation
+[1] 8
+[13] Kauffman 2017
+[1] D
+[78] Paraconsistent and relevant arithmeticGödel escapes only by changing the logic
+[1] 8
+[30] Priest 1979 (no link in files)
+[1] E
+[87] Łukasiewicz and probabilistic naive truthConsistent but ω-inconsistent: the bar to beat
+[2] 10
+[23] Hájek–Paris–Shepherdson
+[1] F
+[76] Contraction-free substructural truthDropping contraction alone is not enough
+[2] 13
+[19] Field 2008 (review)
+[1] G
+[50] Diagonal arguments and LawvereGeneric answer to Q2
+[1] 5
+[12] Roberts 2023
+[1] H
+[72] Quantum, sheaf, complex-valuedLiar as an obstruction to a global section
+[1] 5
+[20] Abramsky et al. 2015
+[1] I
+[58] Formalized incompletenessLean library for the Gödel bridge
+[1] 3
+[21] Saitou & Noguchi 2026
+[1] J
+[50] Proof-assistant trustKernel bugs, verified kernels
+[1] 4
+[13] de Moura 2026
+[16] TOP 5 MUST-READS
+[1] 1
+[103] Hájek, Paris & Shepherdson 2000, with Restall 1993The ω-inconsistency wall for Łukasiewicz naive truth.
+[1] 2
+[78] Bacon 2013Proof-theoretic ω-inconsistency; may apply regardless of the circle.
+[1] 3
+[58] Field 2008 (review)The ω-consistent naive-truth benchmark.
+[1] 4
+[111] Gupta & Belnap 1993 (SEP), Kauffman–Varela 1980, Kauffman 2017The restatement baseline for the monodromic liar.
+[1] 5
+[85] Abramsky et al. 2015Liar as a cohomological obstruction; closest to liar = monodromy.

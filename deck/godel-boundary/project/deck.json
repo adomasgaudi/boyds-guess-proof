@@ -1,0 +1,62 @@
+{
+ "v": 5,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-09T21:32:49.454Z"
+ },
+ "lists": "css",
+ "format": {
+  "v": 1,
+  "shared": [
+   "project/deck.css"
+  ]
+ },
+ "title": "Where Gödel’s theorem stops",
+ "cover": "cover",
+ "order": [
+  "cover",
+  "objection",
+  "videos",
+  "threshold",
+  "grid",
+  "forever",
+  "checkable",
+  "recipe",
+  "numbers",
+  "values",
+  "silent",
+  "minds",
+  "right",
+  "complete",
+  "laws",
+  "diagonal",
+  "assumptions",
+  "sources",
+  "question"
+ ],
+ "sections": {
+  "s1": {
+   "description": "The objection, what the theorem covers, and what it does not.",
+   "start": "cover"
+  },
+  "s2": {
+   "description": "Two meanings of complete, and the diagonal argument.",
+   "start": "complete"
+  },
+  "s3": {
+   "description": "Sources and the open question.",
+   "start": "sources"
+  }
+ },
+ "faces": {
+  "inter": {
+   "family": "Inter",
+   "href": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+  },
+  "ibm-plex-mono": {
+   "family": "IBM Plex Mono",
+   "href": "https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap"
+  }
+ },
+ "designSystems": []
+}

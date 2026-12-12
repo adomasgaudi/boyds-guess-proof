@@ -1,0 +1,56 @@
+⚠ [18250/18253] Replayed Vendor.MlgrahamDimitrov.TaylorRemainder
+warning: Vendor\MlgrahamDimitrov\TaylorRemainder.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Vendor/MlgrahamDimitrov/TaylorRemainder.lean:53:14: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Vendor/MlgrahamDimitrov/TaylorRemainder.lean:54:16: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Vendor/MlgrahamDimitrov/TaylorRemainder.lean:79:32: Variable name `hU` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hU
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Vendor/MlgrahamDimitrov/TaylorRemainder.lean:80:5: Variable name `hH` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hH
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [18251/18253] Ran Vendor.MlgrahamDimitrov.TaylorRemainder:irArts
+warning: Vendor\MlgrahamDimitrov\TaylorRemainder.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✖ [18252/18253] Building Vendor.MlgrahamDimitrov.AnalyticFormal (27s)
+warning: Vendor\MlgrahamDimitrov\AnalyticFormal.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+trace: .> LEAN_PATH=C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\batteries\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\Qq\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\aesop\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\proofwidgets\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\importGraph\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\LeanSearchClient\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\plausible\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\MD4Lean\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\BibtexQuery\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\UnicodeBasic\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\Cli\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\leansqlite\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\mathlib\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\doc-gen4\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\Foundation\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\build\lib\lean c:\Users\fresh prince\.elan\toolchains\leanprover--lean4---v4.36.0\bin\lean.exe C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\Vendor\MlgrahamDimitrov\AnalyticFormal.lean -o C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\build\lib\lean\Vendor\MlgrahamDimitrov\AnalyticFormal.olean -i C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\build\lib\lean\Vendor\MlgrahamDimitrov\AnalyticFormal.ilean -c C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\build\ir\Vendor\MlgrahamDimitrov\AnalyticFormal.c --setup C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\build\ir\Vendor\MlgrahamDimitrov\AnalyticFormal.setup.json --json
+warning: Vendor/MlgrahamDimitrov/AnalyticFormal.lean:46:56: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Vendor/MlgrahamDimitrov/AnalyticFormal.lean:46:67: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Vendor/MlgrahamDimitrov/AnalyticFormal.lean:60:75: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Vendor/MlgrahamDimitrov/AnalyticFormal.lean:92:37: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+error: Vendor/MlgrahamDimitrov/AnalyticFormal.lean:103:11: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+error: Vendor/MlgrahamDimitrov/AnalyticFormal.lean:49:0: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+Some required targets logged failures:
+- Vendor.MlgrahamDimitrov.AnalyticFormal
+error: build failed

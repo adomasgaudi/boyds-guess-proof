@@ -1,0 +1,65 @@
+quintic series [1, 0, 1, 0, 0, -1, 0, -1, 0, -1, 1, 0, 2, 0, 2, -1, 1, -3, 0, -4]
+quintic N= 6  e=-1: 1.444979  e=+1: 1.502832
+quintic N= 7  e=-1: 1.521804  e=+1: 1.420965
+quintic N= 8  e=-1: 1.486176  e=+1: 1.447456
+quintic N= 9  e=-1: 1.524880  e=+1: 1.439310
+quintic N=10  e=-1: 1.447499  e=+1: 1.540755
+quintic N=11  e=-1: 1.478105  e=+1: 1.575535
+quintic N=12  e=-1: 1.477531  e=+1: 1.576894
+quintic N=13  e=-1: 1.553558  e=+1: 1.518814
+quintic N=14  e=-1: 1.498658  e=+1: 1.541649
+quintic N=15  e=-1: 1.523313  e=+1: 1.534573
+quintic N=16  e=-1: 1.519207  e=+1: 1.531667
+quintic N=17  e=-1: 1.583908  e=+1: 1.499123
+quintic N=18  e=-1: 1.569432  e=+1: 1.524321
+quintic N=19  e=-1: 1.558376  e=+1: 1.525615
+quintic N=20  e=-1: 1.528905  e=+1: 1.551031
+quintic N=21  e=-1: 1.548850  e=+1: 1.529100
+quintic N=22  e=-1: 1.536735  e=+1: 1.549789
+quintic N=23  e=-1: 1.537289  e=+1: 1.551441
+quintic N=24  e=-1: 1.523990  e=+1: 1.579621
+quintic N=25  e=-1: 1.541412  e=+1: 1.549969
+quintic N=26  e=-1: 1.541817  e=+1: 1.548105
+min over N = 6..26: 1.420965
+m=2 rho in (0, 1/7): 1.372962 (matrix 12)
+m=2 rho in (1/7, 1/6): 1.372962 (matrix 12)
+m=2 rho in (1/6, 1/5): 1.372962 (matrix 12)
+m=2 rho in (1/5, 1/4): 1.372962 (matrix 12)
+m=2 rho in (1/4, 2/7): 1.372851 (matrix 12)
+m=2 rho in (2/7, 1/3): 1.372851 (matrix 12)
+m=2 rho in (1/3, 2/5): 1.373603 (matrix 13)
+m=2 rho in (2/5, 3/7): 1.373603 (matrix 13)
+m=2 rho in (3/7, 1/2): 1.373603 (matrix 13)
+m=2 rho in (1/2, 4/7): 1.376559 (matrix 14)
+m=2 rho in (4/7, 3/5): 1.376559 (matrix 14)
+m=2 rho in (3/5, 2/3): 1.376559 (matrix 14)
+m=2 rho in (2/3, 5/7): 1.376792 (matrix 15)
+m=2 rho in (5/7, 3/4): 1.376792 (matrix 15)
+m=2 rho in (3/4, 4/5): 1.376729 (matrix 15)
+m=2 rho in (4/5, 5/6): 1.376729 (matrix 15)
+m=2 rho in (5/6, 6/7): 1.376729 (matrix 15)
+m=2 rho in (6/7, 1): 1.376729 (matrix 15)
+m=2 min over patterns: 1.372851
+m=3 rho in (0, 1/8): 1.377447 (matrix 17)
+m=3 rho in (1/8, 1/7): 1.377447 (matrix 17)
+m=3 rho in (1/7, 1/6): 1.377447 (matrix 17)
+m=3 rho in (1/6, 1/5): 1.377447 (matrix 17)
+m=3 rho in (1/5, 1/4): 1.377447 (matrix 17)
+m=3 rho in (1/4, 2/7): 1.377410 (matrix 17)
+m=3 rho in (2/7, 1/3): 1.377410 (matrix 17)
+m=3 rho in (1/3, 3/8): 1.377496 (matrix 18)
+m=3 rho in (3/8, 2/5): 1.377496 (matrix 18)
+m=3 rho in (2/5, 3/7): 1.377496 (matrix 18)
+m=3 rho in (3/7, 1/2): 1.377496 (matrix 18)
+m=3 rho in (1/2, 4/7): 1.377871 (matrix 19)
+m=3 rho in (4/7, 3/5): 1.377871 (matrix 19)
+m=3 rho in (3/5, 5/8): 1.377871 (matrix 19)
+m=3 rho in (5/8, 2/3): 1.377871 (matrix 19)
+m=3 rho in (2/3, 5/7): 1.378066 (matrix 20)
+m=3 rho in (5/7, 3/4): 1.378066 (matrix 20)
+m=3 rho in (3/4, 4/5): 1.378045 (matrix 20)
+m=3 rho in (4/5, 5/6): 1.378045 (matrix 20)
+m=3 rho in (5/6, 6/7): 1.378045 (matrix 20)
+m=3 rho in (6/7, 7/8): 1.378045 (matrix 20)
+m=3 rho in (7/8, 1): 1.378045 (matrix 20)
+m=3 min over patterns: 1.377410

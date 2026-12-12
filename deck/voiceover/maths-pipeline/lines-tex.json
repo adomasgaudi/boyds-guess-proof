@@ -1,0 +1,19 @@
+{
+ "_note": "The 16 hard-test lines as an author would write them in a deck script: prose with $LaTeX$. Deck macros (\\house) are declared in pipeline.mjs.",
+ "F1": "Dimitrov's bound: $n \\cdot \\log \\house{\\alpha} \\ge \\frac14 \\log 2$.",
+ "F2": "$|z|^2 = z \\bar z$. And $e^{i\\pi} + 1 = 0$.",
+ "F3": "$\\int_0^\\rho \\frac{2}{s} \\arcsin s \\, ds$.",
+ "F4": "$\\sum_k m(M_k/\\lambda)$. And $\\theta_0^{3/2}$.",
+ "F5": "$x^3 + x^2 - 1$. Its root $\\alpha$ satisfies $\\alpha \\ge 2^{1/(4n)}$.",
+ "N1": "$f : \\mathbb{Z} \\to \\mathbb{C}$. $f \\circ g$. $n!$. $\\binom{n}{k}$.",
+ "N2": "$\\liminf a_n$, $\\limsup a_n$, $\\sup S$, and $a \\equiv b \\pmod p$.",
+ "N3": "$\\mathbb{Z} \\subset \\mathbb{Q} \\subset \\mathbb{R} \\subset \\mathbb{C}$. $\\forall \\varepsilon > 0 \\; \\exists \\delta > 0$. $a \\ne b$, $x \\approx y$, and $x \\in S$.",
+ "N4": "$\\partial f / \\partial x$. $\\nabla f$. $\\|v\\|$. And $\\bar x$.",
+ "G1": "$\\alpha$, $\\beta$, $\\gamma$, $\\delta$, $\\varepsilon$, $\\zeta$, $\\eta$, $\\theta$, $\\kappa$, $\\lambda$, $\\mu$, $\\nu$, $\\xi$, $\\pi$, $\\rho$, $\\sigma$, $\\tau$, $\\varphi$, $\\chi$, $\\psi$, $\\omega$.",
+ "G2": "$\\Gamma$, $\\Delta$, $\\Theta$, $\\Lambda$, $\\Xi$, $\\Sigma$, $\\Phi$, $\\Psi$, $\\Omega$, and $\\aleph_0$.",
+ "W1": "The dissymmetrization of a Blaschke product, a sesquilinear form, a holomorphic map, a cyclotomic polynomial, and the monodromy.",
+ "W2": "The Schur–Siegel–Smyth trace problem, Pisot and Salem numbers, the transfinite diameter, polarization, equidistribution, the resultant, the Wronskian, and Teichmüller space.",
+ "P1": "Schinzel, Zassenhaus, Dobrowolski, Dufresnoy and Chamfy, Bilu, Mignotte, Konyagin, and Akhmedzyanova.",
+ "P2": "Dubinin, Dimitrov, Weierstrass, Chebyshev, Łojasiewicz, Erdős and Turán, and Ramanujan.",
+ "P3": "Grothendieck, Noether, Gödel, Kronecker, Mahler, Lehmer, Smyth, Pritsker, Rhin, Stankov, and Garth."
+}

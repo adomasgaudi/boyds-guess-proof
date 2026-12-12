@@ -1,0 +1,85 @@
+k 3 certs at d0 50 degrees 50 .. 62 crude worst g_m/m: 0.9540 0.9739 1.0275 at [(61, 0.401), (61, 0.401), (61, 0.343)] FAIL
+k 3 certs at d0 50 degrees 50 .. 62 schur worst g_m/m: 0.9540 0.9739 0.9903 at [(61, 0.401), (61, 0.401), (61, 0.401)] OK
+k 3 certs at d0 62 degrees 62 .. 80 crude worst g_m/m: 0.9518 0.9698 1.0207 at [(78, 0.406), (78, 0.406), (78, 0.333)] FAIL
+k 3 certs at d0 62 degrees 62 .. 80 schur worst g_m/m: 0.9518 0.9698 0.9837 at [(78, 0.406), (78, 0.406), (78, 0.406)] OK
+k 3 certs at d0 110 degrees 110 .. inf schur worst g_m/m: 0.9486 0.9654 0.9753 at [(1320, 0.422), (1320, 0.422), (1320, 0.422)] OK
+k 3 certs at d0 80 degrees 80 .. 110 schur worst g_m/m: 0.9488 0.9653 0.9770 at [(107, 0.41), (107, 0.41), (107, 0.41)] OK
+k 3 certs at d0 41 degrees 41 .. 50 schur worst g_m/m: 0.9564 0.9786 0.9976 at [(49, 0.396), (49, 0.396), (49, 0.396)] OK
+k 3 certs at d0 36 degrees 36 .. 41 schur worst g_m/m: 0.9573 0.9810 1.0016 at [(41, 0.391), (41, 0.391), (41, 0.391)] FAIL
+k 3 certs at d0 32 degrees 32 .. 36 schur worst g_m/m: 0.9589 0.9840 1.0064 at [(36, 0.387), (36, 0.387), (36, 0.387)] FAIL
+
+real	0m44.687s
+user	0m42.560s
+sys	0m1.058s
+Traceback (most recent call last):
+  File "/home/claude/boyd/explore/f_code/fregion.py", line 57, in <module>
+    certs=getcerts(k,d0)
+  File "/home/claude/boyd/explore/f_code/fregion.py", line 21, in getcerts
+    c=design(n,sig,d0,k,sstar,xf*LB*(1-k*sstar),keyset(n),nt=max(2400,600*n))
+  File "/home/claude/boyd/explore/f_code/flp.py", line 42, in design
+    res=linprog(obj,A_ub=A,b_ub=b,bounds=bnds,method='highs')
+  File "/usr/local/lib/python3.13/site-packages/scipy/optimize/_linprog.py", line 649, in linprog
+    lp, solver_options = _parse_linprog(lp, options, meth)
+                         ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/scipy/optimize/_linprog_util.py", line 1026, in _parse_linprog
+    lp = _clean_inputs(lp._replace(A_ub=A_ub, A_eq=A_eq))
+  File "/usr/local/lib/python3.13/site-packages/scipy/optimize/_linprog_util.py", line 326, in _clean_inputs
+    raise ValueError(
+        "Invalid input for linprog: A_ub must not contain values "
+        "inf, nan, or None")
+ValueError: Invalid input for linprog: A_ub must not contain values inf, nan, or None
+Traceback (most recent call last):
+  File "/home/claude/boyd/explore/f_code/fregion.py", line 57, in <module>
+    certs=getcerts(k,d0)
+  File "/home/claude/boyd/explore/f_code/fregion.py", line 21, in getcerts
+    c=design(n,sig,d0,k,sstar,xf*LB*(1-k*sstar),keyset(n),nt=max(2400,600*n))
+  File "/home/claude/boyd/explore/f_code/flp.py", line 42, in design
+    res=linprog(obj,A_ub=A,b_ub=b,bounds=bnds,method='highs')
+  File "/usr/local/lib/python3.13/site-packages/scipy/optimize/_linprog.py", line 649, in linprog
+    lp, solver_options = _parse_linprog(lp, options, meth)
+                         ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/scipy/optimize/_linprog_util.py", line 1026, in _parse_linprog
+    lp = _clean_inputs(lp._replace(A_ub=A_ub, A_eq=A_eq))
+  File "/usr/local/lib/python3.13/site-packages/scipy/optimize/_linprog_util.py", line 326, in _clean_inputs
+    raise ValueError(
+        "Invalid input for linprog: A_ub must not contain values "
+        "inf, nan, or None")
+ValueError: Invalid input for linprog: A_ub must not contain values inf, nan, or None
+Traceback (most recent call last):
+  File "/home/claude/boyd/explore/f_code/fregion.py", line 57, in <module>
+    certs=getcerts(k,d0)
+  File "/home/claude/boyd/explore/f_code/fregion.py", line 21, in getcerts
+    c=design(n,sig,d0,k,sstar,xf*LB*(1-k*sstar),keyset(n),nt=max(2400,600*n))
+  File "/home/claude/boyd/explore/f_code/flp.py", line 42, in design
+    res=linprog(obj,A_ub=A,b_ub=b,bounds=bnds,method='highs')
+  File "/usr/local/lib/python3.13/site-packages/scipy/optimize/_linprog.py", line 649, in linprog
+    lp, solver_options = _parse_linprog(lp, options, meth)
+                         ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/scipy/optimize/_linprog_util.py", line 1026, in _parse_linprog
+    lp = _clean_inputs(lp._replace(A_ub=A_ub, A_eq=A_eq))
+  File "/usr/local/lib/python3.13/site-packages/scipy/optimize/_linprog_util.py", line 326, in _clean_inputs
+    raise ValueError(
+        "Invalid input for linprog: A_ub must not contain values "
+        "inf, nan, or None")
+ValueError: Invalid input for linprog: A_ub must not contain values inf, nan, or None
+k 4 certs at d0 56 degrees 56 .. 70 schur worst g_m/m: 0.9515 0.9706 0.9858 1.0011 at [(69, 0.398), (69, 0.398), (69, 0.398), (69, 0.398)] FAIL
+k 4 certs at d0 48 degrees 48 .. 56 schur worst g_m/m: 0.9524 0.9729 0.9900 1.0069 at [(55, 0.392), (55, 0.392), (55, 0.392), (55, 0.392)] FAIL
+k 4 certs at d0 70 degrees 70 .. 90 schur worst g_m/m: 0.9492 0.9665 0.9795 0.9922 at [(88, 0.403), (88, 0.403), (88, 0.403), (88, 0.403)] OK
+k 4 certs at d0 62 degrees 62 .. 70 schur worst g_m/m: 0.9495 0.9675 0.9815 0.9955 at [(69, 0.398), (69, 0.398), (69, 0.398), (69, 0.398)] OK
+k 4 certs at d0 90 degrees 90 .. 130 schur worst g_m/m: 0.9467 0.9630 0.9740 0.9846 at [(125, 0.409), (125, 0.409), (125, 0.409), (125, 0.409)] OK
+k 4 certs at d0 130 degrees 130 .. inf schur worst g_m/m: 0.9462 0.9623 0.9710 0.9794 at [(1560, 0.422), (1560, 0.422), (1560, 0.422), (1560, 0.422)] OK
+k 4 certs at d0 56 degrees 56 .. 62 schur worst g_m/m: 0.9503 0.9691 0.9842 0.9995 at [(61, 0.395), (61, 0.395), (61, 0.395), (61, 0.395)] OK
+k 5 certs at d0 80 degrees 80 .. 100 schur worst g_m/m: 0.9465 0.9632 0.9752 0.9870 1.0000 at [(98, 0.401), (98, 0.401), (98, 0.401), (98, 0.401), (98, 0.382)] OK
+real	2m2.430s
+user	1m51.894s
+sys	0m2.602s
+k 5 certs at d0 100 degrees 100 .. 140 schur worst g_m/m: 0.9446 0.9607 0.9709 0.9808 0.9917 at [(135, 0.407), (135, 0.407), (135, 0.407), (135, 0.407), (135, 0.385)] OK
+k 5 certs at d0 140 degrees 140 .. inf schur worst g_m/m: 0.9453 0.9610 0.9693 0.9772 0.9847 at [(1680, 0.422), (1680, 0.422), (1680, 0.422), (1680, 0.422), (1680, 0.422)] OK
+k 1 certs at d0 5 degrees 5 .. 6 crude worst g_m/m: 1.0308 at [(6, 0.352)] FAIL
+k 1 certs at d0 6 degrees 6 .. 7 crude worst g_m/m: 1.0200 at [(7, 0.362)] FAIL
+k 1 certs at d0 7 degrees 7 .. 8 crude worst g_m/m: 1.0111 at [(8, 0.369)] FAIL
+k 1 certs at d0 8 degrees 8 .. 9 crude worst g_m/m: 1.0038 at [(9, 0.375)] FAIL
+k 1 certs at d0 9 degrees 9 .. 10 crude worst g_m/m: 0.9980 at [(10, 0.38)] OK
+k 1 certs at d0 10 degrees 10 .. 11 crude worst g_m/m: 0.9937 at [(11, 0.383)] OK
+k 1 certs at d0 12 degrees 12 .. 13 crude worst g_m/m: 0.9876 at [(13, 0.389)] OK
+k 1 certs at d0 12 degrees 12 .. inf crude worst g_m/m: 1.0207 at [(144, 0.422)] FAIL

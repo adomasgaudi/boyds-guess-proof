@@ -1,0 +1,1 @@
+So logicians tried giving truth more values. Łukasiewicz, also Polish, allowed a middle value, and later a whole range between false and true. An American, Emil Post, arranged the values in a cycle, so that negating repeatedly brings you back to the start. A rule that gives every sentence a value is called a valuation, from the Latin word for "to be worth".

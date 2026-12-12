@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Boyd's guess progress map</title>
+<meta name="claude:search" content="One tall bar standing for the whole of Boyd's conjecture on polynomials with whole-number coefficients. The bar is cut into ten families of polynomials. Each band is filled from the left in the order history filled it: work before 2000, work from 2000 to 2025, the 2026 preprints, and this project, as far as the proved bound has climbed toward Boyd's bound, the plastic number θ to the power 3/2. Striped is numerical or conditional, empty is work left. A research progress bar.">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* layout: a single tall bar; band height = share of the work (a judgment); each band fills left to right in historical order */
+:root{--bg:#f3f5f7;--ink:#15202b;--mute:#5a6775;--line:#c9d1d9;--empty:#ffffff;--e0:#9aa6b2;--e1:#5f7488;--e2:#8a63c9;--us:#0b8a6a;--f:'IBM Plex Sans',system-ui,sans-serif;--m:'IBM Plex Mono',ui-monospace,monospace}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#10161c;--ink:#e8edf2;--mute:#9aa7b4;--line:#3a4753;--empty:#1b242d;--e0:#5b6772;--e1:#7f95aa;--e2:#a98ae0;--us:#2fb38f}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#10161c;--ink:#e8edf2;--mute:#9aa7b4;--line:#3a4753;--empty:#1b242d;--e0:#5b6772;--e1:#7f95aa;--e2:#a98ae0;--us:#2fb38f}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.4 var(--f)}
+main{max-width:560px;margin:0 auto;padding:20px 16px 32px;display:grid;gap:12px}
+h1{margin:0;font-size:22px;line-height:1.2;text-wrap:balance}p{margin:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.goal{font-family:var(--m);font-size:22px}
+.sum{font-size:13px;color:var(--mute)}
+.key{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12.5px;color:var(--mute)}
+.key i{display:inline-block;width:12px;height:12px;border-radius:2px;vertical-align:-1px;margin-right:5px;border:1px solid var(--line)}
+.bar{height:920px;display:flex;flex-direction:column;border:2px solid var(--ink);border-radius:6px;overflow:hidden;background:var(--empty)}
+.band{position:relative;border-top:1px solid var(--bg);min-height:38px;display:flex}
+.band:first-child{border-top:0}
+.band.sep{border-top:3px solid var(--ink)}
+.band>i{display:block;height:100%;border-right:1px solid var(--empty)}
+.e0{background:var(--e0)}.e1{background:var(--e1)}.e2{background:var(--e2)}.us{background:var(--us)}
+.st{background:repeating-linear-gradient(135deg,var(--us) 0 6px,var(--empty) 6px 10px)}
+.lab{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:2px;padding:2px 8px;line-height:1.15}
+.lab b,.lab small{background:var(--bg);color:var(--ink);padding:0 5px;border-radius:3px}
+.lab b{font-size:12.5px;font-weight:600}.lab small{font-size:11px;color:var(--mute)}
+</style>
+</head>
+<body>
+<main>
+<h1>All of Boyd's guess, in one bar</h1>
+<p class="goal">R<sup>d</sup> ≥ θ<sup>3/2</sup></p>
+<p class="sum">θ is the number with θ³ = θ + 1 (the plastic number). It is the smallest possible total outward push (Smyth). 3/2 is degree ÷ roots outside for Boyd's cubic: 3 roots, 2 outside.</p>
+<div class="key"><span><i class="e0"></i>before 2000</span><span><i class="e1"></i>2000 to 2025</span><span><i class="e2"></i>2026 preprints, others</span><span><i class="us"></i>this project, proved</span><span><i class="st"></i>this project, numerical or conditional</span><span><i style="background:var(--empty)"></i>left</span></div>
+<div class="bar" role="img" aria-label="One bar split into ten families of polynomials; each band is filled left to right in historical order toward Boyd's bound">
+<div class="band" style="flex:4"><i class="e0" style="width:100%"></i><div class="lab"><b>Constant term not ±1</b><small>classical</small></div></div>
+<div class="band sep" style="flex:6"><i class="e0" style="width:66.7%"></i><i class="e0" style="width:6.7%"></i><i class="e2" style="width:8.8%"></i><i class="us" style="width:17.8%"></i><div class="lab"><b>Lopsided: at most 1 root inside</b><small>Smyth 1971 · Dubickas 1997 · He 2026 · us</small></div></div>
+<div class="band" style="flex:6"><i class="e0" style="width:66.7%"></i><i class="e0" style="width:6.7%"></i><i class="e2" style="width:8.8%"></i><i class="us" style="width:17.8%"></i><div class="lab"><b>Lopsided: a third or more inside</b><small>Smyth 1971 · Dubickas 1997 · He 2026 · us</small></div></div>
+<div class="band" style="flex:3"><i class="e0" style="width:66.7%"></i><i class="e0" style="width:6.7%"></i><i class="e2" style="width:8.8%"></i><i class="us" style="width:17.8%"></i><div class="lab"><b>Lopsided: Boyd's five-term family</b><small>Smyth · Dubickas · He · us, tonight</small></div></div>
+<div class="band" style="flex:8"><i class="e0" style="width:30%"></i><i class="e1" style="width:40%"></i><i class="st" style="width:30%"></i><div class="lab"><b>Every size up to 40, by computer</b><small>Boyd 1985 to size 12 · Rhin and Wu 2007 to 28 · us to 40</small></div></div>
+<div class="band" style="flex:10"><i class="e0" style="width:66.7%"></i><i class="e0" style="width:6.7%"></i><i class="e2" style="width:8.8%"></i><i class="st" style="width:17.8%"></i><div class="lab"><b>Lopsided: a fixed few inside, large size</b><small>Smyth · Dubickas · He · us beyond a border</small></div></div>
+<div class="band" style="flex:33"><i class="e0" style="width:66.7%"></i><i class="e0" style="width:6.7%"></i><i class="e2" style="width:8.8%"></i><div class="lab"><b>Lopsided: the wedge</b><small>2 or more inside, under a third</small><small>Smyth 1971: two thirds of the way</small><small>Dubickas 1997 · He 2026: to √2</small><small>the rest: open</small></div></div>
+<div class="band sep" style="flex:6"><i class="e1" style="width:41.1%"></i><i class="e1" style="width:58.9%"></i><div class="lab"><b>Mirrored: no root on the circle</b><small>Dimitrov 2019 · Pritsker 2021</small></div></div>
+<div class="band" style="flex:8"><i class="e1" style="width:41.1%"></i><i class="e2" style="width:47.2%"></i><i class="st" style="width:11.7%"></i><div class="lab"><b>Mirrored: few roots off the circle</b><small>Dimitrov 2019 · shou 2026 · us, Theorem K</small></div></div>
+<div class="band" style="flex:16"><i class="e1" style="width:41.1%"></i><i class="e2" style="width:47.2%"></i><i class="us" style="width:1.7%"></i><div class="lab"><b>Mirrored: the rest</b><small>Dimitrov 2019: to 2<sup>1/4</sup></small><small>shou 2026 · us, Theorem J, a sliver further</small><small>the rest: open</small></div></div>
+</div>
+<p class="sum">Band height is a judgment of how much of the work each family is, not a count of polynomials. Fill is log of the proved bound ÷ log of θ<sup>3/2</sup>; the computer band is filled by size reached ÷ 40. Smyth's bound θ lands at exactly two thirds because θ = (θ<sup>3/2</sup>)<sup>2/3</sup>. Lopsided means not reciprocal; mirrored means reciprocal. The He and shou preprints could not be found tonight. No human has checked this project's results. 12 December 2026, 05:40.</p>
+</main>
+</body>
+</html>

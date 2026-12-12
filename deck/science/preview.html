@@ -1,0 +1,297 @@
+<!doctype html><html><head><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet"><style>*{margin:0;padding:0} html{zoom:0.5} /* Marks & Channels tokens (light first; dark used for statement slides) */
+:root {
+  --surface: #fbfaf7;
+  --surface-raised: #ffffff;
+  --ink: #1b1c20;
+  --ink-muted: #575a63;
+  --rule: #d8d6cf;
+  --grid: #ebe9e3;
+  --context: #c4c2bb;
+  --cat-1: #0072b2;
+  --cat-2: #e69f00;
+  --cat-3: #009e73;
+  --cat-4: #d55e00;
+  --cat-5: #56b4e9;
+  --seq-1: #e3eef8;
+  --seq-2: #a9cde6;
+  --seq-5: #0b4a86;
+  --dark-surface: #141519;
+  --dark-raised: #1c1d22;
+  --dark-ink: #ecebe6;
+  --dark-muted: #a2a4ac;
+  --dark-rule: #34363d;
+  --dark-cat-1: #4aa8e0;
+  --dark-cat-2: #f0b23a;
+  --font-sans: 'Inter', 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: 'IBM Plex Mono', 'Courier New', monospace;
+}
+
+body { font-family: var(--font-sans); color: var(--ink); }
+
+section {
+  counter-increment: page;
+  background: var(--surface);
+  color: var(--ink);
+  padding: 128px 128px 160px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  font-family: var(--font-sans);
+}
+section.dark { background: var(--dark-surface); color: var(--dark-ink); }
+
+.eyebrow { font-family: var(--font-mono); font-size: 24px; font-weight: 500; color: var(--cat-1); letter-spacing: 2px; text-transform: uppercase; }
+.dark .eyebrow { color: var(--dark-cat-1); }
+h1 { font-size: 96px; font-weight: 700; line-height: 1.05; letter-spacing: -2px; }
+h2 { font-size: 56px; font-weight: 700; line-height: 1.1; letter-spacing: -1px; width: 1664px; }
+h3 { font-size: 36px; font-weight: 600; line-height: 1.2; }
+p { font-size: 28px; line-height: 1.4; }
+.lead { font-size: 36px; line-height: 1.35; color: var(--ink-muted); width: 1300px; }
+.dark .lead { color: var(--dark-muted); }
+.muted { color: var(--ink-muted); }
+.dark .muted { color: var(--dark-muted); }
+.small { font-size: 24px; line-height: 1.35; color: var(--ink-muted); }
+.dark .small { color: var(--dark-muted); }
+.math { font-family: var(--font-mono); font-size: 32px; font-weight: 500; }
+.big-math { font-family: var(--font-mono); font-size: 56px; font-weight: 500; }
+
+.head { display: flex; flex-direction: column; gap: 16px; }
+.row { display: flex; gap: 48px; align-items: flex-start; }
+.col { display: flex; flex-direction: column; gap: 20px; }
+.grow { flex: 1; }
+
+.card { background: var(--surface-raised); border: 2px solid var(--rule); border-radius: 6px; padding: 32px 36px; display: flex; flex-direction: column; gap: 14px; }
+.dark .card { background: var(--dark-raised); border-color: var(--dark-rule); }
+.card .tag { font-family: var(--font-mono); font-size: 24px; font-weight: 500; color: var(--ink-muted); }
+.dark .card .tag { color: var(--dark-muted); }
+.card.blue { border-top: 10px solid var(--cat-1); }
+.card.orange { border-top: 10px solid var(--cat-2); }
+.card.grey { border-top: 10px solid var(--context); }
+.card.ink { border-top: 10px solid var(--ink); }
+
+.verdict { font-size: 30px; font-weight: 600; line-height: 1.35; padding: 20px 28px; border-left: 8px solid var(--cat-1); background: var(--seq-1); width: 1300px; }
+.verdict.closed { border-left-color: var(--ink-muted); background: var(--grid); }
+
+.footer { position: absolute; left: 128px; bottom: 64px; width: 1300px; font-family: var(--font-mono); font-size: 24px; color: var(--ink-muted); }
+.dark .footer { color: var(--dark-muted); }
+
+.vo { position: absolute; left: 1536px; top: 808px; width: 256px; height: 144px; border-radius: 6px; object-fit: cover; }
+
+.stat { font-family: var(--font-mono); font-size: 72px; font-weight: 500; line-height: 1; }
+.stat-label { font-size: 24px; color: var(--ink-muted); }
+
+table { font-size: 26px; color: var(--ink); }
+.dark table { color: var(--dark-ink); }
+
+.pill { font-family: var(--font-mono); font-size: 24px; font-weight: 500; padding: 6px 16px; border-radius: 6px; background: var(--grid); color: var(--ink); align-self: flex-start; }
+.pill.blue { background: var(--seq-1); color: var(--seq-5); }
+.pill.orange { background: #fbe9c4; color: #6b4700; }
+.pill.dead { background: #f6dccb; color: #7a3300; }
+
+@keyframes rise { from { opacity: 0; transform: translate(0px, 24px); } to { opacity: 1; transform: translate(0px, 0px); } }
+.in { animation: rise 500ms ease-out both; animation-delay: calc(var(--i, 0) * 120ms); }
+
+.src { position: absolute; left: 128px; bottom: 64px; width: 1360px; font-family: var(--font-mono); font-size: 24px; color: var(--ink-muted); }
+.dark .src { color: var(--dark-muted); }
+.src a { color: inherit; }
+.big { font-size: 44px; line-height: 1.25; font-weight: 600; width: 1500px; }
+.card p { font-size: 28px; }
+.card.green { border-top: 10px solid var(--cat-3); }
+.ours { font-family: var(--font-mono); font-size: 24px; color: var(--cat-3); }
+ .vo{background:#333} body{background:#fff}</style></head><body><section style="position:relative;width:1920px;height:1080px;overflow:hidden;margin:0 0 40px 0;outline:2px solid #999" id="cover" class="dark" data-transition="fade" style="justify-content:center;">
+<svg aria-label="How Claude Science works: you ask in a chat, Claude writes and runs code, a figure comes back, and its Details show how it was made" width="520" height="560" viewBox="0 0 520 560" style="position:absolute; left:1250px; top:170px; width:520px; height:560px;">
+<rect x="20" y="10" width="480" height="96" rx="8" fill="#1c1d22" stroke="#34363d" stroke-width="3"/>
+<text x="50" y="70" fill="#ecebe6" font-family="Inter, Arial" font-size="32">1 · you ask in a chat</text>
+<path d="M260 112 v40" stroke="#4aa8e0" stroke-width="5"/><path d="M248 146 l12 18 l12 -18 z" fill="#4aa8e0"/>
+<rect x="20" y="170" width="480" height="96" rx="8" fill="#1c1d22" stroke="#34363d" stroke-width="3"/>
+<text x="50" y="230" fill="#ecebe6" font-family="Inter, Arial" font-size="32">2 · it writes and runs code</text>
+<path d="M260 272 v40" stroke="#4aa8e0" stroke-width="5"/><path d="M248 306 l12 18 l12 -18 z" fill="#4aa8e0"/>
+<rect x="20" y="330" width="480" height="96" rx="8" fill="#1c1d22" stroke="#34363d" stroke-width="3"/>
+<text x="50" y="390" fill="#ecebe6" font-family="Inter, Arial" font-size="32">3 · a figure or table</text>
+<path d="M260 432 v40" stroke="#f0b23a" stroke-width="5"/><path d="M248 466 l12 18 l12 -18 z" fill="#f0b23a"/>
+<rect x="20" y="490" width="480" height="66" rx="8" fill="none" stroke="#f0b23a" stroke-width="3"/>
+<text x="50" y="534" fill="#f0b23a" font-family="Inter, Arial" font-size="28">Details: how it was made</text>
+</svg>
+<div class="head" style="width:1050px;">
+<p class="eyebrow in" style="--i:0;">Claude Science (beta) × Gödel–Monodromy · updated 9 Dec</p>
+<h1 class="in" style="--i:1;">Could Claude Science help this project?</h1>
+<p class="lead in" style="--i:2; width:1000px;">After trying: not for the maths yet. Maybe later for numbers, papers and figures.</p>
+</div>
+<p class="footer">Narration plays by itself in Present mode. In this view, press ▶ on a slide’s tile.</p>
+<img class="vo" src="/_blob/dd4e2b1cd06a720ea57ecb316cabc9fd" data-video="/_blob/a7f093cfe7497cada695f5edba86a25a" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+
+</section>
+
+<section style="position:relative;width:1920px;height:1080px;overflow:hidden;margin:0 0 40px 0;outline:2px solid #999" id="what">
+<div class="head">
+<p class="eyebrow">What it is · outside facts, from Anthropic’s docs</p>
+<h2>Plugins that add science tools to a Claude chat</h2>
+</div>
+<div class="row" style="gap:40px; align-items:stretch;">
+<div class="card blue grow"><h3>Runs code</h3><p>Python in the cloud. NumPy, SciPy ready.</p></div>
+<div class="card blue grow"><h3>Reads papers</h3><p>Finds and checks papers, reads long PDFs.</p></div>
+<div class="card orange grow"><h3>Shows its working</h3><p>Every figure has <b>Details</b>: the code that made it.</p></div>
+</div>
+<p class="small">Beta · claude.ai and the Claude desktop app</p>
+<p class="src">Sources: <a href="https://claude.com/docs/claude-science-in-claude/overview.md">overview</a> · <a href="https://claude.com/docs/claude-science-in-claude/tools-and-environments.md">tools</a> · <a href="https://claude.com/docs/claude-science-in-claude/artifacts.md">results</a></p>
+<img class="vo" src="/_blob/fdfda73b0911d39d5f9b3f3a4709fad6" data-video="/_blob/de8ab4c3324e43207a168b8f4b7b1949" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+
+</section>
+
+<section style="position:relative;width:1920px;height:1080px;overflow:hidden;margin:0 0 40px 0;outline:2px solid #999" id="tried">
+<div class="head">
+<p class="eyebrow">Tried · 8 Dec, from Claude Code</p>
+<h2>From our agents, Claude Science was out of reach</h2>
+</div>
+<div class="row" style="gap:40px; align-items:stretch;">
+<div class="card grey grow"><p class="tag">Claude Science plugin</p><h3>Not available</h3><p>Plugin list in Claude Code: empty.</p></div>
+<div class="card grey grow"><p class="tag">Life-science connectors</p><h3>Reachable, off topic</h3><p>PubMed “Dubinin capacity”: adsorption chemistry, a different Dubinin.</p></div>
+</div>
+<p class="verdict closed">Nothing usable for this maths.</p>
+<p class="src">Ours: explore/DUBININ-SOURCES-2.md · explore/THEOREM-J-USES.md §5</p>
+<img class="vo" src="/_blob/82eac066e266046d23c844bc243b28a9" data-video="/_blob/6b6b51cb5d11ce0ff66682093729371c" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+
+</section>
+
+<section style="position:relative;width:1920px;height:1080px;overflow:hidden;margin:0 0 40px 0;outline:2px solid #999" id="now">
+<div class="head">
+<p class="eyebrow">Ours · what actually produced results</p>
+<h2>Lean, Node scripts and open papers did the work</h2>
+</div>
+<div class="row" style="gap:24px; align-items:stretch;">
+<div class="card ink grow"><h3>Lean</h3><p>Theorem J and He’s inequality compile, no <code>sorry</code>.</p><p class="small">Default kernel only; --paranoid not run.</p></div>
+<div class="card ink grow"><h3>Node</h3><p>61 scripts in explore/. Certificates recomputed independently.</p></div>
+<div class="card ink grow"><h3>Open papers</h3><p>Dubinin’s papers, read with pdftotext.</p></div>
+<div class="card ink grow"><h3>AI referees</h3><p>The other proofs.</p></div>
+</div>
+<p class="big">No human mathematician has checked any of it.</p>
+<p class="src">Ours: RESULTS.md · lean/RUNLOG.md · explore/kappa-check.log</p>
+<img class="vo" src="/_blob/6350524a7d81c52c637624a3fa7eca85" data-video="/_blob/e9b17330341e7b919c726b478f2f43dd" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+
+</section>
+
+<section style="position:relative;width:1920px;height:1080px;overflow:hidden;margin:0 0 40px 0;outline:2px solid #999" id="use1">
+<div class="head">
+<p class="eyebrow">Use 1 · numbers · not tried</p>
+<h2>An independent program for our certificates</h2>
+</div>
+<div class="row" style="gap:48px; align-items:stretch;">
+<div class="card grey grow"><p class="tag">today</p><h3>Node, twice</h3><p>kappa-bound.js finds them; kappa-check.js rechecks: all checks pass.</p></div>
+<div class="card blue grow"><p class="tag">with Claude Science</p><h3>Python, from the statement</h3><p>Each number keeps its code.</p></div>
+</div>
+<p class="verdict">These certificates sit behind 0.3794 and Theorem K.</p>
+<p class="src">Ours: explore/KAPPA-BOUND.md §3, §6 · Outside: <a href="https://claude.com/docs/claude-science-in-claude/tools-and-environments.md">tools</a></p>
+<img class="vo" src="/_blob/0604d08f105607a9013112fabe7d53e3" data-video="/_blob/a13f0951bcb59a7a82ab0fbd42af95b7" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+
+</section>
+
+<section style="position:relative;width:1920px;height:1080px;overflow:hidden;margin:0 0 40px 0;outline:2px solid #999" id="use2">
+<div class="head">
+<p class="eyebrow">Use 2 · literature · mostly done without it</p>
+<h2>We read Dubinin without Claude Science</h2>
+</div>
+<div class="row" style="gap:32px; align-items:stretch;">
+<div class="card ink grow"><p class="tag">read</p><p>Open papers, the 2018 chapter, book pages via preview.</p></div>
+<div class="card blue grow"><p class="tag">found</p><p>Theorem J: not there. Exercise 4.4(7) asks Conjecture A for four spikes.</p></div>
+<div class="card grey grow"><p class="tag">still unread</p><p>Some book pages. Needs a library PDF.</p></div>
+</div>
+<p class="src">Ours: explore/DUBININ-SOURCES-2.md</p>
+<img class="vo" src="/_blob/2066515a3092269ace98e71d59d03caf" data-video="/_blob/6604d08a7787eda669e0aac9a5eb9aee" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+
+</section>
+
+<section style="position:relative;width:1920px;height:1080px;overflow:hidden;margin:0 0 40px 0;outline:2px solid #999" id="use3">
+<div class="head">
+<p class="eyebrow">Use 3 · figures</p>
+<h2>Charts that keep the code that drew them</h2>
+</div>
+<div class="row" style="gap:64px; align-items:center;">
+<svg aria-label="Example figure: n times log house of alpha. Dimitrov 2019, proved, every alpha: 0.1733. shou, November 2026 preprint, reciprocal alpha: 0.3723. Ours, reciprocal alpha, given Theorem J, AI-refereed: 0.3794." width="860" height="470" viewBox="0 0 860 470" style="width:860px; height:470px;">
+<line x1="60" y1="20" x2="60" y2="450" stroke="#1b1c20" stroke-width="2"/>
+<text x="70" y="52" font-family="Inter, Arial" font-size="24" fill="#575a63">Dimitrov 2019 · proved · every α (outside)</text>
+<rect x="60" y="64" width="274" height="72" fill="#c4c2bb"/>
+<text x="350" y="112" font-family="IBM Plex Mono, monospace" font-size="30" fill="#1b1c20">0.1733</text>
+<text x="70" y="192" font-family="Inter, Arial" font-size="24" fill="#575a63">shou, Nov 2026 · preprint · reciprocal α (outside)</text>
+<rect x="60" y="204" width="589" height="72" fill="#c4c2bb"/>
+<text x="665" y="252" font-family="IBM Plex Mono, monospace" font-size="30" fill="#1b1c20">0.3723</text>
+<text x="70" y="332" font-family="Inter, Arial" font-size="24" fill="#0072b2">ours · given Theorem J · AI-refereed · reciprocal α</text>
+<rect x="60" y="344" width="600" height="72" fill="#e3eef8" stroke="#0072b2" stroke-width="3" stroke-dasharray="10 6"/>
+<text x="676" y="392" font-family="IBM Plex Mono, monospace" font-size="30" fill="#0b4a86">0.3794</text>
+</svg>
+<div class="col grow">
+<p class="math">n · log house(α) ≥</p>
+<p>Change it in plain words.</p>
+<p><b>Details</b> keeps its code.</p>
+</div>
+</div>
+<p class="src">Ours: RESULTS.md rows 2, 6 · explore/KAPPA-BOUND.md · Outside: <a href="https://claude.com/docs/claude-science-in-claude/artifacts.md">artifacts</a></p>
+<img class="vo" src="/_blob/8158b992e4ccc777a814094b7f189c5b" data-video="/_blob/58791ae28e6df47751a72ebb93b39765" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+
+</section>
+
+<section style="position:relative;width:1920px;height:1080px;overflow:hidden;margin:0 0 40px 0;outline:2px solid #999" id="use4">
+<div class="head">
+<p class="eyebrow">Use 4 · checking · outside facts</p>
+<h2>A Reviewer for computed claims</h2>
+</div>
+<div class="row" style="gap:48px; align-items:stretch;">
+<div class="card blue grow"><h3>What it is</h3><p>Started from the chat’s activity panel. Checks claims against the record of what ran.</p></div>
+<div class="card grey grow"><h3>What it is not</h3><p>A proof checker. It does not re-run the analysis.</p></div>
+</div>
+<p class="verdict">Lean checks proofs. The Reviewer would check numbers.</p>
+<p class="src">Sources: <a href="https://claude.com/docs/claude-science-in-claude/overview.md">overview</a> · <a href="https://claude.com/docs/claude-science/overview.md">desktop app overview</a></p>
+<img class="vo" src="/_blob/fde93eede1d04206e0ac94f3bfa10e1d" data-video="/_blob/4328f1869438f139d68f661b80e94a03" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+
+</section>
+
+<section style="position:relative;width:1920px;height:1080px;overflow:hidden;margin:0 0 40px 0;outline:2px solid #999" id="compare">
+<div class="head">
+<p class="eyebrow">What it would add</p>
+<h2>Today, and with Claude Science</h2>
+</div>
+<table style="width:1500px; border-collapse:collapse; font-size:30px;">
+<tr><th style="text-align:left; padding:12px 20px; border-bottom:3px solid #1b1c20;"></th><th style="text-align:left; padding:12px 20px; border-bottom:3px solid #1b1c20;">Today (ours)</th><th style="text-align:left; padding:12px 20px; border-bottom:3px solid #1b1c20; color:#0072b2;">With Claude Science</th></tr>
+<tr><td style="padding:12px 20px; border-bottom:2px solid #d8d6cf;"><b>Python</b></td><td style="padding:12px 20px; border-bottom:2px solid #d8d6cf;">not installed</td><td style="padding:12px 20px; border-bottom:2px solid #d8d6cf;">in the cloud</td></tr>
+<tr><td style="padding:12px 20px; border-bottom:2px solid #d8d6cf;"><b>Figure’s origin</b></td><td style="padding:12px 20px; border-bottom:2px solid #d8d6cf;">a script in the folder</td><td style="padding:12px 20px; border-bottom:2px solid #d8d6cf;">Details on the figure</td></tr>
+<tr><td style="padding:12px 20px; border-bottom:2px solid #d8d6cf;"><b>Number checks</b></td><td style="padding:12px 20px; border-bottom:2px solid #d8d6cf;">Node, another agent</td><td style="padding:12px 20px; border-bottom:2px solid #d8d6cf;">plus the Reviewer</td></tr>
+<tr><td style="padding:12px 20px; border-bottom:2px solid #d8d6cf;"><b>Proofs</b></td><td style="padding:12px 20px; border-bottom:2px solid #d8d6cf;">Lean</td><td style="padding:12px 20px; border-bottom:2px solid #d8d6cf;">Lean</td></tr>
+<tr><td style="padding:12px 20px; border-bottom:2px solid #d8d6cf;"><b>Literature</b></td><td style="padding:12px 20px; border-bottom:2px solid #d8d6cf;">open papers, previews</td><td style="padding:12px 20px; border-bottom:2px solid #d8d6cf;">plus library PDFs</td></tr>
+<tr><td style="padding:12px 20px;"><b>Many agents</b></td><td style="padding:12px 20px;">Claude Code</td><td style="padding:12px 20px;">not available there</td></tr>
+</table>
+<p class="src">Outside: <a href="https://claude.com/docs/claude-science-in-claude/overview.md">overview</a> · <a href="https://claude.com/docs/claude-science/migration-faq.md">Claude Code FAQ</a> · Ours: explore/DUBININ-SOURCES-2.md</p>
+<img class="vo" src="/_blob/8369e73008bc785d10ff0d99c71c6792" data-video="/_blob/27190f68b614c91b3532e65577dd5a55" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+
+</section>
+
+<section style="position:relative;width:1920px;height:1080px;overflow:hidden;margin:0 0 40px 0;outline:2px solid #999" id="limits" class="dark">
+<div class="head">
+<p class="eyebrow">Honest limits</p>
+<h2>Where it stops</h2>
+</div>
+<div class="row" style="gap:32px; align-items:stretch;">
+<div class="card grow"><h3>Not in Claude Code</h3><p>Anthropic: “not yet”. Our test agreed.</p></div>
+<div class="card grow"><h3>No maths tools</h3><p>No Lean or arXiv named. Connectors are biomedical.</p></div>
+<div class="card grow"><h3>Beta</h3><p>Claude can make mistakes.</p></div>
+</div>
+<p class="lead">A possible helper for numbers, papers and figures. Not a replacement for Lean or our agents.</p>
+<p class="src">Sources: <a href="https://claude.com/docs/claude-science/migration-faq.md">migration FAQ</a> · <a href="https://claude.com/docs/claude-science-in-claude/connectors-and-skills.md">plugins</a> · ours: explore/DUBININ-SOURCES-2.md</p>
+<img class="vo" src="/_blob/2c91661b78fd0c133082ea30896d270a" data-video="/_blob/b6f1cbc3b5a5507c3ab940138bd52a6a" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+
+</section>
+
+<section style="position:relative;width:1920px;height:1080px;overflow:hidden;margin:0 0 40px 0;outline:2px solid #999" id="trial">
+<div class="head">
+<p class="eyebrow">Suggestion · opinion, not yet tried</p>
+<h2>A small trial, done by hand</h2>
+</div>
+<div class="row" style="gap:24px; align-items:stretch;">
+<div class="card blue grow"><p class="tag">1</p><p>Open a claude.ai chat with Claude Science on.</p></div>
+<div class="card blue grow"><p class="tag">2</p><p>Give it the reciprocal bound, in words.</p></div>
+<div class="card blue grow"><p class="tag">3</p><p>Ask it to recompute the certificate in Python.</p></div>
+<div class="card green grow"><p class="tag">pass if</p><p>It reaches 0.3794, or shows where ours fails.</p></div>
+</div>
+<p class="src">Ours: explore/KAPPA-BOUND.md §3</p>
+<img class="vo" src="/_blob/0555c4566a5e89ede56d84ae946038cf" data-video="/_blob/c59965e7818a094520740eb0a6ef6ca5" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+
+</section>
+</body></html>

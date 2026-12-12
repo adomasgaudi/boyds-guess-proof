@@ -1,0 +1,34 @@
+<section id="stretch" class="std">
+<p class="eyebrow">Finding 2 · values in [0, 1]</p>
+<h2>Keeping distances is the exact threshold</h2>
+<div class="labels"><span class="lab-ours">ours · proved on paper · novelty unchecked</span></div>
+<div class="split">
+<div class="col">
+<p class="body">Naive truth: “A is true” has the value of A, a fixed point <span class="math" style="font-size:28px">v = F(v)</span>.</p>
+<p class="math" style="font-size:26px">|F(x) − F(y)| ≤ |x − y| ⇒ v exists</p>
+<p class="math" style="color:#a84a00;font-size:26px">stretch by any λ &gt; 1 ⇒ v can fail</p>
+<p class="ety"><b>Lipschitz</b> condition, Rudolf Lipschitz 1876</p>
+<p class="meta">First search: the stretching argument is Restall’s (1993); the threshold itself was not found.</p>
+</div>
+<div class="fig" style="width:834px;height:580px;"><svg aria-label="Two panels on the segment from 0 to 1. Top: two points x and y map to F(x) and F(y), which are no further apart; a fixed point always exists. Bottom: two close points are mapped further apart, by a factor lambda greater than one; a fixed point can fail to exist" width="834" height="580" viewBox="0 0 920 640" xmlns="http://www.w3.org/2000/svg">
+<g font-family="IBM Plex Mono, monospace" font-size="26">
+<text x="40" y="40" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="600" fill="#0b4a86">keeps or shrinks distances</text>
+<line x1="80" y1="100" x2="840" y2="100" stroke="#d8d6cf" stroke-width="6"/><line x1="80" y1="230" x2="840" y2="230" stroke="#d8d6cf" stroke-width="6"/>
+<text x="30" y="110" fill="#575a63">x,y</text><text x="20" y="240" fill="#575a63">F(·)</text>
+<line x1="300" y1="100" x2="400" y2="230" stroke="#0072b2" stroke-width="3"/><line x1="620" y1="100" x2="530" y2="230" stroke="#0072b2" stroke-width="3"/>
+<circle cx="300" cy="100" r="12" fill="#0072b2"/><circle cx="620" cy="100" r="12" fill="#0072b2"/><circle cx="400" cy="230" r="12" fill="#0072b2"/><circle cx="530" cy="230" r="12" fill="#0072b2"/>
+<text x="460" y="80" text-anchor="middle" fill="#1b1c20">d</text><text x="465" y="275" text-anchor="middle" fill="#1b1c20">≤ d</text>
+<text x="80" y="140" text-anchor="middle" fill="#575a63">0</text><text x="840" y="140" text-anchor="middle" fill="#575a63">1</text>
+<text x="40" y="370" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="600" fill="#a84a00">stretches by λ &gt; 1</text>
+<line x1="80" y1="430" x2="840" y2="430" stroke="#d8d6cf" stroke-width="6"/><line x1="80" y1="560" x2="840" y2="560" stroke="#d8d6cf" stroke-width="6"/>
+<text x="30" y="440" fill="#575a63">x,y</text><text x="20" y="570" fill="#575a63">F(·)</text>
+<line x1="420" y1="430" x2="250" y2="560" stroke="#d55e00" stroke-width="3"/><line x1="500" y1="430" x2="670" y2="560" stroke="#d55e00" stroke-width="3"/>
+<circle cx="420" cy="430" r="12" fill="#d55e00"/><circle cx="500" cy="430" r="12" fill="#d55e00"/><circle cx="250" cy="560" r="12" fill="#d55e00"/><circle cx="670" cy="560" r="12" fill="#d55e00"/>
+<text x="460" y="410" text-anchor="middle" fill="#1b1c20">d</text><text x="460" y="605" text-anchor="middle" fill="#1b1c20">λ·d</text>
+<text x="80" y="470" text-anchor="middle" fill="#575a63">0</text><text x="840" y="470" text-anchor="middle" fill="#575a63">1</text>
+</g></svg></div>
+</div>
+<p class="foot">Ours: <span class="meta">math/O4.md</span> Thm 5, Rem 5.2, Thm 6(a) · <span class="meta">explore/PRIOR-ART-STRETCH.md</span>. Outside: <a href="https://doi.org/10.2307/2024634">Kripke 1975</a> · <a href="https://consequently.org/writing/arithluk/">Restall</a></p>
+<img class="vo" src="/_blob/18feb51844034a12e7305e10ad2a78e9" data-video="/_blob/b329feed8e1087a00dad5cc21490264e" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+<aside>Next, a result of our own. Take values in the whole range from false to true. Ask that "A is true" always has the same value as A. Such an assignment is a fixed point: recomputing leaves it unchanged. We proved that a fixed point always exists when every operation keeps distances between values the same or smaller. This is the condition named after the German mathematician Rudolf Lipschitz. If one quantifier stretches distances, by however little, a fixed point can fail to exist. So keeping distances is an exact threshold. The proof is on paper. A first search found the stretching argument in Restall's work on Łukasiewicz logic, but not the threshold itself. Whether it is new is still unchecked.</aside>
+</section>

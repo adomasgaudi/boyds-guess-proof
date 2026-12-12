@@ -1,0 +1,21 @@
+{"mode": "min", "n": 5, "G": "1775324/1000000", "survivors": 26, "num_certified_le_G": 2, "num_undecided_vs_G": 0}
+    {"coeffs_high_to_low": [1, 0, -1, -1, 1, 1], "house": [1.1216451786119652, 1.1216451786119652], "house_pow_n": [1.7753233670398396, 1.7753233670398396], "certified_le_G": true, "certified_gt_G": false}
+    {"coeffs_high_to_low": [1, 0, -1, 1, 1, -1], "house": [1.1216451786119652, 1.1216451786119652], "house_pow_n": [1.7753233670398396, 1.7753233670398396], "certified_le_G": true, "certified_gt_G": false}
+    {"coeffs_high_to_low": [1, 1, 0, -1, -1, -1], "house": [1.1237328210016388, 1.1237328210016388], "house_pow_n": [1.7919064293079263, 1.7919064293079263], "certified_le_G": false, "certified_gt_G": true}
+{"mode": "min", "n": 8, "G": "1791731/1000000", "survivors": 142, "num_certified_le_G": 1, "num_undecided_vs_G": 0}
+    {"coeffs_high_to_low": [1, 1, 0, 0, 1, 0, -1, 0, 1], "house": [1.0756204772723756, 1.0756204772723756], "house_pow_n": [1.791729699508252, 1.791729699508252], "certified_le_G": true, "certified_gt_G": false}
+{"mode": "min", "n": 11, "G": "1842423/1000000", "survivors": 490, "num_certified_le_G": 1, "num_undecided_vs_G": 0}
+    {"coeffs_high_to_low": [1, 1, 0, 0, 1, 1, 0, -1, 0, 1, 0, -1], "house": [1.057124857012239, 1.057124857012239], "house_pow_n": [1.8424220959022106, 1.8424220959022106], "certified_le_G": true, "certified_gt_G": false}
+    {"coeffs_high_to_low": [1, 1, 0, -1, -1, 0, 1, 1, 0, -1, -1, -1], "house": [1.059611021449457, 1.059611021449457], "house_pow_n": [1.8906499875152436, 1.8906499875152436], "certified_le_G": false, "certified_gt_G": true}
+{"mode": "min", "n": 14, "G": "1861709/1000000", "survivors": 1913, "num_certified_le_G": 2, "num_undecided_vs_G": 0}
+    {"coeffs_high_to_low": [1, 0, -1, 0, 0, 0, 0, 0, 1, 0, 0, 0, -1, 0, 1], "house": [1.0453925576346579, 1.0453925576346579], "house_pow_n": [1.861708386649072, 1.861708386649072], "certified_le_G": true, "certified_gt_G": false}
+    {"coeffs_high_to_low": [1, 0, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, -1, 0, -1], "house": [1.0453925576346579, 1.0453925576346579], "house_pow_n": [1.861708386649072, 1.861708386649072], "certified_le_G": true, "certified_gt_G": false}
+    {"coeffs_high_to_low": [1, 0, -1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, -1], "house": [1.049543042047672, 1.049543042047672], "house_pow_n": [1.9679023913487785, 1.9679023913487785], "certified_le_G": false, "certified_gt_G": true}
+    {"coeffs_high_to_low": [1, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1], "house": [1.049543042047672, 1.049543042047672], "house_pow_n": [1.9679023913487785, 1.9679023913487785], "certified_le_G": false, "certified_gt_G": true}
+{"mode": "min", "n": 17, "G": "1925799/1000000", "survivors": 5517, "num_certified_le_G": 1, "num_undecided_vs_G": 0}
+    {"coeffs_high_to_low": [1, 1, 0, -1, -1, 0, 1, 1, 0, -1, -1, 0, 1, 1, 0, -1, -1, -1], "house": [1.0393021163328802, 1.0393021163328802], "house_pow_n": [1.9257982951895027, 1.9257982951895027], "certified_le_G": true, "certified_gt_G": false}
+{"mode": "min", "n": 20, "G": "1775324/1000000", "survivors": 17016, "num_certified_le_G": 2, "num_undecided_vs_G": 0}
+    {"coeffs_high_to_low": [1, 0, 0, 0, 0, 0, 0, 0, -1, 0, 0, 0, -1, 0, 0, 0, 1, 0, 0, 0, 1], "house": [1.0291149173114273, 1.0291149173114273], "house_pow_n": [1.7753233670398396, 1.7753233670398396], "certified_le_G": true, "certified_gt_G": false}
+    {"coeffs_high_to_low": [1, 0, 0, 0, 0, 0, 0, 0, -1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, -1], "house": [1.0291149173114273, 1.0291149173114273], "house_pow_n": [1.7753233670398396, 1.7753233670398396], "certified_le_G": true, "certified_gt_G": false}
+    {"coeffs_high_to_low": [1, 0, 0, 0, -1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0, 1], "house": [1.0295934389672787, 1.0295934389672787], "house_pow_n": [1.7919064293079263, 1.7919064293079263], "certified_le_G": false, "certified_gt_G": true}
+    {"coeffs_high_to_low": [1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, -1, 0, 0, 0, -1, 0, 0, 0, -1], "house": [1.0295934389672787, 1.0295934389672787], "house_pow_n": [1.7919064293079263, 1.7919064293079263], "certified_le_G": false, "certified_gt_G": true}

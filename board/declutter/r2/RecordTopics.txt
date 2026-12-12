@@ -1,0 +1,133 @@
+[216] Updated 18:46 Vilnius time, 8 Dec · from the Record's 96 rows (board/gen2/build-record.js), your messages in the orchestrator log and each agent's brief · data board/record-topics.json · method board/RECORD-TOPICS.md
+[49] RECORD · BY TOPIC · companion to the Record frame
+[75] Five topics. Board work separates clearly from the maths; the rest overlaps
+[306] Every row of the Record, placed by the words in its full text: your message for what you asked or decided, the agent's brief for an agent task. The two axes together carry only 7.1% of the variation in wording, a little more than shuffled text gives. Read the picture as a rough map, not as clean clusters.
+[30] FIVE CATEGORIES · rows in each
+[110] Gödel mathematics 22 The original question and its tools: plan, core maths, Lean, literature, reviews, ledger.
+[139] Hunt for a result 24 Looking for something new: goal, strategy, explorations, targets, prior art, research on the field, the Dimitrov lead.
+[115] Progress board 25 The canvas itself: frames, layout, design rules, scrolling and height, links, merges, the Record.
+[131] Decks, post, paper 14 What is made for other people: slide decks and their voiceover, LinkedIn post drafts, the write-up and paper.
+[107] Running the team 11 How the agents are run: language, which model, how many agents, handoffs, audits, cost.
+[100] Q · you asked D · you decided A · agent task centre of a category · hover a mark in Play for its row
+[58] 15:32 Q · Orchestrator mode, in English · Running the team
+[56] 15:41 Q · Plan the research proposal · Gödel mathematics
+[34] 15:42 A · Plan · Gödel mathematics
+[69] 15:47 D · Accept D1–D4, start P0; never ask twice · Gödel mathematics
+[92] 15:48 A · WS C circle semantics — replaced by ProductLiar, LehmerParadox · Gödel mathematics
+[82] 15:48 A · WS E Gödel bridge — closed: no escape (CORE Thm 6.1) · Gödel mathematics
+[47] 15:48 A · Literature · WS A · Gödel mathematics
+[82] 15:48 A · Lean Setup · WS B — includes waiting for the install · Gödel mathematics
+[54] 15:49 A · Core Math (draft) · WS H · Gödel mathematics
+[48] 15:49 A · Ledger seed · WS F · Gödel mathematics
+[48] 15:56 Q · Progress board canvas · Progress board
+[50] 15:56 Q · 20,000-mile strategy · Hunt for a result
+[65] 15:57 A · Board — handed the board over at 17:56 · Progress board
+[50] 15:57 D · Run the Lean install · Gödel mathematics
+[38] 15:57 A · Strategy · Hunt for a result
+[56] 16:00 Q · Show which agents use Fable · Running the team
+[43] 16:01 A · Video Insights · Running the team
+[64] 16:04 Q · Board design rules (Marks & Channels) · Progress board
+[66] 16:04 D · Keep this board separate from Workspace · Progress board
+[60] 16:05 Q · More visual; what each agent does · Progress board
+[59] 16:06 Q · No cut-off, no horizontal scroll · Progress board
+[67] 16:06 D · Sonnet only for dumb, repetitive tasks · Running the team
+[42] 16:10 Q · Mind-map layout · Progress board
+[75] 16:10 Q · Frames scroll (replaced by: never scroll, 18:15) · Progress board
+[67] 16:11 Q · Handoff; archive agents; sort insights · Running the team
+[36] 16:12 A · Handoff · Running the team
+[65] 16:12 Q · Show how boards connect, phases, gates · Progress board
+[47] 16:12 D · Don't over-specify · Running the team
+[67] 16:13 Q · Which is the main graph? (your mind map) · Progress board
+[62] 16:16 D · Up to 10 agents, ready tasks only · Running the team
+[47] 16:17 A · Core Final · WS H · Gödel mathematics
+[50] 16:17 A · Lawvere Paper · WS D · Gödel mathematics
+[47] 16:17 A · Review One · WS G · Gödel mathematics
+[44] 16:17 A · Citation Check · Gödel mathematics
+[41] 16:17 A · Rethink One · Hunt for a result
+[48] 16:19 Q · Frames like web pages · Progress board
+[46] 16:21 Q · Any wins so far? · Hunt for a result
+[44] 16:22 A · Cover Geometry · Gödel mathematics
+[63] 16:22 D · One decision per card, plain words · Running the team
+[67] 16:23 Q · Show Lean code and technical progress · Gödel mathematics
+[77] 16:23 D · Stop beat-Gödel; write up; one O-4 try on Fable · Hunt for a result
+[41] 16:24 A · O-4 Attempt · Gödel mathematics
+[45] 16:24 A · Write-up Draft · Decks, post, paper
+[75] 16:27 Q · Research report: Alpöge, mathpocalypse, tools · Hunt for a result
+[47] 16:28 A · Research · Alpöge · Hunt for a result
+[54] 16:28 A · Research · Mathpocalypse · Hunt for a result
+[46] 16:28 A · Research · Tools · Hunt for a result
+[58] 16:28 Q · What do the Lean rows prove? · Gödel mathematics
+[69] 16:32 D · Explore, don't prove; goals keep moving · Hunt for a result
+[42] 16:33 A · Review Fixes · Gödel mathematics
+[43] 16:33 A · Idea Explorer · Hunt for a result
+[43] 16:33 A · Ledger Update · Gödel mathematics
+[42] 16:34 A · Findings Log · Hunt for a result
+[41] 16:39 A · Advice Audit · Running the team
+[77] 16:39 Q · A result mathematicians would value, for a post · Hunt for a result
+[94] 16:40 A · Prior Art Check — reused: rating scale, then PRIOR-ART-2 (17:54) · Hunt for a result
+[101] 16:40 A · Mandelbrot Liar — reused: Lean tooling, now the Dimitrov-constant check · Hunt for a result
+[94] 16:40 A · Lehmer Paradox — reused: then the Dimitrov-constant test (17:51) · Hunt for a result
+[61] 16:41 D · Alpöge-level, not Riemann-level · Hunt for a result
+[88] 16:41 A · Target Scout — two shortlists, then the Weyl check (17:07) · Hunt for a result
+[71] 16:45 D · Post not news yet: board tab, not posted · Decks, post, paper
+[41] 16:46 A · Post Draft · Decks, post, paper
+[72] 16:46 A · Docs Refresh — docs, then the paper draft · Decks, post, paper
+[69] 16:51 D · Drop Dimitrov as a Lean target (solved) · Hunt for a result
+[58] 16:53 Q · Post tells where it started · Decks, post, paper
+[57] 16:53 D · Adopt frontier Lean tooling · Gödel mathematics
+[63] 16:54 Q · Handoff; track tokens for the cost · Running the team
+[65] 16:57 D · Post 1: liar in the Mandelbrot set · Decks, post, paper
+[73] 16:59 D · Lean: defs, frozen statements, proofs apart · Gödel mathematics
+[81] 17:04 A · Plan Explainer Deck — deck done; voiceover tooling · Decks, post, paper
+[67] 17:05 A · Math Record Deck — 23 slides, voiced · Decks, post, paper
+[65] 17:07 D · Drop Weyl target (hard step public) · Hunt for a result
+[74] 17:08 A · Mandelbrot Liar Deck — 20 slides, voiceover · Decks, post, paper
+[64] 17:35 D · Dimitrov constant becomes the lead · Hunt for a result
+[51] 17:50 Q · Update every board frame · Progress board
+[61] 17:53 Q · Natural, non-robotic voiceover · Decks, post, paper
+[62] 17:54 D · Kokoro or Google natural voices · Decks, post, paper
+[114] 17:54 A · Board Refresh — merged five frames into this Record, stopped at its context limit 18:33 · Progress board
+[58] 18:01 Q · Voice still robotic: fix it · Decks, post, paper
+[77] 18:09 A · Kokoro Voice — natural voiceover for the decks · Decks, post, paper
+[63] 18:15 Q · Frames never scroll; split long ones · Progress board
+[57] 18:15 Q · Big links to the presentations · Progress board
+[154] 18:20 A · Board - Layout Keeper — Owns the layout and the Record frame: archive labels, duplicates, live status (start time not recorded) · Progress board
+[133] 18:20 A · Board - Record Race Mockup — Animated bar race and line race of the day's record (start time not recorded) · Progress board
+[136] 18:20 A · Board - Lean and Plan Frames — Lean, plan spine, strategy, map, value-spaces frames (start time not recorded) · Progress board
+[158] 18:20 A · Board - Findings Frame — Findings on the new log scale, with anchors and a filter, in one scrolling frame (start time not recorded) · Progress board
+[119] 18:20 A · Board - Research Page Frames — The six frames on the research page (start time not recorded) · Progress board
+[136] 18:20 A · Paper - Add Dimitrov Lead — Rebuilding the paper around the Dimitrov conjecture (start time not recorded) · Decks, post, paper
+[133] 18:20 A · Dubinin - Find the Sources — Open copies of the two paywalled Dubinin sources (start time not recorded) · Hunt for a result
+[148] 18:20 A · Dimitrov - Circle Inequality — Proving the inequality that would improve Dimitrov's constant (start time not recorded) · Hunt for a result
+[142] 18:20 A · Dimitrov - Any Provable Gain — Any constant above 0.1733 that can be proved completely (start time not recorded) · Hunt for a result
+[74] 18:25 Q · One record: log, decisions, agents, audit, cost · Progress board
+[55] 18:25 Q · Live view: who works on what · Progress board
+[93] 18:35 Q · Height: page-sized frames show all; long lists scroll in one frame · Progress board
+[75] 18:35 Q · Kept outdated frames: ARCHIVE label, red outline · Progress board
+[64] 18:35 Q · Merge frames that show the same thing · Progress board
+[49] 18:35 Height: page-sized frames show all; long l…
+[36] 17:53 Natural, non-robotic voiceover
+[33] 16:53 Post tells where it started
+[34] 18:20 Board - Research Page Frames
+[32] 15:41 Plan the research proposal
+[27] 18:20 Board - Layout Keeper
+[40] ← mathematics (core maths, Lean, proofs)
+[23] board, frames, layout →
+[22] PC1 · 3.9% of variance
+[22] PC2 · 3.3% of variance
+[24] decks, voice, the post →
+[27] ← internal notes and frames
+[18] WHAT THE AXES MEAN
+[196] PC1, left to right: from mathematics (words like math, lawvere, core, lean, verdict) to board work (frame, scroll, board, long, canva). This is the clearest split: the board rows sit on the right.
+[226] PC2, bottom to top: from internal notes and frames (frame, math, core, finding, paper) to what is shown to others (voice, natural, kokoro, voiceover, post). It lifts the voiceover and post rows; most rows stay near the middle.
+[156] Gödel mathematics and the hunt for a result share their vocabulary and overlap on the left. Running the team has no words of its own and sits in the middle.
+[19] HOW STRONG IS THIS?
+[3] PC1
+[68] 3.9% of the variation · shuffled text: 3.1% on average, 3.7% at most
+[3] PC2
+[68] 3.3% of the variation · shuffled text: 2.8% on average, 3.1% at most
+[55] shuffled averageshuffled maximum (30 runs) · scale 0–5%
+[137] From its position on these two axes alone, a row's category is guessed right 48% of the time (always guessing the largest category: 26%).
+[115] Letting the computer cluster the rows into five groups (k-means) matches these hand-made categories on 53% of rows.
+[141] 96 short texts and 552 words: weak structure is expected. The categories are a reading aid chosen by hand, not something the analysis proved.
+[370] Method: TF-IDF word weights (words in at least 3 and at most half of the rows), each row scaled to length 1, principal components computed in Node by eigen-decomposition (board/topics/pca.js). Categories assigned by hand from the full texts (board/topics/categories.js). Orchestrator decisions with no message of yours behind them are placed by their one-line text only.

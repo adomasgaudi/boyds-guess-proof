@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Explainer threads (render page, 4:5)</title>
+<link href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;600&display=block" rel="stylesheet">
+<style>html,body{margin:0;background:#101216}canvas{display:block}</style></head>
+<body><canvas id="c" width="1080" height="1350"></canvas>
+
+<script src="data/sieve-data.js"></script>
+<script>
+// 4:5 vertical (LinkedIn feed). Stateless: draw(t) paints frame t from scratch from window.VD (data/pack.js) and the narration timeline.
+const W = 1080, H = 1350;
+const C = { bg:"#101216", ink:"#efece6", mute:"#a09b92", faint:"#3a3f47", them:"#b4d8f0", ours:"#fc9c90", you:"#ffd166", me:"#8ff0c8", hl:"#cfc48a", plane:"#0b0d10" };
+const SERIF = '"STIX Two Text", Cambria, Georgia, serif', SANS = 'Inter, "Segoe UI", sans-serif';
+const cv = document.getElementById("c"), g = cv.getContext("2d");
+const SV = window.SV;
+let SC = {}, ORDER = [], TOTAL = 0, T = 0, A = 1, CAPS = [], SELF = null;
+
+// ---------- helpers ----------
+const clamp = (x) => Math.max(0, Math.min(1, x));
+const ease = (x) => { x = clamp(x); return x < 0.5 ? 2 * x * x : 1 - (-2 * x + 2) ** 2 / 2; };
+const fade = (t, t0, d = 0.6) => ease((t - t0) / d);
+const L = (s, i) => SC[s].l[i], E = (s, i) => SC[s].e[i];
+const WT = (s, i, re, k = 0) => { const ws = SC[s].w[i].filter(w => re.test(w.w)); return ws.length ? ws[Math.min(k, ws.length - 1)].start : L(s, i); }; // time a word is spoken
+const lerp = (a, b, k) => a + (b - a) * k;
+function txt(s, x, y, o = {}) {
+  const a = (o.a ?? 1) * A; if (a <= 0.003) return 0;
+  g.save(); g.globalAlpha = a; g.fillStyle = o.color || C.ink;
+  g.font = `${o.italic ? "italic " : ""}${o.weight || 400} ${o.size || 44}px ${o.font || SERIF}`;
+  g.textAlign = o.align || "left"; g.textBaseline = "alphabetic";
+  g.fillText(s, x, y + (o.rise === false ? 0 : (1 - (o.a ?? 1)) * 12)); const w = g.measureText(s).width; g.restore(); return w;
+}
+function wrapLines(s, maxW, size, font = SERIF, weight = 400) {
+  g.save(); g.font = `${weight} ${size}px ${font}`; const out = []; let line = "";
+  for (const w of s.split(" ")) { const t = line ? line + " " + w : w; if (g.measureText(t).width > maxW && line) { out.push(line); line = w; } else line = t; }
+  out.push(line); g.restore(); return out;
+}
+function para(s, x, y, maxW, o = {}) { const size = o.size || 44, lh = size * (o.lh || 1.22);
+  wrapLines(s, maxW, size, o.font, o.weight).forEach((ln, i) => txt(ln, x, y + i * lh, o)); }
+function rect(x, y, w, h, o = {}) { const a = (o.a ?? 1) * A; if (a <= 0.003) return; g.save(); g.globalAlpha = a; g.beginPath(); g.roundRect(x, y, w, h, o.r ?? 6);
+  if (o.fill) { g.fillStyle = o.fill; g.fill(); } if (o.color) { g.strokeStyle = o.color; g.lineWidth = o.lw || 2; if (o.dash) g.setLineDash(o.dash); g.stroke(); } g.restore(); }
+function line(x1, y1, x2, y2, o = {}) { const a = (o.a ?? 1) * A; if (a <= 0.003) return; g.save(); g.globalAlpha = a; g.strokeStyle = o.color || C.ink; g.lineWidth = o.lw || 2;
+  if (o.dash) g.setLineDash(o.dash); g.beginPath(); g.moveTo(x1, y1); g.lineTo(lerp(x1, x2, o.p ?? 1), lerp(y1, y2, o.p ?? 1)); g.stroke(); g.restore(); }
+function dot(x, y, r, col, a = 1) { a *= A; if (a <= 0.003) return; g.save(); g.globalAlpha = a; g.fillStyle = col; g.beginPath(); g.arc(x, y, r, 0, 7); g.fill(); g.restore(); }
+function kicker(s, a = 1) { txt(s, 60, 96, { size: 38, font: SANS, color: C.mute, a, rise: false }); }
+const nf = (x, d = 1) => (+x).toFixed(d);
+
+
+// ---------- the sieve: one row per measure, one dot per video ----------
+const NAME = { engage: "makes you think", payoff: "pays off its opening", stakes: "says why you’d care", i_rate: "a person speaking (“I”, “we”)", human: "a person present",
+  story: "tells a story", history: "history and people", t_first_q: "time to first question", slop_rate: "the usual AI tells", year_rate: "dates named",
+  misconception: "wrong answer first", voice: "sentence quality", sent_mean: "sentence length", scene_change: "picture changes", spoken_rate: "“well”, “I think”",
+  turn_rate: "“but”, “actually”", contr_rate: "contractions" };
+const nm = (l) => NAME[l.k] || l.name;
+const rngS = (s) => () => ((s = Math.imul(s ^ (s >>> 15), 2246822507) ^ Math.imul(s ^ (s >>> 13), 3266489909)) >>> 0) / 4294967296;
+const R0 = rngS(5), MIX = SV.map(l => l.pts.map(() => 0.04 + 0.92 * R0()));
+const ORIGI = (() => { const r = rngS(9), a = SV.map((_, i) => i); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; })();
+const POSO = []; ORIGI.forEach((li, k) => POSO[li] = k); // shuffled lane order; sorted order = index (SV is sorted by separation)
+const SX0 = 70, SX1 = 1010, SY0 = 300, LH = 16;
+const laneIx = (k) => SV.findIndex(l => l.k === k);
+function sieve(o) { // o: {real 0..1, sort 0..1, hi: Set of keys, hiA, dim, a}
+  const a0 = o.a ?? 1, real = ease(o.real ?? 0), so = ease(o.sort ?? 0), ys = [];
+  SV.forEach((l, li) => { const y = SY0 + lerp(POSO[li], li, so) * LH; ys[li] = y;
+    const hi = o.hi && o.hi.has(l.k), la = a0 * (o.hi && !hi ? 1 - (o.dim ?? 0) * (o.hiA ?? 1) : 1);
+    if (hi && o.outline) rect(SX0 - 10, y - 9, SX1 - SX0 + 20, 18, { color: C.you, lw: 3, a: a0 * o.outline, r: 5 });
+    line(SX0, y, SX1, y, { color: C.faint, lw: 1, a: la * 0.8 });
+    const ba = (o.band ?? 0) * la; if (ba > 0) { const x1 = SX0 + (SX1 - SX0) * l.ouX, x2 = SX0 + (SX1 - SX0) * l.chX; // the gap between the two medians
+      g.save(); g.globalAlpha = A * ba * 0.55; const gr = g.createLinearGradient(x1, 0, x2, 0); gr.addColorStop(0, C.ours); gr.addColorStop(1, C.them); g.fillStyle = gr;
+      g.fillRect(Math.min(x1, x2), y - 5, Math.abs(x2 - x1) * ease(o.band), 10); g.restore(); }
+    l.pts.forEach((p, k) => { const x = SX0 + (SX1 - SX0) * lerp(MIX[li][k], p.x, real);
+      dot(x + (p.g === "o" ? 0 : 0), y, hi ? 7 : 5.5, p.g === "o" ? C.ours : C.them, la * (p.g === "o" ? 1 : 0.85)); }); });
+  return ys;
+}
+function callout(li, ys, s, sub, a, side) { if (a <= 0) return; const y = ys[li];
+  g.save(); g.font = `600 40px ${SANS}`; const w = Math.max(g.measureText(s).width, sub ? (g.font = `34px ${SANS}`, g.measureText(sub).width) : 0); g.restore();
+  const x = side === "r" ? SX1 - w - 28 : SX0, yy = y - (sub ? 104 : 64);
+  rect(x - 12, yy, w + 24, sub ? 92 : 54, { fill: "rgba(16,18,22,.94)", color: C.hl, lw: 2, a, r: 8 });
+  txt(s, x, yy + 40, { size: 40, font: SANS, weight: 600, a, rise: false });
+  if (sub) txt(sub, x, yy + 80, { size: 34, font: SANS, color: C.mute, a, rise: false });
+  rect(SX0 - 8, y - 11, SX1 - SX0 + 16, 22, { color: C.hl, lw: 2, a, r: 5 });
+}
+const KEY = (a) => { rect(60, 134, 16, 16, { fill: C.ours, a, r: 8 }); txt("ours", 86, 150, { size: 36, font: SANS, color: C.ours, a, rise: false });
+  rect(190, 134, 16, 16, { fill: C.them, a, r: 8 }); txt("YouTube channels", 216, 150, { size: 36, font: SANS, color: C.them, a, rise: false });
+  txt("each row: one measure · left low, right high", 60, 196, { size: 34, font: SANS, color: C.mute, a, rise: false }); };
+const med2 = (l) => `theirs ${+l.chMed.toFixed(2)} · ours ${+l.ouMed.toFixed(2)}`;
+const HOOK6 = [["engage", "makes you think"], ["payoff", "pays off its opening"], ["visuals", "picture matches the words"], ["misconception", "starts from a wrong answer"], ["stakes", "says why you’d care"], ["craft", "beauty and craft"]];
+const REM6 = [["misconception", "starts from a wrong answer"], ["engage", "makes you think"], ["scene_change", "picture changes (% of 10-second steps)"]];
+function keyRows(keys, o) { // zoomed view: named rows, big; optional remake move
+  const y0 = o.y0 ?? 250, rh = o.rh ?? 108, x0 = 60, x1 = 1020;
+  keys.forEach(([k, lab], i) => { const l = SV.find(z => z.k === k), y = y0 + i * rh + 92, a = (o.a ?? 1) * fade(T, (o.t0 ?? 0) + i * 0.15, 0.4);
+    txt(lab, x0, y - (o.lab ?? 62), { size: 38, font: SANS, weight: 600, a, color: o.hiK && o.hiK.has(k) ? C.you : C.ink, rise: false });
+    if (o.med) txt(`${+l.ouMed.toFixed(1)} vs ${+l.chMed.toFixed(1)}`, x1, y - (o.lab ?? 62), { size: 32, font: SANS, color: C.mute, align: "right", a, rise: false });
+    line(x0, y, x1, y, { color: C.faint, lw: 1.5, a });
+    const seen = {}, dA = o.med ? 0.35 : 0.85; l.pts.forEach(p => { const key = Math.round(p.x * 60), n = seen[key] = (seen[key] || 0) + 1;
+      dot(x0 + (x1 - x0) * p.x + ((n - 1) % 2 ? 5 : -5), y - Math.floor((n - 1) / 2) * 6, 4.5, p.g === "o" ? C.ours : C.them, a * dA); });
+    if (o.med) { const xo = x0 + (x1 - x0) * l.ouX, xc = x0 + (x1 - x0) * l.chX; line(xo, y, xc, y, { color: C.hl, lw: 5, a: a * 0.8 });
+      dot(xo, y, 15, C.ours, a); dot(xc, y, 15, C.them, a); }
+    if (o.rem && l.rem) { const k2 = ease(o.rem), xa = x0 + (x1 - x0) * l.rem.from, xb = x0 + (x1 - x0) * l.rem.to, xr = lerp(xa, xb, k2);
+      g.save(); g.globalAlpha = A * a; g.strokeStyle = C.you; g.lineWidth = 3; g.beginPath(); g.arc(xa, y + 16, 11, 0, 7); g.stroke(); g.restore();
+      line(xa, y + 16, xr, y + 16, { color: C.you, lw: 4, a }); dot(xr, y + 16, 11, C.you, a); } });
+}
+const SCENES = {
+ hook(t) {
+  const st = fade(t, L("hook", 1) - 0.2);
+  txt("YouTube’s best vs our AI explainers:", 60, 92, { size: 48, weight: 600, rise: false });
+  txt(`they win on 29 of ${SV.length} measures.`, 60, 150, { size: 48, weight: 600, color: C.hl, rise: false });
+  txt("● ours   ● theirs   big dots: medians · small dots: each video", 60, 200, { size: 30, font: SANS, color: C.mute, rise: false });
+  dot(68, 190, 9, C.ours); dot(176, 190, 9, C.them);
+  keyRows(HOOK6, { a: 1 - 0.75 * st, t0: -3, y0: 220, rh: 104, med: true });
+  const qa = fade(t, WT("hook", 0, /fix/)) * (1 - st);
+  rect(60, 870, 960, 84, { fill: "rgba(16,18,22,.97)", color: C.you, lw: 4, a: qa, r: 12 });
+  txt("Which would you fix first?", 540, 926, { size: 48, weight: 600, align: "center", color: C.you, a: qa });
+  if (st > 0) { rect(60, 430, 960, 260, { fill: "rgba(16,18,22,.97)", color: C.hl, lw: 2, a: st, r: 14 });
+    txt("competitor teardowns", 540, 530, { size: 56, weight: 600, align: "center", a: st * fade(t, WT("hook", 1, /competitor/)) });
+    txt("best-practices decks", 540, 620, { size: 56, weight: 600, align: "center", a: st * fade(t, WT("hook", 1, /best/)) }); }
+ },
+ trap(t) {
+  const a0 = 1 - fade(t, L("trap", 1) - 0.3);
+  if (a0 > 0) { const hi = new Set(HOOK6.map(x => x[0])), ys = sieve({ real: 1, sort: 1, band: 1, hi, dim: 0.45, hiA: 1, outline: fade(t, L("trap", 0) + 0.4), a: a0 });
+    txt(`${SV.filter(l => l.auc >= 0.8).length} of ${SV.length}`, 60, 140, { size: 96, weight: 600, color: C.hl, a: a0 * fade(t, WT("trap", 0, /twenty-three/)), rise: false });
+    txt("rows where the channels come out higher", 400, 118, { size: 34, font: SANS, color: C.ink, a: a0 * fade(t, WT("trap", 0, /twenty-three/)), rise: false });
+    txt("in ≥ 4 of 5 head-to-head pairings", 400, 162, { size: 34, font: SANS, color: C.mute, a: a0 * fade(t, WT("trap", 0, /twenty-three/)), rise: false });
+    txt("outlined: the six you just saw · some rows cover fewer videos", 60, 270, { size: 32, font: SANS, color: C.you, a: a0 * fade(t, L("trap", 0) + 0.5), rise: false });
+    const yTop = ys[0] - 10, yBot = ys[28] + 10, ba = a0 * fade(t, WT("trap", 0, /twenty-three/)); rect(SX0 - 30, yTop, 12, (yBot - yTop) * ease(ba), { fill: C.hl, a: ba, r: 4 }); }
+  kicker("The trap", 1 - a0);
+  const a1 = fade(t, L("trap", 1)) * (1 - fade(t, L("trap", 2) - 0.3));
+  if (a1 > 0) { txt("Olympic sprinters vs your running club", 60, 200, { size: 46, weight: 600, a: a1 });
+    const run = clamp((t - L("trap", 1)) / 5), lane = (y, col, v, lab) => { rect(60, y, 960, 110, { fill: "#1b1f26", a: a1, r: 8 }); line(60, y + 55, 1020, y + 55, { color: C.faint, lw: 2, dash: [14, 12], a: a1 });
+      dot(90 + 880 * ease(run * v), y + 55, 22, col, a1); txt(lab, 80, y - 14, { size: 34, font: SANS, color: col, a: a1 }); };
+    lane(300, C.them, 1, "sprinter"); lane(500, C.ours, 0.62, "club runner");
+    ["better shoes", "better coaches", "longer legs"].forEach((s, i) => { const ai = a1 * fade(t, WT("trap", 1, [/shoes/, /coaches/, /legs/][i]));
+      rect(60 + i * 330, 680, 300, 84, { fill: C.plane, color: C.them, lw: 2, a: ai, r: 10 }); txt(s, 210 + i * 330, 734, { size: 36, font: SANS, align: "center", a: ai }); });
+    const qa = fade(t, WT("trap", 1, /which/)); txt("which one makes them fast?", 540, 850, { size: 50, weight: 600, color: C.you, align: "center", a: qa * a1 }); }
+  const a2 = fade(t, L("trap", 2));
+  if (a2 > 0) { const col = (x, head, c_, items, t0) => { txt(head, x, 220, { size: 50, weight: 600, color: c_, a: a2 * fade(t, t0) });
+      items.forEach((s, i) => txt(s, x, 300 + i * 62, { size: 38, font: SANS, a: a2 * fade(t, t0 + 0.4 + i * 0.35) })); };
+    col(60, "ours", C.ours, ["mostly slide decks", "a synthetic voice", "AI-drafted scripts"], WT("trap", 2, /Our/));
+    col(560, "theirs", C.them, ["hits, chosen", "because they’re good", "a human voice"], WT("trap", 2, /hits/));
+    const ja = fade(t, WT("trap", 2, /judge/));
+    rect(60, 520, 960, 150, { fill: C.plane, color: C.hl, lw: 2, a: ja, r: 10 });
+    txt("the judge: one AI rater", 92, 584, { size: 44, weight: 600, color: C.hl, a: ja }); txt("not blind: it knew which videos were famous", 92, 636, { size: 34, font: SANS, a: ja });
+    txt("almost every measure lines up", 60, 760, { size: 46, weight: 600, color: C.ink, a: fade(t, WT("trap", 2, /line/)) }); }
+ },
+ muller(t) {
+  kicker("Change one thing, watch what happens");
+  const a0 = fade(t, L("muller", 1)), z = fade(t, L("muller", 0) + 0.2) * (1 - a0);
+  txt("Change one thing.", 60, 440, { size: 92, weight: 600, a: z }); txt("Watch what happens.", 60, 560, { size: 92, weight: 600, color: C.me, a: z * fade(t, WT("muller", 0, /watching/)) });
+  txt("Derek Muller, PhD, University of Sydney", 60, 180, { size: 40, font: SANS, weight: 600, a: a0 });
+  txt("versions of the same physics lesson", 60, 234, { size: 36, font: SANS, color: C.mute, a: a0 });
+  const b1 = fade(t, L("muller", 1) + 0.3), b2 = fade(t, L("muller", 1) + 0.9);
+  rect(60, 290, 960, 140, { fill: C.plane, color: C.mute, lw: 2, a: b1, r: 10 }); txt("A · a clear, tidy explanation", 92, 352, { size: 44, a: b1 });
+  txt("students rated it clearer", 92, 404, { size: 34, font: SANS, color: C.mute, a: fade(t, WT("muller", 2, /clearer/)) });
+  rect(60, 460, 960, 140, { fill: C.plane, color: C.me, lw: 2, a: b2, r: 10 }); txt("B · starts from the wrong idea", 92, 522, { size: 44, a: b2 }); txt("most students already hold", 92, 574, { size: 34, font: SANS, color: C.mute, a: b2 });
+  const qa = fade(t, WT("muller", 1, /Which/)) * (1 - fade(t, L("muller", 2) - 0.3, 0.3));
+  txt("Which group learned more?", 60, 690, { size: 52, weight: 600, color: C.you, a: qa });
+  const c1 = fade(t, WT("muller", 2, /nine/)), c2 = fade(t, WT("muller", 2, /seven/));
+  txt("test score, out of 26 (one experiment)", 60, 676, { size: 34, font: SANS, color: C.mute, a: c1 });
+  rect(60, 700, 960, 70, { color: C.faint, lw: 2, a: c1, r: 6 }); rect(60, 700, 960 * 9.1 / 26 * ease(c1), 70, { fill: C.me, a: c1, r: 6 }); txt("B  9.1", 60 + 960 * 9.1 / 26 + 18, 748, { size: 42, font: SANS, weight: 600, color: C.me, a: c1 });
+  rect(60, 790, 960, 70, { color: C.faint, lw: 2, a: c2, r: 6 }); rect(60, 790, 960 * 6.8 / 26 * ease(c2), 70, { fill: C.mute, a: c2, r: 6 }); txt("A  6.8", 60 + 960 * 6.8 / 26 + 18, 838, { size: 42, font: SANS, weight: 600, color: C.mute, a: c2 });
+ },
+ vsauce(t) {
+  kicker("A channel doing it: Vsauce, Banach–Tarski, 0:00");
+  const t0 = L("vsauce", 0), a0 = fade(t, t0 + 0.2);
+  txt("“There’s a famous way to seemingly", 60, 186, { size: 46, a: a0 }); txt("create chocolate out of nothing.”", 60, 244, { size: 46, a: a0 });
+  // a 4 × 8 bar drawn here (not the channel's footage) and the classic diagonal-cut trick
+  const h = 104, sq = 92, bx = 60, by = 400, cut = clamp((t - WT("vsauce", 0, /trick/)) / 1.5), slide = ease(clamp((t - WT("vsauce", 0, /nothing/)) / 1.4));
+  const real = fade(t, WT("vsauce", 0, /real/) + 0.2, 0.4), fake = fade(t, WT("vsauce", 0, /shorter/)) * (1 - fade(t, WT("vsauce", 0, /real/) - 0.3, 0.3));
+  const bar = () => { for (let r = 0; r < 4; r++) for (let c = 0; c < 8; c++) { const x = bx + c * h, y = by + r * h;
+    rect(x, y, sq, sq, { fill: "#6b3e26", a: a0, r: 8 }); rect(x + 9, y + 9, sq - 18, sq - 18, { color: "#8a5636", lw: 3, a: a0, r: 6 }); } };
+  const yAt = (x) => by + 4 * h - (x - bx) * 0.5; // the cut line
+  g.save(); g.beginPath(); g.moveTo(bx - 20, yAt(bx - 20)); g.lineTo(bx + 8 * h + 20, yAt(bx + 8 * h + 20)); g.lineTo(bx + 8 * h + 20, by + 4 * h + 20); g.lineTo(bx - 20, by + 4 * h + 20); g.closePath(); g.clip(); bar(); g.restore();
+  g.save(); g.translate(slide * h, -slide * h / 2); g.beginPath(); g.moveTo(bx - 20, yAt(bx - 20)); g.lineTo(bx + 8 * h + 20, yAt(bx + 8 * h + 20)); g.lineTo(bx + 8 * h + 20, by - 20); g.lineTo(bx - 20, by - 20); g.closePath(); g.clip(); bar(); g.restore();
+  line(bx - 10, by + 4 * h + 5, bx + 8 * h + 10, by - 5, { color: C.you, lw: 5, a: a0 * (1 - slide * 0.6), p: cut });
+  const ex = bx, ey = by + 4 * h + 14;
+  rect(ex, ey, sq * 0.8, sq * 0.8, { fill: "#6b3e26", a: slide * a0 * (1 - 0.5 * fake), r: 8 }); txt("+1 square?", ex + sq + 4, ey + 56, { size: 48, weight: 600, color: C.you, a: slide * a0 * (1 - fake) });
+  if (fake > 0) { txt("Fake: each square along the cut is shorter.", ex + sq + 4, ey + 56, { size: 38, font: SANS, weight: 600, color: C.ours, a: fake });
+    txt("Then the real paradox:", ex + sq + 4, ey + 34, { size: 38, font: SANS, weight: 600, color: C.me, a: real });
+    txt("one ball becomes two.", ex + sq + 4, ey + 76, { size: 38, font: SANS, weight: 600, color: C.me, a: real }); }
+  txt("rubric, wrong answer first: 5 / 5", 60, 316, { size: 34, font: SANS, color: C.hl, a: fade(t, t0 + 2) });
+ },
+ ours(t) {
+  kicker("One of ours, rebuilt over several revisions");
+  keyRows(REM6, { t0: L("ours", 0) + 0.3, y0: 200, rh: 180, lab: 60, rem: clamp((t - WT("ours", 0, /changed/)) / 3) });
+  txt("○ before (2.35)   ● after (3.65, other reviewer)", 60, 156, { size: 34, font: SANS, weight: 600, color: C.you, a: fade(t, WT("ours", 0, /changed/)) });
+  const ca = fade(t, WT("ours", 1, /raters/));
+  if (ca > 0) { rect(60, 840, 960, 84, { fill: "rgba(16,18,22,.97)", color: C.hl, lw: 2, a: ca, r: 8 });
+    txt("many changes at once · two raters · a hint", 540, 894, { size: 34, font: SANS, color: C.hl, align: "center", a: ca }); }
+ },
+ end(t) {
+  const a = fade(t, L("end", 0) + 0.2);
+  txt("Change one thing.", 60, 380, { size: 96, weight: 600, a });
+  txt("for example: open on the wrong answer,", 60, 480, { size: 44, font: SANS, color: C.you, a: fade(t, WT("end", 0, /wrong/)) });
+  txt("keep everything else the same,", 60, 540, { size: 44, font: SANS, color: C.you, a: fade(t, WT("end", 0, /wrong/) + 0.5) });
+  txt("then measure.", 60, 660, { size: 80, weight: 600, color: C.me, a: fade(t, WT("end", 0, /measure/)) });
+ },
+ tail(t) {
+  txt("Change one thing.", 60, 380, { size: 96, weight: 600 });
+  txt("for example: open on the wrong answer,", 60, 480, { size: 44, font: SANS, color: C.you });
+  txt("keep everything else the same,", 60, 540, { size: 44, font: SANS, color: C.you });
+  txt("then measure.", 60, 660, { size: 80, weight: 600, color: C.me });
+  txt("Method, data and sources: in the post", 60, 900, { size: 38, font: SANS, color: C.mute, a: fade(t, SC.tail.start) });
+ }
+};
+
+// ---------- captions (burned in: most feeds play muted) ----------
+function buildCaps(tl, nar) {
+  const lines = nar.scenes.flatMap(s => s.lines), out = [];
+  tl.lines.forEach((l, i) => { const text = lines[i].text, phrases = text.match(/[^,.:?!]+[,.:?!]*\s*/g) || [text], chunks = []; let cur = "";
+    g.save(); g.font = `600 46px ${SANS}`;
+    const ph2 = []; for (const p of phrases) { if (wrapLines(p.trim(), 960, 46, SANS, 600).length <= 2) { ph2.push(p); continue; } const ws = p.trim().split(" "), h = Math.ceil(ws.length / 2); ph2.push(ws.slice(0, h).join(" ") + " ", ws.slice(h).join(" ") + " "); }
+    for (const p of ph2) { const tst = (cur + p).trim(); if (cur && (wrapLines(tst, 960, 46, SANS, 600).length > 2)) { chunks.push(cur.trim()); cur = p; } else cur += p; }
+    if (cur.trim()) chunks.push(cur.trim()); g.restore();
+    if (l.words && l.words.length) { // word-timed: each chunk starts at its first word
+      let wi = 0; chunks.forEach((c, k) => { const n = c.split(/\s+/).length, s0 = l.words[Math.min(wi, l.words.length - 1)].start;
+        wi += n; const e0 = k === chunks.length - 1 ? l.end : l.words[Math.min(wi, l.words.length - 1)].start; out.push({ s: s0, e: e0, c }); }); return; }
+    const tot = chunks.reduce((a, c) => a + c.length, 0); let t0 = l.start;
+    chunks.forEach(c => { const d = (l.end - l.start) * c.length / tot; out.push({ s: t0, e: t0 + d, c }); t0 += d; }); });
+  return out;
+}
+function caption(t) {
+  const c = CAPS.find(x => t >= x.s - 0.05 && t < x.e + 0.25); if (!c) return;
+  const ls = wrapLines(c.c, 960, 46, SANS, 600), y0 = 1020;
+  g.save(); g.fillStyle = "rgba(16,18,22,.88)"; g.fillRect(0, y0 - 52, W, ls.length * 58 + 70); g.restore();
+  ls.forEach((ln, i) => txt(ln, W / 2, y0 + i * 58, { size: 46, font: SANS, weight: 600, align: "center", rise: false }));
+}
+function draw(t) {
+  T = t; g.globalAlpha = 1; g.fillStyle = C.bg; g.fillRect(0, 0, W, H);
+  ORDER.forEach((id, i) => { const sc = SC[id], next = ORDER[i + 1] ? SC[ORDER[i + 1]].start : Infinity;
+    if (t < sc.start - 0.01 || t > next + 0.5) return;
+    A = (i === 0 ? 1 : fade(t, sc.start, 0.45)) * (1 - clamp((t - next + 0.05) / 0.45));
+    if (A > 0.003) SCENES[id](t); });
+  A = 1; caption(t);
+}
+window.build = (D) => { const tl = D.timeline; SC = {}; ORDER = tl.scenes.map(s => s.id);
+  tl.scenes.forEach(s => SC[s.id] = { start: s.start, l: [], e: [], w: [] }); tl.lines.forEach(l => { SC[l.scene].l.push(l.start); SC[l.scene].e.push(l.end); SC[l.scene].w.push(l.words || []); });
+  TOTAL = tl.total; CAPS = buildCaps(tl, D.narration);
+  return { scenes: ORDER.length, lanes: SV.length }; };
+window.seek = (t) => { draw(t); return true; };
+window.frame = (t, q) => { draw(t); return cv.toDataURL("image/jpeg", q || 0.92); };
+</script></body></html>

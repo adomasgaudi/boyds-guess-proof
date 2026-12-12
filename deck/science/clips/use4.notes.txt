@@ -1,0 +1,1 @@
+Checking. After Claude runs code, you can start a Reviewer from the chat's activity panel. Review comes from the French revoir, to see again. Anthropic says it checks claims against the record of what ran, without running the analysis again. It is not a proof checker. So Lean would still check the proofs, and the Reviewer would add a check on numbers.

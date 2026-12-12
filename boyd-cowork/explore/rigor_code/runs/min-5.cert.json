@@ -1,0 +1,70 @@
+{
+ "mode": "min",
+ "n": 5,
+ "G": "1775324/1000000",
+ "survivors": 26,
+ "irreducible_noncyclotomic_degree_n_survivors": [
+  {
+   "coeffs_high_to_low": [
+    1,
+    0,
+    -1,
+    -1,
+    1,
+    1
+   ],
+   "house": [
+    1.1216451786119652,
+    1.1216451786119652
+   ],
+   "house_pow_n": [
+    1.7753233670398396,
+    1.7753233670398396
+   ],
+   "certified_le_G": true,
+   "certified_gt_G": false
+  },
+  {
+   "coeffs_high_to_low": [
+    1,
+    0,
+    -1,
+    1,
+    1,
+    -1
+   ],
+   "house": [
+    1.1216451786119652,
+    1.1216451786119652
+   ],
+   "house_pow_n": [
+    1.7753233670398396,
+    1.7753233670398396
+   ],
+   "certified_le_G": true,
+   "certified_gt_G": false
+  },
+  {
+   "coeffs_high_to_low": [
+    1,
+    1,
+    0,
+    -1,
+    -1,
+    -1
+   ],
+   "house": [
+    1.1237328210016388,
+    1.1237328210016388
+   ],
+   "house_pow_n": [
+    1.7919064293079263,
+    1.7919064293079263
+   ],
+   "certified_le_G": false,
+   "certified_gt_G": true
+  }
+ ],
+ "num_certified_le_G": 2,
+ "num_undecided_vs_G": 0
+}

@@ -1,0 +1,26 @@
+<!-- @dsCard group="Functions" height=300 subtitle="Count by hand, then name the count, then stack examples" -->
+<div class="mv-stage" id="s">
+  <svg viewBox="0 0 960 540" role="img" aria-label="The count h of N with examples stacked">
+    <text id="name" x="480" y="70" text-anchor="middle" font-size="34" class="mv-chalk mv-hide"><tspan class="mv-i">h</tspan>(<tspan class="mv-i mv-in">N</tspan>)</text>
+    <text id="r1" x="480" y="260" text-anchor="middle" font-size="56" class="mv-chalk mv-hide"><tspan class="mv-i">h</tspan>(<tspan class="mv-in">4</tspan>) = 1</text>
+    <g id="w1" class="mv-hide"><circle cx="440" cy="330" r="22" fill="none" stroke="var(--series-1)" stroke-width="2"/><text x="440" y="338" text-anchor="middle" font-size="22" class="mv-chalk">2</text><text x="480" y="338" text-anchor="middle" font-size="22" class="mv-chalk">+</text><circle cx="520" cy="330" r="22" fill="none" stroke="var(--series-1)" stroke-width="2"/><text x="520" y="338" text-anchor="middle" font-size="22" class="mv-chalk">2</text></g>
+    <text id="r2" x="480" y="260" text-anchor="middle" font-size="56" class="mv-chalk mv-hide"><tspan class="mv-i">h</tspan>(<tspan class="mv-in">20</tspan>) = 2</text>
+    <g id="w2" class="mv-hide" font-size="22"><circle cx="370" cy="330" r="22" fill="none" stroke="var(--series-2)" stroke-width="2"/><text x="370" y="338" text-anchor="middle" class="mv-chalk">3</text><text x="405" y="338" text-anchor="middle" class="mv-chalk">+</text><circle cx="440" cy="330" r="22" fill="none" stroke="var(--series-2)" stroke-width="2"/><text x="440" y="338" text-anchor="middle" class="mv-chalk">17</text>
+      <circle cx="520" cy="330" r="22" fill="none" stroke="var(--series-4)" stroke-width="2"/><text x="520" y="338" text-anchor="middle" class="mv-chalk">7</text><text x="555" y="338" text-anchor="middle" class="mv-chalk">+</text><circle cx="590" cy="330" r="22" fill="none" stroke="var(--series-4)" stroke-width="2"/><text x="590" y="338" text-anchor="middle" class="mv-chalk">13</text></g>
+    <text id="old1" x="480" y="110" text-anchor="middle" font-size="20" class="mv-chalk2 mv-hide"><tspan class="mv-i">h</tspan>(4) = 1</text>
+    <text id="old2" x="480" y="138" text-anchor="middle" font-size="20" class="mv-chalk2 mv-hide"><tspan class="mv-i">h</tspan>(20) = 2</text>
+    <text x="24" y="520" font-size="13" class="mv-chalk2" style="font-family:var(--font-mono)">ref 08:15–08:31 · newest row large and centred, older rows shrink to the top in chalk-2</text>
+  </svg>
+</div>
+<script>
+  var M = window.MathsVideo, s = document.getElementById('s'), W = M.ms('t-write-term',700), H = M.ms('hold',1200);
+  M.timeline(s, [
+    [300, function(){ M.show('#name'); }],
+    [W+H, function(){ M.show('#r1'); }],
+    [W, function(){ M.show('#w1'); }],
+    [H*1.5, function(){ M.hide('#r1,#w1'); M.show('#old1'); }],
+    [W, function(){ M.show('#r2'); }],
+    [W, function(){ M.show('#w2'); }],
+    [H*1.5, function(){ M.hide('#r2,#w2'); M.show('#old2'); }]
+  ], function(){ M.hide('#name,#r1,#w1,#r2,#w2,#old1,#old2'); });
+</script>

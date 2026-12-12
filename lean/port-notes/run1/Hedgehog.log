@@ -1,0 +1,32 @@
+⚠ [18250/18253] Replayed Vendor.MlgrahamDimitrov.TransfiniteDiameter
+warning: Vendor\MlgrahamDimitrov\TransfiniteDiameter.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Vendor/MlgrahamDimitrov/TransfiniteDiameter.lean:116:86: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: Vendor/MlgrahamDimitrov/TransfiniteDiameter.lean:119:60: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: Vendor/MlgrahamDimitrov/TransfiniteDiameter.lean:175:26: This simp argument is unused:
+  Matrix.updateCol_ne hne
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.submatrix, Matrix.vandermonde, Fin.succAbove_last]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Vendor/MlgrahamDimitrov/TransfiniteDiameter.lean:183:6: Variable name `i` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _i
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [18251/18253] Ran Vendor.MlgrahamDimitrov.TransfiniteDiameter:irArts
+warning: Vendor\MlgrahamDimitrov\TransfiniteDiameter.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✖ [18252/18253] Building Vendor.MlgrahamDimitrov.Hedgehog (26s)
+warning: Vendor\MlgrahamDimitrov\Hedgehog.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+trace: .> LEAN_PATH=C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\batteries\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\Qq\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\aesop\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\proofwidgets\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\importGraph\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\LeanSearchClient\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\plausible\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\MD4Lean\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\BibtexQuery\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\UnicodeBasic\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\Cli\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\leansqlite\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\mathlib\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\doc-gen4\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\Foundation\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\build\lib\lean c:\Users\fresh prince\.elan\toolchains\leanprover--lean4---v4.36.0\bin\lean.exe C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\Vendor\MlgrahamDimitrov\Hedgehog.lean -o C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\build\lib\lean\Vendor\MlgrahamDimitrov\Hedgehog.olean -i C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\build\lib\lean\Vendor\MlgrahamDimitrov\Hedgehog.ilean -c C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\build\ir\Vendor\MlgrahamDimitrov\Hedgehog.c --setup C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\build\ir\Vendor\MlgrahamDimitrov\Hedgehog.setup.json --json
+error: Vendor/MlgrahamDimitrov/Hedgehog.lean:27:4: failed to compile definition, consider marking it as 'noncomputable' because it depends on 'Complex.instRCLike', which is 'noncomputable'
+Some required targets logged failures:
+- Vendor.MlgrahamDimitrov.Hedgehog
+error: build failed

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Record race notes</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
+<style>
+body{margin:0}
+
+/* notes style dark-1 */
+.nx, .nx *{scrollbar-color:#4a4c54 #141519}
+.nx a{color:#8acdf2}
+.nx b, .nx strong{color:#ecebe6}
+.nx code, .nx .mono{color:#ecebe6}
+</style>
+</helmet>
+<div data-notes-style="outline: 8px solid #cc0000; outline-offset: -8px; dark-1" class="nx" style="width: 100%; min-height: 1238px; box-sizing: border-box; padding: 28px 32px; background: #141519; font-family: Inter, 'Helvetica Neue', system-ui, sans-serif; color: #ecebe6; display: flex; flex-direction: column; gap: 10px; font-size: 14px; line-height: 21px; background-image: repeating-linear-gradient(135deg, #4a4c54 0 2px, transparent 2px 9px); background-size: 100% 16px; background-repeat: no-repeat; padding-top: 40px; box-shadow: inset 0 0 0 1px #34363d"><div style="font-size: 15px; line-height: 20px; font-weight: 600; color: #ff8a80; background: #141519; border: 2px solid #cc0000; padding: 8px 12px">ARCHIVE · notes for the archived race mockup</div>
+<h1 style="margin: 0; font-size: 22px; line-height: 28px; font-weight: 600">Notes on the race frame</h1>
+<p style="margin: 0">Updated 19:07 Vilnius time, 8 Dec · from the Claude Code session logs of this project (the time of every message, tool call and file write, converted from UTC) and the orchestrator log (your requests) and FINDINGS.md (295 rows) · built by board/race/extract.js and build-race.js · all times Vilnius · mockup</p>
+<p style="margin: 0">The same day as the Record, replayed from 15:30 to 19:07: what each agent spent its time on, and where the findings came from.</p>
+<h2 style="margin: 8px 0 0; font-family: 'IBM Plex Mono', monospace; font-size: 12px; line-height: 16px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: #a2a4ac">How to make it play</h2>
+<p style="margin: 0">On the canvas this frame shows the end of the day. To watch it run: select the frame and press Play (or open it full screen), then the blue Play button. Drag the slider to scrub.</p>
+<h2 style="margin: 8px 0 0; font-family: 'IBM Plex Mono', monospace; font-size: 12px; line-height: 16px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: #a2a4ac">1 · Bar race: time each agent spent working</h2>
+<p style="margin: 0">Minutes each agent session was actually working, read from its log: the time between consecutive events, where a gap over 5 minutes counts as idle, and so does waiting for a message from you or from another session. Composing a tool call counts as that tool's activity (writing a file's text is "writing files"). Subagents are inside their parent's "delegating" time. Top 12 of 54 sessions; under each bar, what the agent was doing at the clock time. Fable sessions have an orange outline.</p>
+<h2 style="margin: 8px 0 0; font-family: 'IBM Plex Mono', monospace; font-size: 12px; line-height: 16px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: #a2a4ac">2 · Your requests: from asking to done</h2>
+<p style="margin: 0">One row per message you typed to the orchestrator (a screenshot or quick follow-up sent within 3 minutes, with no agent started in between, joins the message before it). The row starts when you asked and ends at the last minute anyone worked on it. Its work = the orchestrator until your next message, plus the agents it started or messaged for it, until they were given a later request. Where nobody was working, the time counts as waiting or blocked: an agent waiting on you, on another session, on an install, or simply idle. The log cannot tell those apart.</p>
+<h2 style="margin: 8px 0 0; font-family: 'IBM Plex Mono', monospace; font-size: 12px; line-height: 16px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: #a2a4ac">3 · Line race: findings</h2>
+<p style="margin: 0">Cumulative findings in FINDINGS.md. By agent: Credited to the agent session that first wrote the source file of the finding; the top 8 agents are drawn; the other 17 agents (86 findings) are not. By topic: Grouped by the folder of the source file of each finding. Each finding is dated when its source file was first written (a finding cannot be older than its file; most rows were copied into the log later). Dots: our own findings with weight S + I ≥ 2, bigger = heavier. Dashed lines: your decisions from the Record. 2 rows left out (no source file: F240, F281).</p>
+<h2 style="margin: 8px 0 0; font-family: 'IBM Plex Mono', monospace; font-size: 12px; line-height: 16px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: #a2a4ac">What else could be raced (from the same sources)</h2>
+<ul style="margin: 0; padding-left: 20px"><li>Findings weighted by value (sum of 10^(S+I)): honest by FINDINGS.md's own scale, but one row counting solved Lean benchmark problems (F227, S + I = 3, worth about 1,000 rows of weight 0) outweighs all the rest, so that race is a single jump at 17:01.</li><li>Tokens: output tokens each agent wrote (the first version of this mockup raced these; the user preferred time).</li><li>Leads rising and dying: each research target as a line of findings that stops when it is dropped (Lean Dimitrov 16:51, Weyl 17:07) while the Dimitrov constant climbs.</li><li>Models: Opus, Fable, Sonnet, Haiku tokens as four lines, or all token kinds including cache reads, against the weekly subscription window.</li></ul>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":640,"height":1238}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

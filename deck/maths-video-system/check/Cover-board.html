@@ -1,0 +1,148 @@
+<!DOCTYPE html><html data-theme="board"><head><meta charset="utf-8"><style>@import url('https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,600;1,400&family=JetBrains+Mono&display=swap');
+
+/* Shared stage for every component preview: a 16:9 board, chalk ink, one serif. */
+html, body { margin: 0; background: var(--board); }
+.mv-stage {
+  position: relative; box-sizing: border-box; width: 100%; aspect-ratio: 16 / 9; max-height: 100vh;
+  background: var(--board); color: var(--chalk); font-family: var(--font-math);
+  overflow: hidden;
+}
+.mv-stage svg { display: block; width: 100%; height: 100%; }
+.mv-stage text { font-family: var(--font-math); }
+.mv-i { font-style: italic; }
+.mv-in { color: var(--var-input); fill: var(--var-input); }
+.mv-a { color: var(--var-a); fill: var(--var-a); }
+.mv-b { color: var(--var-b); fill: var(--var-b); }
+.mv-c { color: var(--var-offset); fill: var(--var-offset); }
+.mv-p { color: var(--param); fill: var(--param); }
+.mv-m { color: var(--index); fill: var(--index); }
+.mv-yes { color: var(--out-true); fill: var(--out-true); }
+.mv-no { color: var(--out-false); fill: var(--out-false); }
+.mv-chalk { fill: var(--chalk); color: var(--chalk); }
+.mv-chalk2 { fill: var(--chalk-2); color: var(--chalk-2); }
+.mv-axis { stroke: var(--axis); stroke-width: 1.5; fill: none; }
+.mv-grid { stroke: var(--fill-grid); stroke-width: 1; fill: none; }
+.mv-panel { fill: var(--plane); stroke: var(--chalk-2); stroke-width: 1; }
+.mv-curve { stroke: var(--curve); stroke-width: 2.5; fill: none; }
+.mv-box { fill: none; stroke: var(--highlight); stroke-width: 2; }
+
+/* Reveal: everything enters by opacity (and a small rise), never by bouncing. */
+.mv-hide { opacity: 0; }
+.mv-show { opacity: 1; transition: opacity var(--t-write-term, 700ms) ease-out; }
+.mv-dim { opacity: .45; transition: opacity var(--t-move, 900ms) ease-out; }
+
+.mv-replay {
+  position: absolute; right: 10px; bottom: 8px; font: 12px/1 var(--font-mono);
+  color: var(--chalk-2); background: transparent; border: 1px solid var(--axis);
+  border-radius: 4px; padding: 5px 8px; cursor: pointer;
+}
+.mv-replay:focus-visible { outline: 2px solid var(--chalk); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) {
+  .mv-show, .mv-dim { transition: none; }
+}
+
+:root{
+--board:#222222;
+--plane:#11171d;
+--chalk:#ece9e2;
+--chalk-2:#a9a59c;
+--axis:#8c8a84;
+--fill-grid:#30363d;
+--var-input:#b4d8f0;
+--var-a:#d8b4f0;
+--var-b:#90f090;
+--var-offset:#d8cc90;
+--param:#fc9c90;
+--index:#e48ce8;
+--out-true:#7ee07e;
+--out-false:#f0a050;
+--curve:#e4a884;
+--highlight:#cfc48a;
+--series-1:#f0a050;
+--series-2:#b89cf0;
+--series-3:#6ed07a;
+--series-4:#f08ab8;
+--series-5:#5cc8c0;
+--main-term:#24e4e4;
+--error-term:#e07c22;
+--fill-region:#0b4a06;
+--data:#f59a3c;
+--space-1:8px;
+--space-2:16px;
+--space-3:32px;
+--space-4:64px;
+--radius-box:8px;
+--radius-panel:2px;
+--radius-dot:50%;
+--pace-story:150;
+--pace-maths:140;
+--t-write-term:700ms;
+--t-move:900ms;
+--t-draw-curve:2400ms;
+--t-sweep:4000ms;
+--t-highlight:400ms;
+--beat:600ms;
+--hold:1200ms;
+--hold-question:2000ms;
+--idea-length:60s;
+--font-math:"STIX Two Text", "Latin Modern Roman", "CMU Serif", "Times New Roman", serif;
+--font-mono:"JetBrains Mono", ui-monospace, Consolas, monospace;
+}</style><script>window.onerror=function(m){document.title="ERR "+m};</script><script>/* @ds-bundle: {"format":4,"namespace":"MathsVideo","components":[]} */
+/* Helpers shared by the component previews: read timing tokens, run a step timeline, add a replay button. */
+window.MathsVideo = (function () {
+  function ms(name, fallback) {
+    var v = getComputedStyle(document.documentElement).getPropertyValue('--' + name).trim();
+    if (!v) return fallback;
+    if (/ms$/.test(v)) return parseFloat(v);
+    if (/s$/.test(v)) return parseFloat(v) * 1000;
+    return parseFloat(v) || fallback;
+  }
+  var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  /* steps: [[waitBeforeMs, fn], ...]. Runs once; reset() is called before a replay. */
+  function timeline(stage, steps, reset) {
+    var timers = [];
+    function run() {
+      timers.forEach(clearTimeout); timers = [];
+      if (reset) reset();
+      if (reduced) { steps.forEach(function (s) { s[1](); }); return; }
+      var t = 0;
+      steps.forEach(function (s) { t += s[0]; timers.push(setTimeout(s[1], t)); });
+    }
+    var b = document.createElement('button');
+    b.className = 'mv-replay'; b.type = 'button'; b.textContent = 'Replay';
+    b.addEventListener('click', run);
+    stage.appendChild(b);
+    run();
+    return run;
+  }
+  function show(el) { if (typeof el === 'string') el = document.querySelectorAll(el); (el.length !== undefined ? Array.prototype.slice.call(el) : [el]).forEach(function (e) { e.classList.remove('mv-hide', 'mv-dim'); e.classList.add('mv-show'); }); }
+  function hide(el) { if (typeof el === 'string') el = document.querySelectorAll(el); (el.length !== undefined ? Array.prototype.slice.call(el) : [el]).forEach(function (e) { e.classList.remove('mv-show', 'mv-dim'); e.classList.add('mv-hide'); }); }
+  function dim(el) { if (typeof el === 'string') el = document.querySelectorAll(el); (el.length !== undefined ? Array.prototype.slice.call(el) : [el]).forEach(function (e) { e.classList.remove('mv-hide', 'mv-show'); e.classList.add('mv-dim'); }); }
+  return { ms: ms, timeline: timeline, show: show, hide: hide, dim: dim, reduced: reduced };
+})();
+</script></head><body><!-- @dsCard height=300 -->
+<div style="position:relative;width:960px;height:300px;background:var(--board);overflow:hidden">
+  <!--
+    blocks: plane (board ground's panel), var-input, var-a, var-b, param — widths in space-4 multiples (64px), height 100px.
+    arrangement: top band, unequal strips bleeding off the right edge (the name is too wide for the left zone).
+    pattern: literal motif — unit-circle arcs with one radius vector, the video's central picture (17:03, 22:20); stroke chalk on blocks.
+    steps and radii: space-4 = 64px pitch, space-3 = 32px insets, radius-panel 2px on blocks.
+  -->
+  <svg width="960" height="100" viewBox="0 0 960 100" style="position:absolute;left:0;top:0" aria-hidden="true">
+    <style>.b0{fill:var(--plane)}.b1{fill:var(--var-input)}.b2{fill:var(--var-a)}.b3{fill:var(--var-b)}.b4{fill:var(--param)}.blk{rx:var(--radius-panel)}.arc{fill:none;stroke:var(--board);stroke-width:2}.vec{stroke:var(--board);stroke-width:2.5}</style>
+    <rect class="b0 blk" x="0" y="0" width="320" height="100"/>
+    <rect class="b1 blk" x="320" y="0" width="256" height="100"/>
+    <rect class="b2 blk" x="576" y="0" width="128" height="100"/>
+    <rect class="b3 blk" x="704" y="0" width="64" height="100"/>
+    <rect class="b4 blk" x="768" y="0" width="192" height="100"/>
+    <circle cx="448" cy="50" r="36" class="arc"/><line x1="448" y1="50" x2="473" y2="25" class="vec"/>
+    <circle cx="864" cy="50" r="36" class="arc"/><line x1="864" y1="50" x2="900" y2="50" class="vec"/>
+    <circle cx="640" cy="50" r="36" class="arc"/><line x1="640" y1="50" x2="615" y2="75" class="vec"/>
+    <path d="M32 88 A64 64 0 0 1 96 24" style="fill:none;stroke:var(--chalk-2);stroke-width:2"/>
+  </svg>
+  <div style="position:absolute;left:32px;bottom:32px;max-width:900px">
+    <div style="font-family:var(--font-math);font-size:52px;line-height:.95;color:var(--chalk)">System - style -<br>Maths Video</div>
+    <div style="font-family:var(--font-math);font-size:14px;line-height:1.4;color:var(--chalk-2);margin-top:12px">One colour per variable, one idea per screen, the picture before the formula.</div>
+  </div>
+</div>
+</body></html>

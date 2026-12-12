@@ -1,0 +1,78 @@
+{
+ "cover": {
+  "mp4": "ed392a7f840166af0cfe621544d5783f",
+  "png": "785db488594fbd6e357cdae424f64cfb"
+ },
+ "objection": {
+  "mp4": "b8bed22d1459f87747430c583b8c1e98",
+  "png": "53d1c6dd68a0356651306dd5c5038f4c"
+ },
+ "videos": {
+  "mp4": "64e0212b2d029f2285153e6867fb1001",
+  "png": "060d79a90051c633c6186120986f251e"
+ },
+ "threshold": {
+  "mp4": "af49af7a8185c3610af549b6b5299fca",
+  "png": "89f63b3f10cbcf5f32c8a971336b0fd0"
+ },
+ "grid": {
+  "mp4": "6336ff8130e162b3f79dd2bde0a7ce7c",
+  "png": "46e2a1227b7a85581d6a2c8d4d2c4343"
+ },
+ "forever": {
+  "mp4": "69531749367889c5581ffa8d37977f41",
+  "png": "6e153e7bae695621a8096bd9fa93580d"
+ },
+ "checkable": {
+  "mp4": "3c849c682a8448ff039f1d73492894ed",
+  "png": "f106c1582d8d55bac9043786d72e9294"
+ },
+ "recipe": {
+  "mp4": "c5e2f0b3e58a33748097eb8e658a0672",
+  "png": "3c708a21f6240d43b48aea2089ad4bfa"
+ },
+ "numbers": {
+  "mp4": "4c94fff8ddd560fcbd5d91547605e1ba",
+  "png": "e4c2f8f7de17afe2d0ca9e20eace5388"
+ },
+ "silent": {
+  "mp4": "13d5b4fbaadb03d776a5452a734e157b",
+  "png": "faf51c46803fe78205fcaef7127e7ac9"
+ },
+ "minds": {
+  "mp4": "b185f9ee362604ad06a543ad05ece33e",
+  "png": "851e00a6d191e6d599a372de4b104861"
+ },
+ "right": {
+  "mp4": "3b3745e40eab4f34494df57513456ae2",
+  "png": "3519921e24b35e4eaa0b558ecfdd24e8"
+ },
+ "complete": {
+  "mp4": "286ca40104242c7d792d17808a3799c2",
+  "png": "dae53bbf7e9a817b9db22090192bd87f"
+ },
+ "laws": {
+  "mp4": "2fc3e3f3ffb53a4323997d86a6b1aada",
+  "png": "366cdecf8c292f6d2f074ff6a13a5d40"
+ },
+ "diagonal": {
+  "mp4": "57918839cc8625d85ec35e778f397a65",
+  "png": "32a5da184a7515d3a8644f5365947560"
+ },
+ "assumptions": {
+  "mp4": "5af3b8a3af76ad5d967776dedcf9b7b3",
+  "png": "8e79f137a9bb80185c50a9407f2eecdb"
+ },
+ "sources": {
+  "mp4": "397667c824dea6e46709c5a926ce6c0e",
+  "png": "ad0d8ebcde741953913b0eb5c2036fd9"
+ },
+ "question": {
+  "mp4": "4f6de693e60a4914bb21bb57f9dd72a6",
+  "png": "b781c32bf74c838cbf9b819d20e117fb"
+ },
+ "values": {
+  "mp4": "1faf2d4d0ae4e7fbaabe6612d0f484ee",
+  "png": "70c4795b69d3ba717255466ac42fcd2c"
+ }
+}

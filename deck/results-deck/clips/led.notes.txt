@@ -1,0 +1,1 @@
+So the circle question is answered: no. The project then left the circle for the complex plane. There the liar with probabilities becomes the map behind the Mandelbrot set, named for Benoit Mandelbrot. Patrick Grim had seen this before; our part is a Lean check. That path led to a problem in number theory: the constant in Dimitrov's proof of the Schinzel–Zassenhaus conjecture.

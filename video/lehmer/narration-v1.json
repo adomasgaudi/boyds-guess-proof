@@ -1,0 +1,113 @@
+{
+ "_note": "Spoken text for 'Lehmer's question' (board style, System - style - Maths Video). Voice: Kokoro af_heart via tts.mjs. House rule: no numbers or formulas spoken; they are on screen only. 'cap' is a short label; 'title' is the chapter name. Every claim is in ../LEHMER-CHECK.md.",
+ "scenes": [
+  {
+   "id": "s01", "title": "The question",
+   "lines": [
+    { "cap": "hook", "say": "Here is a question that a mathematician asked with pencil and paper, and that nobody has been able to answer since." },
+    { "cap": "question card", "say": "Take a polynomial with whole-number coefficients. Measure how far its roots stray outside the unit circle. How small can that measure be, without being trivial?" },
+    { "cap": "easy?", "say": "It sounds like it should have an easy answer. It doesn't. So let's build it up from scratch." }
+   ]
+  },
+  {
+   "id": "s02", "title": "Measuring a polynomial",
+   "lines": [
+    { "cap": "plot roots", "say": "Start with a polynomial, like this one, and plot its roots in the complex plane, with the unit circle drawn in." },
+    { "cap": "inside / outside", "say": "Roots inside the circle we ignore. For every root outside, we take its distance from the centre, and multiply those distances together, along with the leading coefficient." },
+    { "cap": "name", "say": "That product is the [Mahler](/mˈɑːlɚ/) measure of the polynomial, named after Kurt [Mahler](/mˈɑːlɚ/), who studied it in depth." },
+    { "cap": "example 1", "say": "Here, only one root lies outside, so the measure is just that root's distance from the centre." },
+    { "cap": "example 2", "say": "In this second polynomial, both roots lie outside, and their distances multiply." },
+    { "cap": "floor", "say": "Notice that every factor in the product is at least the floor value shown here. So the measure can never drop below it." }
+   ]
+  },
+  {
+   "id": "s03", "title": "A walk around the circle",
+   "lines": [
+    { "cap": "Jensen", "say": "There is a second way to see the same number, and it is worth a look." },
+    { "cap": "walk", "say": "Walk a point around the unit circle, and at each step record the logarithm of the polynomial's size there." },
+    { "cap": "average", "say": "Average that record over one full turn. By Jensen's formula, the average is exactly the logarithm of the [Mahler](/mˈɑːlɚ/) measure." },
+    { "cap": "meaning", "say": "So the measure is a kind of typical size of the polynomial on the circle. A measure near the floor means a polynomial that stays, on average, very close to the floor in size, all the way around the circle." }
+   ]
+  },
+  {
+   "id": "s04", "title": "Kronecker: when the measure hits the floor",
+   "lines": [
+    { "cap": "floor exactly", "say": "So when does the measure land exactly on the floor? Only when no root leaves the circle at all." },
+    { "cap": "Kronecker", "say": "Leopold [Kronecker](/kɹˈoʊnɛkɚ/) proved what that forces. If a monic polynomial with integer coefficients has every root on or inside the unit circle, and zero isn't a root, then every root is a root of unity: a point that comes back to the start when you raise it to some power." },
+    { "cap": "cyclotomic", "say": "So the measure sits on the floor exactly for products of cyclotomic polynomials, the ones whose roots are roots of unity, times a power of x." },
+    { "cap": "how far above", "say": "Every other integer polynomial has measure strictly above the floor. The real question is: how far above?" }
+   ]
+  },
+  {
+   "id": "s05", "title": "Lehmer's question and his polynomial",
+   "lines": [
+    { "cap": "Lehmer", "say": "Derrick [Lehmer](/lˈeɪmɚ/) ran into this question while hunting for large prime numbers." },
+    { "cap": "growth", "say": "From the roots of a polynomial he built a sequence of integers, and the speed at which those integers grow is set by the [Mahler](/mˈɑːlɚ/) measure. Small measure means slow growth, and better odds of finding primes." },
+    { "cap": "asked", "say": "So he asked: can the measure come as close to the floor as we like? Or is there a gap?" },
+    { "cap": "his polynomial", "say": "And he found this polynomial." },
+    { "cap": "roots", "say": "Look at its roots. Almost all of them sit exactly on the unit circle. One real root lies just outside, and its reciprocal lies just inside." },
+    { "cap": "measure", "say": "So the measure is the size of that single outside root. In all the years since, nobody has found a smaller measure above the floor." },
+    { "cap": "Salem", "say": "That outside root is a [Salem](/səlˈɛm/) number: a real algebraic integer above the floor, whose other conjugates all lie on or inside the circle, with at least one exactly on it." }
+   ]
+  },
+  {
+   "id": "s06", "title": "Why it is still open",
+   "lines": [
+    { "cap": "conjecture", "say": "[Lehmer's](/lˈeɪmɚz/) conjecture, as it's now called, says there is a gap: a constant above the floor that no non-cyclotomic polynomial can get under. Most people expect his own polynomial to be the record holder." },
+    { "cap": "searches", "say": "The evidence is computational. Searches have pinned down the smallest measure in every even degree up to a high limit, and nothing beats it." },
+    { "cap": "high degree", "say": "But a search can never finish. The danger lives in high degree." },
+    { "cap": "x^n - 2", "say": "Watch this family. As the degree grows, the roots crowd towards the unit circle, each one only slightly outside." },
+    { "cap": "product fixed", "say": "Yet the measure doesn't move. Each root gets closer, but there are more of them, and the product stays put." },
+    { "cap": "danger", "say": "A polynomial with a tiny measure would have to spread a tiny excess over many roots in a cleverer way than this. Nobody has found one, and nobody has ruled it out." }
+   ]
+  },
+  {
+   "id": "s07", "title": "Smyth: the non-reciprocal case",
+   "lines": [
+    { "cap": "one class known", "say": "There is one large class where the answer is known." },
+    { "cap": "reciprocal", "say": "Call a polynomial reciprocal if its coefficients read the same backwards. Then its roots come in pairs, mirrored through the unit circle." },
+    { "cap": "Smyth", "say": "[Lehmer's](/lˈeɪmɚz/) polynomial is reciprocal. Chris [Smyth](/smˈɪθ/) proved that for every polynomial that is not, the measure is at least the plastic number, the real root of this cubic." },
+    { "cap": "sharp", "say": "And this cubic reaches that bound exactly. So the whole problem lives among the reciprocal polynomials." }
+   ]
+  },
+  {
+   "id": "s08", "title": "Dobrowolski's bound",
+   "lines": [
+    { "cap": "Dobrowolski", "say": "For the reciprocal ones, the best general bound has this shape, first proved by Edward [Dobrowolski](/dˌɑːbɹəvˈɔːlski/)." },
+    { "cap": "curve", "say": "It guarantees that the measure sits above the floor by an amount that depends only on the degree. The amount shrinks as the degree grows, but very slowly." },
+    { "cap": "compare", "say": "[Lehmer's](/lˈeɪmɚz/) conjecture asks for a line that never drops. This curve is the closest anyone has come, and it still sinks towards the floor." }
+   ]
+  },
+  {
+   "id": "s09", "title": "The house, Schinzel–Zassenhaus and Dimitrov's wall",
+   "lines": [
+    { "cap": "house", "say": "There is a weaker cousin of the question. Instead of multiplying all the outside roots together, look only at the largest root's size. It's called the house." },
+    { "cap": "SZ", "say": "[Andrzej](/ˈɑːndʒeɪ/) Schinzel and Hans Zassenhaus conjectured that the house of an algebraic integer, not a root of unity, sits above the floor by at least a constant divided by the degree." },
+    { "cap": "implies", "say": "[Lehmer's](/lˈeɪmɚz/) conjecture would give this at once, because the measure is at most the house raised to the power of the degree." },
+    { "cap": "Dimitrov", "say": "And here's the twist. Vesselin Dimitrov proved the weaker conjecture, with this explicit constant, using a set shaped like a hedgehog." },
+    { "cap": "the wall", "say": "But his proof doesn't reach [Lehmer](/lˈeɪmɚ/). Take a [Salem](/səlˈɛm/) number, with only one root outside. There, house and measure are the same number. Dimitrov's bound lets it sink towards the floor as the degree grows, while [Lehmer's](/lˈeɪmɚz/) conjecture says it must stay put." },
+    { "cap": "factor of degree", "say": "Between the two bounds sits a whole factor of the degree. That is the wall." }
+   ]
+  },
+  {
+   "id": "s10", "title": "Where our project touches it",
+   "lines": [
+    { "cap": "honest", "say": "Now, where our own project meets this problem, with each piece labelled by how well it is checked." },
+    { "cap": "liar entropy", "say": "First, a restatement. We studied liar-like sentences whose truth values are revised around a circle. For the linear systems among them, the entropy of the revision, how fast its histories become unpredictable, is the logarithm of a [Mahler](/mˈɑːlɚ/) measure." },
+    { "cap": "known", "say": "So [Lehmer's](/lˈeɪmɚz/) conjecture says that such chaotic paradoxes cannot be arbitrarily tame. That is known mathematics, from Douglas Lind's work on toral maps, and the framing is already in a recent paper. Only the vocabulary of sentences is ours." },
+    { "cap": "0.3794", "say": "Second, the house. From a new inequality about hedgehog capacity, our Theorem J, we derive a house bound for reciprocal algebraic integers, a little above a recent preprint's, by a different route." },
+    { "cap": "Theorem K", "say": "Theorem K makes it grow when only a small share of the roots leave the circle. But for [Salem](/səlˈɛm/) numbers, where [Lehmer's](/lˈeɪmɚz/) problem really lives, it gives nothing new. Known bounds are already stronger there." },
+    { "cap": "doubled", "say": "Third, doubling Dimitrov's constant for every algebraic integer. That theorem first appeared in two recent preprints, by He and by an author who signs as [shou](/ʃˈoʊ/). Ours is a second route, not the first." },
+    { "cap": "no human", "say": "None of this touches [Lehmer's](/lˈeɪmɚz/) conjecture itself. And no human mathematician has checked our work yet." }
+   ]
+  },
+  {
+   "id": "s11", "title": "Where things stand",
+   "lines": [
+    { "cap": "recap", "say": "So here's where things stand. The house problem has fallen. The non-reciprocal case is settled. The general bound for the rest sinks slowly towards the floor." },
+    { "cap": "the root", "say": "And sitting just above the floor, alone, is the outside root of [Lehmer's](/lˈeɪmɚz/) polynomial, found by hand, still the smallest anyone has seen." },
+    { "cap": "open", "say": "Is there anything below it? Nobody knows." }
+   ]
+  }
+ ]
+}

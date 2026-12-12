@@ -1,0 +1,50 @@
+<style>
+.g{display:grid;grid-template-columns:250px minmax(0,1fr);column-gap:10px;align-items:center}
+.gh{font-size:11px;font-weight:600;color:var(--text-secondary);padding:8px 0 2px;border-bottom:0.5px solid var(--border);display:flex;gap:5px;align-items:center}
+.ln{border-bottom:0.5px solid var(--border);padding:4px 0;cursor:pointer}
+.ln:hover{background:var(--fill-ghost-hover)}
+.an{display:flex;gap:6px;align-items:center;min-width:0}
+.an b{font-weight:500;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ic{border-radius:7px;display:inline-flex;align-items:center;justify-content:center;flex:none}
+.e1{width:18px;height:18px;font-size:11px}.e2{width:24px;height:24px;font-size:14px}.e3{width:30px;height:30px;font-size:18px}
+.k-board .ic{background:#1D9E7522;color:#1D9E75}.k-artifact .ic{background:var(--bg-accent);color:var(--text-accent)}.k-local .ic,.k-doc .ic{background:var(--bg-neutral);color:var(--text-secondary)}.k-chat .ic{background:transparent;color:var(--text-muted)}.k-chat b{font-style:italic}
+.pth{font-family:var(--font-mono);font-size:10px;color:var(--text-muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;direction:rtl;text-align:left}
+.trk{height:28px}
+.who{position:absolute;top:-1px;font-size:9px;transform:translateX(-50%);white-space:nowrap}
+.trk .b-ev{top:11px}
+.ip{top:16px;height:6px;background:#fdf0d5;border-radius:3px}
+.hist{grid-column:1/3;font-size:11px;color:var(--text-secondary);padding:4px 0 2px 32px;display:flex;flex-direction:column;gap:2px}
+</style>
+<div class="tb"><button id="lgb"><i class="ti ti-info-circle"></i> Legend</button><button id="srt" class="on">Group by kind</button><span class="sp"></span><span id="cnt"></span></div>
+<div class="lg" id="lg"></div>
+<div id="ns"></div>
+<div class="g"><div></div><div class="ax mono" id="ax"></div></div>
+<div class="g ln" style="cursor:default"><div class="an"><i class="ti ti-user"></i><b>Your prompts</b></div><div class="trk" style="height:20px" id="pt"></div></div>
+<div id="rows"></div>
+<div class="ctl" id="ctl"></div>
+<script>
+const OPEN = new Set(); let BYK = true;
+function row(A, u, a, b) {
+  const ev = DATA.events.filter((e) => e.artifact === A.id && e.t <= u);
+  let t = ticks(a, b);
+  ev.forEach((e, i) => { if (e.status === "inprogress") { const q = ev[i + 1] ? ev[i + 1].t : u; if (q > a) t += `<span class="ip" style="left:${X(e.t, a, b)}%;width:${X(q, a, b) - X(e.t, a, b)}%"></span>`; } });
+  for (const e of ev) if (e.t >= a) { const s = BY[e.agent]; t += `<span class="who mono" style="left:${X(e.t, a, b)}%;color:${tc(s.topic)}">${e.agent}</span><span class="b-ev" style="left:${X(e.t, a, b)}%;color:${SS[e.status][1]};border:1px solid ${SS[e.status][1]}66" title="${hm(e.t)} ${esc(s.title)}: ${esc(e.note)}"><i class="ti ${SS[e.status][0]}"></i></span>`; }
+  if (u <= b) t += `<span class="b-now" style="left:${X(u, a, b)}%"></span>`;
+  const last = ev[ev.length - 1];
+  return `<div class="g ln k-${A.kind}" data-a="${A.id}"><div class="an"><span class="ic e${A.effort || 2}"><i class="ti ${KK[A.kind][0]}"></i></span><div style="min-width:0"><div class="an"><b>${esc(A.name)}</b>${A.unseen ? '<span class="ud" title="not seen yet"></span>' : ""}${A.need ? '<i class="ti ti-hand-stop" style="color:#b91c1c" title="' + esc(A.need) + '"></i>' : ""}</div>${A.link ? `<div class="pth">${esc(A.link.replace("https://claude.ai/artifact/", "claude.ai/…/"))}</div>` : `<div class="sub">${last ? SS[last.status][2] + " " + hm(last.t) : ""}</div>`}</div></div><div class="trk">${t}</div>
+  ${OPEN.has(A.id) ? `<div class="hist">${A.need ? `<span style="color:#b91c1c"><i class="ti ti-hand-stop"></i> needs you: ${esc(A.need)}</span>` : ""}${ev.slice().reverse().map((e) => `<span><i class="ti ${SS[e.status][0]}" style="color:${SS[e.status][1]}"></i> ${hm(e.t)} · ${agName(BY[e.agent]).replace('class="ag"', 'class="ag" style="display:inline-flex"')} ${esc(e.note)}</span>`).join("")}</div>` : ""}</div>`;
+}
+function draw() {
+  const u = U(), [a, b] = win(u);
+  $("ns").innerHTML = needStrip(u); $("ax").innerHTML = axis(a, b);
+  $("pt").innerHTML = ticks(a, b) + DATA.prompts.filter((p) => p.t <= u && p.t >= a).map((p) => `<span class="b-pr" style="left:${X(p.t, a, b)}%" title="${hm(p.t)} → ${p.agent}: ${esc(p.text)}"></span>`).join("");
+  const arts = DATA.artifacts.filter((A) => DATA.events.some((e) => e.artifact === A.id && e.t <= u && (e.t >= a || A.need)));
+  if (BYK) $("rows").innerHTML = Object.keys(KK).map((k) => { const l = arts.filter((A) => A.kind === k); return l.length ? `<div class="gh"><i class="ti ${KK[k][0]}"></i>${KK[k][1]} · ${l.length}</div>` + l.map((A) => row(A, u, a, b)).join("") : ""; }).join("");
+  else { const lt = (A) => Math.max(...DATA.events.filter((e) => e.artifact === A.id && e.t <= u).map((e) => e.t)); $("rows").innerHTML = arts.sort((p, q) => lt(q) - lt(p)).map((A) => row(A, u, a, b)).join(""); }
+  $("rows").querySelectorAll(".ln").forEach((e) => (e.onclick = () => { const i = e.dataset.a; OPEN.has(i) ? OPEN.delete(i) : OPEN.add(i); draw(); }));
+  $("cnt").textContent = arts.length + " artifacts touched in this window";
+}
+$("srt").onclick = () => { BYK = !BYK; $("srt").textContent = BYK ? "Group by kind" : "Newest change first"; draw(); };
+legend("lgb", "lg", () => [LEG_PROMPT, ...LEG_EV(), `<span><i class="sw" style="background:#fdf0d5"></i>in progress</span>`, ...LEG_KIND(), `<span>icon size: effort</span>`, `<span><span class="ud"></span> not seen yet</span>`, `<span><i class="ti ti-hand-stop" style="color:#b91c1c"></i> needs you</span>`, `<span>3 letters above a mark: the agent (colour = topic)</span>`]);
+ctl("ctl", draw); draw();
+</script>

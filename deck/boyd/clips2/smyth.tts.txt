@@ -1,0 +1,1 @@
+Chris Smyth made the first big step. Some equations are reciprocal, from the Latin for going back and forth. Their points come in pairs, each mirrored through the circle. For every equation that is not reciprocal, Smyth proved: the outside points, multiplied together, are at least the plastic number. He also showed that our small equation caps any wall at Boyd's number.

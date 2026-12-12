@@ -1,0 +1,64 @@
+/* Colours follow the Marks & Channels palette used by the project's other decks (light theme). */
+:root {
+  --surface: #fbfaf7; --ink: #1b1c20; --ink-muted: #575a63; --rule: #d8d6cf;
+  --blue: #0072b2; --blue-dark: #0b4a86; --blue-light: #e3eef8; --verm: #d55e00; --verm-light: #fdf1e6;
+  --dark-surface: #141519; --dark-ink: #ecebe6; --dark-muted: #a2a4ac;
+}
+body { font-family: 'Inter', Arial, sans-serif; color: #1b1c20; }
+section { counter-increment: page; }
+section.std, section.cover { box-sizing: border-box; padding: 128px 128px 160px; display: flex; flex-direction: column; gap: 24px; background: #fbfaf7; }
+section.std::after { content: counter(page); position: absolute; right: 128px; bottom: 64px; font: 400 24px 'IBM Plex Mono', 'Courier New', monospace; color: #575a63; }
+
+.eyebrow { font: 500 24px 'IBM Plex Mono', 'Courier New', monospace; color: #575a63; letter-spacing: 1px; text-transform: uppercase; }
+h1 { font: 700 84px/1.05 'Inter', Arial, sans-serif; color: #1b1c20; letter-spacing: -2px; }
+h2 { font: 600 56px/1.1 'Inter', Arial, sans-serif; color: #1b1c20; letter-spacing: -1px; margin-top: -8px; }
+.body { font: 400 30px/1.4 'Inter', Arial, sans-serif; color: #3a3c43; }
+.body b { color: #1b1c20; }
+.math { font: 500 32px/1.4 'IBM Plex Mono', 'Courier New', monospace; color: #0b4a86; }
+.lede { font: 400 34px/1.4 'Inter', Arial, sans-serif; color: #3a3c43; }
+.meta { font: 400 24px 'IBM Plex Mono', 'Courier New', monospace; color: #575a63; }
+
+/* ours vs outside work: two clearly different label styles */
+.labels { display: flex; gap: 16px; }
+.lab-ours { font: 600 24px 'IBM Plex Mono', 'Courier New', monospace; color: #ffffff; background: #d55e00; padding: 6px 16px; }
+.lab-out { font: 500 24px 'IBM Plex Mono', 'Courier New', monospace; color: #3a3c43; border: 2px dashed #575a63; padding: 4px 14px; }
+
+/* history and etymology notes */
+.ety { font: 400 26px/1.35 'Inter', Arial, sans-serif; color: #1b1c20; border-left: 6px solid #0072b2; padding: 4px 18px; }
+.ety b { font-family: 'IBM Plex Mono', 'Courier New', monospace; font-weight: 500; color: #0b4a86; }
+
+/* layouts */
+.split { display: grid; grid-template-columns: 620px 1fr; gap: 64px; align-items: start; }
+.col { display: flex; flex-direction: column; gap: 22px; }
+.fig { position: relative; }
+.ann { position: absolute; font: 500 26px/1.2 'Inter', Arial, sans-serif; color: #1b1c20; }
+.ann.m { font-family: 'IBM Plex Mono', 'Courier New', monospace; }
+.ann.mut { color: #575a63; }
+.ann.blue { color: #0b4a86; }
+.ann.verm { color: #a84a00; }
+.c { text-align: center; }
+.rt { text-align: right; }
+.trio { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 40px; }
+.panel { display: flex; flex-direction: column; gap: 10px; }
+.ph { font: 600 30px 'Inter', Arial, sans-serif; color: #1b1c20; }
+.pc { font: 400 26px/1.35 'Inter', Arial, sans-serif; color: #3a3c43; }
+
+/* sources footer and table */
+.foot { position: absolute; left: 128px; top: 952px; width: 1240px; font: 400 24px/1.3 'Inter', Arial, sans-serif; color: #575a63; }
+.foot a { color: #0b4a86; }
+.tbl { font: 400 26px/1.3 'Inter', Arial, sans-serif; color: #1b1c20; width: 1664px; border-collapse: collapse; }
+.tbl th { font: 600 24px 'IBM Plex Mono', 'Courier New', monospace; color: #575a63; text-align: left; padding: 10px 14px; border-bottom: 2px solid #1b1c20; }
+.tbl td { padding: 14px; border-bottom: 1px solid #d8d6cf; vertical-align: top; }
+.tbl a { color: #0b4a86; }
+
+/* cover */
+.cover-text { width: 760px; display: flex; flex-direction: column; gap: 30px; }
+.cover-fig { position: absolute; left: 960px; top: 150px; width: 820px; height: 700px; }
+
+/* arrival */
+@keyframes rise { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0px); } }
+.fig, .trio, .cover-fig { animation: rise 600ms ease-out 250ms both; }
+
+/* voiceover tile: starts by itself in Present mode, sound on, no loop */
+.vo { position: absolute; left: 1424px; top: 932px; width: 192px; height: 108px; object-fit: cover; border-radius: 6px; }
+

@@ -1,0 +1,9 @@
+N1=5750 case=2 t=197/200 kmax=80 rho=0.778044 PMIN=0.655865618 PMAX=0.754877666
+nodes=30 pruned: budget=0 lemmaE=7 rouche=0; float-prunes not re-proved=0; survivors=0; time=0.0s
+CLOSED (certified)
+N1=5750 case=1 t=197/200 kmax=80 rho=0.875427 PMIN=0.655865618 PMAX=0.754877666
+nodes=716 pruned: budget=0 lemmaE=147 rouche=56; float-prunes not re-proved=0; survivors=0; time=4.1s
+CLOSED (certified)
+N1=5750 case=0 t=197/200 kmax=80 rho=0.910526 PMIN=0.655865618 PMAX=0.754877666
+nodes=2371 pruned: budget=0 lemmaE=413 rouche=92; float-prunes not re-proved=0; survivors=0; time=21.7s
+CLOSED (certified)

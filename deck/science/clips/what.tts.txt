@@ -1,0 +1,1 @@
+Claude Science is a set of plugins for an ordinary Claude chat, on claude.ai or in the desktop app. A plugin is an add-on part; the word comes from electrical wiring. These plugins run Python code in the cloud, find and read papers, and attach to every figure a Details panel with the code that made it. It is still in beta.

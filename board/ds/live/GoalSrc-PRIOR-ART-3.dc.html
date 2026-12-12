@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>PRIOR-ART-3.md</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
+<style>
+body{margin:0}
+a:hover{opacity:.8}
+</style>
+</helmet>
+<div style="width: 100%; height: 1600px; box-sizing: border-box; padding: 20px 32px; background: #ffffff; border: 1px solid #d8d6cf; font-family: Inter, 'Helvetica Neue', system-ui, sans-serif; color: #1b1c20; display: flex; flex-direction: column; gap: 12px">
+<!--stamp--><div style="font-size: 13px; line-height: 18px; color: #575a63">SOURCE FILE · <span style="font-family: 'IBM Plex Mono', monospace">explore/PRIOR-ART-3.md</span> · copy of the file as saved 19:08 Vilnius time · linked from the GOAL frame · scroll inside</div><!--/stamp-->
+<div style="flex: 1 1 auto; min-height: 0; overflow-y: auto; display: flex; flex-direction: column; gap: 8px; font-size: 15px; line-height: 23px; padding-right: 12px">
+<div style="font-size: 28px; line-height: 36px; font-weight: 600; color: #1b1c20; margin-top: 10px">PRIOR-ART-3: has anyone already improved Dimitrov's (log 2)/4?</div>
+<div style="border-left: 3px solid #c4c2bb; padding-left: 10px; color: #575a63">2026-12-08 19:10 Vilnius time · forward-citation and survey search for <code style="font-family: 'IBM Plex Mono', monospace; font-size: 0.9em">explore/SN-ATTEMPT.md</code> / <code style="font-family: 'IBM Plex Mono', monospace; font-size: 0.9em">explore/PROVABLE-GAIN.md</code>. Builds on <code style="font-family: 'IBM Plex Mono', monospace; font-size: 0.9em">explore/PRIOR-ART-2.md</code> and <code style="font-family: 'IBM Plex Mono', monospace; font-size: 0.9em">explore/REFEREE-SN.md</code> §6 (not repeated here). Only this file and one <code style="font-family: 'IBM Plex Mono', monospace; font-size: 0.9em">FINDINGS.md</code> row were written.</div>
+<div style="font-size: 22px; line-height: 30px; font-weight: 600; color: #1b1c20; margin-top: 10px">Verdict</div>
+<div><b>Found: two public 2026 preprints that overlap our claim. Neither is refereed. No refereed improvement of (log 2)/4 was found.</b></div>
+<div>1. <b>Reciprocal α, unit-circle conjugates allowed: found.</b> &quot;shou&quot;, <i>A uniform lower bound for the degree-scaled L2 height</i>, Zenodo, v2 of 12 Nov 2026 (<a href="https://zenodo.org/records/24143384" target="_blank" rel="noopener" style="color: #0b4a86">record</a>). Corollary 7.2 claims house(α) ≥ exp(c₂/d) with c₂ = √(log 2 / 5) = 0.37233 for every reciprocal non-cyclotomic algebraic integer of degree d. Circle conjugates are explicitly allowed.</div>
+<ul style="margin: 0; padding-left: 22px">
+<li style="margin-left: 24px">It states that it is AI-assisted, unrefereed and not formalised.</li>
+<li style="margin-left: 24px">Our Theorem R claims 0.37807 for the same class. That is only 1.5% more.</li>
+<li style="margin-left: 24px">Its method is different: an L2 height, Hankel minors, and the capacity of a cut in the trace plane y = x + 1/x. It does not use Dubinin's hedgehog.</li>
+<li style="margin-left: 24px">Combined with Smyth, it already gives <b>0.2812 for all α</b>, which is exactly our Corollary G. The preprint does not state that combination itself: its §7 compares only reciprocal classes.</li>
+</ul>
+<div>2. <b>Non-reciprocal α: found.</b> 贺祺隽 (He Qijun), <i>A strengthened Schur–Cassels product inequality and its application to the Alexander conjecture and the Schinzel–Zassenhaus problem</i> (in Chinese), Zenodo, 14 Nov 2026 (<a href="https://zenodo.org/records/24225091" target="_blank" rel="noopener" style="color: #0b4a86">record</a>). Corollary 4.3 claims house(α) ≥ 2^{1/(2n)}, so c = (log 2)/2 = 0.34657, for every <b>non-reciprocal</b> algebraic integer. That would beat Dubickas's 0.3096 and Smyth's 0.2812 in that class.</div>
+<ul style="margin: 0; padding-left: 22px">
+<li style="margin-left: 24px">Unrefereed. The record has no AI statement. No affiliation is given.</li>
+<li style="margin-left: 24px">The proof I read is short (resultant Res(P, P*) ≥ 1 plus its Theorem 1.1). Given Theorem 1.1, I see no gap in it.</li>
+</ul>
+<div>3. <b>Consequence, if both preprints hold:</b> for all α, min(0.3723, 0.3466) = <b>0.3466</b>. That beats our 0.2812 without our work. With our Theorem R in place of shou, it is still 0.3466. Our only remaining edge would be the reciprocal constant, 0.3781 against 0.3723.</div>
+<div>4. <b>Everything else checked: not found.</b> That covers every paper citing Dimitrov in Semantic Scholar, OpenAlex and zbMATH, plus MathOverflow since 2019 and the arXiv. None improves (log 2)/4 or gives a better bound for reciprocal α with circle conjugates.</div>
+<div><b>Consequence for the project (opinion).</b> &quot;First improvement of Dimitrov's constant&quot; cannot be claimed for SN-ATTEMPT. Two weeks earlier, a public AI-assisted preprint claimed a reciprocal bound almost as strong, by a different method. Together with a second preprint, it implies a better all-α constant than ours. Any write-up must cite both, and check both before relying on them.</div>
+<div style="font-size: 22px; line-height: 30px; font-weight: 600; color: #1b1c20; margin-top: 10px">How carefully each finding was checked</div>
+<table style="border-collapse: collapse; width: 100%; font-size: 14px; line-height: 20px">
+<tr><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">Item</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">What I did</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">Label</td></tr>
+<tr><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">shou, Cor 7.2 statement</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">Read the full PDF text (pdftotext): abstract, §1, Lemma 6.1, Prop 6.2, Cor 7.2 with its proof, §7 comparison, §8–9.</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">read verbatim</td></tr>
+<tr><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">shou, Cor 7.2 derivation from Thm 1.1</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">Checked: reciprocal ⇒ unit, and m₂ ≤ d·max|log|σα|| = d·log house. This step is sound. Also checked log cosh x ≤ x²/2, which gives the factor 20 in (6.3).</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">proved here (that step only)</td></tr>
+<tr><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">shou, Theorem 1.1 itself</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">Not refereed. §2–§5 (power congruence mod 8, Hankel divisibility, capacity of the cut, descent) were not checked.</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">not checked</td></tr>
+<tr><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">He, Cor 4.3 proof</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">Read the Chinese text in UTF-8 extraction. Res(P, P*) = ∏ᵢ,ⱼ(1 − αᵢαⱼ) is a non-zero integer for non-reciprocal P. Theorem 1.1 bounds it by ∏|1 − |αᵢ|^{2n}|. If house^{2n} &lt; 2, every factor is &lt; 1, a contradiction. I find this correct, given Thm 1.1.</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">proved here (given Thm 1.1)</td></tr>
+<tr><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">He, Theorem 1.1: ∏ᵢ,ⱼ|1 − zᵢz̄ⱼ| ≤ ∏ᵢ|1 − |zᵢ|^{2n}|</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">Proof (§2–3, determinant lemma plus Cauchy and Vandermonde) not read for correctness. Random test: 400,000 tuples, n ≤ 6, |z| ≤ 1.6. The maximum of log(LHS/RHS) was 1.6·10⁻¹² (equality case n = 1). No counterexample. Script: scratchpad only (not kept).</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">computed only</td></tr>
+<tr><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">Is He's 0.3466 already known or contradicted?</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">Not searched beyond this file. Boyd's conjectured optimum for SZ is (3/2)·log θ₀ = 0.4218, attained by non-reciprocal α (recalled, not re-sourced), so 0.3466 is not contradicted.</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">opinion</td></tr>
+</table>
+<div style="font-size: 22px; line-height: 30px; font-weight: 600; color: #1b1c20; margin-top: 10px">Sources checked</div>
+<div><b>Forward citations of Dimitrov (arXiv 1912.12545 / Annals)</b></div>
+<ul style="margin: 0; padding-left: 22px">
+<li style="margin-left: 0px"><a href="https://api.semanticscholar.org/graph/v1/paper/arXiv:1912.12545/citations" target="_blank" rel="noopener" style="color: #0b4a86">Semantic Scholar citations API</a> gives <b>33 citing papers</b>. I read titles and abstracts. None improves the constant. Relevant ones:</li>
+<li style="margin-left: 16px">Pritsker <a href="https://arxiv.org/abs/2101.06710" target="_blank" rel="noopener" style="color: #0b4a86">2101.06710</a>: 0.4407 with no circle roots. Already in PRIOR-ART-2.</li>
+<li style="margin-left: 16px">van Ittersum–Ringeling–Zudilin <a href="https://arxiv.org/abs/2105.14837" target="_blank" rel="noopener" style="color: #0b4a86">2105.14837</a>: already in PRIOR-ART-2.</li>
+<li style="margin-left: 16px">Habegger–Schmidt <a href="https://arxiv.org/abs/2111.01870" target="_blank" rel="noopener" style="color: #0b4a86">2111.01870</a>: dynamical analogue.</li>
+<li style="margin-left: 16px">Amoroso, <i>Lower bounds for the house in some radical extensions</i>, Ramanujan J. 2023 (<a href="https://doi.org/10.1007/s11139-023-00771-9" target="_blank" rel="noopener" style="color: #0b4a86">doi</a>): no abstract available. Its title points to a relative house bound in radical extensions, not the absolute constant. Could not read.</li>
+<li style="margin-left: 16px"><a href="https://arxiv.org/abs/2408.00250" target="_blank" rel="noopener" style="color: #0b4a86">2408.00250</a>, polytopes of conjugate products: different problem.</li>
+<li style="margin-left: 16px"><a href="https://arxiv.org/abs/2306.17628" target="_blank" rel="noopener" style="color: #0b4a86">2306.17628</a>, skew-reciprocal spectral radii: different problem.</li>
+<li style="margin-left: 16px"><a href="https://arxiv.org/abs/2610.30277" target="_blank" rel="noopener" style="color: #0b4a86">2610.30277</a>, human–AI Lehmer constructions: constructs small Mahler measures, does not bound the house.</li>
+<li style="margin-left: 16px"><a href="https://arxiv.org/abs/2609.01747" target="_blank" rel="noopener" style="color: #0b4a86">2609.01747</a>, Call–Silverman height: dynamical.</li>
+<li style="margin-left: 16px"><a href="https://arxiv.org/abs/2402.15369" target="_blank" rel="noopener" style="color: #0b4a86">2402.15369</a> and <a href="https://arxiv.org/abs/2610.19828" target="_blank" rel="noopener" style="color: #0b4a86">2610.19828</a>, pseudo-Anosov stretch factors: different problem.</li>
+<li style="margin-left: 16px">The rest are unrelated: Northcott numbers, D-finiteness, Turán, Ruzsa, Hodge locus, Boolean functions, ideal counting, Eisenstein zeros, lacunary polynomials, Dehn fillings, and a 2022 Sbornik paper on Blaschke products.</li>
+</ul>
+<div>  <b>Verdict: not found.</b></div>
+<ul style="margin: 0; padding-left: 22px">
+<li style="margin-left: 0px"><a href="https://api.openalex.org/works?search=Schinzel%20Zassenhaus%20conjecture%20Dimitrov" target="_blank" rel="noopener" style="color: #0b4a86">OpenAlex</a>, full-text search &quot;Schinzel Zassenhaus conjecture Dimitrov&quot; (42 hits) plus title search &quot;Schinzel-Zassenhaus&quot; (11 hits). This is where both Zenodo preprints above turned up; Semantic Scholar does not list them.</li>
+<li style="margin-left: 16px">New beyond the Semantic Scholar list: Mello <a href="https://arxiv.org/abs/2611.32713" target="_blank" rel="noopener" style="color: #0b4a86">2611.32713</a> (dynamical Dobrowolski) and Habegger–Schmidt <a href="https://arxiv.org/abs/2608.00774" target="_blank" rel="noopener" style="color: #0b4a86">2608.00774</a> (finite trees, dynamical; its abstract says it uses Dubinin and bounds the transfinite diameter of general trees, but not for the SZ constant).</li>
+<li style="margin-left: 16px">El-Serafy–McKee 2025 (<a href="https://doi.org/10.4153/s0008439524000900" target="_blank" rel="noopener" style="color: #0b4a86">doi</a>): length-5 polynomials. Not relevant.</li>
+</ul>
+<div>  <b>Verdict: found (the two Zenodo preprints).</b></div>
+<ul style="margin: 0; padding-left: 22px">
+<li style="margin-left: 0px"><a href="https://api.zbmath.org/v1/document/_search?search_string=ti%3A%22Schinzel-Zassenhaus%22" target="_blank" rel="noopener" style="color: #0b4a86">zbMATH Open API</a>: Dimitrov's entry is 900392205 (arXiv only; no Annals entry was found by title). Neither the citing-document search (<code style="font-family: 'IBM Plex Mono', monospace; font-size: 0.9em">ci:</code>) nor the reference search (<code style="font-family: 'IBM Plex Mono', monospace; font-size: 0.9em">rf:</code>) returned results. Abstract search &quot;Schinzel-Zassenhaus&quot;, 2021–2026, returned 6 documents, all known: Cangini, Pritsker, vIRZ, Habegger–Schmidt, McKee–Smyth's book, and Bertrand/Rodriguez-Villegas covolumes. Title search &quot;house&quot; (MSC 11R06, 2020–26) returned 4, none relevant. <b>Verdict: not found. zbMATH's citation graph could not be queried.</b></li>
+<li style="margin-left: 0px">arXiv API, abstracts containing &quot;Schinzel&quot; and &quot;Zassenhaus&quot;, newest first: 9 hits, all known or from before 2019 (Cangini 2610.28782, Habegger–Schmidt ×2, Pritsker, plus 2017–2019 claimed Lehmer proofs and 2018 papers). <b>Verdict: not found.</b></li>
+<li style="margin-left: 0px"><b>Google Scholar &quot;cited by&quot;:</b> the automated request returned nothing usable (blocked). <b>Could not check.</b></li>
+<li style="margin-left: 0px"><b>MathSciNet:</b> not accessible. <b>Could not check.</b></li>
+</ul>
+<div><b>Surveys and books since 2019</b></div>
+<ul style="margin: 0; padding-left: 22px">
+<li style="margin-left: 0px">McKee &amp; Smyth, <i>Around the Unit Circle</i> (2021), ch. 4 &quot;The Schinzel–Zassenhaus Conjecture&quot; (<a href="https://doi.org/10.1007/978-3-030-80031-4_4" target="_blank" rel="noopener" style="color: #0b4a86">doi</a>): paywalled. Written before the Annals version. <b>Could not check.</b></li>
+<li style="margin-left: 0px">Zudilin, chapter &quot;Schinzel–Zassenhaus conjecture&quot; in <i>Monographs in Number Theory</i> (World Scientific, 2023, <a href="https://doi.org/10.1142/9789811279324_0009" target="_blank" rel="noopener" style="color: #0b4a86">doi</a>): closed access. <b>Could not check.</b> It is the most likely place for an expert survey of post-Dimitrov constants.</li>
+<li style="margin-left: 0px">Smyth's survey <a href="https://arxiv.org/abs/math/0701397" target="_blank" rel="noopener" style="color: #0b4a86">math/0701397</a> predates Dimitrov. Not relevant.</li>
+</ul>
+<div><b>MathOverflow</b></div>
+<ul style="margin: 0; padding-left: 22px">
+<li style="margin-left: 0px">Stack Exchange API: searched titles and bodies for &quot;Schinzel-Zassenhaus&quot;, &quot;Zassenhaus&quot;, &quot;Lehmer&quot;, &quot;Mahler measure&quot;, &quot;house algebraic integer&quot; and &quot;Dubinin hedgehog&quot;, posts since Dec 2019. Nothing on the SZ constant. The nearest posts are q/492855 (Dobrowolski's bound, 2025) and q/380230 (Lehmer for a given degree, 2021). <b>Verdict: not found.</b> I did not read old threads (64099 is covered in REFEREE-SN §1.2).</li>
+</ul>
+<div><b>Web search</b></div>
+<ul style="margin: 0; padding-left: 22px">
+<li style="margin-left: 0px">Two searches (extended plus standard) for improvements of Dimitrov's constant returned only Dimitrov, Pritsker and Cangini. <b>Not found.</b></li>
+</ul>
+<div style="font-size: 22px; line-height: 30px; font-weight: 600; color: #1b1c20; margin-top: 10px">What I could not check</div>
+<ul style="margin: 0; padding-left: 22px">
+<li style="margin-left: 0px">Google Scholar, MathSciNet, and zbMATH's citation graph.</li>
+<li style="margin-left: 0px">McKee–Smyth ch. 4, Zudilin's 2023 chapter, and Amoroso 2023 (all paywalled).</li>
+<li style="margin-left: 0px">Dubinin's 2014 book and 2018 chapter (still unread; see PRIOR-ART-2).</li>
+<li style="margin-left: 0px">The core proofs of both Zenodo preprints: shou §2–§5, and He §2–3 (Theorem 1.1). Only the final steps were checked.</li>
+<li style="margin-left: 0px">Whether He's (log 2)/2 for non-reciprocal α was already known earlier, or has been disputed.</li>
+<li style="margin-left: 0px">Any discussion of the two preprints (none found; Zenodo shows no comments).</li>
+</ul>
+<div style="font-size: 22px; line-height: 30px; font-weight: 600; color: #1b1c20; margin-top: 10px">Recommendation</div>
+<div>1. Treat SN-ATTEMPT's 0.2812 (all α) as <b>not new</b>: it follows from shou's public claim plus Smyth. Treat its 0.3781 (reciprocal) as a marginal improvement on a public unrefereed claim of 0.3723.</div>
+<div>2. The most valuable next check is He's Theorem 1.1. It is pure linear algebra, short, and if true gives non-reciprocal 0.3466 (and with any reciprocal ≥ 0.3466, all α 0.3466). A referee session could check it, or try to formalise it in Lean.</div>
+<div>3. Referee shou's §2–§6 independently. If it fails, our Theorem R becomes the reciprocal record again (still unrefereed by humans).</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1000,"height":1600}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

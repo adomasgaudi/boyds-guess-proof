@@ -1,0 +1,100 @@
+PASS cover: narration tile with this slide's clip
+PASS cover: autoplay attributes
+PASS cover: speaker notes = narration
+PASS cover: narration speaks no number
+PASS cover: 49 visible words (limit 60; source line and path bar excluded)
+PASS cover: no metaphor words
+PASS cover: clip mp4 exists
+PASS question: narration tile with this slide's clip
+PASS question: autoplay attributes
+PASS question: speaker notes = narration
+PASS question: narration speaks no number
+PASS question: 56 visible words (limit 60; source line and path bar excluded)
+PASS question: no metaphor words
+PASS question: clip mp4 exists
+PASS godel: narration tile with this slide's clip
+PASS godel: autoplay attributes
+PASS godel: speaker notes = narration
+PASS godel: narration speaks no number
+PASS godel: 51 visible words (limit 60; source line and path bar excluded)
+PASS godel: no metaphor words
+PASS godel: clip mp4 exists
+PASS iterate: narration tile with this slide's clip
+PASS iterate: autoplay attributes
+PASS iterate: speaker notes = narration
+PASS iterate: narration speaks no number
+PASS iterate: 57 visible words (limit 60; source line and path bar excluded)
+PASS iterate: no metaphor words
+PASS iterate: clip mp4 exists
+PASS plane: narration tile with this slide's clip
+PASS plane: autoplay attributes
+PASS plane: speaker notes = narration
+PASS plane: narration speaks no number
+PASS plane: 59 visible words (limit 60; source line and path bar excluded)
+PASS plane: no metaphor words
+PASS plane: clip mp4 exists
+PASS poly: narration tile with this slide's clip
+PASS poly: autoplay attributes
+PASS poly: speaker notes = narration
+PASS poly: narration speaks no number
+PASS poly: 54 visible words (limit 60; source line and path bar excluded)
+PASS poly: no metaphor words
+PASS poly: clip mp4 exists
+PASS lehmer: narration tile with this slide's clip
+PASS lehmer: autoplay attributes
+PASS lehmer: speaker notes = narration
+PASS lehmer: narration speaks no number
+PASS lehmer: 58 visible words (limit 60; source line and path bar excluded)
+PASS lehmer: no metaphor words
+PASS lehmer: clip mp4 exists
+PASS search: narration tile with this slide's clip
+PASS search: autoplay attributes
+PASS search: speaker notes = narration
+PASS search: narration speaks no number
+PASS search: 59 visible words (limit 60; source line and path bar excluded)
+PASS search: no metaphor words
+PASS search: clip mp4 exists
+PASS sz: narration tile with this slide's clip
+PASS sz: autoplay attributes
+PASS sz: speaker notes = narration
+PASS sz: narration speaks no number
+PASS sz: 53 visible words (limit 60; source line and path bar excluded)
+PASS sz: no metaphor words
+PASS sz: clip mp4 exists
+PASS hedgehog: narration tile with this slide's clip
+PASS hedgehog: autoplay attributes
+PASS hedgehog: speaker notes = narration
+PASS hedgehog: narration speaks no number
+PASS hedgehog: 57 visible words (limit 60; source line and path bar excluded)
+PASS hedgehog: no metaphor words
+PASS hedgehog: clip mp4 exists
+PASS theoremj: narration tile with this slide's clip
+PASS theoremj: autoplay attributes
+PASS theoremj: speaker notes = narration
+PASS theoremj: narration speaks no number
+PASS theoremj: 56 visible words (limit 60; source line and path bar excluded)
+PASS theoremj: no metaphor words
+PASS theoremj: clip mp4 exists
+PASS preprints: narration tile with this slide's clip
+PASS preprints: autoplay attributes
+PASS preprints: speaker notes = narration
+PASS preprints: narration speaks no number
+PASS preprints: 49 visible words (limit 60; source line and path bar excluded)
+PASS preprints: no metaphor words
+PASS preprints: clip mp4 exists
+PASS path: narration tile with this slide's clip
+PASS path: autoplay attributes
+PASS path: speaker notes = narration
+PASS path: narration speaks no number
+PASS path: 60 visible words (limit 60; source line and path bar excluded)
+PASS path: no metaphor words
+PASS path: clip mp4 exists
+PASS status: narration tile with this slide's clip
+PASS status: autoplay attributes
+PASS status: speaker notes = narration
+PASS status: narration speaks no number
+PASS status: 60 visible words (limit 60; source line and path bar excluded)
+PASS status: no metaphor words
+PASS status: clip mp4 exists
+PASS construction mark removed
+ALL PASS

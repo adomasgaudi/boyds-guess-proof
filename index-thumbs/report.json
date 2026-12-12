@@ -1,0 +1,322 @@
+[
+ {
+  "h": "HANDOFF.md",
+  "kind": "doc",
+  "how": "first lines of the file"
+ },
+ {
+  "h": "../orchestrator-handoff.md",
+  "kind": "doc",
+  "how": "first lines of the file"
+ },
+ {
+  "h": "AGENT-ONBOARDING.md",
+  "kind": "doc",
+  "how": "first lines of the file"
+ },
+ {
+  "h": "STRATEGY.md",
+  "kind": "doc",
+  "how": "first lines of the file"
+ },
+ {
+  "h": "FINDINGS.md",
+  "kind": "doc",
+  "how": "first lines of the file"
+ },
+ {
+  "h": "board/FINDINGS-AUDIT.md",
+  "kind": "doc",
+  "how": "first lines of the file"
+ },
+ {
+  "h": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+  "kind": "artifact",
+  "how": "none: artifact needs sign-in, no local copy"
+ },
+ {
+  "h": "https://claude.ai/artifact/HJY3aasrzpCQrhEUN7kipC",
+  "kind": "artifact",
+  "how": "none: artifact needs sign-in, no local copy"
+ },
+ {
+  "h": "https://claude.ai/artifact/S9PPHzfPCEFV3yp6W3Hihw",
+  "kind": "artifact",
+  "how": "none: artifact needs sign-in, no local copy"
+ },
+ {
+  "h": "https://claude.ai/artifact/6aujgWe8SRsvznFdf3RGH9",
+  "kind": "artifact",
+  "how": "none: artifact needs sign-in, no local copy"
+ },
+ {
+  "h": "https://claude.ai/artifact/MFEsuC9LidXtp5AJcVe9pH",
+  "kind": "slides",
+  "how": "none: artifact needs sign-in, no local copy"
+ },
+ {
+  "h": "https://claude.ai/artifact/KhLuZir7p8e9FVxVk8Kj6j",
+  "kind": "slides",
+  "how": "none: artifact needs sign-in, no local copy"
+ },
+ {
+  "h": "https://claude.ai/artifact/4HGVJrApRp8up4vDSGpw6K",
+  "kind": "slides",
+  "how": "none: artifact needs sign-in, no local copy"
+ },
+ {
+  "h": "https://claude.ai/artifact/BQSUc6fDTo1PM2AeeGtqaU",
+  "kind": "slides",
+  "how": "none: artifact needs sign-in, no local copy"
+ },
+ {
+  "h": "https://claude.ai/artifact/AeRL22MH57i4dcVdypBmGP",
+  "kind": "slides",
+  "how": "none: artifact needs sign-in, no local copy"
+ },
+ {
+  "h": "https://claude.ai/artifact/YCz9kiWEEX2tUBrt65xEkR",
+  "kind": "slides",
+  "how": "none: artifact needs sign-in, no local copy"
+ },
+ {
+  "h": "https://claude.ai/artifact/W3xF4fvE4hH6kqBHd8H7To",
+  "kind": "slides",
+  "how": "capture, local build of this deck"
+ },
+ {
+  "h": "https://claude.ai/artifact/D4UxnxY7x1yDgGrAFaCbWj",
+  "kind": "slides",
+  "how": "none: artifact needs sign-in, no local copy"
+ },
+ {
+  "h": "https://claude.ai/artifact/KU3usBXSjNapeAcQc1BbRr",
+  "kind": "slides",
+  "how": "capture, local build of this deck"
+ },
+ {
+  "h": "post/post-draft-5-video.mp4",
+  "kind": "video",
+  "how": "still frame at 20%"
+ },
+ {
+  "h": "video/chalk/chalk-dimitrov.mp4",
+  "kind": "video",
+  "how": "still frame at 20%"
+ },
+ {
+  "h": "video/spacetime/spacetime-hedgehog.mp4",
+  "kind": "video",
+  "how": "still frame at 20%"
+ },
+ {
+  "h": "post/orchestration/orchestration-post.mp4",
+  "kind": "video",
+  "how": "still frame at 20%"
+ },
+ {
+  "h": "PROPOSAL.md",
+  "kind": "doc",
+  "how": "first lines of the file"
+ },
+ {
+  "h": "PLAN.md",
+  "kind": "doc",
+  "how": "first lines of the file"
+ },
+ {
+  "h": "WRITEUP.md",
+  "kind": "doc",
+  "how": "first lines of the file"
+ },
+ {
+  "h": "math/CORE.md",
+  "kind": "doc",
+  "how": "first lines of the file"
+ },
+ {
+  "h": "math/LAWVERE.md",
+  "kind": "doc",
+  "how": "first lines of the file"
+ },
+ {
+  "h": "explore/MANDELBROT-LIAR.md",
+  "kind": "doc",
+  "how": "first lines of the file"
+ },
+ {
+  "h": "explore/DIMITROV-CONSTANT.md",
+  "kind": "doc",
+  "how": "first lines of the file"
+ },
+ {
+  "h": "explore/TWO-LENGTH-PROOF.md",
+  "kind": "doc",
+  "how": "first lines of the file"
+ },
+ {
+  "h": "explore/SN-ATTEMPT.md",
+  "kind": "doc",
+  "how": "first lines of the file"
+ },
+ {
+  "h": "explore/REFEREE-SN.md",
+  "kind": "doc",
+  "how": "first lines of the file"
+ },
+ {
+  "h": "explore/STRESS-SN.md",
+  "kind": "doc",
+  "how": "first lines of the file"
+ },
+ {
+  "h": "explore/PROVABLE-GAIN.md",
+  "kind": "doc",
+  "how": "first lines of the file"
+ },
+ {
+  "h": "explore/THEOREM-J-USES.md",
+  "kind": "doc",
+  "how": "first lines of the file"
+ },
+ {
+  "h": "explore/PREPRINTS-CHECK.md",
+  "kind": "doc",
+  "how": "first lines of the file"
+ },
+ {
+  "h": "explore/DUBININ-EXERCISE.md",
+  "kind": "doc",
+  "how": "first lines of the file"
+ },
+ {
+  "h": "explore/DUBININ-EXERCISE-FABLE.md",
+  "kind": "doc",
+  "how": "first lines of the file"
+ },
+ {
+  "h": "explore/PRIOR-ART-STRETCH.md",
+  "kind": "doc",
+  "how": "first lines of the file"
+ },
+ {
+  "h": "explore/NEXT-TARGET.md",
+  "kind": "doc",
+  "how": "first lines of the file"
+ },
+ {
+  "h": "explore/",
+  "kind": "folder",
+  "how": "first file names"
+ },
+ {
+  "h": "lean/README.md",
+  "kind": "doc",
+  "how": "first lines of the file"
+ },
+ {
+  "h": "lean/ASSEMBLY.md",
+  "kind": "doc",
+  "how": "first lines of the file"
+ },
+ {
+  "h": "lean/HE-LEG.md",
+  "kind": "doc",
+  "how": "first lines of the file"
+ },
+ {
+  "h": "lean/THEOREM-J-LEG.md",
+  "kind": "doc",
+  "how": "first lines of the file"
+ },
+ {
+  "h": "lean/FREEZE-DOUBLED.md",
+  "kind": "doc",
+  "how": "first lines of the file"
+ },
+ {
+  "h": "lean/GodelMonodromy/ProductLiar.lean",
+  "kind": "lean",
+  "how": "first lines of the file"
+ },
+ {
+  "h": "lean/RUNLOG.md",
+  "kind": "doc",
+  "how": "first lines of the file"
+ },
+ {
+  "h": "paper/main.tex",
+  "kind": "tex",
+  "how": "first lines of the file"
+ },
+ {
+  "h": "paper/paper.html",
+  "kind": "page",
+  "how": "page capture"
+ },
+ {
+  "h": "post/ORIGIN.md",
+  "kind": "doc",
+  "how": "first lines of the file"
+ },
+ {
+  "h": "post/POST-DRAFT-5.md",
+  "kind": "doc",
+  "how": "first lines of the file"
+ },
+ {
+  "h": "post/orchestration/POST.md",
+  "kind": "doc",
+  "how": "first lines of the file"
+ },
+ {
+  "h": "deck/README.md",
+  "kind": "doc",
+  "how": "first lines of the file"
+ },
+ {
+  "h": "deck/",
+  "kind": "folder",
+  "how": "first file names"
+ },
+ {
+  "h": "deck/many-valued/preview.html",
+  "kind": "page",
+  "how": "page capture"
+ },
+ {
+  "h": "deck/godel-boundary/preview.html",
+  "kind": "page",
+  "how": "page capture"
+ },
+ {
+  "h": "rethink/RETHINK-1.md",
+  "kind": "doc",
+  "how": "first lines of the file"
+ },
+ {
+  "h": "rethink/RETHINK-2.md",
+  "kind": "doc",
+  "how": "first lines of the file"
+ },
+ {
+  "h": "audit/ADVICE-AUDIT-1.md",
+  "kind": "doc",
+  "how": "first lines of the file"
+ },
+ {
+  "h": "cost/SUBSCRIPTION.md",
+  "kind": "doc",
+  "how": "first lines of the file"
+ },
+ {
+  "h": "tooling/INSTALLS.md",
+  "kind": "doc",
+  "how": "first lines of the file"
+ },
+ {
+  "h": "board/",
+  "kind": "folder",
+  "how": "first file names"
+ }
+]

@@ -1,0 +1,1 @@
+Now the original question. Gödel's sentence does not say I am not true. It says I am not provable. Provability is an ordinary fact about numbers, with no truth predicate inside. So Gödel's sentence keeps its classical value, whatever the circle does with the liar. The project kept truth and provability on separate tracks for this reason.

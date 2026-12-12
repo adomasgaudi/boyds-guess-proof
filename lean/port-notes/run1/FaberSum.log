@@ -1,0 +1,5 @@
+⚠ [18250/18251] Built Vendor.MlgrahamDimitrov.FaberSum (329s)
+warning: Vendor\MlgrahamDimitrov\FaberSum.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18251/18251] Ran Vendor.MlgrahamDimitrov.FaberSum:irArts
+warning: Vendor\MlgrahamDimitrov\FaberSum.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (18251 jobs).

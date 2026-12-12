@@ -1,0 +1,1 @@
+mux exit 0 [ 'seg-0.mp4', 'seg-1.mp4', 'seg-2.mp4', 'seg-3.mp4' ]

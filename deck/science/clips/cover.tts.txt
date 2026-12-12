@@ -1,0 +1,1 @@
+Claude Science is a new beta product from Anthropic. This deck asks whether it could help our project, and now answers from what we actually tried. The short answer: not for the mathematics yet. Later, perhaps, for numbers, papers and figures.

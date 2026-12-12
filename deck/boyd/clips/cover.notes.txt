@@ -1,0 +1,1 @@
+This is a story about a wall. The points are the solutions of an equation with whole numbers. The circle is the wall. How far past the wall must the farthest point stand? David Boyd made a precise guess. Tonight, several sessions of this project attacked it. No human mathematician has checked any of this, and we will say so as we go.

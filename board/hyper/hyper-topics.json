@@ -1,0 +1,2992 @@
+{
+ "about": "Every prompt the user typed to the executive orchestrator, labelled, coloured by topic, with its scores on the first five principal components of the prompts' wording. See board/HYPERBOLIC-PCA-CHECK.md and the notes frame.",
+ "built": "23:51 Vilnius, 8 Dec 2026",
+ "categories": [
+  {
+   "key": "godel",
+   "name": "Gödel mathematics",
+   "color": "#0b0b0c",
+   "count": 10
+  },
+  {
+   "key": "hunt",
+   "name": "Hunt for a result",
+   "color": "#2563eb",
+   "count": 19
+  },
+  {
+   "key": "board",
+   "name": "Progress board",
+   "color": "#15803d",
+   "count": 50
+  },
+  {
+   "key": "show",
+   "name": "Decks, post, paper",
+   "color": "#db2777",
+   "count": 21
+  },
+  {
+   "key": "team",
+   "name": "Running the team",
+   "color": "#6d28d9",
+   "count": 35
+  }
+ ],
+ "components": [
+  {
+   "k": 1,
+   "share": 0.02807242815039052,
+   "top": [
+    "presentation",
+    "deck",
+    "math",
+    "voiceover",
+    "link"
+   ],
+   "bottom": [
+    "update",
+    "board",
+    "archive",
+    "handoff",
+    "agent"
+   ],
+   "shufMax": 1.99,
+   "shufMean": 1.83
+  },
+  {
+   "k": 2,
+   "share": 0.025422890128568403,
+   "top": [
+    "design",
+    "system",
+    "board",
+    "pass",
+    "control"
+   ],
+   "bottom": [
+    "task",
+    "agent",
+    "finding",
+    "sub",
+    "archive"
+   ],
+   "shufMax": 1.81,
+   "shufMean": 1.7
+  },
+  {
+   "k": 3,
+   "share": 0.02405402605592213,
+   "top": [
+    "agent",
+    "task",
+    "update",
+    "presentation",
+    "deck"
+   ],
+   "bottom": [
+    "finding",
+    "reply",
+    "talk",
+    "label",
+    "discovery"
+   ],
+   "shufMax": 1.68,
+   "shufMean": 1.61
+  },
+  {
+   "k": 4,
+   "share": 0.02263463142128457,
+   "top": [
+    "update",
+    "finding",
+    "updating",
+    "label",
+    "deck"
+   ],
+   "bottom": [
+    "reply",
+    "session",
+    "try",
+    "task",
+    "widget"
+   ],
+   "shufMax": 1.61,
+   "shufMean": 1.54
+  },
+  {
+   "k": 5,
+   "share": 0.021760921384085256,
+   "top": [
+    "archive",
+    "session",
+    "try",
+    "old",
+    "presentation"
+   ],
+   "bottom": [
+    "see",
+    "graph",
+    "reply",
+    "clearly",
+    "per"
+   ],
+   "shufMax": 1.59,
+   "shufMean": 1.49
+  }
+ ],
+ "diskScale": 8.787251711965645,
+ "rows": [
+  {
+   "n": 1,
+   "idx": 0,
+   "time": "15:32",
+   "kind": "D",
+   "topic": "team",
+   "label": "Setup - Orchestrator design system",
+   "img": false,
+   "text": "use the orchestrator design system",
+   "started": [],
+   "link": "",
+   "linkKey": "",
+   "s": [
+    -0.166053,
+    0.590942,
+    0.073422,
+    -0.093009,
+    0.083302
+   ]
+  },
+  {
+   "n": 2,
+   "idx": 1,
+   "time": "15:34",
+   "kind": "Q",
+   "topic": "godel",
+   "label": "Plan - Plan the investigation",
+   "img": false,
+   "text": "Big task - lets create a plan to investigate this - ready?",
+   "started": [],
+   "link": "https://claude.ai/artifact/MFEsuC9LidXtp5AJcVe9pH",
+   "linkKey": "deckPlan",
+   "s": [
+    0.082971,
+    -0.058019,
+    0.117449,
+    -0.082537,
+    -0.032754
+   ]
+  },
+  {
+   "n": 3,
+   "idx": 2,
+   "time": "15:41",
+   "kind": "A",
+   "topic": "godel",
+   "label": "Research - Gödel proposal",
+   "img": false,
+   "text": "Research Proposal: Is Gödelian Incompleteness an Artifact of Bivalent, Static Semantics? A complex-analytic / monodromic approach to self-reference, with machine-checked proofs in Lean 4 1. Motivation Gödel's diagonal lemma produces a sentence G with PA ⊢ G ↔ ¬Prov(⌜G⌝). Classically, this …",
+   "started": [
+    "Godel - Investigation Plan"
+   ],
+   "link": "https://claude.ai/artifact/MFEsuC9LidXtp5AJcVe9pH",
+   "linkKey": "deckPlan",
+   "s": [
+    0.032229,
+    0.061745,
+    -0.137003,
+    -0.085516,
+    -0.121122
+   ]
+  },
+  {
+   "n": 4,
+   "idx": 3,
+   "time": "15:47",
+   "kind": "A",
+   "topic": "godel",
+   "label": "Plan - Start phase one",
+   "img": true,
+   "text": "Accept all recommended: D1 yes install Lean, D2 continue, D3 both separately, D4 substructural. Start phase 1.and don't double ask the same thing widget is enough",
+   "started": [
+    "Godel - Literature Map",
+    "Godel - Lean Setup",
+    "Godel - Core Math",
+    "Godel - Assumption Ledger"
+   ],
+   "link": "https://claude.ai/artifact/MFEsuC9LidXtp5AJcVe9pH",
+   "linkKey": "deckPlan",
+   "s": [
+    0.014601,
+    -0.042981,
+    -0.095267,
+    -0.128204,
+    -0.079099
+   ]
+  },
+  {
+   "n": 5,
+   "idx": 4,
+   "time": "15:56",
+   "kind": "D",
+   "topic": "board",
+   "label": "Board - Track progress",
+   "img": false,
+   "text": "also create a design artifact where we will track progress",
+   "started": [],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "board",
+   "s": [
+    -0.010217,
+    0.307297,
+    0.025828,
+    -0.035757,
+    0.011315
+   ]
+  },
+  {
+   "n": 6,
+   "idx": 5,
+   "time": "15:56",
+   "kind": "D",
+   "topic": "board",
+   "label": "Board - Design type",
+   "img": false,
+   "text": "design type artifact",
+   "started": [],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "board",
+   "s": [
+    -0.059295,
+    0.401908,
+    0.011242,
+    -0.040265,
+    0.034982
+   ]
+  },
+  {
+   "n": 7,
+   "idx": 6,
+   "time": "15:56",
+   "kind": "A",
+   "topic": "board",
+   "label": "Board - Board canvas",
+   "img": false,
+   "text": "a board canvas",
+   "started": [
+    "Godel - Progress Board"
+   ],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "board",
+   "s": [
+    -0.057788,
+    0.121308,
+    -0.011821,
+    0.020506,
+    -0.011072
+   ]
+  },
+  {
+   "n": 8,
+   "idx": 7,
+   "time": "15:56",
+   "kind": "A",
+   "topic": "hunt",
+   "label": "Strategy - 20,000-mile view",
+   "img": false,
+   "text": "and create a clear few points plan general strategy than we can expand on later in detail but this will be the 20000mile view",
+   "started": [
+    "Godel - Strategy Overview"
+   ],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "board",
+   "s": [
+    0.050648,
+    -0.026224,
+    0.006263,
+    -0.078376,
+    -0.055547
+   ]
+  },
+  {
+   "n": 9,
+   "idx": 8,
+   "time": "15:57",
+   "kind": "A",
+   "topic": "godel",
+   "label": "Lean - Continue the install",
+   "img": false,
+   "text": "you run this - ran both Lean install lines now. Check and continue the build.",
+   "started": [
+    "Godel - Video Insights"
+   ],
+   "link": "",
+   "linkKey": "",
+   "s": [
+    0.006662,
+    -0.019004,
+    -0.087672,
+    -0.101334,
+    -0.061583
+   ]
+  },
+  {
+   "n": 10,
+   "idx": 9,
+   "time": "16:00",
+   "kind": "D",
+   "topic": "team",
+   "label": "Models - Show Fable use",
+   "img": true,
+   "text": "fable is expensive so i'd like to see which agents are using it",
+   "started": [],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "board",
+   "s": [
+    -0.030874,
+    -0.109207,
+    0.100473,
+    -0.085427,
+    -0.089975
+   ]
+  },
+  {
+   "n": 11,
+   "idx": 10,
+   "time": "16:04",
+   "kind": "Q",
+   "topic": "board",
+   "label": "Board - Marks & Channels",
+   "img": false,
+   "text": "Partly. The project rules already say to use the \"Marks & Channels\" (Bertin) design system for the Workspace, and that boards should be normal size and flow down vertically or be playable, which every tab was resized to match. I can't find anything about keeping text light on boards, though. Do …",
+   "started": [],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "board",
+   "s": [
+    -0.081578,
+    0.253173,
+    -0.043517,
+    -0.033686,
+    -0.060161
+   ]
+  },
+  {
+   "n": 12,
+   "idx": 11,
+   "time": "16:04",
+   "kind": "D",
+   "topic": "board",
+   "label": "Board - Design board",
+   "img": false,
+   "text": "for design board",
+   "started": [],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "board",
+   "s": [
+    -0.152641,
+    0.616682,
+    0.069277,
+    -0.008283,
+    0.055159
+   ]
+  },
+  {
+   "n": 13,
+   "idx": 12,
+   "time": "16:04",
+   "kind": "D",
+   "topic": "board",
+   "label": "Board - Keep separate",
+   "img": false,
+   "text": "nah, leave it here Keep the Gödel board separate.",
+   "started": [],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "board",
+   "s": [
+    -0.037711,
+    0.063875,
+    -0.077914,
+    -0.013424,
+    -0.029158
+   ]
+  },
+  {
+   "n": 14,
+   "idx": 13,
+   "time": "16:05",
+   "kind": "D",
+   "topic": "board",
+   "label": "Board - More visual graphs",
+   "img": true,
+   "text": "and graphs should be more visual also i'd like to see what agents are working on and worked on also few words per agents per task",
+   "started": [],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "board",
+   "s": [
+    -0.084128,
+    -0.173355,
+    0.274453,
+    -0.154193,
+    -0.203885
+   ]
+  },
+  {
+   "n": 15,
+   "idx": 14,
+   "time": "16:06",
+   "kind": "D",
+   "topic": "board",
+   "label": "Board - No cut-off",
+   "img": true,
+   "text": "also don't cut off like this - should need to scroll verticaly, and if there are horizontal scrolling then add full length here",
+   "started": [],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "board",
+   "s": [
+    -0.006739,
+    0.051064,
+    -0.063238,
+    -0.018915,
+    -0.027981
+   ]
+  },
+  {
+   "n": 16,
+   "idx": 15,
+   "time": "16:06",
+   "kind": "D",
+   "topic": "team",
+   "label": "Models - Sonnet for repetitive",
+   "img": false,
+   "text": "only use sonnet for dumb repetitive tasks",
+   "started": [],
+   "link": "",
+   "linkKey": "",
+   "s": [
+    -0.063213,
+    -0.149912,
+    0.170639,
+    -0.128952,
+    -0.058236
+   ]
+  },
+  {
+   "n": 17,
+   "idx": 16,
+   "time": "16:10",
+   "kind": "D",
+   "topic": "board",
+   "label": "Board - Order by relation",
+   "img": true,
+   "text": "order the boards more logically as per example - dont' need to rewrite everything just arange them more based on relations and center is more core stuff , fringe and less important/experimental stuff more away from center",
+   "started": [],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "board",
+   "s": [
+    -0.060642,
+    -0.010068,
+    -0.008682,
+    -0.009384,
+    0.011769
+   ]
+  },
+  {
+   "n": 18,
+   "idx": 17,
+   "time": "16:10",
+   "kind": "D",
+   "topic": "board",
+   "label": "Board - Playable frames",
+   "img": true,
+   "text": "and make them playable now i can't scroll iwthout opening it full screen",
+   "started": [],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "board",
+   "s": [
+    -0.04651,
+    0.072925,
+    -0.020628,
+    0.044723,
+    -0.026064
+   ]
+  },
+  {
+   "n": 19,
+   "idx": 18,
+   "time": "16:11",
+   "kind": "A",
+   "topic": "team",
+   "label": "Agents - Handoff and archive",
+   "img": true,
+   "text": "and handoff and archive old agents sort insights by surprise and importance and add archives to other tabs if we might need them",
+   "started": [
+    "Godel - Handoff"
+   ],
+   "link": "",
+   "linkKey": "",
+   "s": [
+    -0.173828,
+    -0.169179,
+    0.039871,
+    0.108245,
+    0.364789
+   ]
+  },
+  {
+   "n": 20,
+   "idx": 19,
+   "time": "16:12",
+   "kind": "D",
+   "topic": "board",
+   "label": "Board - Show connections",
+   "img": true,
+   "text": "this seems like the main graph - but the other boards are not easily clearly visually related id like to see how they are connected and what are the contituents (curreent plan of each p0 g0 ect.)",
+   "started": [],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "board",
+   "s": [
+    0.017165,
+    0.004005,
+    0.054013,
+    -0.024124,
+    -0.166679
+   ]
+  },
+  {
+   "n": 21,
+   "idx": 20,
+   "time": "16:12",
+   "kind": "D",
+   "topic": "team",
+   "label": "Briefs - Don't over-specify",
+   "img": false,
+   "text": "don't over specifiy if you don't know",
+   "started": [],
+   "link": "",
+   "linkKey": "",
+   "s": [
+    0.00676,
+    -0.002111,
+    -0.063475,
+    -0.037212,
+    -0.025772
+   ]
+  },
+  {
+   "n": 22,
+   "idx": 21,
+   "time": "16:13",
+   "kind": "Q",
+   "topic": "board",
+   "label": "Board - Which main graph",
+   "img": true,
+   "text": "or is this ht emain graph? how are they related ? see my graph - much more clear importance and relationshipts",
+   "started": [],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "board",
+   "s": [
+    -0.033723,
+    -0.049195,
+    0.040305,
+    -0.077627,
+    -0.157369
+   ]
+  },
+  {
+   "n": 23,
+   "idx": 22,
+   "time": "16:16",
+   "kind": "A",
+   "topic": "team",
+   "label": "Agents - Run more parallel",
+   "img": true,
+   "text": "why only one agent is working? you can use more than than - up to 10 if some finished work, use more - delegate, unless you have blocking tasks then don't run agents on a slop rampage without clear task or before its ready to be tackled",
+   "started": [
+    "Godel - Core Final",
+    "Godel - Lawvere Paper",
+    "Godel - Review One",
+    "Godel - Citation Check",
+    "Godel - Rethink One"
+   ],
+   "link": "",
+   "linkKey": "",
+   "s": [
+    -0.0505,
+    -0.174187,
+    0.199331,
+    -0.125206,
+    -0.060669
+   ]
+  },
+  {
+   "n": 24,
+   "idx": 23,
+   "time": "16:19",
+   "kind": "D",
+   "topic": "board",
+   "label": "Board - Pages like websites",
+   "img": true,
+   "text": "this is too long - if it needs to be then either separate or create a mini version with vertical parts whatever like a website but each part of canvas should be structured like webste pages so that i can see the whole thing without the text being too small or cut off while not loosing the …",
+   "started": [],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "board",
+   "s": [
+    -0.007264,
+    0.017923,
+    -0.028833,
+    -0.065823,
+    -0.113551
+   ]
+  },
+  {
+   "n": 25,
+   "idx": 24,
+   "time": "16:21",
+   "kind": "A",
+   "topic": "hunt",
+   "label": "Results - Any wins?",
+   "img": false,
+   "text": "any wins so far? anything exciting discovered?",
+   "started": [
+    "Godel - Cover Geometry"
+   ],
+   "link": "https://claude.ai/artifact/KhLuZir7p8e9FVxVk8Kj6j",
+   "linkKey": "deckResults",
+   "s": [
+    0.04773,
+    -0.016135,
+    -0.076325,
+    0.023888,
+    -0.041846
+   ]
+  },
+  {
+   "n": 26,
+   "idx": 25,
+   "time": "16:22",
+   "kind": "D",
+   "topic": "team",
+   "label": "Replies - Ask more clearly",
+   "img": true,
+   "text": "ask more clearly",
+   "started": [],
+   "link": "",
+   "linkKey": "",
+   "s": [
+    0.033224,
+    -0.062814,
+    -0.138739,
+    -0.059445,
+    -0.120711
+   ]
+  },
+  {
+   "n": 27,
+   "idx": 26,
+   "time": "16:23",
+   "kind": "D",
+   "topic": "godel",
+   "label": "Lean - Show the code",
+   "img": false,
+   "text": "and also id like to see the lean code and the technical progress not just manage from above",
+   "started": [],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "board",
+   "s": [
+    0.011501,
+    0.023916,
+    -0.050124,
+    -0.072511,
+    -0.076561
+   ]
+  },
+  {
+   "n": 28,
+   "idx": 27,
+   "time": "16:23",
+   "kind": "A",
+   "topic": "godel",
+   "label": "Plan - Stop, write up",
+   "img": false,
+   "text": "Decision 1: yes, stop the beat-Gödel part and start the write-up.Decision 2: yes, one try on Fable.Decision 3: no, keep the board live.",
+   "started": [
+    "Godel - O-4 Attempt",
+    "Godel - Write-up Draft"
+   ],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b#page-paper",
+   "linkKey": "paper",
+   "s": [
+    -0.01765,
+    -0.000305,
+    -0.072173,
+    -0.122146,
+    0.081545
+   ]
+  },
+  {
+   "n": 29,
+   "idx": 28,
+   "time": "16:27",
+   "kind": "A",
+   "topic": "hunt",
+   "label": "Research - Alpöge, mathpocalypse",
+   "img": false,
+   "text": "also have a few agents investigate everything that levent alpoge does and everything in recent 2 months the \"mathpocalypse\" what do most advanced agentic mathematicians use - create report board",
+   "started": [
+    "Research - Alpoge Work",
+    "Research - Mathpocalypse News",
+    "Research - Agentic Math Tools"
+   ],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b#page-research",
+   "linkKey": "research",
+   "s": [
+    -0.00449,
+    -0.003919,
+    0.043727,
+    -0.045176,
+    -0.040447
+   ]
+  },
+  {
+   "n": 30,
+   "idx": 29,
+   "time": "16:28",
+   "kind": "Q",
+   "topic": "godel",
+   "label": "Lean - What is proven?",
+   "img": true,
+   "text": "whats this proven?",
+   "started": [],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "board",
+   "s": [
+    0.013513,
+    0.00316,
+    -0.080486,
+    -0.05159,
+    -0.023076
+   ]
+  },
+  {
+   "n": 31,
+   "idx": 30,
+   "time": "16:32",
+   "kind": "A",
+   "topic": "hunt",
+   "label": "Stance - Ideas to discoveries",
+   "img": false,
+   "text": "remember we're not trying to prove anything - we're trying to work our way from cool ideas to reality and from facts to new cool discoveries, hopefully we find something in the end but a clear goal will make as bash our heads against the wall - goals should keep updating",
+   "started": [
+    "Godel - Review Fixes",
+    "Godel - Idea Explorer",
+    "Godel - Ledger Update"
+   ],
+   "link": "",
+   "linkKey": "",
+   "s": [
+    -0.033598,
+    -0.072148,
+    -0.091874,
+    0.143028,
+    -0.096834
+   ]
+  },
+  {
+   "n": 32,
+   "idx": 31,
+   "time": "16:34",
+   "kind": "A",
+   "topic": "hunt",
+   "label": "Findings - Log every finding",
+   "img": true,
+   "text": "the list of suprises should keep growing i should see more and more not very surprising ideas then only by comparison can we identify the real suprises, but if we just keep the best - that skews the \"suprise\" comparison",
+   "started": [
+    "Godel - Findings Log"
+   ],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "board",
+   "s": [
+    -0.028921,
+    -0.105703,
+    -0.311509,
+    0.153341,
+    -0.093552
+   ]
+  },
+  {
+   "n": 33,
+   "idx": 32,
+   "time": "16:34",
+   "kind": "D",
+   "topic": "board",
+   "label": "Board - Clearer tab names",
+   "img": true,
+   "text": "also not clear tab names",
+   "started": [],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "board",
+   "s": [
+    -0.008819,
+    0.031005,
+    -0.067157,
+    -0.033196,
+    0.014493
+   ]
+  },
+  {
+   "n": 34,
+   "idx": 33,
+   "time": "16:35",
+   "kind": "D",
+   "topic": "board",
+   "label": "Board - Fuller archive",
+   "img": true,
+   "text": "this is not archive - this is just less improtant productivity info - archive should ahve more data of findings not verbatim as it will be endless but much more than this",
+   "started": [],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "board",
+   "s": [
+    -0.126524,
+    -0.107832,
+    -0.210999,
+    0.199302,
+    0.384312
+   ]
+  },
+  {
+   "n": 35,
+   "idx": 34,
+   "time": "16:37",
+   "kind": "D",
+   "topic": "board",
+   "label": "Board - Bertin encodings",
+   "img": true,
+   "text": "think about semiology bertin, this tells me nothing about how long it took, or how difficult it was or how valuable it was",
+   "started": [],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "board",
+   "s": [
+    -0.041701,
+    0.112212,
+    -0.035733,
+    -0.029046,
+    -0.036962
+   ]
+  },
+  {
+   "n": 36,
+   "idx": 35,
+   "time": "16:38",
+   "kind": "A",
+   "topic": "team",
+   "label": "Audit - Check my advice",
+   "img": false,
+   "text": "review everything i've said so far create a list from it and go over the board and workflow and agents again one by one to see that you follow my advice (if you don't object to it)",
+   "started": [
+    "Godel - Advice Audit",
+    "Godel - Prior Art Check",
+    "Godel - Mandelbrot Liar",
+    "Godel - Lehmer Paradox",
+    "Godel - Target Scout"
+   ],
+   "link": "",
+   "linkKey": "",
+   "s": [
+    -0.020943,
+    -0.029755,
+    -0.004562,
+    -0.043553,
+    -0.100248
+   ]
+  },
+  {
+   "n": 37,
+   "idx": 36,
+   "time": "16:45",
+   "kind": "D",
+   "topic": "show",
+   "label": "Post - LinkedIn draft",
+   "img": true,
+   "text": "also have an agent create a linkedin post is this style vith a visual result - of the most interesting thing we've discovered so far - we'll improve and update it later by what is the next most suprising thing, but lets see what we could post so far",
+   "started": [],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b#page-post",
+   "linkKey": "post",
+   "s": [
+    0.007182,
+    -0.037047,
+    0.012301,
+    0.107254,
+    -0.143496
+   ]
+  },
+  {
+   "n": 38,
+   "idx": 37,
+   "time": "16:45",
+   "kind": "D",
+   "topic": "show",
+   "label": "Post - Not a real post",
+   "img": false,
+   "text": "not real post",
+   "started": [],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b#page-post",
+   "linkKey": "post",
+   "s": [
+    0.03948,
+    -0.028856,
+    -0.138924,
+    -0.000763,
+    -0.086891
+   ]
+  },
+  {
+   "n": 39,
+   "idx": 38,
+   "time": "16:45",
+   "kind": "A",
+   "topic": "show",
+   "label": "Post - On its own tab",
+   "img": false,
+   "text": "another tab perhaps",
+   "started": [
+    "Godel - Post Draft",
+    "Godel - Docs Refresh",
+    "Dimitrov - Feasibility Map",
+    "Annals - Challenge Triage",
+    "Godel - Paper Draft"
+   ],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b#page-post",
+   "linkKey": "post",
+   "s": [
+    0.009251,
+    -0.005706,
+    -0.117759,
+    -0.026409,
+    -0.003743
+   ]
+  },
+  {
+   "n": 40,
+   "idx": 39,
+   "time": "16:57",
+   "kind": "Q",
+   "topic": "hunt",
+   "label": "Findings - Log value scale",
+   "img": true,
+   "text": "allow filtering by the matrix rubric and add to it example suprises like where real news would be s3 i3 - is that really rhieman level news? if so then we need a more log based / like elo rating grading of importance and suprise so that we don't mix up world changing news iwth minor ideas",
+   "started": [],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "board",
+   "s": [
+    -0.042789,
+    -0.099511,
+    -0.21556,
+    0.133027,
+    -0.0748
+   ]
+  },
+  {
+   "n": 41,
+   "idx": 40,
+   "time": "16:59",
+   "kind": "D",
+   "topic": "board",
+   "label": "Board - Update all frames",
+   "img": true,
+   "text": "have an agent update all these and all other boards that need updating",
+   "started": [],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "board",
+   "s": [
+    -0.280378,
+    0.059627,
+    0.276548,
+    0.505503,
+    -0.076915
+   ]
+  },
+  {
+   "n": 42,
+   "idx": 41,
+   "time": "17:03",
+   "kind": "A",
+   "topic": "show",
+   "label": "Deck - Explain the plan",
+   "img": true,
+   "text": "explain this plan to me - create a slides artifact deck presentation with voiceover - clear and simple 3rd year undergrad in math should understand",
+   "started": [
+    "Godel - Plan Explainer Deck"
+   ],
+   "link": "https://claude.ai/artifact/MFEsuC9LidXtp5AJcVe9pH",
+   "linkKey": "deckPlan",
+   "s": [
+    0.489785,
+    0.030691,
+    0.134366,
+    0.083591,
+    0.062957
+   ]
+  },
+  {
+   "n": 43,
+   "idx": 42,
+   "time": "17:04",
+   "kind": "A",
+   "topic": "show",
+   "label": "Deck - Math results",
+   "img": true,
+   "text": "another presentation for these too",
+   "started": [
+    "Godel - Math Record Deck"
+   ],
+   "link": "https://claude.ai/artifact/KhLuZir7p8e9FVxVk8Kj6j",
+   "linkKey": "deckResults",
+   "s": [
+    0.619063,
+    0.033142,
+    0.149261,
+    0.209083,
+    0.117418
+   ]
+  },
+  {
+   "n": 44,
+   "idx": 43,
+   "time": "17:05",
+   "kind": "D",
+   "topic": "board",
+   "label": "Board - Moved to live tab",
+   "img": true,
+   "text": "i moved these to the live project tab",
+   "started": [],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "board",
+   "s": [
+    -0.048415,
+    0.043751,
+    -0.065887,
+    -0.044074,
+    0.047402
+   ]
+  },
+  {
+   "n": 45,
+   "idx": 44,
+   "time": "17:06",
+   "kind": "D",
+   "topic": "board",
+   "label": "Board - Moved together",
+   "img": true,
+   "text": "and moved these together",
+   "started": [],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "board",
+   "s": [
+    -0.03038,
+    0.052087,
+    -0.062675,
+    -0.010523,
+    0.036951
+   ]
+  },
+  {
+   "n": 46,
+   "idx": 45,
+   "time": "17:07",
+   "kind": "A",
+   "topic": "show",
+   "label": "Deck - Mandelbrot liar",
+   "img": true,
+   "text": "create another presentation for this too and add links to presentations in the design board so i don't have to look also add all other relvant links too instead of just writing sources",
+   "started": [
+    "Godel - Mandelbrot Liar Deck"
+   ],
+   "link": "https://claude.ai/artifact/4HGVJrApRp8up4vDSGpw6K",
+   "linkKey": "deckLiar",
+   "s": [
+    0.387005,
+    0.22761,
+    0.125386,
+    0.089417,
+    0.083815
+   ]
+  },
+  {
+   "n": 47,
+   "idx": 46,
+   "time": "17:07",
+   "kind": "D",
+   "topic": "show",
+   "label": "Paper - Real paper draft",
+   "img": false,
+   "text": "and i don't see the research paper draft - the real research paper that we could publish in scholarly articles",
+   "started": [],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b#page-paper",
+   "linkKey": "paper",
+   "s": [
+    0.006961,
+    -0.030432,
+    -0.0847,
+    -0.018037,
+    -0.071933
+   ]
+  },
+  {
+   "n": 48,
+   "idx": 47,
+   "time": "17:09",
+   "kind": "D",
+   "topic": "team",
+   "label": "Cost - Subscription not API",
+   "img": true,
+   "text": "this should show token amount and subscriptions costs of 200eur acount (ours) weekly window used not api costs",
+   "started": [],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "board",
+   "s": [
+    0.037506,
+    -0.00274,
+    -0.033553,
+    -0.033015,
+    -0.023472
+   ]
+  },
+  {
+   "n": 49,
+   "idx": 48,
+   "time": "17:10",
+   "kind": "Q",
+   "topic": "godel",
+   "label": "Lean - Setup unfinished?",
+   "img": true,
+   "text": "lean setup not finished?",
+   "started": [],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "board",
+   "s": [
+    0.001439,
+    0.057601,
+    -0.071464,
+    -0.081875,
+    -0.031217
+   ]
+  },
+  {
+   "n": 50,
+   "idx": 49,
+   "time": "17:11",
+   "kind": "D",
+   "topic": "board",
+   "label": "Board - Vilnius time",
+   "img": true,
+   "text": "wrong time zone again i think - check everyhwere where we have time",
+   "started": [],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "board",
+   "s": [
+    -0.047466,
+    0.018166,
+    0.029045,
+    -0.070942,
+    -0.07753
+   ]
+  },
+  {
+   "n": 51,
+   "idx": 50,
+   "time": "17:32",
+   "kind": "D",
+   "topic": "team",
+   "label": "Session - Try again",
+   "img": false,
+   "text": "Try again",
+   "started": [],
+   "link": "",
+   "linkKey": "",
+   "s": [
+    -0.047103,
+    -0.074357,
+    -0.113025,
+    -0.251951,
+    0.565654
+   ]
+  },
+  {
+   "n": 52,
+   "idx": 51,
+   "time": "17:51",
+   "kind": "D",
+   "topic": "team",
+   "label": "Session - Try again",
+   "img": false,
+   "text": "Try again",
+   "started": [],
+   "link": "",
+   "linkKey": "",
+   "s": [
+    -0.047103,
+    -0.074357,
+    -0.113025,
+    -0.251951,
+    0.565654
+   ]
+  },
+  {
+   "n": 53,
+   "idx": 52,
+   "time": "17:51",
+   "kind": "D",
+   "topic": "show",
+   "label": "Voice - Autoplay narration",
+   "img": true,
+   "text": "all presentations should have voiceover that plays automatically",
+   "started": [],
+   "link": "https://claude.ai/artifact/MFEsuC9LidXtp5AJcVe9pH",
+   "linkKey": "deckPlan",
+   "s": [
+    0.366202,
+    -0.011238,
+    0.069815,
+    0.046852,
+    0.034205
+   ]
+  },
+  {
+   "n": 54,
+   "idx": 53,
+   "time": "17:53",
+   "kind": "A",
+   "topic": "board",
+   "label": "Board - Update all boards",
+   "img": false,
+   "text": "have an agent update all boards that need updating too",
+   "started": [
+    "Godel - Board Refresh"
+   ],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "board",
+   "s": [
+    -0.310739,
+    0.076899,
+    0.308127,
+    0.538927,
+    -0.078672
+   ]
+  },
+  {
+   "n": 55,
+   "idx": 54,
+   "time": "17:54",
+   "kind": "D",
+   "topic": "show",
+   "label": "Voice - Use Kokoro",
+   "img": false,
+   "text": "we have kokoro",
+   "started": [],
+   "link": "https://claude.ai/artifact/MFEsuC9LidXtp5AJcVe9pH",
+   "linkKey": "deckPlan",
+   "s": [
+    0.129929,
+    -0.04379,
+    -0.032765,
+    -0.027582,
+    0.023719
+   ]
+  },
+  {
+   "n": 56,
+   "idx": 55,
+   "time": "17:58",
+   "kind": "D",
+   "topic": "board",
+   "label": "Board - Big deck links",
+   "img": true,
+   "text": "should big links to presentations here too",
+   "started": [],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "board",
+   "s": [
+    0.401025,
+    0.107444,
+    0.154678,
+    0.126884,
+    0.090643
+   ]
+  },
+  {
+   "n": 57,
+   "idx": 56,
+   "time": "18:01",
+   "kind": "A",
+   "topic": "show",
+   "label": "Voice - Still robotic",
+   "img": true,
+   "text": "still robotic voice",
+   "started": [
+    "Decks - Kokoro Voice",
+    "Dimitrov - Circle Inequality"
+   ],
+   "link": "https://claude.ai/artifact/KhLuZir7p8e9FVxVk8Kj6j",
+   "linkKey": "deckResults",
+   "s": [
+    0.107885,
+    -0.055027,
+    -0.068404,
+    -0.074871,
+    -0.028605
+   ]
+  },
+  {
+   "n": 58,
+   "idx": 57,
+   "time": "18:19",
+   "kind": "D",
+   "topic": "board",
+   "label": "Board - Merge duplicates",
+   "img": true,
+   "text": "another one again the same thing - merge also",
+   "started": [],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "board",
+   "s": [
+    -0.032198,
+    0.061208,
+    -0.069084,
+    -0.042101,
+    0.029349
+   ]
+  },
+  {
+   "n": 59,
+   "idx": 58,
+   "time": "18:19",
+   "kind": "D",
+   "topic": "board",
+   "label": "Board - All into one",
+   "img": true,
+   "text": "all these into one",
+   "started": [],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "board",
+   "s": [
+    -0.189118,
+    0.341246,
+    0.083456,
+    0.116308,
+    0.002653
+   ]
+  },
+  {
+   "n": 60,
+   "idx": 59,
+   "time": "18:20",
+   "kind": "D",
+   "topic": "board",
+   "label": "Board - Merge timeline",
+   "img": true,
+   "text": "and even this actually also the same thing - try to merge it but keep the separated version too for now",
+   "started": [],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "board",
+   "s": [
+    -0.04289,
+    0.026306,
+    -0.094176,
+    -0.112849,
+    0.126964
+   ]
+  },
+  {
+   "n": 61,
+   "idx": 60,
+   "time": "18:23",
+   "kind": "A",
+   "topic": "board",
+   "label": "Board - Live status view",
+   "img": true,
+   "text": "and i should see live status here as i gave quite a few tasks so i want to always see live view of whats being worked on by which agent (all current agents also should be visible) and whats not bing worked on",
+   "started": [
+    "Board - Lean and Plan Frames",
+    "Board - Findings Frame",
+    "Board - Research Page Frames",
+    "Paper - Add Dimitrov Lead",
+    "Dubinin - Find the Sources",
+    "Dimitrov - Any Provable Gain"
+   ],
+   "link": "https://claude.ai/artifact/HJY3aasrzpCQrhEUN7kipC",
+   "linkKey": "liveApp",
+   "s": [
+    -0.095491,
+    -0.112918,
+    0.174767,
+    -0.121236,
+    -0.109639
+   ]
+  },
+  {
+   "n": 62,
+   "idx": 61,
+   "time": "18:29",
+   "kind": "Q",
+   "topic": "board",
+   "label": "Board - Label the archive",
+   "img": true,
+   "text": "label for archive and red outline if you don't dare delete stuff thats outdated- has it been merged?",
+   "started": [],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "board",
+   "s": [
+    -0.128716,
+    -0.077795,
+    -0.145076,
+    0.193724,
+    0.328136
+   ]
+  },
+  {
+   "n": 63,
+   "idx": 62,
+   "time": "18:31",
+   "kind": "A",
+   "topic": "board",
+   "label": "Board - Too long",
+   "img": true,
+   "text": "this one is clearly too long - scrooling is ok only not ok when there a small bit left to scroll",
+   "started": [
+    "Board - Layout Keeper"
+   ],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "board",
+   "s": [
+    -0.035274,
+    0.016245,
+    -0.02525,
+    0.002088,
+    -0.085393
+   ]
+  },
+  {
+   "n": 64,
+   "idx": 63,
+   "time": "18:34",
+   "kind": "A",
+   "topic": "board",
+   "label": "Board - Record as race",
+   "img": true,
+   "text": "also mocup another version of this - a running bar race graph and graph race graph like in chess elo videos or popularity youtube videos",
+   "started": [
+    "Board - Record Race Mockup",
+    "Board - Layout Keeper"
+   ],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "board",
+   "s": [
+    -0.019615,
+    -0.037703,
+    0.002198,
+    -0.079839,
+    -0.140793
+   ]
+  },
+  {
+   "n": 65,
+   "idx": 64,
+   "time": "18:36",
+   "kind": "A",
+   "topic": "show",
+   "label": "Voice - Still robotic",
+   "img": true,
+   "text": "still robotic voice",
+   "started": [
+    "Board - Record Topics PCA"
+   ],
+   "link": "https://claude.ai/artifact/KhLuZir7p8e9FVxVk8Kj6j",
+   "linkKey": "deckResults",
+   "s": [
+    0.107885,
+    -0.055027,
+    -0.068404,
+    -0.074871,
+    -0.028605
+   ]
+  },
+  {
+   "n": 66,
+   "idx": 65,
+   "time": "18:43",
+   "kind": "D",
+   "topic": "hunt",
+   "label": "Findings - Ours vs outside",
+   "img": true,
+   "text": "clearly label with very different style what is our discovery and not ours - so i don't get it mixed up",
+   "started": [],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "board",
+   "s": [
+    -0.046469,
+    -0.103895,
+    -0.335396,
+    0.33965,
+    -0.062861
+   ]
+  },
+  {
+   "n": 67,
+   "idx": 66,
+   "time": "18:44",
+   "kind": "A",
+   "topic": "board",
+   "label": "Board - Explanations aside",
+   "img": true,
+   "text": "have an agent go over all boards and move out all explanations that separate the tool itself form explanations so that i have it on the side but its not clutering the main view of the tool - so that it can be more minimalistic yet we don't loose the details or explanations just in case",
+   "started": [
+    "Board - Move Explanations Aside",
+    "Dimitrov - Referee the Proof",
+    "Dimitrov - Break It Numerically"
+   ],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "board",
+   "s": [
+    -0.045161,
+    0.019311,
+    -0.013287,
+    -0.059572,
+    -0.065641
+   ]
+  },
+  {
+   "n": 68,
+   "idx": 67,
+   "time": "18:46",
+   "kind": "D",
+   "topic": "team",
+   "label": "Handoff - For new orchestrator",
+   "img": false,
+   "text": "update your handoff so i can start new orchestrator",
+   "started": [],
+   "link": "",
+   "linkKey": "",
+   "s": [
+    -0.272017,
+    -0.060306,
+    0.223946,
+    0.300132,
+    0.035047
+   ]
+  },
+  {
+   "n": 69,
+   "idx": 69,
+   "time": "18:51",
+   "kind": "A",
+   "topic": "team",
+   "label": "Handoff - Re-read it",
+   "img": true,
+   "text": "re-read handoff yourself",
+   "started": [
+    "Docs - Refresh HANDOFF and STRATEGY",
+    "Rethink 2 - Plan and Workflow",
+    "Dimitrov - Citing Papers Search",
+    "Dimitrov - Clean Proof Write-up",
+    "Post Draft 3 - Dimitrov Constant",
+    "Post Draft 3 - Hedgehog Inequality"
+   ],
+   "link": "",
+   "linkKey": "",
+   "s": [
+    -0.09151,
+    -0.069955,
+    0.020292,
+    0.054988,
+    0.027065
+   ]
+  },
+  {
+   "n": 70,
+   "idx": 70,
+   "time": "19:00",
+   "kind": "A",
+   "topic": "board",
+   "label": "Board - Worked vs waiting",
+   "img": true,
+   "text": "still robotic voice this is something i should see in the race graph the time from when i said to do it till its done with clearly visible how long was worked on (time) vs blocked or waiting here i mean i should see agents here not topics, but we can keep that as well as toggle",
+   "started": [
+    "Board - Declutter Check Loop"
+   ],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "board",
+   "s": [
+    -0.036928,
+    -0.109691,
+    0.075435,
+    -0.118357,
+    -0.212014
+   ]
+  },
+  {
+   "n": 71,
+   "idx": 71,
+   "time": "19:01",
+   "kind": "D",
+   "topic": "team",
+   "label": "Agents - Archive after task",
+   "img": true,
+   "text": "old agent should be archived after task, every new task to new agent fresh agent with clean copied onboarding - sort my rules by priority and put this higher up as its being ignored",
+   "started": [],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "rules",
+   "s": [
+    -0.200938,
+    -0.270691,
+    0.243556,
+    0.0016,
+    0.170629
+   ]
+  },
+  {
+   "n": 72,
+   "idx": 72,
+   "time": "19:01",
+   "kind": "D",
+   "topic": "team",
+   "label": "Replies - 50 words a minute",
+   "img": false,
+   "text": "also i don't like reading you're replying to a void, i read at 50w per minute max",
+   "started": [],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "rules",
+   "s": [
+    -0.014964,
+    -0.09105,
+    -0.035252,
+    -0.161121,
+    -0.082795
+   ]
+  },
+  {
+   "n": 73,
+   "idx": 73,
+   "time": "19:02",
+   "kind": "A",
+   "topic": "team",
+   "label": "Replies - Loud widgets",
+   "img": false,
+   "text": "if i don't reply assume i dind't read it and be loud with widgets - save rule in board all rules and advice i've said save to the board",
+   "started": [
+    "Board - My Rules Frame"
+   ],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "rules",
+   "s": [
+    -0.052162,
+    -0.03438,
+    -0.114,
+    -0.16015,
+    -0.109526
+   ]
+  },
+  {
+   "n": 74,
+   "idx": 74,
+   "time": "19:03",
+   "kind": "A",
+   "topic": "team",
+   "label": "Replies - Custom reply box",
+   "img": true,
+   "text": "add posibility to add custom reply, don't clutter widget - minimalistic",
+   "started": [
+    "Post Draft 3 - Hedgehog Inequality"
+   ],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "rules",
+   "s": [
+    0.036095,
+    -0.043907,
+    -0.197041,
+    -0.212843,
+    -0.100171
+   ]
+  },
+  {
+   "n": 75,
+   "idx": 75,
+   "time": "19:05",
+   "kind": "D",
+   "topic": "team",
+   "label": "Replies - One clean widget",
+   "img": true,
+   "text": "look at this mess - one clean widget please and assume i didn't read unles i reply directly",
+   "started": [],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "rules",
+   "s": [
+    0.008715,
+    -0.058113,
+    -0.142843,
+    -0.181878,
+    -0.075894
+   ]
+  },
+  {
+   "n": 76,
+   "idx": 76,
+   "time": "19:06",
+   "kind": "D",
+   "topic": "team",
+   "label": "Agents - Delegate everything",
+   "img": false,
+   "text": "if i don't react be louder if its important or decide yourself, delegate all tasks don't work yourself you need to be available",
+   "started": [],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "rules",
+   "s": [
+    -0.023412,
+    -0.112922,
+    0.121168,
+    -0.059023,
+    -0.012987
+   ]
+  },
+  {
+   "n": 77,
+   "idx": 77,
+   "time": "19:07",
+   "kind": "D",
+   "topic": "board",
+   "label": "Board - Per-agent timeline",
+   "img": true,
+   "text": "this is not a race should be like this but per agent so i can play and see which tasks were being done at that time as it is now its impossible to see too small, no motion",
+   "started": [],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "board",
+   "s": [
+    -0.117284,
+    -0.163515,
+    0.282815,
+    -0.151164,
+    -0.177728
+   ]
+  },
+  {
+   "n": 78,
+   "idx": 78,
+   "time": "19:07",
+   "kind": "A",
+   "topic": "board",
+   "label": "Board - Timeline mockups",
+   "img": false,
+   "text": "create a few mockups of how it could look",
+   "started": [
+    "Board - Agent Timeline Mockups",
+    "Board - Layout Requests"
+   ],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "board",
+   "s": [
+    -0.000746,
+    0.073601,
+    0.09834,
+    -0.08447,
+    -0.041268
+   ]
+  },
+  {
+   "n": 79,
+   "idx": 79,
+   "time": "19:09",
+   "kind": "A",
+   "topic": "show",
+   "label": "Deck - Using Claude Science",
+   "img": true,
+   "text": "have an agent create a presentation how we could use this and what advantages it would have - makes sure it has kokoro voiceover and in clear and simple presentation",
+   "started": [
+    "Deck - Using Claude Science",
+    "Dimitrov - Check the Two Preprints"
+   ],
+   "link": "",
+   "linkKey": "",
+   "s": [
+    0.506563,
+    -0.022554,
+    0.1818,
+    0.115102,
+    0.087351
+   ]
+  },
+  {
+   "n": 80,
+   "idx": 80,
+   "time": "19:10",
+   "kind": "D",
+   "topic": "team",
+   "label": "Replies - Not clear",
+   "img": true,
+   "text": "not clear",
+   "started": [],
+   "link": "",
+   "linkKey": "",
+   "s": [
+    0.074082,
+    -0.075942,
+    -0.107064,
+    -0.172862,
+    -0.09535
+   ]
+  },
+  {
+   "n": 81,
+   "idx": 81,
+   "time": "19:12",
+   "kind": "A",
+   "topic": "board",
+   "label": "Board - Restyle notes",
+   "img": true,
+   "text": "style all notes more differently from main boards",
+   "started": [
+    "Board - Restyle Notes Frames"
+   ],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "board",
+   "s": [
+    -0.050526,
+    0.111053,
+    -0.047189,
+    0.027046,
+    -0.025814
+   ]
+  },
+  {
+   "n": 82,
+   "idx": 82,
+   "time": "19:12",
+   "kind": "A",
+   "topic": "team",
+   "label": "Agents - No subagents",
+   "img": true,
+   "text": "no sub agents!!!",
+   "started": [
+    "Board - Truly Live Status",
+    "Board - Goal Frame",
+    "Strategy - Next Target",
+    "Lean - He Inequality Leg",
+    "Dimitrov - Salem-like Bound Proof"
+   ],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "rules",
+   "s": [
+    -0.132379,
+    -0.214817,
+    0.312715,
+    -0.043959,
+    0.060581
+   ]
+  },
+  {
+   "n": 83,
+   "idx": 83,
+   "time": "19:47",
+   "kind": "Q",
+   "topic": "hunt",
+   "label": "Results - From the refuted one?",
+   "img": false,
+   "text": "(voice call) Did, did we discover something with the refuted one?",
+   "started": [],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "board",
+   "s": [
+    0.09316,
+    -0.025374,
+    -0.091964,
+    0.049841,
+    -0.048451
+   ]
+  },
+  {
+   "n": 84,
+   "idx": 84,
+   "time": "19:48",
+   "kind": "Q",
+   "topic": "hunt",
+   "label": "Results - Top three",
+   "img": false,
+   "text": "Okay, can, can, can we talk about the top three discoveries that we made? in the S2 I2 level?",
+   "started": [],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "board",
+   "s": [
+    0.024476,
+    -0.079167,
+    -0.141161,
+    0.11655,
+    -0.061728
+   ]
+  },
+  {
+   "n": 85,
+   "idx": 85,
+   "time": "19:49",
+   "kind": "D",
+   "topic": "hunt",
+   "label": "Findings - About F227",
+   "img": false,
+   "text": "Uh, talk about the F227.",
+   "started": [],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "board",
+   "s": [
+    -0.01844,
+    -0.127135,
+    -0.386864,
+    0.267177,
+    -0.026694
+   ]
+  },
+  {
+   "n": 86,
+   "idx": 86,
+   "time": "19:49",
+   "kind": "Q",
+   "topic": "hunt",
+   "label": "Findings - Why ours?",
+   "img": false,
+   "text": "Why, why does it say that it's ours?",
+   "started": [],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "board",
+   "s": [
+    -0.032822,
+    -0.117909,
+    -0.384006,
+    0.258234,
+    -0.054332
+   ]
+  },
+  {
+   "n": 87,
+   "idx": 87,
+   "time": "19:50",
+   "kind": "A",
+   "topic": "hunt",
+   "label": "Findings - Ours audit",
+   "img": false,
+   "text": "Yes, change it. The whole point of this is to find something that we've discovered new.",
+   "started": [
+    "Findings - Ours Audit"
+   ],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "board",
+   "s": [
+    -0.028124,
+    -0.091349,
+    -0.227699,
+    0.161247,
+    -0.088108
+   ]
+  },
+  {
+   "n": 88,
+   "idx": 88,
+   "time": "19:51",
+   "kind": "Q",
+   "topic": "hunt",
+   "label": "Findings - F271, F273 ours?",
+   "img": false,
+   "text": "Are F271 and F273 ours?",
+   "started": [],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "board",
+   "s": [
+    -0.042556,
+    -0.143483,
+    -0.467132,
+    0.344427,
+    -0.033214
+   ]
+  },
+  {
+   "n": 89,
+   "idx": 89,
+   "time": "19:51",
+   "kind": "D",
+   "topic": "hunt",
+   "label": "Theorem J - Explain simply",
+   "img": false,
+   "text": "explain theorem J simply",
+   "started": [],
+   "link": "https://claude.ai/artifact/BQSUc6fDTo1PM2AeeGtqaU",
+   "linkKey": "deckJ",
+   "s": [
+    0.126541,
+    0.002904,
+    -0.025491,
+    0.005899,
+    0.006461
+   ]
+  },
+  {
+   "n": 90,
+   "idx": 90,
+   "time": "19:52",
+   "kind": "D",
+   "topic": "hunt",
+   "label": "Findings - Label new discoveries",
+   "img": true,
+   "text": "update labels so i can clearly see whats new novel discoveries that we've made",
+   "started": [],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "board",
+   "s": [
+    -0.164104,
+    -0.157211,
+    -0.168335,
+    0.494672,
+    -0.090491
+   ]
+  },
+  {
+   "n": 91,
+   "idx": 91,
+   "time": "19:52",
+   "kind": "A",
+   "topic": "show",
+   "label": "Deck - Theorem J",
+   "img": false,
+   "text": "and set an agent to create a presentation on the j theorem",
+   "started": [
+    "Deck - Theorem J Explained"
+   ],
+   "link": "https://claude.ai/artifact/BQSUc6fDTo1PM2AeeGtqaU",
+   "linkKey": "deckJ",
+   "s": [
+    0.475062,
+    0.004232,
+    0.208847,
+    0.138162,
+    0.075304
+   ]
+  },
+  {
+   "n": 92,
+   "idx": 92,
+   "time": "19:57",
+   "kind": "D",
+   "topic": "show",
+   "label": "Voice - Math-capable TTS",
+   "img": true,
+   "text": "and set another agent to get a better tts than kokoro that can talk in math terms as that not bein done well by simple natural conversation language tts and make sure to keep your responses clear and use widgets like we talked before what are you working on for 3 minutes you should only delegate …",
+   "started": [],
+   "link": "",
+   "linkKey": "",
+   "s": [
+    0.097035,
+    -0.162406,
+    0.023175,
+    -0.023732,
+    0.128137
+   ]
+  },
+  {
+   "n": 93,
+   "idx": 93,
+   "time": "19:57",
+   "kind": "A",
+   "topic": "team",
+   "label": "Agents - One task each",
+   "img": true,
+   "text": "and no sub agents!!! all tasks to new agents always every small task! remember",
+   "started": [
+    "Voice - Math-capable TTS",
+    "Orchestrator - Math",
+    "Orchestrator - Presentation"
+   ],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "rules",
+   "s": [
+    -0.158235,
+    -0.295493,
+    0.402031,
+    -0.090183,
+    -0.039425
+   ]
+  },
+  {
+   "n": 94,
+   "idx": 94,
+   "time": "20:00",
+   "kind": "D",
+   "topic": "team",
+   "label": "Hooks - Remove all",
+   "img": true,
+   "text": "and rm all hooks",
+   "started": [],
+   "link": "",
+   "linkKey": "",
+   "s": [
+    0.024234,
+    -0.005765,
+    -0.085495,
+    -0.036398,
+    0.015287
+   ]
+  },
+  {
+   "n": 95,
+   "idx": 95,
+   "time": "20:01",
+   "kind": "D",
+   "topic": "team",
+   "label": "Hooks - Stop",
+   "img": true,
+   "text": "stop hooks",
+   "started": [],
+   "link": "",
+   "linkKey": "",
+   "s": [
+    0.01365,
+    -0.003962,
+    -0.090666,
+    -0.055298,
+    0.023788
+   ]
+  },
+  {
+   "n": 96,
+   "idx": 96,
+   "time": "20:02",
+   "kind": "D",
+   "topic": "team",
+   "label": "Session - What's this?",
+   "img": true,
+   "text": "whats this",
+   "started": [],
+   "link": "",
+   "linkKey": "",
+   "s": [
+    -0.057139,
+    -0.085808,
+    -0.051919,
+    -0.197054,
+    0.504513
+   ]
+  },
+  {
+   "n": 97,
+   "idx": 97,
+   "time": "20:02",
+   "kind": "D",
+   "topic": "show",
+   "label": "Deck - Any about these?",
+   "img": true,
+   "text": "do we have presentations about these",
+   "started": [],
+   "link": "https://claude.ai/artifact/AeRL22MH57i4dcVdypBmGP",
+   "linkKey": "deckFits",
+   "s": [
+    0.720123,
+    0.069266,
+    0.235017,
+    0.238728,
+    0.154807
+   ]
+  },
+  {
+   "n": 98,
+   "idx": 98,
+   "time": "20:04",
+   "kind": "D",
+   "topic": "team",
+   "label": "Agents - Archive old sessions",
+   "img": true,
+   "text": "archive old sessions so that all sessions are under the sub orchestrators",
+   "started": [],
+   "link": "",
+   "linkKey": "",
+   "s": [
+    -0.182519,
+    -0.203401,
+    0.07931,
+    -0.112308,
+    0.640683
+   ]
+  },
+  {
+   "n": 99,
+   "idx": 99,
+   "time": "20:07",
+   "kind": "A",
+   "topic": "board",
+   "label": "Board - Timeline V2",
+   "img": true,
+   "text": "create another Create another board like this. It's good because it zooms in into time, so I can see more clearly. And the titles are clear. I can see the agents. I would like to show you the task from which these were born also, but not crammed too much. You don't need to say how long it …",
+   "started": [
+    "Board - Agent Timeline V2"
+   ],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "board",
+   "s": [
+    -0.109991,
+    -0.175048,
+    0.220862,
+    -0.100778,
+    -0.187402
+   ]
+  },
+  {
+   "n": 100,
+   "idx": 100,
+   "time": "20:08",
+   "kind": "A",
+   "topic": "board",
+   "label": "Live - Timeline in app",
+   "img": true,
+   "text": "So create those mockups on the board. If you can immediately implement it, I created a Windows app from the artifact we made before. So this artifact should have this new style there.",
+   "started": [
+    "Live - Timeline in App"
+   ],
+   "link": "https://claude.ai/artifact/HJY3aasrzpCQrhEUN7kipC",
+   "linkKey": "liveApp",
+   "s": [
+    -0.030726,
+    0.069411,
+    0.061727,
+    -0.045042,
+    -0.028013
+   ]
+  },
+  {
+   "n": 101,
+   "idx": 101,
+   "time": "20:09",
+   "kind": "D",
+   "topic": "board",
+   "label": "Board - Archive legacy",
+   "img": true,
+   "text": "And then we can mark all of the legacy versions as archive. And the archived ones should have the red outline and moved to the right, or to the left of the bar, so it's not in the main view.",
+   "started": [],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "board",
+   "s": [
+    -0.107938,
+    -0.039951,
+    -0.080515,
+    0.040311,
+    0.2758
+   ]
+  },
+  {
+   "n": 102,
+   "idx": 102,
+   "time": "20:11",
+   "kind": "D",
+   "topic": "board",
+   "label": "Board - Walk me through",
+   "img": true,
+   "text": "walk me through these",
+   "started": [],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "board",
+   "s": [
+    -0.027083,
+    0.068548,
+    -0.030676,
+    -0.005735,
+    -0.006629
+   ]
+  },
+  {
+   "n": 103,
+   "idx": 103,
+   "time": "20:11",
+   "kind": "D",
+   "topic": "board",
+   "label": "Board - Or archive",
+   "img": false,
+   "text": "or archive",
+   "started": [],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "board",
+   "s": [
+    -0.167938,
+    -0.065073,
+    -0.071266,
+    0.123112,
+    0.510173
+   ]
+  },
+  {
+   "n": 104,
+   "idx": 104,
+   "time": "20:26",
+   "kind": "D",
+   "topic": "team",
+   "label": "Installs - Allow all",
+   "img": true,
+   "text": "allow/install everything you need",
+   "started": [],
+   "link": "",
+   "linkKey": "",
+   "s": [
+    0.006087,
+    -0.021659,
+    -0.085922,
+    -0.046321,
+    -0.029844
+   ]
+  },
+  {
+   "n": 105,
+   "idx": 105,
+   "time": "20:28",
+   "kind": "A",
+   "topic": "team",
+   "label": "Replies - Under 30 words",
+   "img": false,
+   "text": "replies under 30w remember?",
+   "started": [
+    "Lean - Theorem J Leg",
+    "Scout - Theorem J Uses"
+   ],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "rules",
+   "s": [
+    0.021588,
+    -0.086549,
+    -0.098518,
+    -0.176515,
+    -0.023555
+   ]
+  },
+  {
+   "n": 106,
+   "idx": 106,
+   "time": "20:29",
+   "kind": "A",
+   "topic": "hunt",
+   "label": "Dubinin - Sources",
+   "img": true,
+   "text": "empty",
+   "started": [
+    "Prior - Dubinin Sources"
+   ],
+   "link": "",
+   "linkKey": "",
+   "s": [
+    0.037216,
+    0.020999,
+    -0.051699,
+    -0.022826,
+    0.003102
+   ]
+  },
+  {
+   "n": 107,
+   "idx": 107,
+   "time": "21:13",
+   "kind": "A",
+   "topic": "hunt",
+   "label": "Theorem J - Novelty?",
+   "img": true,
+   "text": "is there novelty here?",
+   "started": [
+    "Proof - Dubinin Exercise",
+    "Referee - Ruzsa Corollary"
+   ],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "board",
+   "s": [
+    0.068381,
+    -0.00125,
+    -0.04569,
+    -0.008375,
+    -0.003473
+   ]
+  },
+  {
+   "n": 108,
+   "idx": 108,
+   "time": "21:15",
+   "kind": "A",
+   "topic": "board",
+   "label": "Live - App polish",
+   "img": true,
+   "text": "move explanations to \"tutorial\" butn with popups, and add smooth slow (1s) transistions when things move and don't immediately hide agents that have finished it jumps around too much - keep top 10 list plus longtail",
+   "started": [
+    "Live - App Polish"
+   ],
+   "link": "https://claude.ai/artifact/HJY3aasrzpCQrhEUN7kipC",
+   "linkKey": "liveApp",
+   "s": [
+    -0.027826,
+    -0.034581,
+    -0.015701,
+    -0.077363,
+    -0.055132
+   ]
+  },
+  {
+   "n": 109,
+   "idx": 109,
+   "time": "21:15",
+   "kind": "D",
+   "topic": "board",
+   "label": "Board - Sticky LiMA controls",
+   "img": false,
+   "text": "also the controls should be sticky and use the lima marketing design system - the bertin system for style and system logic",
+   "started": [],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "board",
+   "s": [
+    -0.118647,
+    0.532223,
+    -0.023316,
+    -0.058116,
+    0.022735
+   ]
+  },
+  {
+   "n": 110,
+   "idx": 110,
+   "time": "21:17",
+   "kind": "D",
+   "topic": "board",
+   "label": "Board - Use this system",
+   "img": true,
+   "text": "use this one too",
+   "started": [],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "board",
+   "s": [
+    -0.157176,
+    0.577792,
+    0.000925,
+    -0.031126,
+    0.030501
+   ]
+  },
+  {
+   "n": 111,
+   "idx": 111,
+   "time": "21:17",
+   "kind": "A",
+   "topic": "board",
+   "label": "Board - Design system pass",
+   "img": false,
+   "text": "adjust all boards byt he design systems",
+   "started": [
+    "Board - Design System Pass"
+   ],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "board",
+   "s": [
+    -0.16416,
+    0.721291,
+    0.031508,
+    -0.059751,
+    0.05853
+   ]
+  },
+  {
+   "n": 112,
+   "idx": 112,
+   "time": "21:17",
+   "kind": "A",
+   "topic": "show",
+   "label": "Deck - How it fits",
+   "img": true,
+   "text": "and create a presentation on this too - remember if i don't respond on somehting mportant be louder",
+   "started": [
+    "Deck - How It Fits"
+   ],
+   "link": "https://claude.ai/artifact/AeRL22MH57i4dcVdypBmGP",
+   "linkKey": "deckFits",
+   "s": [
+    0.453219,
+    0.012065,
+    0.176263,
+    0.119459,
+    0.080461
+   ]
+  },
+  {
+   "n": 113,
+   "idx": 113,
+   "time": "21:18",
+   "kind": "A",
+   "topic": "hunt",
+   "label": "Dubinin - Fable exercise",
+   "img": false,
+   "text": "Yes, start Fable on the Dubinin exercise",
+   "started": [
+    "Proof - Dubinin Exercise (Fable)"
+   ],
+   "link": "",
+   "linkKey": "",
+   "s": [
+    -0.004785,
+    -0.028861,
+    -0.035849,
+    -0.055274,
+    -0.020369
+   ]
+  },
+  {
+   "n": 114,
+   "idx": 114,
+   "time": "21:21",
+   "kind": "A",
+   "topic": "show",
+   "label": "Post - Video format",
+   "img": true,
+   "text": "linkedin posts should have video with voiceover not images and shorter text + more resources link for detail (can be marked unfinished)",
+   "started": [
+    "Post - Video Format"
+   ],
+   "link": "https://claude.ai/artifact/6aujgWe8SRsvznFdf3RGH9",
+   "linkKey": "postVideo",
+   "s": [
+    0.142874,
+    0.011705,
+    -0.087922,
+    -0.026731,
+    -0.093144
+   ]
+  },
+  {
+   "n": 115,
+   "idx": 115,
+   "time": "21:24",
+   "kind": "A",
+   "topic": "show",
+   "label": "Video - Hedgehog conjecture",
+   "img": false,
+   "text": "have an agents also create one numbephile style video about A conjectured two-length hedgehog inequality would raise the constant in Dimitrov's Schinzel–Zassenhaus theorem from (log 2)/4 to ½·log((√17 − 1)/2). Is it known? and one pbs spacetime style video too",
+   "started": [
+    "Video - Hedgehog Conjecture Chalk",
+    "Video - Hedgehog Conjecture Cosmic"
+   ],
+   "link": "",
+   "linkKey": "",
+   "s": [
+    0.055425,
+    -0.01053,
+    -0.069212,
+    0.009671,
+    -0.067624
+   ]
+  },
+  {
+   "n": 116,
+   "idx": 116,
+   "time": "21:27",
+   "kind": "D",
+   "topic": "show",
+   "label": "Video - Only the maths",
+   "img": false,
+   "text": "and remove the info about me and claude from it and tokens, should just state the math",
+   "started": [],
+   "link": "",
+   "linkKey": "",
+   "s": [
+    0.135665,
+    -0.025926,
+    -0.058143,
+    0.018933,
+    0.042781
+   ]
+  },
+  {
+   "n": 117,
+   "idx": 117,
+   "time": "21:42",
+   "kind": "A",
+   "topic": "team",
+   "label": "Agents - Three layers",
+   "img": true,
+   "text": "new rule none of your new agents or new orchestrators should create sub agents - lets create three layers: Executive orchestrator (you) pass along messages to orchestrators each able to take care of 5 new sessions agents if there are more than 10 needed they go to a que waiting. …",
+   "started": [
+    "Orchestrator - One",
+    "Orchestrator - Two"
+   ],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "rules",
+   "s": [
+    -0.161244,
+    -0.142553,
+    0.306074,
+    -0.092529,
+    0.035251
+   ]
+  },
+  {
+   "n": 118,
+   "idx": 118,
+   "time": "21:47",
+   "kind": "D",
+   "topic": "team",
+   "label": "Agents - Rules not followed",
+   "img": true,
+   "text": "still not folowing my rules also you shouldn't be receiving messages from seniors only sub-orchs",
+   "started": [],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "rules",
+   "s": [
+    -0.114096,
+    -0.143727,
+    0.195086,
+    -0.03852,
+    0.027417
+   ]
+  },
+  {
+   "n": 119,
+   "idx": 119,
+   "time": "22:21",
+   "kind": "Q",
+   "topic": "team",
+   "label": "Agents - Why not fixed?",
+   "img": true,
+   "text": "why not fixed yet?",
+   "started": [],
+   "link": "",
+   "linkKey": "",
+   "s": [
+    -0.02074,
+    -0.069153,
+    -0.02684,
+    -0.107602,
+    -0.084287
+   ]
+  },
+  {
+   "n": 120,
+   "idx": 120,
+   "time": "22:43",
+   "kind": "D",
+   "topic": "board",
+   "label": "Board - Update all",
+   "img": false,
+   "text": "ok have an agent update all boards",
+   "started": [],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "board",
+   "s": [
+    -0.312534,
+    0.060796,
+    0.318371,
+    0.524001,
+    -0.072266
+   ]
+  },
+  {
+   "n": 121,
+   "idx": 121,
+   "time": "22:47",
+   "kind": "D",
+   "topic": "team",
+   "label": "Replies - Too much text",
+   "img": true,
+   "text": "too much text and no obvious widget to click",
+   "started": [],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "rules",
+   "s": [
+    0.025817,
+    -0.021375,
+    -0.165127,
+    -0.176133,
+    -0.098889
+   ]
+  },
+  {
+   "n": 122,
+   "idx": 122,
+   "time": "22:57",
+   "kind": "Q",
+   "topic": "hunt",
+   "label": "Results - Research so far",
+   "img": false,
+   "text": "So what's the situation with the research so far? biggest wins No newsworthy result yet, but three real wins, all checked by AI only: 1. Theorem J, ours and new. A sharper version of Dubinin's hedgehog inequality. It gives 0.378 for reciprocal numbers in Dimitrov's theorem, just above a rival …",
+   "started": [],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "board",
+   "s": [
+    0.034233,
+    0.037715,
+    -0.128181,
+    -0.042428,
+    -0.120217
+   ]
+  },
+  {
+   "n": 123,
+   "idx": 123,
+   "time": "23:01",
+   "kind": "D",
+   "topic": "team",
+   "label": "Replies - Still not fixed",
+   "img": true,
+   "text": "still not fixed",
+   "started": [],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "rules",
+   "s": [
+    0.01659,
+    -0.054822,
+    -0.158831,
+    -0.185291,
+    -0.114414
+   ]
+  },
+  {
+   "n": 124,
+   "idx": 124,
+   "time": "23:15",
+   "kind": "Q",
+   "topic": "godel",
+   "label": "Truth - Non-binary maths",
+   "img": false,
+   "text": "Okay, so given that we are on the same page now, I think there's still some interesting mathematics that's explored relating to the non-binary nature of true and false. So, what have we discovered in that respect? Mostly small, correct results, and most restate known work. The most interesting, …",
+   "started": [],
+   "link": "https://claude.ai/artifact/KU3usBXSjNapeAcQc1BbRr",
+   "linkKey": "deckMany",
+   "s": [
+    0.029501,
+    -0.044519,
+    -0.148012,
+    -0.064378,
+    -0.172877
+   ]
+  },
+  {
+   "n": 125,
+   "idx": 125,
+   "time": "23:16",
+   "kind": "A",
+   "topic": "show",
+   "label": "Deck - More visual",
+   "img": false,
+   "text": "create another presentation to show this more visually and clearly",
+   "started": [
+    "Orchestrator - One",
+    "Orchestrator - Two"
+   ],
+   "link": "https://claude.ai/artifact/KU3usBXSjNapeAcQc1BbRr",
+   "linkKey": "deckMany",
+   "s": [
+    0.453739,
+    0.014359,
+    0.162842,
+    0.138054,
+    -0.019624
+   ]
+  },
+  {
+   "n": 126,
+   "idx": 126,
+   "time": "23:18",
+   "kind": "D",
+   "topic": "team",
+   "label": "Agents - One per task",
+   "img": true,
+   "text": "your orchestrators should only be delegating and they shouldn't always start 5 agents just because they can. 5 is the limit. 1 agent per task",
+   "started": [],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "rules",
+   "s": [
+    -0.158203,
+    -0.206688,
+    0.346012,
+    -0.144494,
+    -0.072202
+   ]
+  },
+  {
+   "n": 127,
+   "idx": 127,
+   "time": "23:19",
+   "kind": "D",
+   "topic": "team",
+   "label": "Handoff - New rules",
+   "img": false,
+   "text": "update the handoff with the new rules",
+   "started": [],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "rules",
+   "s": [
+    -0.256115,
+    -0.106997,
+    0.181171,
+    0.357287,
+    -0.002925
+   ]
+  },
+  {
+   "n": 128,
+   "idx": 128,
+   "time": "23:28",
+   "kind": "A",
+   "topic": "board",
+   "label": "Live - App mockups",
+   "img": true,
+   "text": "create a copy of the design of this app in the board with a few mockups how to improve it - on hover prompt that created it - prompt tasks that have no agents PCA segmented topics, agent icons, no header, controls at bottom, links to agent sessions, show time of task give to orchestrator not …",
+   "started": [
+    "Board - Live App Mockups"
+   ],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "board",
+   "s": [
+    -0.114085,
+    0.043849,
+    0.289541,
+    -0.180505,
+    0.047879
+   ]
+  },
+  {
+   "n": 129,
+   "idx": 129,
+   "time": "23:29",
+   "kind": "A",
+   "topic": "show",
+   "label": "Post - Orchestration video",
+   "img": false,
+   "text": "also create a linkedin post with video of slides iwth voiceover about my agent orchestration rules and whole workflow",
+   "started": [
+    "Post - Orchestration Workflow Video"
+   ],
+   "link": "",
+   "linkKey": "",
+   "s": [
+    0.084596,
+    -0.058737,
+    -0.018219,
+    0.003916,
+    -0.088793
+   ]
+  },
+  {
+   "n": 130,
+   "idx": 130,
+   "time": "23:31",
+   "kind": "D",
+   "topic": "board",
+   "label": "Board - Planning hierarchy",
+   "img": true,
+   "text": "also create a mockup of the agent planning tool like this one but with hierarchy or orchestrators and seniors ect.",
+   "started": [],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "board",
+   "s": [
+    -0.071792,
+    0.025176,
+    0.171535,
+    -0.045552,
+    -0.003781
+   ]
+  },
+  {
+   "n": 131,
+   "idx": 131,
+   "time": "23:32",
+   "kind": "D",
+   "topic": "board",
+   "label": "Board - Race by topic",
+   "img": true,
+   "text": "and another line race attempt by topic and by agent",
+   "started": [],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "board",
+   "s": [
+    -0.062538,
+    -0.023473,
+    0.086962,
+    -0.070208,
+    -0.080598
+   ]
+  },
+  {
+   "n": 132,
+   "idx": 132,
+   "time": "23:32",
+   "kind": "D",
+   "topic": "board",
+   "label": "Board - Detail mockup",
+   "img": true,
+   "text": "also this one had a lot of interesting detail - lest create a mockup for that as well",
+   "started": [],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "board",
+   "s": [
+    0.004686,
+    0.069849,
+    0.050676,
+    -0.056716,
+    -0.047954
+   ]
+  },
+  {
+   "n": 133,
+   "idx": 133,
+   "time": "23:33",
+   "kind": "D",
+   "topic": "board",
+   "label": "Board - Goal-oriented tool",
+   "img": true,
+   "text": "as well as a new version of this one for our tool that is more goal oriented than agent oriented",
+   "started": [],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "board",
+   "s": [
+    -0.089016,
+    -0.033322,
+    0.06099,
+    0.030983,
+    -0.038412
+   ]
+  },
+  {
+   "n": 134,
+   "idx": 134,
+   "time": "23:35",
+   "kind": "A",
+   "topic": "board",
+   "label": "Board - Hyperbolic topic map",
+   "img": true,
+   "text": "also lets create a PCA report of the prompts by topic like this but on a hyperbolic plane and with 5 dimentions that i can click through so it rearanges itself (with slow tansitions) so i have more perpendicularity not just 2 dimentions",
+   "started": [
+    "Board - Hyperbolic Topic Map"
+   ],
+   "link": "https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b",
+   "linkKey": "board",
+   "s": [
+    -0.00816,
+    0.036264,
+    0.009362,
+    -0.071643,
+    -0.039446
+   ]
+  },
+  {
+   "n": 135,
+   "idx": 135,
+   "time": "23:38",
+   "kind": "A",
+   "topic": "godel",
+   "label": "Research - Gödel video claims",
+   "img": true,
+   "text": "find youtube pop science video clips to prove that youtube science videos say this (bigger channels preferably)",
+   "started": [
+    "Research - Gödel Video Claims"
+   ],
+   "link": "",
+   "linkKey": "",
+   "s": [
+    0.059298,
+    -0.014021,
+    -0.114691,
+    -0.007736,
+    -0.07249
+   ]
+  }
+ ]
+}

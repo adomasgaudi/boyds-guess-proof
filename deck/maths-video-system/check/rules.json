@@ -1,0 +1,602 @@
+[
+[
+"F1",
+"08:05",
+"in how many different ways",
+"PASS",
+"08:12",
+""
+],
+[
+"F1",
+"08:15",
+"call that number h of n",
+"PASS",
+"08:15",
+"s08 frames 08:15-08:31 (h(4), h(20), h(42) stack)"
+],
+[
+"F2",
+"09:13",
+"pair of numbers, a and b",
+"PASS",
+"09:11",
+"s09 frame 09:10-09:15 (n blue, a lavender, b green)"
+],
+[
+"F2",
+"17:15",
+"to the right",
+"PASS",
+"17:19",
+"s17 frame 17:15 (m magenta)"
+],
+[
+"F2",
+"24:30",
+"in the first column",
+"PASS",
+"24:32",
+"s24 frames 24:32-25:20 (prime colours carried to table)"
+],
+[
+"F3",
+"09:08",
+"split it right down the middle",
+"PASS",
+"09:08",
+"s09 frame 09:15 (0, n, 2n line)"
+],
+[
+"F3",
+"09:21",
+"let's call it c",
+"PASS",
+"09:21",
+"s09 frames 09:20-09:35 (C brackets, captions)"
+],
+[
+"F4",
+"09:44",
+"that function would be something like",
+"PASS",
+"09:46",
+"s10 frame 09:50 (graph of 1/ln n)"
+],
+[
+"F4",
+"10:03",
+"ignore the c",
+"PASS",
+"10:03",
+"s10 frame 10:05 (Changes slowly when n is large)"
+],
+[
+"F5",
+"09:05",
+"imagined this large even number",
+"PASS",
+"09:03",
+"s09 frame 09:05 (reminder line at top)"
+],
+[
+"F5",
+"09:25",
+"chance that a is prime",
+"PASS",
+"09:25",
+"s09 frames 09:25-09:35 (highlight box)"
+],
+[
+"F6",
+"17:28",
+"think of it as a slider",
+"PASS",
+"17:28",
+"s17 frame 17:27 (salmon slider)"
+],
+[
+"F7",
+"17:46",
+"all possible values",
+"PASS",
+"17:46",
+"s17 frame 17:46 (sunburst)"
+],
+[
+"F7",
+"18:13",
+"we get 0",
+"PASS",
+"18:13",
+""
+],
+[
+"F7",
+"18:26",
+"if m equals 0",
+"PASS",
+"18:26",
+""
+],
+[
+"F8",
+"15:39",
+"counting machine",
+"PASS",
+"15:39",
+"s15 frames 15:35-16:30"
+],
+[
+"F8",
+"18:38",
+"very close",
+"PASS",
+"18:38",
+""
+],
+[
+"F9",
+"18:42",
+"it returns 1",
+"PASS",
+"18:42",
+"s18 frame 18:44 (brace 1 green, 0 orange)"
+],
+[
+"F10",
+"19:04",
+"sub in this expression",
+"PASS",
+"19:04",
+"s18 frames 18:56-19:09 (underbrace m)"
+],
+[
+"F11",
+"22:09",
+"say n equals 11",
+"PASS",
+"22:09",
+"s22 frame 22:19"
+],
+[
+"F11",
+"22:55",
+"like 99",
+"PASS",
+"22:55",
+"s22 frame 22:56"
+],
+[
+"F12",
+"22:37",
+"watch what happens as we increase alpha",
+"PASS",
+"22:37",
+"s22 frames 22:31-22:50 (three panels)"
+],
+[
+"F12",
+"23:20",
+"tail unwinds",
+"PASS",
+"23:18",
+""
+],
+[
+"F13",
+"24:32",
+"in the first column",
+"PASS",
+"24:32",
+"s24 frames 24:32-25:20"
+],
+[
+"F13",
+"25:14",
+"keep track of the remainders",
+"PASS",
+"25:14",
+""
+],
+[
+"F14",
+"26:43",
+"wrapping it around a circle",
+"PASS",
+"26:45",
+"s26 frames 26:45-26:55"
+],
+[
+"F15",
+"27:19",
+"main term grows faster",
+"PASS",
+"27:19",
+"s26 frames 27:15-27:25 (cyan vs orange, green region)"
+],
+[
+"F16",
+"38:13",
+"which gives us this pattern",
+"PASS",
+"38:13",
+"s38 frame 38:24"
+],
+[
+"F16",
+"38:31",
+"overlay our heuristic",
+"PASS",
+"38:31",
+"s38 frame 38:32"
+],
+[
+"F17",
+"01:58",
+"two diagonal lines",
+"PASS",
+"01:58",
+"s01 frames"
+],
+[
+"F17",
+"07:27",
+"at our pyramid again",
+"PASS",
+"07:28",
+"frame 07:40 (clean coloured pyramid)"
+],
+[
+"F18",
+"19:46",
+"we've simplified the logic",
+"PASS",
+"19:46",
+""
+],
+[
+"F18",
+"09:00",
+"crude version",
+"PASS",
+"08:59",
+""
+],
+[
+"F18",
+"11:02",
+"just an estimate, not a proof",
+"PASS",
+"11:03",
+""
+],
+[
+"F19",
+"08:15",
+"call that number",
+"PASS",
+"08:15",
+""
+],
+[
+"F19",
+"09:38",
+"but here's the trick",
+"PASS",
+"09:35",
+""
+],
+[
+"F19",
+"17:46",
+"all possible values",
+"PASS",
+"17:46",
+""
+],
+[
+"S1",
+"00:29",
+"chen jingrun",
+"PASS",
+"00:29",
+""
+],
+[
+"S1",
+"01:07",
+"so the problem is this",
+"PASS",
+"01:07",
+"s01 frame 01:10 (question card)"
+],
+[
+"S2",
+"00:48",
+"child can understand",
+"PASS",
+"00:48",
+""
+],
+[
+"S2",
+"01:16",
+"we can do some examples",
+"PASS",
+"01:16",
+""
+],
+[
+"S3",
+"04:41",
+"can you guess who",
+"PASS",
+"04:41",
+""
+],
+[
+"S3",
+"28:29",
+"any guess",
+"PASS",
+"28:29",
+""
+],
+[
+"S4",
+"03:52",
+"christian goldbach",
+"PASS",
+"03:52",
+""
+],
+[
+"S4",
+"04:13",
+"leibniz",
+"PASS",
+"04:13",
+""
+],
+[
+"S4",
+"05:03",
+"7th of june",
+"PASS",
+"05:03",
+""
+],
+[
+"S4",
+"07:01",
+"hilbert",
+"PASS",
+"07:04",
+""
+],
+[
+"S4",
+"08:37",
+"hardy and john littlewood",
+"PASS",
+"08:39",
+"s08 frame 08:39 (named portraits)"
+],
+[
+"S5",
+"06:48",
+"completely certain theorem",
+"PASS",
+"06:50",
+""
+],
+[
+"S5",
+"11:05",
+"only proof that counts",
+"PASS",
+"11:07",
+""
+],
+[
+"S5",
+"11:36",
+"the letter reads",
+"PASS",
+"11:36",
+""
+],
+[
+"S6",
+"08:05",
+"not just whether",
+"PASS",
+"08:08",
+""
+],
+[
+"S7",
+"16:46",
+"step by step",
+"PASS",
+"16:48",
+""
+],
+[
+"S8",
+"15:16",
+"remind ourselves of the problem",
+"PASS",
+"15:16",
+""
+],
+[
+"S8",
+"40:41",
+"frustrated mathematicians",
+"PASS",
+"40:41",
+""
+],
+[
+"S9",
+"20:12",
+"two issues",
+"PASS",
+"20:12",
+""
+],
+[
+"S9",
+"27:31",
+"two problems",
+"PASS",
+"27:31",
+""
+],
+[
+"S10",
+"18:04",
+"this vector cancels",
+"PASS",
+"18:04",
+""
+],
+[
+"S10",
+"18:13",
+"we get 0",
+"PASS",
+"18:13",
+""
+],
+[
+"S10",
+"23:22",
+"unwinds",
+"PASS",
+"23:18",
+""
+],
+[
+"S11",
+"08:59",
+"crude version",
+"PASS",
+"08:59",
+""
+],
+[
+"S11",
+"15:00",
+"circle method",
+"PASS",
+"15:01",
+""
+],
+[
+"S12",
+"32:38",
+"arguably got the closest",
+"PASS",
+"32:38",
+""
+],
+[
+"S12",
+"37:14",
+"maybe it's not",
+"PASS",
+"37:17",
+""
+],
+[
+"S12",
+"39:45",
+"multiverse",
+"PASS",
+"39:47",
+""
+],
+[
+"C1",
+"08:17",
+"h of 4 is 1",
+"PASS",
+"08:17",
+""
+],
+[
+"C1",
+"09:44",
+"1 over l and n",
+"PASS",
+"09:44",
+""
+],
+[
+"C2",
+"22:20",
+"as a clock",
+"PASS",
+"22:20",
+""
+],
+[
+"C2",
+"23:11",
+"dragon's tail",
+"PASS",
+"23:11",
+""
+],
+[
+"C2",
+"03:05",
+"pearl on the crown",
+"PASS",
+"03:05",
+""
+],
+[
+"C2",
+"33:18",
+"himalayas",
+"PASS",
+"33:22",
+""
+],
+[
+"C3",
+"01:44",
+"42",
+"PASS",
+"01:44",
+""
+],
+[
+"C4",
+"16:21",
+"bell dinging",
+"PASS",
+"16:11",
+""
+],
+[
+"C5",
+"41:17",
+"henson",
+"PASS",
+"41:18",
+""
+],
+[
+"C8",
+"29:14",
+"protons",
+"PASS",
+"29:14",
+""
+]
+]

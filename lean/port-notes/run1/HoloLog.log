@@ -1,0 +1,11 @@
+⚠ [18250/18251] Built Vendor.MlgrahamDimitrov.HoloLog (43s)
+warning: Vendor\MlgrahamDimitrov\HoloLog.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Vendor/MlgrahamDimitrov/HoloLog.lean:65:10: `ext` did not consume the patterns `v`
+
+Note: This linter can be disabled with `set_option linter.unusedRCasesPattern false`
+warning: Vendor/MlgrahamDimitrov/HoloLog.lean:53:6: Unused tactic linter: `try` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18251/18251] Ran Vendor.MlgrahamDimitrov.HoloLog:irArts
+warning: Vendor\MlgrahamDimitrov\HoloLog.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (18251 jobs).

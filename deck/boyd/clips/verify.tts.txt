@@ -1,0 +1,1 @@
+This is the smallest total growth, size by size. The line is Boyd's number. Every dot is on the line or above it. The dots on the line are Boyd's own family, at every third size. The orange dots are new tonight: exact smallest values that no one had published. The hollow marks were checked against the wall, but their exact smallest value was not computed.

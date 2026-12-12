@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>REFEREE-SN.md</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
+<style>
+body{margin:0}
+a:hover{opacity:.8}
+</style>
+</helmet>
+<div style="width: 100%; height: 1600px; box-sizing: border-box; padding: 20px 32px; background: #ffffff; border: 1px solid #d8d6cf; font-family: Inter, 'Helvetica Neue', system-ui, sans-serif; color: #1b1c20; display: flex; flex-direction: column; gap: 12px">
+<!--stamp--><div style="font-size: 13px; line-height: 18px; color: #575a63">SOURCE FILE · <span style="font-family: 'IBM Plex Mono', monospace">explore/REFEREE-SN.md</span> · copy of the file as saved 19:02 Vilnius time · linked from the GOAL frame · scroll inside</div><!--/stamp-->
+<div style="flex: 1 1 auto; min-height: 0; overflow-y: auto; display: flex; flex-direction: column; gap: 8px; font-size: 15px; line-height: 23px; padding-right: 12px">
+<div style="font-size: 28px; line-height: 36px; font-weight: 600; color: #1b1c20; margin-top: 10px">REFEREE-SN: hostile referee report on <code style="font-family: 'IBM Plex Mono', monospace; font-size: 0.9em">explore/SN-ATTEMPT.md</code></div>
+<div style="border-left: 3px solid #c4c2bb; padding-left: 10px; color: #575a63">2026-12-08, evening (Vilnius time). The referee did not write SN-ATTEMPT and did not reuse its scripts.</div>
+<div style="border-left: 3px solid #c4c2bb; padding-left: 10px; color: #575a63"><b>Primary sources read in this pass:</b></div>
+<div style="border-left: 3px solid #c4c2bb; padding-left: 10px; color: #575a63">- Dimitrov, arXiv 1912.12545 v1 (HTML), read by a subagent with verbatim quotes, about 75% verbatim. Annals listing: accepted 2026-08-27.</div>
+<div style="border-left: 3px solid #c4c2bb; padding-left: 10px; color: #575a63">- fedja's and Eremenko's answers to MathOverflow 64099. <b>I read these myself</b> in the browser.</div>
+<div style="border-left: 3px solid #c4c2bb; padding-left: 10px; color: #575a63">- The public Lean file <code style="font-family: 'IBM Plex Mono', monospace; font-size: 0.9em">dimitrov/Submission/LayerCake.lean</code> of <code style="font-family: 'IBM Plex Mono', monospace; font-size: 0.9em">mlgraham/lean-eval-dimitrov-submission</code>. <b>I read it myself</b> via <code style="font-family: 'IBM Plex Mono', monospace; font-size: 0.9em">gh api</code>.</div>
+<div style="border-left: 3px solid #c4c2bb; padding-left: 10px; color: #575a63">- Smyth's theorem, as stated in Smyth's survey (arXiv math/0701397), Pritsker (JNT 2022) and Dimitrov's own use of it. The 1971 original is behind a Wiley 403.</div>
+<div style="border-left: 3px solid #c4c2bb; padding-left: 10px; color: #575a63">- Pritsker, arXiv 2101.06710.</div>
+<div style="border-left: 3px solid #c4c2bb; padding-left: 10px; color: #575a63"></div>
+<div style="border-left: 3px solid #c4c2bb; padding-left: 10px; color: #575a63"><b>New script:</b> <code style="font-family: 'IBM Plex Mono', monospace; font-size: 0.9em">explore/referee-sn-verify.js</code>, with its log in <code style="font-family: 'IBM Plex Mono', monospace; font-size: 0.9em">explore/referee-sn-verify.log</code>. It is written from scratch and does not import <code style="font-family: 'IBM Plex Mono', monospace; font-size: 0.9em">sn-core.js</code>. Run it from <code style="font-family: 'IBM Plex Mono', monospace; font-size: 0.9em">explore/</code> with <code style="font-family: 'IBM Plex Mono', monospace; font-size: 0.9em">node referee-sn-verify.js</code>.</div>
+<div style="font-size: 22px; line-height: 30px; font-weight: 600; color: #1b1c20; margin-top: 10px">Verdict</div>
+<div><b>Correct as far as I can tell. The mathematics needs no repair. The write-up needs some attribution and scope repairs (below), and none of them changes a number.</b></div>
+<div>I tried to break every step and could not:</div>
+<ul style="margin: 0; padding-left: 22px">
+<li style="margin-left: 0px">Lemma L, Theorem J, J1, J2, D and R, and Corollary G.</li>
+<li style="margin-left: 0px">The reciprocal step, including the absorption of inner conjugates and the affine-in-κ argument.</li>
+<li style="margin-left: 0px">The case split with Smyth.</li>
+</ul>
+<div>Every constant reproduces to all printed digits from an independent implementation.</div>
+<div>The direct numerical attack also failed to break the claim. I minimised x over capacity-1 hedgehogs of the reciprocal and Dimitrov shapes, using Nelder–Mead over the full chart. This attack does not go through Lemma L or (J0). It never found a configuration below the threshold that Theorem J predicts (§4).</div>
+<div><b>Most serious issue: credit and novelty, not correctness.</b></div>
+<ul style="margin: 0; padding-left: 22px">
+<li style="margin-left: 0px"><b>Lemma L is not new.</b> It is <code style="font-family: 'IBM Plex Mono', monospace; font-size: 0.9em">LeanEval.LayerCake.observation</code> in the public Lean proof: for a unimodal profile with values in [0, M], M &lt; 1, the integral is at least ∫₀^M −(2/s)·arcsin s ds = −m(M). SN-ATTEMPT says this file was &quot;not read&quot; and labels Lemma L &quot;[Proved]&quot; here with no credit.</li>
+<li style="margin-left: 0px">The genuinely new step is a short one. It applies that lemma on each arc with the arc's own maximum h_k/λ in place of the global one. Then it observes that, in Dimitrov's hedgehog, the unit-circle conjugates' spikes have length exactly 1.</li>
+<li style="margin-left: 0px">This is a two-line refinement of a published, formalised argument. That cuts both ways:</li>
+<li style="margin-left: 16px"><b>for correctness:</b> it is very likely right, because every hard piece was already checked in Lean;</li>
+<li style="margin-left: 16px"><b>for novelty:</b> a specialist could call it routine, and someone may have noticed it already.</li>
+<li style="margin-left: 0px">My prior-art search (§6) found no earlier improvement of (log 2)/4 and no earlier result for Salem-like reciprocal α. zbMATH and Google Scholar's &quot;cited by&quot; for Dimitrov were <b>not</b> searched.</li>
+</ul>
+<div style="font-size: 22px; line-height: 30px; font-weight: 600; color: #1b1c20; margin-top: 10px">1. What the primary sources actually say (and whether SN-ATTEMPT uses them correctly)</div>
+<div style="font-size: 18px; line-height: 26px; font-weight: 600; color: #1b1c20; margin-top: 10px">1.1 Dimitrov's reduction</div>
+<div>The table below is from the subagent's verbatim reading of the arXiv v1 HTML.</div>
+<table style="border-collapse: collapse; width: 100%; font-size: 14px; line-height: 20px">
+<tr><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">item</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">paper</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">SN-ATTEMPT</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">verdict</td></tr>
+<tr><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">Series</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">f(1/X) = √(P₂\<i>(1/X)·P₄\</i>(1/X)) ∈ ℤ[[1/X]], via P₄ ≡ P₂ mod 4 (Lemma 2.1) and Prop 2.2</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">used as a black box</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">OK</td></tr>
+<tr><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">Set</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">&quot;K := K(αᵢ², αᵢ⁴ : P(αᵢ)=0)… of 2n vertices (possibly with overlapping edges)&quot;, radial segments [0, a]</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">§1.2</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">OK. The branch points are at X = αᵢ², αᵢ⁴, and the pole at 0 lies in K, so f is single-valued off K.</td></tr>
+<tr><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">Threshold</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">Bertrandias, Cor. 5: d(K) &lt; 1 ⇒ f rational</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">&quot;d(K) &lt; 1, then Dimitrov's argument runs unchanged&quot;</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">OK. Nothing in the endgame uses the size of d(K) beyond &lt; 1.</td></tr>
+<tr><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">Dubinin</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">Thm 3: d(K(a₁..a_N)) ≤ (max|aᵢ|^N/4)^{1/N}</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">replaced by Theorem J</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">OK. Only this step changes.</td></tr>
+<tr><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">Endgame</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">Lemma 2.3: P₂ irreducible and P₂P₄ a square ⇒ P₄ = P₂ ⇒ root of unity</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">cited</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">OK</td></tr>
+<tr><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">P₂ reducible</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">&quot;the minimal polynomial Q(X) of α₁² has degree n/2 … Theorem 1 now follows by induction on the degree n&quot;</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">§3.4 step 6; §3.5 last detail</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">OK. A bound of the form n·log house ≥ c is invariant under α ↦ α², n ↦ n/2. α² is reciprocal when α is, so Theorem R inducts too.</td></tr>
+<tr><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">Non-reciprocal</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">Dimitrov disposes of it <b>himself</b> with Smyth: a root outside |z| &lt; θ₀^{1/n}</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">Corollary G</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">OK. G has exactly Dimitrov's own structure: Smyth for non-reciprocal α, the hedgehog for reciprocal α.</td></tr>
+<tr><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">Units</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">Thm 1 is stated with P(0) = 1</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">not discussed</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top"><b>Gap (trivial).</b> A non-unit has |N(α)| ≥ 2, so house(α)ⁿ ≥ 2 and n·log house ≥ log 2 = 0.693, above every constant here. Say so in one line.</td></tr>
+</table>
+<div style="font-size: 18px; line-height: 26px; font-weight: 600; color: #1b1c20; margin-top: 10px">1.2 fedja's argument (MathOverflow 64099, answer of 23 May 2011)</div>
+<ul style="margin: 0; padding-left: 22px">
+<li style="margin-left: 0px"><b>What fedja does:</b> f(z) = a·∏(1 + z/z_j)^{p_j}, with a &gt; 1. Its argument is piecewise linear on the circle with slope n/2 and jumps at the z_j. On each arc he transplants to the argument variable. The key observation is ∫_I log|2 − Φ(t)e^{it}| dt ≥ log 2·(|I| − π) for any unimodal Φ ≤ 2. Summing over arcs gives a mean of log|2 − f| that is at least 0, while log|2 − f(0)| &lt; 0, so 2 − f has a zero in the disc.</li>
+<li style="margin-left: 0px"><b>How SN-ATTEMPT's version relates:</b> it normalises F(0) = 1 and uses a level λ in place of fixing the level at 2 and scaling a. This is the same argument.</li>
+<li style="margin-left: 0px"><b>Attribution:</b> &quot;refines fedja's Jensen-formula proof&quot; is a fair description. Strictly, fedja uses the mean-value property and the maximum principle; it is Jensen's formula with no zeros.</li>
+<li style="margin-left: 0px"><b>Eremenko's answer</b> (Aug 2012) gives the slit-map chart F(z) = ∏((z − z_j)(1/z − z̄_j))^{p_j/n} and the equivalence with Dubinin's theorem. This is the source SN-ATTEMPT §1.1 needs. It also gives |a_k| = max of |F| on arc k and angles 2πp_j/n.</li>
+<li style="margin-left: 0px"><b>Nobody in the thread</b> states a per-arc-maximum version.</li>
+</ul>
+<div style="font-size: 18px; line-height: 26px; font-weight: 600; color: #1b1c20; margin-top: 10px">1.3 Smyth</div>
+<ul style="margin: 0; padding-left: 22px">
+<li style="margin-left: 0px"><b>What Smyth's theorem says:</b> if α is a non-reciprocal algebraic integer, then M(α) ≥ θ₀ = 1.3247… (&quot;reciprocal&quot; means z^d P(1/z) = ±P(z)). This is how the survey, Pritsker and Dimitrov all state it.</li>
+<li style="margin-left: 0px"><b>It is a bound on the Mahler measure.</b> The house follows because M(α) = ∏max(1, |αᵢ|) ≤ house(α)ⁿ for an algebraic integer. That gives n·log house ≥ log θ₀ exactly, for every n, with no &quot;1 + c/n&quot; weakening.</li>
+<li style="margin-left: 0px"><b>The case split in G is exhaustive.</b> For α ≠ 0 an algebraic integer and not a root of unity, the minimal polynomial is either reciprocal (±) or not. A reciprocal α is a unit. There is no third case.</li>
+</ul>
+<div style="font-size: 22px; line-height: 30px; font-weight: 600; color: #1b1c20; margin-top: 10px">2. Step-by-step check</div>
+<div style="font-size: 18px; line-height: 26px; font-weight: 600; color: #1b1c20; margin-top: 10px">Lemma L</div>
+<ul style="margin: 0; padding-left: 22px">
+<li style="margin-left: 0px"><b>The layer-cake identity holds.</b> It uses log|1 − 0| = 0. I re-derived g_s = (s − cos t)/(1 − 2s cos t + s²) = ∂_s log|1 − s e^{it}|.</li>
+<li style="margin-left: 0px"><b>The antiderivative holds.</b> d/dt arg(1 − s e^{it}) = s(s − cos t)/|1 − s e^{it}|², which I re-derived.</li>
+<li style="margin-left: 0px"><b>The range of arg is right.</b> The point 1 − s e^{it} stays on a circle of radius s &lt; 1 about 1, so arg ∈ [−arcsin s, arcsin s].</li>
+<li style="margin-left: 0px"><b>The inner integral needs J_s to be one interval.</b> On a union of j intervals the bound would degrade to −2j·arcsin(s)/s. Unimodality gives one interval. An interval longer than 2π is harmless, because arg(1 − s e^{it}) is a single-valued periodic function of t.</li>
+<li style="margin-left: 0px"><b>Fubini is fine.</b> The integrand is bounded by (1 − ρ)^{−1}·const on a finite interval.</li>
+<li style="margin-left: 0px"><b>The lemma is the Lean <code style="font-family: 'IBM Plex Mono', monospace; font-size: 0.9em">LayerCake.observation</code></b> (§Verdict).</li>
+<li style="margin-left: 0px"><b>Numerics:</b> 3000 random unimodal profiles on intervals of length 0.2 to 40, with ρ up to 0.999. The equality case v = min(ρ, cos t) reproduces −m(ρ). See the log for the minimum slack. ✔</li>
+</ul>
+<div style="font-size: 18px; line-height: 26px; font-weight: 600; color: #1b1c20; margin-top: 10px">Theorem J</div>
+<div>1. <b>Boundary values.</b> 1 − e^{iθ} = 2 sin(θ/2)·e^{i(θ/2 − π/2)} for θ ∈ (0, 2π). So on an open arc, arg F = Σqⱼ((u − xⱼ)/2 − π/2), with slope Σqⱼ/2 = n. ✔ The principal powers are continuous on the closed disc minus the atoms, since Re(1 − w z̄ⱼ) ≥ 0, and |F| → 0 at the atoms. ✔</div>
+<div>2. <b>(J0).</b> |F| ≤ max_∂ H &lt; λ on the closed disc by the maximum principle. So λ − F has no zeros, log|λ − F| is harmonic and continuous up to the boundary, and its mean is log|λ − F(0)| = log(λ − 1). ✔ Numerically, the quadrature of the principal-branch F reproduces log(λ − 1) (see the log).</div>
+<div>3. <b>Unimodality.</b> log|2 sin(θ/2)| is concave on (0, 2π), so log H is concave on each arc and H is unimodal there. The change of variable t = nu + const is increasing, so the superlevel sets stay intervals. ✔</div>
+<div>4. <b>Assembly.</b> ∫_arc log|λ − F| du = ℓ_k log λ + (1/n)∫ log|1 − v e^{it}| dt ≥ ℓ_k log λ − m(h_k/λ)/n. Summing over the arcs and comparing with (J0) gives (J). ✔ All signs are in the right direction.</div>
+<div>5. <b>The normalisation n is arbitrary.</b> Nothing ties n = Σq/2 to the number of arcs. (J) holds for every n &gt; 0, and the &quot;γ-variant&quot; is the same theorem with n replaced by γn. This is also why &quot;with all h_k equal this is exactly Dubinin&quot; holds <b>only when N = 2n</b>. With N equal spikes and normalisation n ≠ N/2, (J) is weaker than Dubinin. For example, n equal spikes with normalisation n give x ≥ 2 + √2 instead of 4. <i>Write-up repair:</i> state &quot;(J) with N = 2n&quot;.</div>
+<div>6. <b>Numerics:</b> random charts with 1 to 14 arcs, very uneven weights (q ∝ U³), normalisations n ∈ {0.5, …, 10}, and λ from 1 + 10⁻⁹ to 3 times max h. The minimum slack of (J) is non-negative (see the log).</div>
+<div style="font-size: 18px; line-height: 26px; font-weight: 600; color: #1b1c20; margin-top: 10px">J1, J2</div>
+<ul style="margin: 0; padding-left: 22px">
+<li style="margin-left: 0px"><b>J1</b> follows from m being increasing and m ≥ 0, and fewer arcs only helps. ✔</li>
+<li style="margin-left: 0px"><b>J2:</b> E = √2·e^{m(r)/(2π)} lies in [√2, 2], and α/(α − 1) ≤ E gives α ≥ E/(E − 1). With α = (a/d)ⁿ this is d(K)ⁿ ≤ aⁿ(1 − 1/E). ✔</li>
+<li style="margin-left: 0px"><b>Checks:</b> at r = 1 it gives aⁿ/2, and at r = 0 it gives 1 − 1/√2 = 0.2929. J2 is never below the alternating-star value (1 + r)/4, as it must not be; for example, at r = 0.5 it gives 0.3983 against 0.375.</li>
+<li style="margin-left: 0px"><b>Hypothesis gap:</b> J2 for &quot;any hedgehog&quot; needs every capacity-1 hedgehog to be a chart image. That is the classical radial-slit Schwarz–Christoffel map (Eremenko's answer; Dubinin's book). SN-ATTEMPT-PRELIM Claim 1.1 sketches the converse. <i>Repair:</i> cite Eremenko's answer and a textbook (Dubinin 2014, Ch. 4, or Pommerenke).</li>
+</ul>
+<div style="font-size: 18px; line-height: 26px; font-weight: 600; color: #1b1c20; margin-top: 10px">Theorem D</div>
+<ul style="margin: 0; padding-left: 22px">
+<li style="margin-left: 0px"><b>Equivalence used:</b> x = R^{4n}. A capacity-1 rescaling by d ≥ 1 only shrinks the spikes. A ray holding any spike longer than R² must hold some [0, αᵢ⁴], so at most n arcs exceed √x and none exceeds x. ✔ Coinciding and overlapping spikes reduce the number of arcs, which only helps. ✔</li>
+<li style="margin-left: 0px"><b>The derivative is right:</b> D′(x) = (1/x)[arcsin(x^{−1/2}) − 2π/(x − 1)]. I re-derived it, using dρ/dx = −½x^{−3/2} and m′(ρ) = 2·arcsin(ρ)/ρ.</li>
+<li style="margin-left: 0px"><b>D is decreasing on (1, 5)</b>, since arcsin ≤ π/2 &lt; 2π/(x − 1) there, and D → +∞ as x → 1⁺. So D &gt; 0 on (1, x\*). ✔ A grid check at step 5·10⁻⁴ agrees.</li>
+<li style="margin-left: 0px">**x\* = 2.3296276080849596, c = 0.21142710748700383** (independent). D(2) = 0.71722. ✔</li>
+<li style="margin-left: 0px"><b>Spikes of length exactly 1, small n, n = 1:</b> all are harmless. Degree 1 is trivial. R &gt; 1 for a non-root of unity by Kronecker, so x &gt; 1.</li>
+<li style="margin-left: 0px"><b>Remark:</b> D is superseded by G for every α. Its only role is as the hedgehog-only statement.</li>
+</ul>
+<div style="font-size: 18px; line-height: 26px; font-weight: 600; color: #1b1c20; margin-top: 10px">Theorem R (the step to be most suspicious of)</div>
+<ul style="margin: 0; padding-left: 22px">
+<li style="margin-left: 0px"><b>Shape of the hedgehog.</b> α is reciprocal, so the conjugates are closed under z ↦ 1/z and under complex conjugation.</li>
+<li style="margin-left: 16px">An inner conjugate β = 1/αⱼ (|αⱼ| &gt; 1) satisfies β = ᾱⱼ/|αⱼ|². So β², β⁴ lie on the rays of ᾱⱼ², ᾱⱼ⁴ and are shorter: absorbed. ✔</li>
+<li style="margin-left: 16px">A unimodular conjugate gives two spikes of length exactly 1.</li>
+<li style="margin-left: 16px">That leaves at most k arcs ≤ x, at most k further arcs ≤ √x, and at most 2(n − 2k) further arcs ≤ 1 (≤ 1/dⁿ after rescaling). Coincidences only merge arcs, and a merged arc is bounded by its longest member, which belongs to the first group it is in. ✔</li>
+<li style="margin-left: 0px"><b>The bound fed into (J):</b> κ[m(x/λ) + m(√x/λ)] + 2(1 − 2κ)·m(1/λ), with κ = k/n ∈ (0, ½]. It is affine in κ for fixed λ. ✔</li>
+<li style="margin-left: 0px"><b>κ = 0:</b></li>
+<li style="margin-left: 16px">m is convex (m′ = 2·arcsin ρ/ρ is increasing) and m(0) = 0, so m(ρ) ≤ ρ·m(1).</li>
+<li style="margin-left: 16px">Then 2m(1/λ) ≤ 2π log 2/λ &lt; 2π/λ ≤ 2π log(λ/(λ − 1)). ✔ This holds for every λ &gt; 1.</li>
+<li style="margin-left: 16px">κ = 0 itself never occurs (Kronecker). It is used only as an endpoint of the interpolation, which is legitimate.</li>
+<li style="margin-left: 0px"><b>κ = ½:</b></li>
+<li style="margin-left: 16px">As λ ↓ x the condition becomes D_r(x) &gt; 0. By strictness and continuity there is a λ &gt; x where both endpoint inequalities hold strictly, so every κ fails (J). ✔</li>
+<li style="margin-left: 16px">D_r′ = (1/x)[½·arcsin(x^{−1/2}) − 2π/(x − 1)] &lt; 0 for x &lt; 9. ✔</li>
+<li style="margin-left: 0px">**x_r\* = 4.5370987117430275, c_r = 0.37807193937418193** (independent). ✔</li>
+<li style="margin-left: 0px"><b>Plausibility at κ = ½.</b> Conjecture A with k = n/2 spikes of each length would give c = ½·log((√17 − 1)/2) = 0.4457. Dubinin gives 0.3466. R's 0.3781 lies between them, as it must.</li>
+<li style="margin-left: 0px"><b>Sanity check against data:</b> the smallest n·log house among reciprocal polynomials in the project's scan is 1.184, far above 0.378.</li>
+<li style="margin-left: 0px"><b>Direct attack.</b> It does not use Lemma L. Over capacity-1 charts with N = 2n − 2k arcs, I minimised x = max(h₍₁₎, h₍ₖ₊₁₎²) subject to h₍₂ₖ₊₁₎ ≤ 1, for (n, k) ∈ {(2,1), (3,1), (4,1), (4,2), (5,1), (6,1), (6,2), (6,3)}. The minimum found is never below the J threshold for κ = k/n (log, §4).</li>
+<li style="margin-left: 0px"><b>Where the gain comes from:</b> for small κ (Salem-like α) the gain is large, because unit spikes are charged at length 1 instead of R⁴. The uniform constant 0.378 is set by κ = ½, the no-circle case, where Pritsker's 0.4407 is already better. For α <b>with</b> unimodular conjugates, κ ≤ ½ − 1/n, so the bound is slightly above 0.378.</li>
+</ul>
+<div style="font-size: 18px; line-height: 26px; font-weight: 600; color: #1b1c20; margin-top: 10px">Corollary G</div>
+<ul style="margin: 0; padding-left: 22px">
+<li style="margin-left: 0px"><b>Exhaustive</b> (§1.3). Smyth gives 0.281200 (log θ₀ = 0.2811995743). R gives 0.378 &gt; 0.2812. ✔</li>
+<li style="margin-left: 0px"><b>The headline &quot;+62%&quot;:</b> 0.281200/0.173287 = 1.6227. ✔</li>
+<li style="margin-left: 0px"><b>What the honest headline is:</b> before this, the best uniform constant was (log 2)/4, binding only on reciprocal α with unimodular conjugates. Non-reciprocal α already had 0.2812 (Smyth) and 0.30965 (Dubickas), and reciprocal α without circle roots had 0.4407 (Pritsker). The new mathematical content is therefore <b>one inequality: n·log house ≥ 0.378 for reciprocal α</b>, and the uniform constant then jumps to Smyth's level.</li>
+<li style="margin-left: 0px"><b>Dubickas's 0.30965 is not usable as stated.</b> It is quoted in the form house ≥ 1 + c/n, and possibly only for n ≥ n₀. That is weaker than n·log house ≥ c. SN-ATTEMPT is right not to use it.</li>
+<li style="margin-left: 16px">A uniform statement would need to quote the exact form: &quot;n·log house ≥ 0.3096 for all n&quot; is <b>not</b> established.</li>
+</ul>
+<div style="font-size: 22px; line-height: 30px; font-weight: 600; color: #1b1c20; margin-top: 10px">3. Numbers recomputed (independent code, <code style="font-family: 'IBM Plex Mono', monospace; font-size: 0.9em">referee-sn-verify.js</code>)</div>
+<table style="border-collapse: collapse; width: 100%; font-size: 14px; line-height: 20px">
+<tr><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">quantity</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">SN-ATTEMPT</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">referee</td></tr>
+<tr><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">m(1) vs π log 2</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">equal</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">2.17758609030359 vs 2.17758609030360</td></tr>
+<tr><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">x\*</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">2.3296276…</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">2.3296276080850</td></tr>
+<tr><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">c (Thm D)</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">0.211427</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">0.2114271075</td></tr>
+<tr><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">D(2)</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">0.717</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">0.71722</td></tr>
+<tr><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">γ-variant</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">γ ≈ 1.058, x = 2.33177, c = 0.211657</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">γ = 1.058, x = 2.3317696, c = 0.2116569</td></tr>
+<tr><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">Conjecture A ceiling</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">0.222840</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">0.2228404</td></tr>
+<tr><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">x_r\*, c_r</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">4.5370987, 0.378072</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">4.5370987117, 0.3780719394</td></tr>
+<tr><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">log θ₀</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">0.281200</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">0.2811995743</td></tr>
+<tr><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">§4 table: α ≥ at r = 0.9, 0.707, 0.64, 0.5, 0.25, 0</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">2.0908, 2.2751, 2.3461, 2.5103, 2.8820, 3.4329</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">2.0908, 2.2752, 2.3461, 2.5103, 2.8820, 3.4329 (0.707 vs 1/√2: last digit)</td></tr>
+<tr><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">§3.5 κ table</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">see SN-ATTEMPT</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">κ = ½, 0.45, 0.4, ⅓, ¼, ⅕, ⅙, ⅛, 0.1, 0.05, 0.02 → 0.3794, 0.3914, 0.4056, 0.4289, 0.4696, 0.5043, 0.5347, 0.5865, 0.6296, 0.7780, 0.9968: all agree.</td></tr>
+</table>
+<div style="font-size: 22px; line-height: 30px; font-weight: 600; color: #1b1c20; margin-top: 10px">4. Stress tests (log excerpt)</div>
+<ul style="margin: 0; padding-left: 22px">
+<li style="margin-left: 0px"><b>Lemma L</b>, 3000 random unimodal profiles. The minimum of ∫ log|1 − v e^{it}| + m(ρ) is +5·10⁻⁴, which is ≥ 0. The extremal profile v = min(0.8, cos t) gives −1.6709228199665, against −m(0.8) = −1.6709228199665.</li>
+<li style="margin-left: 0px"><b>Theorem J</b>, 4000 random charts × 5 values of λ = 20 000 pairs. The minimum slack is +1.2·10⁻¹¹, which is ≥ 0. It is attained near the equality case. The maximum error of (J0) is 6·10⁻⁶ (quadrature).</li>
+<li style="margin-left: 0px"><b>Direct minimisation of x</b> (Nelder–Mead, 12 restarts; this does not use Lemma L or (J0)):</li>
+</ul>
+<table style="border-collapse: collapse; width: 100%; font-size: 14px; line-height: 20px">
+<tr><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">shape</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">n, k</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">min x found</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">J threshold</td></tr>
+<tr><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">reciprocal</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">2, 1</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">5.94602 (= Conjecture A value ((√17−1)/2)⁴)</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">4.56164</td></tr>
+<tr><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">reciprocal</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">3, 1</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">8.29686</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">5.56078</td></tr>
+<tr><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">reciprocal</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">4, 1</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">12.09548</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">6.54247</td></tr>
+<tr><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">reciprocal</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">4, 2</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">5.97406</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">4.56164</td></tr>
+<tr><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">reciprocal</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">5, 1</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">16.15461</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">7.51744</td></tr>
+<tr><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">reciprocal</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">6, 1</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">23.28505</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">8.49089</td></tr>
+<tr><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">reciprocal</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">6, 2</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">9.45605</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">5.56078</td></tr>
+<tr><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">reciprocal</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">6, 3</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">6.12565</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">4.56164</td></tr>
+<tr><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">Dimitrov (n + n)</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">1</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">2.43845 (= Conjecture A)</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">x* = 2.32963</td></tr>
+<tr><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">Dimitrov (n + n)</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">2</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">2.44063</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">2.32963</td></tr>
+<tr><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">Dimitrov (n + n)</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">3</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">2.44870</td><td style="border-bottom: 1px solid #d8d6cf; padding: 4px 8px; vertical-align: top">2.32963</td></tr>
+</table>
+<div>  No value falls below the J threshold. This is a local search, so it is supporting evidence only: the proof does not rest on it. At n = 1 and κ = ½ it lands exactly on the Conjecture A value, which is consistent with J being strictly weaker than Conjecture A.</div>
+<ul style="margin: 0; padding-left: 22px">
+<li style="margin-left: 0px">Values are from one clean run (<code style="font-family: 'IBM Plex Mono', monospace; font-size: 0.9em">referee-sn-verify.log</code>). The local searches are random, so repeat runs give slightly different minima, always above the threshold.</li>
+</ul>
+<div style="font-size: 22px; line-height: 30px; font-weight: 600; color: #1b1c20; margin-top: 10px">5. Gaps and repairs, however small</div>
+<div>1. <b>Attribution of Lemma L (the most important one).</b> Credit <code style="font-family: 'IBM Plex Mono', monospace; font-size: 0.9em">LayerCake.observation</code> in the Lean proof. Lemma L is that lemma, stated with the cap M kept general. Credit fedja for the transplant and unimodality idea. Rephrase &quot;New: Theorem J&quot; as &quot;Theorem J: fedja's argument with per-arc maxima. Lemma L is in the public Lean proof; the per-arc application is, as far as we found, new.&quot;</div>
+<div>2. <b>Chart for arbitrary hedgehogs.</b> Cite Eremenko's answer (MO 64099) and a textbook for &quot;every capacity-1 hedgehog is a chart image&quot;. PRELIM's proof sketch is not a reference.</div>
+<div>3. <b>&quot;With all h_k equal this is exactly Dubinin&quot;:</b> true only with N = 2n. Say so. The normalisation n is a free parameter (see Thm J item 5).</div>
+<div>4. <b>Non-units:</b> add the one-line trivial case (§1.1).</div>
+<div>5. <b>Theorem D is superseded by G.</b> The abstract should lead with Theorem R (reciprocal α: 0.378) and G. Theorem D is the hedgehog-only corollary. Otherwise a reader sees three &quot;main results&quot; where there is one idea.</div>
+<div>6. <b>Theorem R's statement and the tables.</b> Theorem R's 0.378072 uses λ ↓ x. The κ table's 0.3794 uses λ scanned. Both are lower bounds, and the table's value is the better one. Do not quote 0.3794 as &quot;proved&quot; without writing out the scan argument.</div>
+<div>7. <b>&quot;Dimitrov's Thm 6 value 0.3466&quot;</b> (FINDINGS F272): Thm 6 covers only reciprocal α <b>without</b> circle roots. For the Salem-like class, the previous record was (log 2)/4. Say so in F272's wording.</div>
+<div>8. <b>Sources SN-ATTEMPT did not read itself.</b> It says so honestly (fedja, Eremenko, LayerCake). This report has now read all three.</div>
+<div>9. <b>&quot;Jensen's formula&quot;</b> is strictly the mean-value property for the zero-free λ − F. This is cosmetic.</div>
+<div>10. <b>Lean claim (§7.3).</b> &quot;Theorem D changes one lemma&quot; is close to right. <code style="font-family: 'IBM Plex Mono', monospace; font-size: 0.9em">observation</code> already has the general M. What would change is the per-arc assembly (<code style="font-family: 'IBM Plex Mono', monospace; font-size: 0.9em">TruncProfile</code>/<code style="font-family: 'IBM Plex Mono', monospace; font-size: 0.9em">Transplant</code>), which I did not read. It is an opinion and should stay labelled as such.</div>
+<div style="font-size: 22px; line-height: 30px; font-weight: 600; color: #1b1c20; margin-top: 10px">6. Novelty (searched, not settled)</div>
+<ul style="margin: 0; padding-left: 22px">
+<li style="margin-left: 0px"><b>No earlier improvement found.</b> A subagent web search (arXiv, journals, MO via the browser) found no improvement of (log 2)/4 since 2019. It also found no bound for reciprocal α with unimodular conjugates beyond Dimitrov's, and no two-length Dubinin or Konyagin–Lev inequality.</li>
+<li style="margin-left: 0px"><b>Closest works:</b></li>
+<li style="margin-left: 16px">Pritsker, JNT 2022: 0.4407, no-circle case only.</li>
+<li style="margin-left: 16px">van Ittersum–Ringeling–Zudilin, &quot;Hedgehogs in Lehmer's problem&quot;, 2022: they remark that Dimitrov's capacity bound is &quot;probably not sharp&quot;, with no proven improvement.</li>
+<li style="margin-left: 16px">Habegger–Schmidt, arXiv 2608.00774: trees; abstract only.</li>
+<li style="margin-left: 16px">Betsakos–Solynin–Vuorinen, 2023: hedgehog condenser capacity; abstract only.</li>
+<li style="margin-left: 0px"><b>Not searched:</b> zbMATH, Google Scholar &quot;cited by&quot; for Dimitrov, Dubinin's 2014 book Ch. 4 (which may contain a hedgehog bound with unequal lengths), and the full texts of the two abstracts-only works above.</li>
+<li style="margin-left: 0px"><b>The risk is real.</b> The idea is a two-line refinement of an argument that is public, praised and formalised. A specialist must be asked before the word &quot;new&quot; is used publicly.</li>
+</ul>
+<div style="font-size: 22px; line-height: 30px; font-weight: 600; color: #1b1c20; margin-top: 10px">7. What I could not check</div>
+<ul style="margin: 0; padding-left: 22px">
+<li style="margin-left: 0px">Dimitrov §5.3–5.6 verbatim. A summary says there is no remark on the constant there.</li>
+<li style="margin-left: 0px">Smyth 1971 in the original. The statement is taken from three consistent restatements.</li>
+<li style="margin-left: 0px">Dubickas's exact statement (form and range of n).</li>
+<li style="margin-left: 0px">Lean files other than <code style="font-family: 'IBM Plex Mono', monospace; font-size: 0.9em">LayerCake.lean</code>. Nothing was built.</li>
+<li style="margin-left: 0px">The chart's converse (every hedgehog is a chart image), beyond the classical citation.</li>
+<li style="margin-left: 0px">Conjecture A and (S_n), which were not refereed here (out of scope).</li>
+</ul>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1000,"height":1600}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

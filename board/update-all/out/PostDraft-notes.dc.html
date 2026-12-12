@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Notes · LinkedIn post draft: the liar paradox in the Mandelbrot set</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;family=Geist+Mono:wght@400;500;600&amp;display=swap">
+<style>
+body{margin:0}
+.n p{margin:0}
+.n a{color:#60a5fa}
+.n ul,.n ol{margin:0;padding-left:18px}
+.n *{max-width:100%}
+
+/* notes style dark-1 */
+.nx, .nx *{scrollbar-color:#3a3a40 #0f0f10}
+.nx a{color:#60a5fa}
+.nx b, .nx strong{color:#f2f2f2}
+.nx code, .nx .mono{color:#f2f2f2}
+</style>
+</helmet>
+<div data-ds="lima-mc-1" data-notes-style="outline: 8px solid #cc0000; outline-offset: -8px; dark-1" class="nx" style="width: 100%; min-height: 1490px; box-sizing: border-box; padding: 24px 28px; background: #0f0f10; font-family: Geist, 'Helvetica Neue', system-ui, sans-serif; color: #b5b5ba; display: flex; flex-direction: column; gap: 20px; background-image: repeating-linear-gradient(135deg, #3a3a40 0 2px, transparent 2px 9px); background-size: 100% 16px; background-repeat: no-repeat; padding-top: 40px; box-shadow: inset 0 0 0 1px #26262a"><div style="font-size: 15px; line-height: 20px; font-weight: 600; color: #ff8a80; background: #141519; border: 2px solid #cc0000; padding: 8px 12px">ARCHIVE · notes for the archived post draft 1</div>
+<div style="display: flex; flex-direction: column; gap: 4px; border-bottom: 1px solid #26262a; padding-bottom: 10px">
+<div style="font-family: 'Geist Mono', monospace; font-size: 12px; line-height: 16px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: #b5b5ba">◀ Notes for the frame on the left</div>
+<div style="font-size: 16px; line-height: 22px; font-weight: 600; color: #f2f2f2">LinkedIn post draft: the liar paradox in the Mandelbrot set</div>
+<div style="font-size: 11px; line-height: 15px; color: #b5b5ba">Explanations moved here from that frame at 19:04 Vilnius time, 8 Dec 2026, so the frame shows only the tool. Nothing was rewritten.</div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="font-size: 11px; line-height: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; font-family: 'Geist Mono', monospace; color: #b5b5ba">What it says</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba"><b style="color: #f2f2f2">WHY THIS DISCOVERY</b><br><span>It is the one a non-specialist can <em>see</em> and a mathematician can check in three lines, and its prior-art status is now known exactly, so the caveat can be precise.</span><br><span>Runners-up: branch points with S₃ monodromy (most likely partly new, but no picture); the winding-collapse theorem in math/O4.md (strongest proof, but negative and abstract); the Lehmer link (a relabelling of known work).</span></div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="font-size: 11px; line-height: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; font-family: 'Geist Mono', monospace; color: #b5b5ba">Sources and method</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba"><b style="color: #f2f2f2">Machine-checked in Lean:</b> lean/GodelMonodromy/ProductLiar.lean, no sorry: conj, two_step, boolean_cycle, even_converge, below_threshold, above_threshold, classical_liar_low/high. Statements: explore/MANDELBROT-LIAR.md, Verdict. Build reported green (exit 0) by the orchestrator; not yet through the frozen-statement and second-kernel checks.</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba"><b style="color: #f2f2f2">Proved on paper:</b> Superattraction at p = 1; truth-teller = z². explore/EXPLORE-1.md §1, MANDELBROT-LIAR.md §1</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba"><b style="color: #f2f2f2">Computed:</b> 200 seeds × 13 values of p; doubling at 1.2496; 20,000-seed count; the whole figure (post/liar-mandelbrot.js).</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba"><b style="color: #f2f2f2">Known mathematics, new words:</b> Grim 1993 (Emphatic Liar), Mar &amp; Grim 1991, textbook z² + c. explore/PRIOR-ART-1.md</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba"><b style="color: #f2f2f2">FILES</b><br><span style="font-family: 'Geist Mono', monospace; font-size: 13px; line-height: 19px; color: #b5b5ba">post/POST-DRAFT-1.md<br>post/ORIGIN.md (how the idea began)<br>post/liar-mandelbrot.js → .png, .svg<br>post/liar-mandelbrot.facts.json</span></div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba"><b style="color: #f2f2f2">THE VISUAL AT FULL SIZE</b> · every pixel computed by post/liar-mandelbrot.js</div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="font-size: 11px; line-height: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; font-family: 'Geist Mono', monospace; color: #b5b5ba">Caveats</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba">nothing on this page is loading or unfinished</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba">for your review only</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba">v3: origin story added (post/ORIGIN.md)</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba">see “What would make it stronger”</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba"><b style="color: #f2f2f2">WEAKEST CLAIM</b><br><span>“What we did not find written down is the arrangement…”</span><br><span>Rests on a non-exhaustive search. The likeliest source, Grim, Mar &amp; St Denis, <em>The Philosophical Computer</em> (1998), chapter “The Chaotic and Logistic Liars”, was not read.</span></div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba"><b style="color: #f2f2f2">WHAT WOULD MAKE IT STRONGER</b><br><ol><li>Read the 1998 chapter; keep or drop the “not found written down” line.</li><li>Run ProductLiar.lean through the project’s verification standard (statement frozen by someone else, second kernel), so “machine-checked” means the full check.</li><li>A real expert’s caveat, asked for and quoted with permission, instead of only our own.</li><li>Fill in the cost from real records.</li><li>Swap the headline when a newer result beats it: the in-range branch point (“truth dies at a branch point”, a = 8/9) is next in line.</li></div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="font-size: 11px; line-height: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; font-family: 'Geist Mono', monospace; color: #b5b5ba">Links</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba"><span style="font-size: 15px; line-height: 21px">▶ Presentation: <a href="https://claude.ai/artifact/4HGVJrApRp8up4vDSGpw6K" target="_blank" rel="noopener" style="color: #60a5fa; font-weight: 600">The liar in the Mandelbrot set</a> <span style="font-size: 12px; color: #b5b5ba">(slides; still being finished)</span></span></div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":440,"height":1490}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

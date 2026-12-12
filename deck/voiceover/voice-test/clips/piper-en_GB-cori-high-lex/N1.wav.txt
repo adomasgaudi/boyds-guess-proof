@@ -1,0 +1,1 @@
+f maps the integers, said, to the complex numbers, c, f composed with g, n factorial, and choose k.

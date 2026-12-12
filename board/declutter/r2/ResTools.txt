@@ -1,0 +1,50 @@
+[218] Updated 18:33 Vilnius time, 8 Dec 2026 · from research/TOOLS.md (16:31); project state from tooling/ADOPTION.md (17:00), lean/RUNLOG.md (17:56), dimitrov/STATUS.md (16:51), explore/WEYL-FEASIBILITY.md (17:07) · notes ▶
+[24] RESEARCH REPORT · 3 of 3
+[66] Lean + Mathlib + frontier agents · project state beats more agents
+[13] WHO USES WHAT
+[31] practitioner reportvendor claim
+[105] Anthropic · FLT (Sep 2026)Dozens of Claude agents, Prove2Me statement graph; Buzzard reran the comparator
+[77] Lean FRO · verified kernelscon-leche and others ship in lake check --paranoid
+[82] Erdős-problem communityGPT-5.2 Pro for the argument → Aristotle for the Lean proof
+[77] Google DeepMindAgents under Lean compiler feedback; 9/353 open Erdős problems
+[97] Research harnessesLeanMarathon, Paper2Lean, Numina Fuse: construct / audit / prove / repair roles
+[74] Terence TaoChatGPT for code, search, testing ideas; Lean to keep AI honest
+[81] Harmonic · AristotleFills sorrys, autoformalizes; most formalized Erdős solutions
+[82] Math, Inc. · GaussStrong PNT, sphere packing; needs human scaffolding; closed beta
+[51] Axiom · AxiomProverCloud Lean infrastructure (AXLE)
+[69] VERIFICATION LADDER · Lean v4.36.0 · right: where this project stands
+[44] lake buildmisses a sorry inside a dependency
+[4] done
+[11] every build
+[52] #print axioms⊆ propext, Classical.choice, Quot.sound
+[4] done
+[21] 29 declarations clean
+[39] lean4checker --freshreplays the .oleans
+[7] not run
+[30] not run (lake check covers it)
+[45] lake checkreplays everything in Lean's kernel
+[4] done
+[24] PASS, 49 min, no sandbox
+[73] lake check --paranoidfive kernels · rechecks the proof, not the statement
+[7] pending
+[25] run logged, no result yet
+[73] lake comparator + Challenge filegold standard · catches a wrong statement
+[4] done
+[55] PASS 13/13, no sandbox; a changed statement is rejected
+[66] THIS PROJECT VS BEST PRACTICE · bar = size of the gap that is left
+[56] Agent ↔ Lean feedbacklean-lsp-mcp still waits on your OK
+[133] Statement author ≠ proverstatements frozen and hash-checked, but written after the proofs by the prover; your 10-minute audit pending
+[78] Verification ladderall passes so far are no-sandbox; --paranoid result missing
+[82] Lehmer Lean filechecks on its own, but not frozen or imported by the Lean root yet
+[111] BlueprintSTATEMENTS.md links each Lean name to its paper section; no full blueprint (not worth it at 556 lines)
+[66] Project statedone: STATEMENTS.md graph, 29 declarations, generated
+[53] Known vs new splitdone: a Side column + lean/GUIDE.md
+[19] native_decidebanned
+[29] TWO OUTSIDE TARGETS THAT DIED
+[152] dropped 16:51First Lean proof of Dimitrov's theoremAlready solved on lean-eval, accepted 2026-09-19 (results file). Its *constant* became our live lead.
+[160] dropped 17:07Annals Weyl bound from the machine-checked GRHThe hard step is already public (rh-implies-lindelof, grh-lean): about a page of glue, no news value.
+[51] WAITING ON YOU · decisions from tooling/ADOPTION.md
+[108] 1Read the frozen statements and definitions (lean/Challenge/, Defs/)≈ 10 min; closes the author ≠ prover gap
+[85] 2Allow lean-lsp-mcpbiggest proving speed-up; installs uv; search queries leave the PC
+[69] 3WSL + bubblewrap for sandboxed checksadmin rights, ≈ 11 GB, ≈ 25 min
+[61] 4lean4-skills, external proverslow value now; not recommended

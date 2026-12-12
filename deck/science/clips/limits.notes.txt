@@ -1,0 +1,1 @@
+The limits. Anthropic says the plugins do not work in Claude Code yet, and our test agreed. Its documentation names no Lean, no theorem proving and no arXiv, and its connectors are biomedical. It is a beta, and Claude can make mistakes. So it is a possible helper for numbers, papers and figures, not a replacement for Lean or for our agents.

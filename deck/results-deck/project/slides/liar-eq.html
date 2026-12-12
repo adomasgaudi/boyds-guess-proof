@@ -1,0 +1,24 @@
+<section id="liar-eq" data-transition="fade">
+<p class="eyebrow">SETTING · 2</p>
+<h2>Self-reference turns a sentence into an equation</h2>
+<div class="col rise" style="gap:28px;">
+<p class="stmt"><b>Diagonal lemma</b> (Gödel numbering ⌜A⌝): for every F there is s with s ≡ F(⌜s⌝). <b>Transparent</b> truth: v(T⌜A⌝) = v(A). So a self-referring sentence’s value solves an equation.</p>
+<div class="row" style="align-items:stretch; gap:20px;">
+<div class="card" style="flex:1;"><p class="k">THE LIAR</p><h3>λ says “λ is not true”</h3><p class="t">λ ≡ ¬T⌜λ⌝</p></div>
+<x-shape kind="arrow-right" style="background:#c4c2bb; width:64px; height:32px; align-self:center;"></x-shape>
+<div class="card" style="flex:1;"><p class="k">EQUATION</p><h3>x = ¬x</h3><p class="t">value equals its negation</p></div>
+<x-shape kind="arrow-right" style="background:#c4c2bb; width:64px; height:32px; align-self:center;"></x-shape>
+<div class="card" style="flex:1; border-color:#d55e00;"><p class="k">IN {true, false}</p><h3>no solution</h3><p class="t">the paradox</p></div>
+</div>
+<div class="row" style="align-items:stretch; gap:20px;">
+<div class="card" style="flex:1;"><p class="k">THE TRUTH-TELLER</p><h3>τ says “τ is true”</h3><p class="t">τ ≡ T⌜τ⌝</p></div>
+<x-shape kind="arrow-right" style="background:#c4c2bb; width:64px; height:32px; align-self:center;"></x-shape>
+<div class="card" style="flex:1;"><p class="k">EQUATION</p><h3>x = x</h3><p class="t">nothing pins it down</p></div>
+<x-shape kind="arrow-right" style="background:#c4c2bb; width:64px; height:32px; align-self:center;"></x-shape>
+<div class="card" style="flex:1; border-color:#0072b2;"><p class="k">ANY VALUE</p><h3>every x works</h3><p class="t">underdetermined</p></div>
+</div>
+</div>
+<div class="foot"><p>Source: math/CORE.md §1.1, §1.3</p></div>
+<img class="vo" src="/_blob/21c1b316878eeb04a4b32a4d5e5a7135" data-video="/_blob/01ed111b37f2bbdf400d5f75df4f018b" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+<aside>Gödel gave every sentence a code number. The diagonal lemma then builds a sentence that talks about its own code. The name comes from Cantor's diagonal argument. Add a truth predicate that is transparent: saying a sentence is true has the same value as the sentence. Then each self-referring sentence becomes an equation for its own value. The liar has no solution among true and false. The truth-teller has every value.</aside>
+</section>

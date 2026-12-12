@@ -1,0 +1,11 @@
+import { createRequire } from "node:module"; import { join } from "node:path"; import { homedir } from "node:os";
+const R = createRequire(join(homedir(), ".claude/voice-tools/sre/package.json"));
+const { mathjax } = R("mathjax-full/js/mathjax.js"); const { TeX } = R("mathjax-full/js/input/tex.js");
+const { AllPackages } = R("mathjax-full/js/input/tex/AllPackages.js"); const { liteAdaptor } = R("mathjax-full/js/adaptors/liteAdaptor.js");
+const { RegisterHTMLHandler } = R("mathjax-full/js/handlers/html.js"); const { SerializedMmlVisitor } = R("mathjax-full/js/core/MmlTree/SerializedMmlVisitor.js");
+const ad = liteAdaptor(); RegisterHTMLHandler(ad); const doc = mathjax.document("", { InputJax: new TeX({ packages: AllPackages.filter((p) => p !== "bussproofs") }) });
+const vis = new SerializedMmlVisitor(); const toMml = (t) => vis.visitTree(doc.convert(t, { display: false }));
+const sre = R("speech-rule-engine");
+const [style, ...tests] = process.argv.slice(2);
+await sre.setupEngine({ domain: "clearspeak", style, locale: "en", markup: "ssml", rate: "100" }); await sre.engineReady();
+for (const t of tests) console.log(t, "\n  ", sre.toSpeech(toMml(t)).replace(/<\?xml.*?<prosody rate="100%">/,"").replace(/<\/prosody><\/speak>/,""));

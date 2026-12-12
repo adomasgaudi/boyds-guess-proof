@@ -1,0 +1,42 @@
+HDR d=28 B=2.1 units=1 K=84 prefix=5
+SUB -27 DONE nodes=1 leaves=0 cyc=0 surv=0
+SUB -25 DONE nodes=35 leaves=0 cyc=0 surv=0
+SUB -23 DONE nodes=329 leaves=1 cyc=1 surv=0
+SUB -21 DONE nodes=2476 leaves=3 cyc=3 surv=0
+SUB -19 DONE nodes=15311 leaves=10 cyc=10 surv=0
+SUB -17 DONE nodes=78572 leaves=26 cyc=26 surv=0
+SUB -15 DONE nodes=335694 leaves=64 cyc=64 surv=0
+SUB -13 DONE nodes=1201481 leaves=142 cyc=142 surv=0
+SUB -11 DONE nodes=3616061 leaves=300 cyc=300 surv=0
+SUB -9 DONE nodes=9146150 leaves=573 cyc=573 surv=0
+SUB -7 DONE nodes=19462365 leaves=986 cyc=986 surv=0
+P -5 15 -30 45 -51 46 -35 30 -35 46 -51 45 -30 15 -5 1 0 -1 5 -15 30 -45 51 -45 30 -15 5 -1
+P -5 15 -30 45 -51 44 -25 0 25 -44 51 -45 30 -15 5 -1 0 1 -5 15 -30 45 -51 45 -30 15 -5 1
+SUB -5 DONE nodes=34875467 leaves=1463 cyc=1461 surv=2
+P -5 14 -27 39 -44 40 -32 28 -32 40 -44 39 -27 14 -5 1 0 -1 5 -14 27 -39 44 -39 27 -14 5 -1
+P -5 14 -27 39 -44 38 -22 0 22 -38 44 -39 27 -14 5 -1 0 1 -5 14 -27 39 -44 39 -27 14 -5 1
+SUB -3 DONE nodes=52708794 leaves=1876 cyc=1874 surv=2
+P -5 13 -21 22 -15 10 -18 35 -44 35 -18 10 -15 22 -20 8 8 -20 22 -14 5 -5 14 -22 21 -13 5 -1
+P -5 13 -22 26 -20 3 21 -43 52 -43 21 3 -20 26 -23 18 -18 23 -26 21 -8 -8 21 -26 22 -13 5 -1
+P -5 13 -22 26 -24 23 -31 45 -52 45 -31 23 -24 26 -21 8 8 -21 26 -23 18 -18 23 -26 22 -13 5 -1
+P -5 13 -23 31 -34 32 -28 26 -28 32 -34 31 -23 13 -5 1 0 -1 5 -13 23 -31 34 -31 23 -13 5 -1
+P -5 13 -23 31 -34 30 -18 0 18 -30 34 -31 23 -13 5 -1 0 1 -5 13 -23 31 -34 31 -23 13 -5 1
+P -5 13 -24 34 -38 35 -29 26 -29 35 -38 34 -24 13 -5 1 0 -1 5 -13 24 -34 38 -34 24 -13 5 -1
+P -5 13 -24 34 -38 33 -19 0 19 -33 38 -34 24 -13 5 -1 0 1 -5 13 -24 34 -38 34 -24 13 -5 1
+SUB -1 DONE nodes=67296588 leaves=2198 cyc=2191 surv=7
+SUB 1 PENDING
+SUB 3 PENDING
+SUB 5 PENDING
+SUB 7 PENDING
+SUB 9 PENDING
+SUB 11 PENDING
+SUB 13 PENDING
+SUB 15 PENDING
+SUB 17 PENDING
+SUB 19 PENDING
+SUB 21 PENDING
+SUB 23 PENDING
+SUB 25 PENDING
+SUB 27 PENDING
+SUB 29 PENDING
+END status=SPLIT nodes=188739325 leaves=7642 cyc=7631 surv=11 maxslack=1.66e-08 maxel=2.09e-11 time=45.01

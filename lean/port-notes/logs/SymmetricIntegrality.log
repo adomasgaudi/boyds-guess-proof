@@ -1,0 +1,15 @@
+⚠ [3246/3247] Built Vendor.MlgrahamDimitrov.SymmetricIntegrality (7.4s)
+warning: Vendor\MlgrahamDimitrov\SymmetricIntegrality.lean: imports `Mathlib.RingTheory.MvPolynomial.Symmetric.FundamentalTheorem` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Vendor\MlgrahamDimitrov\SymmetricIntegrality.lean: imports `Mathlib.RingTheory.Polynomial.Vieta` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Vendor\MlgrahamDimitrov\SymmetricIntegrality.lean: imports `Mathlib.Algebra.Polynomial.Lifts` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Vendor/MlgrahamDimitrov/SymmetricIntegrality.lean:49:0: automatically included section variable(s) unused in theorem `Submission.IsSymmetric.aeval_X_pow`:
+  [Fintype σ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype σ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3247/3247] Ran Vendor.MlgrahamDimitrov.SymmetricIntegrality:irArts
+warning: Vendor\MlgrahamDimitrov\SymmetricIntegrality.lean: imports `Mathlib.RingTheory.MvPolynomial.Symmetric.FundamentalTheorem` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Vendor\MlgrahamDimitrov\SymmetricIntegrality.lean: imports `Mathlib.RingTheory.Polynomial.Vieta` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Vendor\MlgrahamDimitrov\SymmetricIntegrality.lean: imports `Mathlib.Algebra.Polynomial.Lifts` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (3247 jobs).

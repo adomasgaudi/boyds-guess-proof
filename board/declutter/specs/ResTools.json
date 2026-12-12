@@ -1,0 +1,27 @@
+{
+ "for": "ResTools.dc.html",
+ "forTitle": "RESEARCH REPORT · 3 of 3 · Agentic math tools",
+ "moved": "18:49",
+ "height": 630,
+ "sections": [
+  {
+   "h": "What it says",
+   "items": [
+    "The common failure is a wrong statement, not a false proof. Most of the checking stack is now adopted here.",
+    "<b>Lesson, now a rule:</b> before proposing any benchmark target, check <a href=\"https://github.com/leanprover/lean-eval-submissions\" target=\"_blank\" rel=\"noopener\" style=\"color: #0b4a86; text-decoration: underline; text-underline-offset: 2px\">lean-eval-submissions</a> <span style=\"font-family: 'IBM Plex Mono', monospace; font-size: 0.9em\">results/&lt;login&gt;.json</span> and the GRH-consequence trackers."
+   ]
+  },
+  {
+   "h": "How to read it",
+   "items": [
+    "Bar length = what it catches ([Lean reference](https://lean-lang.org/doc/reference/latest/ValidatingProofs/))."
+   ]
+  },
+  {
+   "h": "Caveats",
+   "items": [
+    "\"No sandbox\": the sandbox needs Linux; this PC has no WSL, so every pass here is the weaker one (`lean/RUNLOG.md`)."
+   ]
+  }
+ ]
+}

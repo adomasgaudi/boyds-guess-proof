@@ -1,0 +1,341 @@
+{
+ "scenes": [
+  {
+   "id": "s01",
+   "start": 0
+  },
+  {
+   "id": "s02",
+   "start": 29.35
+  },
+  {
+   "id": "s03",
+   "start": 63.745
+  },
+  {
+   "id": "s04",
+   "start": 125.962
+  },
+  {
+   "id": "s05",
+   "start": 166.993
+  },
+  {
+   "id": "s06",
+   "start": 206.453
+  },
+  {
+   "id": "s07",
+   "start": 234.78
+  },
+  {
+   "id": "s08",
+   "start": 278.683
+  },
+  {
+   "id": "s09",
+   "start": 327.017
+  },
+  {
+   "id": "end",
+   "start": 347.001
+  }
+ ],
+ "lines": [
+  {
+   "scene": "s01",
+   "start": 1,
+   "end": 7.592,
+   "cap": "dots"
+  },
+  {
+   "scene": "s01",
+   "start": 8.292,
+   "end": 15.587,
+   "cap": "channels"
+  },
+  {
+   "scene": "s01",
+   "start": 16.287,
+   "end": 19.144,
+   "cap": "ours"
+  },
+  {
+   "scene": "s01",
+   "start": 19.844,
+   "end": 23.902,
+   "cap": "guess"
+  },
+  {
+   "scene": "s01",
+   "start": 24.602,
+   "end": 28.45,
+   "cap": "options"
+  },
+  {
+   "scene": "s02",
+   "start": 30.25,
+   "end": 37.135,
+   "cap": "scale"
+  },
+  {
+   "scene": "s02",
+   "start": 37.835,
+   "end": 42.579,
+   "cap": "theirs"
+  },
+  {
+   "scene": "s02",
+   "start": 43.279,
+   "end": 46.109,
+   "cap": "ours"
+  },
+  {
+   "scene": "s02",
+   "start": 46.809,
+   "end": 50.913,
+   "cap": "none"
+  },
+  {
+   "scene": "s02",
+   "start": 51.613,
+   "end": 62.845,
+   "cap": "caveat"
+  },
+  {
+   "scene": "s03",
+   "start": 64.645,
+   "end": 67.909,
+   "cap": "q"
+  },
+  {
+   "scene": "s03",
+   "start": 68.609,
+   "end": 78.253,
+   "cap": "grade"
+  },
+  {
+   "scene": "s03",
+   "start": 78.953,
+   "end": 83.011,
+   "cap": "bars"
+  },
+  {
+   "scene": "s03",
+   "start": 83.711,
+   "end": 88.483,
+   "cap": "sent"
+  },
+  {
+   "scene": "s03",
+   "start": 89.183,
+   "end": 95.341,
+   "cap": "no"
+  },
+  {
+   "scene": "s03",
+   "start": 96.041,
+   "end": 105.407,
+   "cap": "why"
+  },
+  {
+   "scene": "s03",
+   "start": 106.107,
+   "end": 125.062,
+   "cap": "muller"
+  },
+  {
+   "scene": "s04",
+   "start": 126.862,
+   "end": 128.973,
+   "cap": "q"
+  },
+  {
+   "scene": "s04",
+   "start": 129.673,
+   "end": 137.876,
+   "cap": "wpm"
+  },
+  {
+   "scene": "s04",
+   "start": 138.576,
+   "end": 142.419,
+   "cap": "mp"
+  },
+  {
+   "scene": "s04",
+   "start": 143.119,
+   "end": 151.803,
+   "cap": "why"
+  },
+  {
+   "scene": "s04",
+   "start": 152.503,
+   "end": 166.093,
+   "cap": "guo"
+  },
+  {
+   "scene": "s05",
+   "start": 167.893,
+   "end": 171.093,
+   "cap": "q"
+  },
+  {
+   "scene": "s05",
+   "start": 171.793,
+   "end": 177.157,
+   "cap": "you"
+  },
+  {
+   "scene": "s05",
+   "start": 177.857,
+   "end": 183.993,
+   "cap": "rate"
+  },
+  {
+   "scene": "s05",
+   "start": 184.693,
+   "end": 194.692,
+   "cap": "person"
+  },
+  {
+   "scene": "s05",
+   "start": 195.392,
+   "end": 200.323,
+   "cap": "but"
+  },
+  {
+   "scene": "s05",
+   "start": 201.023,
+   "end": 205.553,
+   "cap": "pic"
+  },
+  {
+   "scene": "s06",
+   "start": 207.353,
+   "end": 211.605,
+   "cap": "q"
+  },
+  {
+   "scene": "s06",
+   "start": 212.305,
+   "end": 218.309,
+   "cap": "steps"
+  },
+  {
+   "scene": "s06",
+   "start": 219.009,
+   "end": 225.89,
+   "cap": "grids"
+  },
+  {
+   "scene": "s06",
+   "start": 226.59,
+   "end": 233.88,
+   "cap": "match"
+  },
+  {
+   "scene": "s07",
+   "start": 235.68,
+   "end": 239.486,
+   "cap": "q"
+  },
+  {
+   "scene": "s07",
+   "start": 240.186,
+   "end": 250.2,
+   "cap": "count"
+  },
+  {
+   "scene": "s07",
+   "start": 250.9,
+   "end": 255.275,
+   "cap": "mp"
+  },
+  {
+   "scene": "s07",
+   "start": 255.975,
+   "end": 259.886,
+   "cap": "ours"
+  },
+  {
+   "scene": "s07",
+   "start": 260.586,
+   "end": 268.436,
+   "cap": "times"
+  },
+  {
+   "scene": "s07",
+   "start": 269.136,
+   "end": 277.783,
+   "cap": "bad"
+  },
+  {
+   "scene": "s08",
+   "start": 279.583,
+   "end": 282.639,
+   "cap": "turn"
+  },
+  {
+   "scene": "s08",
+   "start": 283.339,
+   "end": 287.911,
+   "cap": "cloud"
+  },
+  {
+   "scene": "s08",
+   "start": 288.611,
+   "end": 299.132,
+   "cap": "what"
+  },
+  {
+   "scene": "s08",
+   "start": 299.832,
+   "end": 304.181,
+   "cap": "holes"
+  },
+  {
+   "scene": "s08",
+   "start": 304.881,
+   "end": 311.817,
+   "cap": "score"
+  },
+  {
+   "scene": "s08",
+   "start": 312.517,
+   "end": 319.92,
+   "cap": "fix"
+  },
+  {
+   "scene": "s08",
+   "start": 320.62,
+   "end": 326.117,
+   "cap": "so"
+  },
+  {
+   "scene": "s09",
+   "start": 327.917,
+   "end": 329.437,
+   "cap": "back"
+  },
+  {
+   "scene": "s09",
+   "start": 330.137,
+   "end": 335.013,
+   "cap": "x"
+  },
+  {
+   "scene": "s09",
+   "start": 335.713,
+   "end": 342.366,
+   "cap": "answer"
+  },
+  {
+   "scene": "s09",
+   "start": 343.066,
+   "end": 346.701,
+   "cap": "end"
+  }
+ ],
+ "total": 354.701
+}

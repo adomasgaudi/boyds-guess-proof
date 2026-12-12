@@ -1,0 +1,1 @@
+Past the threshold, start right next to the consistent value. The cobweb now spirals outward and lands on a square. A square means the value alternates between a low degree and a high degree, each mapping to the other. It is the liar's old pattern, false then true, now with degrees. Both values are the roots of another quadratic, given on the slide.

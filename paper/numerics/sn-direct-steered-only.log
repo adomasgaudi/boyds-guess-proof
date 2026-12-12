@@ -1,0 +1,25 @@
+# self-tests
+regular 2-gon, unit weights: arc maxima 2.000000000000, 2.000000000000 ... (exact 2)
+regular 4-gon, unit weights: arc maxima 2.000000000000, 2.000000000000 ... (exact 2)
+regular 10-gon, unit weights: arc maxima 2.000000000000, 2.000000000000 ... (exact 2)
+single point, weight 2: max H = 4.000000000000 (exact 4: the segment of capacity 1 has length 4)
+
+# minimise F = M_(1) + M_(n+1) over all configurations of 2n weighted points (F < 4 would refute Conjecture A)
+n  starts  min F found          min F - 4      weights at the minimiser (sorted)
+
+# steered search at fixed length ratio beta = M_(n+1)/M_(1) (penalty 50 (log ratio - log beta)^2)
+n  beta    starts  min true F found    min F - 4   ratio reached
+2  0.1000      10  4.000231236213     2.31e-4   0.1000
+2  0.4000      10  4.000021442196     2.14e-5   0.4000
+2  0.6404      10  4.000087036582     8.70e-5   0.6403
+2  0.9000      10  4.000042037692     4.20e-5   0.8996
+3  0.1000      10  4.058696249831     5.87e-2   0.1000
+3  0.4000      10  4.026869893512     2.69e-2   0.4002
+3  0.6404      10  4.016211423177     1.62e-2   0.6406
+3  0.9000      10  4.015730693964     1.57e-2   0.9005
+
+smallest value of F - 4 found over all searches: 2.144e-5  (no counterexample)
+
+# constants: t* = (sqrt17-1)/2 = 1.5615528128, t*^2 + t* = 4.000000000000
+(log 2)/4 = 0.1732867951;  (1/2) log t* = 0.2228403595;  ratio 1.285963
+log t* = 0.4456807190;  (1/2) log(1+sqrt2) = 0.4406867935;  log theta0 = 0.2811995743

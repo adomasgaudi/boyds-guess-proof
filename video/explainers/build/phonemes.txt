@@ -1,0 +1,18 @@
+hook.0	8.79s	wiː hæd ɐn ˌeɪˈaɪ dɹˈæft fˈɪftiːn mˈæθs ɛksplˈeɪnɚz, ɐ sɪnθˈɛɾɪk vˈɔɪs ɹˈiːd ðˌɛm, ænd ðˈɛn wiː skˈoːɹd ðˌɛm ɐɡˈɛnst twˈɛntisˈɪks ʌvðə bˈɛst ɛksplˈeɪnɚz ˌɔn juː tˈuːb.
+hook.1	9.65s	juːd ɛkspˈɛkt ðə jˈuːʒuːəl ˌeɪˈaɪ tˈɛlz tə ɡˈɪv aʊɚz ɐwˈeɪ, ðə dɹəmˈæɾɪk fɹˈæɡmənts ænd ðɪ ɪtsnˌɑːtðɪsɪtsðˈæt, bˌʌt ðeɪ dˈoʊnt: aʊɚz jˈuːs ðˌɛm ɐbˌaʊt æz ˈɔfən æz ðə tʃˈænəlz dˈuː.
+hook.2	3.40s	sˌoʊ wʌt dˈʌz ɡˈɪv ðˌɛm ɐwˈeɪ? tˈeɪk ɐ ɡˈɛs bᵻfˌoːɹ ðə θɹˈɛdz lˈaɪt ˈʌp.
+hard.0	11.06s	juːd pɹˈɑːbəbli ɡˈɛs ðæt aʊɚz wɜː tˈuː dˈɪfɪkəlt, bˌʌt ðeɪɚɹ ˈæktʃuːəli ˈiːziɚ tə ɹˈiːd, æɾ ɐbˌaʊt ɡɹˈeɪd sˈɪks ɐɡˈɛnst ðə tʃˈænəlz ɡɹˈeɪd ˈeɪt, bɪkˈʌz wiːd tʃˈɑːpt ˈɛvɹɪθˌɪŋ ˌɪntʊ ʃˈɔːɹt, flˈæt sˈɛntənsᵻz.
+you.0	6.84s	hˈɪɹz wʌt ɡˈɪvz ðˌɛm ɐwˈeɪ. ˈiːtʃ θɹˈɛd ɪz wˈʌn vˈɪdɪoʊz tɹˈænskɹɪpt fɹʌm stˈɑːɹt tə fˈɪnɪʃ, ænd wiːv lˈɪt ˌʌp ˈɛvɹi tˈaɪm ɪt sˈɛz juː.
+you.1	8.56s	ðə tʃˈænəlz sˈeɪ juː ɐbˌaʊt θˈɜːtiːn tˈaɪmz ɪn ˈɛvɹi θˈaʊzənd wˈɜːdz, wˌaɪl aʊɚz sˈeɪ ɪɾ ɐbˌaʊt wˈʌns, sˌoʊ ˌaʊɚ vˈɪdɪoʊz wɜːɹ ɛksplˈeɪnɪŋ θˈɪŋz tə nˈoʊbɑːdi ɪn pɚtˈɪkjʊlɚ.
+you.2	8.76s	sˈaɪəns klˈɪk ɪz ðɪ ɛksˈɛpʃən: ɪt hˈɑːɹdli ˈɛvɚ sˈɛz juː, ænd θɹˈiː ʌv ɪts fˈoːɹ vˈɪdɪoʊz stˈɪl skˈoːɹ wˈɛl, bɪkˈʌz ðɛɹ ðɪ ˌænɪmˈeɪʃən kˈæɹiz ðə hˈoʊl ˈɑːɹɡjuːmənt.
+me.0	9.54s	nˈaʊ lˈaɪt ˈʌp aɪ ænd wiː, ðə wˈɜːdz əvə pˈɜːsən hˌuːz ˈæktʃuːəli ðˈɛɹ, ænd ðə θɹˈɛdz splˈɪt klˈiːnli: ˈɛvɹi wˈʌn ʌvðə twˈɛntisˈɪks tʃˈænəl vˈɪdɪoʊz sˈɪts əbˌʌv ˈɛvɹi wˈʌn ʌv aʊɚz.
+pair.0	4.98s	juː kæn hˈɪɹ ɪɾ ɪn ɐ sˈɪŋɡəl lˈaɪn. vˌɛɹɪtˈeɪsiəm sˈɛz: oʊkˈeɪ, wɪɹ ɡˌənə ɐplˈaɪ tˈuː ɹˈuːlz.
+pair.1	2.78s	wˈʌn ʌv aʊɚz sˈɛz: tˈeɪk ɐn ᵻkwˈeɪʒən wɪð hˈoʊl nˈʌmbɚz.
+why.0	9.42s	ðæt mˈæɾɚz, bɪkˈʌz stˈʌdiz ʌv lˈɜːnɪŋ kˈiːp fˈaɪndɪŋ ðæt pˈiːpəl lˈɜːn mˈoːɹ fɹʌm ɐn ɛksplɐnˈeɪʃən ðæt spˈiːks tə ðˌɛm dᵻɹˈɛktli, ɪspˈɛʃəli wɛn ðeɪ hæv tə jˈuːz ɪɾ ˌɔn sˈʌmθɪŋ nˈuː.
+cloud.0	9.41s	ænd ɪɾ ˌɪzənt ðæt wiː kˈænt mˌeɪk ɐ pˈɪktʃɚ. ðˈɪswˌʌn, fɹʌm wˈʌn ʌv ˌaʊɚ vˈɪdɪoʊz, plˈɑːts mˈoːɹ ðɐn hˈæf ɐ mˈɪliən ɹˈuːts, ænd ɪts pˈɪktʃɚz skˈoːɹ æz hˈaɪ æz ˈɛnɪθˌɪŋ mˈɪnɪt fˈɪzɪks mˈeɪd.
+cloud.1	4.70s	jˈɛt ðə hˈoʊl vˈɪdɪoʊ skˈoːɹd tˈuː ænd ɐ kwˈɔːɹɾɚɹ ˌaʊɾəv fˈaɪv, ænd nˈoʊbɑːdi ɪn ɪt tˈɔːks tə juː.
+score.0	8.79s	wˈʌn kˈævɪˌɑːt mˈæɾɚz hˈɪɹ: ɐn ˌeɪˈaɪ skˈoːɹd ˈɔːl fˈɔːɹɾiwˌʌn, fɹʌm tɹˈænskɹɪpts, sˌoʊ tɹˈiːt ˌɛni wˈʌnpˈɔɪnt ɡˈæp æz nˈɔɪz. ðɪs ɡˈæp ɪz nˌɪɹli tˈuː pˈɔɪnts.
+score.1	12.18s	ðˈɛn wiː ɹᵻbˈɪlt wˈʌn ʌv aʊɚz, wɪð ɐ ɹˈiːəl kwˈɛstʃən ˌʌp fɹˈʌnt, pˈɪktʃɚz ðæt mˈuːv wɪððə wˈɜːdz ænd ɐn ˈɛndɪŋ ðæt ˈænsɚz ɪt, ænd ɐ sˈɛpɹət ˌeɪˈaɪ ɹᵻvjˈuːɚ skˈoːɹd ɪt θɹˈiː pˈɔɪnt sˈɪks fˈaɪv, lˈɛvəl wɪððə tʃˈænəlz mˈiːdiːən.
+score.2	7.62s	ɪt stˈɪl hˈɑːɹdli sˈɛz aɪ ɔːɹ wiː, wˌɪtʃ tˈɛlz juː ðoʊz wˈɜːdz ɑːɹ ɐ sˈɪmptəm: wˌʌt tʃˈeɪndʒd ɪz ðæt ˈɛvɹi sˈiːn wʌz bˈɪlt fɔːɹ sˈʌmwʌn wˈɑːtʃɪŋ.
+self.0	5.53s	ðɪs skɹˈɪpt wʌz dɹˈæftᵻd baɪ ɐn ˌeɪˈaɪ tˈuː. ðə dˈɪfɹəns ɪz ðæt ðɪs tˈaɪm ɪt wʌz tˈoʊld hˌuː ɪts tˈɔːkɪŋ tuː.
+self.1	0.76s	ænd ðˈæts juː.

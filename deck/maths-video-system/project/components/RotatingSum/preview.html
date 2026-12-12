@@ -1,0 +1,45 @@
+<!-- @dsCard group="Functions" height=320 subtitle="Three linked panels: the sum in the plane, the formula, the output against the swept input" -->
+<div class="mv-stage" id="s">
+  <svg viewBox="0 0 960 540" role="img" aria-label="Sum of unit vectors e to the i two pi p alpha over primes p below N, drawn tip to tail, with the size of the sum plotted against alpha">
+    <rect x="30" y="30" width="460" height="460" rx="2" class="mv-panel"/>
+    <path d="M30 260H490M260 30V490" class="mv-axis"/>
+    <g id="arrows"></g>
+    <circle id="end" r="5" fill="var(--chalk)"/>
+    <text x="520" y="70" font-size="26" class="mv-chalk"><tspan class="mv-i">S</tspan>(<tspan class="mv-p mv-i">α</tspan>, <tspan class="mv-i mv-in">N</tspan>) = Σ<tspan dy="8" font-size="15"><tspan class="mv-i">p</tspan> &lt; <tspan class="mv-i mv-in">N</tspan></tspan><tspan dy="-8"> </tspan><tspan class="mv-i">e</tspan><tspan dy="-12" font-size="17"><tspan class="mv-i">i</tspan>2π<tspan class="mv-i">p</tspan><tspan class="mv-p mv-i">α</tspan></tspan></text>
+    <text x="520" y="125" font-size="26" class="mv-chalk"><tspan class="mv-i mv-in">N</tspan> = <tspan id="nv" class="mv-in">11</tspan></text>
+    <g id="nbtn" font-size="15" style="cursor:pointer">
+      <rect x="660" y="104" width="70" height="28" rx="4" fill="none" stroke="var(--axis)" data-n="11"/><text x="695" y="123" text-anchor="middle" class="mv-chalk2" data-n="11" pointer-events="none">N = 11</text>
+      <rect x="740" y="104" width="70" height="28" rx="4" fill="none" stroke="var(--axis)" data-n="99"/><text x="775" y="123" text-anchor="middle" class="mv-chalk2" data-n="99" pointer-events="none">N = 99</text>
+    </g>
+    <rect x="520" y="300" width="410" height="170" rx="2" class="mv-panel"/>
+    <path id="mag" class="mv-curve" d=""/>
+    <line id="cur" y1="300" y2="470" stroke="var(--param)" stroke-width="1.5"/>
+    <text x="520" y="292" font-size="16" class="mv-chalk2">|<tspan class="mv-i">S</tspan>|</text>
+    <text x="725" y="494" text-anchor="middle" font-size="18" class="mv-p mv-i">α</text>
+    <text x="520" y="494" font-size="13" class="mv-chalk2">0</text><text x="930" y="494" text-anchor="end" font-size="13" class="mv-chalk2">1</text>
+    <g font-size="13" class="mv-chalk2"><text x="588" y="316">1/6</text><text x="657" y="316">1/3</text><text x="725" y="316">1/2</text></g>
+    <text x="24" y="520" font-size="13" class="mv-chalk2" style="font-family:var(--font-mono)">ref 22:07–23:55 · small N first (nothing happens), then large N (peaks at 1/2, 1/3, 1/6)</text>
+  </svg>
+</div>
+<script>
+  var M = window.MathsVideo, s = document.getElementById('s'), NS = 'http://www.w3.org/2000/svg', N = 11, raf, pts = [];
+  function primes(n){ var r=[]; for (var k=2;k<n;k++){ var ok=true; for (var d=2;d*d<=k;d++) if(k%d===0){ok=false;break;} if(ok) r.push(k);} return r; }
+  var COL = ['series-1','series-2','series-3','series-4','series-5'];
+  function draw(alpha){ var P = primes(N), sc = N>50 ? 9 : 55, x = 260, y = 260, g = document.getElementById('arrows'); g.innerHTML = '';
+    P.forEach(function(p, i){ var th = 2*Math.PI*p*alpha, nx = x + sc*Math.cos(th), ny = y - sc*Math.sin(th);
+      var l = document.createElementNS(NS,'line'); l.setAttribute('x1',x); l.setAttribute('y1',y); l.setAttribute('x2',nx); l.setAttribute('y2',ny);
+      l.setAttribute('stroke', 'var(--' + (COL[i] || 'chalk-2') + ')'); l.setAttribute('stroke-width', 2.2); g.appendChild(l); x = nx; y = ny; });
+    var e = document.getElementById('end'); e.setAttribute('cx', x); e.setAttribute('cy', y);
+    var re = 0, im = 0; P.forEach(function(p){ re += Math.cos(2*Math.PI*p*alpha); im += Math.sin(2*Math.PI*p*alpha); });
+    return Math.sqrt(re*re + im*im) / P.length; }
+  function mag(alpha){ var P = primes(N), re = 0, im = 0; P.forEach(function(p){ re += Math.cos(2*Math.PI*p*alpha); im += Math.sin(2*Math.PI*p*alpha); }); return Math.sqrt(re*re+im*im)/P.length; }
+  function sweep(){ cancelAnimationFrame(raf); pts = []; document.getElementById('nv').textContent = N; var T = M.ms('t-sweep',4000) * 2, t0 = performance.now();
+    var lastK = -1, K = 400;
+    (function f(t){ var p = Math.min(1, (t-t0)/T), k = Math.floor(p*K), v = draw(p);
+      for (var j = lastK+1; j <= k; j++) { var q = j/K, vq = mag(q); pts.push((520 + 410*q).toFixed(1) + ' ' + (466 - 160*vq).toFixed(1)); } lastK = k;
+      document.getElementById('mag').setAttribute('d', 'M' + pts.join('L')); var c = document.getElementById('cur'); c.setAttribute('x1', 520+410*p); c.setAttribute('x2', 520+410*p);
+      if (p < 1) raf = requestAnimationFrame(f); })(t0); }
+  document.getElementById('nbtn').addEventListener('click', function(e){ var n = e.target.getAttribute('data-n'); if (n) { N = +n; sweep(); } });
+  M.timeline(s, [[400, function(){ N = 11; sweep(); }], [M.ms('t-sweep',4000)*2 + M.ms('hold',1200), function(){ N = 99; sweep(); }]],
+    function(){ cancelAnimationFrame(raf); N = 11; draw(0); document.getElementById('mag').setAttribute('d',''); });
+</script>

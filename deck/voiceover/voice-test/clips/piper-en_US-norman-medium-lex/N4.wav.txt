@@ -1,0 +1,1 @@
+partial f. By partial x, now we're f, the gradient of f, the norm of e, and x bar.

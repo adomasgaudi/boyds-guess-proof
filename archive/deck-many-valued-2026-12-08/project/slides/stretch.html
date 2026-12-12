@@ -1,0 +1,35 @@
+<section id="stretch" class="std">
+<p class="eyebrow">Finding 1 · values in [0, 1]</p>
+<h2>Keep distances, and naive truth survives</h2>
+<div class="labels"><span class="lab-ours">ours · proved on paper · novelty not checked</span></div>
+<div class="split">
+<div class="col">
+<p class="body">Naive truth: “A is true” has the value of A.</p>
+<p class="math">v = F(v) &nbsp;(a fixed point)</p>
+<p class="body"><b>Non-expansive</b> connectives and quantifiers, Lipschitz’s condition (1876) with constant 1:</p>
+<p class="math">|F(x) − F(y)| ≤ |x − y| ⇒ v exists</p>
+<p class="body"><b>Expanding</b> by any λ &gt; 1, e.g. min(λ·sup, ½): no v, though every finite piece has one.</p>
+<p class="body">Łukasiewicz’s addition expands by 2: why his logic fails (Restall). Kripke 1975 used monotonicity instead.</p>
+</div>
+<div class="fig" style="width:834px;height:580px;"><svg aria-label="Two panels on the segment from 0 to 1. Top: two points x and y map to F(x) and F(y), which are no further apart; a fixed point always exists. Bottom: two close points are mapped further apart, by a factor lambda greater than one; a fixed point can fail to exist" width="834" height="580" viewBox="0 0 920 640" xmlns="http://www.w3.org/2000/svg">
+<g font-family="IBM Plex Mono, monospace" font-size="26">
+<text x="40" y="40" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="600" fill="#0b4a86">keeps or shrinks distances</text>
+<line x1="80" y1="100" x2="840" y2="100" stroke="#d8d6cf" stroke-width="6"/><line x1="80" y1="230" x2="840" y2="230" stroke="#d8d6cf" stroke-width="6"/>
+<text x="30" y="110" fill="#575a63">x,y</text><text x="20" y="240" fill="#575a63">F(·)</text>
+<line x1="300" y1="100" x2="400" y2="230" stroke="#0072b2" stroke-width="3"/><line x1="620" y1="100" x2="530" y2="230" stroke="#0072b2" stroke-width="3"/>
+<circle cx="300" cy="100" r="12" fill="#0072b2"/><circle cx="620" cy="100" r="12" fill="#0072b2"/><circle cx="400" cy="230" r="12" fill="#0072b2"/><circle cx="530" cy="230" r="12" fill="#0072b2"/>
+<text x="460" y="80" text-anchor="middle" fill="#1b1c20">d</text><text x="465" y="275" text-anchor="middle" fill="#1b1c20">≤ d</text>
+<text x="80" y="140" text-anchor="middle" fill="#575a63">0</text><text x="840" y="140" text-anchor="middle" fill="#575a63">1</text>
+<text x="40" y="370" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="600" fill="#a84a00">stretches by λ &gt; 1</text>
+<line x1="80" y1="430" x2="840" y2="430" stroke="#d8d6cf" stroke-width="6"/><line x1="80" y1="560" x2="840" y2="560" stroke="#d8d6cf" stroke-width="6"/>
+<text x="30" y="440" fill="#575a63">x,y</text><text x="20" y="570" fill="#575a63">F(·)</text>
+<line x1="420" y1="430" x2="250" y2="560" stroke="#d55e00" stroke-width="3"/><line x1="500" y1="430" x2="670" y2="560" stroke="#d55e00" stroke-width="3"/>
+<circle cx="420" cy="430" r="12" fill="#d55e00"/><circle cx="500" cy="430" r="12" fill="#d55e00"/><circle cx="250" cy="560" r="12" fill="#d55e00"/><circle cx="670" cy="560" r="12" fill="#d55e00"/>
+<text x="460" y="410" text-anchor="middle" fill="#1b1c20">d</text><text x="460" y="605" text-anchor="middle" fill="#1b1c20">λ·d</text>
+<text x="80" y="470" text-anchor="middle" fill="#575a63">0</text><text x="840" y="470" text-anchor="middle" fill="#575a63">1</text>
+</g></svg></div>
+</div>
+<p class="foot">Ours: <span class="meta">math/O4.md</span> Thm 5, Remark 5.2, Thm 6(a). Outside: <a href="https://doi.org/10.2307/2024634">Kripke 1975</a> · <a href="https://consequently.org/writing/arithluk/">Restall</a></p>
+<img class="vo" src="/_blob/895d200ac91dbf7225029f8deb0b9b81" data-video="/_blob/055198c4cbd6fdc8ca578ddc4b494b8d" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+<aside>Our first finding concerns the range between false and true. We ask for one thing: the sentence "A is true" must always have the same value as A itself. Sentences can refer to each other, so the valuation has to agree with itself when everything is recomputed. Mathematicians call that a fixed point, because recomputing leaves it fixed. We proved that such a valuation always exists when the logical operations never push values further apart than they started. And as soon as one operation does push values apart, even slightly, it can fail. This explains an older result. Łukasiewicz's own logic was known to fail, and its addition does push values apart.</aside>
+</section>

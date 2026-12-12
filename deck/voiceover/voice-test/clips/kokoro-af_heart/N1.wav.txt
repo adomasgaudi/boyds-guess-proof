@@ -1,0 +1,1 @@
+F maps the integers Z to the complex numbers C, F composed with G and factorial, and choose K.

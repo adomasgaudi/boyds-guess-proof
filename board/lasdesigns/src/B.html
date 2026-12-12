@@ -1,0 +1,48 @@
+<style>
+#box{position:relative;overflow:hidden}
+.pc.rt{transform:translateX(calc(-100% + 4px))}
+.band{font-size:11px;font-weight:600;color:var(--text-secondary);display:flex;gap:5px;align-items:center;margin:8px 0 3px}
+.r{display:grid;grid-template-columns:200px minmax(0,1fr);column-gap:10px;align-items:center;height:26px}
+.r .nm{min-width:0;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:flex;gap:5px;align-items:center}
+.pc{position:absolute;font-size:11px;padding:1px 6px;border-radius:7px;background:var(--bg-neutral);white-space:nowrap;max-width:150px;overflow:hidden;text-overflow:ellipsis;cursor:pointer;transform:translateX(-4px);border:1px solid transparent}
+.pc.hi{border-color:#1f1e1d;background:#fff;z-index:3;max-width:none}
+svg.ov{position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.dim{opacity:.25}
+.k-board{color:#1D9E75}.k-artifact{color:#245fb0}
+</style>
+<div class="tb"><button id="lgb"><i class="ti ti-info-circle"></i> Legend</button><span class="sp"></span><span style="color:var(--text-muted)">click a prompt to follow it</span></div>
+<div class="lg" id="lg"></div>
+<div id="ns"></div>
+<div id="box"></div>
+<div class="ctl" id="ctl"></div>
+<script>
+let HI = null;
+function draw() {
+  const u = U(), [a, b] = win(u), LW = 210;
+  $("ns").innerHTML = needStrip(u);
+  const P = DATA.prompts.filter((p) => p.t <= u && p.t >= a);
+  // prompt chips stacked in rows so they never overlap
+  const rowsEnd = [], pos = P.map((p) => { const x = X(p.t, a, b); let r = rowsEnd.findIndex((e) => e < x - 0.5); if (r < 0) { r = rowsEnd.length; rowsEnd.push(0); } rowsEnd[r] = x + 15; return { p, x, r }; });
+  // chips near the right edge grow to the left, so nothing leaves the frame
+  const pH = Math.max(1, rowsEnd.length) * 22 + 6;
+  const ags = SES.filter((s) => s.first <= u && (s.last >= a || stateAt(s, u) !== "idle")).sort((p, q) => q.first - p.first);
+  const arts = DATA.artifacts.filter((A) => DATA.events.some((e) => e.artifact === A.id && e.t <= u && e.t >= a));
+  const chain = HI == null ? null : (() => { const p = P[HI]; if (!p) return null; const ev = DATA.events.filter((e) => e.agent === p.agent && e.t >= p.t && e.t <= u); return { ag: p.agent, art: new Set(ev.map((e) => e.artifact)), ev: new Set(ev) }; })();
+  let h = `<div class="r" style="height:18px"><div></div><div class="ax mono">${axis(a, b)}</div></div>`;
+  h += `<div class="band"><i class="ti ti-user"></i>Your prompts, in time order</div><div class="r" style="height:${pH}px;align-items:start"><div></div><div style="position:relative;height:${pH}px">${pos.map((o, i) => `<span class="pc${o.x > 84 ? " rt" : ""}${HI === i ? " hi" : ""}${chain && HI !== i ? " dim" : ""}" data-i="${i}" style="left:${o.x}%;top:${o.r * 22}px" title="${hm(o.p.t)} · ${esc(o.p.text)}">${esc(o.p.title || o.p.text)}</span>`).join("")}</div></div>`;
+  h += `<div class="band"><i class="ti ti-robot"></i>Agents</div>` + ags.map((s) => `<div class="r${chain && chain.ag !== s.code ? " dim" : ""}" data-ag="${s.code}"><div class="nm">${agName(s)}</div><div class="trk">${bars(s, a, b, u, { prompts: false })}</div></div>`).join("");
+  h += `<div class="band"><i class="ti ti-box"></i>Artifacts</div>` + arts.map((A) => `<div class="r${chain && !chain.art.has(A.id) ? " dim" : ""}" data-ar="${A.id}"><div class="nm"><i class="ti ${KK[A.kind][0]} k-${A.kind}"></i><span style="overflow:hidden;text-overflow:ellipsis">${esc(A.name)}</span>${A.unseen ? '<span class="ud"></span>' : ""}${A.need ? '<i class="ti ti-hand-stop" style="color:#b91c1c"></i>' : ""}</div><div class="trk">${ticks(a, b)}${DATA.events.filter((e) => e.artifact === A.id && e.t <= u && e.t >= a).map((e) => `<span class="b-ev" style="left:${X(e.t, a, b)}%;color:${SS[e.status][1]};border:1px solid ${SS[e.status][1]}66" title="${hm(e.t)} ${e.agent}: ${esc(e.note)}"><i class="ti ${SS[e.status][0]}"></i></span>`).join("")}</div></div>`).join("");
+  const box = $("box"); box.innerHTML = h + '<svg class="ov" id="ov"></svg>';
+  box.querySelectorAll(".pc").forEach((c) => (c.onclick = () => { HI = HI === +c.dataset.i ? null : +c.dataset.i; draw(); }));
+  // lines: prompt -> agent (grey), agent -> artifact (status colour), both straight down at the same moment
+  const tw = box.offsetWidth - LW, xp = (t) => LW + (X(t, a, b) / 100) * tw;
+  const top = (e) => { let y = 0, n = e; while (n && n !== box) { y += n.offsetTop; n = n.offsetParent; } return y; };
+  const yOf = (sel) => { const e = box.querySelector(sel); return e ? top(e) + e.offsetHeight / 2 : null; };
+  let L = "";
+  pos.forEach((o, i) => { const c = box.querySelector(`.pc[data-i="${i}"]`), y2 = yOf(`[data-ag="${o.p.agent}"]`); if (!c || y2 == null) return; const x = xp(o.p.t); L += `<path d="M${x} ${top(c) + c.offsetHeight} L${x} ${y2 - 6}" stroke="${HI === i ? "#1f1e1d" : "#c9c8c2"}" stroke-opacity="${chain && HI !== i ? 0.35 : 1}" stroke-width="${HI === i ? 2 : 1}" fill="none"/>`; });
+  DATA.events.filter((e) => e.t <= u && e.t >= a).forEach((e) => { const y1 = yOf(`[data-ag="${e.agent}"]`), y2 = yOf(`[data-ar="${e.artifact}"]`); if (y1 == null || y2 == null) return; const x = xp(e.t), on = !chain || chain.ev.has(e); L += `<path d="M${x} ${y1 + 6} L${x} ${y2 - 8}" stroke="${SS[e.status][1]}" stroke-opacity="${on ? 0.8 : 0.12}" stroke-width="${chain && on ? 2 : 1.2}" fill="none"/>`; });
+  $("ov").innerHTML = L;
+}
+legend("lgb", "lg", () => [LEG_PROMPT.replace("your prompt", "your prompt chip"), ...LEG_STATE, ...LEG_KIND(), ...LEG_EV(), ...LEG_TOPIC(), `<span>grey line: prompt → agent; coloured: agent → artifact</span>`], () => requestAnimationFrame(draw));
+ctl("ctl", draw); draw();
+</script>

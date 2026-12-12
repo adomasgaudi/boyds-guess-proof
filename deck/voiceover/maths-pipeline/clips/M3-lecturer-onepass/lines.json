@@ -1,0 +1,308 @@
+{
+ "F1": {
+  "src": "Dimitrov's bound: $n \\cdot \\log \\house{\\alpha} \\ge \\frac14 \\log 2$.",
+  "sre": [
+   "⟦n⟧ times log of the house of alpha ‖250‖ is greater than or equal to ‖250‖ one quarter of log 2"
+  ],
+  "chunks": [
+   {
+    "script": "Dimitrov's bound:",
+    "speed": 0.86,
+    "pauseAfter": 550,
+    "phonemes": "dɪmˈiːtɹɔfz bˈaʊnd:",
+    "dropped": []
+   },
+   {
+    "script": "[n](/ˈɛn/) times log of the house of alpha, is greater than or equal to, one quarter of log two.",
+    "speed": 0.86,
+    "pauseAfter": 550,
+    "phonemes": "ˈɛn tˈaɪmz lˈɔɡ ʌvðə hˈaʊs ʌv ˈælfə, ɪz ɡɹˈeɪɾɚ ðɐn ɔːɹ ˈiːkwəl tuː, wˈʌn kwˈɔːɹɾɚɹ ʌv lˈɔɡ tˈuː.",
+    "dropped": []
+   }
+  ],
+  "seconds": 8.89
+ },
+ "F2": {
+  "src": "$|z|^2 = z \\bar z$. And $e^{i\\pi} + 1 = 0$.",
+  "sre": [
+   "the modulus of ⟦z⟧ ‖250‖ squared ‖250‖ equals ⟦z⟧ times ⟦z⟧ bar",
+   "⟦e⟧ to the ⟦i⟧ pi ‖250‖ plus 1 equals 0"
+  ],
+  "chunks": [
+   {
+    "script": "the modulus of [z](/zˈi/), squared, equals [z](/zˈi/) times [z](/zˈi/) bar.",
+    "speed": 0.86,
+    "pauseAfter": 550,
+    "phonemes": "ðə mˈɑːdʒələs ʌv zˈi, skwˈɛɹd, ˈiːkwəlz zˈi tˈaɪmz zˈi bˈɑːɹ.",
+    "dropped": []
+   },
+   {
+    "script": "And [e](/ˈi/) to the [i](/ˈaɪ/) pi, plus one equals zero.",
+    "speed": 0.86,
+    "pauseAfter": 550,
+    "phonemes": "ænd ˈi tə ðə ˈaɪ pˈaɪ, plˈʌs wˈʌn ˈiːkwəlz zˈiəɹoʊ.",
+    "dropped": []
+   }
+  ],
+  "seconds": 8.15
+ },
+ "F3": {
+  "src": "$\\int_0^\\rho \\frac{2}{s} \\arcsin s \\, ds$.",
+  "sre": [
+   "the integral from 0 to rho of ‖250‖ 2 over ⟦s⟧ ‖250‖ times ‖250‖ the arcsine of ⟦s⟧ ‖250‖ ⟦d⟧ ⟦s⟧"
+  ],
+  "chunks": [
+   {
+    "script": "the integral from zero to rho of, two over [s](/ˈɛs/), times, the arcsine of [s](/ˈɛs/), [d](/dˈi/) [s](/ˈɛs/).",
+    "speed": 0.86,
+    "pauseAfter": 550,
+    "phonemes": "ðɪ ˈɪntᵻɡɹəl fɹʌm zˈiəɹoʊ tə ɹˈoʊ ʌv, tˈuː ˌoʊvɚ ˈɛs, tˈaɪmz, ðɪ ˈɑːɹksaɪn ʌv ˈɛs, dˈi ˈɛs.",
+    "dropped": []
+   }
+  ],
+  "seconds": 6.66
+ },
+ "F4": {
+  "src": "$\\sum_k m(M_k/\\lambda)$. And $\\theta_0^{3/2}$.",
+  "sre": [
+   "the sum over ⟦k⟧ ‖250‖ of ⟦m⟧ of ‖250‖ capital ⟦M⟧ sub ⟦k⟧ ‖250‖ over lambda",
+   "theta nought ‖250‖ to the power three halves"
+  ],
+  "chunks": [
+   {
+    "script": "the sum over [k](/kˈeɪ/), of [m](/ˈɛm/) of, capital [M](/ˈɛm/) sub [k](/kˈeɪ/), over lambda.",
+    "speed": 0.86,
+    "pauseAfter": 550,
+    "phonemes": "ðə sˈʌm ˌoʊvɚ kˈeɪ, ʌv ˈɛm ʌv, kˈæpɪɾəl ˈɛm sˈʌb kˈeɪ, ˌoʊvɚ lˈæmdə.",
+    "dropped": []
+   },
+   {
+    "script": "And theta nought, to the power three halves.",
+    "speed": 0.86,
+    "pauseAfter": 550,
+    "phonemes": "ænd θˈeɪɾə nˈɔːt, tə ðə pˈaʊɚ θɹˈiː hˈævz.",
+    "dropped": []
+   }
+  ],
+  "seconds": 8.06
+ },
+ "F5": {
+  "src": "$x^3 + x^2 - 1$. Its root $\\alpha$ satisfies $\\alpha \\ge 2^{1/(4n)}$.",
+  "sre": [
+   "⟦x⟧ cubed ‖250‖ plus ⟦x⟧ squared ‖250‖ minus 1",
+   "alpha",
+   "alpha is greater than or equal to 2 ‖250‖ to the power 1 over 4 ⟦n⟧"
+  ],
+  "chunks": [
+   {
+    "script": "[x](/ˈɛks/) cubed, plus [x](/ˈɛks/) squared, minus one.",
+    "speed": 0.86,
+    "pauseAfter": 550,
+    "phonemes": "ˈɛks kjˈuːbd, plˈʌs ˈɛks skwˈɛɹd, mˈaɪnəs wˌʌn.",
+    "dropped": []
+   },
+   {
+    "script": "Its root alpha satisfies alpha is greater than or equal to two, to the power one over four [n](/ˈɛn/).",
+    "speed": 0.86,
+    "pauseAfter": 550,
+    "phonemes": "ɪts ɹˈuːt ˈælfə sˈæɾɪsfˌaɪz ˈælfə ɪz ɡɹˈeɪɾɚ ðɐn ɔːɹ ˈiːkwəl tə tˈuː, tə ðə pˈaʊɚ wˈʌn ˌoʊvɚ fˈoːɹ ˈɛn.",
+    "dropped": []
+   }
+  ],
+  "seconds": 10.62
+ },
+ "N1": {
+  "src": "$f : \\mathbb{Z} \\to \\mathbb{C}$. $f \\circ g$. $n!$. $\\binom{n}{k}$.",
+  "sre": [
+   "⟦f⟧ maps the integers ‖250‖ to the complex numbers",
+   "⟦f⟧ composed with ⟦g⟧",
+   "⟦n⟧ factorial",
+   "⟦n⟧ choose ⟦k⟧"
+  ],
+  "chunks": [
+   {
+    "script": "[f](/ˈɛf/) maps the integers, to the complex numbers.",
+    "speed": 0.86,
+    "pauseAfter": 550,
+    "phonemes": "ˈɛf mˈæps ðɪ ˈɪntɪdʒɚz, tə ðə kˈɑːmplɛks nˈʌmbɚz.",
+    "dropped": []
+   },
+   {
+    "script": "[f](/ˈɛf/) composed with [g](/ʤˈi/).",
+    "speed": 0.86,
+    "pauseAfter": 550,
+    "phonemes": "ˈɛf kəmpˈoʊzd wɪð ʤˈi.",
+    "dropped": []
+   },
+   {
+    "script": "[n](/ˈɛn/) factorial.",
+    "speed": 0.86,
+    "pauseAfter": 550,
+    "phonemes": "ˈɛn fæktˈoːɹɪəl.",
+    "dropped": []
+   },
+   {
+    "script": "[n](/ˈɛn/) choose [k](/kˈeɪ/).",
+    "speed": 0.86,
+    "pauseAfter": 550,
+    "phonemes": "ˈɛn tʃˈuːz kˈeɪ.",
+    "dropped": []
+   }
+  ],
+  "seconds": 9.04
+ },
+ "N2": {
+  "src": "$\\liminf a_n$, $\\limsup a_n$, $\\sup S$, and $a \\equiv b \\pmod p$.",
+  "sre": [
+   "the lim inf of ‖250‖ ⟦a⟧ sub ⟦n⟧",
+   "the lim soup of ‖250‖ ⟦a⟧ sub ⟦n⟧",
+   "the soup of ⟦S⟧",
+   "⟦a⟧ is congruent to ⟦b⟧ ‖250‖ mod ⟦p⟧"
+  ],
+  "chunks": [
+   {
+    "script": "the lim inf of, [a](/ˈeɪ/) sub [n](/ˈɛn/), the lim soup of, [a](/ˈeɪ/) sub [n](/ˈɛn/), the soup of [S](/ˈɛs/), and, [a](/ˈeɪ/) is congruent to [b](/bˈi/), mod [p](/pˈi/).",
+    "speed": 0.86,
+    "pauseAfter": 550,
+    "phonemes": "ðə lˈɪm ˈɪnf ʌv, ˈeɪ sˈʌb ˈɛn, ðə lˈɪm sˈuːp ʌv, ˈeɪ sˈʌb ˈɛn, ðə sˈuːp ʌv ˈɛs, ˈænd, ˈeɪ ɪz kˈɑːŋɡɹuːənt tə bˈi, mˈɑːd pˈi.",
+    "dropped": []
+   }
+  ],
+  "seconds": 8.36
+ },
+ "N3": {
+  "src": "$\\mathbb{Z} \\subset \\mathbb{Q} \\subset \\mathbb{R} \\subset \\mathbb{C}$. $\\forall \\varepsilon > 0 \\; \\exists \\delta > 0$. $a \\ne b$, $x \\approx y$, and $x \\in S$.",
+  "sre": [
+   "the integers is a subset of the rational numbers ‖250‖ which is a subset of the real numbers ‖250‖ which is a subset of the complex numbers",
+   "for all epsilon greater than 0 ‖250‖ there exists delta greater than 0",
+   "⟦a⟧ is not equal to ⟦b⟧",
+   "⟦x⟧ is approximately ⟦y⟧",
+   "⟦x⟧ is an element of ⟦S⟧"
+  ],
+  "chunks": [
+   {
+    "script": "the integers is a subset of the rational numbers, which is a subset of the real numbers, which is a subset of the complex numbers.",
+    "speed": 0.86,
+    "pauseAfter": 550,
+    "phonemes": "ðɪ ˈɪntɪdʒɚz ɪz ɐ sˈʌbsɛt ʌvðə ɹˈæʃənəl nˈʌmbɚz, wˌɪtʃ ɪz ɐ sˈʌbsɛt ʌvðə ɹˈiːəl nˈʌmbɚz, wˌɪtʃ ɪz ɐ sˈʌbsɛt ʌvðə kˈɑːmplɛks nˈʌmbɚz.",
+    "dropped": []
+   },
+   {
+    "script": "for all epsilon greater than zero, there exists delta greater than zero.",
+    "speed": 0.86,
+    "pauseAfter": 550,
+    "phonemes": "fɔːɹ ˈɔːl ˈɛpsɪlɑːn ɡɹˈeɪɾɚ ðɐn zˈiəɹoʊ, ðɛɹ ɛɡzˈɪsts dˈɛltə ɡɹˈeɪɾɚ ðɐn zˈiəɹoʊ.",
+    "dropped": []
+   },
+   {
+    "script": "[a](/ˈeɪ/) is not equal to [b](/bˈi/), [x](/ˈɛks/) is approximately [y](/wˈaɪ/), and [x](/ˈɛks/) is an element of [S](/ˈɛs/).",
+    "speed": 0.86,
+    "pauseAfter": 550,
+    "phonemes": "ˈeɪ ɪz nˌɑːt ˈiːkwəl tə bˈi, ˈɛks ɪz ɐpɹˈɑːksɪmətli wˈaɪ, ænd ˈɛks ɪz ɐn ˈɛlɪmənt ʌv ˈɛs.",
+    "dropped": []
+   }
+  ],
+  "seconds": 20.69
+ },
+ "N4": {
+  "src": "$\\partial f / \\partial x$. $\\nabla f$. $\\|v\\|$. And $\\bar x$.",
+  "sre": [
+   "partial ⟦f⟧ ‖250‖ by partial ⟦x⟧",
+   "nabla ⟦f⟧",
+   "the norm of ⟦v⟧",
+   "⟦x⟧ bar"
+  ],
+  "chunks": [
+   {
+    "script": "partial [f](/ˈɛf/), by partial [x](/ˈɛks/).",
+    "speed": 0.86,
+    "pauseAfter": 550,
+    "phonemes": "pˈɑːɹʃəl ˈɛf, baɪ pˈɑːɹʃəl ˈɛks.",
+    "dropped": []
+   },
+   {
+    "script": "nabla [f](/ˈɛf/).",
+    "speed": 0.86,
+    "pauseAfter": 550,
+    "phonemes": "nˈæblə ˈɛf.",
+    "dropped": []
+   },
+   {
+    "script": "the norm of [v](/vˈi/).",
+    "speed": 0.86,
+    "pauseAfter": 550,
+    "phonemes": "ðə nˈɔːɹm ʌv vˈi.",
+    "dropped": []
+   },
+   {
+    "script": "And [x](/ˈɛks/) bar.",
+    "speed": 0.86,
+    "pauseAfter": 550,
+    "phonemes": "ænd ˈɛks bˈɑːɹ.",
+    "dropped": []
+   }
+  ],
+  "seconds": 7.56
+ },
+ "G1": {
+  "src": "$\\alpha$, $\\beta$, $\\gamma$, $\\delta$, $\\varepsilon$, $\\zeta$, $\\eta$, $\\theta$, $\\kappa$, $\\lambda$, $\\mu$, $\\nu$, $\\xi$, $\\pi$, $\\rho$, $\\sigma$, $\\tau$, $\\varphi$, $\\chi$, $\\psi$, $\\omega$.",
+  "sre": [
+   "alpha",
+   "beta",
+   "gamma",
+   "delta",
+   "epsilon",
+   "zeta",
+   "eta",
+   "theta",
+   "kappa",
+   "lambda",
+   "mu",
+   "nu",
+   "xi",
+   "pi",
+   "rho",
+   "sigma",
+   "tau",
+   "phi",
+   "chi",
+   "psi",
+   "omega"
+  ],
+  "chunks": [
+   {
+    "script": "alpha, beta, gamma, delta, epsilon, zeta, eta, theta, kappa, lambda, mu, nu, xi, pi, rho, sigma, tau, phi, chi, psi, omega.",
+    "speed": 0.86,
+    "pauseAfter": 550,
+    "phonemes": "ˈælfə, bˈeɪɾə, ɡˈæmə, dˈɛltə, ˈɛpsɪlɑːn, zˈeɪɾə, ˈeɪɾə, θˈeɪɾə, kˈæpə, lˈæmdə, mjˈuː, nˈuː, zˈaɪ, pˈaɪ, ɹˈoʊ, sˈɪɡmə, tˈaʊ, fˈaɪ, kˈaɪ, psˈaɪ, oʊmˈeɪɡə.",
+    "dropped": []
+   }
+  ],
+  "seconds": 10.26
+ },
+ "G2": {
+  "src": "$\\Gamma$, $\\Delta$, $\\Theta$, $\\Lambda$, $\\Xi$, $\\Sigma$, $\\Phi$, $\\Psi$, $\\Omega$, and $\\aleph_0$.",
+  "sre": [
+   "capital gamma",
+   "capital delta",
+   "capital theta",
+   "capital lambda",
+   "capital xi",
+   "capital sigma",
+   "capital phi",
+   "capital psi",
+   "capital omega",
+   "aleph null"
+  ],
+  "chunks": [
+   {
+    "script": "capital gamma, capital delta, capital theta, capital lambda, capital xi, capital sigma, capital phi, capital psi, capital omega, and aleph null.",
+    "speed": 0.86,
+    "pauseAfter": 550,
+    "phonemes": "kˈæpɪɾəl ɡˈæmə, kˈæpɪɾəl dˈɛltə, kˈæpɪɾəl θˈeɪɾə, kˈæpɪɾəl lˈæmdə, kˈæpɪɾəl zˈaɪ, kˈæpɪɾəl sˈɪɡmə, kˈæpɪɾəl fˈaɪ, kˈæpɪɾəl psˈaɪ, kˈæpɪɾəl oʊmˈeɪɡə, ænd ˈɑːlɛf nˈʌl.",
+    "dropped": []
+   }
+  ],
+  "seconds": 11.5
+ }
+}

@@ -1,0 +1,155 @@
+[314] Updated 18:33 Vilnius time, 8 Dec 2026 · from math/CORE.md, LAWVERE.md, COVER.md, O4.md, review/REVIEW-1-lit-core.md; new results from explore/MANDELBROT-LIAR.md (16:52), LEHMER-PARADOX.md (16:54), DIMITROV-CONSTANT.md (17:35), -CHECK.md (17:56), TWO-LENGTH-PROOF.md (18:15), SN-ATTEMPT-PRELIM.md (18:24) · notes ▶
+[31] KNOWLEDGE ARCHIVE · MATH RECORD
+[109] 74 results · 1 live conjecture · the Gödel question is answered: no truth-value scheme escapes incompleteness
+[28] PRESENTATIONS OF THIS RECORD
+[49] ▶ Truth on a Circle: the Results23 slides, voiced
+[30] ▶ The Mandelbrot liar20 slides
+[58] ▶ Research paper draft (not submitted)page 6 of this board
+[42] RESULTS BY SOURCE · one block = one result
+[79] checked in Leanproved herecomputed onlycited / restatementconjecturerefutedopen
+[12] math/CORE.md
+[2] 28
+[15] math/LAWVERE.md
+[1] 4
+[13] math/COVER.md
+[2] 12
+[10] math/O4.md
+[1] 4
+[23] explore/MANDELBROT-LIAR
+[1] 6
+[22] explore/LEHMER-PARADOX
+[1] 6
+[25] explore/DIMITROV-CONSTANT
+[1] 5
+[24] explore/TWO-LENGTH-PROOF
+[1] 4
+[25] explore/SN-ATTEMPT-PRELIM
+[1] 5
+[65] LIVE LEAD · CONJECTURE, NOT PROVED · Schinzel–Zassenhaus constant
+[108] A two-spike-length version of Dubinin's hedgehog bound would lift Dimitrov's constant from 0.1733 to 0.2228.
+[4] 0.15
+[4] 0.20
+[4] 0.25
+[4] 0.30
+[4] 0.35
+[4] 0.40
+[4] 0.45
+[18] record · (log 2)/4
+[30] 0.1733 · Dimitrov 2019, proved
+[15] if Conjecture A
+[23] 0.2228 · all α · +28.6%
+[15] if Conjecture B
+[14] 0.3096 · all α
+[8] Pritsker
+[29] 0.4407 · reciprocal α, proved
+[4] if A
+[21] 0.4457 · reciprocal α
+[58] WHERE CONJECTURE A IS PROVED · blue = the gap that matters
+[189] n = 1, any anglethe alternating star (equality)directions on a regular 2n-gon"profile-path" configurationsevery n-fold symmetric configurationrandom tests, n ≤ 6non-symmetric, near the star
+[31] NEW SINCE 16:40 · from explore/
+[34] explore/MANDELBROT-LIAR.md · 16:52
+[126] The liar said twice, with probabilities, is z² + c. True and machine-checked, but classical: known in other words (Grim 1993).
+[85] Thm A(2–3)p ≤ 3/4: revision settles on the one consistent value; above 3/4 a 2-cycle.
+[64] Thm A(4)p = 1: the Boolean 0,1 oscillation, basins split at 1/φ.
+[86] conjx ↦ 1 − p x² is z² + c with c = −p: the liar sits in the Mandelbrot period-2 bulb.
+[58] Prop BThe n-fold liar x = 1 − p xⁿ has monodromy group Sₙ.
+[58] Prop CBoolean revision cycles are never mildly attracting.
+[71] Prop D "iff"Holds for up to 4 occurrences, fails at 5 (counterexample).
+[33] explore/LEHMER-PARADOX.md · 16:54
+[83] One clean statement about paradoxes; the Lehmer side relabels known toral dynamics.
+[87] Thm A (⇐)An invariant integer vector with y·c = ½ forbids odd cycles and static values.
+[65] Thm AEvery affine paradox hides a liar, and has even cycles only.
+[48] CorA paradox's revision map is never hyperbolic.
+[76] D3, D5Revision entropy = log Mahler measure; Lehmer ⇔ an entropy gap (Lind).
+[82] Thm BA 10-sentence system with Lehmer's polynomial needs exactly 13 T-occurrences.
+[85] lehmer_identityL(z) = (z+1)(z³−1)(z⁶−1) − z⁵. File not yet imported by the Lean root.
+[51] explore/DIMITROV-CONSTANT.md + CHECK · 17:35, 17:56
+[117] The live lead. Dimitrov 2019 proves the constant (log 2)/4 from a Dubinin capacity bound that ignores shorter spikes.
+[78] Verdict 1The method gives exactly (log 2)/4; the loss is the max-length bound.
+[72] Conj An spikes ≤ a and n spikes ≤ b have capacity ≤ ((aⁿ + bⁿ)/4)^{1/n}.
+[96] A ⇒ 0.2228If A holds, the constant rises to ½·log((√17 − 1)/2) = 0.2228 (+28.6%). Checked twice.
+[67] Check (2)No counterexample to A for n = 1…6, exact method to 10⁻¹².
+[63] Conj BMany lengths: 0.3096 in general, 0.4457 for reciprocal α.
+[35] explore/TWO-LENGTH-PROOF.md · 18:15
+[60] Proof attempt: Conjecture A proved on special families only.
+[22] Thm 1n = 1, any angle.
+[52] Thm 2The alternating star attains the bound exactly.
+[73] Thm 3, 4Directions on a regular 2n-gon; any "profile-path" configuration.
+[86] Thm 5Obstruction: dissymmetrization cannot reach configurations near the extremal one.
+[36] explore/SN-ATTEMPT-PRELIM.md · 18:24
+[84] Reduces A to one inequality on a circle. The final SN-ATTEMPT.md is not written yet.
+[85] Claim 1.2Conj A ⇔ (Sₙ): the largest and the (n+1)-th largest arc peaks add up to ≥ 4.
+[48] Claim 1.3Dimitrov needs only one corner of (Sₙ).
+[56] Cor 2.1Every n-fold symmetric configuration satisfies A.
+[69] 2nd variationThe alternating star is a strict local maximum, n = 2…6.
+[88] (Sₙ), n ≥ 2Non-symmetric configurations near the star: exactly the cases Dimitrov needs.
+[48] CORE RESULTS · from math/ · tag = review verdict
+[54] substantiverestatementtrivialmis-specifiednot reviewed
+[17] math/CORE.md · 28
+[115] Obs 1.1On ℤ/2 rotation and reflection negation coincide; on S¹ only reflection has fixed points ±i.truthsubstantive
+[113] Obs 1.2Group connectives give only integer-affine maps; no lattice, so no ∧, ∨, ∀ on T-formulas.truthnot reviewed
+[110] Thm 1.3Monodromic system is sound from stage 1 + NEC count; consistent for every value space.truthnot reviewed
+[100] Thm 2.1Static transparent S¹ or ℤ/2 truth with rotation negation has no model; proves ⊥.truthtrivial
+[103] Thm 2.2Łukasiewicz [0,1] naive truth over PA is consistent but has no standard model.truthmis-specified
+[106] Thm 2.3Unary reflection-only S¹ fragment has an ℕ-model; liar gets value i (Kripke-style).truthrestatement
+[104] Thm 2.4Affine sentence system solvable iff no integer certificate y with yM=0 and y·c≠0.truthrestatement
+[114] Thm 2.5Monodromic system consistent, but the rotation liar's T-biconditional is never designated.truthnot reviewed
+[111] Prop 3.1S¹ group logic is MLL-like: exchange holds, contraction and weakening fail internally.truthnot reviewed
+[119] Prop 3.1aS¹ tautologies equal abelian logic plus an order-2 constant; circle invisible in tautologies.truthnot reviewed
+[113] Thm 3.2Two Curry sentences compose two reflections into a rotation; static Curry fragment is trivial.truthtrivial
+[91] Conj 3.3Consistent static S¹ fragments only need the four values of FOUR.truthmis-specified
+[102] Thm 3.3The g-liar needs primitive 8th roots of unity, so no FOUR-valued model exists.truthnot reviewed
+[110] Thm 3.4Unary affine fragment has static model iff rotation not derivable; ℚ/ℤ values suffice.truthnot reviewed
+[108] Conj 3.5For any affine clone, static model exists iff no rotation among derived unary maps.truthnot reviewed
+[94] Prop 4.1A Boolean-output quantifier gives a revenge sentence with no static value.truthtrivial
+[113] Prop 4.2Quantifiers over the single axis give FOUR-valued Kripke truth; no circle structure used.truthrestatement
+[96] Prop 4.2aFOUR is the only lattice order on {±1, ±i} compatible with reflection.truthnot reviewed
+[105] Conj 4.3Any continuous circle quantifier admits revenge or reduces to a lattice shadow.truthmis-specified
+[125] Thm 4.4McGee's ω-inconsistency proof uses contraction exactly once; transfer needs contractible quantifiers.truthnot reviewed
+[89] Thm 5.1Monodromic rotation liar equals period-2 revision plus a free phase θ.truthtrivial
+[80] Prop 5.2Reflection liar has static S¹ value ±i but no ℤ/2 value.truthrestatement
+[111] Prop 5.3Doubled truth-teller revises by the doubling map: chaos, every period, entropy log 2.truthmis-specified
+[90] Prop 5.3aDoubling on S¹ is a 2-to-1 lift of Grim's Chaotic Liar tent map.truthnot reviewed
+[94] Thm 6.1Any r.e., Π₁-sound system in any logic misses a true Π₁ sentence.provabilityrestatement
+[115] Cor 6.2Changing values or logic cannot remove incompleteness; only r.e. or soundness can go.provabilitynot reviewed
+[119] Thm 6.3Syntactic incompleteness holds for any computable negation, given two-sided Π₁-soundness.provabilitynot reviewed
+[108] Cor 6.4Łukasiewicz naive truth is Π₁-sound, hence incomplete despite ω-inconsistency.provabilitynot reviewed
+[19] math/LAWVERE.md · 4
+[111] Lemma LLawvere fixed-point lemma in product form; needs only finite products, not exponentials.bothnot reviewed
+[106] LAWVERE Prop 2.1Lawvere applies to static S¹; its contrapositive is exactly CORE Thm 2.1.truthnot reviewed
+[110] LAWVERE Prop 3.1Monodromic S¹: Lawvere holds; its unique fixed points are revision sequences.truthnot reviewed
+[128] LAWVERE Prop 4.1Gödel's diagonal lemma is Lawvere in the syntax category; no truth-value object involved.provabilitynot reviewed
+[18] math/COVER.md · 12
+[90] COVER Ex 1.3Liar over a truth-teller is a connected double cover: z² = w.truthnot reviewed
+[104] COVER Lemma 2.1Affine solution spaces are never branched; projection is a fibre bundle.truthnot reviewed
+[115] COVER Thm 2.2Reflection liar with a parameter is √z; its deck transformation is rotation negation.truthnot reviewed
+[115] COVER Thm 2.3Dial systems are products of power maps; every finite abelian monodromy group occurs.truthnot reviewed
+[88] COVER Thm 2.4Monodromy acts through the torsion of the cokernel of I−K.truthnot reviewed
+[83] COVER Cor 2.5The proposal's rotation liar has no monodromy at all.truthnot reviewed
+[125] COVER Prop 2.6Consistent unary fragment has no monodromy; it needs a binary connective with two T-arguments.truthnot reviewed
+[102] COVER Thm 3.1Free part of cokernel is paradox, torsion part is monodromy; orthogonal.truthnot reviewed
+[119] COVER Cor 3.2Monodromy never replaces inconsistency; for single sentences they are mutually exclusive.truthnot reviewed
+[133] COVER Thm 4.1Robust solvability is the Lefschetz number; covering dictionary is Nielsen–Reidemeister theory on tori.truthnot reviewed
+[116] COVER Remark 4.2Non-affine families branch only by real folds and cusps, not complex branch points.truthnot reviewed
+[114] COVER Conj 4.3No continuous circle-valued sentence family has a stable complex-type branch point.truthnot reviewed
+[14] math/O4.md · 4
+[124] O4 Thm 2Every sup-continuous symmetric circle quantifier has winding 0 and lifts to a real-valued function.truthnot reviewed
+[104] O4 Thm 4With the two quantifier axioms it is exactly Kleene/Łukasiewicz sup on one arc.truthnot reviewed
+[74] O4 Thm 5ω-models exist for every nonexpansive quantifier.truthnot reviewed
+[81] O4 Thm 6Expanding quantifiers fail by the HPS/Restall mechanism.truthnot reviewed
+[95] O-4 · ONE ATTEMPT ON FABLE · math/O4.mdClosed negatively: no circle-specific quantifier exists.
+[35] STILL OPEN · 14 · new items in blue
+[131] Conj A / (Sₙ)Prove the circle inequality for non-symmetric configurations near the alternating star.explore/SN-ATTEMPT-PRELIM.md §7
+[135] Dubinin sources2014 book §4.4 and the 2018 open-problems chapter unread: Springer login; a Russian reader needed.explore/PRIOR-ART-2.md
+[124] Thm A prior artHidden-liar theorem not yet checked against revision theory (Rivello, Gupta–Belnap).explore/LEHMER-PARADOX.md
+[117] G-1.1User to confirm whether the covering reading is the intended geometric picture.math/CORE.md §8; math/COVER.md §7
+[163] O-4 / Conj 4.3Find a continuous circle quantifier that keeps diagonal sentences solvable; review calls it ill-posed.math/CORE.md §4; review/REVIEW-1-lit-core.md F1
+[106] Conj 3.5Static model criterion for arbitrary integer-affine clones; open, not load-bearing.math/CORE.md §3
+[114] Thm 4.4 gapCalculus mixing internal and external steps for Boolean quantifiers is not written down.math/CORE.md §4
+[106] G-2.2How Hájek–Paris–Shepherdson build their model is unread; Restall venue conflict noted.math/CORE.md §8
+[112] Cor 6.4 extraΣ₁-soundness or conservativity of Łukasiewicz naive truth over PA; open, not needed.math/CORE.md §6
+[86] Roberts 2023Do copy-map-free Lawvere versions matter for T-formulas?math/LAWVERE.md §5
+[121] ℤ/2 class vs H1Identify the double-cover ℤ/2 class with Abramsky et al.'s Čech class.math/LAWVERE.md §5; math/COVER.md §3
+[110] COVER Conj 4.3No stable complex-type branching for continuous circle-valued sentence families.math/COVER.md §7
+[116] F4 proof systemNo explicit sequent calculus; arithmetic-to-T bridge rules unspecified.review/REVIEW-1-lit-core.md F4
+[100] Lit Q1An S¹ semantics sound for an explicit proof system over Q is still open.lit/LITMAP.md verdicts

@@ -1,0 +1,49 @@
+(A) m(1) = 2.1775860903036   pi*log2 = 2.1775860903036
+    m(0.5) GL = 1.0149416064   midpoint(2e6) = 1.0149416064
+
+(B1) r = 3, fixed n = 3/2, mu -> 1: solve gap = 0 by bisection
+    rhs(n=3/2,lambda=e^{3/4}) = 4.0171762976
+    c* = 0.8616715  modulus >= 1/(c* e) = 0.426937
+    c=0.5 gap = -0.638933
+    c=0.8 gap = -0.127641
+    c=0.85 gap = -0.024921
+    c=0.86 gap = -0.003593
+
+(B2) two free directions (u = sqrt e), r-2 short ones (u = c sqrt e); optimise n and lambda
+    r   c_max      best n    best mu-1     R_r = 1/(c e)
+    3   0.862181   1.5451   0.00e+0      0.42668
+        certificate: c=0.8621 n=1.55 lambda=e^(n/2)*1 -> gap -1.606e-4  => R_r <= 0.4267
+    4   0.591564   1.9867   6.20e-3      0.62188
+        certificate: c=0.5915 n=1.99 lambda=e^(n/2)*1.0062 -> gap -1.508e-4  => R_r <= 0.6219
+    5   0.488555   2.2122   2.30e-2      0.75300
+        certificate: c=0.4885 n=2.21 lambda=e^(n/2)*1.023 -> gap -1.343e-4  => R_r <= 0.7531
+    6   0.430796   2.3440   3.92e-2      0.85395
+        certificate: c=0.4307 n=2.34 lambda=e^(n/2)*1.0392 -> gap -2.366e-4  => R_r <= 0.8541
+    8   0.364434   2.4926   6.40e-2      1.00946
+        certificate: c=0.3644 n=2.49 lambda=e^(n/2)*1.064 -> gap -8.243e-5  => R_r <= 1.0095
+    10  0.325362   2.5766   8.16e-2      1.13068
+        certificate: c=0.3253 n=2.58 lambda=e^(n/2)*1.0816 -> gap -1.534e-4  => R_r <= 1.1309
+    20  0.240106   2.7490   1.27e-1      1.53216
+        certificate: c=0.2401 n=2.75 lambda=e^(n/2)*1.1267 -> gap -1.424e-5  => R_r <= 1.5322
+
+(B3) one free direction, r-1 short
+    r=3  c_max=0.936353  modulus >= 0.3929
+    r=4  c_max=0.767734  modulus >= 0.4792
+
+(B4) three free directions: e*4^(-1/3) = 1.71241 vs sqrt e = 1.64872;  J condition for 3 equal at u = sqrt e, best gap = 0.000002
+
+(C0) chart sanity, regular 3-star: spike = 1.5874010520  4^(1/3) = 1.5874010520
+     two points x=(0,1), p=(1,1) -> opposite spikes of lengths 0.24483488, 3.75516512  (sum must be 4: segment of capacity 1)
+
+(C) 4000 random hedgehogs (N=1..7 spikes), random real n in (0.1,5.1), 7 lambdas each:
+    min relative slack of J = 4.044e-7   at N=1 n=0.499 lam/M=1.000000001 L=[4.0000]
+
+(D) max capacity of hedgehogs with spikes <= (e, e, c e), Nelder–Mead, 3 spike orders x 8 restarts
+    c=1 (Dubinin equality e*4^(-1/3) = 1.71241): 1.71241
+    c=0.8: max cap = 1.60227  < sqrt e   (sqrt e = 1.64872)
+    c=0.8617: max cap = 1.63529  < sqrt e   (sqrt e = 1.64872)
+    c=0.88: max cap = 1.64527  < sqrt e   (sqrt e = 1.64872)
+    c=0.886: max cap = 1.64855  < sqrt e   (sqrt e = 1.64872)
+    c=0.89: max cap = 1.65075  >= sqrt e   (sqrt e = 1.64872)
+    c=0.9: max cap = 1.65625  >= sqrt e   (sqrt e = 1.64872)
+    numerical true threshold of the capacity method: c ~ 0.8863  (modulus >= 0.4151)

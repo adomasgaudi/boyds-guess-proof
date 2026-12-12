@@ -1,0 +1,28 @@
+  crude remainder fails on 18 (s-cell, m, sig) groups, 825 x-cells in all; running Schur branch and bound
+  158 chunks, 25 already proved (cache)
+  B&B calls 29, boxes 245874  (INCOMPLETE: time limit, rerun to resume)
+k 5 degrees 91..100 certs used 50 of 50 (ALL, incl. unproved) : NOT proved  511s
+  crude remainder fails on 18 (s-cell, m, sig) groups, 825 x-cells in all; running Schur branch and bound
+  158 chunks, 54 already proved (cache)
+  B&B calls 22, boxes 260923  (INCOMPLETE: time limit, rerun to resume)
+k 5 degrees 91..100 certs used 50 of 50 (ALL, incl. unproved) : NOT proved  514s
+  crude remainder fails on 18 (s-cell, m, sig) groups, 825 x-cells in all; running Schur branch and bound
+  158 chunks, 76 already proved (cache)
+  B&B calls 82, boxes 186245
+k 5 degrees 91..100 certs used 50 of 50 (ALL, incl. unproved) : PROOF OK  338s
+0 n 1 sig 1 PROVED {'ncell': 16790, 'nroots': 610} 70s
+1 n 1 sig 1 PROVED {'ncell': 16830, 'nroots': 556} 77s
+2 n 1 sig 1 PROVED {'ncell': 16454, 'nroots': 626} 87s
+3 n 1 sig 1 PROVED {'ncell': 17766, 'nroots': 640} 85s
+4 n 1 sig 1 PROVED {'ncell': 16168, 'nroots': 590} 186s
+proved 5 failed 0 of 50
+5 n 1 sig -1 PROVED {'ncell': 15572, 'nroots': 534} 64s
+6 n 1 sig -1 PROVED {'ncell': 16066, 'nroots': 534} 90s
+7 n 1 sig -1 PROVED {'ncell': 15330, 'nroots': 570} 190s
+8 n 1 sig -1 PROVED {'ncell': 16476, 'nroots': 614} 92s
+9 n 1 sig -1 PROVED {'ncell': 13824, 'nroots': 562} 74s
+proved 10 failed 0 of 50
+10 n 2 sig 1 PROVED {'ncell': 27232, 'nroots': 488} 143s
+11 n 2 sig 1 PROVED {'ncell': 30816, 'nroots': 488} 153s
+12 n 2 sig 1 PROVED {'ncell': 29536, 'nroots': 548} 167s
+    new_handle = reduction.duplicate(pipe_handle,

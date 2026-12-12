@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Notes · CORE · How it fits</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;family=Geist+Mono:wght@400;500;600&amp;display=swap">
+<style>
+body{margin:0}
+.n p{margin:0}
+.n a{color:#60a5fa}
+.n ul,.n ol{margin:0;padding-left:18px}
+.n *{max-width:100%}
+
+/* notes style dark-1 */
+.nx, .nx *{scrollbar-color:#3a3a40 #0f0f10}
+.nx a{color:#60a5fa}
+.nx b, .nx strong{color:#f2f2f2}
+.nx code, .nx .mono{color:#f2f2f2}
+</style>
+</helmet>
+<div data-ds="lima-mc-1" data-notes-style="dark-1" class="nx" style="width: 100%; min-height: 250px; box-sizing: border-box; padding: 24px 28px; background: #0f0f10; font-family: Geist, 'Helvetica Neue', system-ui, sans-serif; color: #b5b5ba; display: flex; flex-direction: column; gap: 20px; background-image: repeating-linear-gradient(135deg, #3a3a40 0 2px, transparent 2px 9px); background-size: 100% 16px; background-repeat: no-repeat; padding-top: 40px; box-shadow: inset 0 0 0 1px #26262a">
+<div style="display: flex; flex-direction: column; gap: 4px; border-bottom: 1px solid #26262a; padding-bottom: 10px">
+<div style="font-family: 'Geist Mono', monospace; font-size: 12px; line-height: 16px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: #b5b5ba">◀ Notes for the frame on the left</div>
+<div style="font-size: 16px; line-height: 22px; font-weight: 600; color: #f2f2f2">CORE · How it fits</div>
+<div style="font-size: 11px; line-height: 15px; color: #b5b5ba">Rebuilt at 12:13 Vilnius time, 10 Dec 2026. The lead is now Boyd's guess (not proved).</div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="font-size: 11px; line-height: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; font-family: 'Geist Mono', monospace; color: #b5b5ba">Sources and method</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba">Step times are file save times (Vilnius). Read: <span style="font-family: 'Geist Mono', monospace; font-size: 0.9em; color: #b5b5ba">RESULTS.md</span>, <span style="font-family: 'Geist Mono', monospace; font-size: 0.9em; color: #b5b5ba">explore/BOYD-LITERATURE.md</span>, <span style="font-family: 'Geist Mono', monospace; font-size: 0.9em; color: #b5b5ba">explore/BOYD-VERIFY.md</span>, <span style="font-family: 'Geist Mono', monospace; font-size: 0.9em; color: #b5b5ba">explore/BOYD-REDUCTION.md</span>, <span style="font-family: 'Geist Mono', monospace; font-size: 0.9em; color: #b5b5ba">explore/BOYD-HE-PUSH.md</span>, <span style="font-family: 'Geist Mono', monospace; font-size: 0.9em; color: #b5b5ba">explore/BOYD-S-J2.md</span>, <span style="font-family: 'Geist Mono', monospace; font-size: 0.9em; color: #b5b5ba">explore/BOYD-S-SMYTH.md</span>, <span style="font-family: 'Geist Mono', monospace; font-size: 0.9em; color: #b5b5ba">explore/BOYD-F-EFFECTIVE.md</span>, <span style="font-family: 'Geist Mono', monospace; font-size: 0.9em; color: #b5b5ba">explore/BOYD-N2.md</span>, <span style="font-family: 'Geist Mono', monospace; font-size: 0.9em; color: #b5b5ba">explore/BOYD-REFEREE.md</span>, <span style="font-family: 'Geist Mono', monospace; font-size: 0.9em; color: #b5b5ba">explore/BOYD-RECIPROCAL.md</span>, <span style="font-family: 'Geist Mono', monospace; font-size: 0.9em; color: #b5b5ba">explore/BOYD-CONJ-H.md</span>, <span style="font-family: 'Geist Mono', monospace; font-size: 0.9em; color: #b5b5ba">board/BOYD-UPDATE-CHECK.md</span>. Every node is checked in <span style="font-family: 'Geist Mono', monospace; font-size: 0.9em; color: #b5b5ba">board/MAP-REBUILD-CHECK.md</span>; generator <span style="font-family: 'Geist Mono', monospace; font-size: 0.9em; color: #b5b5ba">board/map-rebuild/map.py</span>.</div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="font-size: 11px; line-height: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; font-family: 'Geist Mono', monospace; color: #b5b5ba">Honest labels</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba"><b>Not proved:</b> Boyd's guess. <b>AI referee only:</b> reduction, Theorem F, Smyth classes, limits; the degree ≤ 40 check keeps a floating-point-pruning caveat. <b>Not refereed:</b> effective Theorem F, the N(2) / N(3) search, Theorem J_G and its Arb certificates (J_G also assumes the chart lemma and Dimitrov's reduction). <b>No human</b> has checked anything here; <b>nothing</b> from the Boyd work is in Lean.</div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="font-size: 11px; line-height: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; font-family: 'Geist Mono', monospace; color: #b5b5ba">What changed from 8 Dec</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba">Centre: Boyd's guess replaces "check the doubled constant in Lean". Chain: + Conjecture A → Boyd's guess. Lead column: 13 steps of 9–10 Dec. Needs you: only the human check, the one ask the Boyd files make; asks from 8 Dec are not repeated here. Decks: + Boyd deck, Dubinin deck, Lehmer video. The Gödel phase is one box.</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":440,"height":480}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

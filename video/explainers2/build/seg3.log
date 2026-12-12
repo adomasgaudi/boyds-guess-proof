@@ -1,0 +1,7 @@
+font STIX: true
+built {"scenes":7,"lanes":39}
+seg 3: frame 0/922  0 s
+seg 3: frame 500/922  32 s
+seg done 3 2763 3685 58 s
+ERROR: The process with PID 42816 (child process of PID 19600) could not be terminated.
+Reason: There is no running instance of the task.

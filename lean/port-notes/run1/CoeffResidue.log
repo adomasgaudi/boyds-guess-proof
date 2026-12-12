@@ -1,0 +1,73 @@
+⚠ [18250/18261] Replayed Vendor.MlgrahamDimitrov.FaberSum
+warning: Vendor\MlgrahamDimitrov\FaberSum.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18251/18261] Ran Vendor.MlgrahamDimitrov.FaberSum:irArts
+warning: Vendor\MlgrahamDimitrov\FaberSum.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18252/18261] Replayed Vendor.MlgrahamDimitrov.ResidueTransfer
+warning: Vendor\MlgrahamDimitrov\ResidueTransfer.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Vendor/MlgrahamDimitrov/ResidueTransfer.lean:51:20: Variable name `hr` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hr
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Vendor/MlgrahamDimitrov/ResidueTransfer.lean:217:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Vendor/MlgrahamDimitrov/ResidueTransfer.lean:222:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Vendor/MlgrahamDimitrov/ResidueTransfer.lean:230:6: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Vendor/MlgrahamDimitrov/ResidueTransfer.lean:285:57: Variable name `hS0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hS0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [18253/18261] Ran Vendor.MlgrahamDimitrov.ResidueTransfer:irArts
+warning: Vendor\MlgrahamDimitrov\ResidueTransfer.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18254/18261] Replayed Vendor.MlgrahamDimitrov.TaylorRemainder
+warning: Vendor\MlgrahamDimitrov\TaylorRemainder.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Vendor/MlgrahamDimitrov/TaylorRemainder.lean:53:14: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Vendor/MlgrahamDimitrov/TaylorRemainder.lean:54:16: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Vendor/MlgrahamDimitrov/TaylorRemainder.lean:79:32: Variable name `hU` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hU
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Vendor/MlgrahamDimitrov/TaylorRemainder.lean:80:5: Variable name `hH` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hH
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [18255/18261] Ran Vendor.MlgrahamDimitrov.TaylorRemainder:irArts
+warning: Vendor\MlgrahamDimitrov\TaylorRemainder.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18256/18261] Replayed Vendor.MlgrahamDimitrov.HankelTransform
+warning: Vendor\MlgrahamDimitrov\HankelTransform.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Vendor/MlgrahamDimitrov/HankelTransform.lean:47:6: `Matrix.det_of_lowerTriangular` has been deprecated: Use `Matrix.det_of_isLowerTriangular` instead
+
+Hint: Replace the deprecated name:
+  M̵a̵t̵r̵i̵x̵.̵d̵e̵t̵_̵o̵f̵_̵l̵o̵w̵e̵r̵T̵r̵i̵a̵n̵g̵u̵l̵a̵r̵d̲e̲t̲_̲o̲f̲_̲i̲s̲L̲o̲w̲e̲r̲T̲r̲i̲a̲n̲g̲u̲l̲a̲r̲
+⚠ [18257/18261] Ran Vendor.MlgrahamDimitrov.HankelTransform:irArts
+warning: Vendor\MlgrahamDimitrov\HankelTransform.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18258/18261] Replayed Vendor.MlgrahamDimitrov.Pairing
+warning: Vendor\MlgrahamDimitrov\Pairing.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18259/18261] Ran Vendor.MlgrahamDimitrov.Pairing:irArts
+warning: Vendor\MlgrahamDimitrov\Pairing.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18260/18261] Built Vendor.MlgrahamDimitrov.CoeffResidue (14s)
+warning: Vendor\MlgrahamDimitrov\CoeffResidue.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18261/18261] Ran Vendor.MlgrahamDimitrov.CoeffResidue:irArts
+warning: Vendor\MlgrahamDimitrov\CoeffResidue.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (18261 jobs).

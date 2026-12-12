@@ -1,0 +1,1 @@
+Now build the liar with reflection. Reflection fixes the top and bottom points, so the liar can take the value i. Every sentence whose chain of references never ends gets that value, and the theory stays consistent. This is Saul Kripke's construction, with i in place of his undefined value. Kleene's middle value on an interval would work just as well. Known, and proved on paper.

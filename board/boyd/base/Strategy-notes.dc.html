@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Notes · RESULTS · what we know</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;family=Geist+Mono:wght@400;500;600&amp;display=swap">
+<style>
+body{margin:0}
+.n p{margin:0}
+.n a{color:#60a5fa}
+.n ul,.n ol{margin:0;padding-left:18px}
+.n *{max-width:100%}
+
+/* notes style dark-1 */
+.nx, .nx *{scrollbar-color:#3a3a40 #0f0f10}
+.nx a{color:#60a5fa}
+.nx b, .nx strong{color:#f2f2f2}
+.nx code, .nx .mono{color:#f2f2f2}
+</style>
+</helmet>
+<div data-ds="lima-mc-1" data-notes-style="dark-1" class="nx" style="width: 100%; min-height: 800px; box-sizing: border-box; padding: 24px 28px; background: #0f0f10; font-family: Geist, 'Helvetica Neue', system-ui, sans-serif; color: #b5b5ba; display: flex; flex-direction: column; gap: 20px; background-image: repeating-linear-gradient(135deg, #3a3a40 0 2px, transparent 2px 9px); background-size: 100% 16px; background-repeat: no-repeat; padding-top: 40px; box-shadow: inset 0 0 0 1px #26262a">
+<div style="display: flex; flex-direction: column; gap: 4px; border-bottom: 1px solid #26262a; padding-bottom: 10px">
+<div style="font-family: 'Geist Mono', monospace; font-size: 12px; line-height: 16px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: #b5b5ba">◀ Notes for the frame on the left</div>
+<div style="font-size: 16px; line-height: 22px; font-weight: 600; color: #f2f2f2">RESULTS · what we know</div>
+<div style="font-size: 11px; line-height: 15px; color: #b5b5ba">Explanations moved here from that frame at 18:49 Vilnius time, 8 Dec 2026, so the frame shows only the tool. Nothing was rewritten, except the rating sentence below, switched to the new metrics at 19:45 Vilnius time, 9 Dec.</div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="font-size: 11px; line-height: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; font-family: 'Geist Mono', monospace; color: #b5b5ba">What it says</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba">Best finished result: the liar inside the Mandelbrot set, checked in Lean, but already known in other words. On the new metrics (surprise grid, 9 Dec): our best finding, Theorem J, would be news to a PhD specialist, nothing close turned up in a full search, and its proof is Lean-checked (one kernel; the multi-kernel <span style="font-family: 'Geist Mono', monospace; font-size: 0.9em; color: #b5b5ba">lake check --paranoid</span> was not run). The 0.3794 bound would only surprise a graduate student: it is 2% above shou's 0.3723. Nothing of ours reaches professional level or above. Expert review, a separate scale from machine checking, is still at zero: no specialist has checked the maths, or that the Lean statements say what we claim. A Riemann Hypothesis proof sits at Fields Medal level.</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba"><a href="https://arxiv.org/abs/1912.12545" target="_blank" rel="noopener" style="color: #60a5fa; font-weight: 600; text-decoration: underline; text-underline-offset: 2px">Dimitrov (2019)</a> used one length for all spikes and got (log 2)/4 = 0.1733. Using both lengths would give ½·log((√17 − 1)/2) = 0.2228.</div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="font-size: 11px; line-height: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; font-family: 'Geist Mono', monospace; color: #b5b5ba">How to read it</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba">Picture: the alternating star (black = long, blue = short), where the bound is exactly attained.</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba">bar length = number of outcomes</div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="font-size: 11px; line-height: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; font-family: 'Geist Mono', monospace; color: #b5b5ba">Sources and method</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba">Capacity tools come from Dubinin: <a href="https://www.mathnet.ru/eng/sm2051" target="_blank" rel="noopener" style="color: #60a5fa; font-weight: 600; text-decoration: underline; text-underline-offset: 2px">1984 paper</a>, <a href="https://www.mathnet.ru/eng/rm1153" target="_blank" rel="noopener" style="color: #60a5fa; font-weight: 600; text-decoration: underline; text-underline-offset: 2px">1994 survey</a>.</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba"><span style="font-family: 'Geist Mono', monospace; font-size: 0.9em; color: #b5b5ba">explore/TWO-LENGTH-PROOF.md</span> (18:15)</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba"><span style="font-family: 'Geist Mono', monospace; font-size: 0.9em; color: #b5b5ba">explore/SN-ATTEMPT-PRELIM.md</span> (18:24)</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba"><span style="font-family: 'Geist Mono', monospace; font-size: 0.9em; color: #b5b5ba">explore/DIMITROV-CONSTANT-CHECK.md</span> (17:56, search still finishing)</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba"><span style="font-family: 'Geist Mono', monospace; font-size: 0.9em; color: #b5b5ba">explore/PRIOR-ART-2.md</span> (17:54)</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba"><span style="font-family: 'Geist Mono', monospace; font-size: 0.9em; color: #b5b5ba">explore/DIMITROV-CONSTANT.md</span> (17:35)</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba"><span style="font-family: 'Geist Mono', monospace; font-size: 0.9em; color: #b5b5ba">review/</span> (unchanged since 17:07).</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba">Project files are local, so they are named, not linked.</div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="font-size: 11px; line-height: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; font-family: 'Geist Mono', monospace; color: #b5b5ba">Links</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba">the decks cover the earlier phase; post draft 2 (page 5) and the paper cover the live lead</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":440,"height":800}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

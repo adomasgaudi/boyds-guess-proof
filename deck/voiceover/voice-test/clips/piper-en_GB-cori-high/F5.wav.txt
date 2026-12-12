@@ -1,0 +1,1 @@
+x^3 + x^2 - 1. Its root alpha is at least 2 to the power 1/4n.

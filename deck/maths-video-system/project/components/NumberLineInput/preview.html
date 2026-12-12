@@ -1,0 +1,46 @@
+<!-- @dsCard group="Functions" height=300 subtitle="Inputs placed on a number line before any formula; colour follows the variable" -->
+<div class="mv-stage" id="s">
+  <svg viewBox="0 0 960 540" role="img" aria-label="Number line from 0 to 2n with a and b placed symmetrically around n">
+    <text id="eq" x="480" y="120" text-anchor="middle" font-size="56" class="mv-chalk mv-hide">2<tspan class="mv-i mv-in">n</tspan> = <tspan class="mv-i mv-a">a</tspan> + <tspan class="mv-i mv-b">b</tspan></text>
+    <g id="line" class="mv-hide">
+      <line x1="180" y1="300" x2="780" y2="300" class="mv-axis"/>
+      <line x1="180" y1="292" x2="180" y2="308" class="mv-axis"/><line x1="780" y1="292" x2="780" y2="308" class="mv-axis"/><line x1="480" y1="292" x2="480" y2="308" class="mv-axis"/>
+      <text x="180" y="282" text-anchor="middle" font-size="26" class="mv-chalk">0</text>
+      <text x="480" y="282" text-anchor="middle" font-size="26" class="mv-i mv-in">n</text>
+      <text x="780" y="282" text-anchor="middle" font-size="26" class="mv-chalk">2<tspan class="mv-i mv-in">n</tspan></text>
+    </g>
+    <g id="pts" class="mv-hide">
+      <line id="ta" y1="294" y2="306" stroke="var(--var-a)" stroke-width="2"/><text id="la" y="336" text-anchor="middle" font-size="26" class="mv-i mv-a">a</text>
+      <line id="tb" y1="294" y2="306" stroke="var(--var-b)" stroke-width="2"/><text id="lb" y="336" text-anchor="middle" font-size="26" class="mv-i mv-b">b</text>
+    </g>
+    <g id="cc" class="mv-hide">
+      <line id="ca" y1="232" y2="232" stroke="var(--var-offset)" stroke-width="1.5"/><text id="cat" y="222" text-anchor="middle" font-size="22" class="mv-i mv-c">C</text>
+      <line id="cb" y1="232" y2="232" stroke="var(--var-offset)" stroke-width="1.5"/><text id="cbt" y="222" text-anchor="middle" font-size="22" class="mv-i mv-c">C</text>
+    </g>
+    <g id="cap" class="mv-hide" font-size="17">
+      <text id="pa" y="378" text-anchor="middle" class="mv-a">1 / ln(<tspan class="mv-i mv-in">n</tspan> − <tspan class="mv-i mv-c">C</tspan>)</text>
+      <text id="pb" y="378" text-anchor="middle" class="mv-b">1 / ln(<tspan class="mv-i mv-in">n</tspan> + <tspan class="mv-i mv-c">C</tspan>)</text>
+    </g>
+    <text x="24" y="520" font-size="13" class="mv-chalk2" style="font-family:var(--font-mono)">ref 09:03–09:35 · the line first, then the points, then the distances, then a caption under each point</text>
+  </svg>
+</div>
+<script>
+  var M = window.MathsVideo, s = document.getElementById('s'), W = M.ms('t-write-term',700), raf;
+  function place(c){ var xa=480-c, xb=480+c;
+    [['ta',xa],['tb',xb]].forEach(function(p){ var e=document.getElementById(p[0]); e.setAttribute('x1',p[1]); e.setAttribute('x2',p[1]); });
+    document.getElementById('la').setAttribute('x',xa); document.getElementById('lb').setAttribute('x',xb);
+    document.getElementById('pa').setAttribute('x',xa); document.getElementById('pb').setAttribute('x',xb);
+    var ca=document.getElementById('ca'), cb=document.getElementById('cb');
+    ca.setAttribute('x1',xa); ca.setAttribute('x2',480); cb.setAttribute('x1',480); cb.setAttribute('x2',xb);
+    document.getElementById('cat').setAttribute('x',(xa+480)/2); document.getElementById('cbt').setAttribute('x',(xb+480)/2);
+  }
+  function wobble(){ var t0=performance.now(); cancelAnimationFrame(raf);
+    (function f(t){ place(160+100*Math.sin((t-t0)/1400)); if(!M.reduced) raf=requestAnimationFrame(f); })(t0); }
+  M.timeline(s, [
+    [300, function(){ M.show('#eq'); }],
+    [W*2, function(){ M.show('#line'); }],
+    [W*2, function(){ M.show('#pts'); }],
+    [W*2, function(){ M.show('#cc'); }],
+    [W*2, function(){ M.show('#cap'); wobble(); }]
+  ], function(){ cancelAnimationFrame(raf); place(160); M.hide('#eq,#line,#pts,#cc,#cap'); });
+</script>

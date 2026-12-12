@@ -1,0 +1,29 @@
+HDR d=6 B=2.1 units=1 K=18 prefix=
+P 0 1 0 0 0 -1
+P 0 0 0 1 0 1
+P 0 0 0 1 0 -1
+P 0 0 0 0 -1 1
+P 0 0 0 0 -1 -1
+P 0 0 -1 0 1 1
+P 0 -1 0 0 0 1
+P 0 -1 -1 0 0 1
+SUB 0 DONE nodes=216 leaves=21 cyc=13 surv=8
+P -1 1 0 0 0 1
+P -1 1 -1 1 0 -1
+P -1 1 -1 1 -2 1
+P -1 0 2 -1 0 1
+P -1 0 1 -1 0 1
+P -1 0 0 1 -1 1
+P -1 0 0 -1 0 1
+P -1 -1 2 0 -2 1
+P -1 -1 0 2 0 -1
+SUB 1 DONE nodes=335 leaves=21 cyc=12 surv=9
+P -2 1 1 -2 2 -1
+SUB 2 DONE nodes=242 leaves=10 cyc=9 surv=1
+P -3 4 -2 -1 2 -1
+SUB 3 DONE nodes=136 leaves=6 cyc=5 surv=1
+P -4 6 -3 -2 3 -1
+SUB 4 DONE nodes=65 leaves=4 cyc=3 surv=1
+SUB 5 DONE nodes=17 leaves=1 cyc=1 surv=0
+SUB 6 DONE nodes=6 leaves=1 cyc=1 surv=0
+END status=DONE nodes=1017 leaves=64 cyc=44 surv=20 maxslack=2.91e-12 maxel=7.39e-14 time=0.00

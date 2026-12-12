@@ -1,0 +1,1 @@
+the sum over k of M of M sub k over lambda, and theta_0 to the power three-halves

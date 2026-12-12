@@ -1,0 +1,6 @@
+kronecker
+extremal
+boyd
+search
+theoremf
+recip

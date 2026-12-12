@@ -1,0 +1,897 @@
+
+=====PAGE 1=====
+arXiv:1806.06424v1 [math.NT] 17 Jun 2018
+arXiv
+Volume 00, Number 0, Pages 000–000
+S 0000-0000(XX)0000-0
+THE HOUSE OF A RECIPROCAL ALGEBRAIC INTEGER
+DRAGAN STANKOV
+Abstract. Let α be an algebraic integer of degree d, which is reciprocal. The
+house of α is the largest modulus of its conjugates. We compute the minimum
+of the houses of all reciprocal algebraic integers of degree d which are not
+roots of unity, say mr(d), for d at most 34. We prove several lemmata and
+use them to avoid unnecessary calculations. The computations suggest several
+conjectures. The direct consequence of the last one is the conjecture of Schinzel
+and Zassenhaus. We demonstrate the utility of d-th power of the house of α.
+1. Introduction
+Let α be an algebraic integer of degree d, with conjugates α = α1, α2, . . . , αd
+and minimal polynomial P. The house of α (and of P) is defined by:
+α = max
+1≤i≤d
+|αi
+|.
+The Mahler measure of α is M(α) = Qd
+i=1 max(1, |αi
+|). Clearly, α > 1, and a
+theorem of Kronecker [5] tells us that α = 1 if and only if α is a root of unity. In
+1965, Schinzel and Zassenhaus [14] have made the following conjecture:
+Conjecture 1.1 (SZ). There is a constant c > 0 such that if α is not a root of
+unity, then α ≥ 1 + c/d.
+Let m(d) denote the minimum of α over α of degree d which are not roots of
+unity. Let an α attaining m(d) be called extremal. In 1985, D. Boyd [3] conjectured,
+using a result of C.J. Smyth [15], that c should be equal to 3/2 log θ where θ =
+1.324717 . . . is the smallest Pisot number, the real root of the polynomial x
+3 −x−1.
+Intending to verify his conjecture that extremal α are always nonreciprocal, Boyd
+has computed the smallest houses for reciprocal polynomials of even degrees ≤ 16.
+We continued his computation with even degrees ≤ 34. So our Table 1 is the
+extension of Boyd’s Table 2.
+Let mr(d) denote the minimum of α over reciprocal α of degree d which are
+not roots of unity. Let an α attaining mr(d) be called extremal reciprocal. A
+polynomial P(x) is primitive if it cannot be expressed as a polynomial in x
+k
+, for
+some k ≥ 2. Clearly, any polynomial of degree 2p has to be primitive. It is easy to
+verify that P(x
+k
+) =
+k
+q
+P(x). Then our computations, as summarized in Table 1,
+suggest the following:
+2010 Mathematics Subject Classification. 11C08, 11R06, 11Y40.
+Key words and phrases. Algebraic integer, the house of algebraic integer, maximal modulus,
+Schinzel-Zassenhaus conjecture, Mahler measure.
+c 0000 (copyright holder)
+1
+=====PAGE 2=====
+2 DRAGAN STANKOV
+Conjecture 1.2. If d ≥ 8 is even and extremal reciprocal α of degree d has minimal
+polynomial Rd(x) then √
+α is extremal reciprocal of degree 2d and R2d(x) = Rd(x
+2
+).
+E. M. Matveev [8] proved the following result:
+Theorem 1.3. Let α be an algebraic integer, not a root of unity, and let d =
+deg(α) ≥ 2. Then
+(1.1) α ≥ exp(log(d + 0.5)/d2
+).
+Moreover, if α is reciprocal and d ≥ 6, then
+(1.2) α ≥ exp(3 log(d/2)/d2
+).
+Let σ = 1.169283 . . . be the house of x
+8 +x
+5 +x
+4 +x
+3 + 1. It is proved in Table 1
+that σ is extremal reciprocal for d = 8. Then we obtain the following consequence
+of Conjecture 1.2: if d = 2k and k ≥ 3 then
+(1.3) mr(d) = σ
+8/d
+.
+It is not hard to show that we get from (1.3) a better low bound than from (1.2)
+i.e. σ
+8/2
+k
+> exp(3 log(d/2)/d2
+) = (2k−1
+)
+3/(22k
+)
+. Since σ
+5 > 2 it follows that
+σ
+8/2
+k
+> 2
+8/(5·2
+k
+)
+. It remains to be shown that 28/(5·2
+k
+) > (2k−1
+)
+3/(22k
+) which is,
+however, equivalent with a true inequality 2k+3 > 15(k − 1).
+The following lemmata can help us to avoid unnecessary calculations.
+Lemma 1.4. If d ≥ 10 and P(x) is a reciprocal polynomial with coefficients −1, 0, 1
+of degree d such that
+(1.4) P(x) = x
+d−x
+d−1−x
+d−2−x
+d−3−mxd−4+
+X
+d−5
+k=5
+ad−kx
+d−k−mx4−x
+3−x
+2−x+1,
+m ∈ {0, 1}, then P(x) has a real root α greater than 3/2 and, consequently, α ≥
+3/2.
+Proof. It is obvious that P(2) ≥ 2
+d + 1 −
+Pd−1
+k=1 2
+k = 2d + 1 − 2(2d−1 − 1) = 3 > 0
+so that the theorem will be proved if we show that P(1.5) < 0.
+P(1.5) ≤ 1.5
+d − 1.5
+d−1 − 1.5
+d−2 − 1.5
+d−3 +
++
+d
+X−5
+k=5
+1.5
+d−k − 1.5
+3 − 1.5
+2 − 1.5 + 1
+= 1.5
+d − 1.5
+d−1 − 1.5
+d−2 − 1.5
+d−3 +
++ 1.5
+5
+· 2(1.5
+d−9 − 1) − 1.5
+3 − 1.5
+2 − 1.5 + 1
+= 1.5
+d − 1.5
+d−1 − 1.5
+d−2 − 1.5
+d−3 +
++ 2 · 1.5
+d−4 − 2 · 1.5
+5 − 1.5
+3 − 1.5
+2 − 1.5 + 1
+= 1.5
+d−4
+(1.5
+4 − 1.5
+3 − 1.5
+2 − 1.5 + 2) − 21.3125
+= 1.5
+d−4
+(−0.0625) − 21.3125
+< 0.
+
+=====PAGE 3=====
+THE HOUSE OF A RECIPROCAL ALGEBRAIC INTEGER 3
+Lemma 1.5. If d ≥ 6 and P(x) is a reciprocal polynomial with coefficients −2,
+−1, 0, 1, 2 of degree d such that
+(1.5) P(x) = x
+d − 2x
+d−1 − 2x
+d−2 +
+d
+X−3
+k=3
+ad−kx
+d−k − 2x
+2 − 2x + 1,
+then P(x) has a real root α greater than 2 and, consequently, α ≥ 2.
+Proof. It is obvious that P(3) ≥ 3
+d + 1 − 2
+Pd−1
+k=1 3
+k = 3d + 1 − 3(3d−1 − 1) = 4 > 0
+so that the theorem will be proved if we show that P(2) < 0.
+P(2) ≤ 2
+d − 2 · 2
+d−1 − 2 · 2
+d−2 +
++ 2
+d
+X−3
+k=3
+2
+d−k − 2 · 2
+2 − 2 · 2 + 1
+= −2
+d−1 + 24
+(2d−5 − 1) − 2 · 2
+2 − 2 · 2 + 1
+= −27
+< 0.
+
+Lemma 1.6. If d ≥ 10 and P(x) is a reciprocal polynomial with coefficients −2,
+−1, 0, 1, 2 of degree d such that
+(1.6) P(x) = x
+d − 2x
+d−1 − x
+d−2 − mxd−3 +
+X
+d−4
+k=4
+ad−kx
+d−k − mx3 − x
+2 − 2x + 1,
+m ∈ {1, 2}, then P(x) has a real root α greater than 2 and, consequently, α ≥ 2.
+Proof. At first we show that P(3) is positive:
+P(3) ≥ 3
+d + 3d−2 + 32 + 1 − 2
+d
+X−1
+k=1
+3
+k
+= 3d + 3d−2 + 32 + 1 − 3(3d−1 − 1)
+= 3d−2 + 32 + 3 + 1
+> 0.
+The theorem will be proved if we show that P(2) is negative:
+P(2) ≤ 2
+d − 2 · 2
+d−1 − 2
+d−2 − 2
+d−3 +
++ 2
+d
+X−4
+k=4
+2
+d−k − 2
+3 − 2
+2 − 2 · 2 + 1
+= −2
+d−2 − 2
+d−3 + 24
+· 2(2d−7 − 1) − 2
+3 − 2
+2 − 4 + 1
+= −2
+d−3 − 2
+5 − 15
+< 0.
+
+The obvious consequence of the lemma 1.4 is: Mahler measure of a polynomial
+of type (1.4), (1.5), (1.6) is greater than 3/2. So if we have to find polynomials of
+small Mahler measure we can omit polynomials of these types.
+=====PAGE 4=====
+4 DRAGAN STANKOV
+2. Polynomials of composite and prime degrees
+Table 2 of Rhin and Wu suggests that if d ≥ 9 is a composite number then
+Pd(x) is a nonprimitive polynomial. We add the column md
+(d) to the table which
+is necessary to present the following lemma, corollary and conjecture.
+Lemma 2.1. Let m(d) is attained for αd with minimal polynomial Pd(x). If
+md1 (d1) < md2 (d2) then the house of Pd1
+(x
+d2 ) is less than the house of Pd2
+(x
+d1 ).
+Proof. If md1 (d1) < md2 (d2) then m1/d2 (d1) < m1/d1 (d2). Finally we should recall
+that the house of Pd1
+(x
+d2 ) is equal to m1/d2 (d1) and the house of Pd2
+(x
+d1 ) is equal
+to m1/d1 (d2). 
+Corollary 2.2. Let d be a composite natural number. Let m(bi) is attained for
+αbi with minimal polynomial Pbi
+(x) where 1 ≤ bi < d, are natural numbers which
+are divisors of d such that Pbi
+(x) is a primitive polynomial, i = 1, 2 . . . , k. If
+mb1 (b1) < mb2 (b2) < · · · < mbk (bk) then the nonprimitive polynomial Pb1
+(x
+d/b1 )
+has the house which is less than the house of any other nonprimitive polynomial of
+degree d.
+Proof. The claim follows straightforwardly from Lemma 2.1. 
+If p is a prime number then it is obvious that the minimal polynomial of the
+extremal of degree p is primitive or P1(x
+p
+) = x
+p − 2. Table 2 of Rhin and Wu
+suggests that P4(x) = x
+4 + x
+3 + 1 and P8(x) = x
+8 + x
+7 + x
+4 − x
+2 + 1 are the only
+primitive minimal polynomials of an extremal of a composite degree.
+Conjecture 2.3. Let d be a composite natural number and let p1, p2, . . . , pk be odd
+prime numbers which are divisors of d or pi = t, i = 1, 2, . . . , k where t is defined
+on the following manner:
+t := 1;
+if 4 | d and 8 ∤ d then t := 4;
+if 8 | d then t := 8.
+Let mp1 (p1) < mp2 (p2) < · · · < mpk (pk) ≤ 2. If Ppi
+(x) is the minimal polynomial
+of the extremal of degree pi then Pd(x) = Pp1
+(x
+d/p1 ) and m(d) = Pp1
+(x
+d/p1 ).
+If the previous conjecture is true then we just need to determine m(d) for d is a
+prime. If d is a composite number we can easily calculate m(d) = mp1/d(p1) where
+p1 is determined as in the Conjecture 2.3.
+Lemma 2.4. Let d ≥ 5 be a natural number such that d ≡ 5 (mod 6). Let Pd(x)
+be defined
+(2.1) Pd(x) := (x
+d+2 − x
+2 − 1)/(x
+2 − x + 1).
+Then Pd(x) is a polynomial which has a real root 1 < ad <
+√d
+2 such that
+lim
+d→∞
+a
+d
+d = 2.
+Proof. It can be proved by the mathematical induction that
+Pd(x) = (x
+5 + x
+4 − x
+2 − x)(x
+d−5 + x
+d−11 + · · · + 1) − 1.
+It is obvious that Pd(1) = −1 and Pd(
+√d
+2) = (2(√d
+2)2 − (
+√d
+2)2 − 1)/((√d
+2)2 − √d
+2 + 1) > 0. Hence, there is a real root ad ∈ (1,
+√d
+2) of Pd(x). It follows from
+a
+d+2
+d − a
+2
+d − 1 = 0 that a
+d
+d = 1 + 1/a2
+d
+. Since ad tends to 1 we conclude that a
+d
+d
+tends to 1 + 1/1
+2 = 2 when d tends to ∞. 
+=====PAGE 5=====
+THE HOUSE OF A RECIPROCAL ALGEBRAIC INTEGER 5
+It is proved in [3] that ad is greater than any of its conjugates. Hence ad = Pd(x).
+Table 2 of Rhin and Wu for d = 17 and d = 23 and the last two lemmata suggest
+the following
+Conjecture 2.5. The extremal α of prime degree d ≥ 17 such that d ≡ 5 (mod 6)
+has the minimal polynomial Pd(x) defined in Lemma 2.4.
+Our attempt to generalize the minimal polynomial (x
+22−x
+11−x+1)/((x−1)(x
+2+
+1)) of extremal α of degree d = 19 to prime degree d ≥ 19 such that d ≡ 7 (mod 12)
+failed because the house of (x
+d+3 − x
+(d+3)/2 − x + 1)/((x − 1)(x
+2 + 1)) is greater
+than √d
+2 when d ≥ 19. Therefore the next question arises: is there any prime d 6= 2
+such that md
+(d) = 2? And, if there is such d then whether md
+2
+(d
+2
+) < 2? These
+questions are closely related with the next
+Lemma 2.6. The sequence (md
+(d))d≥1 is bounded and 2 is an upper bound.
+Proof. If m(d) is attained for αd then m(d) = αd ≤ x
+d − 2 =
+√d
+2. The claim
+follows straightforwardly if we raise both sides of the inequality to the power d. 
+Corollary 2.7. The sequence (md
+(d))d≥1 has an accumulation point in [1, 2].
+Proof. The claim is direct consequence of lemma 2.6 and the Bolzano-Weierstrass
+Theorem. 
+The last few lemmata and corollaries show that α
+d
+can play an important role in
+the research of algebraic integers analogously to the Mahler measure. The obvious
+benefit is that we can exclude nonprimitive polynomials because α
+d =
+√k α
+kd. Also
+it is interesting to ask the Lehmer question whether there exists a positive number
+ǫ such that if α is neither 0 nor a root of unity, then α
+d ≥ 1 + ǫ. Is there an
+accumulation point less than 2 of the sequence (md
+(d))d≥1 is another interesting
+question. We suggest α
+d
+to be called the powerhouse of α and denoted with
+ph(α).
+Lemma 2.8. Let mr(d) is attained for αd with minimal reciprocal polynomial
+Rd(x). Let k1, k2 be integers and d1, d2 be even integers such that k1d1 = k2d2. If
+mrd1 (d1) < mrd2 (d2) then the house of Rd1
+(x
+k1 ) is less than the house of Rd2
+(x
+k2 ).
+Proof. If mrd1 (d1) < mrd2 (d2) then mr1/k1 (d1) < mr1/k2 (d2). It remains to recall
+that the house of Rd1
+(x
+k1 ) is equal to mr1/k1 (d1) and the house of Rd2
+(x
+k2 ) is equal
+to mr1/k2 (d2). 
+Corollary 2.9. Let d/2 be a composite natural number. Let mr(bi) is attained
+for a reciprocal αbi with minimal polynomial Rbi
+(x) where 1 ≤ bi < d, are nat￾ural numbers which are divisors of d such that Rbi
+(x) is a primitive polynomial,
+i = 1, 2, . . . , k. If mrb1 (b1) < mrb2 (b2) < · · · < mrbk (bk) then the nonprimitive
+polynomial Pb1
+(x
+d/b1 ) has the house which is less than the house of any other non￾primitive polynomial of degree d.
+Proof. The claim follows straightforwardly from Lemma 2.8. 
+If p is a prime number then it is obvious that the minimal polynomial of the
+extremal reciprocal of degree 2p is primitive or R2(x
+p
+) = x
+2p + 3x
+p + 1. Table 1
+suggests that R8(x), R12(x), and R18 are the only primitive minimal polynomials
+of an extremal reciprocal of a degree d such that d/2 is a composite number.
+=====PAGE 6=====
+6 DRAGAN STANKOV
+Conjecture 2.10. Let d be a composite natural number and let p1, p2, . . . , pk be
+odd prime numbers which are divisors of d or pi ∈ {s, t}, i = 1, 2, . . . , k where s = 9
+and t is defined on the following manner:
+t := 1;
+if 8 | d and 12 ∤ d then t = 4;
+if 12 | d then t = 6.
+Let mr2p1 (2p1) < mr2p2 (2p2) < · · · < mr2pk (2pk). If R2pi
+(x) is the minimal
+polynomial of the extremal of degree 2pi then Rd(x) = R2p1
+(x
+d/(2p1)
+) and mr(d) =
+R2p1
+(x
+d/(2p1)
+).
+If the previous conjecture is true then we just need to determine mr(d) for
+d/2 is a prime number. If d/2 is a composite number we can easily calculate
+mr(d) = mrp1/d(p1) where p1 is determined as in the Conjecture 2.10.
+Lemma 2.11. The sequence (mrd
+(d))d≥1 is bounded and U = 6.854102 . . . is an
+upper bound.
+Proof. If mr(d) is attained for αd then
+mr(d) = αd ≤ x
+d + 3x
+d/2 + 1 =
+d/√2
+2.618 . . ..
+The claim follows straightforwardly if we raise both sides of the inequality to the
+power d. 
+Corollary 2.12. In the interval [1, U] there is an accumulation point of the se￾quence (mrd
+(d))d≥1.
+Proof. The claim is direct consequence of lemma 2.11 and the Bolzano-Weierstrass
+Theorem. 
+3. Results
+In the Table 1 we listed irreducible, reciprocal, integer polynomials with even
+degree at most 34 having the smallest house. We add the column θ
+3/(2d)
+to the
+Table 2 so that it suggests the following
+Conjecture 3.1 (SZB). There is a constant T > 1 such that if α is not a root of
+unity, then α ≥ T
+1/d
+.
+It is easy to show that the conjecture of Schinzel and Zassenhaus is a direct
+consequence of the previous conjecture. In order to expand T
+1/d as a Taylor series
+in 1/d, we use the known Taylor series of function T
+x
+. Thus
+T
+1
+d = 1 +
+log(T )
+d
++
+log2
+(T )
+2!d
+2
++ · · · +
+logk
+(T )
+k!d
+k
++ · · · .
+If T = θ
+3/2 and if we take only two terms of the series we get the conjecture of
+Schinzel and Zassenhaus with Boyd’s [3] suggestion for c.
+In the following tables we listed irreducible, reciprocal, integer polynomials with
+even degree at most 34 having small house. If d = 2p where p is a prime number then
+all found polynomials are primitive, otherwise we marked a primitive polynomial
+with the symbol P. A polynomial which has small Mahler measure, less than 1.3,
+we marked with the symbol M. This list is only known to be complete through
+degree 20. If d > 22 only polynomials of height one are completely investigated.
+=====PAGE 7=====
+THE HOUSE OF A RECIPROCAL ALGEBRAIC INTEGER 7
+Table 1. Extreme values of α for reciprocal α of even degree
+d ≤ 34. The minimum mr(d) is attained for an α with minimal
+polynomial Rd(x) having ν roots outside the unit circle.
+d ν mr(d) Rd(x)
+2 1 2.61803398874989 1 3
+4 2 1.53922233842043 1 1 3
+6 2 1.32166315615906 1 2 2 1
+8 2 1.16928302978955 1 0 0 1 1
+10 2 1.12571482154239 1 0 1 1 0 1
+12 2 1.10805485364877 1 1 1 0 -1 -1 -1
+14 4 1.09390168574961 1 0 0 0 1 1 0 1
+16 4 1.08133391225354 R8(x
+2
+)
+18 4 1.07185072135591 1 0 1 1 1 2 1 2 2 1
+20 4 1.06099708837602 R10(x
+2
+)
+22 4 1.06621758541355 1 1 0 -1 0 0 0 0 0 -1 0 1
+24 4 1.05264184490679 R12(x
+2
+)
+26 8 1.05784846909829 1 0 0 1 0 -1 0 0 -1 -1 1 0 0 2
+28 8 1.04589755031246 R14(x
+2
+)
+30 6 1.04026214469874 R10(x
+3
+)
+32 8 1.03987206532993 R8(x
+4
+)
+34 8 1.04961810533324 1 0 1 1 0 1 0 0 0 0 0 0 1 0 1 1 0 1
+=====PAGE 8=====
+8 DRAGAN STANKOV
+Table 2. Let θ = 1.3247 . . . is the real root of x
+3 −x−1. Extreme
+values of α for α of degree d ≤ 28, calculated by Rhin and Wu
+[12], are greater than or equal to θ
+3/(2d)
+.
+d m(d) θ
+3/(2d) md
+(d) coefficients of Pd(x)
+1 2 > 1.524703 2 1 -2
+2 1.41421356 > 1.234788 2 1 0 -2
+3 1.15096392 = 1.150964 1.524703 1 1 0 -1
+4 1.18375181 > 1.111210 1.963553 1 1 0 0 1
+5 1.12164517 > 1.088020 1.775323 1 0 -1 -1 1 1
+6 1.07282986 = 1.072830 1.524703 P3(x
+2
+)
+7 1.09284559 > 1.062110 1.861708 1 1 0 0 1 -1 -1
+8 1.07562047 > 1.054140 1.791730 1 1 0 0 1 0 -1 0 1
+9 1.04798219 = 1.047982 1.524703 P3(x
+3
+)
+10 1.05907751 > 1.043082 1.775323 P5(x
+2
+)
+11 1.05712485 > 1.039090 1.842422 1 1 0 0 1 1 0 -1 0 1 0 -1
+12 1.03577500 = 1.035775 1.524703 P3(x
+4
+)
+13 1.05372001 > 1.032978 1.974367 1 0 -1 0 1 0 -1 -1 1 1 -1 -1 1 1
+14 1.04539255 > 1.030587 1.861708 P7(x
+2
+)
+15 1.02851905 = 1.028519 1.524703 P3(x
+5
+)
+16 1.03712124 > 1.026713 1.791730 P8(x
+2
+)
+17 1.03930211 > 1.025122 1.925798 1 1 0 -1 -1 0 1 1 0 -1 -1 0
+1 1 0 -1-1-1
+18 1.02371001 = 1.023710 1.524702 P3(x
+6
+)
+19 1.03641032 > 1.022448 1.972890 1 1 0 0 1 1 0 0 1 1 0 -1 0
+1 0 -1 0 1 0 -1
+20 1.02911491 > 1.021314 1.775323 P5(x
+4
+)
+21 1.02028875 = 1.020289 1.524703 P3(x
+7
+)
+22 1.02816577 > 1.019358 1.842422 P11(x
+2
+)
+23 1.02932014 > 1.018508 1.943841 1 1 0 -1 -1 0 1 1 0 -1 -1 0
+1 1 0 -1 -1 0 1 1 0 -1-1-1
+24 1.01773032 = 1.017730 1.524703 P3(x
+8
+)
+25 1.02322489 > 1.017015 1.775323 P5(x
+5
+)
+26 1.02650865 > 1.016355 1.974367 P13(x
+2
+)
+27 1.01574486 = 1.015745 1.524703 P3(x
+9
+)
+28 1.02244440 > 1.015178 1.861708 P7(x
+4
+)
+=====PAGE 9=====
+THE HOUSE OF A RECIPROCAL ALGEBRAIC INTEGER 9
+Table 3. Let τ = 1.125715 . . . be the house of x
+10 +x
+8 +x
+7 +x
+5 +
+x
+3 + x
+2 + 1. Extreme values of α for reciprocal α of even degree
+d ≤ 34 are greater than or equal to τ
+10/d
+.
+d mr(d) τ
+10/d mrd
+(d)
+2 2.618034 > 1.807765 6.854102
+4 1.539222 > 1.344531 5.613134
+6 1.321663 > 1.218187 5.329969
+8 1.169283 > 1.159539 3.494276
+10 1.125715 = 1.125715 3.268014
+12 1.108055 > 1.103715 3.425588
+14 1.093902 > 1.088265 3.513145
+16 1.081334 > 1.076819 3.494276
+18 1.071851 > 1.068000 3.486723
+20 1.060997 = 1.060997 3.268014
+22 1.066218 > 1.055301 4.098345
+24 1.052642 > 1.050578 3.425588
+26 1.057848 > 1.046599 4.514652
+28 1.045898 > 1.043199 3.513145
+30 1.040262 = 1.040262 3.268014
+32 1.039872 > 1.037699 3.494276
+34 1.049618 > 1.035443 5.188773
+=====PAGE 10=====
+10 DRAGAN STANKOV
+Table 4. Irreducible, reciprocal, integer polynomials with even
+degree at most 34 having small house.
+d House Out Coefficients
+2 2.61803398874989 1 1 3
+4 1.53922233842043 2 1 1 3 P
+4 1.61803398874989 2 1 0 3
+6 1.32166315615906 2 1 2 2 1
+6 1.32471795724474 3 1 1 -1 -3
+6 1.33076841869444 2 1 1 0 -2
+6 1.33950727686218 2 1 0 2 1
+8 1.16928302978955 2 1 0 0 1 1 P
+8 1.17050710134464 2 1 1 1 0 -1 P
+8 1.18375181855821 4 1 1 0 1 3 P
+8 1.21502361972591 2 1 2 2 1 1 P
+8 1.21962614693622 2 1 1 1 0 1 P
+10 1.12571482154239 2 1 0 1 1 0 1 M
+10 1.13295293839656 2 1 1 0 0 0 -1 M
+10 1.14208745799486 2 1 1 0 -1 0 0
+10 1.16703006058662 2 1 0 0 0 1 1
+10 1.17004216879649 2 1 0 0 1 0 -1
+10 1.17628081825992 1 1 1 0 -1 -1 -1 M
+12 1.10805485364877 2 1 1 1 0 -1 -1 -1 PM
+12 1.11850195225747 2 1 1 0 0 0 -1 -1 PM
+12 1.12445269119837 2 1 0 1 0 0 1 -1 PM
+12 1.12742072023266 4 1 1 1 1 1 2 3 P
+12 1.12819252128504 2 1 0 1 1 1 2 1 PM
+12 1.13861753595063 4 1 1 1 1 2 2 3 P
+12 1.14103240247447 2 1 1 0 -1 0 1 1 P
+12 1.14211801611167 2 1 0 0 1 -1 -1 1 P
+12 1.14460531348308 2 1 2 2 1 1 1 1 P
+14 1.09390168574961 4 1 0 0 0 1 1 0 1
+14 1.09663696733953 4 1 1 0 0 1 0 -1 -1
+14 1.09873127474994 4 1 1 0 -1 0 1 1 1
+14 1.10540085265079 3 1 1 1 0 -1 -1 -1 -1 M
+14 1.10912255228309 4 1 0 0 0 -1 0 1 1
+14 1.11020596746828 4 1 1 1 1 1 0 1 1
+14 1.11132960322928 4 1 1 2 2 2 2 1 1
+14 1.11141077514688 4 1 0 -1 0 1 1 0 -2
+14 1.11157496383649 3 1 1 1 1 0 -1 -2 -3
+=====PAGE 11=====
+THE HOUSE OF A RECIPROCAL ALGEBRAIC INTEGER 11
+Table 5. Irreducible, reciprocal, integer polynomials with even
+degree at most 34 having small house.
+d House Out Coefficients
+16 1.08133391225354 4 1 0 0 0 0 0 1 0 1
+16 1.08189976492494 4 1 0 1 0 1 0 0 0 -1
+16 1.08568941631979 4 1 1 1 1 0 0 -1 -2 -1 P
+16 1.08800359308148 8 1 0 1 0 0 0 1 0 3
+16 1.09054731172112 4 1 0 -1 -1 0 2 1 -1 -1 P
+16 1.09145310961609 4 1 0 -1 0 0 1 1 -1 -1 P
+16 1.09341867119317 4 1 1 1 2 2 2 2 2 3 P
+16 1.09441893214119 4 1 1 0 0 0 0 1 0 -1 P
+18 1.07185072135591 4 1 0 1 1 1 2 1 2 2 1 P
+18 1.07715254391892 4 1 1 0 -1 0 0 -1 -1 1 2 P
+18 1.08350235040111 4 1 0 1 0 0 1 0 1 1 1 P
+18 1.08507352195696 4 1 0 0 1 1 0 0 2 1 -1 P
+18 1.08914119715632 4 1 0 0 1 0 1 0 0 1 -1 P
+18 1.09054731172112 4 1 -1 0 0 0 1 -1 0 1 -1 P
+18 1.09059677435683 6 1 0 1 1 1 1 2 2 1 3 P
+18 1.09151857842220 4 1 0 0 1 0 0 1 -1 -1 1 P
+18 1.09217083605099 6 1 1 0 -1 -1 1 2 1 0 -1 P
+18 1.09282468746958 3 1 1 0 0 0 -1 -1 0 0 -1 PM
+18 1.09381566687105 4 1 0 1 1 1 1 1 1 1 0 P
+20 1.06099708837602 4 1 0 0 0 1 0 1 0 0 0 1
+20 1.06440262043860 4 1 0 1 0 0 0 0 0 0 0 -1
+20 1.06554639211891 4 1 1 0 -1 -1 -1 -1 -1 0 2 3 PM
+20 1.06868491988746 4 1 0 1 0 0 0 -1 0 0 0 0
+20 1.07086533169145 6 1 1 0 -1 -1 -1 0 0 0 1 2 P
+20 1.07888517088957 8 1 1 0 0 1 1 0 1 2 0 -1 P
+20 1.08029165533508 4 1 0 0 0 0 0 0 0 1 0 1
+20 1.08081406854476 4 1 1 1 0 0 0 0 -1 -1 0 0 P
+20 1.08093254714134 4 1 1 0 0 0 -1 -1 0 0 0 1 PM
+20 1.08100667136043 4 1 1 0 0 0 0 0 -1 0 1 1 P
+20 1.08111514762666 4 1 0 0 1 0 0 0 0 -1 -1 1 P
+20 1.08168487499664 4 1 0 0 0 0 0 1 0 0 0 -1
+20 1.08205695902988 4 1 1 -1 -1 1 0 -1 0 0 0 1 P
+20 1.08213153864244 4 1 0 -1 1 0 -2 1 1 -1 0 1 P
+20 1.08215867145095 6 1 1 1 0 -1 -2 -1 -1 1 1 1 P
+20 1.08222782056950 4 1 1 0 -1 0 1 1 0 0 0 1 P
+20 1.08228216492799 6 1 0 -1 0 1 1 -1 0 2 0 -1 P
+20 1.08286885593631 6 1 -1 1 0 0 0 1 -1 0 1 -1 P
+=====PAGE 12=====
+12 DRAGAN STANKOV
+Table 6. Irreducible, reciprocal, integer polynomials with even
+degree at most 34 having small house.
+d House Out Coefficients
+22 1.06621758541355 4 1 1 0 -1 0 0 0 0 0 -1 0 1 M
+22 1.06827041313888 6 1 1 1 0 -1 -1 0 1 2 1 -1 -1
+22 1.06843153438173 7 1 1 1 1 1 0 0 -1 -1 -2 -1 -1
+22 1.06849271893547 7 1 0 1 0 1 0 0 0 -1 0 -2 1
+22 1.06857505098600 8 1 0 -1 0 1 1 -1 -1 1 2 0 -3
+22 1.07151243860039 4 1 0 1 1 0 1 0 1 1 1 2 1
+22 1.07266460893982 5 1 1 1 0 -1 -1 -1 0 0 0 0 -1
+22 1.07448519196034 6 1 1 0 -1 0 1 1 0 0 0 0 -1
+22 1.07483796674177 4 1 1 0 0 0 -1 -1 0 0 0 1 1 M
+22 1.07534302358553 4 1 1 1 0 -1 -1 0 0 1 0 -1 -1
+22 1.07656105250927 6 1 0 0 1 0 0 0 1 1 0 1 1
+22 1.07711967842550 9 1 0 1 0 1 0 1 1 0 2 -1 1
+22 1.07719162675888 4 1 1 1 0 0 -1 -1 -1 0 1 2 2
+22 1.07798582029041 7 1 1 1 1 0 0 0 -1 0 -1 -2 -2
+24 1.05264184490679 4 1 0 1 0 1 0 0 0 -1 0 -1 0 -1
+24 1.05351295923098 6 1 0 0 0 0 0 0 0 0 1 0 0 1
+24 1.05388045665602 6 1 0 0 1 0 0 1 0 0 0 0 0 -1
+24 1.05759252657036 4 1 0 1 0 0 0 0 0 0 0 -1 0 -1
+24 1.05784057193422 12 1 0 0 1 0 0 0 0 0 1 0 0 3
+24 1.06003424557321 4 1 0 1 1 0 2 0 1 1 0 1 0 1 PM
+24 1.06040213654932 4 1 0 0 0 1 0 0 0 0 0 1 0 -1
+24 1.06177436224626 6 1 1 1 1 0 -1 -2 -2 -2 -1 1 2 3 P
+24 1.06180069703907 8 1 0 1 0 1 0 1 0 1 0 2 0 3
+24 1.06216407455959 4 1 0 0 0 1 0 1 0 1 0 2 0 1
+24 1.06490580489257 4 1 1 1 0 0 0 0 -1 -1 0 0 0 -1 P
+24 1.06535138762690 4 1 1 1 0 -1 -1 -1 0 0 0 0 0 1 PM
+24 1.06537706223156 6 1 1 0 -1 -2 -1 1 2 2 0 -1 -1 -1 P
+26 1.05784846909829 8 1 0 0 1 0 -1 0 0 -1 -1 1 0 0 2
+26 1.05968760806902 8 1 1 0 0 0 0 1 0 -1 0 1 1 1 1
+26 1.06184735727122 6 1 0 1 0 0 1 0 1 1 0 1 0 0 1
+26 1.06277446310360 10 1 0 0 0 0 0 1 1 0 0 0 -1 1 1
+26 1.06342599606179 6 1 1 0 0 0 0 0 0 1 1 1 0 -1 -1
+26 1.06345648424260 6 1 0 0 0 0 1 1 0 0 0 1 1 0 1
+26 1.06559111842191 6 1 1 0 0 1 0 -1 0 1 -1 -1 0 0 -1
+26 1.06596578704523 6 1 1 1 0 0 0 1 1 1 0 -1 -1 0 0
+26 1.06619413895030 6 1 1 0 0 0 0 0 -1 0 1 0 0 0 -1
+26 1.06644267309866 6 1 0 0 0 0 1 0 1 1 0 0 0 1 1
+26 1.06666365977337 4 1 1 0 0 0 -1 -1 0 1 1 1 1 0 -1 M
+=====PAGE 13=====
+THE HOUSE OF A RECIPROCAL ALGEBRAIC INTEGER 13
+Table 7. Irreducible, reciprocal, integer polynomials with even
+degree at most 34 having small house.
+d House Out Coefficients
+28 1.04589755031246 8 1 0 0 0 0 0 0 0 1 0 1 0 0 0 1
+28 1.04720435796435 8 1 0 1 0 0 0 0 0 1 0 0 0 -1 0 -1
+28 1.04820383263464 8 1 0 1 0 0 0 -1 0 0 0 1 0 1 0 1
+28 1.05138045095521 6 1 0 1 0 1 0 0 0 -1 0 -1 0 -1 0 -1
+28 1.05314887470058 8 1 0 0 0 0 0 0 0 -1 0 0 0 1 0 1
+28 1.05366311858595 8 1 0 1 0 1 0 1 0 1 0 0 0 1 0 1
+28 1.05419618820658 8 1 0 1 0 2 0 2 0 2 0 2 0 1 0 1
+28 1.05423468693972 8 1 0 0 0 -1 0 0 0 1 0 1 0 0 0 -2
+28 1.05431255509763 6 1 0 1 0 1 0 1 0 0 0 -1 0 -2 0 -3
+28 1.05616339145825 6 1 0 1 0 0 0 0 0 0 0 -1 0 -1 0 -1
+28 1.05637230762463 6 1 1 1 0 0 -1 -1 -1 0 0 0 0 1 0 0 P
+28 1.05798761666627 8 1 0 2 0 2 0 1 0 0 0 0 0 2 0 3
+28 1.05910355609770 6 1 0 -1 0 0 1 0 -1 1 0 0 -1 -1 1 1 P
+30 1.04026214469874 6 1 0 0 0 0 0 1 0 0 1 0 0 0 0 0 1
+30 1.04248694101431 6 1 0 0 1 0 0 0 0 0 0 0 0 0 0 0 -1
+30 1.04528115508851 6 1 0 0 1 0 0 0 0 0 -1 0 0 0 0 0 0
+30 1.04978612425248 6 1 0 1 1 1 2 1 3 2 3 3 3 4 3 4 3 PM
+30 1.05283588953315 6 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 1
+30 1.05374090226554 6 1 0 0 0 0 0 0 0 0 1 0 0 0 0 0 -1
+30 1.05561042764362 3 1 0 0 1 0 0 0 0 0 -1 0 0 -1 0 0 -1
+30 1.05736311561234 10 1 0 0 0 0 2 0 0 0 0 2 0 0 0 0 1
+30 1.05737367134034 6 1 1 0 0 0 -1 -1 0 0 0 1 1 0 0 0 -1 PM
+30 1.05785144758134 15 1 0 0 0 0 1 0 0 0 0 -1 0 0 0 0 -3
+30 1.05836091217175 6 1 1 0 0 0 0 0 0 1 0 -1 0 0 0 1 1 P
+30 1.05867431886766 6 1 0 1 0 0 0 -1 0 -1 1 0 1 1 0 1 -1 P
+32 1.03987206532993 8 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1
+32 1.04014410776822 8 1 0 0 0 1 0 0 0 1 0 0 0 0 0 0 0 -1
+32 1.04196421067126 8 1 0 1 0 1 0 1 0 0 0 0 0 -1 0 -2 0 -1
+32 1.04307410718581 16 1 0 0 0 1 0 0 0 0 0 0 0 1 0 0 0 3
+32 1.04429273277234 8 1 0 0 0 -1 0 1 0 0 0 -2 0 1 0 1 0 -1
+32 1.04472633240294 8 1 0 0 0 -1 0 0 0 0 0 1 0 1 0 -1 0 -1
+32 1.04566661570176 8 1 0 1 0 1 0 2 0 2 0 2 0 2 0 2 0 3
+32 1.04614479501702 8 1 0 1 0 0 0 0 0 0 0 0 0 1 0 0 0 -1
+32 1.04891831290646 8 1 0 0 0 0 0 1 0 -1 0 0 0 0 0 -1 0 1
+32 1.04989575593276 8 1 0 0 0 2 0 0 0 2 0 0 0 1 0 0 0 1
+32 1.05025977911128 8 1 0 1 0 1 0 1 0 0 0 1 0 1 0 0 0 1
+32 1.05069363916743 8 1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 -1
+32 1.05077230417714 8 1 0 -1 1 0 -1 1 -1 -1 1 -1 0 1 -1 1 1 -1 P
+=====PAGE 14=====
+14 DRAGAN STANKOV
+Table 8. Irreducible, reciprocal, integer polynomials with even
+degree at most 34 having small house.
+d House Out Coefficients
+34 1.04961810533324 8 1 0 1 1 0 1 0 0 0 0 0 0 1 0 1 1 0 1
+34 1.05022062041836 7 1 1 1 1 0 -1 -2 -2 -2 -1 1 2 3 2 1 -1 -3 -3 M
+34 1.05071690069432 8 1 1 0 -1 0 1 1 0 0 0 0 0 1 1 0 -1 0 0
+34 1.05082250196013 8 1 1 0 0 0 0 1 1 0 0 0 0 1 0 -1 0 1 1
+34 1.05105473087034 6 1 0 1 0 0 0 0 0 1 1 1 1 0 1 0 1 1 1
+34 1.05115446958173 8 1 0 0 1 0 -1 1 0 -1 0 1 0 0 1 1 -1 0 1
+34 1.05136643237339 6 1 1 1 0 0 0 1 0 0 -1 0 0 1 0 0 -1 0 -1
+34 1.05182663296743 8 1 0 -1 0 1 1 -1 -1 1 1 0 0 0 0 1 1 0 -1
+34 1.05221475176357 7 1 1 0 0 0 -1 -1 0 0 0 1 1 0 0 0 -1 -1 -1 M
+34 1.05372780022456 8 1 0 0 1 0 0 0 0 0 -1 0 0 -1 1 1 0 1 1
+34 1.05394569820733 8 1 0 1 0 1 1 1 1 1 1 1 1 1 1 1 0 1 0
+34 1.05406220416025 8 1 1 1 1 0 0 0 -1 0 1 0 1 0 -1 1 0 0 1
+=====PAGE 15=====
+THE HOUSE OF A RECIPROCAL ALGEBRAIC INTEGER 15
+References
+1. F. Amoroso. f-transfinite diameter and number-theoretic applications, Ann. Inst. Fourier,
+Grenoble, 43 (1993), 1179–1198.
+2. A.Dubickas. On a conjecture of A. Schinzel and H. Zassenhaus, Acta Arith., 63 (1993), no.
+1, 15–20.
+3. D. W. Boyd, The maximal modulus of an algebraic integer, Math. Comp. 45 (1985) 243–249.
+4. V. Flammang. Trace of totally positive algebraic integers and integer transfinite diameter,
+Math. Comp. 78 (2009), no. 266, 1119–1125.
+5. L. Kronecker. Zwei S¨atze ¨uber Gleichugen mit ganzzahligen Koeffizienten, J. reine angew.
+Math. 53 (1857), 173–175.
+6. M. Langevin. M´ethode de Fekete-Szeg¨o et probl`eme de Lehmer, C. R. Acad. Sci. Paris, S´erie
+1 Math. 301 (1985), no. 10, 463–466.
+7. M. Langevin. Minorations de la maison et de la mesure de Mahler de certains entiers
+alg´ebriques, C. R. Acad. Sci. Paris, 303, S´erie I, (1986), no. 12, 523–526.
+8. E. M. Matveev. On the cardinality of algebraic integers, Math. Notes 49 (1991), 437–438.
+9. M. Mignotte. Sur un th´eor`eme de M. Langevin, Acta Arith. 54 (1989), 81–86.
+10. G. Rhin, C.J. Smyth. On the absolute Mahler measure of polynomials having all zeros in a
+sector, Math. Comp. 64 (209) (1995), 295–304.
+11. G. Rhin, Q. Wu. On the absolute Mahler measure of polynomials having all zeros in a sector
+II, Math. Comp. 74 (249) (2004), 383-388.
+12. G. Rhin, Q. Wu. On the smallest value of the maximal modulus of an algebraic integer, Math.
+Comp. 76 (258) (2007), 1025–1038.
+13. Robinson, Raphael M. Intervals containing infinitely many sets of conjugate algebraic inte￾gers, Studies in mathematical analysis and related topics, Stanford Univ. Press, Stanford,
+Calif. (1962), 305–315.
+14. A. Schinzel, H. Zassenhaus. A refinement of two theorems of Kronecker, Michigan Math. J.
+12 (1965), 81–85.
+15. C. J. Smyth. On the product of the conjugates outside the unit circle of an algebraic integer,
+Bull. London Math. Soc, 3 (1971), 169–175.
+16. C.J. Smyth. The mean value of totally real algebraic numbers, Math. Comp. 42 (1984), 663–
+681.
+17. Stankov, D.: On the distribution modulo 1 of the sum of powers of a Salem number. Comptes
+Rendus - Mathematique, 354(6), 569–576 (2016)
+18. P. Voutier. An effective lower bound for the height of algebraic numbers, Acta Arith. 74 (1996),
+no. 1, 81–95.
+19. Q. Wu. On the linear independence measure of logarithms of rational numbers, Math. Comp.
+72 (2003), 901–911.
+E-mail address: dstankov@rgf.bg.ac.rs

@@ -1,0 +1,2223 @@
+{
+ "sr": 24000,
+ "total": 144.885,
+ "words": 395,
+ "wpm_in_paragraphs": 176.6,
+ "settings": {
+  "engine": "kokoro",
+  "voice": "bm_george",
+  "speed": 1.05,
+  "max_pause": 0.4,
+  "para_gap": 0.65,
+  "lead": 0.3,
+  "tail": 0.5,
+  "tempo": 1.0,
+  "exaggeration": 0.5,
+  "cfg": 0.5,
+  "max_wer": 0.05,
+  "tries": 3,
+  "seed": 1234,
+  "device": null
+ },
+ "paragraphs": [
+  {
+   "start": 0.3,
+   "end": 12.154,
+   "text": "YouTube's best maths explainers beat our AI-drafted ones on twenty-nine of the thirty-nine things we measured. Here are six of them, ours in red and theirs in blue. Which one would you fix first?",
+   "sentences": [
+    {
+     "text": "YouTube's best maths explainers beat our AI-drafted ones on twenty-nine of the thirty-nine things we measured.",
+     "start": 0.3,
+     "end": 6.862,
+     "words": [
+      {
+       "w": "YouTube's",
+       "start": 0.3,
+       "end": 0.774
+      },
+      {
+       "w": "best",
+       "start": 0.774,
+       "end": 1.086
+      },
+      {
+       "w": "maths",
+       "start": 1.086,
+       "end": 1.549
+      },
+      {
+       "w": "explainers",
+       "start": 1.549,
+       "end": 2.224
+      },
+      {
+       "w": "beat",
+       "start": 2.224,
+       "end": 2.536
+      },
+      {
+       "w": "our",
+       "start": 2.536,
+       "end": 2.749
+      },
+      {
+       "w": "AI-drafted",
+       "start": 2.749,
+       "end": 3.536
+      },
+      {
+       "w": "ones",
+       "start": 3.536,
+       "end": 4.149
+      },
+      {
+       "w": "on",
+       "start": 4.149,
+       "end": 4.362
+      },
+      {
+       "w": "twenty-nine",
+       "start": 4.362,
+       "end": 4.874
+      },
+      {
+       "w": "of",
+       "start": 4.874,
+       "end": 4.949
+      },
+      {
+       "w": "the",
+       "start": 4.949,
+       "end": 5.074
+      },
+      {
+       "w": "thirty-nine",
+       "start": 5.074,
+       "end": 5.649
+      },
+      {
+       "w": "things",
+       "start": 5.649,
+       "end": 6.012
+      },
+      {
+       "w": "we",
+       "start": 6.012,
+       "end": 6.136
+      },
+      {
+       "w": "measured",
+       "start": 6.136,
+       "end": 6.862
+      }
+     ]
+    },
+    {
+     "text": "Here are six of them, ours in red and theirs in blue.",
+     "start": 6.962,
+     "end": 10.496,
+     "words": [
+      {
+       "w": "Here",
+       "start": 6.962,
+       "end": 7.187
+      },
+      {
+       "w": "are",
+       "start": 7.187,
+       "end": 7.336
+      },
+      {
+       "w": "six",
+       "start": 7.336,
+       "end": 7.649
+      },
+      {
+       "w": "of",
+       "start": 7.649,
+       "end": 7.762
+      },
+      {
+       "w": "them",
+       "start": 7.762,
+       "end": 8.162
+      },
+      {
+       "w": "ours",
+       "start": 8.262,
+       "end": 8.586
+      },
+      {
+       "w": "in",
+       "start": 8.586,
+       "end": 8.749
+      },
+      {
+       "w": "red",
+       "start": 8.749,
+       "end": 9.086
+      },
+      {
+       "w": "and",
+       "start": 9.086,
+       "end": 9.224
+      },
+      {
+       "w": "theirs",
+       "start": 9.224,
+       "end": 9.674
+      },
+      {
+       "w": "in",
+       "start": 9.674,
+       "end": 9.849
+      },
+      {
+       "w": "blue",
+       "start": 9.849,
+       "end": 10.496
+      }
+     ]
+    },
+    {
+     "text": "Which one would you fix first?",
+     "start": 10.597,
+     "end": 12.154,
+     "words": [
+      {
+       "w": "Which",
+       "start": 10.597,
+       "end": 10.797
+      },
+      {
+       "w": "one",
+       "start": 10.797,
+       "end": 11.021
+      },
+      {
+       "w": "would",
+       "start": 11.021,
+       "end": 11.172
+      },
+      {
+       "w": "you",
+       "start": 11.172,
+       "end": 11.309
+      },
+      {
+       "w": "fix",
+       "start": 11.309,
+       "end": 11.609
+      },
+      {
+       "w": "first",
+       "start": 11.609,
+       "end": 12.154
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 13.954,
+   "end": 20.332,
+   "text": "It's the same question you face every time someone hands you a competitor teardown or a best-practices deck.",
+   "sentences": [
+    {
+     "text": "It's the same question you face every time someone hands you a competitor teardown or a best-practices deck.",
+     "start": 13.954,
+     "end": 20.332,
+     "words": [
+      {
+       "w": "It's",
+       "start": 13.954,
+       "end": 14.093
+      },
+      {
+       "w": "the",
+       "start": 14.093,
+       "end": 14.218
+      },
+      {
+       "w": "same",
+       "start": 14.218,
+       "end": 14.556
+      },
+      {
+       "w": "question",
+       "start": 14.556,
+       "end": 14.981
+      },
+      {
+       "w": "you",
+       "start": 14.981,
+       "end": 15.143
+      },
+      {
+       "w": "face",
+       "start": 15.143,
+       "end": 15.781
+      },
+      {
+       "w": "every",
+       "start": 15.781,
+       "end": 16.106
+      },
+      {
+       "w": "time",
+       "start": 16.106,
+       "end": 16.468
+      },
+      {
+       "w": "someone",
+       "start": 16.468,
+       "end": 16.893
+      },
+      {
+       "w": "hands",
+       "start": 16.893,
+       "end": 17.256
+      },
+      {
+       "w": "you",
+       "start": 17.256,
+       "end": 17.406
+      },
+      {
+       "w": "a",
+       "start": 17.406,
+       "end": 17.481
+      },
+      {
+       "w": "competitor",
+       "start": 17.481,
+       "end": 18.093
+      },
+      {
+       "w": "teardown",
+       "start": 18.093,
+       "end": 18.906
+      },
+      {
+       "w": "or",
+       "start": 18.906,
+       "end": 19.043
+      },
+      {
+       "w": "a",
+       "start": 19.043,
+       "end": 19.106
+      },
+      {
+       "w": "best-practices",
+       "start": 19.106,
+       "end": 20.043
+      },
+      {
+       "w": "deck",
+       "start": 20.043,
+       "end": 20.332
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 21.232,
+   "end": 29.218,
+   "text": "The problem is that all six separate the two groups, and so do twenty-three more, so the comparison can't tell you which difference matters.",
+   "sentences": [
+    {
+     "text": "The problem is that all six separate the two groups, and so do twenty-three more, so the comparison can't tell you which difference matters.",
+     "start": 21.232,
+     "end": 29.218,
+     "words": [
+      {
+       "w": "The",
+       "start": 21.232,
+       "end": 21.281
+      },
+      {
+       "w": "problem",
+       "start": 21.281,
+       "end": 21.794
+      },
+      {
+       "w": "is",
+       "start": 21.794,
+       "end": 21.981
+      },
+      {
+       "w": "that",
+       "start": 21.981,
+       "end": 22.194
+      },
+      {
+       "w": "all",
+       "start": 22.194,
+       "end": 22.481
+      },
+      {
+       "w": "six",
+       "start": 22.481,
+       "end": 22.869
+      },
+      {
+       "w": "separate",
+       "start": 22.869,
+       "end": 23.331
+      },
+      {
+       "w": "the",
+       "start": 23.331,
+       "end": 23.469
+      },
+      {
+       "w": "two",
+       "start": 23.469,
+       "end": 23.706
+      },
+      {
+       "w": "groups",
+       "start": 23.706,
+       "end": 24.381
+      },
+      {
+       "w": "and",
+       "start": 24.481,
+       "end": 24.619
+      },
+      {
+       "w": "so",
+       "start": 24.619,
+       "end": 24.856
+      },
+      {
+       "w": "do",
+       "start": 24.856,
+       "end": 25.031
+      },
+      {
+       "w": "twenty-three",
+       "start": 25.031,
+       "end": 25.581
+      },
+      {
+       "w": "more",
+       "start": 25.581,
+       "end": 26.106
+      },
+      {
+       "w": "so",
+       "start": 26.206,
+       "end": 26.369
+      },
+      {
+       "w": "the",
+       "start": 26.369,
+       "end": 26.456
+      },
+      {
+       "w": "comparison",
+       "start": 26.456,
+       "end": 27.169
+      },
+      {
+       "w": "can't",
+       "start": 27.169,
+       "end": 27.444
+      },
+      {
+       "w": "tell",
+       "start": 27.444,
+       "end": 27.706
+      },
+      {
+       "w": "you",
+       "start": 27.706,
+       "end": 27.931
+      },
+      {
+       "w": "which",
+       "start": 27.931,
+       "end": 28.169
+      },
+      {
+       "w": "difference",
+       "start": 28.169,
+       "end": 28.606
+      },
+      {
+       "w": "matters",
+       "start": 28.606,
+       "end": 29.218
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 29.668,
+   "end": 39.429,
+   "text": "It's like comparing Olympic sprinters with your running club: better shoes, better coaches, longer legs, and nothing in that data says which one makes them fast.",
+   "sentences": [
+    {
+     "text": "It's like comparing Olympic sprinters with your running club: better shoes, better coaches, longer legs, and nothing in that data says which one makes them fast.",
+     "start": 29.668,
+     "end": 39.429,
+     "words": [
+      {
+       "w": "It's",
+       "start": 29.668,
+       "end": 29.758
+      },
+      {
+       "w": "like",
+       "start": 29.758,
+       "end": 29.97
+      },
+      {
+       "w": "comparing",
+       "start": 29.97,
+       "end": 30.521
+      },
+      {
+       "w": "Olympic",
+       "start": 30.521,
+       "end": 30.92
+      },
+      {
+       "w": "sprinters",
+       "start": 30.92,
+       "end": 31.496
+      },
+      {
+       "w": "with",
+       "start": 31.496,
+       "end": 31.646
+      },
+      {
+       "w": "your",
+       "start": 31.646,
+       "end": 31.846
+      },
+      {
+       "w": "running",
+       "start": 31.846,
+       "end": 32.208
+      },
+      {
+       "w": "club",
+       "start": 32.208,
+       "end": 32.89
+      },
+      {
+       "w": "better",
+       "start": 32.99,
+       "end": 33.316
+      },
+      {
+       "w": "shoes",
+       "start": 33.316,
+       "end": 34.016
+      },
+      {
+       "w": "better",
+       "start": 34.116,
+       "end": 34.39
+      },
+      {
+       "w": "coaches",
+       "start": 34.39,
+       "end": 35.14
+      },
+      {
+       "w": "longer",
+       "start": 35.252,
+       "end": 35.59
+      },
+      {
+       "w": "legs",
+       "start": 35.59,
+       "end": 36.24
+      },
+      {
+       "w": "and",
+       "start": 36.34,
+       "end": 36.466
+      },
+      {
+       "w": "nothing",
+       "start": 36.466,
+       "end": 36.84
+      },
+      {
+       "w": "in",
+       "start": 36.84,
+       "end": 36.952
+      },
+      {
+       "w": "that",
+       "start": 36.952,
+       "end": 37.14
+      },
+      {
+       "w": "data",
+       "start": 37.14,
+       "end": 37.528
+      },
+      {
+       "w": "says",
+       "start": 37.528,
+       "end": 37.94
+      },
+      {
+       "w": "which",
+       "start": 37.94,
+       "end": 38.14
+      },
+      {
+       "w": "one",
+       "start": 38.14,
+       "end": 38.366
+      },
+      {
+       "w": "makes",
+       "start": 38.366,
+       "end": 38.64
+      },
+      {
+       "w": "them",
+       "start": 38.64,
+       "end": 38.852
+      },
+      {
+       "w": "fast",
+       "start": 38.852,
+       "end": 39.429
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 39.879,
+   "end": 54.24,
+   "text": "Our side was mostly slide decks read by a synthetic voice, their side was hits, chosen because they're good, and the judge was one AI that knew which videos were famous. With that many differences, almost anything you measure will line up.",
+   "sentences": [
+    {
+     "text": "Our side was mostly slide decks read by a synthetic voice, their side was hits, chosen because they're good, and the judge was one AI that knew which videos were famous.",
+     "start": 39.879,
+     "end": 50.594,
+     "words": [
+      {
+       "w": "Our",
+       "start": 39.879,
+       "end": 40.012
+      },
+      {
+       "w": "side",
+       "start": 40.012,
+       "end": 40.337
+      },
+      {
+       "w": "was",
+       "start": 40.337,
+       "end": 40.499
+      },
+      {
+       "w": "mostly",
+       "start": 40.499,
+       "end": 40.912
+      },
+      {
+       "w": "slide",
+       "start": 40.912,
+       "end": 41.337
+      },
+      {
+       "w": "decks",
+       "start": 41.337,
+       "end": 41.812
+      },
+      {
+       "w": "read",
+       "start": 41.812,
+       "end": 42.074
+      },
+      {
+       "w": "by",
+       "start": 42.074,
+       "end": 42.249
+      },
+      {
+       "w": "a",
+       "start": 42.249,
+       "end": 42.349
+      },
+      {
+       "w": "synthetic",
+       "start": 42.349,
+       "end": 42.899
+      },
+      {
+       "w": "voice",
+       "start": 42.899,
+       "end": 43.574
+      },
+      {
+       "w": "their",
+       "start": 43.674,
+       "end": 43.887
+      },
+      {
+       "w": "side",
+       "start": 43.887,
+       "end": 44.249
+      },
+      {
+       "w": "was",
+       "start": 44.249,
+       "end": 44.437
+      },
+      {
+       "w": "hits",
+       "start": 44.437,
+       "end": 45.024
+      },
+      {
+       "w": "chosen",
+       "start": 45.137,
+       "end": 45.574
+      },
+      {
+       "w": "because",
+       "start": 45.574,
+       "end": 45.924
+      },
+      {
+       "w": "they're",
+       "start": 45.924,
+       "end": 46.137
+      },
+      {
+       "w": "good",
+       "start": 46.137,
+       "end": 46.724
+      },
+      {
+       "w": "and",
+       "start": 46.824,
+       "end": 46.937
+      },
+      {
+       "w": "the",
+       "start": 46.937,
+       "end": 47.037
+      },
+      {
+       "w": "judge",
+       "start": 47.037,
+       "end": 47.449
+      },
+      {
+       "w": "was",
+       "start": 47.449,
+       "end": 47.637
+      },
+      {
+       "w": "one",
+       "start": 47.637,
+       "end": 47.887
+      },
+      {
+       "w": "AI",
+       "start": 47.887,
+       "end": 48.399
+      },
+      {
+       "w": "that",
+       "start": 48.399,
+       "end": 48.599
+      },
+      {
+       "w": "knew",
+       "start": 48.599,
+       "end": 48.924
+      },
+      {
+       "w": "which",
+       "start": 48.924,
+       "end": 49.162
+      },
+      {
+       "w": "videos",
+       "start": 49.162,
+       "end": 49.649
+      },
+      {
+       "w": "were",
+       "start": 49.649,
+       "end": 49.787
+      },
+      {
+       "w": "famous",
+       "start": 49.787,
+       "end": 50.594
+      }
+     ]
+    },
+    {
+     "text": "With that many differences, almost anything you measure will line up.",
+     "start": 50.694,
+     "end": 54.24,
+     "words": [
+      {
+       "w": "With",
+       "start": 50.694,
+       "end": 50.869
+      },
+      {
+       "w": "that",
+       "start": 50.869,
+       "end": 51.094
+      },
+      {
+       "w": "many",
+       "start": 51.094,
+       "end": 51.319
+      },
+      {
+       "w": "differences",
+       "start": 51.319,
+       "end": 52.119
+      },
+      {
+       "w": "almost",
+       "start": 52.219,
+       "end": 52.632
+      },
+      {
+       "w": "anything",
+       "start": 52.632,
+       "end": 53.069
+      },
+      {
+       "w": "you",
+       "start": 53.069,
+       "end": 53.194
+      },
+      {
+       "w": "measure",
+       "start": 53.194,
+       "end": 53.544
+      },
+      {
+       "w": "will",
+       "start": 53.544,
+       "end": 53.719
+      },
+      {
+       "w": "line",
+       "start": 53.719,
+       "end": 54.044
+      },
+      {
+       "w": "up",
+       "start": 54.044,
+       "end": 54.24
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 55.14,
+   "end": 59.312,
+   "text": "What does tell you something is changing one thing and watching what happens.",
+   "sentences": [
+    {
+     "text": "What does tell you something is changing one thing and watching what happens.",
+     "start": 55.14,
+     "end": 59.312,
+     "words": [
+      {
+       "w": "What",
+       "start": 55.14,
+       "end": 55.271
+      },
+      {
+       "w": "does",
+       "start": 55.271,
+       "end": 55.546
+      },
+      {
+       "w": "tell",
+       "start": 55.546,
+       "end": 55.771
+      },
+      {
+       "w": "you",
+       "start": 55.771,
+       "end": 55.908
+      },
+      {
+       "w": "something",
+       "start": 55.908,
+       "end": 56.421
+      },
+      {
+       "w": "is",
+       "start": 56.421,
+       "end": 56.584
+      },
+      {
+       "w": "changing",
+       "start": 56.584,
+       "end": 57.096
+      },
+      {
+       "w": "one",
+       "start": 57.096,
+       "end": 57.334
+      },
+      {
+       "w": "thing",
+       "start": 57.334,
+       "end": 57.946
+      },
+      {
+       "w": "and",
+       "start": 57.946,
+       "end": 58.121
+      },
+      {
+       "w": "watching",
+       "start": 58.121,
+       "end": 58.521
+      },
+      {
+       "w": "what",
+       "start": 58.521,
+       "end": 58.696
+      },
+      {
+       "w": "happens",
+       "start": 58.696,
+       "end": 59.312
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 59.762,
+   "end": 74.957,
+   "text": "Derek Muller did that for his PhD, before he started Veritasium. He made versions of the same physics lesson: a clear, tidy explanation, and one that starts from the wrong idea most students already hold. Which group do you think learned more?",
+   "sentences": [
+    {
+     "text": "Derek Muller did that for his PhD, before he started Veritasium.",
+     "start": 59.762,
+     "end": 64.156,
+     "words": [
+      {
+       "w": "Derek",
+       "start": 59.762,
+       "end": 60.046
+      },
+      {
+       "w": "Muller",
+       "start": 60.046,
+       "end": 60.334
+      },
+      {
+       "w": "did",
+       "start": 60.334,
+       "end": 60.546
+      },
+      {
+       "w": "that",
+       "start": 60.546,
+       "end": 60.796
+      },
+      {
+       "w": "for",
+       "start": 60.796,
+       "end": 60.909
+      },
+      {
+       "w": "his",
+       "start": 60.909,
+       "end": 61.084
+      },
+      {
+       "w": "PhD",
+       "start": 61.084,
+       "end": 62.071
+      },
+      {
+       "w": "before",
+       "start": 62.171,
+       "end": 62.484
+      },
+      {
+       "w": "he",
+       "start": 62.484,
+       "end": 62.596
+      },
+      {
+       "w": "started",
+       "start": 62.596,
+       "end": 63.021
+      },
+      {
+       "w": "Veritasium",
+       "start": 63.021,
+       "end": 64.156
+      }
+     ]
+    },
+    {
+     "text": "He made versions of the same physics lesson: a clear, tidy explanation, and one that starts from the wrong idea most students already hold.",
+     "start": 64.231,
+     "end": 73.096,
+     "words": [
+      {
+       "w": "He",
+       "start": 64.231,
+       "end": 64.369
+      },
+      {
+       "w": "made",
+       "start": 64.369,
+       "end": 64.581
+      },
+      {
+       "w": "versions",
+       "start": 64.581,
+       "end": 65.094
+      },
+      {
+       "w": "of",
+       "start": 65.094,
+       "end": 65.169
+      },
+      {
+       "w": "the",
+       "start": 65.169,
+       "end": 65.294
+      },
+      {
+       "w": "same",
+       "start": 65.294,
+       "end": 65.644
+      },
+      {
+       "w": "physics",
+       "start": 65.644,
+       "end": 66.031
+      },
+      {
+       "w": "lesson",
+       "start": 66.031,
+       "end": 66.656
+      },
+      {
+       "w": "a",
+       "start": 66.756,
+       "end": 66.869
+      },
+      {
+       "w": "clear",
+       "start": 66.869,
+       "end": 67.331
+      },
+      {
+       "w": "tidy",
+       "start": 67.419,
+       "end": 67.831
+      },
+      {
+       "w": "explanation",
+       "start": 67.831,
+       "end": 68.931
+      },
+      {
+       "w": "and",
+       "start": 69.031,
+       "end": 69.156
+      },
+      {
+       "w": "one",
+       "start": 69.156,
+       "end": 69.381
+      },
+      {
+       "w": "that",
+       "start": 69.381,
+       "end": 69.531
+      },
+      {
+       "w": "starts",
+       "start": 69.531,
+       "end": 69.931
+      },
+      {
+       "w": "from",
+       "start": 69.931,
+       "end": 70.069
+      },
+      {
+       "w": "the",
+       "start": 70.069,
+       "end": 70.156
+      },
+      {
+       "w": "wrong",
+       "start": 70.156,
+       "end": 70.481
+      },
+      {
+       "w": "idea",
+       "start": 70.481,
+       "end": 70.981
+      },
+      {
+       "w": "most",
+       "start": 70.981,
+       "end": 71.344
+      },
+      {
+       "w": "students",
+       "start": 71.344,
+       "end": 71.994
+      },
+      {
+       "w": "already",
+       "start": 71.994,
+       "end": 72.394
+      },
+      {
+       "w": "hold",
+       "start": 72.394,
+       "end": 73.096
+      }
+     ]
+    },
+    {
+     "text": "Which group do you think learned more?",
+     "start": 73.196,
+     "end": 74.957,
+     "words": [
+      {
+       "w": "Which",
+       "start": 73.196,
+       "end": 73.434
+      },
+      {
+       "w": "group",
+       "start": 73.434,
+       "end": 73.734
+      },
+      {
+       "w": "do",
+       "start": 73.734,
+       "end": 73.859
+      },
+      {
+       "w": "you",
+       "start": 73.859,
+       "end": 73.984
+      },
+      {
+       "w": "think",
+       "start": 73.984,
+       "end": 74.246
+      },
+      {
+       "w": "learned",
+       "start": 74.246,
+       "end": 74.596
+      },
+      {
+       "w": "more",
+       "start": 74.596,
+       "end": 74.957
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 76.757,
+   "end": 87.783,
+   "text": "Students rated the tidy version as clearer, but in one of his experiments the wrong-idea-first group scored about nine out of twenty-six, against under seven for the tidy one.",
+   "sentences": [
+    {
+     "text": "Students rated the tidy version as clearer, but in one of his experiments the wrong-idea-first group scored about nine out of twenty-six, against under seven for the tidy one.",
+     "start": 76.757,
+     "end": 87.783,
+     "words": [
+      {
+       "w": "Students",
+       "start": 76.757,
+       "end": 77.267
+      },
+      {
+       "w": "rated",
+       "start": 77.267,
+       "end": 77.679
+      },
+      {
+       "w": "the",
+       "start": 77.679,
+       "end": 77.817
+      },
+      {
+       "w": "tidy",
+       "start": 77.817,
+       "end": 78.179
+      },
+      {
+       "w": "version",
+       "start": 78.179,
+       "end": 78.629
+      },
+      {
+       "w": "as",
+       "start": 78.629,
+       "end": 78.792
+      },
+      {
+       "w": "clearer",
+       "start": 78.792,
+       "end": 79.504
+      },
+      {
+       "w": "but",
+       "start": 79.604,
+       "end": 79.754
+      },
+      {
+       "w": "in",
+       "start": 79.754,
+       "end": 79.879
+      },
+      {
+       "w": "one",
+       "start": 79.879,
+       "end": 80.017
+      },
+      {
+       "w": "of",
+       "start": 80.017,
+       "end": 80.092
+      },
+      {
+       "w": "his",
+       "start": 80.092,
+       "end": 80.254
+      },
+      {
+       "w": "experiments",
+       "start": 80.254,
+       "end": 81.292
+      },
+      {
+       "w": "the",
+       "start": 81.292,
+       "end": 81.429
+      },
+      {
+       "w": "wrong-idea-first",
+       "start": 81.429,
+       "end": 82.379
+      },
+      {
+       "w": "group",
+       "start": 82.379,
+       "end": 82.704
+      },
+      {
+       "w": "scored",
+       "start": 82.704,
+       "end": 83.154
+      },
+      {
+       "w": "about",
+       "start": 83.154,
+       "end": 83.479
+      },
+      {
+       "w": "nine",
+       "start": 83.479,
+       "end": 83.917
+      },
+      {
+       "w": "out",
+       "start": 83.917,
+       "end": 84.092
+      },
+      {
+       "w": "of",
+       "start": 84.092,
+       "end": 84.204
+      },
+      {
+       "w": "twenty-six",
+       "start": 84.204,
+       "end": 85.254
+      },
+      {
+       "w": "against",
+       "start": 85.367,
+       "end": 85.779
+      },
+      {
+       "w": "under",
+       "start": 85.779,
+       "end": 86.092
+      },
+      {
+       "w": "seven",
+       "start": 86.092,
+       "end": 86.692
+      },
+      {
+       "w": "for",
+       "start": 86.692,
+       "end": 86.829
+      },
+      {
+       "w": "the",
+       "start": 86.829,
+       "end": 86.967
+      },
+      {
+       "w": "tidy",
+       "start": 86.967,
+       "end": 87.429
+      },
+      {
+       "w": "one",
+       "start": 87.429,
+       "end": 87.783
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 88.683,
+   "end": 104.9,
+   "text": "Vee sauce does something similar in its first ninety seconds. Its Banach Tarski video opens with a famous trick that seems to make chocolate out of nothing, shows you that each square along the cut gets a bit shorter, and only then tells you that a real version exists.",
+   "sentences": [
+    {
+     "text": "Vee sauce does something similar in its first ninety seconds.",
+     "start": 88.683,
+     "end": 92.126,
+     "words": [
+      {
+       "w": "Vee",
+       "start": 88.683,
+       "end": 88.869
+      },
+      {
+       "w": "sauce",
+       "start": 88.869,
+       "end": 89.206
+      },
+      {
+       "w": "does",
+       "start": 89.206,
+       "end": 89.381
+      },
+      {
+       "w": "something",
+       "start": 89.381,
+       "end": 89.781
+      },
+      {
+       "w": "similar",
+       "start": 89.781,
+       "end": 90.343
+      },
+      {
+       "w": "in",
+       "start": 90.343,
+       "end": 90.468
+      },
+      {
+       "w": "its",
+       "start": 90.468,
+       "end": 90.656
+      },
+      {
+       "w": "first",
+       "start": 90.656,
+       "end": 90.981
+      },
+      {
+       "w": "ninety",
+       "start": 90.981,
+       "end": 91.319
+      },
+      {
+       "w": "seconds",
+       "start": 91.319,
+       "end": 92.126
+      }
+     ]
+    },
+    {
+     "text": "Its Banach Tarski video opens with a famous trick that seems to make chocolate out of nothing, shows you that each square along the cut gets a bit shorter, and only then tells you that a real version exists.",
+     "start": 92.226,
+     "end": 104.9,
+     "words": [
+      {
+       "w": "Its",
+       "start": 92.226,
+       "end": 92.476
+      },
+      {
+       "w": "Banach",
+       "start": 92.476,
+       "end": 92.876
+      },
+      {
+       "w": "Tarski",
+       "start": 92.876,
+       "end": 93.351
+      },
+      {
+       "w": "video",
+       "start": 93.351,
+       "end": 93.789
+      },
+      {
+       "w": "opens",
+       "start": 93.789,
+       "end": 94.226
+      },
+      {
+       "w": "with",
+       "start": 94.226,
+       "end": 94.363
+      },
+      {
+       "w": "a",
+       "start": 94.363,
+       "end": 94.463
+      },
+      {
+       "w": "famous",
+       "start": 94.463,
+       "end": 94.889
+      },
+      {
+       "w": "trick",
+       "start": 94.889,
+       "end": 95.489
+      },
+      {
+       "w": "that",
+       "start": 95.489,
+       "end": 95.713
+      },
+      {
+       "w": "seems",
+       "start": 95.713,
+       "end": 96.051
+      },
+      {
+       "w": "to",
+       "start": 96.051,
+       "end": 96.151
+      },
+      {
+       "w": "make",
+       "start": 96.151,
+       "end": 96.389
+      },
+      {
+       "w": "chocolate",
+       "start": 96.389,
+       "end": 96.826
+      },
+      {
+       "w": "out",
+       "start": 96.826,
+       "end": 97.013
+      },
+      {
+       "w": "of",
+       "start": 97.013,
+       "end": 97.126
+      },
+      {
+       "w": "nothing",
+       "start": 97.126,
+       "end": 97.801
+      },
+      {
+       "w": "shows",
+       "start": 97.913,
+       "end": 98.226
+      },
+      {
+       "w": "you",
+       "start": 98.226,
+       "end": 98.401
+      },
+      {
+       "w": "that",
+       "start": 98.401,
+       "end": 98.614
+      },
+      {
+       "w": "each",
+       "start": 98.614,
+       "end": 98.913
+      },
+      {
+       "w": "square",
+       "start": 98.913,
+       "end": 99.326
+      },
+      {
+       "w": "along",
+       "start": 99.326,
+       "end": 99.651
+      },
+      {
+       "w": "the",
+       "start": 99.651,
+       "end": 99.789
+      },
+      {
+       "w": "cut",
+       "start": 99.789,
+       "end": 100.389
+      },
+      {
+       "w": "gets",
+       "start": 100.389,
+       "end": 100.614
+      },
+      {
+       "w": "a",
+       "start": 100.614,
+       "end": 100.676
+      },
+      {
+       "w": "bit",
+       "start": 100.676,
+       "end": 100.913
+      },
+      {
+       "w": "shorter",
+       "start": 100.913,
+       "end": 101.651
+      },
+      {
+       "w": "and",
+       "start": 101.751,
+       "end": 101.876
+      },
+      {
+       "w": "only",
+       "start": 101.876,
+       "end": 102.176
+      },
+      {
+       "w": "then",
+       "start": 102.176,
+       "end": 102.413
+      },
+      {
+       "w": "tells",
+       "start": 102.413,
+       "end": 102.776
+      },
+      {
+       "w": "you",
+       "start": 102.776,
+       "end": 103.126
+      },
+      {
+       "w": "that",
+       "start": 103.126,
+       "end": 103.276
+      },
+      {
+       "w": "a",
+       "start": 103.276,
+       "end": 103.389
+      },
+      {
+       "w": "real",
+       "start": 103.389,
+       "end": 103.739
+      },
+      {
+       "w": "version",
+       "start": 103.739,
+       "end": 104.201
+      },
+      {
+       "w": "exists",
+       "start": 104.201,
+       "end": 104.9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 105.8,
+   "end": 121.852,
+   "text": "We tried to apply this to one of our own videos, and we fell into the same trap. Over several revisions, a lot changed at once: it now opens on an answer you'll probably get wrong, asks you to predict, pays off its question, and its picture changes twice as often.",
+   "sentences": [
+    {
+     "text": "We tried to apply this to one of our own videos, and we fell into the same trap.",
+     "start": 105.8,
+     "end": 110.297,
+     "words": [
+      {
+       "w": "We",
+       "start": 105.8,
+       "end": 105.882
+      },
+      {
+       "w": "tried",
+       "start": 105.882,
+       "end": 106.157
+      },
+      {
+       "w": "to",
+       "start": 106.157,
+       "end": 106.282
+      },
+      {
+       "w": "apply",
+       "start": 106.282,
+       "end": 106.632
+      },
+      {
+       "w": "this",
+       "start": 106.632,
+       "end": 106.882
+      },
+      {
+       "w": "to",
+       "start": 106.882,
+       "end": 106.982
+      },
+      {
+       "w": "one",
+       "start": 106.982,
+       "end": 107.119
+      },
+      {
+       "w": "of",
+       "start": 107.119,
+       "end": 107.194
+      },
+      {
+       "w": "our",
+       "start": 107.194,
+       "end": 107.357
+      },
+      {
+       "w": "own",
+       "start": 107.357,
+       "end": 107.607
+      },
+      {
+       "w": "videos",
+       "start": 107.607,
+       "end": 108.332
+      },
+      {
+       "w": "and",
+       "start": 108.407,
+       "end": 108.519
+      },
+      {
+       "w": "we",
+       "start": 108.519,
+       "end": 108.644
+      },
+      {
+       "w": "fell",
+       "start": 108.644,
+       "end": 108.944
+      },
+      {
+       "w": "into",
+       "start": 108.944,
+       "end": 109.144
+      },
+      {
+       "w": "the",
+       "start": 109.144,
+       "end": 109.269
+      },
+      {
+       "w": "same",
+       "start": 109.269,
+       "end": 109.619
+      },
+      {
+       "w": "trap",
+       "start": 109.619,
+       "end": 110.297
+      }
+     ]
+    },
+    {
+     "text": "Over several revisions, a lot changed at once: it now opens on an answer you'll probably get wrong, asks you to predict, pays off its question, and its picture changes twice as often.",
+     "start": 110.397,
+     "end": 121.852,
+     "words": [
+      {
+       "w": "Over",
+       "start": 110.397,
+       "end": 110.659
+      },
+      {
+       "w": "several",
+       "start": 110.659,
+       "end": 110.997
+      },
+      {
+       "w": "revisions",
+       "start": 110.997,
+       "end": 111.797
+      },
+      {
+       "w": "a",
+       "start": 111.909,
+       "end": 112.034
+      },
+      {
+       "w": "lot",
+       "start": 112.034,
+       "end": 112.334
+      },
+      {
+       "w": "changed",
+       "start": 112.334,
+       "end": 112.734
+      },
+      {
+       "w": "at",
+       "start": 112.734,
+       "end": 112.847
+      },
+      {
+       "w": "once",
+       "start": 112.847,
+       "end": 113.587
+      },
+      {
+       "w": "it",
+       "start": 113.699,
+       "end": 113.837
+      },
+      {
+       "w": "now",
+       "start": 113.837,
+       "end": 114.074
+      },
+      {
+       "w": "opens",
+       "start": 114.074,
+       "end": 114.499
+      },
+      {
+       "w": "on",
+       "start": 114.499,
+       "end": 114.599
+      },
+      {
+       "w": "an",
+       "start": 114.599,
+       "end": 114.724
+      },
+      {
+       "w": "answer",
+       "start": 114.724,
+       "end": 115.162
+      },
+      {
+       "w": "you'll",
+       "start": 115.162,
+       "end": 115.312
+      },
+      {
+       "w": "probably",
+       "start": 115.312,
+       "end": 115.762
+      },
+      {
+       "w": "get",
+       "start": 115.762,
+       "end": 115.974
+      },
+      {
+       "w": "wrong",
+       "start": 115.974,
+       "end": 116.537
+      },
+      {
+       "w": "asks",
+       "start": 116.649,
+       "end": 117.012
+      },
+      {
+       "w": "you",
+       "start": 117.012,
+       "end": 117.137
+      },
+      {
+       "w": "to",
+       "start": 117.137,
+       "end": 117.237
+      },
+      {
+       "w": "predict",
+       "start": 117.237,
+       "end": 117.912
+      },
+      {
+       "w": "pays",
+       "start": 118.024,
+       "end": 118.324
+      },
+      {
+       "w": "off",
+       "start": 118.324,
+       "end": 118.499
+      },
+      {
+       "w": "its",
+       "start": 118.499,
+       "end": 118.687
+      },
+      {
+       "w": "question",
+       "start": 118.687,
+       "end": 119.412
+      },
+      {
+       "w": "and",
+       "start": 119.512,
+       "end": 119.624
+      },
+      {
+       "w": "its",
+       "start": 119.624,
+       "end": 119.787
+      },
+      {
+       "w": "picture",
+       "start": 119.787,
+       "end": 120.199
+      },
+      {
+       "w": "changes",
+       "start": 120.199,
+       "end": 120.774
+      },
+      {
+       "w": "twice",
+       "start": 120.774,
+       "end": 121.237
+      },
+      {
+       "w": "as",
+       "start": 121.237,
+       "end": 121.387
+      },
+      {
+       "w": "often",
+       "start": 121.387,
+       "end": 121.852
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 122.302,
+   "end": 136.034,
+   "text": "A different AI reviewer scored it three point six five, where ours used to score two point three five, but two raters aren't one scale, and with that many changes we can't tell which one helped, so I'd call it a hint, not a result.",
+   "sentences": [
+    {
+     "text": "A different AI reviewer scored it three point six five, where ours used to score two point three five, but two raters aren't one scale, and with that many changes we can't tell which one helped, so I'd call it a hint, not a result.",
+     "start": 122.302,
+     "end": 136.034,
+     "words": [
+      {
+       "w": "A",
+       "start": 122.302,
+       "end": 122.352
+      },
+      {
+       "w": "different",
+       "start": 122.352,
+       "end": 122.69
+      },
+      {
+       "w": "AI",
+       "start": 122.69,
+       "end": 123.102
+      },
+      {
+       "w": "reviewer",
+       "start": 123.102,
+       "end": 123.54
+      },
+      {
+       "w": "scored",
+       "start": 123.54,
+       "end": 123.865
+      },
+      {
+       "w": "it",
+       "start": 123.865,
+       "end": 124.015
+      },
+      {
+       "w": "three",
+       "start": 124.015,
+       "end": 124.302
+      },
+      {
+       "w": "point",
+       "start": 124.302,
+       "end": 124.615
+      },
+      {
+       "w": "six",
+       "start": 124.615,
+       "end": 124.927
+      },
+      {
+       "w": "five",
+       "start": 124.927,
+       "end": 125.617
+      },
+      {
+       "w": "where",
+       "start": 125.717,
+       "end": 125.917
+      },
+      {
+       "w": "ours",
+       "start": 125.917,
+       "end": 126.217
+      },
+      {
+       "w": "used",
+       "start": 126.217,
+       "end": 126.405
+      },
+      {
+       "w": "to",
+       "start": 126.405,
+       "end": 126.517
+      },
+      {
+       "w": "score",
+       "start": 126.517,
+       "end": 126.83
+      },
+      {
+       "w": "two",
+       "start": 126.83,
+       "end": 127.092
+      },
+      {
+       "w": "point",
+       "start": 127.092,
+       "end": 127.38
+      },
+      {
+       "w": "three",
+       "start": 127.38,
+       "end": 127.68
+      },
+      {
+       "w": "five",
+       "start": 127.68,
+       "end": 128.342
+      },
+      {
+       "w": "but",
+       "start": 128.442,
+       "end": 128.63
+      },
+      {
+       "w": "two",
+       "start": 128.63,
+       "end": 128.867
+      },
+      {
+       "w": "raters",
+       "start": 128.867,
+       "end": 129.317
+      },
+      {
+       "w": "aren't",
+       "start": 129.317,
+       "end": 129.517
+      },
+      {
+       "w": "one",
+       "start": 129.517,
+       "end": 129.755
+      },
+      {
+       "w": "scale",
+       "start": 129.755,
+       "end": 130.492
+      },
+      {
+       "w": "and",
+       "start": 130.592,
+       "end": 130.705
+      },
+      {
+       "w": "with",
+       "start": 130.705,
+       "end": 130.842
+      },
+      {
+       "w": "that",
+       "start": 130.842,
+       "end": 131.067
+      },
+      {
+       "w": "many",
+       "start": 131.067,
+       "end": 131.305
+      },
+      {
+       "w": "changes",
+       "start": 131.305,
+       "end": 131.917
+      },
+      {
+       "w": "we",
+       "start": 131.917,
+       "end": 132.042
+      },
+      {
+       "w": "can't",
+       "start": 132.042,
+       "end": 132.305
+      },
+      {
+       "w": "tell",
+       "start": 132.305,
+       "end": 132.592
+      },
+      {
+       "w": "which",
+       "start": 132.592,
+       "end": 132.792
+      },
+      {
+       "w": "one",
+       "start": 132.792,
+       "end": 133.017
+      },
+      {
+       "w": "helped",
+       "start": 133.017,
+       "end": 133.617
+      },
+      {
+       "w": "so",
+       "start": 133.717,
+       "end": 133.867
+      },
+      {
+       "w": "I'd",
+       "start": 133.867,
+       "end": 134.067
+      },
+      {
+       "w": "call",
+       "start": 134.067,
+       "end": 134.305
+      },
+      {
+       "w": "it",
+       "start": 134.305,
+       "end": 134.417
+      },
+      {
+       "w": "a",
+       "start": 134.417,
+       "end": 134.53
+      },
+      {
+       "w": "hint",
+       "start": 134.53,
+       "end": 135.067
+      },
+      {
+       "w": "not",
+       "start": 135.167,
+       "end": 135.367
+      },
+      {
+       "w": "a",
+       "start": 135.367,
+       "end": 135.442
+      },
+      {
+       "w": "result",
+       "start": 135.442,
+       "end": 136.034
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 136.934,
+   "end": 144.385,
+   "text": "So don't copy the winners' habits. Change one thing, starting with the wrong answer your viewer will give, and measure what happens.",
+   "sentences": [
+    {
+     "text": "So don't copy the winners' habits.",
+     "start": 136.934,
+     "end": 138.897,
+     "words": [
+      {
+       "w": "So",
+       "start": 136.934,
+       "end": 137.107
+      },
+      {
+       "w": "don't",
+       "start": 137.107,
+       "end": 137.332
+      },
+      {
+       "w": "copy",
+       "start": 137.332,
+       "end": 137.632
+      },
+      {
+       "w": "the",
+       "start": 137.632,
+       "end": 137.757
+      },
+      {
+       "w": "winners'",
+       "start": 137.757,
+       "end": 138.132
+      },
+      {
+       "w": "habits",
+       "start": 138.132,
+       "end": 138.897
+      }
+     ]
+    },
+    {
+     "text": "Change one thing, starting with the wrong answer your viewer will give, and measure what happens.",
+     "start": 139.01,
+     "end": 144.385,
+     "words": [
+      {
+       "w": "Change",
+       "start": 139.01,
+       "end": 139.397
+      },
+      {
+       "w": "one",
+       "start": 139.397,
+       "end": 139.635
+      },
+      {
+       "w": "thing",
+       "start": 139.635,
+       "end": 140.097
+      },
+      {
+       "w": "starting",
+       "start": 140.21,
+       "end": 140.685
+      },
+      {
+       "w": "with",
+       "start": 140.685,
+       "end": 140.785
+      },
+      {
+       "w": "the",
+       "start": 140.785,
+       "end": 140.91
+      },
+      {
+       "w": "wrong",
+       "start": 140.91,
+       "end": 141.26
+      },
+      {
+       "w": "answer",
+       "start": 141.26,
+       "end": 141.622
+      },
+      {
+       "w": "your",
+       "start": 141.622,
+       "end": 141.835
+      },
+      {
+       "w": "viewer",
+       "start": 141.835,
+       "end": 142.147
+      },
+      {
+       "w": "will",
+       "start": 142.147,
+       "end": 142.335
+      },
+      {
+       "w": "give",
+       "start": 142.335,
+       "end": 142.947
+      },
+      {
+       "w": "and",
+       "start": 143.047,
+       "end": 143.172
+      },
+      {
+       "w": "measure",
+       "start": 143.172,
+       "end": 143.597
+      },
+      {
+       "w": "what",
+       "start": 143.597,
+       "end": 143.772
+      },
+      {
+       "w": "happens",
+       "start": 143.772,
+       "end": 144.385
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

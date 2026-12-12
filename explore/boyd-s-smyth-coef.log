@@ -1,0 +1,119 @@
+Part 1: survivors (JSON R1smallest + nonrecipSmallest) and Boyd family
+x^5-x^3-x^2+x+1                              n=5 k=4 j=1 t=0.5740 logM=0.3669 S-need=0.3374 l=1 a_l=1 F[l..l+5]=1,0,1,0,0,0 S1:ok
+x^5-x^3+x^2+x-1                              n=5 k=4 j=1 t=0.5740 logM=0.3669 S-need=0.3374 l=1 a_l=-1 F[l..l+5]=-1,0,-1,0,0,0 S1:ok
+x^10-x^6-x^4+x^2+1                           n=10 k=8 j=2 t=0.5740 logM=0.3669 S-need=0.3374 l=2 a_l=1 F[l..l+5]=1,0,0,0,1,0 S1:ok
+x^10-x^6+x^4+x^2-1                           n=10 k=8 j=2 t=0.5740 logM=0.3669 S-need=0.3374 l=2 a_l=-1 F[l..l+5]=-1,0,0,0,-1,0 S1:ok
+x^15-x^9-x^6+x^3+1                           n=15 k=12 j=3 t=0.5740 logM=0.3669 S-need=0.3374 l=3 a_l=1 F[l..l+5]=1,0,0,0,0,0 S1:ok
+x^15-x^9+x^6+x^3-1                           n=15 k=12 j=3 t=0.5740 logM=0.3669 S-need=0.3374 l=3 a_l=-1 F[l..l+5]=-1,0,0,0,0,0 S1:ok
+x^8-x^7+x^4-x^2+1                            n=8 k=6 j=2 t=0.5832 logM=0.3686 S-need=0.3163 l=1 a_l=1 F[l..l+5]=1,0,0,0,-1,0 S1:ok
+x^8+x^7+x^4-x^2+1                            n=8 k=6 j=2 t=0.5832 logM=0.3686 S-need=0.3163 l=1 a_l=-1 F[l..l+5]=-1,0,0,0,1,0 S1:ok
+x^16-x^14+x^8-x^4+1                          n=16 k=12 j=4 t=0.5832 logM=0.3686 S-need=0.3163 l=2 a_l=1 F[l..l+5]=1,0,0,0,0,0 S1:ok
+x^16+x^14+x^8-x^4+1                          n=16 k=12 j=4 t=0.5832 logM=0.3686 S-need=0.3163 l=2 a_l=-1 F[l..l+5]=-1,0,0,0,0,0 S1:ok
+x^11-x^10+x^7-x^6+x^4-x^2+1                  n=11 k=8 j=3 t=0.6111 logM=0.3747 S-need=0.3068 l=1 a_l=1 F[l..l+5]=1,0,0,0,0,0 S1:ok
+x^11+x^10+x^7+x^6-x^4+x^2-1                  n=11 k=8 j=3 t=0.6111 logM=0.3747 S-need=0.3068 l=1 a_l=-1 F[l..l+5]=-1,0,0,0,0,0 S1:ok
+x^8-x^6+x^4-x^3-x^2+x+1                      n=8 k=6 j=2 t=0.6431 logM=0.3817 S-need=0.3163 l=1 a_l=1 F[l..l+5]=1,0,0,0,0,1 S1:ok
+x^8-x^6+x^4+x^3-x^2-x+1                      n=8 k=6 j=2 t=0.6431 logM=0.3817 S-need=0.3163 l=1 a_l=-1 F[l..l+5]=-1,0,0,0,0,1 S1:ok
+x^16-x^12+x^8-x^6-x^4+x^2+1                  n=16 k=12 j=4 t=0.6431 logM=0.3817 S-need=0.3163 l=2 a_l=1 F[l..l+5]=1,0,0,0,0,0 S1:ok
+x^16-x^12+x^8+x^6-x^4-x^2+1                  n=16 k=12 j=4 t=0.6431 logM=0.3817 S-need=0.3163 l=2 a_l=-1 F[l..l+5]=-1,0,0,0,0,0 S1:ok
+x^5+x^3+x-1                                  n=5 k=4 j=1 t=0.6519 logM=0.4512 S-need=0.3374 l=1 a_l=-1 F[l..l+5]=-1,-1,0,0,1,0 S1:ok
+x^10+x^6+x^2+1                               n=10 k=8 j=2 t=0.6519 logM=0.4512 S-need=0.3374 l=2 a_l=1 F[l..l+5]=1,0,-1,0,0,0 S1:ok
+x^10+x^6+x^2-1                               n=10 k=8 j=2 t=0.6519 logM=0.4512 S-need=0.3374 l=2 a_l=-1 F[l..l+5]=-1,0,-1,0,0,0 S1:ok
+x^5+x^3+x+1                                  n=5 k=4 j=1 t=0.6519 logM=0.4512 S-need=0.3374 l=1 a_l=1 F[l..l+5]=1,-1,0,0,-1,0 S1:ok
+x^15+x^9+x^3+1                               n=15 k=12 j=3 t=0.6519 logM=0.4512 S-need=0.3374 l=3 a_l=1 F[l..l+5]=1,0,0,-1,0,0 S1:ok
+x^15+x^9+x^3-1                               n=15 k=12 j=3 t=0.6519 logM=0.4512 S-need=0.3374 l=3 a_l=-1 F[l..l+5]=-1,0,0,-1,0,0 S1:ok
+x^16-x^15+x^12-x^11+x^8-x^6+x^4-x^2+1        n=16 k=12 j=4 t=0.6526 logM=0.3832 S-need=0.3163 l=1 a_l=1 F[l..l+5]=1,0,0,0,0,0 S1:ok
+x^16+x^15+x^12+x^11+x^8-x^6+x^4-x^2+1        n=16 k=12 j=4 t=0.6526 logM=0.3832 S-need=0.3163 l=1 a_l=-1 F[l..l+5]=-1,0,0,0,0,0 S1:ok
+x^13-x^11+x^9-x^7-x^6+x^5+x^4-x^3-x^2+x+1    n=13 k=10 j=3 t=0.6802 logM=0.3824 S-need=0.3245 l=1 a_l=1 F[l..l+5]=1,0,0,0,0,0 S1:ok
+x^12-x^8+1                                   n=12 k=8 j=4 t=0.4218 logM=0.2812 S-need=NaN l=4 a_l=1 F[l..l+5]=1,0,0,0,0,0 S1:ok
+x^18-x^12+1                                  n=18 k=12 j=6 t=0.4218 logM=0.2812 S-need=NaN l=6 a_l=1 F[l..l+5]=1,0,0,0,0,0 S1:ok
+x^6-x^4+1                                    n=6 k=4 j=2 t=0.4218 logM=0.2812 S-need=NaN l=2 a_l=1 F[l..l+5]=1,0,0,0,0,0 S1:ok
+x^6+x^4-1                                    n=6 k=4 j=2 t=0.4218 logM=0.2812 S-need=NaN l=2 a_l=-1 F[l..l+5]=-1,0,0,0,0,0 S1:ok
+x^3-x^2+1                                    n=3 k=2 j=1 t=0.4218 logM=0.2812 S-need=NaN l=1 a_l=1 F[l..l+5]=1,0,0,-1,-1,-1 S1:ok
+x^3+x^2-1                                    n=3 k=2 j=1 t=0.4218 logM=0.2812 S-need=NaN l=1 a_l=-1 F[l..l+5]=-1,0,0,-1,1,-1 S1:ok
+x^12+x^8-1                                   n=12 k=8 j=4 t=0.4218 logM=0.2812 S-need=NaN l=4 a_l=-1 F[l..l+5]=-1,0,0,0,0,0 S1:ok
+x^9-x^6+1                                    n=9 k=6 j=3 t=0.4218 logM=0.2812 S-need=NaN l=3 a_l=1 F[l..l+5]=1,0,0,0,0,0 S1:ok
+x^9+x^6-1                                    n=9 k=6 j=3 t=0.4218 logM=0.2812 S-need=NaN l=3 a_l=-1 F[l..l+5]=-1,0,0,0,0,0 S1:ok
+x^18+x^12-1                                  n=18 k=12 j=6 t=0.4218 logM=0.2812 S-need=NaN l=6 a_l=-1 F[l..l+5]=-1,0,0,0,0,0 S1:ok
+x^15-x^10+1                                  n=15 k=10 j=5 t=0.4218 logM=0.2812 S-need=NaN l=5 a_l=1 F[l..l+5]=1,0,0,0,0,0 S1:ok
+x^15+x^10-1                                  n=15 k=10 j=5 t=0.4218 logM=0.2812 S-need=NaN l=5 a_l=-1 F[l..l+5]=-1,0,0,0,0,0 S1:ok
+x^6-x^5+x^3-x^2+1                            n=6 k=4 j=2 t=0.5376 logM=0.3074 S-need=NaN l=1 a_l=1 F[l..l+5]=1,0,0,0,0,0 S1:ok
+x^6+x^5-x^3-x^2+1                            n=6 k=4 j=2 t=0.5376 logM=0.3074 S-need=NaN l=1 a_l=-1 F[l..l+5]=-1,0,0,0,0,0 S1:ok
+x^12-x^10+x^6-x^4+1                          n=12 k=8 j=4 t=0.5376 logM=0.3074 S-need=NaN l=2 a_l=1 F[l..l+5]=1,0,0,0,0,0 S1:ok
+x^12+x^10-x^6-x^4+1                          n=12 k=8 j=4 t=0.5376 logM=0.3074 S-need=NaN l=2 a_l=-1 F[l..l+5]=-1,0,0,0,0,0 S1:ok
+x^18-x^15+x^9-x^6+1                          n=18 k=12 j=6 t=0.5376 logM=0.3074 S-need=NaN l=3 a_l=1 F[l..l+5]=1,0,0,0,0,0 S1:ok
+x^18+x^15-x^9-x^6+1                          n=18 k=12 j=6 t=0.5376 logM=0.3074 S-need=NaN l=3 a_l=-1 F[l..l+5]=-1,0,0,0,0,0 S1:ok
+x^6+x^2-1                                    n=6 k=4 j=2 t=0.5734 logM=0.3822 S-need=NaN l=2 a_l=-1 F[l..l+5]=-1,0,-1,0,1,0 S1:ok
+x^12+x^4+1                                   n=12 k=8 j=4 t=0.5734 logM=0.3822 S-need=NaN l=4 a_l=1 F[l..l+5]=1,0,0,0,-1,0 S1:ok
+x^12+x^4-1                                   n=12 k=8 j=4 t=0.5734 logM=0.3822 S-need=NaN l=4 a_l=-1 F[l..l+5]=-1,0,0,0,-1,0 S1:ok
+x^18+x^6+1                                   n=18 k=12 j=6 t=0.5734 logM=0.3822 S-need=NaN l=6 a_l=1 F[l..l+5]=1,0,0,0,0,0 S1:ok
+x^18+x^6-1                                   n=18 k=12 j=6 t=0.5734 logM=0.3822 S-need=NaN l=6 a_l=-1 F[l..l+5]=-1,0,0,0,0,0 S1:ok
+x^3+x+1                                      n=3 k=2 j=1 t=0.5734 logM=0.3822 S-need=NaN l=1 a_l=1 F[l..l+5]=1,-1,-1,0,2,1 S1:ok
+x^3+x-1                                      n=3 k=2 j=1 t=0.5734 logM=0.3822 S-need=NaN l=1 a_l=-1 F[l..l+5]=-1,-1,1,0,-2,1 S1:ok
+x^6+x^2+1                                    n=6 k=4 j=2 t=0.5734 logM=0.3822 S-need=NaN l=2 a_l=1 F[l..l+5]=1,0,-1,0,-1,0 S1:ok
+x^9+x^3+1                                    n=9 k=6 j=3 t=0.5734 logM=0.3822 S-need=NaN l=3 a_l=1 F[l..l+5]=1,0,0,-1,0,0 S1:ok
+x^9+x^3-1                                    n=9 k=6 j=3 t=0.5734 logM=0.3822 S-need=NaN l=3 a_l=-1 F[l..l+5]=-1,0,0,-1,0,0 S1:ok
+x^15+x^5+1                                   n=15 k=10 j=5 t=0.5734 logM=0.3822 S-need=NaN l=5 a_l=1 F[l..l+5]=1,0,0,0,0,-1 S1:ok
+x^15+x^5-1                                   n=15 k=10 j=5 t=0.5734 logM=0.3822 S-need=NaN l=5 a_l=-1 F[l..l+5]=-1,0,0,0,0,-1 S1:ok
+x^10-x^8+x^6-x^4+2x^2-1                      n=10 k=8 j=2 t=0.6618 logM=0.5150 S-need=0.3374 l=2 a_l=-1 F[l..l+5]=-1,0,-1,0,0,0 S1:ok
+x^10+x^8+x^6+x^4+2x^2+1                      n=10 k=8 j=2 t=0.6618 logM=0.5150 S-need=0.3374 l=2 a_l=1 F[l..l+5]=1,0,-1,0,0,0 S1:ok
+x^5-x^4+x^3-x^2+2x-1                         n=5 k=4 j=1 t=0.6618 logM=0.5150 S-need=0.3374 l=1 a_l=-1 F[l..l+5]=-1,-1,0,-1,0,2 S1:ok
+x^5+x^4+x^3+x^2+2x+1                         n=5 k=4 j=1 t=0.6618 logM=0.5150 S-need=0.3374 l=1 a_l=1 F[l..l+5]=1,-1,0,-1,0,2 S1:ok
+x^8-x^7+x^6-x^5+1                            n=8 k=6 j=2 t=0.6934 logM=0.3849 S-need=0.3163 l=1 a_l=1 F[l..l+5]=1,0,0,1,0,0 S1:ok
+x^8+x^7+x^6+x^5+1                            n=8 k=6 j=2 t=0.6934 logM=0.3849 S-need=0.3163 l=1 a_l=-1 F[l..l+5]=-1,0,0,1,0,0 S1:ok
+x^7+x^5+x^3+x+1                              n=7 k=6 j=1 t=0.6959 logM=0.4708 S-need=0.3615 l=1 a_l=1 F[l..l+5]=1,-1,0,0,0,0 S1:ok
+x^7+x^5+x^3+x-1                              n=7 k=6 j=1 t=0.6959 logM=0.4708 S-need=0.3615 l=1 a_l=-1 F[l..l+5]=-1,-1,0,0,0,0 S1:ok
+x^9+x^7+x^5+x^3+x+1                          n=9 k=8 j=1 t=0.7174 logM=0.4774 S-need=0.3749 l=1 a_l=1 F[l..l+5]=1,-1,0,0,0,0 S1:ok
+x^9+x^7+x^5+x^3+x-1                          n=9 k=8 j=1 t=0.7174 logM=0.4774 S-need=0.3749 l=1 a_l=-1 F[l..l+5]=-1,-1,0,0,0,0 S1:ok
+x^7-x^5+x^2+x-1                              n=7 k=6 j=1 t=0.7297 logM=0.4352 S-need=0.3615 l=1 a_l=-1 F[l..l+5]=-1,0,-1,0,-1,0 S1:ok
+x^7-x^5-x^2+x+1                              n=7 k=6 j=1 t=0.7297 logM=0.4352 S-need=0.3615 l=1 a_l=1 F[l..l+5]=1,0,1,0,1,0 S1:ok
+x^10-x-1                                     n=10 k=7 j=3 t=0.7303 logM=0.3221 S-need=0.2953 l=1 a_l=1 F[l..l+5]=1,0,0,0,0,0 S1:ok
+x^10-x^8+x^4-x^2+1                           n=10 k=6 j=4 t=0.5833 logM=0.2999 S-need=NaN l=4 a_l=1 F[l..l+5]=1,0,0,0,0,0 S1:ok
+x^10+x^8-x^4-x^2-1                           n=10 k=6 j=4 t=0.5833 logM=0.2999 S-need=NaN l=4 a_l=1 F[l..l+5]=1,0,0,0,0,0 S1:ok
+x^5-x^4+x^2-x+1                              n=5 k=3 j=2 t=0.5833 logM=0.2999 S-need=NaN l=2 a_l=1 F[l..l+5]=1,0,0,-1,0,-1 S1:ok
+x^5+x^4-x^2-x-1                              n=5 k=3 j=2 t=0.5833 logM=0.2999 S-need=NaN l=2 a_l=1 F[l..l+5]=1,0,0,1,0,1 S1:ok
+x^9-x^8+x^6-x^5+x^3-x^2+1                    n=9 k=6 j=3 t=0.5849 logM=0.3150 S-need=NaN l=1 a_l=1 F[l..l+5]=1,0,0,0,0,0 S1:ok
+x^9+x^8-x^6-x^5+x^3+x^2-1                    n=9 k=6 j=3 t=0.5849 logM=0.3150 S-need=NaN l=1 a_l=-1 F[l..l+5]=-1,0,0,0,0,0 S1:ok
+x^7-x^6+x^3-x+1                              n=7 k=4 j=3 t=0.6215 logM=0.3356 S-need=NaN l=3 a_l=1 F[l..l+5]=1,0,0,0,-1,-1 S1:ok
+x^7+x^6+x^3-x-1                              n=7 k=4 j=3 t=0.6215 logM=0.3356 S-need=NaN l=3 a_l=-1 F[l..l+5]=-1,0,0,0,1,-1 S1:ok
+x^6-x^5+x^4+1                                n=6 k=4 j=2 t=0.6700 logM=0.3879 S-need=NaN l=1 a_l=1 F[l..l+5]=1,0,-1,0,0,0 S1:ok
+x^6+x^5+x^4+1                                n=6 k=4 j=2 t=0.6700 logM=0.3879 S-need=NaN l=1 a_l=-1 F[l..l+5]=-1,0,1,0,0,0 S1:ok
+x^7-x^6+x^5-x^4+x^3-x^2+1                    n=7 k=6 j=1 t=0.7325 logM=0.4637 S-need=0.3615 l=1 a_l=1 F[l..l+5]=1,-1,0,0,0,1 S1:ok
+x^7+x^6+x^5+x^4+x^3+x^2-1                    n=7 k=6 j=1 t=0.7325 logM=0.4637 S-need=0.3615 l=1 a_l=-1 F[l..l+5]=-1,-1,0,0,0,1 S1:ok
+x^8-x^7+x^6-x^5+x^3-x^2+2x-1                 n=8 k=7 j=1 t=0.7428 logM=0.5253 S-need=0.3691 l=1 a_l=-1 F[l..l+5]=-1,-1,0,0,-1,0 S1:ok
+x^8+x^7+x^6+x^5-x^3-x^2-2x-1                 n=8 k=7 j=1 t=0.7428 logM=0.5253 S-need=0.3691 l=1 a_l=1 F[l..l+5]=1,-1,0,0,1,0 S1:ok
+x^7-x+1                                      n=7 k=5 j=2 t=0.7480 logM=0.3216 S-need=0.3013 l=1 a_l=-1 F[l..l+5]=-1,0,0,0,0,1 S1:ok
+x^7-x-1                                      n=7 k=5 j=2 t=0.7480 logM=0.3216 S-need=0.3013 l=1 a_l=1 F[l..l+5]=1,0,0,0,0,1 S1:ok
+x^8-x^2+1                                    n=8 k=4 j=4 t=0.6748 logM=0.3374 S-need=NaN l=2 a_l=-1 F[l..l+5]=-1,0,0,0,1,0 S1:ok
+x^8+x^2+1                                    n=8 k=4 j=4 t=0.6748 logM=0.3374 S-need=NaN l=2 a_l=1 F[l..l+5]=1,0,0,0,-1,0 S1:ok
+x^4-x^3+1                                    n=4 k=2 j=2 t=0.6748 logM=0.3374 S-need=NaN l=1 a_l=1 F[l..l+5]=1,1,0,0,-1,-2 S1:ok
+x^4+x^3+1                                    n=4 k=2 j=2 t=0.6748 logM=0.3374 S-need=NaN l=1 a_l=-1 F[l..l+5]=-1,1,0,0,1,-2 S1:ok
+x^8-x^6+1                                    n=8 k=4 j=4 t=0.6748 logM=0.3374 S-need=NaN l=2 a_l=1 F[l..l+5]=1,0,1,0,0,0 S1:ok
+x^8+x^6+1                                    n=8 k=4 j=4 t=0.6748 logM=0.3374 S-need=NaN l=2 a_l=-1 F[l..l+5]=-1,0,1,0,0,0 S1:ok
+x^4-x+1                                      n=4 k=2 j=2 t=0.6748 logM=0.3374 S-need=NaN l=1 a_l=-1 F[l..l+5]=-1,0,1,-1,1,1 S1:ok
+x^4+x+1                                      n=4 k=2 j=2 t=0.6748 logM=0.3374 S-need=NaN l=1 a_l=1 F[l..l+5]=1,0,-1,-1,-1,1 S1:ok
+x^7-x^6+x^5+x-1                              n=7 k=4 j=3 t=0.6770 logM=0.3796 S-need=NaN l=2 a_l=-1 F[l..l+5]=-1,-1,0,0,0,0 S1:ok
+x^7+x^6+x^5+x+1                              n=7 k=4 j=3 t=0.6770 logM=0.3796 S-need=NaN l=2 a_l=-1 F[l..l+5]=-1,1,0,0,0,0 S1:ok
+x^7-x^6+x^5-x^4+1                            n=7 k=4 j=3 t=0.6885 logM=0.3615 S-need=NaN l=1 a_l=1 F[l..l+5]=1,0,0,0,1,0 S1:ok
+x^7+x^6+x^5+x^4-1                            n=7 k=4 j=3 t=0.6885 logM=0.3615 S-need=NaN l=1 a_l=-1 F[l..l+5]=-1,0,0,0,-1,0 S1:ok
+x^3+x^2-1                                    n=3 k=2 j=1 t=0.4218 logM=0.2812 S-need=NaN l=1 a_l=-1 F[l..l+5]=-1,0,0,-1,1,-1 S1:ok
+x^6+x^4-1                                    n=6 k=4 j=2 t=0.4218 logM=0.2812 S-need=NaN l=2 a_l=-1 F[l..l+5]=-1,0,0,0,0,0 S1:ok
+x^9+x^6-1                                    n=9 k=6 j=3 t=0.4218 logM=0.2812 S-need=NaN l=3 a_l=-1 F[l..l+5]=-1,0,0,0,0,0 S1:ok
+x^12+x^8-1                                   n=12 k=8 j=4 t=0.4218 logM=0.2812 S-need=NaN l=4 a_l=-1 F[l..l+5]=-1,0,0,0,0,0 S1:ok
+
+Part 2: exhaustive, coefficients {-1,0,1}, P(0)=±1, P != ±P*, degree <= 12
+polys tested 529256 violations of S1 0
+|a_l|=1: count=352352 min logM=0.28120 (bound 0.24747) min t (no circle roots)=0.4218 min logM with k>2n/3=0.32162  ex 1,0,0,0,-1,0,0,0,0,0,0,0,1
+|a_l|=2: count=176904 min logM=0.48121 (bound 0.48121) min t (no circle roots)=0.9141 min logM with k>2n/3=0.54354  ex 1,-1,-1,1,-1,1,1,-1,-1,1,1,-1
+k>2n/3, |a_l|=1, smallest S-margins:
+  [1,0,0,0,0,0,-1,0,-1] n=8 k=6 logM=0.32228 need=0.31635 margin=0.00594
+  [1,0,0,0,0,0,1,0,-1] n=8 k=6 logM=0.32228 need=0.31635 margin=0.00594
+  [1,0,0,0,0,0,0,0,0,1,0,0,-1] n=12 k=9 logM=0.32228 need=0.31635 margin=0.00594
+  [1,0,0,0,0,0,0,0,0,-1,0,0,-1] n=12 k=9 logM=0.32228 need=0.31635 margin=0.00594
+  [1,0,0,-1,-1] n=4 k=3 logM=0.32228 need=0.31635 margin=0.00594
+  [1,0,0,1,-1] n=4 k=3 logM=0.32228 need=0.31635 margin=0.00594
+  [1,0,0,0,0,0,-1,-1] n=7 k=5 logM=0.32162 need=0.30129 margin=0.02034
+  [1,0,0,0,0,0,-1,1] n=7 k=5 logM=0.32162 need=0.30129 margin=0.02034
+  [1,0,0,0,0,0,0,0,0,-1,-1] n=10 k=7 logM=0.32211 need=0.29526 margin=0.02685
+  [1,0,0,0,0,0,0,0,0,1,-1] n=10 k=7 logM=0.32211 need=0.29526 margin=0.02685
+  [1,0,0,0,-1,0,1,0,1,0,-1] n=10 k=8 logM=0.36691 need=0.33744 margin=0.02947
+  [1,0,0,0,-1,0,-1,0,1,0,1] n=10 k=8 logM=0.36691 need=0.33744 margin=0.02947

@@ -1,0 +1,16 @@
+[
+ {"id":"K01-heart-sent-1.0-gap0.70","voice":"af_heart","speed":1.0,"chunk":"sentence","gap":0.70,"misaki":false,"note":"current pipeline (baseline)"},
+ {"id":"K02-heart-sent-1.1-gap0.25","voice":"af_heart","speed":1.1,"chunk":"sentence","gap":0.25,"misaki":false},
+ {"id":"K03-heart-para-1.0","voice":"af_heart","speed":1.0,"chunk":"paragraph","gap":0,"misaki":false},
+ {"id":"K04-heart-para-1.1","voice":"af_heart","speed":1.1,"chunk":"paragraph","gap":0,"misaki":false},
+ {"id":"K05-heart-para-1.2","voice":"af_heart","speed":1.2,"chunk":"paragraph","gap":0,"misaki":false},
+ {"id":"K06-heart-para-1.1-misaki","voice":"af_heart","speed":1.1,"chunk":"paragraph","gap":0,"misaki":true},
+ {"id":"K07-bella-para-1.1","voice":"af_bella","speed":1.1,"chunk":"paragraph","gap":0,"misaki":false},
+ {"id":"K08-nicole-para-1.1","voice":"af_nicole","speed":1.1,"chunk":"paragraph","gap":0,"misaki":false},
+ {"id":"K09-sarah-para-1.1","voice":"af_sarah","speed":1.1,"chunk":"paragraph","gap":0,"misaki":false},
+ {"id":"K10-michael-para-1.1","voice":"am_michael","speed":1.1,"chunk":"paragraph","gap":0,"misaki":false},
+ {"id":"K11-fenrir-para-1.1","voice":"am_fenrir","speed":1.1,"chunk":"paragraph","gap":0,"misaki":false},
+ {"id":"K12-emma-para-1.1","voice":"bf_emma","speed":1.1,"chunk":"paragraph","gap":0,"misaki":false},
+ {"id":"K13-george-para-1.1","voice":"bm_george","speed":1.1,"chunk":"paragraph","gap":0,"misaki":false},
+ {"id":"K14-fable-para-1.1","voice":"bm_fable","speed":1.1,"chunk":"paragraph","gap":0,"misaki":false}
+]

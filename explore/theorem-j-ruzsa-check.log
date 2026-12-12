@@ -1,0 +1,7 @@
+m(1)= 2.177586090304  pi*log2= 2.177586090304
+rhs= 4.0171762976  lhs(0)= 2.9034481204
+n=3/2 threshold c* = 0.861671  -> short-direction singularity modulus >= 1/(c* e) = 0.426937
+c=0.5: lhs-rhs = -0.638933
+c=0.8: lhs-rhs = -0.127641
+c=0.85: lhs-rhs = -0.024921
+c=0.86: lhs-rhs = -0.003593

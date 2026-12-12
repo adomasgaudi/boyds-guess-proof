@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Timeline mockups notes</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
+<style>
+body{margin:0}
+
+/* notes style dark-1 */
+.nx, .nx *{scrollbar-color:#4a4c54 #141519}
+.nx a{color:#8acdf2}
+.nx b, .nx strong{color:#ecebe6}
+.nx code, .nx .mono{color:#ecebe6}
+</style>
+</helmet>
+<div data-notes-style="outline: 8px solid #cc0000; outline-offset: -8px; dark-1" class="nx" style="width: 100%; min-height: 1548px; box-sizing: border-box; padding: 28px 32px; background: #141519; font-family: Inter, 'Helvetica Neue', system-ui, sans-serif; color: #ecebe6; display: flex; flex-direction: column; gap: 10px; font-size: 15px; line-height: 22px; background-image: repeating-linear-gradient(135deg, #4a4c54 0 2px, transparent 2px 9px); background-size: 100% 16px; background-repeat: no-repeat; padding-top: 40px; box-shadow: inset 0 0 0 1px #34363d"><div style="font-size: 15px; line-height: 20px; font-weight: 600; color: #ff8a80; background: #141519; border: 2px solid #cc0000; padding: 8px 12px">ARCHIVE · notes for the archived mockups A, B, C</div>
+<h1 style="margin: 0; font-size: 24px; line-height: 30px; font-weight: 600">Notes on the three agent timeline mockups</h1>
+<p style="margin: 0">Updated 19:26 Vilnius time, 8 Dec · from the Claude Code session logs of this project (66 agent sessions, 15:30–19:25) · built by board/timeline/extract-tl.js, prep.js and build-mockups.js · all times Vilnius · mockups, pick one</p>
+<p style="margin: 0">Your words: "per agent so i can play and see which tasks were being done at that time", "time not tokens", and "clearly visible how long was worked on (time) vs blocked or waiting". Each mockup replays the same day; they differ only in how they show it.</p>
+<div role="heading" aria-level="2" style="margin: 10px 0 0; font-size: 18px; line-height: 24px; font-weight: 600">How to play</div>
+<p style="margin: 0">On the canvas each frame shows the end of the log. Select the frame and press Play (or open it full screen), then the blue Play button. Drag the slider to jump to any time. 1×, 2× and 4× set the speed; at 1× the whole day takes about 50 seconds.</p>
+<div role="heading" aria-level="2" style="margin: 10px 0 0; font-size: 18px; line-height: 24px; font-weight: 600">A · Who is doing what, right now</div>
+<p style="margin: 0">The camera follows the clock: the last 40 minutes are on screen, the clock line stays near the right edge and the history slides left. One row per agent that is running (finished agents fade and leave after 6 minutes). Under each bar, at the clock line, the task it is doing now, or how long it has been waiting. Left: minutes worked and waited so far.</p>
+<div role="heading" aria-level="2" style="margin: 10px 0 0; font-size: 18px; line-height: 24px; font-weight: 600">B · Every agent at its desk</div>
+<p style="margin: 0">One card per running agent. The coloured band says its state now and for how long; below it the task, then one bar of its whole life split into worked and waited time, with the minutes. An agent keeps its card from start until 8 minutes after it finishes, so cards stay in place. Fable has an orange border.</p>
+<div role="heading" aria-level="2" style="margin: 10px 0 0; font-size: 18px; line-height: 24px; font-weight: 600">C · The whole day, every agent</div>
+<p style="margin: 0">All agents on one fixed axis, one thin row each, in order of start. Bars are drawn up to the clock; running rows are bold with their task written after the clock line. Best for seeing the whole day's shape at once; the rows are small.</p>
+<div role="heading" aria-level="2" style="margin: 10px 0 0; font-size: 18px; line-height: 24px; font-weight: 600">Request labels</div>
+<p style="margin: 0">Bold text before a task is the request the agent was working for, labelled Category - name (your rule). It is the latest request whose reply started or messaged that agent; the orchestrator shows your latest request. Labels are in board/REQUEST-LABELS.json, written from each request's words or, for a screenshot, from the orchestrator's reply. The play bar stays at the top when you scroll.</p>
+<div role="heading" aria-level="2" style="margin: 10px 0 0; font-size: 18px; line-height: 24px; font-weight: 600">What the colours mean</div>
+<ul style="margin: 0; padding-left: 20px"><li><b>Working</b> (blue): consecutive log events less than 5 minutes apart, and the next one is not a new incoming message. The task is the tool call that took most of that minute (file written, command run, browser, board publish, helper agent).</li><li><b>Waiting for you</b> (vermillion): the agent had ended its turn and the next thing in its log is a message you typed.</li><li><b>Waiting for an agent</b> (grey): it had ended its turn and the next message came from another session (the orchestrator's follow-up or a side-session note). For agents started by the orchestrator this is most of their waiting: the orchestrator itself was often waiting for you.</li><li><b>Blocked</b> (vermillion stripes): a tool call stayed open for more than 5 minutes (a long command, an install, a permission prompt). Only 4 such spans today, 8 min and 5 min and 6 min and 10 min, all long commands.</li></ul>
+<div role="heading" aria-level="2" style="margin: 10px 0 0; font-size: 18px; line-height: 24px; font-weight: 600">Limits</div>
+<ul style="margin: 0; padding-left: 20px"><li>Minute grid: each minute takes the state that filled most of it.</li><li>Subagents count inside their parent's working time ("helper agent").</li><li>Commands with no description show as "runs a command", "runs a script" or "reads or edits files".</li><li>An agent's last event ends its row; a finished agent that is later sent a new message shows the gap as waiting.</li><li>Agents still running when the log was read show their state at 19:25.</li></ul>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":640,"height":1548}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

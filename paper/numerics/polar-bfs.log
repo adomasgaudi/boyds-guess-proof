@@ -1,0 +1,6 @@
+n=2: reachable 5 of 6 assignments  missing e.g. baba
+n=3: reachable 7 of 20 assignments  missing e.g. aababb abaabb aabbab
+n=4: reachable 9 of 70 assignments  missing e.g. aaababbb aabaabbb abaaabbb
+n=5: reachable 11 of 252 assignments  missing e.g. aaaababbbb aaabaabbbb aabaaabbbb
+n=6: reachable 13 of 924 assignments  missing e.g. aaaaababbbbb aaaabaabbbbb aaabaaabbbbb
+n=7: reachable 15 of 3432 assignments  missing e.g. aaaaaababbbbbb aaaaabaabbbbbb aaaabaaabbbbbb

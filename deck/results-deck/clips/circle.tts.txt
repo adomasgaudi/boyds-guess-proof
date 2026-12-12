@@ -1,0 +1,1 @@
+Complex numbers were first drawn as points in a plane by Wessel, Argand and Gauss. Here we use the circle of unit length. True is the point on the right. False is the point on the left. Every other point is a new truth value, for example the top point, called i. Only true counts as asserted. Angles add, so the connectives are built from addition.

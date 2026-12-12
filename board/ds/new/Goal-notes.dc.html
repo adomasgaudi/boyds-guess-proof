@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Notes · Goal</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;family=Geist+Mono:wght@400;500;600&amp;display=swap">
+<style>
+body{margin:0}
+a:hover{opacity:.8}
+
+/* notes style dark-1 */
+.nx, .nx *{scrollbar-color:#3a3a40 #0f0f10}
+.nx a{color:#60a5fa}
+.nx b, .nx strong{color:#f2f2f2}
+.nx code, .nx .mono{color:#f2f2f2}
+</style>
+</helmet>
+<div data-ds="lima-mc-1" data-notes-style="dark-1" class="nx" style="width: 100%; min-height: 1240px; box-sizing: border-box; padding: 24px 28px; background: #0f0f10; font-family: Geist, 'Helvetica Neue', system-ui, sans-serif; color: #b5b5ba; display: flex; flex-direction: column; gap: 20px; background-image: repeating-linear-gradient(135deg, #3a3a40 0 2px, transparent 2px 9px); background-size: 100% 16px; background-repeat: no-repeat; padding-top: 40px; box-shadow: inset 0 0 0 1px #26262a">
+<div style="display: flex; flex-direction: column; gap: 4px; border-bottom: 1px solid #26262a; padding-bottom: 10px">
+<div style="font-family: 'Geist Mono', monospace; font-size: 12px; line-height: 16px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: #b5b5ba">◀ Notes for the frame on the left</div>
+<div style="font-size: 16px; line-height: 22px; font-weight: 600; color: #f2f2f2">GOAL</div>
+<div style="font-size: 11px; line-height: 15px; color: #b5b5ba">Built 21:50 Vilnius time by board/goal/build-goal.js from the orchestrator log.</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px"><div style="font-size: 11px; line-height: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; font-family: 'Geist Mono', monospace; color: #b5b5ba">What this is</div><div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba">The /goal you set is a Stop hook on the orchestrator: each time it tries to stop, a judge reads the goal against the conversation and either lets it stop (met) or re-prompts it (not met). It is the only hook allowed on this project. You cleared it at 20:01 Vilnius time (/goal clear), so no check has run since; the frame shows the last verdict before that.</div></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><div style="font-size: 11px; line-height: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; font-family: 'Geist Mono', monospace; color: #b5b5ba">Latest verdict, verbatim (20:01)</div><div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba">The transcript has no verified result worth mathematicians' attention. The only candidate is a claimed improvement of Dimitrov's constant. PREPRINTS-CHECK.md says two unrefereed November 2026 preprints already give (log 2)/2 = 0.3466 for all α, and calls the surviving Theorem J result 'a modest, unrefereed technical result, not newsworthy on its own'. KAPPA-BOUND.md rates the Salem-like bound 'low' interest. No human has checked the work, and lean/HE-LEG.md has no result file yet.</div></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><div style="font-size: 11px; line-height: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; font-family: 'Geist Mono', monospace; color: #b5b5ba">Every /goal you typed (Vilnius time)</div><div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba"><b>16:38</b> “find something worthy of mathematicial attention to post on linkedin”</div><div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba"><b>16:39</b> “find something worthy of mathematicians attention to post on linkedin”</div><div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba"><b>16:40</b> “find something worthy of mathematicians attention to post on linkedin, somthing that levent alpoge would conceivably do, not rhiemann level but close to news worthy”</div><div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba"><b>16:41</b> “find something worthy of mathematicians attention to post on linkedin, somthing that levent alpoge would conceivably do, not rhiemann level but close to news worthy”</div><div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba"><b>20:01</b> /goal clear: hook switched off</div></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><div style="font-size: 11px; line-height: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; font-family: 'Geist Mono', monospace; color: #b5b5ba">How to read the strip</div><div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba">One red tick per hook check that said not met (black if met), on a time axis from the first /goal to the latest check. Blue lines: when you set or reworded the goal. Thick grey line: when you cleared it.</div></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><div style="font-size: 11px; line-height: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; font-family: 'Geist Mono', monospace; color: #b5b5ba">Still missing</div><div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba">Hand-kept list in board/goal/checklist.json, matched to the latest verdict: each row quotes the verdict words it comes from (the post row quotes the goal itself). Blue solid edge = our own work; orange dashed edge = an outside fact (other people’s results). A note says when a linked file changed after the verdict, which no check has judged. Each link opens that file, shown as a board frame (GoalSrc-…), in a new tab; the copy is as of the build time. Links work in Play or full screen.</div></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><div style="font-size: 11px; line-height: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; font-family: 'Geist Mono', monospace; color: #b5b5ba">Refresh</div><div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba"><span style="font-family: 'Geist Mono', monospace">node board/goal/build-goal.js</span>, then publish the files in board/goal/out/publish.json.</div></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":440,"height":1240}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

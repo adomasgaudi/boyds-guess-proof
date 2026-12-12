@@ -1,0 +1,13 @@
+
+partial
+f,
+bipartial
+x,
+nabla
+f,
+the
+norm
+of
+v,
+and
+x-bar.

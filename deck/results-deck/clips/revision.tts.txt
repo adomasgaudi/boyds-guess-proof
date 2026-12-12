@@ -1,0 +1,1 @@
+The project's real proposal was truth that moves. Start with any guess. At each later stage, a sentence counts as true if it held at the stage before. Gupta, Belnap and Hertsberger built this revision theory. Halbach proved it sound. On the circle it works the same way, and it stays consistent. The price is that the liar's own biconditional is never asserted. Known.

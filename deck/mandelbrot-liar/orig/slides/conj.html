@@ -1,0 +1,26 @@
+<section id="conj" class="std">
+<p class="eyebrow">Change of variables</p>
+<h2>Substitute z = −p·x and the map becomes z² + c</h2>
+<div class="split">
+<div class="col">
+<p class="body">Set zₙ = −p·xₙ. Then</p>
+<p class="big">zₙ₊₁ = −p(1 − p xₙ²)</p>
+<p class="big">&#160;&#160;&#160;&#160;&#160;&#160;&#160;= (p xₙ)² − p</p>
+<p class="big">&#160;&#160;&#160;&#160;&#160;&#160;&#160;= zₙ² + c, &#160;with c = −p</p>
+<p class="body">Lean theorem <span class="code">conj</span>: −p·f(x) = (−p·x)² + (−p).</p>
+</div>
+<div class="numlines">
+<p class="nl-title">liar bias p</p>
+<div class="nl"><div class="nl-bar"></div>
+<p class="nl-t" style="left:0px">0</p><p class="nl-t" style="left:420px">¾</p><p class="nl-t" style="left:560px">1</p></div>
+<p class="nl-arrow">z = −p·x &#160;↓&#160; c = −p</p>
+<div class="nl"><div class="nl-bar verm"></div>
+<p class="nl-t" style="left:0px">−1</p><p class="nl-t" style="left:140px">−¾</p><p class="nl-t" style="left:560px">0</p></div>
+<p class="nl-title">Mandelbrot parameter c</p>
+<p class="body">p = 0, ¾, 1 &#160;become&#160; c = 0, −¾, −1.</p>
+</div>
+</div>
+
+<img class="vo" src="/_blob/4ea2cfba0db76c4566c389c6698d7a9b" data-video="/_blob/ac95bd41f09d52af930a5ff2b202395b" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+<aside>This slide is the bridge. Multiply every value by minus p, and call the result z. A two-line computation: the next z is minus p times one minus p x squared, which is p x all squared, minus p. And p x squared is just z squared. So the next z is z squared plus c, with c equal to minus p. Nothing has been lost: when p is not zero this is just a rescaling, so the two maps behave identically, step for step. That is called a conjugacy. The proof assistant checks it in one line, the theorem called conj. The number lines show the dictionary. The liar's bias p runs from zero to one; the Mandelbrot parameter c runs from zero to minus one, in reverse. The threshold three quarters becomes minus three quarters, and the classical liar becomes c equals minus one.</aside>
+</section>

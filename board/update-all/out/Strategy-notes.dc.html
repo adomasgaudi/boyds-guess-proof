@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Notes · RESULTS · what we know</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;family=Geist+Mono:wght@400;500;600&amp;display=swap">
+<style>
+body{margin:0}
+.n p{margin:0}
+.n a{color:#60a5fa}
+.n ul,.n ol{margin:0;padding-left:18px}
+.n *{max-width:100%}
+
+/* notes style dark-1 */
+.nx, .nx *{scrollbar-color:#3a3a40 #0f0f10}
+.nx a{color:#60a5fa}
+.nx b, .nx strong{color:#f2f2f2}
+.nx code, .nx .mono{color:#f2f2f2}
+</style>
+</helmet>
+<div data-ds="lima-mc-1" data-notes-style="dark-1" class="nx" style="width: 100%; min-height: 900px; box-sizing: border-box; padding: 24px 28px; background: #0f0f10; font-family: Geist, 'Helvetica Neue', system-ui, sans-serif; color: #b5b5ba; display: flex; flex-direction: column; gap: 20px; background-image: repeating-linear-gradient(135deg, #3a3a40 0 2px, transparent 2px 9px); background-size: 100% 16px; background-repeat: no-repeat; padding-top: 40px; box-shadow: inset 0 0 0 1px #26262a">
+<div style="display: flex; flex-direction: column; gap: 4px; border-bottom: 1px solid #26262a; padding-bottom: 10px">
+<div style="font-family: 'Geist Mono', monospace; font-size: 12px; line-height: 16px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: #b5b5ba">◀ Notes for the frame on the left</div>
+<div style="font-size: 16px; line-height: 22px; font-weight: 600; color: #f2f2f2">RESULTS · what we know</div>
+<div style="font-size: 11px; line-height: 15px; color: #b5b5ba">Explanations moved here from that frame at 18:49 Vilnius time, 8 Dec 2026. Updated 23:27 Vilnius time, 8 Dec 2026 by “Board - Update All” (sources: board/update-all/FACTS.md). Number line: diamonds are other people’s results, circles ours; 0.2812 and 0.3096 are the classical non-reciprocal bounds (Smyth; Dubickas, as cited in FINDINGS F331).</div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="font-size: 11px; line-height: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; font-family: 'Geist Mono', monospace; color: #b5b5ba">What it says</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba">Best result of ours tonight: <b style="color: #f2f2f2">Theorem J</b>, checked in Lean (statement frozen by its own prover; no human check). First-phase result: the liar inside the Mandelbrot set, checked in Lean, but already known in other words. The headline improvement of Dimitrov’s constant is <b style="color: #f2f2f2">not ours</b>: two unrefereed November 2026 preprints (He; shou). Our own best findings rate S1 I1 on the log scales in <span style="font-family: 'Geist Mono', monospace; font-size: 0.9em; color: #b5b5ba">FINDINGS.md</span> (a Riemann-level result is S3 I5).</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba"><a href="https://arxiv.org/abs/1912.12545" target="_blank" rel="noopener" style="color: #60a5fa; font-weight: 600; text-decoration: underline; text-underline-offset: 2px">Dimitrov (2019)</a> used one length for all spikes and got (log 2)/4 = 0.1733. Using both lengths would give ½·log((√17 − 1)/2) = 0.2228.</div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="font-size: 11px; line-height: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; font-family: 'Geist Mono', monospace; color: #b5b5ba">How to read it</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba">Picture: the alternating star (black = long, blue = short), where the bound is exactly attained.</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba">bar length = number of outcomes</div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="font-size: 11px; line-height: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; font-family: 'Geist Mono', monospace; color: #b5b5ba">Sources and method</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba">Capacity tools come from Dubinin: <a href="https://www.mathnet.ru/eng/sm2051" target="_blank" rel="noopener" style="color: #60a5fa; font-weight: 600; text-decoration: underline; text-underline-offset: 2px">1984 paper</a>, <a href="https://www.mathnet.ru/eng/rm1153" target="_blank" rel="noopener" style="color: #60a5fa; font-weight: 600; text-decoration: underline; text-underline-offset: 2px">1994 survey</a>.</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba"><span style="font-family: 'Geist Mono', monospace; font-size: 0.9em; color: #b5b5ba">explore/TWO-LENGTH-PROOF.md</span> (18:15)</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba"><span style="font-family: 'Geist Mono', monospace; font-size: 0.9em; color: #b5b5ba">explore/SN-ATTEMPT-PRELIM.md</span> (18:24)</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba"><span style="font-family: 'Geist Mono', monospace; font-size: 0.9em; color: #b5b5ba">explore/DIMITROV-CONSTANT-CHECK.md</span> (17:56, search still finishing)</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba"><span style="font-family: 'Geist Mono', monospace; font-size: 0.9em; color: #b5b5ba">explore/PRIOR-ART-2.md</span> (17:54)</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba"><span style="font-family: 'Geist Mono', monospace; font-size: 0.9em; color: #b5b5ba">explore/DIMITROV-CONSTANT.md</span> (17:35)</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba"><span style="font-family: 'Geist Mono', monospace; font-size: 0.9em; color: #b5b5ba">review/</span> (unchanged since 17:07).</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba">Project files are local, so they are named, not linked.</div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="font-size: 11px; line-height: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; font-family: 'Geist Mono', monospace; color: #b5b5ba">Links</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba">decks “Theorem J, simply” and “How it fits, tonight” cover the live lead; post draft 5 (page 5) and the paper (page 6) too</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":440,"height":900}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

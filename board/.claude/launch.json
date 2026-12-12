@@ -1,0 +1,14 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "board-local",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "local-dev/server.js",
+        "8795"
+      ],
+      "port": 8795
+    }
+  ]
+}

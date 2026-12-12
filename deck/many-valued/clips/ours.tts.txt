@@ -1,0 +1,1 @@
+To close, what is ours. The distance threshold is ours, proved on paper, with its novelty unchecked. The circle result is ours too, minor, on paper. The Gödel answer, the Mandelbrot link and Lawvere's theorem are known work. We checked the Mandelbrot link in Lean. No outside expert has reviewed any of this.

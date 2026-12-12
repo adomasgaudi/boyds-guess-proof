@@ -1,0 +1,18 @@
+0 n 1 sig 1 PROVED {'ncell': 18188, 'nroots': 658} 131s
+1 n 1 sig 1 PROVED {'ncell': 17034, 'nroots': 736} 137s
+2 n 1 sig -1 PROVED {'ncell': 15488, 'nroots': 588} 88s
+3 n 1 sig -1 PROVED {'ncell': 13572, 'nroots': 670} 72s
+4 n 2 sig 1 PROVED {'ncell': 34396, 'nroots': 756} 225s
+proved 5 failed 0 of 20
+5 n 2 sig 1 PROVED {'ncell': 33648, 'nroots': 716} 182s
+6 n 2 sig -1 PROVED {'ncell': 28276, 'nroots': 488} 125s
+7 n 2 sig -1 PROVED {'ncell': 21128, 'nroots': 552} 123s
+8 n 3 sig 1 PROVED {'ncell': 43294, 'nroots': 734} 314s
+proved 9 failed 0 of 20
+9 n 3 sig 1 PROVED {'ncell': 45612, 'nroots': 1108} 370s
+10 n 3 sig -1 PROVED {'ncell': 40340, 'nroots': 584} 296s
+proved 11 failed 0 of 20
+11 n 3 sig -1 PROVED {'ncell': 34750, 'nroots': 786} 349s
+12 n 4 sig 1 PROVED {'ncell': 59704, 'nroots': 720} 434s
+proved 13 failed 0 of 20
+13 n 4 sig 1 PROVED {'ncell': 58960, 'nroots': 624} 375s

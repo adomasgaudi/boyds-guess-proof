@@ -1,0 +1,22 @@
+⚠ [18250/18251] Replayed Vendor.MlgrahamDimitrov.Descent
+warning: Vendor\MlgrahamDimitrov\Descent.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Vendor/MlgrahamDimitrov/Descent.lean:36:19: `nnnorm_pow` has been deprecated: Use `nnNorm_pow` instead
+
+Hint: Replace the deprecated name:
+  nnn̵N̲orm_pow
+warning: Vendor/MlgrahamDimitrov/Descent.lean:36:19: This simp argument is unused:
+  nnnorm_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [map_pow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Vendor/MlgrahamDimitrov/Descent.lean:42:49: Variable name `hc` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hc
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [18251/18251] Ran Vendor.MlgrahamDimitrov.Descent:irArts
+warning: Vendor\MlgrahamDimitrov\Descent.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (18251 jobs).

@@ -1,0 +1,12 @@
+# self-tests
+regular 2-gon, unit weights: arc maxima 2.000000000000, 2.000000000000 ... (exact 2)
+regular 4-gon, unit weights: arc maxima 2.000000000000, 2.000000000000 ... (exact 2)
+regular 10-gon, unit weights: arc maxima 2.000000000000, 2.000000000000 ... (exact 2)
+single point, weight 2: max H = 4.000000000000 (exact 4: the segment of capacity 1 has length 4)
+
+# minimise F = M_(1) + M_(n+1) over all configurations of 2n weighted points (F < 4 would refute Conjecture A)
+n  starts  min F found          min F - 4      weights at the minimiser (sorted)
+1      60  4.000000000000   -2.66e-15   1.000 1.000
+2      60  4.000000005002     5.00e-9   1.000 1.000 1.000 1.000
+3      40  4.007665487556     7.67e-3   1.979 1.947 1.927 0.089 0.058 0.000
+4      30  4.068028239848     6.80e-2   1.358 1.262 1.113 1.065 0.980 0.896 0.690 0.636

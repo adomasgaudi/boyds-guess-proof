@@ -1,0 +1,13 @@
+⚠ [18250/18253] Replayed Vendor.MlgrahamDimitrov.HankelTransform
+warning: Vendor\MlgrahamDimitrov\HankelTransform.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Vendor/MlgrahamDimitrov/HankelTransform.lean:47:6: `Matrix.det_of_lowerTriangular` has been deprecated: Use `Matrix.det_of_isLowerTriangular` instead
+
+Hint: Replace the deprecated name:
+  M̵a̵t̵r̵i̵x̵.̵d̵e̵t̵_̵o̵f̵_̵l̵o̵w̵e̵r̵T̵r̵i̵a̵n̵g̵u̵l̵a̵r̵d̲e̲t̲_̲o̲f̲_̲i̲s̲L̲o̲w̲e̲r̲T̲r̲i̲a̲n̲g̲u̲l̲a̲r̲
+⚠ [18251/18253] Ran Vendor.MlgrahamDimitrov.HankelTransform:irArts
+warning: Vendor\MlgrahamDimitrov\HankelTransform.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18252/18253] Built Vendor.MlgrahamDimitrov.Pairing (318s)
+warning: Vendor\MlgrahamDimitrov\Pairing.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18253/18253] Ran Vendor.MlgrahamDimitrov.Pairing:irArts
+warning: Vendor\MlgrahamDimitrov\Pairing.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (18253 jobs).

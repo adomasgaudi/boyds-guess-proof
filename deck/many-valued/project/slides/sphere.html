@@ -1,0 +1,29 @@
+<section id="sphere" class="std">
+<p class="eyebrow">Finding 5 · not topology</p>
+<h2>The liar is not caused by the loop</h2>
+<div class="labels"><span class="lab-ours">ours · correcting our own starting idea</span><span class="lab-out">known · Lawvere 1969 · Cantor 1891</span></div>
+<div class="trio">
+<div class="panel"><div class="fig" style="width:500px;height:260px;"><svg aria-label="Two values T and F; the swap has no fixed point" width="500" height="260" viewBox="0 0 500 260" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="b1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#d55e00"/></marker></defs>
+<circle cx="140" cy="130" r="30" fill="#0072b2"/><circle cx="360" cy="130" r="30" fill="#e3eef8" stroke="#0072b2" stroke-width="4"/>
+<path d="M175,110 C230,70 270,70 325,110" fill="none" stroke="#d55e00" stroke-width="4" marker-end="url(#b1)"/><path d="M325,150 C270,190 230,190 175,150" fill="none" stroke="#d55e00" stroke-width="4" marker-end="url(#b1)"/>
+</svg></div><p class="ph">Two points</p><p class="pc">No loop. Swap: no fixed point.</p></div>
+<div class="panel"><div class="fig" style="width:500px;height:260px;"><svg aria-label="A circle; every point is sent to the opposite point; no fixed point" width="500" height="260" viewBox="0 0 500 260" xmlns="http://www.w3.org/2000/svg">
+<circle cx="250" cy="130" r="110" fill="none" stroke="#1b1c20" stroke-width="4"/>
+<line x1="172" y1="52" x2="328" y2="208" stroke="#d55e00" stroke-width="3" stroke-dasharray="10 8"/><line x1="140" y1="130" x2="360" y2="130" stroke="#d55e00" stroke-width="3" stroke-dasharray="10 8"/>
+<circle cx="172" cy="52" r="10" fill="#d55e00"/><circle cx="328" cy="208" r="10" fill="#d55e00"/><circle cx="140" cy="130" r="10" fill="#0072b2"/><circle cx="360" cy="130" r="10" fill="#0072b2"/>
+</svg></div><p class="ph">Circle</p><p class="pc">Has a loop. Opposite point: no fixed point.</p></div>
+<div class="panel"><div class="fig" style="width:500px;height:260px;"><svg aria-label="A sphere; every point is sent to the opposite point through the centre; no fixed point, although the sphere has no loop that cannot be shrunk" width="500" height="260" viewBox="0 0 500 260" xmlns="http://www.w3.org/2000/svg">
+<defs><radialGradient id="sg" cx="40%" cy="35%" r="70%"><stop offset="0%" stop-color="#ffffff"/><stop offset="100%" stop-color="#a9cde6"/></radialGradient></defs>
+<circle cx="250" cy="130" r="115" fill="url(#sg)" stroke="#1b1c20" stroke-width="4"/>
+<ellipse cx="250" cy="130" rx="115" ry="32" fill="none" stroke="#575a63" stroke-width="2" stroke-dasharray="8 6"/>
+<line x1="190" y1="50" x2="310" y2="210" stroke="#d55e00" stroke-width="3" stroke-dasharray="10 8"/>
+<circle cx="190" cy="50" r="10" fill="#d55e00"/><circle cx="310" cy="210" r="10" fill="#d55e00"/>
+</svg></div><p class="ph">Sphere</p><p class="pc">No such loop. Opposite point: still no fixed point.</p></div>
+</div>
+<p class="body"><b>Lawvere 1969</b> (after Cantor): self-reference forces every definable map on values to have a fixed point. Negation has none ⇒ contradiction, whatever the shape.</p>
+<p class="ety"><b>monodromy</b> — Greek <i>monos</i> (single) + <i>dromos</i> (a run): what changes after one run around a loop.</p>
+<p class="foot">Ours: <span class="meta">math/LAWVERE.md</span> Prop 2.1, <span class="meta">math/CORE.md</span> §3. Outside: <a href="http://www.tac.mta.ca/tac/reprints/articles/15/tr15abs.html">Lawvere 1969 (reprint)</a></p>
+<img class="vo" src="/_blob/ea5045df38c307fbafba98e7a99f0559" data-video="/_blob/74ca6542ea957f65235c43db42fc9616" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+<aside>Last, a correction to our own starting idea. We first thought the liar fails because the circle has a loop. The technical word is monodromy, Greek for "a single run". That was wrong. A sphere has no such loop, and the same contradiction appears there. The real cause is Lawvere's theorem, which extends Cantor's diagonal argument. In a language that can talk about its own sentences, every definable operation on values leaves some value unchanged. Negation leaves nothing unchanged. That alone is the contradiction, whatever the shape.</aside>
+</section>

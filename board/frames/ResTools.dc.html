@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Agentic math tools</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="width: 100%; min-height: 2080px; box-sizing: border-box; padding: 40px 48px; background: #fbfaf7; font-family: Inter, 'Helvetica Neue', system-ui, sans-serif; color: #1b1c20; display: flex; flex-direction: column; gap: 36px">
+<!--stamp--><div style="font-size: 12px; line-height: 16px; color: #575a63; border-bottom: 1px solid #ebe9e3; padding-bottom: 8px">Updated 18:22 Vilnius time, 8 Dec · from <span style="font-family: 'IBM Plex Mono', monospace">research/TOOLS.md (16:31); gap bars from lean/RUNLOG.md (17:56), tooling/ADOPTION.md (17:00)</span></div><!--/stamp-->
+<div style="display: flex; flex-direction: column; gap: 6px">
+<span style="font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: 0.06em; color: #575a63">RESEARCH REPORT · 3 of 3 · research/TOOLS.md</span>
+<h1 style="margin: 0; font-size: 28px; line-height: 34px; font-weight: 600">Lean + Mathlib + frontier agents · project state beats more agents</h1>
+<p style="margin: 0; font-size: 15px; line-height: 22px; color: #575a63">The common failure is a wrong statement, not a false proof</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px 24px">
+<span style="font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: 0.06em; color: #575a63">WHO USES WHAT</span>
+<div style="display: flex; flex-wrap: wrap; gap: 16px; font-size: 13px; line-height: 18px; color: #575a63">
+<span style="display: flex; align-items: center; gap: 6px"><span style="width: 14px; height: 14px; background: #1b1c20"></span>practitioner report</span>
+<span style="display: flex; align-items: center; gap: 6px"><span style="width: 14px; height: 14px; box-sizing: border-box; border: 2px solid #1b1c20"></span>vendor claim</span>
+<span style="display: flex; align-items: center; gap: 6px"><span style="width: 14px; height: 14px; background: #c4c2bb"></span>press only</span>
+</div>
+</div>
+<div style="display: flex; flex-direction: column">
+<sc-for list="{{who}}" as="w" hint-placeholder-count="9">
+<div style="display: grid; grid-template-columns: 24px 260px minmax(0, 1fr); column-gap: 16px; align-items: start; padding: 10px 0; border-bottom: 1px solid #ebe9e3">
+<span style="{{w.mark}}"></span>
+<span style="font-size: 15px; line-height: 21px; font-weight: 600">{{w.name}}</span>
+<span style="font-size: 14px; line-height: 20px; color: #2e3036">{{w.stack}}</span>
+</div>
+</sc-for>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<span style="font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: 0.06em; color: #575a63">VERIFICATION LADDER · Lean reference · all ship in v4.36.0</span>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<sc-for list="{{ladder}}" as="l" hint-placeholder-count="5">
+<div style="display: grid; grid-template-columns: 300px minmax(0, 1fr); column-gap: 16px; align-items: center">
+<div style="display: flex; align-items: center; gap: 10px; min-width: 0">
+<span style="{{l.bar}}"></span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 2px; min-width: 0">
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 15px; line-height: 20px; font-weight: 500">{{l.cmd}}</span>
+<span style="font-size: 13px; line-height: 18px; color: #575a63">{{l.note}}</span>
+</div>
+</div>
+</sc-for>
+</div>
+<span style="font-size: 13px; line-height: 18px; color: #575a63">Bar length = what it catches. Only the comparator with an independent Challenge file catches a wrong statement. Windows sandboxing: unverified.</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<span style="font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: 0.06em; color: #575a63">THIS PROJECT VS BEST PRACTICE · bar = size of gap</span>
+<div style="display: flex; flex-direction: column">
+<sc-for list="{{gaps}}" as="g" hint-placeholder-count="8">
+<div style="display: grid; grid-template-columns: 280px 200px minmax(0, 1fr); column-gap: 16px; align-items: center; min-height: 40px; padding: 4px 0; border-bottom: 1px solid #ebe9e3">
+<span style="font-size: 15px; line-height: 20px">{{g.area}}</span>
+<span style="{{g.bar}}"></span>
+<span style="font-size: 13px; line-height: 18px; color: #575a63">{{g.note}}</span>
+</div>
+</sc-for>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<span style="font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: 0.06em; color: #575a63">TOP CHANGES · ranked by value ÷ effort</span>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<sc-for list="{{top}}" as="t" hint-placeholder-count="6">
+<div style="display: grid; grid-template-columns: 28px minmax(0, 1fr) auto; column-gap: 12px; align-items: center">
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 15px; font-weight: 500">{{t.n}}</span>
+<span style="font-size: 15px; line-height: 21px">{{t.text}}</span>
+<span style="{{t.okStyle}}">{{t.ok}}</span>
+</div>
+</sc-for>
+</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1200,"height":2080}}'>
+class Component extends DCLogic {
+renderVals() {
+const m = { P: 'display: block; width: 14px; height: 14px; margin-top: 4px; background: #1b1c20;', V: 'display: block; width: 14px; height: 14px; margin-top: 4px; box-sizing: border-box; border: 2px solid #1b1c20;', S: 'display: block; width: 14px; height: 14px; margin-top: 4px; background: #c4c2bb;' };
+const who = [
+['P', 'Anthropic · FLT (Sep 2026)', 'Dozens of Claude agents, Prove2Me statement graph, Claude Code harness; Buzzard reran the comparator'],
+['P', 'Lean FRO · con-leche kernel', 'Claude (Fable, Opus), supervised; kernel ships in lake check --paranoid'],
+['P', 'Erdős-problem community', 'GPT-5.2 Pro for the argument → Aristotle for the Lean proof; Tao: "lowest hanging fruit"'],
+['P', 'Google DeepMind', 'Agents under Lean compiler feedback; 9/353 open Erdős problems, 44/492 OEIS'],
+['P', 'Research harnesses', 'LeanMarathon, Paper2Lean, Numina Fuse: construct / audit / prove / repair roles'],
+['P', 'Terence Tao', 'ChatGPT for code, search, testing ideas; Lean to keep AI honest'],
+['V', 'Harmonic · Aristotle', 'Fills sorrys, autoformalizes; wrote most formalized Erdős solutions'],
+['V', 'Math, Inc. · Gauss', 'Strong PNT, sphere packing; needs human scaffolding; closed beta'],
+['V', 'Axiom · AxiomProver', 'Cloud Lean infrastructure (AXLE)']
+].map(([k, name, stack]) => ({ mark: m[k], name, stack }));
+const bar = (w, gold) => 'display: block; height: 14px; width: ' + w + 'px; background: ' + (gold ? '#1b1c20' : '#575a63') + ';';
+const ladder = [
+[60, 'lake build', 'misses a sorry inside a dependency'],
+[100, '#print axioms', '⊆ propext, Classical.choice, Quot.sound'],
+[140, 'lean4checker --fresh', 'replays the .oleans'],
+[200, 'lake check --paranoid', 'five kernels · rechecks the proof, not the statement'],
+[280, 'lake comparator + Challenge file', 'gold standard · catches a wrong statement', true]
+].map(([w, cmd, note, g]) => ({ bar: bar(w, g), cmd, note }));
+const gb = (n) => n === 0 ? 'display: block; height: 2px; width: 24px; background: #c4c2bb;' : 'display: block; height: 14px; width: ' + (n * 60) + 'px; background: ' + (n === 3 ? '#d55e00' : '#575a63') + ';';
+const gaps = [
+['Agent ↔ Lean feedback', 3, 'still none: lean-lsp-mcp waits on your OK'],
+['Verification ladder', 1, 'done: Challenge files, comparator PASS, lake check PASS; only no-sandbox (no WSL)'],
+['Project state', 1, 'STATEMENTS.md graph (29 declarations); hand-offs still Markdown'],
+['Blueprint', 1, 'paper maths partly linked to Lean names'],
+['Statement author ≠ prover', 1, 'statements frozen and hash-checked, but written by the prover; human audit pending'],
+['Mis-formalization hunt', 1, 'planned; add a disprove step'],
+['Roles', 1, 'adversarial review already planned'],
+['native_decide', 0, 'already banned']
+].map(([area, n, note]) => ({ area, bar: gb(n), note }));
+const ok = 'font-size: 12px; line-height: 16px; font-weight: 600; padding: 2px 8px; border: 1px solid #c45a0c; color: #c45a0c; border-radius: 2px; white-space: nowrap;';
+const none = 'display: none;';
+const top = [
+['Use lake check --paranoid and lake comparator (done, paranoid run pending)', false],
+['Write lean/Challenge/*.lean before any proving (done after proving)', false],
+['Give Lean agents lean-lsp-mcp', true],
+['Turn the ledger into a statement graph (STATEMENTS.md done)', false],
+['Make statements immutable for provers (FROZEN.sha256 done)', false],
+['Human audit card before G2/G3', false]
+].map(([text, need], i) => ({ n: String(i + 1), text, ok: need ? 'needs your OK' : '', okStyle: need ? ok : none }));
+return { who, ladder, gaps, top };
+}
+}
+</script>
+</body>
+</html>

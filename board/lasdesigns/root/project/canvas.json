@@ -1,0 +1,672 @@
+{
+ "v": 3,
+ "attachments": {},
+ "boards": {
+  "Layers.dc.html": {
+   "h": 1100,
+   "title": "Three layers · the tree and its limits",
+   "w": 1040,
+   "x": 0,
+   "y": 0
+  },
+  "Main.dc.html": {
+   "h": 4600,
+   "title": "Verbatim · 61 messages on orchestration",
+   "w": 1040,
+   "x": 0,
+   "y": 1220
+  },
+  "Rules.dc.html": {
+   "h": 4200,
+   "title": "Clarified · 43 rules, sorted",
+   "w": 1040,
+   "x": 1120,
+   "y": 1220
+  },
+  "StatusMock-A.dc.html": {
+   "h": 502,
+   "is_interactive": true,
+   "page": "status-widget",
+   "title": "ARCHIVE · A · One-line strip with a needs-you lane",
+   "w": 720,
+   "x": 640,
+   "y": 2232
+  },
+  "StatusMock-AA.dc.html": {
+   "h": 1082,
+   "is_interactive": true,
+   "page": "status-widget",
+   "title": "ARCHIVE · AA · Time bands",
+   "w": 720,
+   "x": 2240,
+   "y": 5775
+  },
+  "StatusMock-AB.dc.html": {
+   "h": 1212,
+   "is_interactive": true,
+   "page": "status-widget",
+   "title": "ARCHIVE · AB · Vertical time spine",
+   "w": 720,
+   "x": 3040,
+   "y": 5775
+  },
+  "StatusMock-AD.dc.html": {
+   "h": 848,
+   "is_interactive": true,
+   "page": "status-widget",
+   "title": "ARCHIVE · AD · Prompts · agents · artifacts, aligned",
+   "w": 720,
+   "x": 640,
+   "y": 7107
+  },
+  "StatusMock-AE.dc.html": {
+   "h": 1281,
+   "is_interactive": true,
+   "page": "status-widget",
+   "title": "AE · template origin (chosen mockup)",
+   "w": 720,
+   "x": 3040,
+   "y": 0
+  },
+  "StatusMock-B.dc.html": {
+   "h": 369,
+   "is_interactive": true,
+   "page": "status-widget",
+   "title": "ARCHIVE · B · Kanban by status",
+   "w": 720,
+   "x": 1440,
+   "y": 2232
+  },
+  "StatusMock-C.dc.html": {
+   "h": 417,
+   "is_interactive": true,
+   "page": "status-widget",
+   "title": "ARCHIVE · C · Timeline lanes by agent",
+   "w": 720,
+   "x": 2240,
+   "y": 2232
+  },
+  "StatusMock-D.dc.html": {
+   "h": 538,
+   "is_interactive": true,
+   "page": "status-widget",
+   "title": "ARCHIVE · D · Tree with forks",
+   "w": 720,
+   "x": 3040,
+   "y": 2232
+  },
+  "StatusMock-E.dc.html": {
+   "h": 839,
+   "is_interactive": true,
+   "page": "status-widget",
+   "title": "ARCHIVE · E · Project tiles with thumbnails",
+   "w": 720,
+   "x": 3840,
+   "y": 2232
+  },
+  "StatusMock-F.dc.html": {
+   "h": 787,
+   "is_interactive": true,
+   "page": "status-widget",
+   "title": "ARCHIVE · F · Agents left, requests right, lines between",
+   "w": 720,
+   "x": 640,
+   "y": 3191
+  },
+  "StatusMock-G.dc.html": {
+   "h": 549,
+   "is_interactive": true,
+   "page": "status-widget",
+   "title": "ARCHIVE · G · Agents · artifacts · requests in three columns",
+   "w": 720,
+   "x": 1440,
+   "y": 3191
+  },
+  "StatusMock-H.dc.html": {
+   "h": 584,
+   "is_interactive": true,
+   "page": "status-widget",
+   "title": "ARCHIVE · H · Strip v2 with latest-prompt card",
+   "w": 720,
+   "x": 2240,
+   "y": 3191
+  },
+  "StatusMock-I.dc.html": {
+   "h": 736,
+   "is_interactive": true,
+   "page": "status-widget",
+   "title": "ARCHIVE · I · Ledger grouped by project",
+   "w": 720,
+   "x": 3040,
+   "y": 3191
+  },
+  "StatusMock-J.dc.html": {
+   "h": 664,
+   "is_interactive": true,
+   "page": "status-widget",
+   "title": "ARCHIVE · J · Kanban with worded columns",
+   "w": 720,
+   "x": 3840,
+   "y": 3191
+  },
+  "StatusMock-K.dc.html": {
+   "h": 472,
+   "is_interactive": true,
+   "page": "status-widget",
+   "title": "ARCHIVE · K · Agent lanes over time",
+   "w": 720,
+   "x": 4640,
+   "y": 3191
+  },
+  "StatusMock-L.dc.html": {
+   "h": 512,
+   "is_interactive": true,
+   "page": "status-widget",
+   "title": "ARCHIVE · L · One line per artifact over time",
+   "w": 720,
+   "x": 5440,
+   "y": 3191
+  },
+  "StatusMock-M.dc.html": {
+   "h": 614,
+   "is_interactive": true,
+   "page": "status-widget",
+   "title": "ARCHIVE · M · Latest-turn digest",
+   "w": 720,
+   "x": 6240,
+   "y": 3191
+  },
+  "StatusMock-N.dc.html": {
+   "h": 564,
+   "is_interactive": true,
+   "page": "status-widget",
+   "title": "ARCHIVE · N · Agent tokens ↔ artifact cards, lines",
+   "w": 720,
+   "x": 640,
+   "y": 4098
+  },
+  "StatusMock-O.dc.html": {
+   "h": 538,
+   "is_interactive": true,
+   "page": "status-widget",
+   "title": "ARCHIVE · O · Artifact cards carrying agent tokens",
+   "w": 720,
+   "x": 1440,
+   "y": 4098
+  },
+  "StatusMock-P.dc.html": {
+   "h": 602,
+   "is_interactive": true,
+   "page": "status-widget",
+   "title": "ARCHIVE · P · Timetable, one line per artifact",
+   "w": 720,
+   "x": 2240,
+   "y": 4098
+  },
+  "StatusMock-Q.dc.html": {
+   "h": 659,
+   "is_interactive": true,
+   "page": "status-widget",
+   "title": "ARCHIVE · Q · Timetable by request",
+   "w": 720,
+   "x": 3040,
+   "y": 4098
+  },
+  "StatusMock-R.dc.html": {
+   "h": 360,
+   "is_interactive": true,
+   "page": "status-widget",
+   "title": "ARCHIVE · R · Horizontal connectors",
+   "w": 720,
+   "x": 3840,
+   "y": 4098
+  },
+  "StatusMock-S.dc.html": {
+   "h": 590,
+   "is_interactive": true,
+   "page": "status-widget",
+   "title": "ARCHIVE · S · Needs-you and not-seen trays",
+   "w": 720,
+   "x": 4640,
+   "y": 4098
+  },
+  "StatusMock-T.dc.html": {
+   "h": 537,
+   "is_interactive": true,
+   "page": "status-widget",
+   "title": "ARCHIVE · T · Agent × artifact matrix",
+   "w": 720,
+   "x": 5440,
+   "y": 4098
+  },
+  "StatusMock-U.dc.html": {
+   "h": 635,
+   "is_interactive": true,
+   "page": "status-widget",
+   "title": "ARCHIVE · U · Row-aligned groups",
+   "w": 720,
+   "x": 640,
+   "y": 4877
+  },
+  "StatusMock-V.dc.html": {
+   "h": 778,
+   "is_interactive": true,
+   "page": "status-widget",
+   "title": "ARCHIVE · V · Two columns, lines only when shared",
+   "w": 720,
+   "x": 1440,
+   "y": 4877
+  },
+  "StatusMock-W.dc.html": {
+   "h": 611,
+   "is_interactive": true,
+   "page": "status-widget",
+   "title": "ARCHIVE · W · Numbered person chips",
+   "w": 720,
+   "x": 2240,
+   "y": 4877
+  },
+  "StatusMock-X.dc.html": {
+   "h": 595,
+   "is_interactive": true,
+   "page": "status-widget",
+   "title": "ARCHIVE · X · Inline rows with tiny connectors",
+   "w": 720,
+   "x": 3040,
+   "y": 4877
+  },
+  "StatusMock-Y.dc.html": {
+   "h": 985,
+   "is_interactive": true,
+   "page": "status-widget",
+   "title": "ARCHIVE · Y · Two columns, wide line gap",
+   "w": 720,
+   "x": 640,
+   "y": 5775
+  },
+  "StatusMock-Z.dc.html": {
+   "h": 1143,
+   "is_interactive": true,
+   "page": "status-widget",
+   "title": "ARCHIVE · Z · Lines from each prompt row",
+   "w": 720,
+   "x": 1440,
+   "y": 5775
+  },
+  "StatusCurrent-Full.dc.html": {
+   "h": 1400,
+   "is_interactive": true,
+   "page": "status-widget",
+   "title": "IN USE · Full (current.html)",
+   "w": 720,
+   "x": 640,
+   "y": 0
+  },
+  "StatusCurrent-Mini.dc.html": {
+   "h": 900,
+   "is_interactive": true,
+   "page": "status-widget",
+   "title": "IN USE · Mini (mini.html)",
+   "w": 720,
+   "x": 1440,
+   "y": 0
+  },
+  "StatusCurrent-Micro.dc.html": {
+   "h": 260,
+   "is_interactive": true,
+   "page": "status-widget",
+   "title": "IN USE · Micro (micro.html)",
+   "w": 720,
+   "x": 2240,
+   "y": 0
+  },
+  "StatusPrompt-OneShot.dc.html": {
+   "h": 1792,
+   "is_interactive": true,
+   "page": "status-widget",
+   "title": "IN USE · One-shot prompt (copy to rebuild the widget)",
+   "w": 900,
+   "x": 3840,
+   "y": 0
+  },
+  "LiveStatus-Current.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1000,
+   "h": 1100,
+   "title": "CURRENT · Live Agent Status as it is now",
+   "page": "live-status",
+   "is_interactive": true
+  },
+  "LiveStatus-A.dc.html": {
+   "x": 1440,
+   "y": 0,
+   "w": 1000,
+   "h": 1260,
+   "title": "A · Swimlanes by topic, prompts and artifacts on each lane",
+   "page": "live-status",
+   "is_interactive": true
+  },
+  "LiveStatus-B.dc.html": {
+   "x": 0,
+   "y": 1420,
+   "w": 1000,
+   "h": 1500,
+   "title": "B · Prompts → agents → artifacts, unrolled in time",
+   "page": "live-status",
+   "is_interactive": true
+  },
+  "LiveStatus-C.dc.html": {
+   "x": 1440,
+   "y": 1420,
+   "w": 1000,
+   "h": 700,
+   "title": "C · Now board: one card per agent, by state",
+   "page": "live-status",
+   "is_interactive": true
+  },
+  "LiveStatus-D.dc.html": {
+   "x": 0,
+   "y": 3080,
+   "w": 1000,
+   "h": 900,
+   "title": "D · Forks as branches, now at the top",
+   "page": "live-status",
+   "is_interactive": true
+  },
+  "LiveStatus-E.dc.html": {
+   "x": 1440,
+   "y": 3080,
+   "w": 1000,
+   "h": 760,
+   "title": "E · Artifact lanes: outputs first",
+   "page": "live-status",
+   "is_interactive": true
+  },
+  "LiveStatus-F.dc.html": {
+   "x": 0,
+   "y": 4140,
+   "w": 1000,
+   "h": 1080,
+   "title": "F · Time ledger with topic and state filters",
+   "page": "live-status",
+   "is_interactive": true
+  },
+  "LiveStatus-G.dc.html": {
+   "x": 1440,
+   "y": 4140,
+   "w": 1000,
+   "h": 760,
+   "title": "G · Triage inbox: needs you, unseen, working, stuck",
+   "page": "live-status",
+   "is_interactive": true
+  },
+  "LiveStatus-H.dc.html": {
+   "x": 0,
+   "y": 5380,
+   "w": 1000,
+   "h": 420,
+   "title": "H · Compact now strip (always-on-top size)",
+   "page": "live-status",
+   "is_interactive": true
+  }
+ },
+ "createdOnFiles": {
+  "at": "2026-12-08T19:50:00Z",
+  "v": 1
+ },
+ "designSystems": [
+  {
+   "artifact": "https://claude.ai/artifact/91bawBwaVZCX7MgzorSeUW",
+   "copiedAt": "2026-12-08T19:50:00Z",
+   "namespace": "marks-channels",
+   "title": "Marks & Channels",
+   "version": "1796644067-7e26"
+  }
+ ],
+ "launch": {
+  "view": "canvas"
+ },
+ "notes": {
+  "title": {
+   "kind": "title1",
+   "maxW": 2160,
+   "text": "Orchestration · your words and the rules they became",
+   "w": 240,
+   "x": 0,
+   "y": -300
+  },
+  "sw-inuse": {
+   "x": 0,
+   "y": -300,
+   "text": "In use · Full, Mini, Micro, AE origin, one-shot prompt",
+   "kind": "title1",
+   "maxW": 4740,
+   "page": "status-widget"
+  },
+  "sw-archive": {
+   "x": 0,
+   "y": 1932,
+   "text": "Archive · earlier mockups A–AD",
+   "kind": "title1",
+   "maxW": 6960,
+   "page": "status-widget",
+   "color": "gray"
+  },
+  "sw-p-current": {
+   "x": 0,
+   "y": 0,
+   "text": "Your prompts → AE chosen, then Full / Mini / Micro\n• “OK, use this one.” (AE)\n• “You can say OK, or got it, or understood.”\n• “If you do anything that leads to a task like this, say OK, then update the widget here. Also tell the mockup agent to save all widgets to the existing design board, then archive it.”\n• “Status mockups in a session are not a thing, so a result that leaves no artifacts or files should have a different style, without a card. All agents should have the same icon, coloured by topic, and no card outline, so they look more different from artifacts. My prompts should show a longer (<30 words) version when I click on them, and have a <topic, 1 word> - <task, <3 words> title.”\n• “Agents should show the one-word topic as well, instead of just letters.”\n• “Artifacts should also be more different: file saves should show their path, and icons should have 3 sizes depending on how small or big the total effort to create that file was. Add a button to skip the middle agent column, and use more differing styles for design boards, regular artifacts and sessions. Session results without an artifact should have no outline.”\n• “Also create a mini version with fewer, more recent prompts, agents and artifacts, with a button to prompt you to show the full list.” (Mini)\n• “Also show another version of just the last prompt – agent – change.” (Micro)\n• “The middle column's agent title should be the first subject word of the actual agent, not another category word: for example Fable, not Videos.”\n• “The design board should only have the mockups, and it should be in the Orchestration board, not in Gödel.”\n• “Mark the old ones as archive and add the mini and micro versions.”\n• “Also add all of my prompts next to each iteration, verbatim (cleaned-up text).”\n• “Also create a one-shot prompt in there, so that I can paste it and agents can recreate the widget from the prompt.” / “Not an md file: in the artifact board, as a board frame.”",
+   "w": 560,
+   "size": "s",
+   "fill": "blue",
+   "page": "status-widget"
+  },
+  "sw-p-ae": {
+   "x": 0,
+   "y": 2232,
+   "text": "Your prompts → round 1 · A–E\n• “Add proper icons so I can see what was updated: changed artifact, local, doc, agent or orchestrator, all in a big styled widget.”\n• “No explanations! Don't respond.”\n• “Add sorting to this widget.”\n• “Agents should be big icons, with artifacts under each agent. My statements should have person icons, and only show artifact full names on hover; status tag icons are enough.”\n• “Have an agent create a few mockups of how else we could show this, and what to show and what not to show.”",
+   "w": 560,
+   "size": "s",
+   "fill": "gray",
+   "page": "status-widget"
+  },
+  "sw-p-fm": {
+   "x": 0,
+   "y": 3191,
+   "text": "Your prompts → round 2 · F–M\n“Mockup A is okay. For the others, maybe have agents create two more widget mockups with agents on the left and user requests on the right, with lines connecting them. Since this isn't an artifact but a widget, it will be remade every time, so the latest prompt should be styled so it's clearly visible. For statuses and icons, I'd put a button above to show or hide them. The Kanban board overuses the icons: now it's not clear what each one means. I like the time diagram very much, but I feel it might not work as a widget; we can try. Expanding is of course a good way to hide extra information. But under the agents, the artifacts have no information at all, and that's not good: I should be able to see what artifacts were made. The artifact board is weirdly divided; let's not do that. I like the Kanban because it's very stable, but if we work on the same board many times it will just jump around, so maybe it's not the best idea. We could also have a timeline for artifacts, because agents create artifacts but also update them: just a line for each artifact. Based on these ideas, create many more widget mockups to test.”",
+   "w": 560,
+   "size": "s",
+   "fill": "gray",
+   "page": "status-widget"
+  },
+  "sw-p-nt": {
+   "x": 0,
+   "y": 4098,
+   "text": "Your prompts → round 3 · N–T\n“The mockups aren't labelled. The first new mockup is pretty good. It says, for example, ‘edit voice test page’, so everything should have an icon and be indented under the agent: the voice test page should have an icon, and then a separate icon for the status: created, changed, updated, whatever. Agents are things and artifacts are things, so they should be more physical. The second widget shows lines, which is a good idea; I like it, but it takes up too much space. It makes sense that artifacts are separate, because multiple agents can work on one, so the second widget is better than nesting artifacts under agents. The third widget is not great, the fourth also not great. The Kanban board has the same issue as before. I like the timetable widget; it's quite interesting. I like that the agents have initials, but the initials are too similar because the agent's first name is the project; maybe use 3 letters so they differ. The last one, with a bigger accent on the last thing I said, undermines the importance of what I said before. But we need to somehow show if an agent needs me, or if something was done that I haven't seen. Based on that feedback, create more widget mockups.”",
+   "w": 560,
+   "size": "s",
+   "fill": "gray",
+   "page": "status-widget"
+  },
+  "sw-p-ux": {
+   "x": 0,
+   "y": 4877,
+   "text": "Your prompts → round 4 · U–X\n• “Do we have mockup designs for this on some board somewhere?”\n• “You yourself can start using this layout. And like I said before, only reply in widgets, in this widget, no other text.”\n• “Your widget is for some reason bigger than the example one, so it doesn't fit. We need to cram it horizontally, so think of how to do that, because now it's 3 long lines. And when we have lines between things, they can't be too close, otherwise you won't understand where they go. A line that goes from the very top to the bottom is hard to look at.”\n• “And pass this along to the agent that's building the widgets.”",
+   "w": 560,
+   "size": "s",
+   "fill": "gray",
+   "page": "status-widget"
+  },
+  "sw-p-yab": {
+   "x": 0,
+   "y": 5775,
+   "text": "Your prompts → round 5 · Y–AB\n“Reviewing the new widgets. N lost the prompts, the user text: that text could go under the agent to save horizontal space, and I do want the agent icons. When you open N you see duplicate status icons. Otherwise N is actually not bad: it's interesting to see what the agents did, not only their names. N also implies a vertical recency axis, which gives information. O is interactive, which is good; everything in O we can have in the others. I don't like the lack of connections. P again wastes horizontal space with the text directly next to the icons; it could be under them. I need to see the prompts, and it's not expandable. I don't want to lose the time-graph idea, but P is not great. Q, by request, is interesting; let's leave it at that. R won't fit horizontally. S: we need things like S, mixed with the others, because by themselves they don't show enough. T is at least expandable, but horizontal agents don't make sense, because there will be a lot of them. U wastes horizontal space and has no agent icons. Same with V, which is also not expandable, and its connection lines are too cramped. W egregiously wastes space it could use for longer lines, but otherwise it's an interesting combination. I'm not sure what the order is; we can have buttons that change the order. X has the same mistakes. Convey this to the agent to create more widgets, and you yourself should use the best one based on all my comments. Just one.”",
+   "w": 560,
+   "size": "s",
+   "fill": "gray",
+   "page": "status-widget"
+  },
+  "sw-p-adae": {
+   "x": 0,
+   "y": 7107,
+   "text": "Your prompts → round 6 · AD–AE (AE now sits in the In use row)\n“Also tell it that it's a high priority to have my prompts in order, irrespective of the agents or artifacts. And since I don't directly affect artifacts, lines from my prompts should go to the agents, and lines from the agents go to the artifacts. You're also wasting horizontal space again, and the artifact cards are not expandable.”",
+   "w": 560,
+   "size": "s",
+   "fill": "gray",
+   "page": "status-widget"
+  },
+  "las-sh-current": {
+   "x": 1040,
+   "y": 0,
+   "w": 320,
+   "text": "Shows: one growing bar per session in a fork tree, newest first, with play, scrub, speed and zoom. Hides: your prompts' words, artifacts, needs-you items, topics.",
+   "page": "live-status",
+   "fill": "gray",
+   "size": "m"
+  },
+  "las-sh-a": {
+   "x": 2480,
+   "y": 0,
+   "w": 320,
+   "text": "Shows: each agent's lane by topic with your prompt marks, artifacts made and what it does now. Hides: who started whom (fork tree).",
+   "page": "live-status",
+   "fill": "blue",
+   "size": "m"
+  },
+  "las-sh-b": {
+   "x": 1040,
+   "y": 1420,
+   "w": 320,
+   "text": "Shows: AE's prompt → agent → artifact chain on a time axis; click a prompt to follow it. Hides: what agents are doing right now.",
+   "page": "live-status",
+   "fill": "blue",
+   "size": "m"
+  },
+  "las-sh-c": {
+   "x": 2480,
+   "y": 1420,
+   "w": 320,
+   "text": "Shows: what each agent is doing now (last step), for how long, last 60 min, topic filter. Hides: the day's history and order of prompts.",
+   "page": "live-status",
+   "fill": "blue",
+   "size": "m"
+  },
+  "las-sh-d": {
+   "x": 1040,
+   "y": 3080,
+   "w": 320,
+   "text": "Shows: lineage as git-like branches (dashed = fork), work and asks on each branch, prompts and artifacts as marks. Hides: artifact names until hover.",
+   "page": "live-status",
+   "fill": "blue",
+   "size": "m"
+  },
+  "las-sh-e": {
+   "x": 2480,
+   "y": 3080,
+   "w": 320,
+   "text": "Shows: every artifact as a lane by kind, who touched it when, in-progress spans, needs-you and unseen. Hides: agents that made nothing, idle vs working.",
+   "page": "live-status",
+   "fill": "blue",
+   "size": "m"
+  },
+  "las-sh-f": {
+   "x": 1040,
+   "y": 4140,
+   "w": 320,
+   "text": "Shows: worked / asked-you / quiet time, turns, prompts, artifacts per agent, sortable and filtered. Hides: when things happened; token cost (not in the logs yet).",
+   "page": "live-status",
+   "fill": "blue",
+   "size": "m"
+  },
+  "las-sh-g": {
+   "x": 2480,
+   "y": 4140,
+   "w": 320,
+   "text": "Shows: only what to act on, in order, each opening to prompt → agent → artifact; 'seen' clears. Hides: time axis and idle detail.",
+   "page": "live-status",
+   "fill": "blue",
+   "size": "m"
+  },
+  "las-sh-h": {
+   "x": 1040,
+   "y": 5380,
+   "w": 320,
+   "text": "Shows: a one-line now strip (counts, live agents ringed by state, unseen dots), last hour mini-lanes, details on click. Hides: everything idle and older than an hour.",
+   "page": "live-status",
+   "fill": "blue",
+   "size": "m"
+  },
+  "las-title": {
+   "x": 0,
+   "y": -300,
+   "text": "Live Agent Status · current app + alternatives A–H",
+   "kind": "title1",
+   "maxW": 2760,
+   "page": "live-status"
+  }
+ },
+ "order": [
+  "Layers.dc.html",
+  "Main.dc.html",
+  "Rules.dc.html",
+  "StatusMock-A.dc.html",
+  "StatusMock-B.dc.html",
+  "StatusMock-C.dc.html",
+  "StatusMock-D.dc.html",
+  "StatusMock-E.dc.html",
+  "StatusMock-F.dc.html",
+  "StatusMock-G.dc.html",
+  "StatusMock-H.dc.html",
+  "StatusMock-I.dc.html",
+  "StatusMock-J.dc.html",
+  "StatusMock-K.dc.html",
+  "StatusMock-L.dc.html",
+  "StatusMock-M.dc.html",
+  "StatusMock-N.dc.html",
+  "StatusMock-O.dc.html",
+  "StatusMock-P.dc.html",
+  "StatusMock-Q.dc.html",
+  "StatusMock-R.dc.html",
+  "StatusMock-S.dc.html",
+  "StatusMock-T.dc.html",
+  "StatusMock-U.dc.html",
+  "StatusMock-V.dc.html",
+  "StatusMock-W.dc.html",
+  "StatusMock-X.dc.html",
+  "StatusMock-Y.dc.html",
+  "StatusMock-Z.dc.html",
+  "StatusMock-AA.dc.html",
+  "StatusMock-AB.dc.html",
+  "StatusMock-AD.dc.html",
+  "StatusMock-AE.dc.html",
+  "StatusCurrent-Full.dc.html",
+  "StatusCurrent-Mini.dc.html",
+  "StatusCurrent-Micro.dc.html",
+  "StatusPrompt-OneShot.dc.html",
+  "LiveStatus-Current.dc.html",
+  "LiveStatus-A.dc.html",
+  "LiveStatus-B.dc.html",
+  "LiveStatus-C.dc.html",
+  "LiveStatus-D.dc.html",
+  "LiveStatus-E.dc.html",
+  "LiveStatus-F.dc.html",
+  "LiveStatus-G.dc.html",
+  "LiveStatus-H.dc.html"
+ ],
+ "pages": [
+  {
+   "id": "board",
+   "name": "Orchestration"
+  },
+  {
+   "id": "status-widget",
+   "name": "Status widget (in use + archive)"
+  },
+  {
+   "id": "live-status",
+   "name": "Live Agent Status designs"
+  }
+ ],
+ "title": "Orchestration board"
+}

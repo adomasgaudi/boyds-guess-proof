@@ -1,0 +1,79 @@
+{
+ "v": 5,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-08T15:07:59Z"
+ },
+ "lists": "css",
+ "format": {
+  "v": 1,
+  "shared": [
+   "project/deck.css"
+  ]
+ },
+ "title": "The liar in the Mandelbrot set",
+ "cover": "cover",
+ "order": [
+  "cover",
+  "origin",
+  "liar",
+  "degrees",
+  "map",
+  "fixed",
+  "settle",
+  "threshold",
+  "flip",
+  "classical",
+  "conj",
+  "mandel",
+  "segment",
+  "centre",
+  "teller",
+  "identity",
+  "proved",
+  "prior",
+  "choice",
+  "takeaway"
+ ],
+ "sections": {
+  "s1": {
+   "description": "Where the idea came from and what the liar is.",
+   "start": "cover"
+  },
+  "s2": {
+   "description": "How the sentence becomes a map, and what iterating it does.",
+   "start": "degrees"
+  },
+  "s3": {
+   "description": "Where z² + c comes in and what the Mandelbrot picture shows.",
+   "start": "conj"
+  },
+  "s4": {
+   "description": "What is proved: Lean on a single kernel, no expert review.",
+   "start": "identity"
+  },
+  "s5": {
+   "description": "Honest labels: known result (Grim 1993), the modelling choice.",
+   "start": "prior"
+  }
+ },
+ "faces": {
+  "inter": {
+   "family": "Inter",
+   "href": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+  },
+  "ibm-plex-mono": {
+   "family": "IBM Plex Mono",
+   "href": "https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap"
+  }
+ },
+ "designSystems": [
+  {
+   "title": "Marks & Channels",
+   "namespace": "marks-and-channels",
+   "artifact": "https://claude.ai/artifact/40de6c4f-8fa1-453f-997e-fc36cf9bbae7",
+   "version": "1796644067-7e26",
+   "copiedAt": "2026-12-08T15:07:59Z"
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+Now the proofs. The first is short. Smyth's wall says the outside points, multiplied together, give at least the plastic number. Spread that product over the outside points. If at most two in every three points stand outside, the growth reaches Boyd's number. Boyd's own equation sits exactly on this edge. Nothing is wasted.

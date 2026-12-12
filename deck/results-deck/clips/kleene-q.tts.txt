@@ -1,0 +1,1 @@
+Ask a for all to change by no more than its inputs do, and to be false when one instance is false. Then there is only one: Kleene's quantifier, which takes the largest distance from true. With it, a standard model of the numbers always exists. A quantifier that stretches distances can lose that model. The threshold is sharp. Ours, novelty unchecked, proved on paper.

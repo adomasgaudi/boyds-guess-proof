@@ -1,0 +1,11 @@
+⚠ [18250/18251] Built Vendor.MlgrahamDimitrov.NegClosed (15s)
+warning: Vendor\MlgrahamDimitrov\NegClosed.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Vendor/MlgrahamDimitrov/NegClosed.lean:36:35: Variable name `hm` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hm
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [18251/18251] Ran Vendor.MlgrahamDimitrov.NegClosed:irArts
+warning: Vendor\MlgrahamDimitrov\NegClosed.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (18251 jobs).

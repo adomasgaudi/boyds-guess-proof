@@ -1,0 +1,120 @@
+{
+ "_note": "Explainer threads, LinkedIn cut, draft E (12 Dec 2026), after the second independent critique: shorter hook with a guessable question, reading-grade and research scenes cut, real impersonal line of ours, remake 'you' gain stated, ending made concrete.",
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    {
+     "cap": "l0",
+     "text": "Fifteen of these forty-one maths explainers are our own narrated decks and videos, drafted by an AI, and each thread is one video's script from start to end.",
+     "say": "Fifteen of these forty-one maths explainers are our own narrated decks and videos, drafted by an AI, and each thread is one video's script from start to end."
+    },
+    {
+     "cap": "l1",
+     "text": "Every bright mark is one kind of word. Can you guess which word splits ours from the other twenty-six?",
+     "say": "Every bright mark is one kind of word. Can you guess which word splits ours from the other twenty-six?"
+    }
+   ]
+  },
+  {
+   "id": "tells",
+   "lines": [
+    {
+     "cap": "l0",
+     "text": "It isn't the usual AI tells, by the way, because ours use those about as often as the channels do.",
+     "say": "It isn't the usual AI tells, by the way, because ours use those about as often as the channels do."
+    }
+   ]
+  },
+  {
+   "id": "you",
+   "lines": [
+    {
+     "cap": "l0",
+     "text": "Start with the word you. The channels say it about thirteen times in every thousand words, and ours say it about once, so our videos were explaining things to nobody in particular.",
+     "say": "Start with the word you. The channels say it about thirteen times in every thousand words, and ours say it about once, so our videos were explaining things to nobody in particular."
+    },
+    {
+     "cap": "l1",
+     "text": "ScienceClic hardly says you either, yet three of its four videos score well, because its animation carries the whole argument.",
+     "say": "Science Click hardly says you either, yet three of its four videos score well, because its animation carries the whole argument."
+    }
+   ]
+  },
+  {
+   "id": "me",
+   "lines": [
+    {
+     "cap": "l0",
+     "text": "Now light up I and we, the words of a person who's actually there, and the split is complete: every one of the twenty-six channel videos sits above every one of ours.",
+     "say": "Now light up I and we, the words of a person who's actually there, and the split is complete: every one of the twenty-six channel videos sits above every one of ours."
+    }
+   ]
+  },
+  {
+   "id": "pair",
+   "lines": [
+    {
+     "cap": "l0",
+     "text": "You can see it in a single line. Veritasium asks you to pick a number, then says, okay, we're gonna apply two rules.",
+     "say": "You can see it in a single line. Veritasium asks you to pick a number, then says, okay, we're gonna apply two rules."
+    },
+    {
+     "cap": "l1",
+     "text": "Ours says, solutions of one equation move as a team, and nobody is in that sentence.",
+     "say": "Ours says, solutions of one equation move as a team, and nobody is in that sentence."
+    }
+   ]
+  },
+  {
+   "id": "cloud",
+   "lines": [
+    {
+     "cap": "l0",
+     "text": "We can make pictures. This one, from one of our videos, plots more than half a million roots, and its pictures score level with MinutePhysics' best.",
+     "say": "We can make pictures. This one, from one of our videos, plots more than half a million roots, and its pictures score level with Minute Physics' best."
+    },
+    {
+     "cap": "l1",
+     "text": "Yet the whole video scored two and a quarter out of five, and nobody in it talks to you.",
+     "say": "Yet the whole video scored two and a quarter out of five, and nobody in it talks to you."
+    }
+   ]
+  },
+  {
+   "id": "score",
+   "lines": [
+    {
+     "cap": "l0",
+     "text": "An AI did all the scoring, from transcripts and stills, so I'd treat a one-point gap as noise, and this gap is nearly two points.",
+     "say": "An AI did all the scoring, from transcripts and stills, so I'd treat a one-point gap as noise, and this gap is nearly two points."
+    },
+    {
+     "cap": "l1",
+     "text": "Then we rebuilt one of ours, opening with a question for you and moving the picture with the words, and a different AI reviewer scored it 3.65, level with the channels' median.",
+     "say": "Then we rebuilt one of ours, opening with a question for you and moving the picture with the words, and a different AI reviewer scored it three point six five, level with the channels' median."
+    },
+    {
+     "cap": "l2",
+     "text": "It still hardly says I or we, but it says you about thirteen times as often as before.",
+     "say": "It still hardly says I or we, but it says you about thirteen times as often as before."
+    }
+   ]
+  },
+  {
+   "id": "self",
+   "lines": [
+    {
+     "cap": "l0",
+     "text": "This script was drafted by an AI too, and it says you about thirty times in every thousand words, where ours used to say it once.",
+     "say": "This script was drafted by an AI too, and it says you about thirty times in every thousand words, where ours used to say it once."
+    },
+    {
+     "cap": "l1",
+     "text": "And that's you.",
+     "say": "And that's you."
+    }
+   ]
+  }
+ ]
+}

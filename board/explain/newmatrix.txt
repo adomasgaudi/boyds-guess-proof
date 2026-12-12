@@ -1,0 +1,41 @@
+const LEV = ["paper proof", "AI referee", "Q1 the assumptions", "Q2 the words", "Q3 the question", "Q4 the run", "Q5 the checker", "expert review"];
+// states: y done, p partial, n not met, - not done / not applicable
+const ST = {
+  1: ["y", "y", "y", "p", "p", "p", "-", "-"],
+  2: ["y", "y", "-", "-", "-", "-", "-", "-"],
+  3: ["y", "-", "-", "-", "-", "-", "-", "-"],
+  4: ["y", "y", "-", "-", "-", "-", "-", "-"],
+  5: ["y", "y", "-", "-", "-", "-", "-", "-"],
+  6: ["y", "y", "y", "p", "y", "p", "-", "-"],
+  7: ["-", "-", "-", "p", "y", "-", "-", "-"],
+  8: ["y", "-", "y", "-", "n", "p", "-", "-"],
+  9: ["y", "-", "-", "-", "-", "-", "-", "-"],
+  10: ["y", "-", "-", "-", "-", "-", "-", "-"]
+};
+const QNOTE = [
+  ["Q1 the assumptions", "no sorry, no extra axioms, no native_decide or unsafe shortcuts", "Done for rows 1, 6, 8: #print axioms and check_axioms.lean show only propext, Classical.choice, Quot.sound; no sorry (RUNLOG, HE-LEG, THEOREM-J-LEG)."],
+  ["Q2 the words", "no notation or redefinition that changes what a statement means", "Partial for rows 1, 6, 7: an independent AI referee read every definition back with #print and #check and found them faithful (STATEMENT-REFEREE, 9 Dec 00:20). No scan for custom notation or macro_rules was recorded (LEDGER P4 pending). Row 8: not done."],
+  ["Q3 the question", "the proved sentence is the intended problem; the statement author is not the prover", "Rows 6 and 7: the statements were frozen by a session that was not the prover, and the AI referee called them faithful. Row 1: frozen by the same session that proved it; the AI referee checked it independently, so partial. Row 8: written after the proof by the prover, so not met (RUNLOG caveat)."],
+  ["Q4 the run", "who ran it, where, on which toolchain; rerun in a clean clone", "Partial: RUNLOG records date, machine (Windows 11, no sandbox), toolchain v4.36.0 and commands; row 8 also has a negative control that was correctly rejected. No rerun in a clean clone is recorded."],
+  ["Q5 the checker", "more than one kernel agrees", "Not done for any row: only Lean's default kernel. lake check --paranoid (leanchecker-paranoid, lean4lean, nanoda, con-leche, con-ron) has no recorded result. Whether v4.36.0 contains the fix for kernel bug lean4#14576 is unknown (LEDGER T7)."]
+];
+function checkMatrix() {
+  const GRP = [["By argument", 2], ["By machine: the video's five questions", 5], ["By an expert", 1]];
+  const grp = GRP.map(([g, n]) => `<div style="grid-column: span ${n}; ${mono}; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: ${C.ink}; border-bottom: 2px solid ${C.ink}; padding-bottom: 4px; text-align: center; margin: 0 4px">${g}</div>`).join("");
+  const head = LEV.map(l => `<div style="font-size: 12px; line-height: 15px; color: ${C.fg2}; text-align: center">${l}</div>`).join("");
+  const mk = (s, i) => {
+    if (s === "y") return i === 7 ? `<span style="width: 16px; height: 16px; border-radius: 50%; background: ${C.ink}"></span>` : i >= 2 ? `<span style="width: 16px; height: 16px; background: ${C.ink}"></span>` : `<span style="width: 16px; height: 16px; box-sizing: border-box; border: 2px solid ${C.ink}"></span>`;
+    if (s === "p") return `<span style="width: 16px; height: 16px; box-sizing: border-box; border: 2px solid ${C.ink}; background: linear-gradient(135deg, ${C.ink} 50%, #fff 50%)"></span>`;
+    if (s === "n") return `<span style="width: 16px; height: 16px; box-sizing: border-box; border: 2px solid ${C.red}; background: ${C.redT}; color: ${C.red}; font-size: 12px; line-height: 12px; text-align: center; font-weight: 700">×</span>`;
+    return `<span style="width: 16px; height: 2px; background: ${C.soft}"></span>`;
+  };
+  const rows = R.map(r => `<div style="${mono}; font-size: 13px; font-weight: 600; color: ${C.fg2}">${r.n}</div><div style="font-size: 13px; line-height: 26px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">${r.t}</div>` + ST[r.n].map((s, i) => `<div style="display: flex; justify-content: center; align-items: center; height: 26px">${mk(s, i)}</div>`).join("")).join("");
+  const qs = QNOTE.map(([q, means, done]) => `<div style="${mono}; font-size: 12px; font-weight: 600; color: ${C.ink}">${q}</div><div style="font-size: 13px; line-height: 19px"><span style="color: ${C.ink}">${means}.</span> <span style="color: ${C.fg2}">${done}</span></div>`).join("");
+  return `<div style="font-size: 14px; line-height: 21px">The machine columns are the five questions from the video <i>The Riemann Proof Is "Verified". The Verifier Was Fooled in July.</i> (YouTube vthcxnTMSe4, notes in <span style="${mono}; font-size: 12px">insights/VIDEO-vthcxnTMSe4.md</span>): how to trust a claim that something was "checked in Lean".</div>
+<div style="display: grid; grid-template-columns: 28px 250px repeat(8, minmax(0, 1fr)); column-gap: 6px; row-gap: 2px; align-items: center">
+<span></span><span></span>${grp}<span></span><span></span>${head}${rows}</div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px 22px; font-size: 12px; color: ${C.fg2}; align-items: center">
+<span style="display: flex; align-items: center; gap: 6px">${mk("y", 3)}done</span><span style="display: flex; align-items: center; gap: 6px">${mk("p", 3)}partly done</span><span style="display: flex; align-items: center; gap: 6px">${mk("n", 3)}rule not met</span><span style="display: flex; align-items: center; gap: 6px">${mk("y", 0)}done by argument</span><span style="display: flex; align-items: center; gap: 6px">${mk("-", 0)}not done, or no Lean</span></div>
+<div style="display: grid; grid-template-columns: 170px minmax(0, 1fr); column-gap: 14px; row-gap: 10px; border-top: 1px solid ${C.line}; padding-top: 12px">${qs}</div>
+<div style="font-size: 13px; line-height: 19px; color: ${C.fg2}">The groups are different kinds of check, not steps on one ladder. The five questions test whether a Lean claim can be trusted: what it assumes, what its words mean, whether it is the intended question, how it was run, and whether more than one checker agrees. <b style="color: ${C.ink}">Expert review</b> means a specialist checks the maths and that the Lean statement says what we claim, which no machine can do. <b style="color: ${C.ink}">No result passes all five questions, and none has an expert review.</b></div>`;
+}

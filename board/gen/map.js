@@ -1,0 +1,28 @@
+const fs=require("fs");const F="C:/Users/fresh prince/AppData/Local/Temp/claude/s/424676740019/scratchpad/board/project/Map.dc.html";
+let s=fs.readFileSync(F,"utf8");
+const r=(a,b)=>{if(!s.includes(a))throw new Error("miss "+a.slice(0,70));s=s.split(a).join(b);};
+r(">PLAN SPINE<",">ROUTE SO FAR<");
+r(`background: #0072b2; color: #ffffff; display: flex; align-items: center; justify-content: center; font-family: 'IBM Plex Mono', monospace; font-size: 18px; font-weight: 500">P1`,`background: #1b1c20; color: #fbfaf7; display: flex; align-items: center; justify-content: center; font-family: 'IBM Plex Mono', monospace; font-size: 18px; font-weight: 500">P1`);
+r(`border: 1px solid #c4c2bb; color: #575a63; display: flex; align-items: center; justify-content: center; font-family: 'IBM Plex Mono', monospace; font-size: 18px">P2`,`background: #0072b2; color: #ffffff; display: flex; align-items: center; justify-content: center; font-family: Inter, sans-serif; font-size: 16px; font-weight: 600">Explore`);
+r(`font-size: 18px">P3`,`font-size: 16px">Lean`);
+r(`font-size: 18px">P4`,`font-size: 16px">Targets`);
+r(`aria-label="Line from P1 to P2"`,`aria-label="Line from P1 to Explore"`);
+r(`aria-label="Line from P2 to P3"`,`aria-label="Line from Explore to Lean"`);
+r(`aria-label="Line from P3 to P4"`,`aria-label="Line from Lean to Targets"`);
+r(`width: 180px; height: 44px;`,`width: 220px; height: 44px;`);
+r(`>only ℤ/4 needed?<`,`>Mandelbrot liar · Lean ✓<`);
+r(`>O-4: one try<`,`>Next target?<`);
+r(`>decided · on Fable<`,`>see Direction</`.slice(0,-2)+"<");
+r(`>speculative<`,`>closed<`);
+r(`Lean ✓ built`,`Lean · 3 files`);
+r(`Agents · 4 running`,`Agents · 1 running`);
+r(`border: 1px solid #c4c2bb; color: #575a63; display: flex; align-items: center; justify-content: center; font-size: 14px">Needs you · none`,`background: #c45a0c; color: #ffffff; display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 600">Needs you · 10`);
+fs.writeFileSync(F,s);
+// KnowCritique: rethink statuses
+const K="C:/Users/fresh prince/AppData/Local/Temp/claude/s/424676740019/scratchpad/board/project/KnowCritique.dc.html";
+let k=fs.readFileSync(K,"utf8");
+const st={1:"done",2:"done",3:"partly",4:"unknown",5:"partly",6:"not done",7:"partly",8:"not done"};
+k=k.replace(/(<span style="font-family: 'IBM Plex Mono', monospace; font-size: 14px">)(\d)(<\/span><span style="font-size: 14px; line-height: 20px">)([^<]*)(<\/span><\/div>)/g,(m,a,n,b,t,e)=>a+n+b+t+` <span style="font-size: 12px; font-weight: 600; color: ${st[n]==="done"?"#1b1c20":st[n]==="not done"?"#c45a0c":"#575a63"}">· ${st[n]}</span>`+e);
+k=k.replace("RETHINK-1 · 8 proposals","RETHINK-1 · 8 proposals · status as of 15:05 UTC");
+fs.writeFileSync(K,k);
+console.log("ok", (k.match(/· (done|partly|not done|unknown)</g)||[]).length);

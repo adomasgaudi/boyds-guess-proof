@@ -1,0 +1,21 @@
+{"mode": "min", "n": 4, "G": "1963554/1000000", "survivors": 21, "num_certified_le_G": 3, "num_undecided_vs_G": 0}
+    {"coeffs_high_to_low": [1, 0, 0, -1, 1], "house": [1.1837518185582039, 1.1837518185582039], "house_pow_n": [1.9635530389888247, 1.9635530389888247], "certified_le_G": true, "certified_gt_G": false}
+    {"coeffs_high_to_low": [1, 0, 0, 1, 1], "house": [1.1837518185582039, 1.1837518185582039], "house_pow_n": [1.9635530389888247, 1.9635530389888247], "certified_le_G": true, "certified_gt_G": false}
+    {"coeffs_high_to_low": [1, 1, 0, 0, 1], "house": [1.1837518185582039, 1.1837518185582039], "house_pow_n": [1.9635530389888247, 1.9635530389888247], "certified_le_G": true, "certified_gt_G": false}
+{"mode": "min", "n": 7, "G": "1861709/1000000", "survivors": 80, "num_certified_le_G": 1, "num_undecided_vs_G": 0}
+    {"coeffs_high_to_low": [1, 1, 0, 0, 1, 0, -1, -1], "house": [1.0928455995579314, 1.0928455995579314], "house_pow_n": [1.861708386649072, 1.861708386649072], "certified_le_G": true, "certified_gt_G": false}
+    {"coeffs_high_to_low": [1, 1, 1, 0, 0, 0, 1, 1], "house": [1.101540597110681, 1.101540597110681], "house_pow_n": [1.9679023913487785, 1.9679023913487785], "certified_le_G": false, "certified_gt_G": true}
+    {"coeffs_high_to_low": [1, 1, 1, 1, 0, 0, 0, -1], "house": [1.10335536999998, 1.10335536999998], "house_pow_n": [1.9907095108699766, 1.9907095108699766], "certified_le_G": false, "certified_gt_G": true}
+{"mode": "min", "n": 10, "G": "1775324/1000000", "survivors": 345, "num_certified_le_G": 2, "num_undecided_vs_G": 0}
+    {"coeffs_high_to_low": [1, 0, 0, 0, -1, 0, -1, 0, 1, 0, 1], "house": [1.059077513032906, 1.059077513032906], "house_pow_n": [1.7753233670398396, 1.7753233670398396], "certified_le_G": true, "certified_gt_G": false}
+    {"coeffs_high_to_low": [1, 0, 0, 0, -1, 0, 1, 0, 1, 0, -1], "house": [1.059077513032906, 1.059077513032906], "house_pow_n": [1.7753233670398396, 1.7753233670398396], "certified_le_G": true, "certified_gt_G": false}
+    {"coeffs_high_to_low": [1, 0, -1, 0, 0, 0, 1, 0, -1, 0, 1], "house": [1.0600626495644674, 1.0600626495644674], "house_pow_n": [1.7919064293079263, 1.7919064293079263], "certified_le_G": false, "certified_gt_G": true}
+    {"coeffs_high_to_low": [1, 0, 1, 0, 0, 0, -1, 0, -1, 0, -1], "house": [1.0600626495644674, 1.0600626495644674], "house_pow_n": [1.7919064293079263, 1.7919064293079263], "certified_le_G": false, "certified_gt_G": true}
+{"mode": "min", "n": 13, "G": "1974368/1000000", "survivors": 1180, "num_certified_le_G": 2, "num_undecided_vs_G": 0}
+    {"coeffs_high_to_low": [1, 0, -1, 0, 1, 0, -1, -1, 1, 1, -1, -1, 1, 1], "house": [1.0537200173795047, 1.0537200173795047], "house_pow_n": [1.974367505586709, 1.974367505586709], "certified_le_G": true, "certified_gt_G": false}
+    {"coeffs_high_to_low": [1, 0, -1, 0, 1, 0, -1, 1, 1, -1, -1, 1, 1, -1], "house": [1.0537200173795047, 1.0537200173795047], "house_pow_n": [1.974367505586709, 1.974367505586709], "certified_le_G": true, "certified_gt_G": false}
+{"mode": "min", "n": 16, "G": "1791731/1000000", "survivors": 4045, "num_certified_le_G": 2, "num_undecided_vs_G": 0}
+    {"coeffs_high_to_low": [1, 0, -1, 0, 0, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0, 1], "house": [1.0371212452131022, 1.0371212452131022], "house_pow_n": [1.791729699508252, 1.791729699508252], "certified_le_G": true, "certified_gt_G": false}
+    {"coeffs_high_to_low": [1, 0, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0, 1], "house": [1.0371212452131022, 1.0371212452131022], "house_pow_n": [1.791729699508252, 1.791729699508252], "certified_le_G": true, "certified_gt_G": false}
+{"mode": "min", "n": 19, "G": "1972891/1000000", "survivors": 11444, "num_certified_le_G": 1, "num_undecided_vs_G": 0}
+    {"coeffs_high_to_low": [1, 1, 0, 0, 1, 1, 0, 0, 1, 1, 0, -1, 0, 1, 0, -1, 0, 1, 0, -1], "house": [1.0364103283078625, 1.0364103283078625], "house_pow_n": [1.972890190006806, 1.972890190006806], "certified_le_G": true, "certified_gt_G": false}

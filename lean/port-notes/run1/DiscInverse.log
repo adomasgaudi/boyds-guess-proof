@@ -1,0 +1,28 @@
+⚠ [18250/18253] Replayed Vendor.MlgrahamDimitrov.HoloInverse
+warning: Vendor\MlgrahamDimitrov\HoloInverse.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Vendor/MlgrahamDimitrov/HoloInverse.lean:38:19: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [abs_of_pos, hε]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Vendor/MlgrahamDimitrov/HoloInverse.lean:100:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [18251/18253] Ran Vendor.MlgrahamDimitrov.HoloInverse:irArts
+warning: Vendor\MlgrahamDimitrov\HoloInverse.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18252/18253] Built Vendor.MlgrahamDimitrov.DiscInverse (13s)
+warning: Vendor\MlgrahamDimitrov\DiscInverse.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Vendor/MlgrahamDimitrov/DiscInverse.lean:50:51: Variable name `h0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [18253/18253] Ran Vendor.MlgrahamDimitrov.DiscInverse:irArts
+warning: Vendor\MlgrahamDimitrov\DiscInverse.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (18253 jobs).

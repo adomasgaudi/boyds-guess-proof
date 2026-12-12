@@ -1,0 +1,339 @@
+{
+ "n": 10,
+ "leaves": 345,
+ "cyclotomic_only": 337,
+ "noncyclotomic_factors": 7,
+ "boyd_value": [
+  1.5247025799298517,
+  1.524702579929852
+ ],
+ "min_house_pow_deg_n": [
+  1.7753233670398394,
+  1.7753233670398396
+ ],
+ "min_house_deg_n": [
+  1.059077513032906,
+  1.0590775130329062
+ ],
+ "argmin_deg_n": [
+  1,
+  0,
+  1,
+  0,
+  -1,
+  0,
+  -1,
+  0,
+  0,
+  0,
+  1
+ ],
+ "any_below_boyd": [],
+ "undecided": [],
+ "boyd_family_found": [
+  [
+   1,
+   0,
+   0,
+   0,
+   -1,
+   0,
+   1
+  ],
+  [
+   -1,
+   0,
+   0,
+   0,
+   1,
+   0,
+   1
+  ],
+  [
+   -1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1
+  ]
+ ],
+ "factors": [
+  {
+   "deg": 6,
+   "coeffs_low_to_high": [
+    1,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    1
+   ],
+   "house": [
+    1.0728298678065211,
+    1.0728298678065213
+   ],
+   "house_pow_deg": [
+    1.5247025799298517,
+    1.524702579929852
+   ],
+   "boyd_family": true,
+   "below_boyd": false,
+   "certified_above_boyd": false,
+   "from_leaf": [
+    1,
+    0,
+    -2,
+    0,
+    2,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    1
+   ]
+  },
+  {
+   "deg": 6,
+   "coeffs_low_to_high": [
+    -1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1
+   ],
+   "house": [
+    1.0728298678065211,
+    1.0728298678065213
+   ],
+   "house_pow_deg": [
+    1.5247025799298517,
+    1.524702579929852
+   ],
+   "boyd_family": true,
+   "below_boyd": false,
+   "certified_above_boyd": false,
+   "from_leaf": [
+    1,
+    0,
+    2,
+    0,
+    2,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    -1
+   ]
+  },
+  {
+   "deg": 9,
+   "coeffs_low_to_high": [
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1
+   ],
+   "house": [
+    1.0479821944443422,
+    1.0479821944443424
+   ],
+   "house_pow_deg": [
+    1.5247025799298517,
+    1.524702579929852
+   ],
+   "boyd_family": true,
+   "below_boyd": false,
+   "certified_above_boyd": false,
+   "from_leaf": [
+    1,
+    1,
+    0,
+    -1,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "deg": 10,
+   "coeffs_low_to_high": [
+    1,
+    0,
+    1,
+    0,
+    -1,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "house": [
+    1.059077513032906,
+    1.0590775130329062
+   ],
+   "house_pow_deg": [
+    1.7753233670398394,
+    1.7753233670398396
+   ],
+   "boyd_family": false,
+   "below_boyd": false,
+   "certified_above_boyd": true,
+   "from_leaf": [
+    1,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    -1,
+    0,
+    1,
+    0,
+    1
+   ]
+  },
+  {
+   "deg": 10,
+   "coeffs_low_to_high": [
+    -1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "house": [
+    1.059077513032906,
+    1.0590775130329062
+   ],
+   "house_pow_deg": [
+    1.7753233670398394,
+    1.7753233670398396
+   ],
+   "boyd_family": false,
+   "below_boyd": false,
+   "certified_above_boyd": true,
+   "from_leaf": [
+    1,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    -1
+   ]
+  },
+  {
+   "deg": 10,
+   "coeffs_low_to_high": [
+    1,
+    0,
+    -1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    1
+   ],
+   "house": [
+    1.0600626495644674,
+    1.0600626495644676
+   ],
+   "house_pow_deg": [
+    1.791906429307926,
+    1.7919064293079263
+   ],
+   "boyd_family": false,
+   "below_boyd": false,
+   "certified_above_boyd": true,
+   "from_leaf": [
+    1,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    -1,
+    0,
+    1
+   ]
+  },
+  {
+   "deg": 10,
+   "coeffs_low_to_high": [
+    -1,
+    0,
+    -1,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1
+   ],
+   "house": [
+    1.0600626495644674,
+    1.0600626495644676
+   ],
+   "house_pow_deg": [
+    1.791906429307926,
+    1.7919064293079263
+   ],
+   "boyd_family": false,
+   "below_boyd": false,
+   "certified_above_boyd": true,
+   "from_leaf": [
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    -1,
+    0,
+    -1
+   ]
+  }
+ ],
+ "seconds": 0.04
+}

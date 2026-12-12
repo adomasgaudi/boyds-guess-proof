@@ -1,0 +1,7082 @@
+{
+ "engines": {
+  "kokoro-af_bella": {
+   "pass": 95,
+   "total": 95,
+   "byLine": {
+    "F1": [
+     true,
+     true,
+     true
+    ],
+    "F2": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "F3": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "F4": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "F5": [
+     true,
+     true,
+     true
+    ],
+    "N1": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "N2": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "N3": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "N4": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "G1": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "G2": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "W1": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "W2": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "P1": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "P2": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "P3": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "audio": {
+    "F1": {
+     "dur": 7.97,
+     "speech": 5.8,
+     "pauses": [
+      [
+       0,
+       0.26
+      ],
+      [
+       1.38,
+       0.58
+      ],
+      [
+       2.34,
+       0.28
+      ],
+      [
+       4.48,
+       0.26
+      ]
+     ],
+     "nph": 79,
+     "dropped": [],
+     "rate": 13.6,
+     "rateFlag": false
+    },
+    "F2": {
+     "dur": 7.8,
+     "speech": 5.74,
+     "pauses": [
+      [
+       0,
+       0.26
+      ],
+      [
+       4.02,
+       0.62
+      ]
+     ],
+     "nph": 70,
+     "dropped": [],
+     "rate": 12.2,
+     "rateFlag": false
+    },
+    "F3": {
+     "dur": 5.92,
+     "speech": 4.4,
+     "pauses": [
+      [
+       0,
+       0.26
+      ],
+      [
+       3.04,
+       0.4
+      ]
+     ],
+     "nph": 59,
+     "dropped": [],
+     "rate": 13.4,
+     "rateFlag": false
+    },
+    "F4": {
+     "dur": 6.9,
+     "speech": 4.84,
+     "pauses": [
+      [
+       0,
+       0.26
+      ],
+      [
+       1.7,
+       0.26
+      ],
+      [
+       3.64,
+       0.68
+      ]
+     ],
+     "nph": 64,
+     "dropped": [],
+     "rate": 13.2,
+     "rateFlag": false
+    },
+    "F5": {
+     "dur": 7.6,
+     "speech": 5.46,
+     "pauses": [
+      [
+       0,
+       0.26
+      ],
+      [
+       2.24,
+       0.26
+      ],
+      [
+       3.2,
+       0.58
+      ]
+     ],
+     "nph": 72,
+     "dropped": [],
+     "rate": 13.2,
+     "rateFlag": false
+    },
+    "N1": {
+     "dur": 7.87,
+     "speech": 5.7,
+     "pauses": [
+      [
+       0,
+       0.26
+      ],
+      [
+       3.58,
+       0.4
+      ],
+      [
+       6.2,
+       0.6
+      ]
+     ],
+     "nph": 76,
+     "dropped": [],
+     "rate": 13.3,
+     "rateFlag": false
+    },
+    "N2": {
+     "dur": 7.56,
+     "speech": 5.56,
+     "pauses": [
+      [
+       0,
+       0.26
+      ],
+      [
+       1.7,
+       0.38
+      ],
+      [
+       3.5,
+       0.36
+      ]
+     ],
+     "nph": 66,
+     "dropped": [],
+     "rate": 11.9,
+     "rateFlag": false
+    },
+    "N3": {
+     "dur": 16.63,
+     "speech": 12.5,
+     "pauses": [
+      [
+       0,
+       0.26
+      ],
+      [
+       3.38,
+       0.3
+      ],
+      [
+       5.02,
+       0.72
+      ],
+      [
+       7.88,
+       0.32
+      ],
+      [
+       10.46,
+       0.6
+      ],
+      [
+       12.4,
+       0.3
+      ],
+      [
+       14.38,
+       0.3
+      ]
+     ],
+     "nph": 169,
+     "dropped": [],
+     "rate": 13.5,
+     "rateFlag": false
+    },
+    "N4": {
+     "dur": 6.78,
+     "speech": 4.76,
+     "pauses": [
+      [
+       0,
+       0.26
+      ],
+      [
+       2.02,
+       0.42
+      ],
+      [
+       4.3,
+       0.4
+      ]
+     ],
+     "nph": 61,
+     "dropped": [],
+     "rate": 12.8,
+     "rateFlag": false
+    },
+    "G1": {
+     "dur": 9.83,
+     "speech": 7.48,
+     "pauses": [
+      [
+       0,
+       0.26
+      ]
+     ],
+     "nph": 87,
+     "dropped": [],
+     "rate": 11.6,
+     "rateFlag": false
+    },
+    "G2": {
+     "dur": 11.05,
+     "speech": 8.12,
+     "pauses": [
+      [
+       0,
+       0.26
+      ],
+      [
+       2.18,
+       0.28
+      ],
+      [
+       3.32,
+       0.34
+      ],
+      [
+       4.52,
+       0.34
+      ]
+     ],
+     "nph": 114,
+     "dropped": [],
+     "rate": 14,
+     "rateFlag": false
+    },
+    "W1": {
+     "dur": 9.36,
+     "speech": 6.74,
+     "pauses": [
+      [
+       0,
+       0.26
+      ],
+      [
+       2.68,
+       0.4
+      ],
+      [
+       4.42,
+       0.36
+      ],
+      [
+       5.84,
+       0.46
+      ]
+     ],
+     "nph": 101,
+     "dropped": [],
+     "rate": 15,
+     "rateFlag": false
+    },
+    "W2": {
+     "dur": 12.83,
+     "speech": 9.64,
+     "pauses": [
+      [
+       0,
+       0.26
+      ],
+      [
+       2.4,
+       0.28
+      ],
+      [
+       4.48,
+       0.48
+      ],
+      [
+       6.5,
+       0.38
+      ],
+      [
+       7.78,
+       0.26
+      ],
+      [
+       10,
+       0.32
+      ]
+     ],
+     "nph": 140,
+     "dropped": [],
+     "rate": 14.5,
+     "rateFlag": false
+    },
+    "P1": {
+     "dur": 7.93,
+     "speech": 5.92,
+     "pauses": [
+      [
+       0,
+       0.26
+      ],
+      [
+       1.78,
+       0.26
+      ],
+      [
+       4.32,
+       0.32
+      ]
+     ],
+     "nph": 82,
+     "dropped": [],
+     "rate": 13.9,
+     "rateFlag": false
+    },
+    "P2": {
+     "dur": 6.96,
+     "speech": 5.1,
+     "pauses": [
+      [
+       0,
+       0.26
+      ],
+      [
+       0.86,
+       0.32
+      ],
+      [
+       4.38,
+       0.26
+      ]
+     ],
+     "nph": 70,
+     "dropped": [],
+     "rate": 13.7,
+     "rateFlag": false
+    },
+    "P3": {
+     "dur": 6.81,
+     "speech": 4.88,
+     "pauses": [
+      [
+       0,
+       0.26
+      ],
+      [
+       3.96,
+       0.34
+      ]
+     ],
+     "nph": 69,
+     "dropped": [],
+     "rate": 14.1,
+     "rateFlag": false
+    }
+   },
+   "medianRate": 13.5,
+   "asr": {
+    "pass": 54,
+    "total": 58,
+    "byLine": {
+     "F1": [
+      null,
+      true,
+      true
+     ],
+     "F2": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "F3": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "F4": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "F5": [
+      true,
+      true,
+      true
+     ],
+     "N1": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "N2": [
+      true,
+      true,
+      null,
+      true,
+      true
+     ],
+     "N3": [
+      true,
+      true,
+      null,
+      true
+     ],
+     "N4": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "G1": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "G2": [
+      false,
+      true,
+      false,
+      false
+     ],
+     "W1": [
+      false,
+      null,
+      true,
+      true,
+      true,
+      true
+     ],
+     "W2": [
+      null,
+      null,
+      null,
+      null,
+      true,
+      true,
+      true,
+      true,
+      true,
+      null
+     ],
+     "P1": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "P2": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "P3": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    "text": {
+     "F1": "Dimitrov's bound, n times the log of the house of alpha is greater than or equal to one quarter of log two.",
+     "F2": "The modulus of z squared equals z times z bar, and e to the i pi plus 1 equals 0.",
+     "F3": "integral from 0 to rho of 2 over s times the arc sine of s ds.",
+     "F4": "the sum over k of m of m sub k over lambda and theta naught to the power three halves.",
+     "F5": "x cubed plus x squared minus 1. Its root alpha is at least 2 to the power 1 over 4n.",
+     "N1": "F maps the integers z to the complex numbers c. F composed with g n factorial. n choose k.",
+     "N2": "The limb inf of a sub n, the limb soup of a sub n, the soup of s, and a is congruent to b mod p.",
+     "N3": "Z is a subset of Q, which is a subset of R, which is a subset of C. For every epsilon greater than zero, there exists a delta greater than zero. A is not equal to B, X is approximately Y, and X is an element of S.",
+     "N4": "partial f by partial x, nabla f the gradient of f, the norm of v and x bar.",
+     "G1": "Alpha, beta, gamma, delta, epsilon, zeta, eta, theta, kappa, lambda, mu, nu, xi, pi, rho, sigma, tau, phi, chi, psi, omega.",
+     "G2": "capital gamma, capital delta, capital theta, capital lambda, capital psi, capital sigma, capital phi, capital psi, capital omega, and olef nol.",
+     "W1": "the de-symmetrization of a Blaschka product, a sesquilinear form, a holomorphic map, a cyclotomic polynomial, and the monodromy.",
+     "W2": "The Shure-Ziegel-Smith trace problem, Pezo and Salem numbers, the transfinite diameter, polarization, equidistribution, the resultant, the Wronskian and Teichmüller space.",
+     "P1": "Shinsul, Sassenhaus, Dobro-Volsky, Dufreinwar and Shomfi, Beelu, Minyat, Kanyagan and Akhmedzianova.",
+     "P2": "Dubinin, Dimitrov, Weierstrass, Chebyshev, Woyashevich, Erdirsh and Turan and Ramanujan.",
+     "P3": "Grotendieck, Nurtur, Gertle, Cronecker, Mahler, Lamer, Smith, Pritzker, Ran, Stonkoff, and Garth."
+    }
+   }
+  },
+  "kokoro-af_heart": {
+   "pass": 95,
+   "total": 95,
+   "byLine": {
+    "F1": [
+     true,
+     true,
+     true
+    ],
+    "F2": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "F3": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "F4": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "F5": [
+     true,
+     true,
+     true
+    ],
+    "N1": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "N2": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "N3": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "N4": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "G1": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "G2": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "W1": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "W2": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "P1": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "P2": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "P3": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "audio": {
+    "F1": {
+     "dur": 7.64,
+     "speech": 5.38,
+     "pauses": [
+      [
+       0,
+       0.26
+      ],
+      [
+       1.32,
+       0.48
+      ],
+      [
+       2.16,
+       0.3
+      ],
+      [
+       4.26,
+       0.32
+      ]
+     ],
+     "nph": 79,
+     "dropped": [],
+     "rate": 14.7,
+     "rateFlag": false
+    },
+    "F2": {
+     "dur": 7.2,
+     "speech": 5.3,
+     "pauses": [
+      [
+       0,
+       0.26
+      ],
+      [
+       3.44,
+       0.6
+      ]
+     ],
+     "nph": 70,
+     "dropped": [],
+     "rate": 13.2,
+     "rateFlag": false
+    },
+    "F3": {
+     "dur": 5.59,
+     "speech": 4.16,
+     "pauses": [
+      [
+       0,
+       0.26
+      ],
+      [
+       2.88,
+       0.38
+      ]
+     ],
+     "nph": 59,
+     "dropped": [],
+     "rate": 14.2,
+     "rateFlag": false
+    },
+    "F4": {
+     "dur": 6.64,
+     "speech": 4.82,
+     "pauses": [
+      [
+       0,
+       0.26
+      ],
+      [
+       3.52,
+       0.62
+      ]
+     ],
+     "nph": 64,
+     "dropped": [],
+     "rate": 13.3,
+     "rateFlag": false
+    },
+    "F5": {
+     "dur": 7.06,
+     "speech": 5.1,
+     "pauses": [
+      [
+       0,
+       0.26
+      ],
+      [
+       2.78,
+       0.58
+      ]
+     ],
+     "nph": 72,
+     "dropped": [],
+     "rate": 14.1,
+     "rateFlag": false
+    },
+    "N1": {
+     "dur": 7.55,
+     "speech": 5.56,
+     "pauses": [
+      [
+       0,
+       0.26
+      ],
+      [
+       3.5,
+       0.32
+      ],
+      [
+       6,
+       0.52
+      ]
+     ],
+     "nph": 76,
+     "dropped": [],
+     "rate": 13.7,
+     "rateFlag": false
+    },
+    "N2": {
+     "dur": 6.85,
+     "speech": 5.14,
+     "pauses": [
+      [
+       0,
+       0.26
+      ],
+      [
+       1.6,
+       0.26
+      ],
+      [
+       3.16,
+       0.3
+      ]
+     ],
+     "nph": 66,
+     "dropped": [],
+     "rate": 12.8,
+     "rateFlag": false
+    },
+    "N3": {
+     "dur": 16.09,
+     "speech": 12.04,
+     "pauses": [
+      [
+       0,
+       0.26
+      ],
+      [
+       4.88,
+       0.72
+      ],
+      [
+       7.64,
+       0.32
+      ],
+      [
+       10.02,
+       0.6
+      ],
+      [
+       11.94,
+       0.3
+      ],
+      [
+       13.9,
+       0.28
+      ]
+     ],
+     "nph": 169,
+     "dropped": [],
+     "rate": 14,
+     "rateFlag": false
+    },
+    "N4": {
+     "dur": 6.55,
+     "speech": 4.5,
+     "pauses": [
+      [
+       0,
+       0.26
+      ],
+      [
+       2,
+       0.36
+      ],
+      [
+       4.18,
+       0.42
+      ]
+     ],
+     "nph": 61,
+     "dropped": [],
+     "rate": 13.6,
+     "rateFlag": false
+    },
+    "G1": {
+     "dur": 9.15,
+     "speech": 7.16,
+     "pauses": [
+      [
+       0,
+       0.26
+      ]
+     ],
+     "nph": 87,
+     "dropped": [],
+     "rate": 12.2,
+     "rateFlag": false
+    },
+    "G2": {
+     "dur": 10.26,
+     "speech": 7.7,
+     "pauses": [
+      [
+       0,
+       0.26
+      ],
+      [
+       4.02,
+       0.3
+      ]
+     ],
+     "nph": 114,
+     "dropped": [],
+     "rate": 14.8,
+     "rateFlag": false
+    },
+    "W1": {
+     "dur": 9.09,
+     "speech": 6.5,
+     "pauses": [
+      [
+       0,
+       0.26
+      ],
+      [
+       2.52,
+       0.44
+      ],
+      [
+       4.24,
+       0.3
+      ],
+      [
+       5.68,
+       0.34
+      ],
+      [
+       7.7,
+       0.26
+      ]
+     ],
+     "nph": 101,
+     "dropped": [],
+     "rate": 15.5,
+     "rateFlag": false
+    },
+    "W2": {
+     "dur": 12.28,
+     "speech": 9.22,
+     "pauses": [
+      [
+       0,
+       0.26
+      ],
+      [
+       2.3,
+       0.3
+      ],
+      [
+       4.32,
+       0.5
+      ],
+      [
+       6.26,
+       0.3
+      ],
+      [
+       7.52,
+       0.26
+      ],
+      [
+       9.68,
+       0.26
+      ]
+     ],
+     "nph": 140,
+     "dropped": [],
+     "rate": 15.2,
+     "rateFlag": false
+    },
+    "P1": {
+     "dur": 7.32,
+     "speech": 5.42,
+     "pauses": [
+      [
+       0,
+       0.26
+      ],
+      [
+       3.9,
+       0.26
+      ]
+     ],
+     "nph": 82,
+     "dropped": [],
+     "rate": 15.1,
+     "rateFlag": false
+    },
+    "P2": {
+     "dur": 6.52,
+     "speech": 4.92,
+     "pauses": [
+      [
+       0,
+       0.26
+      ]
+     ],
+     "nph": 70,
+     "dropped": [],
+     "rate": 14.2,
+     "rateFlag": false
+    },
+    "P3": {
+     "dur": 6.5,
+     "speech": 4.64,
+     "pauses": [
+      [
+       0,
+       0.26
+      ],
+      [
+       3.76,
+       0.26
+      ]
+     ],
+     "nph": 69,
+     "dropped": [],
+     "rate": 14.9,
+     "rateFlag": false
+    }
+   },
+   "medianRate": 14.2,
+   "asr": {
+    "pass": 53,
+    "total": 58,
+    "byLine": {
+     "F1": [
+      null,
+      true,
+      true
+     ],
+     "F2": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "F3": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "F4": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "F5": [
+      true,
+      true,
+      true
+     ],
+     "N1": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "N2": [
+      true,
+      true,
+      null,
+      true,
+      true
+     ],
+     "N3": [
+      true,
+      true,
+      null,
+      true
+     ],
+     "N4": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "G1": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "G2": [
+      false,
+      true,
+      false,
+      false
+     ],
+     "W1": [
+      false,
+      null,
+      true,
+      true,
+      true,
+      false
+     ],
+     "W2": [
+      null,
+      null,
+      null,
+      null,
+      true,
+      true,
+      true,
+      true,
+      true,
+      null
+     ],
+     "P1": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "P2": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "P3": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    "text": {
+     "F1": "Dimitrov's bound, n times the log of the house of alpha is greater than or equal to one quarter of log two.",
+     "F2": "The modulus of z squared equals z times z bar, and e to the i pi plus 1 equals 0.",
+     "F3": "The integral from 0 to rho of 2 over s times the arc sine of s ds.",
+     "F4": "the sum over k of m of m sub k over lambda, and theta naught to the power three halves.",
+     "F5": "x cubed plus x squared minus 1. Its root alpha is at least 2 to the power 1 over 4n.",
+     "N1": "F maps the integers Z to the complex numbers C, F composed with G and factorial, and choose K.",
+     "N2": "The limb inf of a sub n, the limb soup of a sub n, the soup of s, and a is congruent to b mod p.",
+     "N3": "Z is a subset of Q, which is a subset of R, which is a subset of C. For every epsilon greater than zero, there exists a delta greater than zero. A is not equal to B, X is approximately Y, and X is an element of S.",
+     "N4": "partial f by partial x, nabla f, the gradient of f, the norm of v and x bar.",
+     "G1": "Alpha, beta, gamma, delta, epsilon, zeta, eta, theta, kappa, lambda, mu nu, xi, pi, rho, sigma, tau, phi, chi, psi, omega.",
+     "G2": "capital gamma, capital delta, capital theta, capital lambda, capital psi, capital sigma, capital phi, capital psi, capital omega, and olef nal.",
+     "W1": "The dissimitization of a Blaschka product, a sesquilinear form, a holomorphic map, a cyclotomic polynomial, and the menodrome.",
+     "W2": "The Schur-Ziegels-Smith trace problem, Pezo and Salem numbers, the transfinite diameter, polarization, equidistribution, the resultant, the Wronskian and Teichmüller space.",
+     "P1": "Shinsel, Sassenhaus, Dobrovolsky, Dufreanwar, and Shamphi, Beelu, Minyat, Kenyagin, and Akhmedzianova.",
+     "P2": "Dubinen, Dimitrov, Weierstrass, Chebyshev, Woyashevich, Erdirsh and Turan, and Ramanujan.",
+     "P3": "Grotendieck, Nurtur, Girdel, Cronecker, Mahler, Lamer, Smith, Pritzker, Ran, Stonkoff, and Garth."
+    }
+   }
+  },
+  "kokoro-am_michael": {
+   "pass": 95,
+   "total": 95,
+   "byLine": {
+    "F1": [
+     true,
+     true,
+     true
+    ],
+    "F2": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "F3": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "F4": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "F5": [
+     true,
+     true,
+     true
+    ],
+    "N1": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "N2": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "N3": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "N4": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "G1": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "G2": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "W1": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "W2": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "P1": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "P2": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "P3": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "audio": {
+    "F1": {
+     "dur": 8.29,
+     "speech": 5.82,
+     "pauses": [
+      [
+       0,
+       0.26
+      ],
+      [
+       1.22,
+       0.76
+      ],
+      [
+       2.34,
+       0.26
+      ],
+      [
+       4.6,
+       0.3
+      ]
+     ],
+     "nph": 79,
+     "dropped": [],
+     "rate": 13.6,
+     "rateFlag": false
+    },
+    "F2": {
+     "dur": 7.91,
+     "speech": 5.78,
+     "pauses": [
+      [
+       0,
+       0.26
+      ],
+      [
+       3.86,
+       0.68
+      ]
+     ],
+     "nph": 70,
+     "dropped": [],
+     "rate": 12.1,
+     "rateFlag": false
+    },
+    "F3": {
+     "dur": 6.18,
+     "speech": 4.5,
+     "pauses": [
+      [
+       0,
+       0.26
+      ],
+      [
+       3.02,
+       0.42
+      ]
+     ],
+     "nph": 59,
+     "dropped": [],
+     "rate": 13.1,
+     "rateFlag": false
+    },
+    "F4": {
+     "dur": 7.02,
+     "speech": 5.14,
+     "pauses": [
+      [
+       0,
+       0.26
+      ],
+      [
+       3.58,
+       0.64
+      ]
+     ],
+     "nph": 64,
+     "dropped": [],
+     "rate": 12.5,
+     "rateFlag": false
+    },
+    "F5": {
+     "dur": 7.68,
+     "speech": 5.56,
+     "pauses": [
+      [
+       0,
+       0.26
+      ],
+      [
+       2.94,
+       0.66
+      ]
+     ],
+     "nph": 72,
+     "dropped": [],
+     "rate": 12.9,
+     "rateFlag": false
+    },
+    "N1": {
+     "dur": 7.95,
+     "speech": 5.78,
+     "pauses": [
+      [
+       0,
+       0.26
+      ],
+      [
+       3.48,
+       0.38
+      ],
+      [
+       6.14,
+       0.58
+      ]
+     ],
+     "nph": 76,
+     "dropped": [],
+     "rate": 13.1,
+     "rateFlag": false
+    },
+    "N2": {
+     "dur": 7.86,
+     "speech": 5.58,
+     "pauses": [
+      [
+       0,
+       0.26
+      ],
+      [
+       1.72,
+       0.44
+      ],
+      [
+       3.52,
+       0.48
+      ],
+      [
+       4.88,
+       0.3
+      ]
+     ],
+     "nph": 66,
+     "dropped": [],
+     "rate": 11.8,
+     "rateFlag": false
+    },
+    "N3": {
+     "dur": 17.35,
+     "speech": 12.82,
+     "pauses": [
+      [
+       0,
+       0.26
+      ],
+      [
+       4.86,
+       0.8
+      ],
+      [
+       8,
+       0.36
+      ],
+      [
+       10.56,
+       0.7
+      ],
+      [
+       12.62,
+       0.38
+      ],
+      [
+       14.68,
+       0.4
+      ]
+     ],
+     "nph": 169,
+     "dropped": [],
+     "rate": 13.2,
+     "rateFlag": false
+    },
+    "N4": {
+     "dur": 7.19,
+     "speech": 4.88,
+     "pauses": [
+      [
+       0,
+       0.26
+      ],
+      [
+       2.08,
+       0.42
+      ],
+      [
+       4.48,
+       0.48
+      ]
+     ],
+     "nph": 61,
+     "dropped": [],
+     "rate": 12.5,
+     "rateFlag": false
+    },
+    "G1": {
+     "dur": 9.89,
+     "speech": 7.68,
+     "pauses": [
+      [
+       0,
+       0.26
+      ]
+     ],
+     "nph": 87,
+     "dropped": [],
+     "rate": 11.3,
+     "rateFlag": false
+    },
+    "G2": {
+     "dur": 11.29,
+     "speech": 8.48,
+     "pauses": [
+      [
+       0,
+       0.26
+      ],
+      [
+       4.48,
+       0.32
+      ]
+     ],
+     "nph": 114,
+     "dropped": [],
+     "rate": 13.4,
+     "rateFlag": false
+    },
+    "W1": {
+     "dur": 9.9,
+     "speech": 7.06,
+     "pauses": [
+      [
+       0,
+       0.26
+      ],
+      [
+       2.64,
+       0.64
+      ],
+      [
+       4.64,
+       0.4
+      ],
+      [
+       6.22,
+       0.5
+      ]
+     ],
+     "nph": 101,
+     "dropped": [],
+     "rate": 14.3,
+     "rateFlag": false
+    },
+    "W2": {
+     "dur": 12.79,
+     "speech": 9.32,
+     "pauses": [
+      [
+       0,
+       0.26
+      ],
+      [
+       4.52,
+       0.46
+      ],
+      [
+       6.56,
+       0.38
+      ],
+      [
+       7.84,
+       0.3
+      ],
+      [
+       10.02,
+       0.32
+      ]
+     ],
+     "nph": 140,
+     "dropped": [],
+     "rate": 15,
+     "rateFlag": false
+    },
+    "P1": {
+     "dur": 7.92,
+     "speech": 5.94,
+     "pauses": [
+      [
+       0,
+       0.26
+      ],
+      [
+       1.64,
+       0.28
+      ]
+     ],
+     "nph": 82,
+     "dropped": [],
+     "rate": 13.8,
+     "rateFlag": false
+    },
+    "P2": {
+     "dur": 7.06,
+     "speech": 5.32,
+     "pauses": [
+      [
+       0,
+       0.26
+      ],
+      [
+       4.26,
+       0.32
+      ]
+     ],
+     "nph": 70,
+     "dropped": [],
+     "rate": 13.2,
+     "rateFlag": false
+    },
+    "P3": {
+     "dur": 6.9,
+     "speech": 4.98,
+     "pauses": [
+      [
+       0,
+       0.26
+      ],
+      [
+       0.82,
+       0.26
+      ],
+      [
+       4.04,
+       0.26
+      ]
+     ],
+     "nph": 69,
+     "dropped": [],
+     "rate": 13.9,
+     "rateFlag": false
+    }
+   },
+   "medianRate": 13.2,
+   "asr": {
+    "pass": 54,
+    "total": 58,
+    "byLine": {
+     "F1": [
+      null,
+      true,
+      true
+     ],
+     "F2": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "F3": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "F4": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "F5": [
+      true,
+      true,
+      true
+     ],
+     "N1": [
+      true,
+      false,
+      true,
+      true
+     ],
+     "N2": [
+      true,
+      true,
+      null,
+      true,
+      true
+     ],
+     "N3": [
+      true,
+      true,
+      null,
+      true
+     ],
+     "N4": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "G1": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "G2": [
+      false,
+      true,
+      true,
+      true
+     ],
+     "W1": [
+      false,
+      null,
+      true,
+      true,
+      true,
+      false
+     ],
+     "W2": [
+      null,
+      null,
+      null,
+      null,
+      true,
+      true,
+      true,
+      true,
+      true,
+      null
+     ],
+     "P1": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "P2": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "P3": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    "text": {
+     "F1": "Dimitrov's bound, n times the log of the house of alpha is greater than or equal to one quarter of log 2.",
+     "F2": "The modulus of z squared equals z times z bar, and e to the i pi plus 1 equals 0.",
+     "F3": "The integral from 0 to rho of 2 over s times the arc sine of s ds.",
+     "F4": "the sum over k of m of m sub k over lambda, and theta naught to the power three halves.",
+     "F5": "x cubed plus x squared minus 1. Its root alpha is at least 2 to the power 1 over 4n.",
+     "N1": "F maps the integer Z to the complex numbers C. F composed with G and factorial. N choose K.",
+     "N2": "The limb-inf of a sub-n, the limb-soup of a sub-n, the soup of S, and A is congruent to B mod P.",
+     "N3": "Z is a subset of Q, which is a subset of R, which is a subset of C. For every epsilon greater than zero, there exists a delta greater than zero. A is not equal to B, X is approximately Y, and X is an element of S.",
+     "N4": "partial f by partial x, nabla f the gradient of f, the norm of v and x-bar.",
+     "G1": "Alpha, Beta, Gamma, Delta, Epsilon, Zeta, eta, theta, Kappa, Lambda, Mu, nu, Xi, Pi, Rho, Sigma, Tau, Phi, Chi, Psi, Omega.",
+     "G2": "capital gamma, capital delta, capital theta, capital lambda, capital psi, capital sigma, capital phi, capital psi, capital omega, and aleph null.",
+     "W1": "The de-symmetrization of a Blaschka product, a sesquilinear form, a holomorphic map, a cyclotomic polynomial, and the monogamy.",
+     "W2": "The Shure-Ziegel-Smith trace problem, piezo and Salem numbers. The transfinite diameter, polarization, equidistribution, the resultant, the Wronskian and Teichmüller space.",
+     "P1": "Schinsel Tzassenhaus, Dobro Volsky, Dufresne Juan-Chamfie, Beelu, Minyat, Kenyagin, and Akhmedzianova.",
+     "P2": "Dubinin, Dimitrov, Weierstrass, Chebyshev, Wojasyevich, Erdur, Shinturan, and Ramanujan.",
+     "P3": "Grotendieck, Nurtur, Girdle, Cronicher, Mahler, Lamer, Smith, Pritzker, Rand, Stonkoff, and Garth."
+    }
+   }
+  },
+  "kokoro-bf_emma": {
+   "pass": 95,
+   "total": 95,
+   "byLine": {
+    "F1": [
+     true,
+     true,
+     true
+    ],
+    "F2": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "F3": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "F4": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "F5": [
+     true,
+     true,
+     true
+    ],
+    "N1": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "N2": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "N3": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "N4": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "G1": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "G2": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "W1": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "W2": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "P1": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "P2": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "P3": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "audio": {
+    "F1": {
+     "dur": 6.95,
+     "speech": 5.26,
+     "pauses": [
+      [
+       0,
+       0.26
+      ],
+      [
+       1.3,
+       0.52
+      ]
+     ],
+     "nph": 76,
+     "dropped": [],
+     "rate": 14.4,
+     "rateFlag": false
+    },
+    "F2": {
+     "dur": 6.67,
+     "speech": 5.04,
+     "pauses": [
+      [
+       0,
+       0.26
+      ],
+      [
+       3.22,
+       0.62
+      ]
+     ],
+     "nph": 72,
+     "dropped": [],
+     "rate": 14.3,
+     "rateFlag": false
+    },
+    "F3": {
+     "dur": 5.17,
+     "speech": 4.08,
+     "pauses": [
+      [
+       0,
+       0.26
+      ],
+      [
+       2.64,
+       0.34
+      ]
+     ],
+     "nph": 57,
+     "dropped": [],
+     "rate": 14,
+     "rateFlag": false
+    },
+    "F4": {
+     "dur": 5.86,
+     "speech": 4.42,
+     "pauses": [
+      [
+       0,
+       0.26
+      ],
+      [
+       3,
+       0.58
+      ]
+     ],
+     "nph": 60,
+     "dropped": [],
+     "rate": 13.6,
+     "rateFlag": false
+    },
+    "F5": {
+     "dur": 6.33,
+     "speech": 4.9,
+     "pauses": [
+      [
+       0,
+       0.26
+      ],
+      [
+       2.44,
+       0.58
+      ]
+     ],
+     "nph": 70,
+     "dropped": [],
+     "rate": 14.3,
+     "rateFlag": false
+    },
+    "N1": {
+     "dur": 6.83,
+     "speech": 5.08,
+     "pauses": [
+      [
+       0,
+       0.26
+      ],
+      [
+       5.14,
+       0.6
+      ]
+     ],
+     "nph": 75,
+     "dropped": [],
+     "rate": 14.8,
+     "rateFlag": false
+    },
+    "N2": {
+     "dur": 6.05,
+     "speech": 4.72,
+     "pauses": [
+      [
+       0,
+       0.26
+      ],
+      [
+       1.52,
+       0.36
+      ]
+     ],
+     "nph": 66,
+     "dropped": [],
+     "rate": 14,
+     "rateFlag": false
+    },
+    "N3": {
+     "dur": 14.34,
+     "speech": 10.74,
+     "pauses": [
+      [
+       0,
+       0.26
+      ],
+      [
+       4.04,
+       0.8
+      ],
+      [
+       8.66,
+       0.62
+      ],
+      [
+       10.48,
+       0.26
+      ],
+      [
+       12.26,
+       0.32
+      ]
+     ],
+     "nph": 168,
+     "dropped": [],
+     "rate": 15.6,
+     "rateFlag": false
+    },
+    "N4": {
+     "dur": 5.61,
+     "speech": 4.26,
+     "pauses": [
+      [
+       0,
+       0.26
+      ],
+      [
+       3.4,
+       0.5
+      ]
+     ],
+     "nph": 58,
+     "dropped": [],
+     "rate": 13.6,
+     "rateFlag": false
+    },
+    "G1": {
+     "dur": 7.64,
+     "speech": 6.1,
+     "pauses": [
+      [
+       0,
+       0.26
+      ]
+     ],
+     "nph": 84,
+     "dropped": [],
+     "rate": 13.8,
+     "rateFlag": false
+    },
+    "G2": {
+     "dur": 10.05,
+     "speech": 7.52,
+     "pauses": [
+      [
+       0,
+       0.26
+      ],
+      [
+       2.04,
+       0.26
+      ]
+     ],
+     "nph": 113,
+     "dropped": [],
+     "rate": 15,
+     "rateFlag": false
+    },
+    "W1": {
+     "dur": 7.93,
+     "speech": 5.86,
+     "pauses": [
+      [
+       0,
+       0.26
+      ],
+      [
+       2.38,
+       0.44
+      ],
+      [
+       5.02,
+       0.4
+      ]
+     ],
+     "nph": 98,
+     "dropped": [],
+     "rate": 16.7,
+     "rateFlag": false
+    },
+    "W2": {
+     "dur": 10.83,
+     "speech": 8.4,
+     "pauses": [
+      [
+       0,
+       0.26
+      ],
+      [
+       3.78,
+       0.54
+      ]
+     ],
+     "nph": 137,
+     "dropped": [],
+     "rate": 16.3,
+     "rateFlag": false
+    },
+    "P1": {
+     "dur": 6.78,
+     "speech": 5.3,
+     "pauses": [
+      [
+       0,
+       0.26
+      ],
+      [
+       3.62,
+       0.3
+      ]
+     ],
+     "nph": 82,
+     "dropped": [],
+     "rate": 15.5,
+     "rateFlag": false
+    },
+    "P2": {
+     "dur": 5.9,
+     "speech": 4.7,
+     "pauses": [
+      [
+       0,
+       0.26
+      ]
+     ],
+     "nph": 69,
+     "dropped": [],
+     "rate": 14.7,
+     "rateFlag": false
+    },
+    "P3": {
+     "dur": 5.73,
+     "speech": 4.46,
+     "pauses": [
+      [
+       0,
+       0.26
+      ]
+     ],
+     "nph": 63,
+     "dropped": [],
+     "rate": 14.1,
+     "rateFlag": false
+    }
+   },
+   "medianRate": 14.4,
+   "asr": {
+    "pass": 55,
+    "total": 58,
+    "byLine": {
+     "F1": [
+      null,
+      true,
+      true
+     ],
+     "F2": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "F3": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "F4": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "F5": [
+      true,
+      false,
+      true
+     ],
+     "N1": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "N2": [
+      true,
+      false,
+      null,
+      true,
+      true
+     ],
+     "N3": [
+      true,
+      true,
+      null,
+      true
+     ],
+     "N4": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "G1": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "G2": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "W1": [
+      false,
+      null,
+      true,
+      true,
+      true,
+      true
+     ],
+     "W2": [
+      null,
+      null,
+      null,
+      null,
+      true,
+      true,
+      true,
+      true,
+      true,
+      null
+     ],
+     "P1": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "P2": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "P3": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    "text": {
+     "F1": "n times the log of the house of alpha is greater than or equal to one quarter of log two.",
+     "F2": "The modulus of z squared equals z times z bar, and e to the i pi plus 1 equals zero.",
+     "F3": "integral from zero to rho of two over s times the arc sine of s ds.",
+     "F4": "the sum over k of m of m sub k over lambda, and theta naught to the power three halves.",
+     "F5": "x^3 + x^2 - 1. Its root alpha is at least 2 to the power 1 over 4n.",
+     "N1": "f maps the integers z to the complex numbers c, f composed with g n factorial n choose k",
+     "N2": "The lim-inf of a sub n, the lim-super of a sub n, the super of s, and a is congruent to b mod p.",
+     "N3": "Z is a subset of Q, which is a subset of R, which is a subset of C. For every epsilon greater than zero, there exists a delta greater than zero. A is not equal to B, X is approximately Y, and X is an element of S.",
+     "N4": "partial f by partial x nabla f the gradient of f, the norm of v and x bar.",
+     "G1": "(alpha beta gamma delta epsilon zeta eta theta kappa lambda mu nu xi pi rho sigma tau phi chi psi omega)",
+     "G2": "capital gamma, capital delta, capital theta, capital lambda, capital xi, capital sigma, capital phi, capital psi, capital omega and aleph null.",
+     "W1": "The de-symmetrization of a Blaschka product. A sesquilinear form, a holomorphic map, a cyclotomic polynomial and the monodromy.",
+     "W2": "The Shor-Ziegel-Smith trace problem, Pezo and Salem numbers. The transfinite diameter, polarisation, equidistribution, the resultant, the Vronskian and Tykmuller space.",
+     "P1": "Shinsul, Sassenhaus, Dobrovolsky, Dufresne, Warren-Chamfey, Beelu, Minyot, Kanyagan and Arkmedzianova.",
+     "P2": "Dubinin, Dimitrov, Vyostras, Chebyshev, Woyoshevich, Erdos and Turan and Ramanujan.",
+     "P3": "Grotendieck-Nerter-Girdle-Kronecker-Mala-Lamer-Smith-Pritzker-Ran-Stankoff and Garth."
+    }
+   }
+  },
+  "kokoro-bm_george": {
+   "pass": 95,
+   "total": 95,
+   "byLine": {
+    "F1": [
+     true,
+     true,
+     true
+    ],
+    "F2": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "F3": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "F4": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "F5": [
+     true,
+     true,
+     true
+    ],
+    "N1": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "N2": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "N3": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "N4": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "G1": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "G2": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "W1": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "W2": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "P1": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "P2": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "P3": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "audio": {
+    "F1": {
+     "dur": 8.1,
+     "speech": 6.04,
+     "pauses": [
+      [
+       0,
+       0.26
+      ],
+      [
+       1.48,
+       0.48
+      ],
+      [
+       4.42,
+       0.38
+      ]
+     ],
+     "nph": 76,
+     "dropped": [],
+     "rate": 12.6,
+     "rateFlag": false
+    },
+    "F2": {
+     "dur": 8.02,
+     "speech": 6,
+     "pauses": [
+      [
+       0,
+       0.26
+      ],
+      [
+       3.98,
+       0.54
+      ]
+     ],
+     "nph": 72,
+     "dropped": [],
+     "rate": 12,
+     "rateFlag": false
+    },
+    "F3": {
+     "dur": 6.3,
+     "speech": 4.72,
+     "pauses": [
+      [
+       0,
+       0.26
+      ],
+      [
+       3.18,
+       0.36
+      ]
+     ],
+     "nph": 57,
+     "dropped": [],
+     "rate": 12.1,
+     "rateFlag": false
+    },
+    "F4": {
+     "dur": 7.15,
+     "speech": 5.4,
+     "pauses": [
+      [
+       0,
+       0.26
+      ],
+      [
+       3.86,
+       0.46
+      ],
+      [
+       5.18,
+       0.28
+      ]
+     ],
+     "nph": 60,
+     "dropped": [],
+     "rate": 11.1,
+     "rateFlag": false
+    },
+    "F5": {
+     "dur": 7.72,
+     "speech": 5.72,
+     "pauses": [
+      [
+       0,
+       0.26
+      ],
+      [
+       2.98,
+       0.46
+      ]
+     ],
+     "nph": 70,
+     "dropped": [],
+     "rate": 12.2,
+     "rateFlag": false
+    },
+    "N1": {
+     "dur": 7.99,
+     "speech": 6.02,
+     "pauses": [
+      [
+       0,
+       0.26
+      ],
+      [
+       3.6,
+       0.26
+      ],
+      [
+       6.28,
+       0.48
+      ]
+     ],
+     "nph": 75,
+     "dropped": [],
+     "rate": 12.5,
+     "rateFlag": false
+    },
+    "N2": {
+     "dur": 7.75,
+     "speech": 5.82,
+     "pauses": [
+      [
+       0,
+       0.26
+      ],
+      [
+       1.82,
+       0.34
+      ],
+      [
+       3.62,
+       0.3
+      ],
+      [
+       4.8,
+       0.36
+      ]
+     ],
+     "nph": 66,
+     "dropped": [],
+     "rate": 11.3,
+     "rateFlag": false
+    },
+    "N3": {
+     "dur": 16.7,
+     "speech": 12.76,
+     "pauses": [
+      [
+       0,
+       0.26
+      ],
+      [
+       1.82,
+       0.28
+      ],
+      [
+       5.08,
+       0.56
+      ],
+      [
+       7.72,
+       0.34
+      ],
+      [
+       10.3,
+       0.5
+      ],
+      [
+       12.14,
+       0.34
+      ],
+      [
+       14.12,
+       0.34
+      ]
+     ],
+     "nph": 168,
+     "dropped": [],
+     "rate": 13.2,
+     "rateFlag": false
+    },
+    "N4": {
+     "dur": 6.97,
+     "speech": 4.98,
+     "pauses": [
+      [
+       0,
+       0.26
+      ],
+      [
+       4.22,
+       0.46
+      ]
+     ],
+     "nph": 58,
+     "dropped": [],
+     "rate": 11.6,
+     "rateFlag": false
+    },
+    "G1": {
+     "dur": 8.99,
+     "speech": 7.22,
+     "pauses": [
+      [
+       0,
+       0.26
+      ]
+     ],
+     "nph": 84,
+     "dropped": [],
+     "rate": 11.6,
+     "rateFlag": false
+    },
+    "G2": {
+     "dur": 11.66,
+     "speech": 8.82,
+     "pauses": [
+      [
+       0,
+       0.26
+      ],
+      [
+       2.2,
+       0.26
+      ],
+      [
+       3.36,
+       0.32
+      ],
+      [
+       4.58,
+       0.32
+      ]
+     ],
+     "nph": 113,
+     "dropped": [],
+     "rate": 12.8,
+     "rateFlag": false
+    },
+    "W1": {
+     "dur": 9.53,
+     "speech": 6.94,
+     "pauses": [
+      [
+       0,
+       0.26
+      ],
+      [
+       2.78,
+       0.4
+      ],
+      [
+       4.54,
+       0.3
+      ],
+      [
+       5.84,
+       0.46
+      ],
+      [
+       7.98,
+       0.34
+      ]
+     ],
+     "nph": 98,
+     "dropped": [],
+     "rate": 14.1,
+     "rateFlag": false
+    },
+    "W2": {
+     "dur": 12.79,
+     "speech": 9.54,
+     "pauses": [
+      [
+       0,
+       0.26
+      ],
+      [
+       2.4,
+       0.28
+      ],
+      [
+       4.28,
+       0.46
+      ],
+      [
+       6.32,
+       0.32
+      ],
+      [
+       7.7,
+       0.26
+      ],
+      [
+       9,
+       0.3
+      ],
+      [
+       9.98,
+       0.34
+      ]
+     ],
+     "nph": 137,
+     "dropped": [],
+     "rate": 14.4,
+     "rateFlag": false
+    },
+    "P1": {
+     "dur": 8,
+     "speech": 6.08,
+     "pauses": [
+      [
+       0,
+       0.26
+      ]
+     ],
+     "nph": 82,
+     "dropped": [],
+     "rate": 13.5,
+     "rateFlag": false
+    },
+    "P2": {
+     "dur": 7.3,
+     "speech": 5.54,
+     "pauses": [
+      [
+       0,
+       0.26
+      ],
+      [
+       1.6,
+       0.26
+      ]
+     ],
+     "nph": 69,
+     "dropped": [],
+     "rate": 12.5,
+     "rateFlag": false
+    },
+    "P3": {
+     "dur": 6.8,
+     "speech": 5.28,
+     "pauses": [
+      [
+       0,
+       0.26
+      ],
+      [
+       3.94,
+       0.3
+      ]
+     ],
+     "nph": 63,
+     "dropped": [],
+     "rate": 11.9,
+     "rateFlag": false
+    }
+   },
+   "medianRate": 12.5,
+   "asr": {
+    "pass": 55,
+    "total": 58,
+    "byLine": {
+     "F1": [
+      null,
+      true,
+      true
+     ],
+     "F2": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "F3": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "F4": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "F5": [
+      true,
+      true,
+      true
+     ],
+     "N1": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "N2": [
+      true,
+      true,
+      null,
+      true,
+      true
+     ],
+     "N3": [
+      true,
+      true,
+      null,
+      true
+     ],
+     "N4": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "G1": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "G2": [
+      false,
+      true,
+      false,
+      true
+     ],
+     "W1": [
+      false,
+      null,
+      true,
+      true,
+      true,
+      true
+     ],
+     "W2": [
+      null,
+      null,
+      null,
+      null,
+      true,
+      true,
+      true,
+      true,
+      true,
+      null
+     ],
+     "P1": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "P2": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "P3": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    "text": {
+     "F1": "Dimitraff's bound n times the log of the house of alpha is greater than or equal to one quarter of log two.",
+     "F2": "The modulus of z squared equals z times z bar and e to the i pi plus one equals zero.",
+     "F3": "integral from zero to rho of two over s times the arc sine of s ds.",
+     "F4": "the sum over k of m of m sub k over lambda and theta naught to the power three halves.",
+     "F5": "x cubed plus x squared minus 1, its root alpha is at least 2 to the power 1 over 4n.",
+     "N1": "F maps the integers Z to the complex numbers C, F composed with G n factorial, n choose k.",
+     "N2": "The limb inf of a sub n, the limb soup of a sub n, the soup of s, and a is congruent to b mod p.",
+     "N3": "Z is a subset of Q, which is a subset of R, which is a subset of C. For every epsilon greater than zero, there exists a delta greater than zero. A is not equal to B, X is approximately Y, and X is an element of S.",
+     "N4": "partial f by partial x, nabla f, the gradient of f, the norm of v and x bar.",
+     "G1": "Alpha, beta, gamma, delta, epsilon, zeta, eta, theta, kappa, lambda, mu nu, xi, pi, rho, sigma, tau, phi, chi, psi, omega.",
+     "G2": "capital gamma, capital delta, capital theta, capital lambda, capital psi, capital sigma, capital phi, capital psi, capital omega, and r f null.",
+     "W1": "The de-symmetrization of a Blaschka product, a sesquilinear form, a holomorphic map, a cyclotomic polynomial, and the monodromy.",
+     "W2": "The Schur-Seegel-Smith trace problem, piezo and Salem numbers, the transfinite diameter, polarisation, equidistribution, the resultant, the Wronskian and Teichmüller space.",
+     "P1": "Schinsel, Sarson House, Dobro Volsky, Dufresnoire, and Chamfy, Beelu, Mignot, Kanyagan, and Archmedzianova.",
+     "P2": "Dubinin, Dimitrov, Vyostras, Chebyshev, Woyoshevich, Erdos and Turan, and Ramanujan.",
+     "P3": "Grotendieck, Nerter, Girdle, Cronecker, Marla Lamer, Smith, Pritzker, Rann, Stankoff, and Garth."
+    }
+   }
+  },
+  "piper-en_GB-cori-high": {
+   "pass": 61,
+   "total": 95,
+   "byLine": {
+    "F1": [
+     false,
+     true,
+     true
+    ],
+    "F2": [
+     true,
+     true,
+     false,
+     true
+    ],
+    "F3": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "F4": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "F5": [
+     true,
+     true,
+     true
+    ],
+    "N1": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "N2": [
+     true,
+     false,
+     false,
+     true,
+     true
+    ],
+    "N3": [
+     true,
+     true,
+     false,
+     true
+    ],
+    "N4": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "G1": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "G2": [
+     true,
+     true,
+     false,
+     true
+    ],
+    "W1": [
+     true,
+     false,
+     false,
+     true,
+     true,
+     false
+    ],
+    "W2": [
+     false,
+     false,
+     true,
+     false,
+     true,
+     false,
+     true,
+     true,
+     false,
+     true
+    ],
+    "P1": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "P2": [
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     false
+    ],
+    "P3": [
+     false,
+     false,
+     true,
+     false,
+     true,
+     true,
+     true,
+     true,
+     false,
+     true,
+     true
+    ]
+   },
+   "audio": {
+    "F1": {
+     "dur": 7.08,
+     "speech": 5.52,
+     "pauses": [
+      [
+       1.3,
+       0.4
+      ],
+      [
+       3.46,
+       0.48
+      ]
+     ],
+     "nph": 76,
+     "dropped": [],
+     "rate": 13.8,
+     "rateFlag": false
+    },
+    "F2": {
+     "dur": 8.17,
+     "speech": 6.02,
+     "pauses": [
+      [
+       1.16,
+       0.4
+      ],
+      [
+       2.16,
+       0.44
+      ],
+      [
+       4.38,
+       0.38
+      ]
+     ],
+     "nph": 72,
+     "dropped": [],
+     "rate": 12,
+     "rateFlag": false
+    },
+    "F3": {
+     "dur": 6.2,
+     "speech": 4.8,
+     "pauses": [
+      [
+       1.72,
+       0.44
+      ],
+      [
+       3.32,
+       0.38
+      ]
+     ],
+     "nph": 57,
+     "dropped": [],
+     "rate": 11.9,
+     "rateFlag": false
+    },
+    "F4": {
+     "dur": 6.68,
+     "speech": 4.74,
+     "pauses": [
+      [
+       1.02,
+       0.36
+      ],
+      [
+       3.38,
+       0.36
+      ],
+      [
+       4.58,
+       0.36
+      ]
+     ],
+     "nph": 60,
+     "dropped": [],
+     "rate": 12.7,
+     "rateFlag": false
+    },
+    "F5": {
+     "dur": 8.1,
+     "speech": 5.72,
+     "pauses": [
+      [
+       2.94,
+       0.38
+      ],
+      [
+       5.78,
+       0.4
+      ]
+     ],
+     "nph": 70,
+     "dropped": [],
+     "rate": 12.2,
+     "rateFlag": false
+    },
+    "N1": {
+     "dur": 7.22,
+     "speech": 5.4,
+     "pauses": [
+      [
+       1.2,
+       0.44
+      ],
+      [
+       2.08,
+       0.34
+      ],
+      [
+       3.56,
+       0.4
+      ]
+     ],
+     "nph": 75,
+     "dropped": [],
+     "rate": 13.9,
+     "rateFlag": false
+    },
+    "N2": {
+     "dur": 6.83,
+     "speech": 5.28,
+     "pauses": [
+      [
+       1.24,
+       0.34
+      ]
+     ],
+     "nph": 65,
+     "dropped": [],
+     "rate": 12.3,
+     "rateFlag": false
+    },
+    "N3": {
+     "dur": 14.68,
+     "speech": 11.4,
+     "pauses": [
+      [
+       1.38,
+       0.38
+      ],
+      [
+       4.48,
+       0.42
+      ],
+      [
+       6.82,
+       0.4
+      ],
+      [
+       10.42,
+       0.28
+      ],
+      [
+       12.16,
+       0.44
+      ]
+     ],
+     "nph": 167,
+     "dropped": [],
+     "rate": 14.6,
+     "rateFlag": false
+    },
+    "N4": {
+     "dur": 7.96,
+     "speech": 5.48,
+     "pauses": [
+      [
+       0.86,
+       0.36
+      ],
+      [
+       2.38,
+       0.38
+      ],
+      [
+       5.04,
+       0.48
+      ],
+      [
+       6.32,
+       0.44
+      ]
+     ],
+     "nph": 58,
+     "dropped": [],
+     "rate": 10.6,
+     "rateFlag": false
+    },
+    "G1": {
+     "dur": 9.53,
+     "speech": 6.28,
+     "pauses": [
+      [
+       1.1,
+       0.34
+      ],
+      [
+       3.16,
+       0.46
+      ],
+      [
+       4,
+       0.4
+      ],
+      [
+       6.94,
+       0.34
+      ]
+     ],
+     "nph": 90,
+     "dropped": [],
+     "rate": 14.3,
+     "rateFlag": false
+    },
+    "G2": {
+     "dur": 11.97,
+     "speech": 7.94,
+     "pauses": [
+      [
+       0.94,
+       0.32
+      ],
+      [
+       2.06,
+       0.48
+      ],
+      [
+       3.26,
+       0.44
+      ],
+      [
+       4.52,
+       0.4
+      ],
+      [
+       5.86,
+       0.32
+      ],
+      [
+       7.96,
+       0.44
+      ],
+      [
+       9.32,
+       0.48
+      ]
+     ],
+     "nph": 121,
+     "dropped": [],
+     "rate": 15.2,
+     "rateFlag": false
+    },
+    "W1": {
+     "dur": 8.86,
+     "speech": 6.58,
+     "pauses": [
+      [
+       2.14,
+       0.5
+      ],
+      [
+       3.86,
+       0.44
+      ],
+      [
+       5.38,
+       0.28
+      ],
+      [
+       7.14,
+       0.3
+      ]
+     ],
+     "nph": 99,
+     "dropped": [],
+     "rate": 15,
+     "rateFlag": false
+    },
+    "W2": {
+     "dur": 12.14,
+     "speech": 9.08,
+     "pauses": [
+      [
+       1.98,
+       0.48
+      ],
+      [
+       4.04,
+       0.42
+      ],
+      [
+       5.72,
+       0.46
+      ],
+      [
+       8.2,
+       0.36
+      ],
+      [
+       9.36,
+       0.36
+      ]
+     ],
+     "nph": 134,
+     "dropped": [],
+     "rate": 14.8,
+     "rateFlag": false
+    },
+    "P1": {
+     "dur": 7.39,
+     "speech": 6.02,
+     "pauses": [
+      [
+       3.62,
+       0.38
+      ]
+     ],
+     "nph": 81,
+     "dropped": [],
+     "rate": 13.5,
+     "rateFlag": false
+    },
+    "P2": {
+     "dur": 8.04,
+     "speech": 5.82,
+     "pauses": [
+      [
+       0.58,
+       0.36
+      ],
+      [
+       2.62,
+       0.5
+      ],
+      [
+       3.82,
+       0.34
+      ]
+     ],
+     "nph": 72,
+     "dropped": [],
+     "rate": 12.4,
+     "rateFlag": false
+    },
+    "P3": {
+     "dur": 8.78,
+     "speech": 5.96,
+     "pauses": [
+      [
+       1.42,
+       0.5
+      ],
+      [
+       5.76,
+       0.44
+      ],
+      [
+       6.72,
+       0.38
+      ]
+     ],
+     "nph": 65,
+     "dropped": [],
+     "rate": 10.9,
+     "rateFlag": false
+    }
+   },
+   "medianRate": 13.5,
+   "asr": {
+    "pass": 42,
+    "total": 58,
+    "byLine": {
+     "F1": [
+      null,
+      true,
+      true
+     ],
+     "F2": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "F3": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "F4": [
+      true,
+      true,
+      false,
+      true
+     ],
+     "F5": [
+      true,
+      false,
+      true
+     ],
+     "N1": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "N2": [
+      false,
+      true,
+      null,
+      true,
+      true
+     ],
+     "N3": [
+      true,
+      true,
+      null,
+      true
+     ],
+     "N4": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "G1": [
+      true,
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "G2": [
+      false,
+      true,
+      false,
+      true
+     ],
+     "W1": [
+      false,
+      null,
+      true,
+      true,
+      true,
+      true
+     ],
+     "W2": [
+      null,
+      null,
+      null,
+      null,
+      true,
+      true,
+      true,
+      true,
+      false,
+      null
+     ],
+     "P1": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "P2": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "P3": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    "text": {
+     "F1": "Dimitrov's bound n times the log of the house of alpha is greater than or equal to one quarter of log 2.",
+     "F2": "the modulus of Z, squared, equals Z times Z bar, and e to the i pi plus 1 equals zero.",
+     "F3": "the integral from 0 to rho of 2 over s times the arc sine of s ds",
+     "F4": "the sum over k of M of M sub k over lambda, and theta_0 to the power three-halves",
+     "F5": "x^3 + x^2 - 1. Its root alpha is at least 2 to the power 1/4n.",
+     "N1": "F maps the integers. Said. To the complex numbers. C F composed with G N factorial and choose K.",
+     "N2": "the limin for the sub n, the limsup of a sub n, the sup of s, and is congruent to b, mod p.",
+     "N3": "is a subset of Q, which is a subset of R, which is a subset of C. For every epsilon greater than zero, there exists a delta greater than zero is not equal to B; x is approximately y, and x is an element of S,",
+     "N4": "partial f by partial x, nabla f, the gradient of f, the norm of v, and x bar.",
+     "G1": "alpha beta, gamma delta, epsilon zeta, eta, theta kappa, lambda, muveleve, rhodes et alveike, segoide.",
+     "G2": "capital gamma, capital delta, capital theta, capital lambda, capital relevant, capital sigma, capital phi, capital psi, capital oga, and alif null.",
+     "W1": "the dissimitization of a Blasch product, a sesquilinear form, a holomorphic map, a cyclotomic polynomial, and the monodromy.",
+     "W2": "The shear-seagull-smithe-trace problem, Pizzart and Salem numbers, the transfinite diameter, polarisation, equidistribution, the resultant, the Ronskian, and tight-wheeler space,",
+     "P1": "Schkinzel's Ersenhaus, Dobrovsky, Dafrasnoy and Chamfy, Ulu, Mignot, Konyergin and Akhmedy and Nova",
+     "P2": "Jupinin, Dimitrov, Weierstrass, Chebyshev, Logisewiks, Erdos, and Turan, and Ramanujan,",
+     "P3": "Grothendijk, Noether, Girdle, Krunker, Marla, Lemar, Smythe, Pritzker, Rhine, Stankov, and Garth."
+    }
+   }
+  },
+  "piper-en_GB-cori-high-lex": {
+   "pass": 95,
+   "total": 95,
+   "byLine": {
+    "F1": [
+     true,
+     true,
+     true
+    ],
+    "F2": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "F3": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "F4": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "F5": [
+     true,
+     true,
+     true
+    ],
+    "N1": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "N2": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "N3": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "N4": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "G1": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "G2": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "W1": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "W2": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "P1": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "P2": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "P3": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "audio": {
+    "F1": {
+     "dur": 6.47,
+     "speech": 4.72,
+     "pauses": [
+      [
+       1.26,
+       0.28
+      ],
+      [
+       3.4,
+       0.26
+      ]
+     ],
+     "nph": 76,
+     "dropped": [],
+     "rate": 16.1,
+     "rateFlag": false
+    },
+    "F2": {
+     "dur": 7.98,
+     "speech": 5.14,
+     "pauses": [
+      [
+       1.06,
+       0.5
+      ],
+      [
+       2.06,
+       0.5
+      ],
+      [
+       4.12,
+       0.42
+      ]
+     ],
+     "nph": 72,
+     "dropped": [],
+     "rate": 14,
+     "rateFlag": false
+    },
+    "F3": {
+     "dur": 6.68,
+     "speech": 4.36,
+     "pauses": [
+      [
+       1.7,
+       0.42
+      ],
+      [
+       3.14,
+       0.4
+      ],
+      [
+       5.14,
+       0.5
+      ]
+     ],
+     "nph": 57,
+     "dropped": [],
+     "rate": 13.1,
+     "rateFlag": false
+    },
+    "F4": {
+     "dur": 6.67,
+     "speech": 4.5,
+     "pauses": [
+      [
+       1.62,
+       0.32
+      ],
+      [
+       3.4,
+       0.46
+      ]
+     ],
+     "nph": 60,
+     "dropped": [],
+     "rate": 13.3,
+     "rateFlag": false
+    },
+    "F5": {
+     "dur": 8.35,
+     "speech": 4.88,
+     "pauses": [
+      [
+       0.56,
+       0.26
+      ],
+      [
+       2.78,
+       0.44
+      ],
+      [
+       3.82,
+       0.28
+      ],
+      [
+       5.88,
+       0.44
+      ]
+     ],
+     "nph": 70,
+     "dropped": [],
+     "rate": 14.3,
+     "rateFlag": false
+    },
+    "N1": {
+     "dur": 8.82,
+     "speech": 4.84,
+     "pauses": [
+      [
+       1.26,
+       0.42
+      ],
+      [
+       2.02,
+       0.28
+      ],
+      [
+       3.48,
+       0.36
+      ],
+      [
+       4.22,
+       0.4
+      ],
+      [
+       5.78,
+       0.44
+      ],
+      [
+       7.12,
+       0.46
+      ]
+     ],
+     "nph": 75,
+     "dropped": [],
+     "rate": 15.5,
+     "rateFlag": false
+    },
+    "N2": {
+     "dur": 7,
+     "speech": 4.7,
+     "pauses": [
+      [
+       2.64,
+       0.48
+      ]
+     ],
+     "nph": 66,
+     "dropped": [],
+     "rate": 14,
+     "rateFlag": false
+    },
+    "N3": {
+     "dur": 16.13,
+     "speech": 10.66,
+     "pauses": [
+      [
+       1.26,
+       0.5
+      ],
+      [
+       4.42,
+       0.48
+      ],
+      [
+       7.24,
+       0.38
+      ],
+      [
+       9.76,
+       0.46
+      ],
+      [
+       11.4,
+       0.52
+      ],
+      [
+       13.46,
+       0.5
+      ]
+     ],
+     "nph": 168,
+     "dropped": [],
+     "rate": 15.8,
+     "rateFlag": false
+    },
+    "N4": {
+     "dur": 7.82,
+     "speech": 4.6,
+     "pauses": [
+      [
+       1.92,
+       0.5
+      ],
+      [
+       3.04,
+       0.44
+      ],
+      [
+       4.4,
+       0.62
+      ],
+      [
+       6.06,
+       0.46
+      ]
+     ],
+     "nph": 58,
+     "dropped": [],
+     "rate": 12.6,
+     "rateFlag": false
+    },
+    "G1": {
+     "dur": 14.21,
+     "speech": 8.3,
+     "pauses": [
+      [
+       1.1,
+       0.3
+      ],
+      [
+       2.36,
+       0.38
+      ],
+      [
+       3.82,
+       0.62
+      ],
+      [
+       5.38,
+       0.36
+      ],
+      [
+       6.18,
+       0.34
+      ],
+      [
+       7.46,
+       0.3
+      ],
+      [
+       8.7,
+       0.4
+      ],
+      [
+       10.78,
+       0.32
+      ],
+      [
+       11.64,
+       0.34
+      ],
+      [
+       12.22,
+       0.44
+      ]
+     ],
+     "nph": 84,
+     "dropped": [],
+     "rate": 10.1,
+     "rateFlag": true
+    },
+    "G2": {
+     "dur": 11.98,
+     "speech": 6.96,
+     "pauses": [
+      [
+       0.9,
+       0.4
+      ],
+      [
+       2.14,
+       0.46
+      ],
+      [
+       3.34,
+       0.38
+      ],
+      [
+       4.58,
+       0.26
+      ],
+      [
+       5.58,
+       0.46
+      ],
+      [
+       6.86,
+       0.46
+      ],
+      [
+       8.14,
+       0.28
+      ],
+      [
+       9.28,
+       0.3
+      ],
+      [
+       10.46,
+       0.38
+      ]
+     ],
+     "nph": 113,
+     "dropped": [],
+     "rate": 16.2,
+     "rateFlag": false
+    },
+    "W1": {
+     "dur": 8.42,
+     "speech": 5.68,
+     "pauses": [
+      [
+       2.02,
+       0.46
+      ],
+      [
+       3.68,
+       0.48
+      ],
+      [
+       5.1,
+       0.58
+      ]
+     ],
+     "nph": 98,
+     "dropped": [],
+     "rate": 17.3,
+     "rateFlag": false
+    },
+    "W2": {
+     "dur": 11.81,
+     "speech": 7.94,
+     "pauses": [
+      [
+       1.72,
+       0.54
+      ],
+      [
+       3.64,
+       0.42
+      ],
+      [
+       5.44,
+       0.52
+      ],
+      [
+       6.76,
+       0.4
+      ],
+      [
+       8.22,
+       0.52
+      ]
+     ],
+     "nph": 137,
+     "dropped": [],
+     "rate": 17.3,
+     "rateFlag": false
+    },
+    "P1": {
+     "dur": 8.03,
+     "speech": 5.54,
+     "pauses": [
+      [
+       1.48,
+       0.38
+      ],
+      [
+       4.1,
+       0.56
+      ],
+      [
+       5.42,
+       0.38
+      ]
+     ],
+     "nph": 82,
+     "dropped": [],
+     "rate": 14.8,
+     "rateFlag": false
+    },
+    "P2": {
+     "dur": 7.7,
+     "speech": 4.98,
+     "pauses": [
+      [
+       3.62,
+       0.6
+      ],
+      [
+       5.06,
+       0.28
+      ]
+     ],
+     "nph": 69,
+     "dropped": [],
+     "rate": 13.9,
+     "rateFlag": false
+    },
+    "P3": {
+     "dur": 8.5,
+     "speech": 4.5,
+     "pauses": [
+      [
+       1.78,
+       0.48
+      ],
+      [
+       3.62,
+       0.38
+      ],
+      [
+       4.34,
+       0.52
+      ],
+      [
+       5.32,
+       0.6
+      ],
+      [
+       6.42,
+       0.32
+      ]
+     ],
+     "nph": 63,
+     "dropped": [],
+     "rate": 14,
+     "rateFlag": false
+    }
+   },
+   "medianRate": 14.3,
+   "asr": {
+    "pass": 40,
+    "total": 58,
+    "byLine": {
+     "F1": [
+      null,
+      true,
+      true
+     ],
+     "F2": [
+      true,
+      true,
+      false,
+      true
+     ],
+     "F3": [
+      true,
+      true,
+      false,
+      true
+     ],
+     "F4": [
+      true,
+      true,
+      false,
+      true
+     ],
+     "F5": [
+      true,
+      true,
+      true
+     ],
+     "N1": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "N2": [
+      false,
+      true,
+      null,
+      true,
+      true
+     ],
+     "N3": [
+      true,
+      true,
+      null,
+      true
+     ],
+     "N4": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "G1": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "G2": [
+      false,
+      true,
+      false,
+      false
+     ],
+     "W1": [
+      false,
+      null,
+      true,
+      true,
+      true,
+      false
+     ],
+     "W2": [
+      null,
+      null,
+      null,
+      null,
+      true,
+      false,
+      false,
+      true,
+      false,
+      null
+     ],
+     "P1": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "P2": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "P3": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    "text": {
+     "F1": "Dometro of bound n times the log of the house of alpha is greater than or equal to one quarter of log two.",
+     "F2": "the modulus of Z, squared, equal Z times Z-bar, and E to thy Pi plus one equals zero.",
+     "F3": "the integral from zero to rho of two over s times the arc sign of s ds",
+     "F4": "the sum over k of m of m sub k over lambda, and theta_0 to the power three-halves",
+     "F5": "x cubed plus x squared minus one. Its root, alpha, is at least two to the power one over four n",
+     "N1": "f maps the integers, said, to the complex numbers, c, f composed with g, n factorial, and choose k.",
+     "N2": "the limb-in for the sub-n, the limb-soup of the sub-n, the soup of S, and A is congruent to B, mod P.",
+     "N3": "that is a subset of Q, which is a subset of R, which is a subset of C, for every epsilon greater than zero, though exists a delta greater than zero, A is not equal to B, X is approximately Y, and X is an element of S,",
+     "N4": "partial f by partial x, nabla f, the gradient of f, the norm of phi, and x bar.",
+     "G1": "alpha, beta, gamma, delta, epsilon, zeta, eta, theta, kappa, lambda, mu, nu, xi,",
+     "G2": "capital gamma, capital delta, capital theta, capital lambda, capital psi, capital sigma, capital phi, capital psi, capital omega, and",
+     "W1": "the de-cemetrization of a Blaschka product, a sesquilinear form, a holomorphic map, a cyclotomic polynomial, and the melodramy.",
+     "W2": "The shore's eaglesmith traced problem, piezo and Salem numbers, the transphonite diameter, polarisation, aquedistribution, the resultant, the Fonskim and Kike-Mueller space",
+     "P1": "Chintzel, Sarsenhaus, Dobrovolsky, Dufrenghmar, and Shung-Fi; Beelu, Minyot, Knagen, and Okmudzianova,",
+     "P2": "to Benin, Dimitrov, Via Stras, Chebyshev, We are Shevich, Adash, and Turan, and Ramanjan.",
+     "P3": "Grootendieck, Nerter, Girdle, Kronika, Marla, Lamer, Smith, Pritzker, Rahn, Stankov, and Garth."
+    }
+   }
+  },
+  "piper-en_GB-cori-high-raw": {
+   "pass": 37,
+   "total": 95,
+   "byLine": {
+    "F1": [
+     false,
+     true,
+     true
+    ],
+    "F2": [
+     false,
+     true,
+     false,
+     true
+    ],
+    "F3": [
+     true,
+     true,
+     false,
+     false
+    ],
+    "F4": [
+     true,
+     true,
+     false,
+     false
+    ],
+    "F5": [
+     true,
+     false,
+     true
+    ],
+    "N1": [
+     true,
+     false,
+     false,
+     false
+    ],
+    "N2": [
+     true,
+     false,
+     false,
+     false,
+     true
+    ],
+    "N3": [
+     false,
+     true,
+     false,
+     true
+    ],
+    "N4": [
+     false,
+     false,
+     false,
+     false
+    ],
+    "G1": [
+     true,
+     false,
+     true,
+     true,
+     false,
+     false,
+     true,
+     true,
+     true,
+     false,
+     false,
+     false
+    ],
+    "G2": [
+     false,
+     false,
+     false,
+     false
+    ],
+    "W1": [
+     true,
+     false,
+     false,
+     true,
+     true,
+     false
+    ],
+    "W2": [
+     false,
+     false,
+     true,
+     false,
+     true,
+     false,
+     true,
+     true,
+     false,
+     true
+    ],
+    "P1": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "P2": [
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     false
+    ],
+    "P3": [
+     false,
+     false,
+     true,
+     false,
+     true,
+     true,
+     true,
+     true,
+     false,
+     true,
+     true
+    ]
+   },
+   "audio": {
+    "F1": {
+     "dur": 4.03,
+     "speech": 3.32,
+     "pauses": [],
+     "nph": 40,
+     "dropped": [],
+     "rate": 12,
+     "rateFlag": false
+    },
+    "F2": {
+     "dur": 3.75,
+     "speech": 2.78,
+     "pauses": [
+      [
+       1.2,
+       0.26
+      ]
+     ],
+     "nph": 39,
+     "dropped": [],
+     "rate": 14,
+     "rateFlag": false
+    },
+    "F3": {
+     "dur": 3.1,
+     "speech": 2.58,
+     "pauses": [],
+     "nph": 36,
+     "dropped": [],
+     "rate": 14,
+     "rateFlag": false
+    },
+    "F4": {
+     "dur": 4.4,
+     "speech": 3.5,
+     "pauses": [
+      [
+       2.1,
+       0.4
+      ]
+     ],
+     "nph": 43,
+     "dropped": [],
+     "rate": 12.3,
+     "rateFlag": false
+    },
+    "F5": {
+     "dur": 6.82,
+     "speech": 5.02,
+     "pauses": [
+      [
+       0.76,
+       0.52
+      ],
+      [
+       2.96,
+       0.4
+      ]
+     ],
+     "nph": 58,
+     "dropped": [],
+     "rate": 11.6,
+     "rateFlag": false
+    },
+    "N1": {
+     "dur": 7.35,
+     "speech": 5.12,
+     "pauses": [
+      [
+       3.48,
+       0.58
+      ],
+      [
+       4.66,
+       0.58
+      ],
+      [
+       5.62,
+       0.4
+      ]
+     ],
+     "nph": 56,
+     "dropped": [],
+     "rate": 10.9,
+     "rateFlag": false
+    },
+    "N2": {
+     "dur": 4.58,
+     "speech": 3.16,
+     "pauses": [
+      [
+       0.92,
+       0.28
+      ],
+      [
+       2.16,
+       0.44
+      ]
+     ],
+     "nph": 43,
+     "dropped": [],
+     "rate": 13.6,
+     "rateFlag": false
+    },
+    "N3": {
+     "dur": 10.7,
+     "speech": 8.34,
+     "pauses": [
+      [
+       4.54,
+       0.6
+      ],
+      [
+       6.8,
+       0.36
+      ],
+      [
+       8.2,
+       0.46
+      ]
+     ],
+     "nph": 118,
+     "dropped": [],
+     "rate": 14.1,
+     "rateFlag": false
+    },
+    "N4": {
+     "dur": 4.41,
+     "speech": 2.42,
+     "pauses": [
+      [
+       1.82,
+       0.44
+      ],
+      [
+       2.66,
+       0.82
+      ]
+     ],
+     "nph": 27,
+     "dropped": [],
+     "rate": 11.2,
+     "rateFlag": false
+    },
+    "G1": {
+     "dur": 7.8,
+     "speech": 6.54,
+     "pauses": [
+      [
+       0.48,
+       0.32
+      ]
+     ],
+     "nph": 85,
+     "dropped": [],
+     "rate": 13,
+     "rateFlag": false
+    },
+    "G2": {
+     "dur": 5.6,
+     "speech": 4.54,
+     "pauses": [
+      [
+       3.24,
+       0.44
+      ]
+     ],
+     "nph": 62,
+     "dropped": [],
+     "rate": 13.7,
+     "rateFlag": false
+    },
+    "W1": {
+     "dur": 6.93,
+     "speech": 4.58,
+     "pauses": [
+      [
+       1.1,
+       0.54
+      ],
+      [
+       3.7,
+       0.44
+      ]
+     ],
+     "nph": 69,
+     "dropped": [],
+     "rate": 15.1,
+     "rateFlag": false
+    },
+    "W2": {
+     "dur": 10.24,
+     "speech": 7.96,
+     "pauses": [
+      [
+       1.78,
+       0.3
+      ],
+      [
+       3.76,
+       0.42
+      ],
+      [
+       5.4,
+       0.26
+      ],
+      [
+       7.7,
+       0.36
+      ]
+     ],
+     "nph": 123,
+     "dropped": [],
+     "rate": 15.5,
+     "rateFlag": false
+    },
+    "P1": {
+     "dur": 7.99,
+     "speech": 5.28,
+     "pauses": [
+      [
+       0.74,
+       0.38
+      ],
+      [
+       4.06,
+       0.3
+      ],
+      [
+       5.64,
+       0.4
+      ],
+      [
+       6.74,
+       0.44
+      ]
+     ],
+     "nph": 75,
+     "dropped": [],
+     "rate": 14.2,
+     "rateFlag": false
+    },
+    "P2": {
+     "dur": 7.36,
+     "speech": 5.42,
+     "pauses": [
+      [
+       1.5,
+       0.48
+      ]
+     ],
+     "nph": 66,
+     "dropped": [],
+     "rate": 12.2,
+     "rateFlag": false
+    },
+    "P3": {
+     "dur": 8.52,
+     "speech": 5.36,
+     "pauses": [
+      [
+       0.8,
+       0.5
+      ],
+      [
+       1.88,
+       0.42
+      ],
+      [
+       4.54,
+       0.26
+      ],
+      [
+       5.28,
+       0.34
+      ],
+      [
+       6.12,
+       0.34
+      ],
+      [
+       7.04,
+       0.4
+      ]
+     ],
+     "nph": 62,
+     "dropped": [],
+     "rate": 11.6,
+     "rateFlag": false
+    }
+   },
+   "medianRate": 13.6,
+   "asr": {
+    "pass": 25,
+    "total": 58,
+    "byLine": {
+     "F1": [
+      null,
+      false,
+      true
+     ],
+     "F2": [
+      false,
+      false,
+      false,
+      true
+     ],
+     "F3": [
+      true,
+      false,
+      false,
+      false
+     ],
+     "F4": [
+      true,
+      true,
+      false,
+      false
+     ],
+     "F5": [
+      false,
+      false,
+      true
+     ],
+     "N1": [
+      true,
+      false,
+      false,
+      false
+     ],
+     "N2": [
+      true,
+      false,
+      null,
+      false,
+      true
+     ],
+     "N3": [
+      false,
+      true,
+      null,
+      true
+     ],
+     "N4": [
+      false,
+      false,
+      false,
+      false
+     ],
+     "G1": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "G2": [
+      false,
+      false,
+      false,
+      false
+     ],
+     "W1": [
+      false,
+      null,
+      true,
+      true,
+      false,
+      false
+     ],
+     "W2": [
+      null,
+      null,
+      null,
+      null,
+      true,
+      false,
+      false,
+      false,
+      false,
+      null
+     ],
+     "P1": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "P2": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "P3": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    "text": {
+     "F1": "and log house alpha greater or equal to a quarter log two.",
+     "F2": "Set 2 equals nerd. Ear pi plus 1 equals 0.",
+     "F3": "integral zero two slash as arcs and as does.",
+     "F4": "sigma km mk/lambda theta 03/2",
+     "F5": "x3 plus x2 minus 1 alpha greater or equal to 2 1 slash 4n",
+     "N1": "f a letter 2 1 2 4 write arrow letter 2 1 0 2 f g n n choose k",
+     "N2": "Lim infern. Lim suppern. Suppess identical to be mod.",
+     "N3": "2 1 2 4 letter 2 1 1 a letter 2 1 1 d letter 2 1 0 2 epsilon 0 delta 0 are not equal to b x approximately y at",
+     "N4": "delta f/shilter x, f, or t.",
+     "G1": "alpha beta gamma delta epsilon zeta eta theta kappa lambda mu nu psi pi rho sigma tau phi chi psi omega.",
+     "G2": "gamma delta theta lambda xi sigma phi psi omega, letter 21350.",
+     "W1": "bismuthization, splash-product, sesquilinear, holomorphic, cytotomic, monode,",
+     "W2": "Jasegyl-Smythe-Trays Problem, Pissart and Salem numbers, Transfinnet diameter, Polarization, Aqua distribution, Wistant, Wronsky and Tykemless",
+     "P1": "Schinsel, Sassenhaus, Dobrowski, Dafrasnoy, Chamfy, Billu, McNaught, Konyachen, Akmud,",
+     "P2": "Dubinin, Dimitrov, Wierstrass, Chebyshev, Lodgesuix, Erdos, Turan, Ramani,",
+     "P3": "Groffendijk, Noether, Girdle, Krunker, Marla, Lamer, Smythe, Pritzker, Rhine, Stankov,"
+    }
+   }
+  },
+  "piper-en_US-norman-medium": {
+   "pass": 61,
+   "total": 95,
+   "byLine": {
+    "F1": [
+     false,
+     true,
+     true
+    ],
+    "F2": [
+     true,
+     true,
+     false,
+     true
+    ],
+    "F3": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "F4": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "F5": [
+     true,
+     true,
+     true
+    ],
+    "N1": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "N2": [
+     true,
+     false,
+     false,
+     true,
+     true
+    ],
+    "N3": [
+     true,
+     true,
+     false,
+     true
+    ],
+    "N4": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "G1": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "G2": [
+     true,
+     true,
+     false,
+     true
+    ],
+    "W1": [
+     true,
+     false,
+     false,
+     true,
+     true,
+     false
+    ],
+    "W2": [
+     false,
+     false,
+     true,
+     false,
+     true,
+     false,
+     true,
+     true,
+     false,
+     true
+    ],
+    "P1": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "P2": [
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     false
+    ],
+    "P3": [
+     false,
+     false,
+     true,
+     false,
+     true,
+     true,
+     true,
+     true,
+     false,
+     true,
+     true
+    ]
+   },
+   "audio": {
+    "F1": {
+     "dur": 6.85,
+     "speech": 4.94,
+     "pauses": [
+      [
+       1.14,
+       0.4
+      ],
+      [
+       3.34,
+       0.58
+      ]
+     ],
+     "nph": 76,
+     "dropped": [],
+     "rate": 15.4,
+     "rateFlag": false
+    },
+    "F2": {
+     "dur": 7.47,
+     "speech": 5.5,
+     "pauses": [
+      [
+       1.92,
+       0.26
+      ],
+      [
+       3.8,
+       0.36
+      ],
+      [
+       5.42,
+       0.3
+      ]
+     ],
+     "nph": 72,
+     "dropped": [],
+     "rate": 13.1,
+     "rateFlag": false
+    },
+    "F3": {
+     "dur": 5.02,
+     "speech": 3.86,
+     "pauses": [
+      [
+       2.26,
+       0.4
+      ]
+     ],
+     "nph": 57,
+     "dropped": [],
+     "rate": 14.8,
+     "rateFlag": false
+    },
+    "F4": {
+     "dur": 5.67,
+     "speech": 4,
+     "pauses": [
+      [
+       2.62,
+       0.5
+      ],
+      [
+       3.84,
+       0.28
+      ]
+     ],
+     "nph": 60,
+     "dropped": [],
+     "rate": 15,
+     "rateFlag": false
+    },
+    "F5": {
+     "dur": 9.01,
+     "speech": 5.12,
+     "pauses": [
+      [
+       0.3,
+       0.26
+      ],
+      [
+       0.94,
+       0.46
+      ],
+      [
+       2.68,
+       0.54
+      ],
+      [
+       3.92,
+       0.4
+      ],
+      [
+       4.76,
+       0.4
+      ],
+      [
+       5.56,
+       0.34
+      ],
+      [
+       6.76,
+       0.36
+      ]
+     ],
+     "nph": 70,
+     "dropped": [],
+     "rate": 13.7,
+     "rateFlag": false
+    },
+    "N1": {
+     "dur": 6.64,
+     "speech": 4.9,
+     "pauses": [
+      [
+       2.92,
+       0.44
+      ]
+     ],
+     "nph": 75,
+     "dropped": [],
+     "rate": 15.3,
+     "rateFlag": false
+    },
+    "N2": {
+     "dur": 6.82,
+     "speech": 4.58,
+     "pauses": [
+      [
+       2.56,
+       0.42
+      ],
+      [
+       3.72,
+       0.4
+      ],
+      [
+       5.44,
+       0.46
+      ]
+     ],
+     "nph": 65,
+     "dropped": [],
+     "rate": 14.2,
+     "rateFlag": false
+    },
+    "N3": {
+     "dur": 14.62,
+     "speech": 10.52,
+     "pauses": [
+      [
+       1.34,
+       0.3
+      ],
+      [
+       2.86,
+       0.38
+      ],
+      [
+       4.48,
+       0.48
+      ],
+      [
+       6.68,
+       0.5
+      ],
+      [
+       7.76,
+       0.3
+      ],
+      [
+       12,
+       0.36
+      ],
+      [
+       12.78,
+       0.38
+      ]
+     ],
+     "nph": 167,
+     "dropped": [],
+     "rate": 15.9,
+     "rateFlag": false
+    },
+    "N4": {
+     "dur": 8.08,
+     "speech": 4.32,
+     "pauses": [
+      [
+       0.7,
+       0.62
+      ],
+      [
+       2.24,
+       0.48
+      ],
+      [
+       3.48,
+       0.88
+      ],
+      [
+       5.22,
+       0.48
+      ],
+      [
+       6.44,
+       0.44
+      ]
+     ],
+     "nph": 58,
+     "dropped": [],
+     "rate": 13.4,
+     "rateFlag": false
+    },
+    "G1": {
+     "dur": 15,
+     "speech": 10.2,
+     "pauses": [
+      [
+       2.86,
+       0.44
+      ],
+      [
+       7.8,
+       0.44
+      ],
+      [
+       8.8,
+       0.36
+      ],
+      [
+       9.58,
+       0.44
+      ],
+      [
+       10.6,
+       0.32
+      ],
+      [
+       11.66,
+       0.28
+      ],
+      [
+       12.6,
+       0.54
+      ],
+      [
+       13.56,
+       0.56
+      ]
+     ],
+     "nph": 90,
+     "dropped": [],
+     "rate": 8.8,
+     "rateFlag": true
+    },
+    "G2": {
+     "dur": 12.98,
+     "speech": 8.34,
+     "pauses": [
+      [
+       0.88,
+       0.48
+      ],
+      [
+       2.26,
+       0.32
+      ],
+      [
+       3.44,
+       0.3
+      ],
+      [
+       4.64,
+       0.52
+      ],
+      [
+       6.24,
+       0.46
+      ],
+      [
+       7.6,
+       0.48
+      ],
+      [
+       9,
+       0.32
+      ],
+      [
+       10.18,
+       0.6
+      ]
+     ],
+     "nph": 121,
+     "dropped": [],
+     "rate": 14.5,
+     "rateFlag": false
+    },
+    "W1": {
+     "dur": 8.94,
+     "speech": 5.82,
+     "pauses": [
+      [
+       2.22,
+       0.5
+      ],
+      [
+       3.92,
+       0.7
+      ],
+      [
+       5.44,
+       0.54
+      ],
+      [
+       7.4,
+       0.44
+      ]
+     ],
+     "nph": 99,
+     "dropped": [],
+     "rate": 17,
+     "rateFlag": false
+    },
+    "W2": {
+     "dur": 11.28,
+     "speech": 7.94,
+     "pauses": [
+      [
+       4.66,
+       0.48
+      ],
+      [
+       5.92,
+       0.3
+      ],
+      [
+       7.12,
+       0.42
+      ],
+      [
+       8.14,
+       0.3
+      ],
+      [
+       9.2,
+       0.42
+      ]
+     ],
+     "nph": 134,
+     "dropped": [],
+     "rate": 16.9,
+     "rateFlag": false
+    },
+    "P1": {
+     "dur": 8.11,
+     "speech": 5.6,
+     "pauses": [
+      [
+       1.58,
+       0.3
+      ],
+      [
+       2.76,
+       0.4
+      ],
+      [
+       4.34,
+       0.28
+      ],
+      [
+       5.06,
+       0.32
+      ]
+     ],
+     "nph": 81,
+     "dropped": [],
+     "rate": 14.5,
+     "rateFlag": false
+    },
+    "P2": {
+     "dur": 7.19,
+     "speech": 4.66,
+     "pauses": [
+      [
+       0.46,
+       0.44
+      ],
+      [
+       1.42,
+       0.58
+      ],
+      [
+       3.42,
+       0.38
+      ]
+     ],
+     "nph": 72,
+     "dropped": [],
+     "rate": 15.5,
+     "rateFlag": false
+    },
+    "P3": {
+     "dur": 8.37,
+     "speech": 5.36,
+     "pauses": [
+      [
+       0.62,
+       0.4
+      ],
+      [
+       1.5,
+       0.34
+      ],
+      [
+       5.04,
+       0.26
+      ],
+      [
+       5.82,
+       0.3
+      ]
+     ],
+     "nph": 65,
+     "dropped": [],
+     "rate": 12.1,
+     "rateFlag": false
+    }
+   },
+   "medianRate": 14.8,
+   "asr": {
+    "pass": 38,
+    "total": 58,
+    "byLine": {
+     "F1": [
+      null,
+      true,
+      true
+     ],
+     "F2": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "F3": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "F4": [
+      true,
+      true,
+      true,
+      false
+     ],
+     "F5": [
+      true,
+      true,
+      true
+     ],
+     "N1": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "N2": [
+      false,
+      false,
+      null,
+      true,
+      false
+     ],
+     "N3": [
+      true,
+      true,
+      null,
+      true
+     ],
+     "N4": [
+      true,
+      false,
+      true,
+      true
+     ],
+     "G1": [
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true
+     ],
+     "G2": [
+      false,
+      false,
+      false,
+      false
+     ],
+     "W1": [
+      false,
+      null,
+      false,
+      true,
+      true,
+      true
+     ],
+     "W2": [
+      null,
+      null,
+      null,
+      null,
+      false,
+      false,
+      true,
+      true,
+      false,
+      null
+     ],
+     "P1": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "P2": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "P3": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    "text": {
+     "F1": "Dimitrods bound to n times the log of the house of alpha is greater than or equal to one quarter of log 2.",
+     "F2": "the modulus of z squared equals z times z-bar, and e to the i pi plus 1 equals zero.",
+     "F3": "The integral from zero to rho of two over s times the arc sine of s ds.",
+     "F4": "the sum over k of m of m sub k over lambda, and theta naught to the power 3/4.",
+     "F5": "x cubed plus x squared minus 1, its root alpha, is at least 2 to the power 1 over 4n.",
+     "N1": "F maps the integers Z to complex numbers. See F composed with G in factorial and choose K.",
+     "N2": "the limb-inth of a sub-end, the limb-sub of a sub-end, the sub of S, and S congruent to B, my P.",
+     "N3": "That is a subset of Q, which is a subset of R, which is a subset of C. For every epsilon greater than zero, there exists a delta greater than zero is not equal to B, X is approximately Y, and X is an element of S.",
+     "N4": "partial f by partial x, nabler f, the gradient of f, the norm of v, and x bar.",
+     "G1": "Elfar, Beater, Diemer, Delter, Epsilon, Zeter, Ater, Thetter, Cavor, Lander, Moo, Nu, Roman, 11, P.I., Rho, Sigma, Tau, Phi, C.I., Psi, Omega,",
+     "G2": "Capital Gamma, CFPDelter, CFPDfitter, CFPDLanter, CFPDl.11, CFPDlSignee, CFPDlFi, CFPDlSci, CFPDlOmega, and lfno.",
+     "W1": "the de-symmetrization of a blast product, a sesculinear form, a holomorphic map, a cyclotomic polynomial, and the monodromy.",
+     "W2": "The Schur-Sieges-Smithe trace problem piezotencellum numbers, the trans-phenic diameter, polarization, equidistribution, the resultant, the wrong skin, and tightmular space.",
+     "P1": "Skinsul, Zassenhaus, Dabrowalski, Dufresdeut and Chamfy, Beelu, Magnaut, Kannadjan, and Akhmed Zinnover.",
+     "P2": "Dubinin, Dimitrov, Wiestras, Chebyshev, Lajasuits, Erdos, and Turan in Ramanujan.",
+     "P3": "Crophindite, Novor, Virdal, Kronper, Maurer, Blamer, Smythe, Pritzker, Rhine, Stenkoff, and Dieff."
+    }
+   }
+  },
+  "piper-en_US-norman-medium-lex": {
+   "pass": 95,
+   "total": 95,
+   "byLine": {
+    "F1": [
+     true,
+     true,
+     true
+    ],
+    "F2": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "F3": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "F4": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "F5": [
+     true,
+     true,
+     true
+    ],
+    "N1": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "N2": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "N3": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "N4": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "G1": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "G2": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "W1": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "W2": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "P1": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "P2": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "P3": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "audio": {
+    "F1": {
+     "dur": 5.96,
+     "speech": 4.14,
+     "pauses": [
+      [
+       2.88,
+       0.48
+      ]
+     ],
+     "nph": 76,
+     "dropped": [],
+     "rate": 18.4,
+     "rateFlag": false
+    },
+    "F2": {
+     "dur": 7.67,
+     "speech": 5.12,
+     "pauses": [
+      [
+       1.92,
+       0.26
+      ],
+      [
+       3.8,
+       0.42
+      ],
+      [
+       5.32,
+       0.44
+      ]
+     ],
+     "nph": 72,
+     "dropped": [],
+     "rate": 14.1,
+     "rateFlag": false
+    },
+    "F3": {
+     "dur": 5.23,
+     "speech": 3.92,
+     "pauses": [
+      [
+       2.4,
+       0.28
+      ],
+      [
+       4,
+       0.3
+      ]
+     ],
+     "nph": 57,
+     "dropped": [],
+     "rate": 14.5,
+     "rateFlag": false
+    },
+    "F4": {
+     "dur": 5.75,
+     "speech": 3.86,
+     "pauses": [
+      [
+       1.24,
+       0.3
+      ],
+      [
+       2.86,
+       0.44
+      ]
+     ],
+     "nph": 60,
+     "dropped": [],
+     "rate": 15.5,
+     "rateFlag": false
+    },
+    "F5": {
+     "dur": 7.98,
+     "speech": 4.34,
+     "pauses": [
+      [
+       0.3,
+       0.32
+      ],
+      [
+       0.86,
+       0.36
+      ],
+      [
+       2.34,
+       0.26
+      ],
+      [
+       3.3,
+       0.4
+      ],
+      [
+       4.12,
+       0.32
+      ],
+      [
+       5.84,
+       0.4
+      ]
+     ],
+     "nph": 70,
+     "dropped": [],
+     "rate": 16.1,
+     "rateFlag": false
+    },
+    "N1": {
+     "dur": 8.13,
+     "speech": 4.34,
+     "pauses": [
+      [
+       2.94,
+       0.3
+      ],
+      [
+       3.54,
+       0.48
+      ],
+      [
+       4.64,
+       0.26
+      ],
+      [
+       5.3,
+       0.36
+      ],
+      [
+       6.54,
+       0.4
+      ]
+     ],
+     "nph": 75,
+     "dropped": [],
+     "rate": 17.3,
+     "rateFlag": false
+    },
+    "N2": {
+     "dur": 6.18,
+     "speech": 4.42,
+     "pauses": [
+      [
+       4.94,
+       0.28
+      ]
+     ],
+     "nph": 66,
+     "dropped": [],
+     "rate": 14.9,
+     "rateFlag": false
+    },
+    "N3": {
+     "dur": 14.4,
+     "speech": 10.04,
+     "pauses": [
+      [
+       1.28,
+       0.46
+      ],
+      [
+       2.96,
+       0.28
+      ],
+      [
+       4.46,
+       0.58
+      ],
+      [
+       6.74,
+       0.26
+      ],
+      [
+       8.9,
+       0.38
+      ],
+      [
+       10.48,
+       0.4
+      ],
+      [
+       12.3,
+       0.42
+      ]
+     ],
+     "nph": 168,
+     "dropped": [],
+     "rate": 16.7,
+     "rateFlag": false
+    },
+    "N4": {
+     "dur": 7.88,
+     "speech": 4.14,
+     "pauses": [
+      [
+       0.62,
+       0.96
+      ],
+      [
+       2.42,
+       0.42
+      ],
+      [
+       3.52,
+       0.56
+      ],
+      [
+       4.9,
+       0.54
+      ],
+      [
+       6.32,
+       0.4
+      ]
+     ],
+     "nph": 58,
+     "dropped": [],
+     "rate": 14,
+     "rateFlag": false
+    },
+    "G1": {
+     "dur": 13.95,
+     "speech": 8.6,
+     "pauses": [
+      [
+       0.94,
+       0.26
+      ],
+      [
+       6.72,
+       0.56
+      ],
+      [
+       7.8,
+       0.42
+      ],
+      [
+       8.58,
+       0.3
+      ],
+      [
+       10.36,
+       0.44
+      ],
+      [
+       11.48,
+       0.52
+      ],
+      [
+       12.36,
+       0.7
+      ]
+     ],
+     "nph": 84,
+     "dropped": [],
+     "rate": 9.8,
+     "rateFlag": true
+    },
+    "G2": {
+     "dur": 11.39,
+     "speech": 7.3,
+     "pauses": [
+      [
+       0.86,
+       0.5
+      ],
+      [
+       5.08,
+       0.28
+      ],
+      [
+       6.18,
+       0.52
+      ],
+      [
+       7.6,
+       0.38
+      ],
+      [
+       8.9,
+       0.44
+      ]
+     ],
+     "nph": 113,
+     "dropped": [],
+     "rate": 15.5,
+     "rateFlag": false
+    },
+    "W1": {
+     "dur": 8.52,
+     "speech": 5.52,
+     "pauses": [
+      [
+       2.1,
+       0.6
+      ],
+      [
+       3.8,
+       0.46
+      ],
+      [
+       5.08,
+       0.42
+      ],
+      [
+       6.9,
+       0.48
+      ]
+     ],
+     "nph": 98,
+     "dropped": [],
+     "rate": 17.8,
+     "rateFlag": false
+    },
+    "W2": {
+     "dur": 11.6,
+     "speech": 7.76,
+     "pauses": [
+      [
+       1.74,
+       0.32
+      ],
+      [
+       5.02,
+       0.56
+      ],
+      [
+       6.32,
+       0.44
+      ],
+      [
+       7.7,
+       0.34
+      ],
+      [
+       8.6,
+       0.4
+      ]
+     ],
+     "nph": 137,
+     "dropped": [],
+     "rate": 17.7,
+     "rateFlag": false
+    },
+    "P1": {
+     "dur": 8.88,
+     "speech": 5.52,
+     "pauses": [
+      [
+       0.6,
+       0.36
+      ],
+      [
+       1.74,
+       0.36
+      ],
+      [
+       2.88,
+       0.36
+      ],
+      [
+       5.46,
+       0.32
+      ],
+      [
+       6.18,
+       0.6
+      ]
+     ],
+     "nph": 82,
+     "dropped": [],
+     "rate": 14.9,
+     "rateFlag": false
+    },
+    "P2": {
+     "dur": 7.69,
+     "speech": 4.56,
+     "pauses": [
+      [
+       0.56,
+       0.3
+      ],
+      [
+       1.32,
+       0.38
+      ],
+      [
+       2.42,
+       0.48
+      ],
+      [
+       3.4,
+       0.76
+      ],
+      [
+       4.98,
+       0.4
+      ]
+     ],
+     "nph": 69,
+     "dropped": [],
+     "rate": 15.1,
+     "rateFlag": false
+    },
+    "P3": {
+     "dur": 9.14,
+     "speech": 4.58,
+     "pauses": [
+      [
+       0.62,
+       0.56
+      ],
+      [
+       1.64,
+       0.38
+      ],
+      [
+       2.98,
+       0.38
+      ],
+      [
+       4.46,
+       0.72
+      ],
+      [
+       5.58,
+       0.42
+      ],
+      [
+       6.48,
+       0.26
+      ],
+      [
+       7.84,
+       0.38
+      ]
+     ],
+     "nph": 63,
+     "dropped": [],
+     "rate": 13.8,
+     "rateFlag": false
+    }
+   },
+   "medianRate": 15.5,
+   "asr": {
+    "pass": 38,
+    "total": 58,
+    "byLine": {
+     "F1": [
+      null,
+      true,
+      true
+     ],
+     "F2": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "F3": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "F4": [
+      false,
+      true,
+      true,
+      false
+     ],
+     "F5": [
+      true,
+      true,
+      true
+     ],
+     "N1": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "N2": [
+      false,
+      true,
+      null,
+      true,
+      false
+     ],
+     "N3": [
+      true,
+      true,
+      null,
+      true
+     ],
+     "N4": [
+      true,
+      false,
+      true,
+      true
+     ],
+     "G1": [
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      true,
+      true,
+      true,
+      false,
+      false,
+      true
+     ],
+     "G2": [
+      false,
+      false,
+      false,
+      false
+     ],
+     "W1": [
+      false,
+      null,
+      false,
+      false,
+      true,
+      true
+     ],
+     "W2": [
+      null,
+      null,
+      null,
+      null,
+      true,
+      true,
+      true,
+      true,
+      false,
+      null
+     ],
+     "P1": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "P2": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "P3": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    "text": {
+     "F1": "Dimitris bound n times the log of the house of alpha is greater than or equal to one quarter of log two.",
+     "F2": "The modulus of z squared equals z times z-bar and e to the i pi plus 1 equals 0.",
+     "F3": "The integral from 0 to rho of 2 over s times the arc sine of s, ds.",
+     "F4": "the sum over K of M sub K overlander and theta naught to the power three harps.",
+     "F5": "x cubed plus x squared minus 1, its root alpha, is at least 2 to the power 1 over 4n.",
+     "N1": "F maps the integers said to the complex numbers C, F composed with G, N factorial, and choose K.",
+     "N2": "The limp inf of a sub N, the limp sup of a sub N, the sup of S, and A is congruent to B, my P.",
+     "N3": "Z is a subset of Q, which is a subset of R, which is a subset of C. For every epsilon greater than zero, there exists a delta greater than zero. A is not equal to B, X is approximately Y, and X is an element of S.",
+     "N4": "partial f. By partial x, now we're f, the gradient of f, the norm of e, and x bar.",
+     "G1": "Elver Beater D'Amer Delta Epsilon Zeter Ater Theater Caper Lander Nu Zai P.I. Rho Sigma Tau Phi C.A.I. Zai Omega",
+     "G2": "Tiappetal Gemmer, Siappetal Dultur, Siappetal Thitter, Siappetal Lander, Siappetal Xai, Siappetal Signet, Siappetal Phi, Siappetal Psi, Siappetal Omega and Olaf Knoll.",
+     "W1": "the desymatization of a Blarsher product, a sesculinear form, a homomorphic map, a cyclotomic polynomial, and the monodromy.",
+     "W2": "The sure-as-eagle-smith trace problem, piezo and Salem numbers, the transfinite diameter, polarization, equidistribution, the resultant, the bronze skin, and tightmular space.",
+     "P1": "Schinsel, Sasanhaus, Dobrovolsky, Dufresne Moore and Schomphe, Beelu, Minnott, Knoergen and Art Medzernover.",
+     "P2": "Dubinin, Dimitrov, Vyastras, Chedeshev, Wojirzević, Erdőž and Turun and Mormontin.",
+     "P3": "Grodin Deek, Nerder, Girdel Kromiker, Mahler Lemar, Smith, Pritzker, Wren, Stankoff, and Vyeth."
+    }
+   }
+  }
+ },
+ "baselines": {
+  "espeak-en-us": {
+   "pass": 58,
+   "total": 95,
+   "byLine": {
+    "F1": [
+     false,
+     true,
+     true
+    ],
+    "F2": [
+     false,
+     true,
+     false,
+     true
+    ],
+    "F3": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "F4": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "F5": [
+     true,
+     true,
+     true
+    ],
+    "N1": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "N2": [
+     true,
+     false,
+     false,
+     true,
+     true
+    ],
+    "N3": [
+     true,
+     true,
+     false,
+     true
+    ],
+    "N4": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "G1": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "G2": [
+     true,
+     true,
+     false,
+     true
+    ],
+    "W1": [
+     true,
+     false,
+     false,
+     false,
+     true,
+     false
+    ],
+    "W2": [
+     false,
+     false,
+     true,
+     false,
+     true,
+     false,
+     true,
+     true,
+     false,
+     true
+    ],
+    "P1": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "P2": [
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     false
+    ],
+    "P3": [
+     false,
+     false,
+     true,
+     false,
+     true,
+     true,
+     true,
+     true,
+     false,
+     false,
+     true
+    ]
+   }
+  },
+  "espeak-en-gb": {
+   "pass": 61,
+   "total": 95,
+   "byLine": {
+    "F1": [
+     false,
+     true,
+     true
+    ],
+    "F2": [
+     true,
+     true,
+     false,
+     true
+    ],
+    "F3": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "F4": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "F5": [
+     true,
+     true,
+     true
+    ],
+    "N1": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "N2": [
+     true,
+     false,
+     false,
+     true,
+     true
+    ],
+    "N3": [
+     true,
+     true,
+     false,
+     true
+    ],
+    "N4": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "G1": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "G2": [
+     true,
+     true,
+     false,
+     true
+    ],
+    "W1": [
+     true,
+     false,
+     false,
+     true,
+     true,
+     false
+    ],
+    "W2": [
+     false,
+     false,
+     true,
+     false,
+     true,
+     false,
+     true,
+     true,
+     false,
+     true
+    ],
+    "P1": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "P2": [
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     false
+    ],
+    "P3": [
+     false,
+     false,
+     true,
+     false,
+     true,
+     true,
+     true,
+     true,
+     false,
+     true,
+     true
+    ]
+   }
+  },
+  "lex-en-us": {
+   "pass": 95,
+   "total": 95,
+   "byLine": {
+    "F1": [
+     true,
+     true,
+     true
+    ],
+    "F2": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "F3": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "F4": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "F5": [
+     true,
+     true,
+     true
+    ],
+    "N1": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "N2": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "N3": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "N4": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "G1": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "G2": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "W1": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "W2": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "P1": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "P2": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "P3": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  },
+  "lex-en-gb": {
+   "pass": 95,
+   "total": 95,
+   "byLine": {
+    "F1": [
+     true,
+     true,
+     true
+    ],
+    "F2": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "F3": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "F4": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "F5": [
+     true,
+     true,
+     true
+    ],
+    "N1": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "N2": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "N3": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "N4": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "G1": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "G2": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "W1": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "W2": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "P1": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "P2": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "P3": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  }
+ }
+}

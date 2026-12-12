@@ -1,0 +1,121 @@
+{
+ "n": 4,
+ "leaves": 21,
+ "cyclotomic_only": 15,
+ "noncyclotomic_factors": 3,
+ "boyd_value": [
+  1.5247025799298517,
+  1.524702579929852
+ ],
+ "min_house_pow_deg_n": [
+  1.9635530389888245,
+  1.9635530389888247
+ ],
+ "min_house_deg_n": [
+  1.1837518185582039,
+  1.183751818558204
+ ],
+ "argmin_deg_n": [
+  1,
+  -1,
+  0,
+  0,
+  1
+ ],
+ "any_below_boyd": [],
+ "undecided": [],
+ "boyd_family_found": [
+  [
+   -1,
+   0,
+   1,
+   1
+  ]
+ ],
+ "factors": [
+  {
+   "deg": 3,
+   "coeffs_low_to_high": [
+    -1,
+    0,
+    1,
+    1
+   ],
+   "house": [
+    1.150963925257758,
+    1.1509639252577581
+   ],
+   "house_pow_deg": [
+    1.5247025799298517,
+    1.524702579929852
+   ],
+   "boyd_family": true,
+   "below_boyd": false,
+   "certified_above_boyd": false,
+   "from_leaf": [
+    1,
+    0,
+    -1,
+    -1,
+    1
+   ]
+  },
+  {
+   "deg": 4,
+   "coeffs_low_to_high": [
+    1,
+    -1,
+    0,
+    0,
+    1
+   ],
+   "house": [
+    1.1837518185582039,
+    1.183751818558204
+   ],
+   "house_pow_deg": [
+    1.9635530389888245,
+    1.9635530389888247
+   ],
+   "boyd_family": false,
+   "below_boyd": false,
+   "certified_above_boyd": true,
+   "from_leaf": [
+    1,
+    0,
+    0,
+    -1,
+    1
+   ]
+  },
+  {
+   "deg": 4,
+   "coeffs_low_to_high": [
+    1,
+    0,
+    0,
+    -1,
+    1
+   ],
+   "house": [
+    1.1837518185582039,
+    1.183751818558204
+   ],
+   "house_pow_deg": [
+    1.9635530389888245,
+    1.9635530389888247
+   ],
+   "boyd_family": false,
+   "below_boyd": false,
+   "certified_above_boyd": true,
+   "from_leaf": [
+    1,
+    1,
+    0,
+    0,
+    1
+   ]
+  }
+ ],
+ "seconds": 0.01
+}

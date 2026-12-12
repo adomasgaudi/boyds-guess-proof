@@ -1,0 +1,245 @@
+{
+ "_note": "Spoken text for the chalk (brown-paper) video. 'say' goes to Kokoro af_heart via tts.mjs (lexicon + inline [text](/ipa/) overrides); 'cap' is a short label for the storyboard and checks. Every claim is sourced in CHECK.md.",
+ "scenes": [
+  {
+   "id": "s01",
+   "lines": [
+    {
+     "cap": "x^2 - 2",
+     "say": "Here's a polynomial. x squared, minus two."
+    },
+    {
+     "cap": "roots ±√2",
+     "say": "Its roots are root two, and minus root two. The bigger one, in size, is about one point four one."
+    },
+    {
+     "cap": "house",
+     "say": "The size of the biggest root has a lovely name. It's called the house."
+    },
+    {
+     "cap": "x^2-x-1",
+     "say": "Another one. x squared, minus x, minus one. Its roots are the golden ratio, one point six one eight, and minus nought point six one eight. House: one point six one eight."
+    },
+    {
+     "cap": "x^3-1",
+     "say": "And x cubed, minus one. All three roots sit exactly on the unit circle. The house is exactly one."
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "lines": [
+    {
+     "cap": "Kronecker",
+     "say": "That's no accident. Kronecker proved that if a polynomial with whole-number coefficients, and leading coefficient one, has all its roots on or inside the unit circle, and zero isn't one of them, then every root is a root of unity."
+    },
+    {
+     "cap": "how much bigger",
+     "say": "So for any other root, apart from zero, the house is strictly bigger than one. The puzzle is: how much bigger?"
+    },
+    {
+     "cap": "x^n - 2",
+     "say": "It can be very close. Take x to the n, minus two. The house is the [n-th](/ˈɛnθ/) root of two. For large n, that's barely above one."
+    },
+    {
+     "cap": "n log house",
+     "say": "So the fair measure multiplies by the degree: n, times the log of the house. For x to the n, minus two, that's log two, about nought point six nine, whatever n is."
+    },
+    {
+     "cap": "Lehmer",
+     "say": "Here's a famous one, Lehmer's polynomial, degree ten. House: one point one seven six. n, times log house: about one point six two."
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "lines": [
+    {
+     "cap": "SZ 1965",
+     "say": "In nineteen sixty-five, Schinzel and Zassenhaus conjectured that this number never drops to zero. There's a fixed floor, the same for every degree."
+    },
+    {
+     "cap": "Dimitrov 2019",
+     "say": "Dimitrov proved it in twenty nineteen. His floor is one quarter of log two. About nought point one seven three."
+    },
+    {
+     "cap": "2^(1/4n)",
+     "say": "Put another way: the house is at least two, to the power one over four n."
+    },
+    {
+     "cap": "why a quarter",
+     "say": "So where does that quarter come from? That's the fun bit. It comes from a hedgehog."
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "lines": [
+    {
+     "cap": "conjugates",
+     "say": "Take your number, alpha, and all its conjugates: the n roots of its polynomial."
+    },
+    {
+     "cap": "squares, fourth powers",
+     "say": "Square every one of them. And raise every one of them to the fourth power."
+    },
+    {
+     "cap": "spikes",
+     "say": "Now draw a spike from zero to every square, and a spike from zero to every fourth power. Two n spikes. That's the hedgehog."
+    },
+    {
+     "cap": "series",
+     "say": "From these, Dimitrov builds a power series: the square root of P two, times P four. A congruence, modulo four, makes its coefficients whole numbers. And it's well defined everywhere off the hedgehog."
+    },
+    {
+     "cap": "small hedgehog -> root of unity",
+     "say": "A classical criterion then says: if the hedgehog is small, meaning its capacity is below one, the series must be rational. Chase that through, and alpha has to be a root of unity."
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "lines": [
+    {
+     "cap": "capacity",
+     "say": "Capacity measures how big a set looks from far away. A single straight segment of length L has capacity: one quarter of L."
+    },
+    {
+     "cap": "Dubinin",
+     "say": "And Dubinin proved: a hedgehog with N spikes, none longer than L, has capacity at most L, divided by the [N-th](/ˈɛnθ/) root of four. The worst case is the regular star."
+    },
+    {
+     "cap": "R^4 spikes",
+     "say": "In Dimitrov's hedgehog, write R for the house. Every spike is at most R to the fourth long, and there are two n of them."
+    },
+    {
+     "cap": "threshold",
+     "say": "So the capacity is at most R to the fourth, divided by the two [n-th](/ˈɛnθ/) root of four. That's below one exactly when R is below two, to the power one over four n. There's the quarter."
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "lines": [
+    {
+     "cap": "half are short",
+     "say": "But look at the hedgehog again. Half the spikes go to the squares. Those are at most R squared long, not R to the fourth."
+    },
+    {
+     "cap": "full price",
+     "say": "Dubinin's bound charges every spike at the longest length. It pays full price for the short ones."
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "lines": [
+    {
+     "cap": "Conjecture A",
+     "say": "So here's the conjecture. Call it Conjecture [A](/ˈeɪ/). Take n spikes of length at most [a](/ˈeɪ/), and n spikes of length at most b, pointing in any directions you like."
+    },
+    {
+     "cap": "formula",
+     "say": "Then the capacity, to the power n, is at most: [a](/ˈeɪ/) to the n, plus b to the n, all over four."
+    },
+    {
+     "cap": "alternating star",
+     "say": "And it's exact for the alternating star: long, short, long, short. Raise everything to the [n-th](/ˈɛnθ/) power, and the long spikes fold onto the positive axis, the short ones onto the negative axis."
+    },
+    {
+     "cap": "segment",
+     "say": "You get one segment, from minus b to the n, up to [a](/ˈeɪ/) to the n. Its length is [a](/ˈeɪ/) to the n, plus b to the n. Its capacity is a quarter of that. Exactly the formula."
+    },
+    {
+     "cap": "question",
+     "say": "The question is whether any other arrangement can do better."
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "lines": [
+    {
+     "cap": "search",
+     "say": "Now throw a computer at it. An exact capacity solver, with up to six long and six short spikes: every order of long and short up to four of each, and samples for five and six."
+    },
+    {
+     "cap": "worst ratio",
+     "say": "Nothing beat the formula. The worst ratio found was one, plus about seven parts in ten trillion. That's rounding error."
+    },
+    {
+     "cap": "not a proof",
+     "say": "But a computer search is not a proof."
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "lines": [
+    {
+     "cap": "plug in",
+     "say": "Suppose it's true. Put [a](/ˈeɪ/) equal to R to the fourth, b equal to R squared, and call R to the two n, t."
+    },
+    {
+     "cap": "t^2+t<4",
+     "say": "The condition becomes: t squared, plus t, all over four, less than one. So: t squared, plus t, less than four."
+    },
+    {
+     "cap": "solve",
+     "say": "Solve the quadratic. t is less than: root seventeen, minus one, over two. About one point five six."
+    },
+    {
+     "cap": "0.2228",
+     "say": "And the floor becomes one half of the log of that. Nought point two two two eight, instead of nought point one seven three. Up almost twenty-nine percent."
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "lines": [
+    {
+     "cap": "is it known",
+     "say": "So, is it known?"
+    },
+    {
+     "cap": "Exercise 4.4(7)",
+     "say": "Dubinin's own book, from twenty fourteen, has Exercise four point four, part seven. Translated, it contains exactly the four-spike case. Two long spikes, two short ones: is the alternating cross the biggest?"
+    },
+    {
+     "cap": "no answer",
+     "say": "It's posed as a question. No answer, no hint, no reference. And no published answer has turned up since."
+    },
+    {
+     "cap": "open",
+     "say": "So the simplest case is an open exercise in the standard book. And the general case, as far as the literature shows, is open too."
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "lines": [
+    {
+     "cap": "preprints",
+     "say": "And a twist. In November twenty twenty-six, two preprints together pushed the floor to one half of log two, about nought point three four seven, using linear algebra and heights. No hedgehogs at all."
+    },
+    {
+     "cap": "unrefereed",
+     "say": "They aren't refereed yet. If they hold, the constant has moved on without the hedgehog."
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "lines": [
+    {
+     "cap": "Dubinin's question",
+     "say": "But Dubinin's question hasn't moved. Two long spikes, two short spikes, any directions. Is the alternating cross the biggest?"
+    },
+    {
+     "cap": "close",
+     "say": "The computer says yes. But no proof is known. It's still a conjecture."
+    }
+   ]
+  }
+ ]
+}

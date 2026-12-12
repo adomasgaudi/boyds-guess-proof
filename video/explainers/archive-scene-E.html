@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Explainer threads (render page, 4:5)</title>
+<link href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;600&display=block" rel="stylesheet">
+<style>html,body{margin:0;background:#101216}canvas{display:block}</style></head>
+<body><canvas id="c" width="1080" height="1350"></canvas>
+<img id="roots" src="../research/roots.png" style="display:none"><img id="rd1" src="cloud/roots-d1.png" style="display:none"><img id="rd2" src="cloud/roots-d2.png" style="display:none"><img id="rd3" src="cloud/roots-d3.png" style="display:none"><img id="rd4" src="cloud/roots-d4.png" style="display:none"><img id="rd5" src="cloud/roots-d5.png" style="display:none"><img id="rd6" src="cloud/roots-d6.png" style="display:none"><img id="rd7" src="cloud/roots-d7.png" style="display:none"><img id="rd8" src="cloud/roots-d8.png" style="display:none"><img id="rd9" src="cloud/roots-d9.png" style="display:none"><img id="rd10" src="cloud/roots-d10.png" style="display:none">
+<script src="data/video-data.js"></script>
+<script>
+// 4:5 vertical (LinkedIn feed). Stateless: draw(t) paints frame t from scratch from window.VD (data/pack.js) and the narration timeline.
+const W = 1080, H = 1350;
+const C = { bg:"#101216", ink:"#efece6", mute:"#a09b92", faint:"#3a3f47", them:"#b4d8f0", ours:"#fc9c90", you:"#ffd166", me:"#8ff0c8", hl:"#cfc48a", plane:"#0b0d10" };
+const SERIF = '"STIX Two Text", Cambria, Georgia, serif', SANS = 'Inter, "Segoe UI", sans-serif';
+const cv = document.getElementById("c"), g = cv.getContext("2d");
+const VD = window.VD, F = VD.F;
+let SC = {}, ORDER = [], TOTAL = 0, T = 0, A = 1, CAPS = [], SELF = null;
+
+// ---------- helpers ----------
+const clamp = (x) => Math.max(0, Math.min(1, x));
+const ease = (x) => { x = clamp(x); return x < 0.5 ? 2 * x * x : 1 - (-2 * x + 2) ** 2 / 2; };
+const fade = (t, t0, d = 0.6) => ease((t - t0) / d);
+const L = (s, i) => SC[s].l[i], E = (s, i) => SC[s].e[i];
+const lerp = (a, b, k) => a + (b - a) * k;
+function txt(s, x, y, o = {}) {
+  const a = (o.a ?? 1) * A; if (a <= 0.003) return 0;
+  g.save(); g.globalAlpha = a; g.fillStyle = o.color || C.ink;
+  g.font = `${o.italic ? "italic " : ""}${o.weight || 400} ${o.size || 44}px ${o.font || SERIF}`;
+  g.textAlign = o.align || "left"; g.textBaseline = "alphabetic";
+  g.fillText(s, x, y + (o.rise === false ? 0 : (1 - (o.a ?? 1)) * 12)); const w = g.measureText(s).width; g.restore(); return w;
+}
+function wrapLines(s, maxW, size, font = SERIF, weight = 400) {
+  g.save(); g.font = `${weight} ${size}px ${font}`; const out = []; let line = "";
+  for (const w of s.split(" ")) { const t = line ? line + " " + w : w; if (g.measureText(t).width > maxW && line) { out.push(line); line = w; } else line = t; }
+  out.push(line); g.restore(); return out;
+}
+function para(s, x, y, maxW, o = {}) { const size = o.size || 44, lh = size * (o.lh || 1.22);
+  wrapLines(s, maxW, size, o.font, o.weight).forEach((ln, i) => txt(ln, x, y + i * lh, o)); }
+function rect(x, y, w, h, o = {}) { const a = (o.a ?? 1) * A; if (a <= 0.003) return; g.save(); g.globalAlpha = a; g.beginPath(); g.roundRect(x, y, w, h, o.r ?? 6);
+  if (o.fill) { g.fillStyle = o.fill; g.fill(); } if (o.color) { g.strokeStyle = o.color; g.lineWidth = o.lw || 2; if (o.dash) g.setLineDash(o.dash); g.stroke(); } g.restore(); }
+function line(x1, y1, x2, y2, o = {}) { const a = (o.a ?? 1) * A; if (a <= 0.003) return; g.save(); g.globalAlpha = a; g.strokeStyle = o.color || C.ink; g.lineWidth = o.lw || 2;
+  if (o.dash) g.setLineDash(o.dash); g.beginPath(); g.moveTo(x1, y1); g.lineTo(lerp(x1, x2, o.p ?? 1), lerp(y1, y2, o.p ?? 1)); g.stroke(); g.restore(); }
+function dot(x, y, r, col, a = 1) { a *= A; if (a <= 0.003) return; g.save(); g.globalAlpha = a; g.fillStyle = col; g.beginPath(); g.arc(x, y, r, 0, 7); g.fill(); g.restore(); }
+function kicker(s, a = 1) { txt(s, 60, 96, { size: 38, font: SANS, color: C.mute, a, rise: false }); }
+const nf = (x, d = 1) => (+x).toFixed(d);
+
+// ---------- the loom: one thread per video ----------
+const ROWS = VD.rows.map((r, i) => ({ ...r, i }));
+const rng = (s) => () => ((s = Math.imul(s ^ (s >>> 15), 2246822507) ^ Math.imul(s ^ (s >>> 13), 3266489909)) >>> 0) / 4294967296;
+const shuffled = (() => { const r = rng(11), a = ROWS.map((_, i) => i); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; })();
+const rankBy = (f) => ROWS.map((_, i) => i).sort((p, q) => f(ROWS[q]) - f(ROWS[p]));
+const ORD = { shuffle: shuffled, you: rankBy(r => r.youR), me: rankBy(r => r.meR) };
+const posOf = (ord) => { const p = []; ord.forEach((ri, k) => p[ri] = k); return p; };
+const POS = { shuffle: posOf(ORD.shuffle), you: posOf(ORD.you), me: posOf(ORD.me) };
+const LX0 = 110, LX1 = 1030, LY0 = 296, ROWH = 15;
+const maxFog = ROWS.map(r => Math.max(...r.fog));
+// state: {from, to, k} ordering blend; layers: you/me alpha; chips: group colour alpha
+function loom(st) {
+  const n = ROWS.length, bw = (LX1 - LX0) / 150, extra = st.selfRow ?? 0;
+  ROWS.forEach((r, i) => {
+    const y = LY0 + (extra * 1.6 + lerp(POS[st.from][i], POS[st.to][i], ease(st.k ?? 1))) * ROWH;
+    const isO = r.g === "ours", hi = st.highlight && st.highlight(r);
+    const dim = st.dimOurs ? (isO ? 1 : 0.35) : 1;
+    // thread, spun in from the left during the intro (st.spin 0..1, staggered by row)
+    const sp = st.spin === undefined ? 1 : clamp(st.spin * 1.6 - (i % 7) * 0.06 - Math.floor(i / 7) * 0.02);
+    const nb = Math.floor(150 * ease(sp));
+    line(LX0, y, LX0 + (LX1 - LX0) * ease(sp), y, { color: C.faint, lw: 1.2, a: 0.9 * (st.a ?? 1) });
+    // word grain: one capsule per bin, height and brightness by local word density
+    g.save(); g.globalAlpha = A * (st.a ?? 1) * dim;
+    for (let b = 0; b < nb; b++) { const v = Math.sqrt(r.fog[b] / maxFog[i]), h = 2 + 8 * v, c = Math.round(70 + 150 * v);
+      g.fillStyle = `rgb(${c},${c - 4},${c - 12})`; g.fillRect(LX0 + b * bw, y - h / 2, Math.max(1, bw - 1.8), h); }
+    g.restore();
+    // sparks
+    // spark brightness = rate in that stretch (matches per word), so long and short videos compare fairly
+    const spark = (arr, col, a) => { if (a <= 0.003) return; g.save(); g.fillStyle = col; g.shadowColor = col; g.shadowBlur = 6;
+      for (let b = 0; b < 150; b++) if (arr[b] && r.fog[b]) { const rate = arr[b] / r.fog[b]; g.globalAlpha = A * a * Math.min(1, 0.25 + rate / 0.04);
+        g.fillRect(LX0 + b * bw, y - 6, Math.max(2, bw - 1.2), 12); } g.restore(); };
+    spark(r.you, C.you, (st.you ?? 0) * (st.a ?? 1));
+    spark(r.me, C.me, (st.me ?? 0) * (st.a ?? 1));
+    // group chip
+    const ca = (st.chips ?? 0) * (st.a ?? 1);
+    rect(LX0 - 34, y - 7, 18, 14, { fill: isO ? C.ours : C.them, a: ca, r: 3 });
+    rect(LX0 - 34, y - 7, 18, 14, { fill: "#5a5f68", a: (1 - (st.chips ?? 0)) * (st.a ?? 1) * 0.7, r: 3 });
+    if (hi) { rect(LX0 - 44, y - 11, LX1 - LX0 + 54, 22, { color: C.hl, lw: 2, a: hi * (st.a ?? 1), r: 4 }); }
+  });
+  return { y: (k) => LY0 + (extra * 1.6 + k) * ROWH };
+}
+
+// ---------- this video's own thread ----------
+function buildSelf(tl, nar) {
+  const you = new Array(150).fill(0), me = new Array(150).fill(0), fog = new Array(150).fill(0);
+  const RY = /^(you|your|you're|you've|you'll|you'd|yourself|yours)$/, RM = /^(i|i'm|i've|i'll|i'd|me|my|we|we're|we've|we'll|us|our|let's)$/;
+  const lines = nar.scenes.flatMap(s => s.lines);
+  tl.lines.forEach((l, i) => { const ws = lines[i].text.split(/\s+/);
+    ws.forEach((w, j) => { const t = l.start + (l.end - l.start) * j / ws.length, b = Math.min(149, Math.floor(t / tl.total * 150));
+      const lw = w.toLowerCase().replace(/’/g, "'").replace(/^[^a-z']+|[^a-z']+$/g, ""); fog[b]++; if (RY.test(lw)) you[b]++; if (RM.test(lw)) me[b]++; }); });
+  return { you, me, fog, nYou: you.reduce((a, b) => a + b, 0), nMe: me.reduce((a, b) => a + b, 0), words: fog.reduce((a, b) => a + b, 0) };
+}
+function selfRow(y, a, prog) {
+  if (!SELF || a <= 0.003) return; const bw = (LX1 - LX0) / 150, mf = Math.max(...SELF.fog);
+  line(LX0, y, lerp(LX0, LX1, prog), y, { color: C.hl, lw: 2, a });
+  g.save(); g.globalAlpha = A * a * 0.7; g.fillStyle = "#efece6";
+  for (let b = 0; b < 150 * prog; b++) { const h = 2 + 9 * Math.sqrt(SELF.fog[b] / mf); g.fillRect(LX0 + b * bw, y - h / 2, Math.max(1, bw - 1.6), h); } g.restore();
+  for (const [arr, col] of [[SELF.you, C.you], [SELF.me, C.me]]) { g.save(); g.globalAlpha = A * a; g.fillStyle = col; g.shadowColor = col; g.shadowBlur = 14;
+    for (let b = 0; b < 150 * prog; b++) if (arr[b]) { const h = Math.min(30, 14 + 6 * arr[b]); g.fillRect(LX0 + b * bw, y - h / 2, Math.max(3, bw - 1), h); } g.restore(); }
+}
+
+// ---------- scenes ----------
+const ROOTS_BY_DEG = [2, 14, 68, 284, 1094, 4010, 14216, 49208, 167306, 560966]; // cloud/counts.json
+function hiLine(words, x, y, size, maxW) { // draw a sentence word by word, colouring you / I-we / contractions
+  const RY = /^(you|your|you're)$/i, RM = /^(i|we|we're|we've|i'm|let's|our|us|me|my)$/i, RC = /\w'(re|s|ll|ve|m|d)$|n't$/i;
+  g.save(); g.font = `${size}px ${SERIF}`; let xx = x, yy = y; const sp = g.measureText(" ").width;
+  for (const w of words.split(" ")) { const core = w.replace(/[^A-Za-z']/g, ""), ww = g.measureText(w).width;
+    if (xx + ww > x + maxW) { xx = x; yy += size * 1.25; }
+    const col = RY.test(core) ? C.you : RM.test(core) ? C.me : RC.test(core) ? C.hl : C.ink;
+    g.restore(); txt(w, xx, yy, { size, color: col, weight: col === C.ink ? 400 : 600, rise: false }); g.save(); g.font = `${size}px ${SERIF}`; xx += ww + sp; }
+  g.restore(); return yy;
+}
+function legend(l1, l2, col, a) { if (a <= 0) return;
+  txt(l1, 60, 222, { size: 36, font: SANS, color: C.mute, a, rise: false });
+  g.save(); g.globalAlpha = A * a; g.fillStyle = col; g.shadowColor = col; g.shadowBlur = 6; g.fillRect(62, 240, 8, 24); g.restore();
+  txt(l2, 84, 262, { size: 36, font: SANS, color: col, a, rise: false }); }
+const SCENES = {
+ hook(t) {
+  const k0 = 1;
+  loom({ from: "shuffle", to: "shuffle", a: k0, me: fade(t, L("hook", 0) + 0.2, 0.8), spin: clamp((t - L("hook", 0) + 2.2) / 3.5) });
+  txt(`${F.nOu} of these ${F.nOu + F.nCh} maths explainers`, 60, 96, { size: 52, weight: 600, rise: false });
+  txt("were drafted by an AI. Which ones?", 60, 156, { size: 52, weight: 600, color: C.ours, rise: false });
+  legend("each line: one video’s script, start → end", "bright mark: one kind of word", C.me, fade(t, L("hook", 0) + 1.5));
+ },
+ tells(t) {
+  loom({ from: "shuffle", to: "shuffle", a: 0.35, me: 0.4 });
+  const sa = fade(t, L("tells", 0) + 0.3);
+  rect(80, 380, 920, 400, { fill: "rgba(16,18,22,.95)", color: C.hl, lw: 2, a: sa, r: 12 });
+  txt("Not the usual “AI tells”", W / 2, 470, { size: 52, weight: 600, align: "center", a: sa });
+  txt(nf(F.M[7].ou, 0), 260, 640, { size: 150, weight: 600, color: C.ours, align: "center", a: sa }); txt("ours", 260, 700, { size: 44, font: SANS, color: C.ours, align: "center", a: sa });
+  txt(nf(F.M[7].ch, 0), 820, 640, { size: 150, weight: 600, color: C.them, align: "center", a: sa }); txt("channels", 820, 700, { size: 44, font: SANS, color: C.them, align: "center", a: sa });
+  txt("≈", W / 2, 620, { size: 110, color: C.hl, align: "center", a: sa });
+  txt("per 100 sentences · 15 punctuated channel transcripts", W / 2, 760, { size: 32, font: SANS, color: C.mute, align: "center", a: sa });
+ },
+ you(t) {
+  const sortK = fade(t, L("you", 1) + 0.3, 2.2), chips = fade(t, L("you", 1)), scHi = fade(t, L("you", 2) + 0.6);
+  loom({ from: "shuffle", to: "you", k: sortK, you: fade(t, L("you", 0) + 3, 1.4), chips, highlight: (r) => r.g === "sc" ? scHi : 0 });
+  kicker("Highlighted: every “you”, “your”, “you’re”");
+  if (chips > 0 && scHi < 1) { txt(`channels ${nf(F.youCh, 0)}`, 60, 180, { size: 52, weight: 600, color: C.them, a: chips * (1 - scHi) });
+    txt(`ours ${nf(F.youOu, 0)}`, 440, 180, { size: 52, weight: 600, color: C.ours, a: chips * (1 - scHi) });
+    txt("per 1,000 words", 1020, 180, { size: 38, font: SANS, color: C.mute, align: "right", a: chips * (1 - scHi) }); }
+  if (scHi > 0) { txt("ScienceClic: almost no “you”", 60, 180, { size: 46, weight: 600, color: C.hl, a: scHi });
+    txt(`its 4 videos score ${F.sc.map(x => nf(x[1], 2)).join(" · ")}`, 60, 225, { size: 36, font: SANS, color: C.mute, a: scHi }); }
+ },
+ me(t) {
+  const sortK = fade(t, L("me", 0) + 3.5, 2.2);
+  const lo = loom({ from: "you", to: "me", k: sortK, you: 1 - fade(t, L("me", 0) + 0.5), me: fade(t, L("me", 0) + 1.2, 1.4), chips: 1 });
+  kicker("Highlighted: every “I”, “we”, “let’s”, “our”");
+  const sa = fade(t, L("me", 0) + 6.5);
+  txt(`channels ${nf(F.meCh, 0)}`, 60, 180, { size: 52, weight: 600, color: C.them, a: fade(t, L("me", 0) + 2) });
+  txt(`ours ${nf(F.meOu, 0)}`, 440, 180, { size: 52, weight: 600, color: C.ours, a: fade(t, L("me", 0) + 2) });
+  txt("per 1,000 words", 1020, 180, { size: 38, font: SANS, color: C.mute, align: "right", a: fade(t, L("me", 0) + 2) });
+  if (sa > 0) { const yb = lo.y(F.nCh) - ROWH / 2;
+    line(LX0 - 50, yb, LX1, yb, { color: C.hl, lw: 3, a: sa, p: ease((t - L("me", 0) - 6.5) / 0.8) });
+    const CH = { ver: "Veritasium", vs: "Vsauce", np: "Numberphile", pbs: "PBS Space Time", mp: "MinutePhysics", "3b": "3Blue1Brown", rb: "Richard Behiel", sc: "ScienceClic", ours: "ours" };
+    const o = ORD.me, tag = [[o[F.nCh - 1], `lowest channel: ${nf(F.meChMin, 0)}`], [o[F.nCh], `highest of ours: ${nf(F.meOuMax, 0)}`]];
+    tag.forEach(([ri, why], j) => { const r = ROWS[ri], y = lo.y(POS.me[ri]) + (j ? 26 : -26), s = `${why} · ${r.g === "ours" ? "" : CH[r.g] + ", "}${r.title.replace(/ - Numberphile$/, "").replace(/ \(video[^)]*\)/, "").slice(0, 26)}`;
+      g.save(); g.font = `600 30px ${SANS}`; const w = g.measureText(s).width; g.restore(); const a2 = sa * fade(t, L("me", 0) + 7 + j * 0.4);
+      rect(LX1 - w - 24, y - 22, w + 20, 44, { fill: "rgba(16,18,22,.94)", color: r.g === "ours" ? C.ours : C.them, lw: 1.5, a: a2, r: 6 });
+      txt(s, LX1 - 14, y + 10, { size: 30, font: SANS, weight: 600, align: "right", color: r.g === "ours" ? C.ours : C.them, a: a2, rise: false }); }); }
+ },
+ pair(t) {
+  kicker("One line each, as written");
+  const a1 = fade(t, L("pair", 0) + 0.8), a2 = fade(t, L("pair", 1) + 0.2);
+  rect(50, 140, 980, 390, { fill: C.plane, color: C.them, lw: 2, r: 12, a: a1 });
+  txt("Veritasium, the Collatz problem, 0:23", 90, 205, { size: 38, font: SANS, color: C.them, a: a1 });
+  if (a1 > 0) { A *= a1; hiLine("“Pick a number, any number. … Okay, we’re gonna apply two rules.”", 90, 300, 60, 900); A /= a1; }
+  txt("a viewer, then a “we”", 90, 500, { size: 40, font: SANS, weight: 600, color: C.me, a: fade(t, L("pair", 0) + 4.5) });
+  rect(50, 560, 980, 360, { fill: C.plane, color: C.ours, lw: 2, r: 12, a: a2 });
+  txt("Ours, Boyd’s guess (deck), slide 2", 90, 625, { size: 38, font: SANS, color: C.ours, a: a2 });
+  if (a2 > 0) { A *= a2; hiLine("“Solutions of one equation move as a team.”", 90, 720, 60, 900); A /= a2; }
+  txt("nobody in it", 90, 890, { size: 40, font: SANS, weight: 600, color: C.ours, a: fade(t, L("pair", 1) + 2.5) });
+ },
+ cloud(t) {
+  const t0 = L("cloud", 0), dk = 6 + clamp((t - t0 - 0.3) / 3.2) * 3, d0 = Math.floor(dk), fr = dk - d0, s = 860 * (1 + 0.04 * clamp((t - t0) / 18)), cx = W / 2, cy = 540;
+  const im0 = document.getElementById("rd" + (d0 + 1)), im1 = document.getElementById("rd" + Math.min(10, d0 + 2));
+  g.save(); g.globalAlpha = A; g.drawImage(im0, cx - s / 2, cy - s / 2, s, s); if (d0 < 9) { g.globalAlpha = A * fr; g.drawImage(im1, cx - s / 2, cy - s / 2, s, s); } g.restore();
+  const d = Math.min(10, d0 + 1);
+  kicker("One of ours: “How hard do the roots push back?”");
+  txt(`degree ≤ ${d}: ${ROOTS_BY_DEG[d - 1].toLocaleString("en-US")} roots`, 60, 170, { size: 44, weight: 600, color: C.hl, rise: false });
+  txt("monic polynomials, other coefficients −1, 0 or 1", 60, 215, { size: 34, font: SANS, color: C.mute });
+  const b = fade(t, t0 + 5.5);
+  txt(`pictures ${nf(F.hedge.vm, 1)}`, 60, 900, { size: 56, weight: 600, color: C.me, a: b });
+  txt(`= MinutePhysics’ best`, 60, 944, { size: 34, font: SANS, color: C.mute, a: b });
+  const c = fade(t, L("cloud", 1));
+  txt(`whole video ${nf(F.hedge.o, 2)}`, W - 60, 900, { size: 56, weight: 600, color: C.ours, align: "right", a: c });
+  txt("out of 5", W - 60, 944, { size: 34, font: SANS, color: C.mute, align: "right", a: c });
+ },
+ score(t) {
+  kicker("Overall score: mean of 20 criteria, 0 to 5");
+  const X = (v) => 80 + (v - 0.75) / 3.75 * 920, Y0 = 760, R = 15;
+  line(60, Y0, 1020, Y0, { color: C.mute, lw: 2 });
+  for (let v = 1; v <= 4.5; v += 0.5) { line(X(v), Y0, X(v), Y0 + 14, { color: C.mute }); if (v % 1 === 0) txt(String(v), X(v), Y0 + 62, { size: 42, font: SANS, color: C.mute, align: "center", rise: false }); }
+  const pts = VD.rows.map(r => ({ r, x: X(r.o) })).sort((a, b) => a.x - b.x), placed = [];
+  pts.forEach(p => { let lv = 0; while (placed.some(q => Math.abs(q.x - p.x) < 2 * R + 2 && q.lv === lv)) lv++; p.lv = lv; placed.push(p); });
+  pts.forEach((p, i) => { const y = Y0 - R - 6 - p.lv * (2 * R + 3), a = fade(t, L("score", 0) + 0.2 + i * 0.04, 0.4);
+    if (p.r.kind === "deck") { g.save(); g.globalAlpha = A * a; g.fillStyle = C.ours; g.beginPath(); g.moveTo(p.x, y - R); g.lineTo(p.x + R, y); g.lineTo(p.x, y + R); g.lineTo(p.x - R, y); g.fill(); g.restore(); }
+    else dot(p.x, y, R, p.r.g === "ours" ? C.ours : C.them, a); });
+  txt("● video   ◆ narrated deck", 1020, 300, { size: 34, font: SANS, color: C.mute, align: "right", a: fade(t, L("score", 0) + 1) });
+  const ma = fade(t, L("score", 0) + 5);
+  [[F.mOu, C.ours, "ours", "right", -12], [F.mCh, C.them, "channels", "left", 12]].forEach(([m, col, lab, al, dx]) => { line(X(m), Y0 - 330, X(m), Y0, { color: col, lw: 3, dash: [8, 8], a: ma });
+    txt(`${lab}: median ${nf(m, 2)}`, al === "left" ? 1020 : X(m) + dx, Y0 - 350 - (al === "left" ? 50 : 0), { size: 38, font: SANS, weight: 600, color: col, align: al === "left" ? "right" : al, a: ma }); });
+  const ga = fade(t, L("score", 0) + 7.5);
+  line(X(F.mOu), Y0 - 300, X(F.mCh), Y0 - 300, { color: C.hl, lw: 4, a: ga, p: ease((t - L("score", 0) - 7.5) / 0.8) });
+  txt(`gap ${nf(F.mCh - F.mOu, 1)}`, (X(F.mOu) + X(F.mCh)) / 2, Y0 - 312, { size: 40, weight: 600, color: C.hl, align: "center", a: ga });
+  const l2 = pts.find(p => p.r.id === "lehmer"), ra = SC.score.l.length > 1 ? fade(t, L("score", 1) + 1) : 0;
+  if (l2 && F.remake && ra > 0) { const y2 = Y0 - R - 6 - l2.lv * (2 * R + 3), x3 = X(F.remake.o), k = ease((t - L("score", 1) - 1) / 2.6);
+    let lv3 = 0; while (placed.some(q => Math.abs(q.x - x3) < 2 * R + 2 && q.lv === lv3)) lv3++; const y3 = Y0 - R - 6 - lv3 * (2 * R + 3);
+    const cx = (l2.x + x3) / 2, cy = Y0 - 520, bz = (u) => [(1 - u) ** 2 * l2.x + 2 * (1 - u) * u * cx + u * u * x3, (1 - u) ** 2 * y2 + 2 * (1 - u) * u * cy + u * u * y3];
+    g.save(); g.globalAlpha = A * ra; g.strokeStyle = C.you; g.lineWidth = 4; g.setLineDash([10, 8]); g.beginPath(); g.moveTo(l2.x, y2);
+    for (let u = 0; u <= k; u += 0.02) { const [x, y] = bz(u); g.lineTo(x, y); } g.stroke(); g.restore();
+    const [xd, yd] = bz(k); dot(xd, yd, R + 3, C.you, ra);
+    txt(`rebuilt: ${nf(F.lehmer2, 2)} → ${nf(F.remake.o, 2)}`, 60, 900, { size: 46, weight: 600, color: C.you, a: ra });
+    txt("different AI reviewer", 60, 944, { size: 34, font: SANS, color: C.mute, a: ra }); }
+  const sa2 = SC.score.l.length > 2 ? fade(t, L("score", 2) + 0.5) : 0;
+  if (sa2 > 0) { rect(600, 858, 420, 100, { fill: "rgba(16,18,22,.94)", color: C.you, lw: 2, a: sa2, r: 8 });
+    txt(`“you”: ${nf(F.remake.you0, 1)} → ${nf(F.remake.you, 0)} per 1,000`, 620, 898, { size: 34, font: SANS, weight: 600, color: C.you, a: sa2 });
+    txt(`“I/we” still ${nf(F.remake.me, 0)} (channels ${nf(F.meCh, 0)})`, 620, 940, { size: 30, font: SANS, color: C.me, a: sa2 }); }
+  txt("scored by one AI rater, from transcripts and stills:", 60, 190, { size: 38, font: SANS, color: C.ink, a: fade(t, L("score", 0) + 0.5) });
+  txt("read a one-point difference as noise", 60, 240, { size: 38, font: SANS, color: C.ink, a: fade(t, L("score", 0) + 0.5) });
+ },
+ self(t) {
+  loom({ from: "me", to: "me", k: 1, me: 0.55, you: 0.55, chips: 1, selfRow: fade(t, L("self", 0) + 0.5, 1.2), a: 1 - 0.6 * fade(t, L("self", 1) - 0.2) });
+  const ya = fade(t, L("self", 0) + 1);
+  txt("this video", LX0, LY0 - 24, { size: 36, font: SANS, weight: 600, color: C.hl, a: ya });
+  selfRow(LY0 + 4, ya, clamp((t - L("self", 0) - 1) / 3));
+  kicker("One more thread: this script");
+  if (SELF) { txt(`“you” ${Math.round(SELF.nYou / SELF.words * 1000)}`, 60, 170, { size: 56, weight: 600, color: C.you, a: ya });
+    txt(`ours used to: ${nf(F.youOu, 0)}`, 380, 170, { size: 44, font: SANS, color: C.ours, a: fade(t, L("self", 0) + 4) });
+    txt("per 1,000", 1020, 170, { size: 36, font: SANS, color: C.mute, align: "right", a: ya }); }
+  const fa = fade(t, L("self", 1) - 0.2);
+  if (fa > 0) { g.save(); g.globalAlpha = A * fa * 0.85; g.fillStyle = C.bg; g.fillRect(0, 420, W, 330); g.restore();
+    txt("And that’s you.", W / 2, 620, { size: 110, align: "center", weight: 600, color: C.you, a: fa }); }
+ },
+ end(t) {
+  const a = fade(t, SC.end.start);
+  txt("And that’s you.", W / 2, 520, { size: 110, align: "center", weight: 600, color: C.you });
+  txt("Method, data and sources: in the post", W / 2, 680, { size: 40, font: SANS, color: C.mute, align: "center", a });
+ }
+};
+
+// ---------- captions (burned in: most feeds play muted) ----------
+function buildCaps(tl, nar) {
+  const lines = nar.scenes.flatMap(s => s.lines), out = [];
+  tl.lines.forEach((l, i) => { const text = lines[i].text, phrases = text.match(/[^,.:?!]+[,.:?!]*\s*/g) || [text], chunks = []; let cur = "";
+    g.save(); g.font = `600 46px ${SANS}`;
+    const ph2 = []; for (const p of phrases) { if (wrapLines(p.trim(), 960, 46, SANS, 600).length <= 2) { ph2.push(p); continue; } const ws = p.trim().split(" "), h = Math.ceil(ws.length / 2); ph2.push(ws.slice(0, h).join(" ") + " ", ws.slice(h).join(" ") + " "); }
+    for (const p of ph2) { const tst = (cur + p).trim(); if (cur && (wrapLines(tst, 960, 46, SANS, 600).length > 2)) { chunks.push(cur.trim()); cur = p; } else cur += p; }
+    if (cur.trim()) chunks.push(cur.trim()); g.restore();
+    if (l.words && l.words.length) { // word-timed: each chunk starts at its first word
+      let wi = 0; chunks.forEach((c, k) => { const n = c.split(/\s+/).length, s0 = l.words[Math.min(wi, l.words.length - 1)].start;
+        wi += n; const e0 = k === chunks.length - 1 ? l.end : l.words[Math.min(wi, l.words.length - 1)].start; out.push({ s: s0, e: e0, c }); }); return; }
+    const tot = chunks.reduce((a, c) => a + c.length, 0); let t0 = l.start;
+    chunks.forEach(c => { const d = (l.end - l.start) * c.length / tot; out.push({ s: t0, e: t0 + d, c }); t0 += d; }); });
+  return out;
+}
+function caption(t) {
+  const c = CAPS.find(x => t >= x.s - 0.05 && t < x.e + 0.25); if (!c) return;
+  const ls = wrapLines(c.c, 960, 46, SANS, 600), y0 = 1020;
+  g.save(); g.fillStyle = "rgba(16,18,22,.88)"; g.fillRect(0, y0 - 52, W, ls.length * 58 + 70); g.restore();
+  ls.forEach((ln, i) => txt(ln, W / 2, y0 + i * 58, { size: 46, font: SANS, weight: 600, align: "center", rise: false }));
+}
+function draw(t) {
+  T = t; g.globalAlpha = 1; g.fillStyle = C.bg; g.fillRect(0, 0, W, H);
+  ORDER.forEach((id, i) => { const sc = SC[id], next = ORDER[i + 1] ? SC[ORDER[i + 1]].start : Infinity;
+    if (t < sc.start - 0.01 || t > next + 0.5) return;
+    A = (i === 0 ? 1 : fade(t, sc.start, 0.45)) * (1 - clamp((t - next + 0.05) / 0.45));
+    if (A > 0.003) SCENES[id](t); });
+  A = 1; caption(t);
+}
+window.build = (D) => { const tl = D.timeline; SC = {}; ORDER = tl.scenes.map(s => s.id);
+  tl.scenes.forEach(s => SC[s.id] = { start: s.start, l: [], e: [] }); tl.lines.forEach(l => { SC[l.scene].l.push(l.start); SC[l.scene].e.push(l.end); });
+  TOTAL = tl.total; CAPS = buildCaps(tl, D.narration); SELF = buildSelf(tl, D.narration);
+  return { scenes: ORDER.length, self: { you: SELF.nYou, me: SELF.nMe, words: SELF.words }, F }; };
+window.seek = (t) => { draw(t); return true; };
+window.frame = (t, q) => { draw(t); return cv.toDataURL("image/jpeg", q || 0.92); };
+</script></body></html>

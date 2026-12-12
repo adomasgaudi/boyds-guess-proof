@@ -1,0 +1,7 @@
+roots
+guess
+sz
+computers
+twothirds
+smythre
+next

@@ -1,0 +1,30 @@
+<!-- @dsCard group="Functions" height=300 subtitle="Name, axes, then the curve drawn left to right, then one plain-words claim about its shape" -->
+<div class="mv-stage" id="s">
+  <svg viewBox="0 0 960 540" role="img" aria-label="Graph of one over the natural logarithm of n, drawn left to right">
+    <text id="name" x="150" y="270" text-anchor="middle" font-size="30" class="mv-chalk mv-hide"><tspan class="mv-i">f</tspan>(<tspan class="mv-i mv-in">n</tspan>) = 1 / ln <tspan class="mv-i mv-in">n</tspan></text>
+    <g id="ax" class="mv-hide">
+      <rect x="290" y="60" width="600" height="380" rx="2" class="mv-panel"/>
+      <path d="M290 250H890M290 155H890M290 345H890M440 60V440M590 60V440M740 60V440" class="mv-grid"/>
+      <line x1="290" y1="440" x2="890" y2="440" class="mv-axis"/><line x1="290" y1="60" x2="290" y2="440" class="mv-axis"/>
+      <text x="280" y="66" text-anchor="end" font-size="13" class="mv-chalk2">1</text><text x="280" y="444" text-anchor="end" font-size="13" class="mv-chalk2">0</text>
+      <text x="890" y="462" text-anchor="end" font-size="13" class="mv-chalk2">10⁶</text>
+      <text x="590" y="480" text-anchor="middle" font-size="18" class="mv-i mv-in">n</text>
+    </g>
+    <path id="curve" class="mv-curve" style="stroke:var(--var-input)" d=""/>
+    <g id="span" class="mv-hide"><rect x="440" y="360" width="450" height="80" fill="var(--highlight)" opacity=".12"/>
+      <text x="665" y="345" text-anchor="middle" font-size="18" class="mv-chalk">Changes slowly when <tspan class="mv-i mv-in">n</tspan> is large</text></g>
+    <text x="24" y="520" font-size="13" class="mv-chalk2" style="font-family:var(--font-mono)">ref 09:44–10:16 · a graph appears only to justify one step (here: drop C)</text>
+  </svg>
+</div>
+<script>
+  var M = window.MathsVideo, s = document.getElementById('s'), c = document.getElementById('curve'), W = M.ms('t-write-term',700);
+  var d = '', N = 1e6; for (var i = 0; i <= 300; i++) { var n = 2 + Math.pow(i/300, 2) * (N-2); var y = 1/Math.log(n); d += (i?'L':'M') + (290 + 600*n/N).toFixed(1) + ' ' + (440 - 380*Math.min(y,1.0)).toFixed(1); }
+  c.setAttribute('d', d); var len = c.getTotalLength();
+  function reset(){ c.style.transition='none'; c.style.strokeDasharray=len; c.style.strokeDashoffset=len; M.hide('#name,#ax,#span'); }
+  M.timeline(s, [
+    [300, function(){ M.show('#name'); }],
+    [W*2, function(){ M.show('#ax'); }],
+    [W*2, function(){ c.getBoundingClientRect(); c.style.transition='stroke-dashoffset '+M.ms('t-draw-curve',2400)+'ms ease-in-out'; c.style.strokeDashoffset=0; }],
+    [M.ms('t-draw-curve',2400)+M.ms('beat',600), function(){ M.show('#span'); }]
+  ], reset);
+</script>

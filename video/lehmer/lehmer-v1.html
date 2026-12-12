@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Lehmer's question (render page)</title>
+<link href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,600;1,400&display=block" rel="stylesheet">
+<style>html,body{margin:0;background:#222}canvas{display:block}</style></head>
+<body><canvas id="c" width="1920" height="1080"></canvas>
+<script>
+// Board style from "System - style - Maths Video" (deck/maths-video-system/project/tokens.json, board theme).
+// Stateless: draw(t) paints the frame at time t from scratch, so any frame can be rendered alone.
+const C = { board:"#222222", plane:"#11171d", chalk:"#ece9e2", chalk2:"#a9a59c", axis:"#8c8a84", grid:"#30363d",
+  input:"#b4d8f0", inside:"#d8b4f0", on:"#7ee07e", out:"#fc9c90", offset:"#d8cc90", index:"#e48ce8",
+  house:"#5cc8c0", hl:"#cfc48a", main:"#24e4e4", err:"#e07c22", region:"#0b4a06", no:"#f0a050" };
+const FONT = '"STIX Two Text", Cambria, "Times New Roman", serif';
+const cv = document.getElementById("c"), g = cv.getContext("2d");
+const W = 1920, H = 1080;
+let SC = {}, ORDER = [], TOTAL = 0;
+
+// ---------- maths ----------
+const cm = (a, b) => [a[0]*b[0]-a[1]*b[1], a[0]*b[1]+a[1]*b[0]];
+const cdiv = (a, b) => { const d = b[0]*b[0]+b[1]*b[1]; return [(a[0]*b[0]+a[1]*b[1])/d, (a[1]*b[0]-a[0]*b[1])/d]; };
+const cabs = (a) => Math.hypot(a[0], a[1]);
+function roots(co) { // co: high -> low, monic assumed after normalising
+  const n = co.length - 1, a = co.map(x => x / co[0]);
+  let z = Array.from({length: n}, (_, k) => { const r = 1.1, th = 2*Math.PI*k/n + 0.4; return [r*Math.cos(th), r*Math.sin(th)]; });
+  const ev = (x) => a.reduce((acc, c) => { const m = cm(acc, x); return [m[0]+c, m[1]]; }, [0, 0]);
+  for (let it = 0; it < 800; it++) {
+    z = z.map((zi, i) => { let d = [1, 0]; z.forEach((zj, j) => { if (j !== i) d = cm(d, [zi[0]-zj[0], zi[1]-zj[1]]); });
+      const q = cdiv(ev(zi), d); return [zi[0]-q[0], zi[1]-q[1]]; });
+  }
+  return z;
+}
+const mahler = (co) => Math.abs(co[0]) * roots(co).reduce((p, z) => p * Math.max(1, cabs(z)), 1);
+const LEHMER = [1, 1, 0, -1, -1, -1, -1, -1, 0, 1, 1];
+const RL = roots(LEHMER), ML = mahler(LEHMER);
+const RPLASTIC = roots([1, 0, -1, -1]);
+const R12 = Array.from({length: 12}, (_, k) => [Math.cos(2*Math.PI*k/12), Math.sin(2*Math.PI*k/12)]);
+const RA = roots([1, -3, 1]), RB = roots([1, 0, -2]);
+window.FACTS = { lehmerM: ML, lehmerRoots: RL.map(z => [+z[0].toFixed(6), +z[1].toFixed(6), +cabs(z).toFixed(6)]),
+  plastic: Math.max(...RPLASTIC.map(cabs)), mA: mahler([1, -3, 1]), mB: mahler([1, 0, -2]),
+  onCircle: RL.filter(z => Math.abs(cabs(z) - 1) < 1e-6).length };
+
+// ---------- timing helpers ----------
+const clamp = (x) => Math.max(0, Math.min(1, x));
+const ease = (x) => { x = clamp(x); return x < 0.5 ? 2*x*x : 1 - (-2*x+2)**2/2; };
+const fade = (t, t0, d = 0.7) => ease((t - t0) / d);
+let T = 0, A = 1; // current time and scene alpha
+const L = (s, i) => SC[s].l[i], E = (s, i) => SC[s].e[i];
+
+// ---------- drawing helpers ----------
+function txt(s, x, y, o = {}) {
+  const a = (o.a ?? 1) * A; if (a <= 0.003) return 0;
+  g.save(); g.globalAlpha = a; g.fillStyle = o.color || C.chalk;
+  g.font = `${o.italic ? "italic " : ""}${o.bold ? "600 " : ""}${o.size || 34}px ${FONT}`;
+  g.textAlign = o.align || "left"; g.textBaseline = o.base || "alphabetic";
+  const rise = o.rise === false ? 0 : (1 - (o.a ?? 1)) * 10;
+  g.fillText(s, x, y + rise); const w = g.measureText(s).width; g.restore(); return w;
+}
+function wrap(s, x, y, maxW, o = {}) { // simple word wrap
+  g.save(); g.font = `${o.italic ? "italic " : ""}${o.size || 34}px ${FONT}`;
+  const words = s.split(" "); let line = "", yy = y; const lh = (o.size || 34) * (o.lh || 1.3);
+  const lines = []; for (const w of words) { const tst = line ? line + " " + w : w; if (g.measureText(tst).width > maxW && line) { lines.push(line); line = w; } else line = tst; }
+  lines.push(line); g.restore(); lines.forEach((ln) => { txt(ln, x, yy, o); yy += lh; }); return yy;
+}
+// write a sequence of terms one after another starting at t0 (F5)
+function terms(parts, x, y, t0, step, o = {}) {
+  let xx = x; g.save(); g.font = `${o.size || 40}px ${FONT}`;
+  parts.forEach((p, i) => { const s = typeof p === "string" ? p : p[0], col = typeof p === "string" ? o.color : p[1];
+    txt(s, xx, y, { ...o, color: col, a: (o.a ?? 1) * fade(T, t0 + i * step, 0.45) }); xx += g.measureText(s).width; });
+  g.restore(); return xx;
+}
+function box(x, y, w, h, o = {}) {
+  const a = (o.a ?? 1) * A; if (a <= 0.003) return;
+  g.save(); g.globalAlpha = a; g.beginPath(); g.roundRect(x, y, w, h, o.r ?? 8);
+  if (o.fill) { g.fillStyle = o.fill; g.fill(); }
+  if (o.stroke !== false) { g.strokeStyle = o.color || C.hl; g.lineWidth = o.lw || 3; if (o.dash) g.setLineDash(o.dash); g.stroke(); }
+  g.restore();
+}
+function tag(s, x, y, o = {}) { // honesty tag
+  g.save(); g.font = `600 24px ${FONT}`; const w = g.measureText(s).width; g.restore();
+  box(x, y - 30, w + 28, 42, { a: o.a, color: o.color || C.chalk2, lw: 2, r: 6, fill: "rgba(0,0,0,.25)" });
+  txt(s, x + 14, y, { size: 24, bold: true, color: o.color || C.chalk2, a: o.a, rise: false });
+}
+function line(x1, y1, x2, y2, o = {}) {
+  const a = (o.a ?? 1) * A; if (a <= 0.003) return; const p = o.p ?? 1;
+  g.save(); g.globalAlpha = a; g.strokeStyle = o.color || C.chalk; g.lineWidth = o.lw || 3; if (o.dash) g.setLineDash(o.dash);
+  g.beginPath(); g.moveTo(x1, y1); g.lineTo(x1 + (x2 - x1) * p, y1 + (y2 - y1) * p); g.stroke(); g.restore();
+}
+function dot(x, y, r, color, a = 1, glow = 0) {
+  a *= A; if (a <= 0.003) return; g.save(); g.globalAlpha = a; g.fillStyle = color;
+  if (glow) { g.shadowColor = color; g.shadowBlur = glow; }
+  g.beginPath(); g.arc(x, y, r, 0, 2*Math.PI); g.fill(); g.restore();
+}
+function circle(x, y, r, o = {}) {
+  const a = (o.a ?? 1) * A; if (a <= 0.003) return; g.save(); g.globalAlpha = a; g.strokeStyle = o.color || C.axis; g.lineWidth = o.lw || 3;
+  if (o.dash) g.setLineDash(o.dash); g.beginPath(); g.arc(x, y, r, -Math.PI/2, -Math.PI/2 + 2*Math.PI*(o.p ?? 1)); g.stroke(); g.restore();
+}
+// complex-plane panel (F12): returns mapping
+function plane(cx, cy, u, half, o = {}) {
+  const a = o.a ?? 1, x0 = cx - half, y0 = cy - half, s = 2 * half;
+  box(x0, y0, s, s, { a, fill: C.plane, color: C.chalk2, lw: 1.5, r: 2 });
+  if (A * a > 0.003) {
+    g.save(); g.globalAlpha = A * a; g.beginPath(); g.rect(x0, y0, s, s); g.clip(); g.strokeStyle = C.grid; g.lineWidth = 1;
+    for (let k = -8; k <= 8; k++) { const d = k * u * 0.5; if (Math.abs(d) > half) continue;
+      g.beginPath(); g.moveTo(cx + d, y0); g.lineTo(cx + d, y0 + s); g.stroke(); g.beginPath(); g.moveTo(x0, cy + d); g.lineTo(x0 + s, cy + d); g.stroke(); }
+    g.restore();
+  }
+  line(x0, cy, x0 + s, cy, { color: C.axis, lw: 1.5, a }); line(cx, y0, cx, y0 + s, { color: C.axis, lw: 1.5, a });
+  circle(cx, cy, u, { color: C.chalk2, lw: 2.5, a: a * (o.circleA ?? 1), p: o.circleP ?? 1 });
+  if (o.label !== false) txt("unit circle", cx + u * 0.72 + 8, cy - u * 0.72 - 8, { size: 22, color: C.chalk2, a: a * (o.circleA ?? 1) });
+  txt("Re", x0 + s - 40, cy - 10, { size: 20, color: C.axis, a, italic: true }); txt("Im", cx + 8, y0 + 26, { size: 20, color: C.axis, a, italic: true });
+  return (z) => [cx + z[0] * u, cy - z[1] * u];
+}
+const rootColor = (z) => { const r = cabs(z); return Math.abs(r - 1) < 1e-5 ? C.on : r > 1 ? C.out : C.inside; };
+function plotRoots(map, rs, t0, step = 0.12, o = {}) {
+  rs.forEach((z, i) => { const [x, y] = map(z); const a = (o.a ?? 1) * fade(T, t0 + i * step, 0.4);
+    const col = o.color || rootColor(z); dot(x, y, o.r || 11, col, a * (o.dim && cabs(z) < 1 - 1e-5 ? 0.35 : 1), o.glow && cabs(z) > 1 + 1e-5 ? o.glow : 0); });
+}
+function heading(s) { txt(s, 64, 70, { size: 26, color: C.chalk2, a: 1, rise: false }); }
+// graph panel: x in [xa,xb] (maybe log10), y in [ya,yb]
+function graph(x0, y0, w, h, xa, xb, ya, yb) {
+  return { X: (x) => x0 + (x - xa) / (xb - xa) * w, Y: (y) => y0 + h - (y - ya) / (yb - ya) * h, x0, y0, w, h };
+}
+function curve(G, f, xa, xb, o = {}) {
+  const a = (o.a ?? 1) * A; if (a <= 0.003) return; const p = o.p ?? 1; const N = 300;
+  g.save(); g.globalAlpha = a; g.strokeStyle = o.color || C.chalk; g.lineWidth = o.lw || 4; if (o.dash) g.setLineDash(o.dash);
+  g.beginPath(); g.rect(G.x0, G.y0 - 4, G.w, G.h + 8); g.clip(); g.beginPath();
+  for (let i = 0; i <= N * p; i++) { const x = xa + (xb - xa) * i / N, X = G.X(x), Y = G.Y(f(x)); i ? g.lineTo(X, Y) : g.moveTo(X, Y); }
+  g.stroke(); g.restore();
+}
+function questionCard(s, s2, a) { // QuestionHook (S1): centred, nothing else
+  g.save(); g.globalAlpha = A * a; g.fillStyle = "rgba(10,12,16,.82)"; g.fillRect(0, 0, W, H); g.restore();
+  wrap(s, W / 2, 470, 1400, { size: 60, align: "center", a, lh: 1.25 });
+  if (s2) txt(s2, W / 2, 700, { size: 32, color: C.chalk2, align: "center", a, italic: true });
+}
+
+// ---------- scenes ----------
+const SCENES = {
+ s01(t) {
+  const m = plane(1180, 560, 300, 420, { a: fade(t, L("s01", 0) + 0.2) * (1 - 0.75 * fade(t, L("s01", 1) - 0.3)) });
+  plotRoots(m, RL, L("s01", 0) + 0.8, 0.25, { a: 1 - 0.75 * fade(t, L("s01", 1) - 0.3), glow: 18 });
+  txt("Lehmer's question", 64, 200, { size: 56, a: fade(t, L("s01", 0) + 0.3) * (1 - fade(t, L("s01", 1) - 0.3)) });
+  txt("A narrated explainer", 64, 250, { size: 28, color: C.chalk2, a: fade(t, L("s01", 0) + 0.6) * (1 - fade(t, L("s01", 1) - 0.3)) });
+  const q = fade(t, L("s01", 1)) ;
+  if (q > 0) questionCard("How close to 1 can the Mahler measure of an integer polynomial get, without being exactly 1?", "Asked by D. H. Lehmer in 1933. Still open.", q);
+ },
+ s02(t) {
+  heading("Measuring a polynomial");
+  const s = "s02", sw = fade(t, L(s, 4), 0.9); // switch to x^2 - 2
+  const m = plane(1400, 560, 150, 420, { a: fade(t, L(s, 0)) });
+  // first polynomial
+  const a1 = 1 - sw;
+  terms([["P", C.input], "(", ["x", C.input], ") = ", ["x", C.input], "² − 3", ["x", C.input], " + 1"], 64, 190, L(s, 0) + 0.2, 0.25, { size: 52, a: a1 });
+  plotRoots(m, RA, L(s, 0) + 1.6, 0.3, { a: a1, dim: fade(t, L(s, 1)) > 0.5 });
+  const big = RA.find(z => cabs(z) > 1), small = RA.find(z => cabs(z) < 1);
+  const [bx, by] = m(big), [sx, sy] = m(small), [ox, oy] = m([0, 0]);
+  line(ox, oy, bx, by, { color: C.out, lw: 5, p: fade(t, L(s, 1) + 3.5, 1.2), a: a1 });
+  txt("ignored", sx - 30, sy + 50, { size: 24, color: C.inside, a: a1 * fade(t, L(s, 1) + 1.0) });
+  txt("|α| = 2.618…", bx - 80, by - 34, { size: 28, color: C.out, a: a1 * fade(t, L(s, 1) + 4.5) });
+  // formula (EquationBuild)
+  terms([["M", C.offset], "(", ["P", C.input], ") = |", ["a", C.chalk], "ₙ| · ∏ max(1, |", ["αᵢ", C.out], "|)"], 64, 330, L(s, 1) + 4.0, 0.3, { size: 50 });
+  txt("leading coefficient", 230, 375, { size: 22, color: C.chalk2, a: fade(t, L(s, 1) + 6.0) });
+  txt("product over all roots αᵢ", 470, 375, { size: 22, color: C.chalk2, a: fade(t, L(s, 1) + 6.5) });
+  // name card (HistoryCard)
+  const hn = fade(t, L(s, 2));
+  box(64, 420, 760, 150, { a: hn, color: C.chalk2, lw: 1.5, fill: "rgba(255,255,255,.03)" });
+  txt("Mahler measure", 90, 470, { size: 40, color: C.offset, a: hn });
+  txt("Kurt Mahler (1903–1988) used it in 1962 to compare polynomials' sizes.", 90, 510, { size: 24, color: C.chalk2, a: hn });
+  txt("“measure”: Latin mensura, from metiri, to measure out.", 90, 545, { size: 22, color: C.chalk2, a: hn, italic: true });
+  // examples
+  txt("M(x² − 3x + 1) = 2.618… = φ²", 64, 660, { size: 46, color: C.offset, a: fade(t, L(s, 3) + 0.5) });
+  if (fade(t, L(s, 3) + 0.5) > 0 && sw < 1) box(52, 618, 650, 62, { a: fade(t, L(s, 3) + 1, 0.4) * (1 - sw) });
+  terms([["P", C.input], "(", ["x", C.input], ") = ", ["x", C.input], "² − 2"], 64, 190, L(s, 4) + 0.3, 0.2, { size: 52, a: sw });
+  plotRoots(m, RB, L(s, 4) + 0.8, 0.3, { a: sw });
+  RB.forEach((z, i) => { const [x, y] = m(z); line(ox, oy, x, y, { color: C.out, lw: 5, p: fade(t, L(s, 4) + 1.6 + i * 0.5, 0.8), a: sw });
+    txt("√2", x - 20, y - 26, { size: 28, color: C.out, a: sw * fade(t, L(s, 4) + 2.2 + i * 0.5) }); });
+  txt("M(x² − 2) = √2 · √2 = 2", 64, 750, { size: 46, color: C.offset, a: fade(t, L(s, 4) + 2.6) });
+  // floor
+  const fl = fade(t, L(s, 5));
+  txt("each factor  max(1, |αᵢ|) ≥ 1", 64, 860, { size: 38, a: fl });
+  txt("so  M(P) ≥ 1 : the floor", 64, 920, { size: 44, color: C.hl, a: fade(t, L(s, 5) + 2.2) });
+  box(52, 878, 520, 62, { a: fade(t, L(s, 5) + 3, 0.4) });
+ },
+ s03(t) {
+  heading("A walk around the circle");
+  const s = "s03";
+  const m = plane(430, 560, 110, 330, { a: fade(t, L(s, 0)) });
+  plotRoots(m, RA, L(s, 0) + 0.5, 0.3);
+  txt("P(x) = x² − 3x + 1", 120, 180, { size: 40, color: C.input, a: fade(t, L(s, 0) + 0.3) });
+  const G = graph(900, 300, 900, 480, 0, 2 * Math.PI, -0.2, 1.8);
+  const ga = fade(t, L(s, 1));
+  box(G.x0, G.y0, G.w, G.h, { a: ga, fill: C.plane, color: C.chalk2, lw: 1.5, r: 2 });
+  line(G.x0, G.Y(0), G.x0 + G.w, G.Y(0), { color: C.axis, lw: 1.5, a: ga });
+  ["0", "π", "2π"].forEach((s2, i) => txt(s2, G.X(i * Math.PI), G.y0 + G.h + 34, { size: 24, color: C.axis, align: "center", a: ga }));
+  [0, 1].forEach((v) => txt(String(v), G.x0 - 14, G.Y(v) + 8, { size: 22, color: C.axis, align: "right", a: ga }));
+  txt("θ", G.x0 + G.w + 18, G.Y(0) + 8, { size: 28, color: C.param || C.out, italic: true, a: ga });
+  txt("log |P(e^(iθ))|", G.x0 + 10, G.y0 - 18, { size: 30, color: C.curve || "#e4a884", a: ga });
+  const f = (th) => Math.log(3 - 2 * Math.cos(th));
+  const sweepStart = L(s, 1) + 1.2, sweepDur = Math.max(4, E(s, 1) - sweepStart + 1.5);
+  const p = clamp((t - sweepStart) / sweepDur);
+  curve(G, f, 0, 2 * Math.PI, { p, color: "#e4a884", a: ga });
+  if (ga > 0) { const th = 2 * Math.PI * p, z = [Math.cos(th), Math.sin(th)], [x, y] = m(z);
+    dot(x, y, 10, C.out, ga, 14); line(...m([0, 0]), x, y, { color: C.out, lw: 2, a: ga * 0.6 });
+    RA.forEach((r) => { const [rx, ry] = m(r); line(x, y, rx, ry, { color: C.chalk2, lw: 1.5, dash: [6, 6], a: ga * 0.6 }); });
+    dot(G.X(th), G.Y(f(th)), 8, C.out, ga * (p < 1 ? 1 : 0.6)); }
+  txt("|P(e^(iθ))| = product of the dashed distances", 120, 960, { size: 26, color: C.chalk2, a: fade(t, L(s, 1) + 2) });
+  const av = fade(t, L(s, 2) + 1.5), lm = Math.log(FACTS.mA);
+  line(G.x0, G.Y(lm), G.x0 + G.w * fade(t, L(s, 2) + 1.5, 1.5), G.Y(lm), { color: C.offset, lw: 4, dash: [14, 10], a: av });
+  txt("average = log M(P) = log 2.618… = 0.962…", G.x0 + 20, G.Y(lm) - 16, { size: 28, color: C.offset, a: fade(t, L(s, 2) + 2.5) });
+  txt("Jensen's formula (1899):", 900, 880, { size: 30, color: C.chalk2, a: fade(t, L(s, 2) + 3) });
+  txt("log M(P) = (1/2π) ∫ log |P(e^(iθ))| dθ,  θ from 0 to 2π", 900, 935, { size: 40, a: fade(t, L(s, 2) + 3.4) });
+  txt("measure near 1  ⟺  |P| stays near 1 on average around the circle", 900, 1010, { size: 28, color: C.hl, a: fade(t, L(s, 3) + 1) });
+ },
+ s04(t) {
+  heading("Kronecker: when the measure hits the floor");
+  const s = "s04";
+  const m = plane(1420, 520, 260, 370, { a: fade(t, L(s, 0)) });
+  plotRoots(m, R12, L(s, 0) + 0.6, 0.12, { color: C.on });
+  txt("roots of x¹² − 1: all on the circle", 1060, 940, { size: 26, color: C.on, a: fade(t, L(s, 0) + 1.6) });
+  // powers of zeta returning to 1
+  const k0 = L(s, 1) + 9, k = Math.floor(clamp((t - k0) / 6) * 12);
+  if (t > k0) { for (let j = 1; j <= k; j++) { const [x1, y1] = m(R12[j - 1]), [x2, y2] = m(R12[j % 12]);
+      line(x1, y1, x2, y2, { color: C.index, lw: 4, a: fade(t, k0) * (1 - fade(t, L(s, 2))) }); }
+    txt(k < 12 ? "ζ" + String(k + 1).split("").map(c => "⁰¹²³⁴⁵⁶⁷⁸⁹"[+c]).join("") : "ζ¹² = 1", 1420, 140, { size: 34, color: C.index, align: "center", a: fade(t, k0) * (1 - fade(t, L(s, 2))) }); }
+  tag("PROVED · Kronecker, 1857", 64, 180, { a: fade(t, L(s, 1)) , color: C.chalk });
+  wrap("If P is monic with integer coefficients, P(0) ≠ 0, and every root has |α| ≤ 1, then every root is a root of unity: αᵏ = 1 for some k ≥ 1.", 64, 260, 840, { size: 36, a: fade(t, L(s, 1) + 1.5) });
+  txt("M(P) = 1  ⟺  P = ± xᵏ · (product of cyclotomic polynomials Φₘ)", 64, 520, { size: 32, color: C.offset, a: fade(t, L(s, 2)) });
+  txt("e.g.  x¹² − 1 = Φ₁ Φ₂ Φ₃ Φ₄ Φ₆ Φ₁₂", 64, 580, { size: 32, color: C.on, a: fade(t, L(s, 2) + 2) });
+  txt("“cyclotomic”: Greek kyklos, circle + tomos, cutting (it cuts the circle into equal arcs)", 64, 630, { size: 22, color: C.chalk2, italic: true, a: fade(t, L(s, 2) + 3) });
+  // number line: floor and question
+  const nl = fade(t, L(s, 3)), x0 = 100, X = (v) => x0 + (v - 1) * 1300, y = 820;
+  line(x0, y, X(1.62), y, { color: C.axis, lw: 3, a: nl });
+  [1, 1.2, 1.4, 1.6].forEach((v) => { line(X(v), y - 10, X(v), y + 10, { color: C.axis, lw: 2, a: nl }); txt(v.toFixed(1), X(v), y + 44, { size: 24, color: C.axis, align: "center", a: nl }); });
+  dot(X(1), y, 12, C.on, nl); txt("cyclotomic: M = 1", X(1) - 10, y - 30, { size: 26, color: C.on, a: nl });
+  txt("every other P: M > 1.  How much bigger?", X(1.05), y - 80, { size: 34, color: C.hl, a: fade(t, L(s, 3) + 1.5) });
+ },
+ s05(t) {
+  heading("Lehmer's question and his polynomial");
+  const s = "s05";
+  const hc = fade(t, L(s, 0)) * (1 - fade(t, L(s, 3) - 0.2));
+  box(64, 120, 900, 170, { a: hc, color: C.chalk2, lw: 1.5, fill: "rgba(255,255,255,.03)" });
+  txt("Derrick Henry Lehmer (1905–1991)", 90, 175, { size: 38, a: hc });
+  txt("“Factorization of certain cyclotomic functions”", 90, 222, { size: 26, color: C.chalk2, italic: true, a: hc });
+  txt("Annals of Mathematics 34 (1933), 461–479", 90, 260, { size: 24, color: C.chalk2, a: hc });
+  const gr = fade(t, L(s, 1)) * (1 - fade(t, L(s, 3) - 0.2));
+  terms([["Δ", C.index], ["ₙ", C.index], " = ∏ (", ["αᵢ", C.out], "ⁿ − 1)"], 64, 380, L(s, 1) + 1.2, 0.3, { size: 46, a: gr });
+  txt("integers, for P monic with integer coefficients", 64, 425, { size: 24, color: C.chalk2, a: gr * fade(t, L(s, 1) + 2.5) });
+  txt("|Δₙ| grows like M(P)ⁿ   (no root on the circle)", 64, 500, { size: 36, color: C.offset, a: gr * fade(t, L(s, 1) + 4.5) });
+  txt("small M  →  slow growth  →  better odds of a prime", 64, 560, { size: 30, color: C.chalk2, a: gr * fade(t, L(s, 1) + 7) });
+  const q = fade(t, L(s, 2)) * (1 - fade(t, L(s, 3) - 0.3, 0.4));
+  if (q > 0) questionCard("Can M(P) come as close to 1 as we like?  Or is there a gap?", "Lehmer, 1933", q);
+  // the polynomial
+  terms([["L", C.input], "(", ["x", C.input], ") = ", ["x", C.input], "¹⁰ + ", ["x", C.input], "⁹ − ", ["x", C.input], "⁷ − ", ["x", C.input], "⁶ − ", ["x", C.input], "⁵ − ", ["x", C.input], "⁴ − ", ["x", C.input], "³ + ", ["x", C.input], " + 1"],
+    64, 170, L(s, 3), 0.11, { size: 44, a: fade(t, L(s, 3)) });
+  txt("degree 10, found by hand", 64, 215, { size: 24, color: C.chalk2, a: fade(t, L(s, 3) + 1.2) });
+  const m = plane(1430, 590, 300, 400, { a: fade(t, L(s, 4) - 0.5) });
+  plotRoots(m, RL, L(s, 4) + 0.6, 0.25, { glow: 22 });
+  const out = RL.find(z => cabs(z) > 1.01), inn = RL.find(z => cabs(z) < 0.99), [px, py] = m(out), [qx, qy] = m(inn);
+  txt("8 roots on the circle", 1130, 1050, { size: 24, color: C.on, a: fade(t, L(s, 4) + 3.5), rise: false });
+  txt("1.17628…", px - 120, py + 56, { size: 28, color: C.out, a: fade(t, L(s, 4) + 4.5) });
+  txt("1/1.17628…", qx - 150, qy - 28, { size: 24, color: C.inside, a: fade(t, L(s, 4) + 6) });
+  txt("M(L) = 1.1762808…", 64, 360, { size: 56, color: C.offset, a: fade(t, L(s, 5)) });
+  box(50, 310, 540, 72, { a: fade(t, L(s, 5) + 0.8, 0.4) });
+  txt("the smallest known Mahler measure above 1", 64, 420, { size: 28, color: C.chalk2, a: fade(t, L(s, 5) + 2) });
+  const sa = fade(t, L(s, 6));
+  box(64, 520, 920, 260, { a: sa, color: C.chalk2, lw: 1.5, fill: "rgba(255,255,255,.03)" });
+  txt("Salem number", 90, 575, { size: 40, color: C.out, a: sa });
+  wrap("a real algebraic integer τ > 1 whose other conjugates all have |z| ≤ 1, at least one with |z| = 1. Here M(L) = τ.", 90, 625, 860, { size: 28, a: fade(t, L(s, 6) + 1.2) });
+  txt("after Raphaël Salem (1898–1963)", 90, 750, { size: 24, color: C.chalk2, italic: true, a: fade(t, L(s, 6) + 3) });
+  txt("Lehmer's number is the smallest Salem number known.", 64, 840, { size: 28, color: C.chalk2, a: fade(t, L(s, 6) + 5) });
+ },
+ s06(t) {
+  heading("Why it is still open");
+  const s = "s06";
+  const top = 1 - fade(t, L(s, 3) - 0.3);
+  tag("CONJECTURE · Lehmer's problem (asked 1933)", 64, 190, { a: fade(t, L(s, 0)) * top, color: C.hl });
+  txt("there is c > 1 with  M(P) = 1  or  M(P) ≥ c  for every P in ℤ[x]", 64, 290, { size: 40, a: fade(t, L(s, 0) + 2) * top });
+  txt("expected: the best c is Lehmer's 1.17628…", 64, 350, { size: 30, color: C.chalk2, a: fade(t, L(s, 0) + 6) * top });
+  txt("Computer searches: no P of degree ≤ 54 has 1 < M(P) < 1.17628…", 64, 470, { size: 34, color: C.no, a: fade(t, L(s, 1) + 1) * top });
+  txt("(Mossinghoff, Rhin & Wu, 2008: smallest measures for every even degree up to 54)", 64, 520, { size: 24, color: C.chalk2, a: fade(t, L(s, 1) + 2.5) * top });
+  txt("A search covers finitely many degrees. The degree has no upper limit.", 64, 620, { size: 34, color: C.hl, a: fade(t, L(s, 2)) * top });
+  // x^n - 2 family with slider (F6)
+  const fa = fade(t, L(s, 3) - 0.3);
+  const sweepStart = L(s, 3) + 1.5, sweepEnd = E(s, 4);
+  const nf = 1 + 29 * ease((t - sweepStart) / Math.max(1, sweepEnd - sweepStart)), n = Math.max(1, Math.round(nf));
+  const m = plane(1380, 560, 300, 420, { a: fa, label: true });
+  const r = Math.pow(2, 1 / n), u = 300;
+  if (fa > 0) {
+    circle(1380, 560, r * u, { color: C.house, lw: 2, dash: [8, 8], a: fa * 0.8 });
+    for (let k = 0; k < n; k++) { const th = 2 * Math.PI * k / n + Math.PI / n * 0; const [x, y] = m([r * Math.cos(th), r * Math.sin(th)]); dot(x, y, n > 20 ? 8 : 10, C.out, fa); }
+  }
+  terms([["P", C.input], " = ", ["x", C.input], ["ⁿ", C.out], " − 2"], 64, 220, L(s, 3) - 0.2, 0.2, { size: 52, a: fa });
+  // slider
+  const sx = 64, sy = 330, sw = 600;
+  line(sx, sy, sx + sw, sy, { color: C.out, lw: 6, a: fa * 0.5 });
+  dot(sx + sw * (nf - 1) / 29, sy, 14, C.out, fa);
+  txt("degree n = " + n, sx, sy + 60, { size: 38, color: C.out, a: fa });
+  txt("each root: |α| = 2^(1/n) = " + r.toFixed(4), 64, 480, { size: 36, a: fa });
+  txt("roots outside: n", 64, 540, { size: 36, a: fa });
+  txt("M(P) = (2^(1/n))ⁿ = 2   for every n", 64, 640, { size: 44, color: C.offset, a: fade(t, L(s, 4)) });
+  box(50, 595, 720, 66, { a: fade(t, L(s, 4) + 1, 0.4) });
+  wrap("A measure just above 1 needs a tiny excess spread over many roots, more cleverly than this. None found; none ruled out.", 64, 800, 760, { size: 30, color: C.hl, a: fade(t, L(s, 5)) });
+ },
+ s07(t) {
+  heading("Smyth: the non-reciprocal case");
+  const s = "s07";
+  const sw = fade(t, L(s, 2) + 3.5, 0.9);
+  const m = plane(1430, 560, 300, 400, { a: fade(t, L(s, 1) - 0.5) });
+  plotRoots(m, RL, L(s, 1), 0.08, { a: 1 - sw });
+  // mirror pair: alpha and 1/conj(alpha)
+  const out = RL.find(z => cabs(z) > 1.01), inn = RL.find(z => cabs(z) < 0.99);
+  if (sw < 1) { const [a1, b1] = m(out), [a2, b2] = m(inn); line(a1, b1 + 26, a2, b2 + 26, { color: C.index, lw: 3, a: fade(t, L(s, 1) + 4) * (1 - sw) });
+    txt("α  ↔  1/α", (a1 + a2) / 2, b1 + 70, { size: 28, color: C.index, align: "center", a: fade(t, L(s, 1) + 4.5) * (1 - sw) }); }
+  txt("reciprocal:  xᵈ P(1/x) = ± P(x)", 64, 200, { size: 40, a: fade(t, L(s, 1)) });
+  const co = ["1", "1", "0", "−1", "−1", "−1", "−1", "−1", "0", "1", "1"];
+  co.forEach((c, i) => txt(c, 90 + i * 72, 290, { size: 36, color: C.input, align: "center", a: fade(t, L(s, 1) + 1.5 + i * 0.08) }));
+  txt("Lehmer's coefficients read the same backwards", 64, 345, { size: 24, color: C.chalk2, a: fade(t, L(s, 1) + 2.5) });
+  tag("PROVED · Smyth, 1971", 64, 450, { a: fade(t, L(s, 2)), color: C.chalk });
+  txt("P not reciprocal  ⇒  M(P) ≥ θ₀ = 1.3247…", 64, 530, { size: 42, a: fade(t, L(s, 2) + 1.5) });
+  txt("θ₀: the plastic number, the real root of x³ − x − 1", 64, 590, { size: 30, color: C.chalk2, a: fade(t, L(s, 2) + 3.5) });
+  txt("(for P with P(0) ≠ 0, P ≠ ±1)", 64, 630, { size: 22, color: C.chalk2, a: fade(t, L(s, 2) + 4.5) });
+  plotRoots(m, RPLASTIC, L(s, 2) + 3.8, 0.25, { a: sw, glow: 22 });
+  const pl = RPLASTIC.find(z => cabs(z) > 1); if (pl) { const [x, y] = m(pl); txt("θ₀", x + 10, y - 26, { size: 30, color: C.out, a: sw }); }
+  txt("M(x³ − x − 1) = θ₀ : the bound is attained", 64, 740, { size: 36, color: C.offset, a: fade(t, L(s, 3)) });
+  txt("so Lehmer's problem is about reciprocal polynomials", 64, 830, { size: 34, color: C.hl, a: fade(t, L(s, 3) + 3) });
+ },
+ s08(t) {
+  heading("Dobrowolski's bound");
+  const s = "s08";
+  tag("PROVED · Dobrowolski, 1979", 64, 170, { a: fade(t, L(s, 0)), color: C.chalk });
+  txt("log M(α) ≥ (1 − ε) · ( log log d / log d )³   for degree d large", 64, 250, { size: 38, color: C.err, a: fade(t, L(s, 0) + 1.5) });
+  txt("explicit for all d ≥ 2 (Voutier, 1996):  M(α) > 1 + ¼ ( log log d / log d )³", 64, 305, { size: 28, color: C.chalk2, a: fade(t, L(s, 0) + 3) });
+  const G = graph(200, 400, 1500, 520, 1, 12, 1, 1.2), ga = fade(t, L(s, 1) - 0.3);
+  box(G.x0, G.y0, G.w, G.h, { a: ga, fill: C.plane, color: C.chalk2, lw: 1.5, r: 2 });
+  [1, 1.05, 1.1, 1.15, 1.2].forEach((v) => { line(G.x0, G.Y(v), G.x0 + G.w, G.Y(v), { color: C.grid, lw: 1, a: ga }); txt(v.toFixed(2), G.x0 - 14, G.Y(v) + 8, { size: 22, color: C.axis, align: "right", a: ga }); });
+  [1, 2, 4, 6, 8, 10, 12].forEach((e) => txt("10" + String(e).split("").map(c => "⁰¹²³⁴⁵⁶⁷⁸⁹"[+c]).join(""), G.X(e), G.y0 + G.h + 36, { size: 24, color: C.axis, align: "center", a: ga }));
+  txt("degree d", G.x0 + G.w - 10, G.y0 + G.h + 76, { size: 24, color: C.axis, align: "right", a: ga });
+  txt("floor M = 1", G.x0 + 12, G.Y(1) - 12, { size: 22, color: C.on, a: ga });
+  const vout = (e) => { const d = 10 ** e, r = Math.log(Math.log(d)) / Math.log(d); return 1 + r ** 3 / 4; };
+  curve(G, vout, 1, 12, { color: C.err, lw: 5, p: clamp((t - L(s, 1) - 0.5) / 2.4), a: ga });
+  txt("proved lower bound (Voutier's explicit form)", G.X(4.4), G.Y(1.026), { size: 26, color: C.err, a: fade(t, L(s, 1) + 3) });
+  const la = fade(t, L(s, 2));
+  line(G.x0, G.Y(ML), G.x0 + G.w * fade(t, L(s, 2), 1.6), G.Y(ML), { color: C.main, lw: 5, a: la });
+  txt("Lehmer's conjecture: never below 1.17628…?", G.X(4.4), G.Y(ML) - 16, { size: 28, color: C.main, a: fade(t, L(s, 2) + 1) });
+  if (la > 0) { g.save(); g.globalAlpha = A * 0.25 * fade(t, L(s, 2) + 2); g.fillStyle = C.hl; g.beginPath(); g.moveTo(G.X(1), G.Y(ML));
+    for (let i = 0; i <= 200; i++) { const e = 1 + 11 * i / 200; g.lineTo(G.X(e), G.Y(ML)); } for (let i = 200; i >= 0; i--) { const e = 1 + 11 * i / 200; g.lineTo(G.X(e), G.Y(vout(e))); } g.fill(); g.restore();
+    txt("open", G.X(9), G.Y(1.1), { size: 40, color: C.hl, a: fade(t, L(s, 2) + 2.5) }); }
+ },
+ s09(t) {
+  heading("The house, Schinzel–Zassenhaus and Dimitrov's wall");
+  const s = "s09";
+  const part1 = 1 - fade(t, L(s, 4) - 0.4);
+  const m = plane(1480, 470, 240, 330, { a: fade(t, L(s, 0)) * part1 });
+  plotRoots(m, RL, L(s, 0) + 0.3, 0.05, { a: part1 });
+  const out = RL.find(z => cabs(z) > 1.01);
+  circle(1480, 470, cabs(out) * 240, { color: C.house, lw: 3, dash: [10, 8], a: fade(t, L(s, 0) + 4) * part1 });
+  txt("house(α) = max |αᵢ|", 64, 190, { size: 46, color: C.house, a: fade(t, L(s, 0) + 4) * part1 });
+  txt("“house”: Schinzel's notation, a box drawn over α", 64, 240, { size: 22, color: C.chalk2, italic: true, a: fade(t, L(s, 0) + 6) * part1 });
+  tag("CONJECTURE · Schinzel & Zassenhaus, 1965", 64, 330, { a: fade(t, L(s, 1)) * part1, color: C.hl });
+  txt("house(α) ≥ 1 + c / d", 64, 410, { size: 46, a: fade(t, L(s, 1) + 3) * part1 });
+  txt("M(α) ≤ house(α)ᵈ ,  so Lehmer  ⇒  Schinzel–Zassenhaus", 64, 500, { size: 36, color: C.chalk2, a: fade(t, L(s, 2)) * part1 });
+  tag("PROVED · Dimitrov, 2019", 64, 600, { a: fade(t, L(s, 3)) * part1, color: C.chalk });
+  txt("house(α) ≥ 2^(1/(4d))", 64, 680, { size: 50, color: C.err, a: fade(t, L(s, 3) + 2) * part1 });
+  txt("via the capacity of a “hedgehog”: spikes to αᵢ² and αᵢ⁴", 64, 740, { size: 26, color: C.chalk2, a: fade(t, L(s, 3) + 4) * part1 });
+  // small hedgehog of Lehmer
+  if (part1 > 0) { const hx = 1480, hy = 900, hu = 55, ha = fade(t, L(s, 3) + 4) * part1;
+    RL.forEach((z, i) => { [2, 4].forEach((k) => { let w = [1, 0]; for (let j = 0; j < k; j++) w = cm(w, z);
+      line(hx, hy, hx + w[0] * hu, hy - w[1] * hu, { color: k === 2 ? C.out : C.index, lw: 3, a: ha, p: fade(t, L(s, 3) + 4 + i * 0.1, 0.4) }); }); }); }
+  // the wall graph
+  const wa = fade(t, L(s, 4));
+  const G = graph(200, 240, 1500, 620, Math.log10(2), 3, 0, 0.2);
+  box(G.x0, G.y0, G.w, G.h, { a: wa, fill: C.plane, color: C.chalk2, lw: 1.5, r: 2 });
+  [0, 0.05, 0.1, 0.15, 0.2].forEach((v) => txt(v.toFixed(2), G.x0 - 14, G.Y(v) + 8, { size: 22, color: C.axis, align: "right", a: wa }));
+  [2, 10, 100, 1000].forEach((d) => txt(String(d), G.X(Math.log10(d)), G.y0 + G.h + 36, { size: 24, color: C.axis, align: "center", a: wa }));
+  txt("degree d of a Salem number τ (log scale)", G.x0 + G.w, G.y0 + G.h + 76, { size: 24, color: C.axis, align: "right", a: wa });
+  txt("log τ  (= log house = log M)", G.x0 + 10, G.y0 - 18, { size: 28, color: C.chalk2, a: wa });
+  curve(G, (e) => Math.LN2 / (4 * 10 ** e), Math.log10(2), 3, { color: C.err, lw: 5, p: clamp((t - L(s, 4) - 5) / 2.4), a: wa });
+  txt("Dimitrov:  log τ ≥ (log 2) / (4d)", G.X(1.2), G.Y(0.03) - 20, { size: 30, color: C.err, a: fade(t, L(s, 4) + 6) });
+  line(G.x0, G.Y(Math.log(ML)), G.x0 + G.w * fade(t, L(s, 4) + 8.5, 1.5), G.Y(Math.log(ML)), { color: C.main, lw: 5, a: wa });
+  txt("Lehmer (conjectured):  log τ ≥ log 1.17628… = 0.162…", G.X(0.9), G.Y(Math.log(ML)) - 16, { size: 30, color: C.main, a: fade(t, L(s, 4) + 9.5) });
+  const fx = G.X(2.3), wl = fade(t, L(s, 5));
+  line(fx, G.Y(Math.LN2 / (4 * 10 ** 2.3)) - 8, fx, G.Y(Math.log(ML)) + 8, { color: C.hl, lw: 4, a: wl, p: fade(t, L(s, 5), 1.2) });
+  txt("a factor of d", fx + 16, G.Y(0.08), { size: 34, color: C.hl, a: fade(t, L(s, 5) + 1) });
+  txt("the wall", fx + 16, G.Y(0.06), { size: 34, color: C.hl, a: fade(t, L(s, 5) + 2.5), italic: true });
+ },
+ s10(t) {
+  heading("Where our project touches it (no human mathematician has checked our work)");
+  const s = "s10";
+  txt("Each row: proof level and closeness to known work, as in board/METRICS.md", 64, 125, { size: 24, color: C.chalk2, a: fade(t, L(s, 0)) });
+  const rows = [
+   { at: L(s, 1), h: "Liar entropy = log Mahler measure", st: "x ↦ Kx + c on the torus: revision entropy = log M(det(zI − K)); Lehmer ⇔ chaotic affine paradoxes have entropy ≥ some c > 0",
+     lv: "Proved on paper · a restatement", cl: "Same theorem known: Lind (toral maps); framing in Chervonyi–Gukov–Luong 2026", ours: "ours: only the sentence vocabulary · Lehmer's L(z) = (z+1)(z³−1)(z⁶−1) − z⁵ from a 10-sentence system (identity in Lean)", known: true },
+   { at: L(s, 3), h: "Reciprocal house bound: n · log house(α) ≥ 0.3794", st: "every reciprocal non-cyclotomic algebraic integer α of degree n (Dimitrov: 0.1733)",
+     lv: "Proved on paper given Theorem J · AI-refereed only (Theorem J itself: Lean, single kernel)", cl: "Close prior work: shou, Nov 2026 (unrefereed), 0.3723; ours ≈ 2% higher, other method", ours: "" },
+   { at: L(s, 4), h: "Theorem K: n · log house(α) ≥ c(κ) ≈ ¼ · log(1/κ)", st: "κ = share of conjugates off the circle; c(0.1) = 0.629, c(0.01) = 1.170",
+     lv: "Proved on paper given Theorem J · no AI referee", cl: "Nothing found (web search only)", ours: "Salem numbers (κ = 1/n): nothing new; Voutier's bound and computer lists are stronger" },
+   { at: L(s, 5), h: "Doubled Dimitrov constant: house(α) ≥ 2^(1/(2n)), i.e. (log 2)/2 = 0.3466", st: "all algebraic integers α that are not roots of unity",
+     lv: "Proved on paper (AI-refereed) · Lean assembly unfinished", cl: "Same theorem known: He + shou, Nov 2026 preprints (unrefereed)", ours: "not ours first: ours is a second route; our Lean check of He's leg passes (single kernel)", known: true }
+  ];
+  rows.forEach((r, i) => { const y = 160 + i * 205, a = fade(t, r.at);
+    box(64, y, 1792, 198, { a, color: r.known ? C.no : C.input, lw: 2, dash: r.known ? [10, 6] : null, fill: "rgba(255,255,255,.03)" });
+    txt(r.h, 90, y + 42, { size: 34, a, color: r.known ? C.no : C.input });
+    txt(r.st, 90, y + 78, { size: 24, a: fade(t, r.at + 0.8) });
+    txt("Proof level: " + r.lv, 90, y + 111, { size: 24, color: C.chalk, a: fade(t, r.at + 2) });
+    txt("Closeness: " + r.cl, 90, y + 143, { size: 24, color: C.chalk2, a: fade(t, r.at + 3) });
+    if (r.ours) txt(r.ours, 90, y + 178, { size: 22, color: C.hl, italic: true, a: fade(t, r.at + 4.5) });
+  });
+  const b = fade(t, L(s, 6));
+  box(64, 990, 1792, 64, { a: b, color: C.hl, lw: 3, fill: "rgba(20,20,10,.9)" });
+  txt("None of this is progress on Lehmer's conjecture.  No human mathematician has checked our work.", 960, 1033, { size: 30, color: C.hl, align: "center", a: b });
+ },
+ s11(t) {
+  heading("Where things stand");
+  const s = "s11";
+  const items = [["✓ house ≥ 1 + c/d (Schinzel–Zassenhaus): proved, Dimitrov 2019", C.on, 0.5], ["✓ non-reciprocal P: M ≥ 1.3247… (Smyth 1971)", C.on, 2.8], ["~ reciprocal P: Dobrowolski-type bounds, sinking to 1 as d grows", C.err, 5]];
+  items.forEach(([s2, c, d], i) => txt(s2, 64, 200 + i * 70, { size: 32, color: c, a: fade(t, L(s, 0) + d) * (1 - 0.6 * fade(t, L(s, 2))) }));
+  const m = plane(1480, 640, 300, 360, { a: fade(t, L(s, 1) - 0.4) * (1 - 0.6 * fade(t, L(s, 2))) });
+  const pulse = 14 + 12 * Math.sin(t * 3);
+  plotRoots(m, RL, L(s, 1), 0.05, { glow: pulse, a: 1 - 0.6 * fade(t, L(s, 2)) });
+  const out = RL.find(z => cabs(z) > 1.01), [x, y] = m(out);
+  txt("1.17628…", x + 14, y - 30, { size: 32, color: C.out, a: fade(t, L(s, 1) + 2) * (1 - 0.6 * fade(t, L(s, 2))) });
+  txt("Lehmer's polynomial, 1933", 64, 640, { size: 30, color: C.chalk2, a: fade(t, L(s, 1) + 1) * (1 - fade(t, L(s, 2))) });
+  const q = fade(t, L(s, 2));
+  if (q > 0) questionCard("Is there any Mahler measure strictly between 1 and 1.17628…?", "Open since 1933.", q);
+ },
+ end(t) {
+  const a = fade(t, SC.end.start);
+  g.save(); g.globalAlpha = a; g.fillStyle = C.board; g.fillRect(0, 0, W, H); g.restore();
+  txt("Lehmer's question", 64, 120, { size: 52, a });
+  txt("Colours: salmon = root outside the circle · green = on the circle · lavender = inside · khaki = Mahler measure · cyan = Lehmer's conjectured floor · orange = a proved bound", 64, 180, { size: 22, color: C.chalk2, a });
+  const src = [
+   "Kronecker, J. reine angew. Math. 53 (1857) · Jensen, Acta Math. 22 (1899) · Lehmer, Ann. of Math. 34 (1933) 461–479",
+   "Mahler, J. London Math. Soc. 37 (1962) · Schinzel & Zassenhaus, Michigan Math. J. 12 (1965) · Smyth, Bull. London Math. Soc. 3 (1971)",
+   "Dobrowolski, Acta Arith. 34 (1979) · Voutier, Acta Arith. 74 (1996) · Mossinghoff, Rhin & Wu, Exp. Math. 17 (2008) · Dimitrov, arXiv 2019",
+   "Smyth, “The Mahler measure of algebraic numbers: a survey” (arXiv math/0701397) · Lind, Lehmer's problem for compact abelian groups (2005)",
+   "Chervonyi, Gukov & Luong, arXiv (Oct 2026) · He Qijun; shou: Zenodo preprints (Nov 2026, unrefereed)",
+   "Our results: RESULTS.md rows 1–3, 7; explore/KAPPA-BOUND.md; explore/EXPLORE-1.md §3; FINDINGS F180. Proof levels: board/METRICS.md",
+  ];
+  src.forEach((s2, i) => txt(s2, 64, 280 + i * 56, { size: 26, a }));
+  txt("No human mathematician has checked the project's own results. Every claim is listed in video/LEHMER-CHECK.md.", 64, 680, { size: 28, color: C.hl, a });
+  txt("Narration: neural text-to-speech (Kokoro, voice af_heart). Roots computed in the page (Durand–Kerner).", 64, 740, { size: 24, color: C.chalk2, a });
+ }
+};
+
+function draw(t) {
+  T = t; g.globalAlpha = 1; g.fillStyle = C.board; g.fillRect(0, 0, W, H);
+  ORDER.forEach((id, i) => {
+    const sc = SC[id], next = ORDER[i + 1] ? SC[ORDER[i + 1]].start : Infinity;
+    if (t < sc.start - 0.01 || t > next + 0.7) return;
+    A = (i === 0 ? 1 : fade(t, sc.start, 0.5)) * (1 - clamp((t - next + 0.1) / 0.6));
+    if (A > 0.003) SCENES[id](t);
+  });
+  A = 1;
+}
+window.build = (D) => {
+  const tl = D.timeline; SC = {}; ORDER = tl.scenes.map(s => s.id);
+  tl.scenes.forEach((s) => SC[s.id] = { start: s.start, l: [], e: [] });
+  tl.lines.forEach((l) => { SC[l.scene].l.push(l.start); SC[l.scene].e.push(l.end); });
+  TOTAL = tl.total; return { scenes: ORDER.length, facts: window.FACTS };
+};
+window.seek = (t) => { draw(t); return true; };
+window.frame = (t, q) => { draw(t); return cv.toDataURL("image/jpeg", q || 0.9); };
+</script></body></html>

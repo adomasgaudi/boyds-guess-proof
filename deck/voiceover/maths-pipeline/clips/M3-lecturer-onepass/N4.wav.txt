@@ -1,0 +1,14 @@
+
+Partial
+f
+by
+partial
+x,
+nabla
+f,
+the
+norm
+of
+v,
+and
+x-bar.

@@ -1,0 +1,26 @@
+<!-- @dsCard group="Cadence" height=260 subtitle="Narration and picture take turns: say, show, hold. Lengths are the timing tokens" -->
+<div class="mv-stage" id="s">
+  <svg viewBox="0 0 960 540" role="img" aria-label="Timeline with three lanes: narration, animation and pauses">
+    <g font-size="18" class="mv-chalk2"><text x="30" y="150">voice</text><text x="30" y="250">picture</text><text x="30" y="350">silence</text></g>
+    <g id="lanes"></g>
+    <line id="head" x1="130" y1="100" x2="130" y2="390" stroke="var(--param)" stroke-width="2"/>
+    <text id="cap" x="480" y="450" text-anchor="middle" font-size="24" class="mv-chalk"></text>
+    <text x="24" y="520" font-size="13" class="mv-chalk2" style="font-family:var(--font-mono)">ref 17:46–18:24 · the picture moves while the voice is silent; a result gets a hold before the next sentence</text>
+  </svg>
+</div>
+<script>
+  var M = window.MathsVideo, s = document.getElementById('s'), NS='http://www.w3.org/2000/svg', g = document.getElementById('lanes'), raf;
+  var W = M.ms('t-write-term',700), B = M.ms('beat',600), H = M.ms('hold',1200), SW = M.ms('t-sweep',4000);
+  /* lane, length ms, label */
+  var seq = [[0,2600,'Now take every value of alpha at once'],[1,W,'write the integral'],[2,B,'beat'],[1,SW,'sweep: vectors fill the circle'],[0,2200,'they cancel in pairs'],[2,H,'hold: the result lands'],[1,W,'write  = 0']];
+  var total = seq.reduce(function(a,x){ return a + x[1]; }, 0), x = 130, scale = 800/total, marks = [];
+  var fill = ['var(--var-input)','var(--param)','var(--fill-grid)'];
+  seq.forEach(function(q){ var r = document.createElementNS(NS,'rect'), w = q[1]*scale; r.setAttribute('x',x); r.setAttribute('y',115+q[0]*100); r.setAttribute('width',w-4); r.setAttribute('height',50); r.setAttribute('rx',4); r.setAttribute('fill',fill[q[0]]); r.setAttribute('fill-opacity', q[0]===2 ? 1 : .35);
+    g.appendChild(r); var t = document.createElementNS(NS,'text'); t.setAttribute('x',x+6); t.setAttribute('y',178+q[0]*100); t.setAttribute('font-size',12); t.setAttribute('style','font-family:var(--font-mono);fill:var(--chalk-2)'); t.textContent = Math.round(q[1])+' ms'; g.appendChild(t);
+    marks.push([x, q]); x += w; });
+  function play(){ var t0 = performance.now(), T = total; cancelAnimationFrame(raf);
+    (function f(t){ var p = Math.min(1,(t-t0)/T), hx = 130 + 800*p, h = document.getElementById('head'); h.setAttribute('x1',hx); h.setAttribute('x2',hx);
+      var cur = marks.filter(function(m){ return m[0] <= hx; }).pop(); document.getElementById('cap').textContent = cur ? cur[1][2] : '';
+      if (p<1) raf = requestAnimationFrame(f); })(t0); }
+  M.timeline(s, [[300, play]], function(){ cancelAnimationFrame(raf); });
+</script>

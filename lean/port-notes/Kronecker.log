@@ -1,0 +1,320 @@
+✖ [3640/3641] Building Vendor.MlgrahamDimitrov.Kronecker (16s)
+warning: Vendor\MlgrahamDimitrov\Kronecker.lean: imports `Mathlib.LinearAlgebra.Matrix.Block` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Vendor\MlgrahamDimitrov\Kronecker.lean: imports `Mathlib.LinearAlgebra.Matrix.NonsingularInverse` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Vendor\MlgrahamDimitrov\Kronecker.lean: imports `Mathlib.Data.Fin.Rev` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Vendor\MlgrahamDimitrov\Kronecker.lean: imports `Mathlib.Logic.Equiv.Fin.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Vendor\MlgrahamDimitrov\Kronecker.lean: imports `Mathlib.RingTheory.PowerSeries.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Vendor\MlgrahamDimitrov\Kronecker.lean: imports `Mathlib.RingTheory.PowerSeries.Trunc` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+trace: .> LEAN_PATH=C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\batteries\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\Qq\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\aesop\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\proofwidgets\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\importGraph\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\LeanSearchClient\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\plausible\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\MD4Lean\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\BibtexQuery\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\UnicodeBasic\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\Cli\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\leansqlite\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\mathlib\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\doc-gen4\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\packages\Foundation\.lake\build\lib\lean;C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\build\lib\lean c:\Users\fresh prince\.elan\toolchains\leanprover--lean4---v4.36.0\bin\lean.exe C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\Vendor\MlgrahamDimitrov\Kronecker.lean -o C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\build\lib\lean\Vendor\MlgrahamDimitrov\Kronecker.olean -i C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\build\lib\lean\Vendor\MlgrahamDimitrov\Kronecker.ilean -c C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\build\ir\Vendor\MlgrahamDimitrov\Kronecker.c --setup C:\Users\fresh prince\Desktop\coding\godel-monodromy\lean\.lake\build\ir\Vendor\MlgrahamDimitrov\Kronecker.setup.json --json
+error: Vendor/MlgrahamDimitrov/Kronecker.lean:114:69: unsolved goals
+F : Type u_1
+inst✝ : Field F
+a : ℕ → F
+r : ℕ
+hr : (hankel a r).det ≠ 0
+hzero : ∀ (k : ℕ), r < k → (hankel a k).det = 0
+hunit : IsUnit (hankel a r).det
+w : Fin r → F := fun j ↦ a (r + ↑j)
+hw : w = fun j ↦ a (r + ↑j)
+c : Fin r → F := w ᵥ* (hankel a r)⁻¹
+hc : c = w ᵥ* (hankel a r)⁻¹
+hcw : c ᵥ* hankel a r = w
+e : ℕ → F := fun n ↦ a (n + r) - ∑ t, c t * a (n + ↑t)
+he : e = fun n ↦ a (n + r) - ∑ t, c t * a (n + ↑t)
+he_lt : ∀ n < r, e n = 0
+n : ℕ
+hne : ¬a (n + r) = ∑ t, c t * a (n + ↑t)
+hex : ∃ n, e n ≠ 0
+n₀ : ℕ := Nat.find hex
+hn₀ : n₀ = Nat.find hex
+hn₀ne : e n₀ ≠ 0
+hn₀min : ∀ m < n₀, e m = 0
+hrn₀ : r ≤ n₀
+N : ℕ := n₀ + 1 - r
+hN : N = n₀ + 1 - r
+hNpos : 0 < N
+M' : Matrix (Fin r ⊕ Fin N) (Fin r ⊕ Fin N) F := of fun i j ↦ a (idx r N i + idx r N j)
+hM' : M' = of fun i j ↦ a (idx r N i + idx r N j)
+hM'det : M'.det = 0
+L : Matrix (Fin r ⊕ Fin N) (Fin r ⊕ Fin N) F :=
+  of fun i l ↦
+    Sum.elim (fun i₁ ↦ if l = Sum.inl i₁ then 1 else 0)
+      (fun i₂ ↦ (if l = Sum.inr i₂ then 1 else 0) + ∑ t, if l = φ r N i₂ t then -c t else 0) i
+hL :
+  L =
+    of fun i l ↦
+      Sum.elim (fun i₁ ↦ if l = Sum.inl i₁ then 1 else 0)
+        (fun i₂ ↦ (if l = Sum.inr i₂ then 1 else 0) + ∑ t, if l = φ r N i₂ t then -c t else 0) i
+i : Fin r
+j : Fin r ⊕ Fin N
+⊢ ((of fun i l ↦
+          Sum.elim (fun i₁ ↦ if l = Sum.inl i₁ then 1 else 0)
+            (fun i₂ ↦ (if l = Sum.inr i₂ then 1 else 0) + ∑ t, if l = φ r N i₂ t then -c t else 0) i) *
+        M')
+      (Sum.inl i) j =
+    M' (Sum.inl i) j
+warning: Vendor/MlgrahamDimitrov/Kronecker.lean:120:87: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+error: Vendor/MlgrahamDimitrov/Kronecker.lean:121:8: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ∑ x ∈ ?m.522, ∑ y ∈ ?m.523, ?m.524 x y
+in the target expression
+  ((of fun i l ↦
+          Sum.elim (fun i₁ ↦ if l = Sum.inl i₁ then 1 else 0)
+            (fun i₂ ↦ (if l = Sum.inr i₂ then 1 else 0) + ∑ t, if l = φ r N i₂ t then -c t else 0) i) *
+        M')
+      (Sum.inr i) j =
+    e (↑i + idx r N j)
+
+F : Type u_1
+inst✝ : Field F
+a : ℕ → F
+r : ℕ
+hr : (hankel a r).det ≠ 0
+hzero : ∀ (k : ℕ), r < k → (hankel a k).det = 0
+hunit : IsUnit (hankel a r).det
+w : Fin r → F := fun j ↦ a (r + ↑j)
+hw : w = fun j ↦ a (r + ↑j)
+c : Fin r → F := w ᵥ* (hankel a r)⁻¹
+hc : c = w ᵥ* (hankel a r)⁻¹
+hcw : c ᵥ* hankel a r = w
+e : ℕ → F := fun n ↦ a (n + r) - ∑ t, c t * a (n + ↑t)
+he : e = fun n ↦ a (n + r) - ∑ t, c t * a (n + ↑t)
+he_lt : ∀ n < r, e n = 0
+n : ℕ
+hne : ¬a (n + r) = ∑ t, c t * a (n + ↑t)
+hex : ∃ n, e n ≠ 0
+n₀ : ℕ := Nat.find hex
+hn₀ : n₀ = Nat.find hex
+hn₀ne : e n₀ ≠ 0
+hn₀min : ∀ m < n₀, e m = 0
+hrn₀ : r ≤ n₀
+N : ℕ := n₀ + 1 - r
+hN : N = n₀ + 1 - r
+hNpos : 0 < N
+M' : Matrix (Fin r ⊕ Fin N) (Fin r ⊕ Fin N) F := of fun i j ↦ a (idx r N i + idx r N j)
+hM' : M' = of fun i j ↦ a (idx r N i + idx r N j)
+hM'det : M'.det = 0
+L : Matrix (Fin r ⊕ Fin N) (Fin r ⊕ Fin N) F :=
+  of fun i l ↦
+    Sum.elim (fun i₁ ↦ if l = Sum.inl i₁ then 1 else 0)
+      (fun i₂ ↦ (if l = Sum.inr i₂ then 1 else 0) + ∑ t, if l = φ r N i₂ t then -c t else 0) i
+hL :
+  L =
+    of fun i l ↦
+      Sum.elim (fun i₁ ↦ if l = Sum.inl i₁ then 1 else 0)
+        (fun i₂ ↦ (if l = Sum.inr i₂ then 1 else 0) + ∑ t, if l = φ r N i₂ t then -c t else 0) i
+hLM_inl : ∀ (i : Fin r) (j : Fin r ⊕ Fin N), (L * M') (Sum.inl i) j = M' (Sum.inl i) j
+i : Fin N
+j : Fin r ⊕ Fin N
+⊢ ((of fun i l ↦
+          Sum.elim (fun i₁ ↦ if l = Sum.inl i₁ then 1 else 0)
+            (fun i₂ ↦ (if l = Sum.inr i₂ then 1 else 0) + ∑ t, if l = φ r N i₂ t then -c t else 0) i) *
+        M')
+      (Sum.inr i) j =
+    e (↑i + idx r N j)
+
+Note: The target expression is not type-correct under the `implicit` transparency level, which may have triggered the failure. This is usually caused by unfolding of semireducible definitions in prior tactic steps. Use `set_option linter.tacticCheckInstances true` to investigate the source of the issue.
+Full error:
+  function expected
+    ((of fun i l ↦
+          Sum.elim (fun i₁ ↦ if l = Sum.inl i₁ then 1 else 0)
+            (fun i₂ ↦ (if l = Sum.inr i₂ then 1 else 0) + ∑ t, if l = φ r N i₂ t then -c t else 0) i) *
+        M')
+      (Sum.inr i)
+error: Vendor/MlgrahamDimitrov/Kronecker.lean:145:34: unsolved goals
+F : Type u_1
+inst✝ : Field F
+a : ℕ → F
+r : ℕ
+hr : (hankel a r).det ≠ 0
+hzero : ∀ (k : ℕ), r < k → (hankel a k).det = 0
+hunit : IsUnit (hankel a r).det
+w : Fin r → F := fun j ↦ a (r + ↑j)
+hw : w = fun j ↦ a (r + ↑j)
+c : Fin r → F := w ᵥ* (hankel a r)⁻¹
+hc : c = w ᵥ* (hankel a r)⁻¹
+hcw : c ᵥ* hankel a r = w
+e : ℕ → F := fun n ↦ a (n + r) - ∑ t, c t * a (n + ↑t)
+he : e = fun n ↦ a (n + r) - ∑ t, c t * a (n + ↑t)
+he_lt : ∀ n < r, e n = 0
+n : ℕ
+hne : ¬a (n + r) = ∑ t, c t * a (n + ↑t)
+hex : ∃ n, e n ≠ 0
+n₀ : ℕ := Nat.find hex
+hn₀ : n₀ = Nat.find hex
+hn₀ne : e n₀ ≠ 0
+hn₀min : ∀ m < n₀, e m = 0
+hrn₀ : r ≤ n₀
+N : ℕ := n₀ + 1 - r
+hN : N = n₀ + 1 - r
+hNpos : 0 < N
+M' : Matrix (Fin r ⊕ Fin N) (Fin r ⊕ Fin N) F := of fun i j ↦ a (idx r N i + idx r N j)
+hM' : M' = of fun i j ↦ a (idx r N i + idx r N j)
+hM'det : M'.det = 0
+L : Matrix (Fin r ⊕ Fin N) (Fin r ⊕ Fin N) F :=
+  of fun i l ↦
+    Sum.elim (fun i₁ ↦ if l = Sum.inl i₁ then 1 else 0)
+      (fun i₂ ↦ (if l = Sum.inr i₂ then 1 else 0) + ∑ t, if l = φ r N i₂ t then -c t else 0) i
+hL :
+  L =
+    of fun i l ↦
+      Sum.elim (fun i₁ ↦ if l = Sum.inl i₁ then 1 else 0)
+        (fun i₂ ↦ (if l = Sum.inr i₂ then 1 else 0) + ∑ t, if l = φ r N i₂ t then -c t else 0) i
+hLM_inl : ∀ (i : Fin r) (j : Fin r ⊕ Fin N), (L * M') (Sum.inl i) j = M' (Sum.inl i) j
+hLM_inr : ∀ (i : Fin N) (j : Fin r ⊕ Fin N), (L * M') (Sum.inr i) j = e (↑i + idx r N j)
+h11 : (L * M').toBlocks₁₁ = hankel a r
+h21 : (L * M').toBlocks₂₁ = 0
+hdet_LM : (L * M').det = (hankel a r).det * (L * M').toBlocks₂₂.det
+i j : Fin r
+⊢ (if i = j then 1 else 0) = 1 i j
+warning: Vendor/MlgrahamDimitrov/Kronecker.lean:158:20: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Vendor/MlgrahamDimitrov/Kronecker.lean:161:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Vendor/MlgrahamDimitrov/Kronecker.lean:165:20: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Vendor/MlgrahamDimitrov/Kronecker.lean:168:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Vendor/MlgrahamDimitrov/Kronecker.lean:116:14: This simp argument is unused:
+  mul_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hL, ite_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Vendor/MlgrahamDimitrov/Kronecker.lean:116:25: This simp argument is unused:
+  ite_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hL, mul_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Vendor/MlgrahamDimitrov/Kronecker.lean:119:15: This simp argument is unused:
+  mul_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hL, of_apply, Sum.elim_inr, add_mul, Finset.sum_add_distrib, Finset.sum_mul, ite_mul, one_mul,
+    zero_mul, Finset.sum_ite_eq', Finset.mem_univ, if_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Vendor/MlgrahamDimitrov/Kronecker.lean:119:30: This simp argument is unused:
+  of_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mul_apply, hL, Sum.elim_inr, add_mul, Finset.sum_add_distrib, Finset.sum_mul, ite_mul, one_mul,
+    zero_mul, Finset.sum_ite_eq', Finset.mem_univ, if_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Vendor/MlgrahamDimitrov/Kronecker.lean:119:40: This simp argument is unused:
+  Sum.elim_inr
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mul_apply, hL, of_apply, add_mul, Finset.sum_add_distrib, Finset.sum_mul, ite_mul, one_mul,
+    zero_mul, Finset.sum_ite_eq', Finset.mem_univ, if_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Vendor/MlgrahamDimitrov/Kronecker.lean:119:54: This simp argument is unused:
+  add_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mul_apply, hL, of_apply, Sum.elim_inr, Finset.sum_add_distrib, Finset.sum_mul, ite_mul, one_mul,
+    zero_mul, Finset.sum_ite_eq', Finset.mem_univ, if_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Vendor/MlgrahamDimitrov/Kronecker.lean:119:63: This simp argument is unused:
+  Finset.sum_add_distrib
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mul_apply, hL, of_apply, Sum.elim_inr, add_mul, Finset.sum_mul, ite_mul, one_mul, zero_mul,
+    Finset.sum_ite_eq', Finset.mem_univ, if_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Vendor/MlgrahamDimitrov/Kronecker.lean:120:6: This simp argument is unused:
+  Finset.sum_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mul_apply, hL, of_apply, Sum.elim_inr, add_mul, Finset.sum_add_distrib, ite_mul, one_mul, zero_mul,
+    Finset.sum_ite_eq', Finset.mem_univ, if_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Vendor/MlgrahamDimitrov/Kronecker.lean:120:22: This simp argument is unused:
+  ite_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mul_apply, hL, of_apply, Sum.elim_inr, add_mul, Finset.sum_add_distrib, Finset.sum_mul, one_mul,
+    zero_mul, Finset.sum_ite_eq', Finset.mem_univ, if_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Vendor/MlgrahamDimitrov/Kronecker.lean:120:31: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mul_apply, hL, of_apply, Sum.elim_inr, add_mul, Finset.sum_add_distrib, Finset.sum_mul, ite_mul,
+    zero_mul, Finset.sum_ite_eq', Finset.mem_univ, if_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Vendor/MlgrahamDimitrov/Kronecker.lean:120:40: This simp argument is unused:
+  zero_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mul_apply, hL, of_apply, Sum.elim_inr, add_mul, Finset.sum_add_distrib, Finset.sum_mul, ite_mul,
+    one_mul, Finset.sum_ite_eq', Finset.mem_univ, if_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Vendor/MlgrahamDimitrov/Kronecker.lean:120:50: This simp argument is unused:
+  Finset.sum_ite_eq'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mul_apply, hL, of_apply, Sum.elim_inr, add_mul, Finset.sum_add_distrib, Finset.sum_mul, ite_mul,
+    one_mul, zero_mul, Finset.mem_univ, if_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Vendor/MlgrahamDimitrov/Kronecker.lean:120:70: This simp argument is unused:
+  Finset.mem_univ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mul_apply, hL, of_apply, Sum.elim_inr, add_mul, Finset.sum_add_distrib, Finset.sum_mul, ite_mul,
+    one_mul, zero_mul, Finset.sum_ite_eq', if_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Vendor/MlgrahamDimitrov/Kronecker.lean:120:87: This simp argument is unused:
+  if_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mul_apply, hL, of_apply, Sum.elim_inr, add_mul, Finset.sum_add_distrib, Finset.sum_mul, ite_mul,
+    one_mul, zero_mul, Finset.sum_ite_eq', Finset.mem_univ]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Vendor/MlgrahamDimitrov/Kronecker.lean:147:26: This simp argument is unused:
+  one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [toBlocks₁₁, hL, eq_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Vendor/MlgrahamDimitrov/Kronecker.lean:259:80: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Vendor/MlgrahamDimitrov/Kronecker.lean:268:35: `Polynomial.coeff_one_zero` has been deprecated: Use `AddMonoidAlgebra.coeff_one_zero` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : Zero M], (AddMonoidAlgebra.coeff 1) 0 = 1
+instead of
+  ∀ {R : Type u} [inst : Semiring R], (AddMonoidAlgebra.coeff 1) 0 = 1
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.coeff_one_zero` to `AddMonoidAlgebra.coeff_one_zero x`).
+error: Vendor/MlgrahamDimitrov/Kronecker.lean:268:62: Unknown constant `Polynomial.finset_sum_coeff`
+Some required targets logged failures:
+- Vendor.MlgrahamDimitrov.Kronecker
+error: build failed

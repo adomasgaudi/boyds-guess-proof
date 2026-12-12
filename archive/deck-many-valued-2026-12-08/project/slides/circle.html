@@ -1,0 +1,32 @@
+<section id="circle" class="std">
+<p class="eyebrow">Finding 2 · values on a circle</p>
+<h2>On the circle, only division matters</h2>
+<div class="labels"><span class="lab-ours">ours · proved on paper</span><span class="lab-out">builds on Post’s cyclic negation, 1921</span></div>
+<div class="split" style="grid-template-columns: 1fr 634px;">
+<div class="col">
+<p class="body">Value = fraction of a turn. <b>0 true</b>, <b>½ false</b>, negation adds ½.</p>
+<table class="tbl" style="width:880px;">
+<tr><th>sentence</th><th>equation</th><th>answers</th></tr>
+<tr><td>liar</td><td class="code">x = x + ½</td><td>none</td></tr>
+<tr><td>reflected liar</td><td class="code">x = ½ − x</td><td><span style="color:#0b4a86;font-weight:600">¼ or ¾</span></td></tr>
+<tr><td>triple liar</td><td class="code">x = ½ − 3x</td><td><span style="color:#a84a00;font-weight:600">odd eighths</span></td></tr>
+</table>
+<p class="body">Answers exist ⇔ the maps cannot be composed into <b>x ↦ x + ½</b>. Quarters suffice ⇔ no composed map <b>Kx + ½</b> with K ≡ 1 (mod 4).</p>
+</div>
+<div class="fig" style="width:634px;height:580px;"><svg aria-label="A circle of truth values. True at the top, false at the bottom, joined by a dashed line for negation, a half turn. Two blue points on the left and right mark the quarter answers of the reflected liar; four orange points on the diagonals mark the odd eighths needed by the triple liar" width="634" height="580" viewBox="0 0 700 640" xmlns="http://www.w3.org/2000/svg">
+<g font-family="IBM Plex Mono, monospace" font-size="26">
+<circle cx="350" cy="320" r="250" fill="none" stroke="#1b1c20" stroke-width="4"/>
+<line x1="350" y1="70" x2="350" y2="570" stroke="#575a63" stroke-width="3" stroke-dasharray="12 10"/>
+<text x="362" y="330" fill="#575a63">+ ½</text>
+<circle cx="350" cy="70" r="20" fill="#0072b2"/><circle cx="350" cy="570" r="20" fill="#e3eef8" stroke="#0072b2" stroke-width="4"/>
+<text x="350" y="36" text-anchor="middle" fill="#1b1c20">true · 0</text><text x="350" y="625" text-anchor="middle" fill="#1b1c20">false · ½</text>
+<circle cx="600" cy="320" r="16" fill="#0b4a86"/><circle cx="100" cy="320" r="16" fill="#0b4a86"/>
+<text x="630" y="330" fill="#0b4a86">¼</text><text x="50" y="330" fill="#0b4a86">¾</text>
+<circle cx="527" cy="143" r="14" fill="#d55e00"/><circle cx="527" cy="497" r="14" fill="#d55e00"/><circle cx="173" cy="497" r="14" fill="#d55e00"/><circle cx="173" cy="143" r="14" fill="#d55e00"/>
+<text x="550" y="130" fill="#a84a00">⅛</text><text x="550" y="530" fill="#a84a00">⅜</text><text x="120" y="530" fill="#a84a00">⅝</text><text x="120" y="130" fill="#a84a00">⅞</text>
+</g></svg></div>
+</div>
+<p class="foot">Ours: <span class="meta">math/CORE.md</span> Thm 3.3, Thm 3.4. Outside: <a href="https://doi.org/10.2307/2370324">Post 1921</a></p>
+<img class="vo" src="/_blob/a00f70f91803b27a42c5b2d0213e8333" data-video="/_blob/bd9164897a544a2749621a1bc2aebebf" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+<aside>The second finding concerns values on a circle. True sits at one point, false sits directly opposite, and negation moves every point to the point directly opposite. Each self-referential sentence then becomes a small equation about positions on the circle. The liar asks for a point that stays the same after it is moved to the opposite side, and no such point exists. Other sentences do have answers, sometimes at the points midway between true and false, sometimes only at finer divisions of the circle. We proved exactly when answers exist: precisely when the sentences cannot be combined into a pure move to the opposite side. The surprise is that only the arithmetic of division matters. The smoothness of the circle plays no part.</aside>
+</section>

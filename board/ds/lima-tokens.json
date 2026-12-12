@@ -1,0 +1,356 @@
+{
+ "name": "LiMA Marketing Data",
+ "version": 1,
+ "color": {
+  "themes": [
+   {
+    "id": "light",
+    "name": "Light"
+   },
+   {
+    "id": "dark",
+    "name": "Dark"
+   }
+  ],
+  "tokens": [
+   {
+    "name": "bg",
+    "value": {
+     "light": "#ffffff",
+     "dark": "#0f0f10"
+    },
+    "usage": "Stage ground, figure cards, inputs, popovers, the active nav pill."
+   },
+   {
+    "name": "rail",
+    "value": {
+     "light": "#fafafa",
+     "dark": "#131315"
+    },
+    "usage": "Left rail, sticky table header row, segmented-control track."
+   },
+   {
+    "name": "hover",
+    "value": {
+     "light": "#f3f3f4",
+     "dark": "#1c1c1f"
+    },
+    "usage": "Row and menu-item hover, icon-button hover."
+   },
+   {
+    "name": "fg",
+    "value": {
+     "light": "#0b0b0c",
+     "dark": "#f2f2f2"
+    },
+    "usage": "Headings, active nav item, table values. Reads on bg, rail and hover."
+   },
+   {
+    "name": "fg-2",
+    "value": {
+     "light": "#4b4b4f",
+     "dark": "#b5b5ba"
+    },
+    "usage": "Lede, idle nav items, chart labels, legend, query text. Reads on bg, rail and hover."
+   },
+   {
+    "name": "fg-3",
+    "value": {
+     "light": "#8a8a90",
+     "dark": "#7f7f86"
+    },
+    "usage": "Captions, axis numbers, nav shortcut digits, table header text, null cells. 3.4:1 on bg in light, 4.2:1 in dark — kept from the source: use for 11–12px secondary labels only, never body copy."
+   },
+   {
+    "name": "line",
+    "value": {
+     "light": "#e6e6e8",
+     "dark": "#26262a"
+    },
+    "usage": "Card borders, header rules, table row rules, chart grid lines."
+   },
+   {
+    "name": "line-2",
+    "value": {
+     "light": "#cfcfd3",
+     "dark": "#3a3a40"
+    },
+    "usage": "Hovered button border, outline pills, link underline, scrollbar thumb."
+   },
+   {
+    "name": "ink",
+    "value": {
+     "light": "#0b0b0c",
+     "dark": "#f2f2f2"
+    },
+    "usage": "The default data colour: marketing bars and ranges, primary button, tooltip ground, solid pills."
+   },
+   {
+    "name": "ink-fg",
+    "value": {
+     "light": "#ffffff",
+     "dark": "#0f0f10"
+    },
+    "usage": "Text on ink: primary button label, tooltip text, solid pill text."
+   },
+   {
+    "name": "soft",
+    "value": {
+     "light": "#d9d9dc",
+     "dark": "#3a3a40"
+    },
+    "usage": "Comparison data: \"all other listings\" bars and ranges."
+   },
+   {
+    "name": "soft-2",
+    "value": {
+     "light": "#eeeeef",
+     "dark": "#232326"
+    },
+    "usage": "Focus halo around the SQL editor."
+   },
+   {
+    "name": "accent",
+    "value": {
+     "light": "{ink}",
+     "dark": "{ink}"
+    },
+    "usage": "The highlighted series. Defaults to ink; the appearance menu can point it at one of the acc-* pairs. Always paint marks with accent, never with ink directly."
+   },
+   {
+    "name": "acc-blue",
+    "value": {
+     "light": "#2563eb",
+     "dark": "#60a5fa"
+    },
+    "usage": "Optional accent: Blue."
+   },
+   {
+    "name": "acc-green",
+    "value": {
+     "light": "#15803d",
+     "dark": "#4ade80"
+    },
+    "usage": "Optional accent: Green."
+   },
+   {
+    "name": "acc-orange",
+    "value": {
+     "light": "#c2410c",
+     "dark": "#fb923c"
+    },
+    "usage": "Optional accent: Orange."
+   },
+   {
+    "name": "acc-violet",
+    "value": {
+     "light": "#6d28d9",
+     "dark": "#a78bfa"
+    },
+    "usage": "Optional accent: Violet."
+   }
+  ]
+ },
+ "type": {
+  "fonts": [],
+  "families": {
+   "sans": "\"Geist\", Inter, \"Segoe UI\", system-ui, sans-serif",
+   "mono": "\"Geist Mono\", \"JetBrains Mono\", Consolas, monospace"
+  },
+  "groups": [
+   {
+    "name": "Text",
+    "family": "sans",
+    "styles": [
+     {
+      "name": "t-view-title",
+      "fontSize": "22px",
+      "lineHeight": 1.25,
+      "fontWeight": 600,
+      "letterSpacing": "-0.02em",
+      "sample": "What marketing jobs pay now",
+      "usage": "One per view; states the question the view answers."
+     },
+     {
+      "name": "t-brand",
+      "fontSize": "18px",
+      "lineHeight": 1.2,
+      "fontWeight": 700,
+      "letterSpacing": "-0.02em",
+      "sample": "LiMA",
+      "usage": "The wordmark in the rail."
+     },
+     {
+      "name": "t-body",
+      "fontSize": "15px",
+      "lineHeight": 1.5,
+      "fontWeight": 400,
+      "sample": "52 of them are marketing roles by the title rule.",
+      "usage": "Default text, nav labels."
+     },
+     {
+      "name": "t-lede",
+      "fontSize": "14px",
+      "lineHeight": 1.5,
+      "fontWeight": 400,
+      "sample": "CV Online carried 1 796 live listings on 2026-09-30.",
+      "usage": "View lede, fg-2, max 66ch."
+     },
+     {
+      "name": "t-fig-title",
+      "fontSize": "14px",
+      "lineHeight": 1.4,
+      "fontWeight": 600,
+      "sample": "Advertised pay, EUR gross per month",
+      "usage": "Figure card heading."
+     },
+     {
+      "name": "t-table",
+      "fontSize": "13px",
+      "lineHeight": 1.5,
+      "fontWeight": 400,
+      "sample": "Senior Marketing Data Analyst",
+      "usage": "Table cells, menu items, buttons (13.5px)."
+     },
+     {
+      "name": "t-sub",
+      "fontSize": "12px",
+      "lineHeight": 1.5,
+      "fontWeight": 400,
+      "sample": "each line is one listing · dotted = minimum only",
+      "usage": "Figure subtitles, chart labels, legend, table headers, query summary."
+     }
+    ]
+   },
+   {
+    "name": "Mono",
+    "family": "mono",
+    "styles": [
+     {
+      "name": "t-num",
+      "fontSize": "13px",
+      "lineHeight": 1.5,
+      "fontWeight": 400,
+      "sample": "3 120",
+      "usage": "Numeric table cells, SQL editor; tabular figures, right-aligned."
+     },
+     {
+      "name": "t-axis",
+      "fontSize": "11px",
+      "lineHeight": 1.4,
+      "fontWeight": 400,
+      "sample": "9 000",
+      "usage": "Chart axes, values at bar ends, nav shortcut digits, counts."
+     }
+    ]
+   }
+  ]
+ },
+ "spacing": {
+  "tokens": [
+   {
+    "name": "sp-6",
+    "value": "6px",
+    "usage": "Gap in toolbars and schema chips."
+   },
+   {
+    "name": "sp-10",
+    "value": "10px",
+    "usage": "Nav icon gap, nav item inline padding."
+   },
+   {
+    "name": "sp-14",
+    "value": "14px",
+    "usage": "Table cell inline padding, figure header gap."
+   },
+   {
+    "name": "sp-18",
+    "value": "18px",
+    "usage": "Figure header inline padding; rail section gap."
+   },
+   {
+    "name": "sp-22",
+    "value": "22px",
+    "usage": "Gap between figure cards; rail block padding."
+   },
+   {
+    "name": "sp-26",
+    "value": "26px",
+    "usage": "Space under the view lede."
+   },
+   {
+    "name": "sp-48",
+    "value": "48px",
+    "usage": "Stage inline padding at desktop (clamp from 16px)."
+   }
+  ]
+ },
+ "radius": {
+  "tokens": [
+   {
+    "name": "rad-5",
+    "value": "5px",
+    "usage": "Segmented-control buttons."
+   },
+   {
+    "name": "rad-6",
+    "value": "6px",
+    "usage": "Icon buttons, menu items, schema chips."
+   },
+   {
+    "name": "rad-8",
+    "value": "8px",
+    "usage": "Nav pill, buttons, tooltip, error box."
+   },
+   {
+    "name": "rad-10",
+    "value": "10px",
+    "usage": "Menus, popovers, SQL editor; pill height 20 uses 10."
+   },
+   {
+    "name": "rad-12",
+    "value": "12px",
+    "usage": "Figure cards."
+   }
+  ]
+ },
+ "layout": {
+  "tokens": [
+   {
+    "name": "rail-w",
+    "value": "232px",
+    "usage": "Left rail width; becomes a top strip under 820px."
+   },
+   {
+    "name": "view-max",
+    "value": "1040px",
+    "usage": "Max width of a view."
+   },
+   {
+    "name": "nav-h",
+    "value": "36px",
+    "usage": "Nav item and active-pill height."
+   }
+  ]
+ },
+ "shadow": {
+  "tokens": [
+   {
+    "name": "shadow-1",
+    "value": {
+     "light": "0 1px 2px rgba(0,0,0,.04), 0 2px 6px rgba(0,0,0,.04)",
+     "dark": "0 1px 2px rgba(0,0,0,.4), 0 2px 6px rgba(0,0,0,.35)"
+    },
+    "usage": "Active nav pill, pressed segment, hovered button."
+   },
+   {
+    "name": "shadow-2",
+    "value": {
+     "light": "0 1px 2px rgba(0,0,0,.06), 0 4px 10px rgba(0,0,0,.06), 0 12px 28px rgba(0,0,0,.08)",
+     "dark": "0 1px 2px rgba(0,0,0,.5), 0 6px 16px rgba(0,0,0,.5), 0 16px 40px rgba(0,0,0,.55)"
+    },
+    "usage": "Menus, settings popover, tooltip."
+   }
+  ]
+ }
+}

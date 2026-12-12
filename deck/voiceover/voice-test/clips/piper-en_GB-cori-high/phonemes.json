@@ -1,0 +1,82 @@
+{
+ "F1": {
+  "lang": "en",
+  "input": "Dimitrov's bound: n, times the log of the house of alpha, is greater than or equal to one quarter of log two.",
+  "phonemes": "dˈɪmɪtɹˌɒvz bˈaʊnd: ˈɛn, tˈaɪmz ðə lˈɒɡ ɒvðə hˈaʊs ɒv ˈalfə, ɪz ɡɹˈeɪtə ðɐn ɔːɹ ˈiːkwəl tə wˈɒn kwˈɔːtəɹ ɒv lˈɒɡ tˈuː."
+ },
+ "F2": {
+  "lang": "en",
+  "input": "The modulus of z, squared, equals z times z bar. And e, to the i pi, plus one, equals zero.",
+  "phonemes": "ðə mˈɒdjʊləs ɒv zˈɛd, skwˈeəd, ˈiːkwəlz zˈɛd tˈaɪmz zˈɛd bˈɑː. and ˈiː, tə ðɪ ˈaɪ pˈaɪ, plˈʌs wˌɒn, ˈiːkwəlz zˈiəɹəʊ."
+ },
+ "F3": {
+  "lang": "en",
+  "input": "The integral from zero to rho, of two over s, times the arcsine of s, d s.",
+  "phonemes": "ðɪ ˈɪntɪɡɹəl fɹɒm zˈiəɹəʊ tə ɹˈəʊ, ɒv tˈuː ˌəʊvəɹ ˈɛs, tˈaɪmz ðɪ ˈɑːksaɪn ɒv ˈɛs, dˈiː ˈɛs."
+ },
+ "F4": {
+  "lang": "en",
+  "input": "The sum over k, of m, of M sub k over lambda. And theta nought, to the power three halves.",
+  "phonemes": "ðə sˈʌm ˌəʊvə kˈeɪ, ɒv ˈɛm, ɒv ˈɛm sˈʌb kˈeɪ ˌəʊvə lˈamdə. and θˈiːtə nˈɔːt, tə ðə pˈaʊə θɹˈiː hˈɑːvz."
+ },
+ "F5": {
+  "lang": "en",
+  "input": "x cubed, plus x squared, minus one. Its root, alpha, is at least two, to the power one over four n.",
+  "phonemes": "ˈɛks kjˈuːbd, plˈʌs ˈɛks skwˈeəd, mˈaɪnəs wˌɒn. ɪts ɹˈuːt, ˈalfə, ɪz at lˈiːst tˈuː, tə ðə pˈaʊə wˈɒn ˌəʊvə fˈɔːɹ ˈɛn."
+ },
+ "N1": {
+  "lang": "en",
+  "input": "f maps the integers, Z, to the complex numbers, C. f composed with g. n factorial. n choose k.",
+  "phonemes": "ˈɛf mˈaps ðɪ ˈɪntɪdʒəz, zˈɛd, tə ðə kˈɒmplɛks nˈʌmbəz, sˈiː ˈɛf kəmpˈəʊzd wɪð dʒˈiː ˈɛn faktˈɔːɹɪəl ˈɛn tʃˈuːz kˈeɪ."
+ },
+ "N2": {
+  "lang": "en",
+  "input": "The lim inf of a sub n, the lim sup of a sub n, the sup of S, and a is congruent to b, mod p.",
+  "phonemes": "ðə lˈɪm ˈɪnf əvə sˈʌb ˈɛn, ðə lˈɪm sˈʌp əvə sˈʌb ˈɛn, ðə sˈʌp ɒv ˈɛs, and ɐ ɪz kˈɒŋɡɹuːənt tə bˈiː, mˈɒd pˈiː."
+ },
+ "N3": {
+  "lang": "en",
+  "input": "Z is a subset of Q, which is a subset of R, which is a subset of C. For every epsilon greater than zero, there exists a delta greater than zero. a is not equal to b, x is approximately y, and x is an element of S.",
+  "phonemes": "zˈɛd ɪz ɐ sˈʌbsɛt ɒv kjˈuː, wˌɪtʃ ɪz ɐ sˈʌbsɛt ɒv ˈɑː, wˌɪtʃ ɪz ɐ sˈʌbsɛt ɒv sˈiː. fɔːɹ ˈɛvɹɪ ˈɛpsɪlˌɒn ɡɹˈeɪtə ðɐn zˈiəɹəʊ, ðeəɹ ɛɡzˈɪsts ɐ dˈɛltə ɡɹˈeɪtə ðɐn zˈiəɹəʊ ɐ ɪz nˌɒt ˈiːkwəl tə bˈiː, ˈɛks ɪz ɐpɹˈɒksɪmətli wˈaɪ, and ˈɛks ɪz ɐn ˈɛlɪmənt ɒv ˈɛs."
+ },
+ "N4": {
+  "lang": "en",
+  "input": "Partial f, by partial x. Nabla f, the gradient of f. The norm of v. And x bar.",
+  "phonemes": "pˈɑːʃəl ˈɛf, baɪ pˈɑːʃəl ˈɛks. nˈabləɹ ˈɛf, ðə ɡɹˈeɪdiənt ɒv ˈɛf. ðə nˈɔːm ɒv vˈiː. and ˈɛks bˈɑː."
+ },
+ "G1": {
+  "lang": "en",
+  "input": "alpha, beta, gamma, delta, epsilon, zeta, eta, theta, kappa, lambda, mu, nu, xi, pi, rho, sigma, tau, phi, chi, psi, omega.",
+  "phonemes": "ˈalfə, bˈiːtə, ɡˈamə, dˈɛltə, ˈɛpsɪlˌɒn, zˈiːtə, ˈiːtə, θˈiːtə, kˈapə, lˈamdə, mˈuː, nˈuː, ɹˌəʊmən ɪlˈɛvən, pˈaɪ, ɹˈəʊ, sˈɪɡmə, tˈaʊ, fˈaɪ, kˈaɪ, sˈaɪ, əʊmˈeɪɡə."
+ },
+ "G2": {
+  "lang": "en",
+  "input": "Capital gamma, capital delta, capital theta, capital lambda, capital xi, capital sigma, capital phi, capital psi, capital omega, and aleph null.",
+  "phonemes": "kˈapɪtəl ɡˈamə, kˈapɪtəl dˈɛltə, kˈapɪtəl θˈiːtə, kˈapɪtəl lˈamdə, kˈapɪtəl ɹˌəʊmən ɪlˈɛvən, kˈapɪtəl sˈɪɡmə, kˈapɪtəl fˈaɪ, kˈapɪtəl sˈaɪ, kˈapɪtəl əʊmˈeɪɡə, and ˈalɛf nˈʌl."
+ },
+ "W1": {
+  "lang": "en",
+  "input": "The dissymmetrization of a Blaschke product, a sesquilinear form, a holomorphic map, a cyclotomic polynomial, and the monodromy.",
+  "phonemes": "ðə dɪsˌɪmɪtɹaɪzˈeɪʃən əvə blˈaʃk pɹˈɒdʌkt, ɐ sˈɛskwɪlˌɪniə fˈɔːm, ɐ hˌɒləmˈɔːfɪk mˈap, ɐ sˌaɪklətˈɒmɪk pˌɒlɪnˈəʊmɪəl, and ðə mɒnˈəʊdɹəmi."
+ },
+ "W2": {
+  "lang": "en",
+  "input": "The Schur–Siegel–Smyth trace problem, Pisot and Salem numbers, the transfinite diameter, polarization, equidistribution, the resultant, the Wronskian, and Teichmüller space.",
+  "phonemes": "ðə ʃˈɜː sˈiːdʒəl smˈaɪθ tɹˈeɪs pɹˈɒbləm, pˈɪsɒt and sˈeɪləm nˈʌmbəz, ðə tɹansfˈɪnət daɪˈamɪtə, pˌəʊləɹaɪzˈeɪʃən, ˌiːkwɪdˌɪstɹɪbjˈuːʃən, ðə ɹɪzˈʌltənt, ðə ɹˈɒnskiən, and tˈaɪkmuːlə spˈeɪs."
+ },
+ "P1": {
+  "lang": "en",
+  "input": "Schinzel, Zassenhaus, Dobrowolski, Dufresnoy and Chamfy, Bilu, Mignotte, Konyagin, and Akhmedzyanova.",
+  "phonemes": "skˈɪnzəl, zˈasənhˌaʊs, dˌɒbɹaʊˈɒlskɪ, dˈʌfɹɪsnˌɔɪ and tʃˈamfi, bˈɪluː, mɪɡnˈɒt, kˈɒnɪˌadʒɪn, and ˌakhmɪdzɪɐnˈəʊvə."
+ },
+ "P2": {
+  "lang": "en",
+  "input": "Dubinin, Dimitrov, Weierstrass, Chebyshev, Łojasiewicz, Erdős and Turán, and Ramanujan.",
+  "phonemes": "djˈuːbənˌɪn, dˈɪmɪtɹˌɒv, wˈaɪəstɹˌas, tʃˈɛbɪʃˌɛv, lˈɒdʒɐsjˌuːɪkz, ˈɜːdəʊz and tjəɹˈɑːn, and ɹˈamɐnjˌuːdʒən."
+ },
+ "P3": {
+  "lang": "en",
+  "input": "Grothendieck, Noether, Gödel, Kronecker, Mahler, Lehmer, Smyth, Pritsker, Rhin, Stankov, and Garth.",
+  "phonemes": "ɡɹˈɒθəndˌaɪk, nˈəʊðə, ɡˈɜːdəl, kɹˈəʊŋkə, mˈɑːlə, lˈeɪmə, smˈaɪθ, pɹˈɪtskə, ɹˈaɪn, stˈaŋkɒv, and ɡˈɑːθ."
+ }
+}

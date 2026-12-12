@@ -1,0 +1,25 @@
+title.0	4.02s	ɐ wˈeɪ tə ɹˈʌn ɐ tˈiːm ʌv ˌeɪˈaɪ ˈeɪdʒənts, wɪð wˈʌn pˈɜːsən ɪn tʃˈɑːɹdʒ.
+title.1	2.60s	ˈɛvɹi ɹˈuːl ɪn ɪt kˈeɪm fɹʌm sˈʌmθɪŋ ðæt wɛnt ɹˈɔŋ.
+layers.0	3.08s	ˈɛvɹi ˈeɪdʒənt ɪz ɐ sˈɛʃən juː kæn sˈiː ɪnðə sˈaɪdbɑːɹ.
+layers.1	5.38s	æt ðə tˈɑːp, ðɪ ɛɡzˈɛkjuːtˌɪv ˈɔːɹkᵻstɹˌeɪɾɚ. ɪt tˈɔːks tə ðə pˈɜːsən, ænd dˈʌz nˈoʊ tˈæsk wˈɜːk.
+layers.2	3.54s	bᵻlˈoʊ ɪt, ɐ pˈɛɹ ʌv dʒˈɛnɚɹəl ˈɔːɹkᵻstɹˌeɪɾɚz. ðeɪ ˈoʊnli dˈɛlɪɡˌeɪt.
+layers.3	5.85s	sˈiːnjɚ wˈɜːkɚz tˈeɪk wˈʌn tˈæsk ˈiːtʃ, ænd kˈʌt lˈɔŋ wˈʌnz ˌɪntʊ ʃˈɔːɹt pˈiːsᵻz fɔːɹ dʒˈuːnjɚ wˈɜːkɚz.
+layers.4	1.86s	dʒˈuːnjɚ wˈɜːkɚz stˈɑːɹt nˈoʊbɑːdi.
+fresh.0	3.79s	wˈʌn tˈæsk pɜːɹ ˈeɪdʒənt: ˈɛvɹi nˈuː tˈæsk ɡoʊz tʊ ɐ fɹˈɛʃ ˈeɪdʒənt.
+fresh.1	3.68s	wˌɛn ɪɾ ɪz dˈʌn, ðɪ ˈeɪdʒənt ɹˈaɪts ɐ hˈændɔf fˈaɪl, ænd ɪz ˈɑːɹkaɪvd.
+checks.0	5.28s	ˈɛvɹi bɹˈiːf hɐz ɐ tʃˈɛk lˈuːp: ɐ pˈæs ɔːɹ fˈeɪl tˈɛst, ɹᵻpˈiːɾᵻd ʌntˈɪl nˈʌθɪŋ fˈeɪlz.
+checks.1	3.06s	ænd nˈoʊ hˈɪdən sˈʌbeɪdʒənts. ˈɛvɹi wˈɜːkɚɹ ɪz vˈɪzᵻbəl.
+visible.0	3.40s	ɹᵻplˈaɪz ɑːɹ ɐ fjˈuː ʃˈɔːɹt lˈaɪnz, wɪð wˈʌn wˈɪdʒɪt tə klˈɪk.
+visible.1	4.12s	ðə ɹˈɛst lˈaɪvz ɪn fˈaɪlz, ˌɔn ɐ ɹˈuːlz bˈoːɹd, ænd ˌɔn ɐ lˈaɪv tˈaɪmlaɪn.
+wrong1.0	2.15s	wˌʌt wɛnt ɹˈɔŋ, ænd ðə ɹˈuːl ðæt fˈɪkst ɪt.
+wrong1.1	5.48s	ˈeɪdʒənts ɡɑːt tˈæsk ˈæftɚ tˈæsk, ʌntˈɪl ðɛɹ kˈɑːntɛkst fˈɪld ˈʌp. fˈɪks: fɹˈɛʃ ˈeɪdʒənts.
+wrong1.2	4.08s	hˈɪdən sˈʌbeɪdʒənts mˌeɪd wˈɜːk ɪnvˈɪzᵻbəl. fˈɪks: nˈʌn, ˈɛnɪwˌɛɹ.
+wrong1.3	4.09s	ɐn ˈeɪdʒənt ɹᵻpˈoːɹɾᵻd dˈʌn wɪð pˈɑːɹts ʌntˈʌtʃt. fˈɪks: tʃˈɛk lˈuːps.
+wrong2.0	4.78s	lˈɔŋ ɹᵻplˈaɪz wɛnt ʌnɹˈɛd. fˈɪks: ʃˈɔːɹt ɹᵻplˈaɪz, ænd wˈʌn klˈiːn wˈɪdʒɪt.
+wrong2.1	4.75s	wˈʌn ˈɔːɹkᵻstɹˌeɪɾɚ kʊd nˌɑːt fˈɑːloʊ ɐ flˈæt lˈɪst ʌv ˈeɪdʒənts. fˈɪks: ðə lˈeɪɚz.
+wrong2.2	5.08s	ˈɔːɹkᵻstɹˌeɪɾɚz stˈɑːɹɾᵻd æz mˈɛni ˈeɪdʒənts æz ɐlˈaʊd. fˈɪks: wˈʌn ˈeɪdʒənt pɜː tˈæsk.
+limits.0	6.67s	ðɪ ˈæp hɐz lˈɪmɪts tˈuː. ɐ sˈɛʃən kæn stˈɑːɹt ˈʌðɚz ˈoʊnli ɪn ɪts fˈɜːst tˈɜːn, ɔːɹ ɪn ɐ tˈɜːn ðə pˈɜːsən bɪɡˈɪnz.
+limits.1	5.07s	ˈoʊnli ɐ hˈændfəl ɹˈʌn ɐtwˈʌns, ænd ɐ ʃˈɛɹd pˈeɪdʒ tˈeɪks ɐ kˈæpt nˈʌmbɚɹ ʌv ˈʌpdeɪts ɐ dˈeɪ.
+limits.2	4.50s	ˈeɪdʒənts bɹˈaʊzɚz ɑːɹ nˌɑːt sˈaɪnd ˈɪn, sˌoʊ ˈoʊnli ðə pˈɜːsən sˈiːz ðə lˈaɪv bˈoːɹd.
+close.0	3.73s	nˈʌn ʌv ðɪs ɪz fˈɪnɪʃt. ðə ɹˈuːlz tʃˈeɪndʒ wɪð ˈiːtʃ nˈuː pɹˈɑːbləm.
+close.1	4.16s	ðə ɹˈuːlz bˈoːɹd, ðə ɹˈuːlz fˈaɪl ænd ðə lˈaɪv tˈaɪmlaɪn ɑːɹ lˈɪŋkt bᵻlˈoʊ.

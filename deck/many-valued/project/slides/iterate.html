@@ -1,0 +1,33 @@
+<section id="iterate" class="std">
+<p class="eyebrow">Finding 4 · paradox as a process</p>
+<h2>Iterate the doubled liar and you get z² + c</h2>
+<div class="labels"><span class="lab-out">known · Grim 1993 · Mandelbrot 1980</span><span class="lab-ours">our check in Lean</span></div>
+<div class="split" style="grid-template-columns: 1fr 820px;">
+<div class="col">
+<p class="body">Revision (Herzberger, Gupta, 1982): guess, re-evaluate, repeat.</p>
+<div class="fig" style="width:700px;height:70px;"><svg aria-label="The plain liar under revision: true, false, true, false, true, false, alternating forever" width="700" height="70" viewBox="0 0 700 70" xmlns="http://www.w3.org/2000/svg"><g font-family="Inter, Arial, sans-serif" font-size="28" font-weight="700" text-anchor="middle">
+<rect x="0" y="5" width="100" height="60" fill="#0072b2"/><text x="50" y="45" fill="#fff">T</text><rect x="116" y="5" width="100" height="60" fill="#e3eef8"/><text x="166" y="45" fill="#1b1c20">F</text>
+<rect x="232" y="5" width="100" height="60" fill="#0072b2"/><text x="282" y="45" fill="#fff">T</text><rect x="348" y="5" width="100" height="60" fill="#e3eef8"/><text x="398" y="45" fill="#1b1c20">F</text>
+<rect x="464" y="5" width="100" height="60" fill="#0072b2"/><text x="514" y="45" fill="#fff">T</text><rect x="580" y="5" width="100" height="60" fill="#e3eef8"/><text x="630" y="45" fill="#1b1c20">F</text></g></svg></div>
+<p class="math">liar: x ↦ 1 − x &nbsp;(period 2)</p>
+<p class="math">doubled: x ↦ 1 − p·x²<br>z = −p·x ⇒ z ↦ z² + c, c = −p</p>
+<p class="body">c from 0 to −1: settles, then cycles. Further on: never repeats (Li–Yorke 1975).</p>
+<p class="ety"><b>iterate</b> — Latin <i>iterare</i>, to repeat</p>
+</div>
+<div class="fig" style="width:773px;height:580px;">
+<img src="/_blob/526f0e6bd594777a25f4860bef0418da" alt="The Mandelbrot set, computed by escape time, real part from minus 2.2 to 0.8" style="position:absolute;left:0px;top:0px;width:773px;height:580px;object-fit:contain;">
+<svg aria-label="On the Mandelbrot set, the real segment from c = 0 to c = −1 is drawn in orange: from 0 to −3/4 the revision settles, from −3/4 to −1 it cycles; c = −1, the classical liar, is the centre of the period-2 bulb" width="773" height="580" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg" style="position:absolute;left:0px;top:0px;">
+<line x1="587" y1="300" x2="320" y2="300" stroke="#d55e00" stroke-width="8"/>
+<circle cx="587" cy="300" r="10" fill="#fbfaf7" stroke="#d55e00" stroke-width="4"/><circle cx="387" cy="300" r="10" fill="#fbfaf7" stroke="#d55e00" stroke-width="4"/><circle cx="320" cy="300" r="10" fill="#fbfaf7" stroke="#d55e00" stroke-width="4"/>
+<g font-family="IBM Plex Mono, monospace" font-size="24" font-weight="500">
+<rect x="520" y="322" width="180" height="64" fill="#fbfaf7"/><text x="530" y="348" fill="#1b1c20">c = 0, p = 0</text><text x="530" y="376" fill="#0b4a86">settles</text>
+<rect x="340" y="190" width="200" height="64" fill="#fbfaf7"/><text x="350" y="216" fill="#1b1c20">c = −¾</text><text x="350" y="244" fill="#a84a00">then cycles</text>
+<rect x="20" y="430" width="330" height="64" fill="#fbfaf7"/><text x="30" y="456" fill="#1b1c20">c = −1: classical liar,</text><text x="30" y="484" fill="#1b1c20">centre of period-2 bulb</text>
+<line x1="320" y1="312" x2="200" y2="428" stroke="#1b1c20" stroke-width="2"/>
+</g></svg>
+</div>
+</div>
+<p class="foot">Ours: <span class="meta">lean/GodelMonodromy/ProductLiar.lean</span>, <span class="meta">explore/MANDELBROT-LIAR.md</span>. Outside: <a href="https://doi.org/10.1109/91.251925">Grim 1993</a> · <a href="https://doi.org/10.1111/j.1749-6632.1980.tb29690.x">Mandelbrot 1980</a> · <a href="https://plato.stanford.edu/entries/truth-revision/">revision theory</a> · <a href="https://doi.org/10.1080/00029890.1975.11994008">Li–Yorke 1975</a></p>
+<img class="vo" src="/_blob/be4418dbdfb604bcc9ae41b3efd07021" data-video="/_blob/056b0774abd0b1097aa723cca8bc1bee" data-video-sound="on" data-video-loop="off" alt="Voiceover for this slide: a voice reading the narration in the speaker notes; it starts when the slide is presented">
+<aside>Next, a paradox as a process. To iterate comes from the Latin for "to repeat". Guess a value, recompute, and repeat. The plain liar alternates between true and false. Combine the liar with itself by multiplying values, and the process becomes the one that draws the Mandelbrot set. Depending on one setting, it settles, cycles, or never repeats. Patrick Grim noticed this decades ago, so it is known. We checked it with the Lean proof assistant.</aside>
+</section>

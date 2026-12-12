@@ -1,0 +1,15 @@
+restart: crude obj=-0.2595  refined A=-0.5639 B=-0.2255  min=-0.5639
+restart: crude obj=-0.2787  refined A=-0.5867 B=-0.2448  min=-0.5867
+restart: crude obj=-0.1943  refined A=-0.4750 B=-0.1603  min=-0.4750
+restart: crude obj=-0.1863  refined A=-0.4649 B=-0.1524  min=-0.4649
+restart: crude obj=-0.2067  refined A=-0.4930 B=-0.1728  min=-0.4930
+restart: crude obj=-0.2130  refined A=-0.4991 B=-0.1790  min=-0.4991
+restart: crude obj=-0.2230  refined A=-0.5104 B=-0.1890  min=-0.5104
+restart: crude obj=-0.2723  refined A=-0.5731 B=-0.2384  min=-0.5731
+restart: crude obj=-0.2163  refined A=-0.5087 B=-0.1824  min=-0.5087
+restart: crude obj=-0.3100  refined A=-0.6283 B=-0.2761  min=-0.6283
+restart: crude obj=-0.2427  refined A=-0.5357 B=-0.2088  min=-0.5357
+restart: crude obj=-0.1846  refined A=-0.4630 B=-0.1507  min=-0.4630
+BEST obj(B)=-0.1507 A=-0.4630 B=-0.1507
+psi/pi = [0.0835, 0.2208, 0.0988, 0.3421, 0.3683, 0.429, 0.4738, 0.4909, 0.7023, 0.8823]
+phi/pi = []

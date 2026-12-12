@@ -1,0 +1,1 @@
+the sum over k of m of m sub k over lambda and theta naught to the power three halves.

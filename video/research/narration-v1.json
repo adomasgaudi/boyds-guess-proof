@@ -1,0 +1,70 @@
+{
+ "_note": "Explainer research video, v1 (12 Dec 2026). Numbers from deck/video-quality/data.json (12 Dec revision) and deck/hook-analytics/hooks.json; every spoken number is checked in CHECK.md. Hook chosen with the hook analytics: an object on screen at 0 s (the 41 scored videos), the viewer asked to predict by ~15 s, the prediction answered on screen in s03-s05 and again in s09. Voice: Kokoro af_heart via tts.mjs.",
+ "scenes": [
+  { "id": "s01", "title": "Forty-one videos", "lines": [
+   { "cap": "dots", "say": "Here are forty-one maths and physics explainers, each one scored on the same seventeen questions." },
+   { "cap": "channels", "say": "Twenty-six come from YouTube channels you might know: Veritasium, Vee sauce, Numberphile, Three Blue One Brown, and four more." },
+   { "cap": "ours", "say": "Fifteen are ours. They're the diamonds, down here." },
+   { "cap": "guess", "say": "Before I tell you why they're down there, make a guess." },
+   { "cap": "options", "say": "Are ours too hard to follow? Too slow? Or is it something else?" }
+  ]},
+  { "id": "s02", "title": "How big the gap is", "lines": [
+   { "cap": "scale", "say": "First, how big is the gap? Each question gets nought to five, and the overall score is the average." },
+   { "cap": "theirs", "say": "The channels' videos land between about two and three quarters, and four and a quarter." },
+   { "cap": "ours", "say": "Ours land between one, and about two and a third." },
+   { "cap": "none", "say": "So not one of ours reaches the weakest channel video in the set." },
+   { "cap": "caveat", "say": "One caveat, because it matters here. A single rater scored all of this, from transcripts, so treat a one-point difference as noise. This one's nearly two points." }
+  ]},
+  { "id": "s03", "title": "Too hard?", "lines": [
+   { "cap": "q", "say": "So, take your first guess. Were ours too hard?" },
+   { "cap": "grade", "say": "There's a standard measure for that: the school grade a text is written for, worked out from sentence length and long words." },
+   { "cap": "bars", "say": "The channels write at about grade eight. We write at about grade six." },
+   { "cap": "sent", "say": "Their sentences are longer, too. Seventeen words on average, against our eleven." },
+   { "cap": "no", "say": "So ours were easier, not harder. We'd cut everything into short, flat sentences." },
+   { "cap": "why", "say": "And theirs are long for a reason. Each one carries a because, a but, or a so, and that's what lets you follow it." }
+  ]},
+  { "id": "s04", "title": "Too slow?", "lines": [
+   { "cap": "q", "say": "What about speed? Maybe we rush." },
+   { "cap": "wpm", "say": "It's the other way round. The channels speak at about a hundred and seventy words a minute. We speak at about a hundred and fifty." },
+   { "cap": "mp", "say": "Minute Physics runs at two hundred, and it's still easy to follow." },
+   { "cap": "why", "say": "That's because the drawing appears stroke by stroke, with the sentence. Your eyes and your ears get the same thing at the same moment." }
+  ]},
+  { "id": "s05", "title": "One small word", "lines": [
+   { "cap": "q", "say": "So if it isn't difficulty, and it isn't speed, what is it?" },
+   { "cap": "you", "say": "The biggest single gap in the whole table is one small word. You." },
+   { "cap": "rate", "say": "The channels say you, or your, about thirteen times in every thousand words. We say it about once." },
+   { "cap": "person", "say": "And it comes with the rest of a person talking. They say I and we five times as often as we do. They say it's and don't. Most of ours never do." },
+   { "cap": "but", "say": "But one channel almost never says you. Science Click. And it still scores well." },
+   { "cap": "pic", "say": "Because its picture never stops moving. The animation is the argument." }
+  ]},
+  { "id": "s06", "title": "Picture and sentence", "lines": [
+   { "cap": "q", "say": "That's the second gap: whether the picture moves when the sentence moves." },
+   { "cap": "steps", "say": "We looked at every video once every ten seconds, and asked: has the picture changed?" },
+   { "cap": "grids", "say": "For the channels, it had changed in seven steps out of ten. In our rendered videos, in one out of ten." },
+   { "cap": "match", "say": "And when we scored whether the picture shows what the words are saying, the channels got four and a half out of five. We got two." }
+  ]},
+  { "id": "s07", "title": "The first minute", "lines": [
+   { "cap": "q", "say": "Then we looked at nothing but the first minute of every video." },
+   { "cap": "count", "say": "Half the channel openings had a natural hook: a real puzzle from the material, put to you early, and answered later. Two of our fifteen did." },
+   { "cap": "mp", "say": "Minute Physics opens like this. Why is the sky dark at night?" },
+   { "cap": "ours", "say": "One of ours opens like this. This deck is about revision theory." },
+   { "cap": "times", "say": "Ours show you an object sooner than theirs do. But we ask about it four times later, and often we've given the answer away first." },
+   { "cap": "bad", "say": "Neither set had a bad hook, and that matters, because a bad hook is worse than none. Their weak ones fail by hype. Ours fail by agenda." }
+  ]},
+  { "id": "s08", "title": "What the rubric missed", "lines": [
+   { "cap": "turn", "say": "But the rubric missed something, and it's worth showing you." },
+   { "cap": "cloud", "say": "This picture is from one of ours, called: How hard do the roots push back?" },
+   { "cap": "what", "say": "Every point is a root of a polynomial whose coefficients are only minus one, nought, or one. All of them, up to degree ten. About half a million points." },
+   { "cap": "holes", "say": "They crowd towards the circle, but they leave holes, at a few special points on it." },
+   { "cap": "score", "say": "On the words, that video scored low. Overall, about two and a quarter. And yet you can look at this for a long time." },
+   { "cap": "fix", "say": "The rubric had no line for beauty, or for a picture made from real data. It's been revised since, to score the picture itself." },
+   { "cap": "so", "say": "So the gap isn't that we can't make a picture worth looking at. It's that we didn't talk to you over it." }
+  ]},
+  { "id": "s09", "title": "Back to your guess", "lines": [
+   { "cap": "back", "say": "So, back to your guess." },
+   { "cap": "x", "say": "Too hard? No. Ours were easier. Too slow? No. They're faster." },
+   { "cap": "answer", "say": "What separates them is a person, talking to you about one question, with the picture moving when the sentence moves." },
+   { "cap": "end", "say": "None of that needs a bigger budget. It needs us to say you." }
+  ]}
+ ]
+}

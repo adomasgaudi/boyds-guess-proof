@@ -1,0 +1,82 @@
+{
+ "F1": {
+  "lang": "en",
+  "input": "n · log house(α) ≥ ¼ · log 2",
+  "phonemes": "ˈɛn lˈɒɡ hˈaʊs ˈalfə ɡɹˈeɪtəɹ ɔːɹ ˈiːkwəl tʊ ɐ kwˈɔːtə lˈɒɡ tˈuː"
+ },
+ "F2": {
+  "lang": "en",
+  "input": "|z|² = z · z̄ , e^{iπ} + 1 = 0",
+  "phonemes": "zˈɛd tˈuː ˈiːkwəlz zˈɛd z, ˈiː ɪpˈaɪ plˈʌs wˈɒn ˈiːkwəlz zˈiəɹəʊ"
+ },
+ "F3": {
+  "lang": "en",
+  "input": "∫_{0}^{ρ} (2/s) · arcsin s ds",
+  "phonemes": "ˈɪntɪɡɹəl zˈiəɹəʊ ɹˈəʊ tˈuː slˈaʃ ˈɛs ˈɑːksɪn ˈɛs dˌiːˈɛs"
+ },
+ "F4": {
+  "lang": "en",
+  "input": "Σ_{k} m(M_{k} / λ) , θ_{0}^{3/2}",
+  "phonemes": "sˈɪɡmə kˈeɪ ˈɛm ˈɛm kˈeɪ slˈaʃ lˈamdə, θˈiːtə zˈiəɹəʊ θɹˈiː slˈaʃ tˈuː"
+ },
+ "F5": {
+  "lang": "en",
+  "input": "x³ + x² − 1 , α ≥ 2^{1/(4n)}",
+  "phonemes": "ˈɛks θɹˈiː plˈʌs ˈɛks tˈuː mˈaɪnəs wˈɒn, ˈalfə ɡɹˈeɪtəɹ ɔːɹ ˈiːkwəl tə tˈuː wˈɒn slˈaʃ fˈɔːɹ ˈɛn"
+ },
+ "N1": {
+  "lang": "en",
+  "input": "f : ℤ → ℂ , f ∘ g , n! , (n choose k)",
+  "phonemes": "ˈɛf: lˌɛtətˈuːwˈɒntˈuːfˈɔː ɹˈaɪt ˈaɹəʊ lˌɛtətˈuːwˈɒnzˈiəɹəʊtˈuː, ˈɛf dʒˈiː, ˈɛn! ˈɛn tʃˈuːz kˈeɪ"
+ },
+ "N2": {
+  "lang": "en",
+  "input": "lim inf a_{n} , lim sup a_{n} , sup S , a ≡ b (mod p)",
+  "phonemes": "lˈɪm ˈɪnf ɐ ˈɛn, lˈɪm sˈʌp ɐ ˈɛn, sˈʌp ˈɛs, ɐ aɪdˈɛntɪkəl tə bˈiː mˈɒd pˈiː"
+ },
+ "N3": {
+  "lang": "en",
+  "input": "ℤ ⊂ ℚ ⊂ ℝ ⊂ ℂ ; ∀ε > 0 ∃δ > 0 ; a ≠ b , x ≈ y , x ∈ S",
+  "phonemes": "lˌɛtətˈuːwˈɒntˈuːfˈɔː lˌɛtətˈuːwˈɒnwˈɒnˈeɪ lˌɛtətˈuːwˈɒnwˈɒndˈiː lˌɛtətˈuːwˈɒnzˈiəɹəʊtˈuː; ˈɛpsɪlˌɒn zˈiəɹəʊ dˈɛltə zˈiəɹəʊ; ɐ nˌɒt ˈiːkwəl tə bˈiː, ˈɛks ɐpɹˈɒksɪmətli wˈaɪ, ˈɛks ˈɛs"
+ },
+ "N4": {
+  "lang": "en",
+  "input": "∂f/∂x , ∇f , ‖v‖ , x̄",
+  "phonemes": "dˈɛltəɹ ˈɛf slaʃdˈɛltəɹ ˈɛks, ˈɛf, vˈiː, ks"
+ },
+ "G1": {
+  "lang": "en",
+  "input": "α β γ δ ε ζ η θ κ λ μ ν ξ π ρ σ τ φ χ ψ ω",
+  "phonemes": "ˈalfə bˈiːtə ɡˈamə dˈɛltə ˈɛpsɪlˌɒn zˈiːtə ˈiːtə θˈiːtə kˈapə lˈamdə mjˈuː njˈuː ksˈaɪ pˈaɪ ɹˈəʊ sˈɪɡmə tˈaʊ fˈaɪ tʃˈaɪ psˈaɪ ˈəʊmɪɡə"
+ },
+ "G2": {
+  "lang": "en",
+  "input": "Γ Δ Θ Λ Ξ Σ Φ Ψ Ω , ℵ_{0}",
+  "phonemes": "ɡˈamə dˈɛltə θˈiːtə lˈamdə ksˈaɪ sˈɪɡmə fˈaɪ psˈaɪ ˈəʊmɪɡə, lˌɛtətˈuːwˈɒnθɹˈiːfˈaɪv zˈiəɹəʊ"
+ },
+ "W1": {
+  "lang": "en",
+  "input": "dissymmetrization, Blaschke product, sesquilinear, holomorphic, cyclotomic, monodromy",
+  "phonemes": "dɪsˌɪmɪtɹaɪzˈeɪʃən, blˈaʃk pɹˈɒdʌkt, sˈɛskwɪlˌɪniə, hˌɒləmˈɔːfɪk, sˌaɪklətˈɒmɪk, mɒnˈəʊdɹəmi"
+ },
+ "W2": {
+  "lang": "en",
+  "input": "Schur–Siegel–Smyth trace problem, Pisot and Salem numbers, transfinite diameter, polarization, equidistribution, resultant, Wronskian, Teichmüller space",
+  "phonemes": "ʃˈɜː sˈiːdʒəl smˈaɪθ tɹˈeɪs pɹˈɒbləm, pˈɪsɒt and sˈeɪləm nˈʌmbəz, tɹansfˈɪnət daɪˈamɪtə, pˌəʊləɹaɪzˈeɪʃən, ˌiːkwɪdˌɪstɹɪbjˈuːʃən, ɹɪzˈʌltənt, ɹˈɒnskiən, tˈaɪkmuːlə spˈeɪs"
+ },
+ "P1": {
+  "lang": "en",
+  "input": "Schinzel, Zassenhaus, Dobrowolski, Dufresnoy, Chamfy, Bilu, Mignotte, Konyagin, Akhmedzyanova",
+  "phonemes": "skˈɪnzəl, zˈasənhˌaʊs, dˌɒbɹaʊˈɒlskɪ, dˈʌfɹɪsnˌɔɪ, tʃˈamfi, bˈɪluː, mɪɡnˈɒt, kˈɒnɪˌadʒɪn, ˌakhmɪdzɪɐnˈəʊvə"
+ },
+ "P2": {
+  "lang": "en",
+  "input": "Dubinin, Dimitrov, Weierstrass, Chebyshev, Łojasiewicz, Erdős, Turán, Ramanujan",
+  "phonemes": "djˈuːbənˌɪn, dˈɪmɪtɹˌɒv, wˈaɪəstɹˌas, tʃˈɛbɪʃˌɛv, lˈɒdʒɐsjˌuːɪkz, ˈɜːdəʊz, tjəɹˈɑːn, ɹˈamɐnjˌuːdʒən"
+ },
+ "P3": {
+  "lang": "en",
+  "input": "Grothendieck, Noether, Gödel, Kronecker, Mahler, Lehmer, Smyth, Pritsker, Rhin, Stankov, Garth",
+  "phonemes": "ɡɹˈɒθəndˌaɪk, nˈəʊðə, ɡˈɜːdəl, kɹˈəʊŋkə, mˈɑːlə, lˈeɪmə, smˈaɪθ, pɹˈɪtskə, ɹˈaɪn, stˈaŋkɒv, ɡˈɑːθ"
+ }
+}

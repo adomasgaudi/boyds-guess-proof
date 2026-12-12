@@ -1,0 +1,31 @@
+<style>
+.g{display:grid;grid-template-columns:230px minmax(0,1fr);align-items:center;column-gap:10px}
+.gh{font-size:11px;font-weight:600;padding:8px 0 2px;border-bottom:0.5px solid var(--border)}
+.ln{border-bottom:0.5px solid var(--border);padding:3px 0}
+.ln .sub{padding-left:27px}
+.ln:hover{background:var(--fill-ghost-hover)}
+.pl .trk{height:20px}
+</style>
+<div class="tb"><button id="lgb"><i class="ti ti-info-circle"></i> Legend</button><button id="evb" class="on"><i class="ti ti-box"></i> Artifacts on lanes</button><span class="sp"></span><span id="cnt"></span></div>
+<div class="lg" id="lg"></div>
+<div id="ns"></div>
+<div class="g"><div></div><div class="ax mono" id="ax"></div></div>
+<div class="g ln pl"><div class="ag"><span class="av" style="background:var(--bg-neutral)"><i class="ti ti-user"></i></span><b>Your prompts</b></div><div class="trk" id="pt"></div></div>
+<div id="rows"></div>
+<div class="ctl" id="ctl"></div>
+<script>
+let EV = true;
+function draw() {
+  const u = U(), [a, b] = win(u);
+  $("ns").innerHTML = needStrip(u);
+  $("ax").innerHTML = axis(a, b);
+  $("pt").innerHTML = ticks(a, b) + DATA.prompts.filter((p) => p.t <= u && p.t >= a).map((p) => `<span class="b-pr" style="left:${X(p.t, a, b)}%" title="${hm(p.t)} → ${p.agent}: ${esc(p.text)}"></span>`).join("");
+  const vis = SES.filter((s) => s.first <= u && (s.last >= a || ["working", "needs", "quiet"].includes(stateAt(s, u))));
+  const groups = Object.keys(TOP).map((k) => [k, vis.filter((s) => s.topic === k).sort((p, q) => q.first - p.first)]).filter((g) => g[1].length);
+  $("rows").innerHTML = groups.map(([k, ss]) => `<div class="gh" style="color:${tc(k)}">${esc(TOP[k][0])} · ${ss.length}</div>` + ss.map((s) => { const st = stateAt(s, u); return `<div class="g ln"><div style="min-width:0"><div class="ag">${agName(s)}${st !== "idle" ? pill(st) : ""}</div><div class="sub" title="${esc(doingOf(s, u))}">${esc(doingOf(s, u))}</div></div><div class="trk">${bars(s, a, b, u, { events: EV })}</div></div>`; }).join("")).join("");
+  $("cnt").textContent = vis.length + " agents in this window";
+}
+legend("lgb", "lg", () => [LEG_PROMPT, ...LEG_STATE, ...LEG_KIND(), ...LEG_EV(), ...LEG_TOPIC()]);
+$("evb").onclick = () => { EV = !EV; $("evb").classList.toggle("on", EV); draw(); };
+ctl("ctl", draw); draw();
+</script>

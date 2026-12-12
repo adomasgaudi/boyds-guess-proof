@@ -1,0 +1,53 @@
+== 1. Lebedev-Milin on random f ==
+  300 random f: max lhs/rhs = 1.0000 (<= 1 expected)
+== 3. Lemma E (L(r, rho)) vs brute force ==
+  r=0.95, rho=0.87: L_exact=2.140327 [(1, 1), (14, 1)]; brute(<=3 terms, x<=2, m<=30) = 2.140327 ((1, 14), (1, 1))
+  r=0.977, rho=0.868837: L_exact=2.475781 [(1, 1), (14, 1)]; brute(<=3 terms, x<=2, m<=30) = 2.475781 ((1, 14), (1, 1))
+  r=0.948, rho=0.754878: L_exact=2.484955 [(1, 1), (5, 1)]; brute(<=3 terms, x<=2, m<=30) = 2.484955 ((1, 5), (1, 1))
+== 2. inequality chain on actual j = 2 (and j = 1) units ==
+  z^n + 1 - z^2 - z^4: n=26 j=2 c=0.7437 logM=0.4807 log|Res|=7.742  X/n=0.7004  W_crude=4.0520  W_ref=4.6777
+     r=0.9: log sum g^2 r^2m = 0.7414  <= bound 21.5216  OK
+     r=0.95: log sum g^2 r^2m = 1.0496  <= bound 208.0852  OK
+  z^n + 1 - z^2 - z^4: n=58 j=2 c=0.8051 logM=0.4812 log|Res|=6.592  X/n=0.8653  W_crude=4.1472  W_ref=4.0025
+     r=0.9: log sum g^2 r^2m = 0.7355  <= bound 9.1216  OK
+     r=0.95: log sum g^2 r^2m = 0.9128  <= bound 71.0305  OK
+     r=0.977: log sum g^2 r^2m = 1.1836  <= bound 1044.7049  OK
+  z^n + 1 - z^2 - z^4: n=118 j=2 c=0.8037 logM=0.4812 log|Res|=8.086  X/n=0.8548  W_crude=4.1312  W_ref=3.5951
+     r=0.9: log sum g^2 r^2m = 0.7355  <= bound 4.1537  OK
+     r=0.95: log sum g^2 r^2m = 0.9074  <= bound 22.7731  OK
+     r=0.977: log sum g^2 r^2m = 1.0168  <= bound 288.6537  OK
+  z^n + 1 + z - z^2: n=29 j=1 c=0.8051 logM=0.4812 log|Res|=3.296  X/n=0.8653  W_crude=2.7591  W_ref=2.4920
+     r=0.9: log sum g^2 r^2m = 0.9072  <= bound 19.2556  OK
+     r=0.95: log sum g^2 r^2m = 1.1234  <= bound 199.2448  OK
+  z^n + 1 + z - z^2: n=59 j=1 c=0.8037 logM=0.4812 log|Res|=4.043  X/n=0.8548  W_crude=2.7440  W_ref=2.1239
+     r=0.9: log sum g^2 r^2m = 0.9026  <= bound 6.9383  OK
+     r=0.95: log sum g^2 r^2m = 1.0043  <= bound 56.1931  OK
+     r=0.977: log sum g^2 r^2m = 1.2173  <= bound 897.1947  OK
+  z^n + 1 + z - z^2: n=119 j=1 c=0.8045 logM=0.4812 log|Res|=4.762  X/n=0.8422  W_crude=2.7396  W_ref=1.9259
+     r=0.9: log sum g^2 r^2m = 0.9026  <= bound 3.3768  OK
+     r=0.95: log sum g^2 r^2m = 0.9995  <= bound 17.9695  OK
+     r=0.977: log sum g^2 r^2m = 1.0608  <= bound 247.1474  OK
+  z^n - z^2 - 1 (j=2?): n=30 j=12 c=0.7173 logM=0.3222 log|Res|=-0.000  X/n=1.5735  W_crude=18.0940  W_ref=nan
+     r=0.9: log sum g^2 r^2m = 0.5079  <= bound nan  n/a
+     r=0.95: log sum g^2 r^2m = 0.6851  <= bound nan  n/a
+  z^n - z^2 - 1 (j=2?): n=60 j=22 c=0.7050 logM=0.3229 log|Res|=0.000  X/n=2.9436  W_crude=31.9045  W_ref=40.2234
+     r=0.9: log sum g^2 r^2m = 0.5045  <= bound 21.7602  OK
+     r=0.95: log sum g^2 r^2m = 0.5994  <= bound 128.4520  OK
+     r=0.977: log sum g^2 r^2m = 0.7640  <= bound 1238.0402  OK
+  z^n - z^2 - 1 (j=2?): n=120 j=42 c=0.6990 logM=0.3230 log|Res|=0.000  X/n=5.6126  W_crude=59.6050  W_ref=66.8998
+     r=0.9: log sum g^2 r^2m = 0.5045  <= bound 16.5152  OK
+     r=0.95: log sum g^2 r^2m = 0.5958  <= bound 81.9044  OK
+     r=0.977: log sum g^2 r^2m = 0.6537  <= bound 618.4101  OK
+  z^n + 1 - z^6 - z^8: n=22 j=6 c=0.8275 logM=0.3944 log|Res|=4.159  X/n=0.7107  W_crude=9.9339  W_ref=15.7550
+     r=0.9: log sum g^2 r^2m = 0.4033  <= bound 56.5724  OK
+     r=0.95: log sum g^2 r^2m = 1.0989  <= bound 524.1398  OK
+  z^n + 1 - z^6 - z^8: n=58 j=14 c=1.0666 logM=0.4309 log|Res|=6.271  X/n=1.0672  W_crude=21.5358  W_ref=29.1515
+     r=0.9: log sum g^2 r^2m = 0.3838  <= bound 47.3909  OK
+     r=0.95: log sum g^2 r^2m = 0.6955  <= bound 346.3885  OK
+     r=0.977: log sum g^2 r^2m = 1.3263  <= bound 4281.8130  OK
+  z^n + 1 - z^6 - z^8: n=118 j=22 c=1.0543 logM=0.4305 log|Res|=7.941  X/n=1.5414  W_crude=32.5413  W_ref=37.0008
+     r=0.9: log sum g^2 r^2m = 0.3837  <= bound 26.2175  OK
+     r=0.95: log sum g^2 r^2m = 0.6834  <= bound 154.8407  OK
+     r=0.977: log sum g^2 r^2m = 0.9103  <= bound 1518.5185  OK
+  x^6 + x^4 - 1 (c = B0, j = 2): n=6 j=2 c=0.4218 logM=0.2812 log|Res|=0.000  X/n=0.8436  W_crude=3.4879  W_ref=6.9055
+     r=0.9: log sum g^2 r^2m = 0.8999  <= bound 34.5743  OK

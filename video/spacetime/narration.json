@@ -1,0 +1,240 @@
+{
+ "_note": "Spacetime-manner explainer. 'say' goes to Kokoro af_heart (lexicon + inline [text](/ipa/)). 'label' is the honesty label; 'src' the project file that backs the line. SCRIPT.md is generated from this file by make-script.mjs.",
+ "scenes": [
+  {
+   "id": "open",
+   "lines": [
+    {
+     "say": "Polynomials with whole-number coefficients are about the simplest objects in mathematics. Yet their roots obey surprisingly rigid rules.",
+     "label": "framing",
+     "src": "—"
+    },
+    {
+     "say": "Here are the roots of every polynomial with leading coefficient one and other coefficients minus one, zero, or one, up to degree ten. They crowd towards the unit circle. But around the roots of unity, there are visible holes.",
+     "label": "computed here (roots.mjs), visible in the frame",
+     "src": "roots.mjs"
+    },
+    {
+     "say": "Integer coefficients make roots keep their distance. How strongly was a question posed in nineteen sixty-five, and settled in twenty nineteen by an argument that is secretly about electrostatics, with one constant at its heart: one quarter of log two.",
+     "label": "cited",
+     "src": "explore/TARGETS-1.md L26; explore/DIMITROV-CONSTANT.md Verdict 1"
+    },
+    {
+     "say": "A conjecture about a spiky shape called a hedgehog would raise that constant to one half of the log of root seventeen, minus one, over two. Is it known? Let's build up to it.",
+     "label": "conjecture",
+     "src": "explore/DIMITROV-CONSTANT.md §2"
+    }
+   ]
+  },
+  {
+   "id": "house",
+   "lines": [
+    {
+     "say": "Start with an algebraic integer, alpha: a root of a polynomial with integer coefficients and leading coefficient one. Take the smallest such polynomial. Its degree is n, and its roots are the conjugates of alpha.",
+     "label": "definition",
+     "src": "—"
+    },
+    {
+     "say": "The house of alpha is the largest distance of a conjugate from the origin. For this root of Lehmer's polynomial, of degree ten, the house is one point one seven six.",
+     "label": "definition; computed",
+     "src": "post/dimitrov-figure.facts.json lehmerHouse"
+    },
+    {
+     "say": "If every conjugate lies on or inside the unit circle, a theorem of Kronecker says alpha is zero or a root of unity. So every other algebraic integer has house bigger than one.",
+     "label": "cited (Kronecker 1857)",
+     "src": "explore/EXPLORE-1.md L64; explore/KAPPA-BOUND.md L25"
+    },
+    {
+     "say": "But by how much? Can the house get as close to one as we like?",
+     "label": "framing",
+     "src": "—"
+    }
+   ]
+  },
+  {
+   "id": "sz",
+   "lines": [
+    {
+     "say": "In nineteen sixty-five, Schinzel and Zassenhaus conjectured that it cannot: the house should exceed one, plus c over n, for one fixed constant c.",
+     "label": "cited",
+     "src": "explore/TARGETS-1.md L26; explore/KAPPA-BOUND.md L125"
+    },
+    {
+     "say": "One over n is the natural scale. x to the n, minus two, has house the [nth](/ˈɛnθ/) root of two, roughly one, plus log two over n.",
+     "label": "standard arithmetic",
+     "src": "checked in CHECK.md"
+    },
+    {
+     "say": "In logarithms: n, times the log of the house, is at least c. For more than fifty years, nobody could prove that any fixed c works.",
+     "label": "cited",
+     "src": "explore/TARGETS-1.md L26 (1965 conjecture settled 2019)"
+    },
+    {
+     "say": "Then, in twenty nineteen, Vesselin Dimitrov proved it, with c equal to one quarter of log two, about zero point one seven three.",
+     "label": "cited (Dimitrov 2019)",
+     "src": "explore/DIMITROV-CONSTANT.md Verdict 1; explore/PREPRINTS-CHECK.md §5"
+    }
+   ]
+  },
+  {
+   "id": "proof",
+   "lines": [
+    {
+     "say": "His proof is a contest between arithmetic and analysis. Let P two be the polynomial whose roots are the squares of the conjugates, and P four the one whose roots are their fourth powers.",
+     "label": "cited (Dimitrov eq. 1)",
+     "src": "explore/DIMITROV-CONSTANT.md §1"
+    },
+    {
+     "say": "Because P four is congruent to P two, modulo four, the square root of P two times P four expands in powers of one over x with integer coefficients.",
+     "label": "cited (Dimitrov Lemma 2.1, Prop 2.2)",
+     "src": "explore/DIMITROV-CONSTANT.md §1"
+    },
+    {
+     "say": "That function branches at the squares and fourth powers of the conjugates. Cut the plane along straight spikes from the origin to those points, and outside the cuts it is single-valued.",
+     "label": "cited",
+     "src": "explore/DIMITROV-CONSTANT.md §1 'cut set'"
+    },
+    {
+     "say": "Two n spikes from one point. This shape is called a hedgehog.",
+     "label": "cited",
+     "src": "explore/DIMITROV-CONSTANT.md §1"
+    },
+    {
+     "say": "Now a criterion of [Bertrandias](/bˌɛɹtɹɑːndjˈɑːs/): a power series with integer coefficients that lives outside a set of capacity less than one must be rational. And if this one is rational, alpha is a root of unity.",
+     "label": "cited (Bertrandias, Dimitrov Cor 5, Lemma 2.3)",
+     "src": "explore/DIMITROV-CONSTANT.md §1"
+    },
+    {
+     "say": "So everything comes down to one geometric question. How big is the capacity of the hedgehog?",
+     "label": "cited",
+     "src": "explore/DIMITROV-CONSTANT.md §1 threshold d(K) < 1"
+    }
+   ]
+  },
+  {
+   "id": "capacity",
+   "lines": [
+    {
+     "say": "Capacity is electrical size. Think of the hedgehog as a thin conductor and give it some charge. The charge spreads until the potential is the same all over the conductor.",
+     "label": "standard (logarithmic capacity)",
+     "src": "explore/TWO-LENGTH-PROOF.md L42 (capacity = transfinite diameter)"
+    },
+    {
+     "say": "From far away, that looks like a single point charge. The capacity is the radius of the disc that would look exactly the same.",
+     "label": "standard",
+     "src": "standard potential theory"
+    },
+    {
+     "say": "A disc of radius r has capacity r. A segment of length L has capacity only L over four. Thin things are electrically small.",
+     "label": "standard",
+     "src": "explore/DIMITROV-CONSTANT.md §1 ('segment capacity b/4')"
+    },
+    {
+     "say": "For hedgehogs, Dubinin proved the sharp bound. N spikes, none longer than L, have capacity at most L, times four to the power minus one over N. The extreme case is the regular star.",
+     "label": "cited (Dubinin; Dimitrov Thm 3)",
+     "src": "explore/DIMITROV-CONSTANT.md §1 'capacity'"
+    },
+    {
+     "say": "In Dimitrov's hedgehog, the longest spikes reach R to the fourth, where R is the house. Charge all two n spikes at that length, and the capacity is below one exactly when R is below two, to the power one over four n. That is where one quarter of log two comes from.",
+     "label": "cited + checked",
+     "src": "explore/DIMITROV-CONSTANT.md §1 'chain'; DIMITROV-CONSTANT-CHECK Verdict 1"
+    }
+   ]
+  },
+  {
+   "id": "conj",
+   "lines": [
+    {
+     "say": "But look again. Only half the spikes go to fourth powers. The other n go to squares, with length at most R squared.",
+     "label": "cited",
+     "src": "explore/DIMITROV-CONSTANT.md Verdict 1 'The loss'"
+    },
+    {
+     "say": "Dubinin's bound charges every short spike as if it were long. That is the one lossy step.",
+     "label": "observation",
+     "src": "post/POST-DRAFT-2.md 'The one lossy step'"
+    },
+    {
+     "say": "So here is the conjecture. A hedgehog with n spikes of length at most a, and n of length at most b, in any directions at all, has capacity at most the [nth](/ˈɛnθ/) root of: a to the n, plus b to the n, over four.",
+     "label": "conjecture",
+     "src": "explore/DIMITROV-CONSTANT.md §2"
+    },
+    {
+     "say": "The extreme shape is the alternating star, long and short taking turns. Raise every point to the [nth](/ˈɛnθ/) power, and it folds onto one segment, from minus b to the n, to a to the n, with exactly that capacity. So the bound would be sharp.",
+     "label": "proved (symmetric case)",
+     "src": "explore/DIMITROV-CONSTANT.md §2; DIMITROV-CONSTANT-CHECK Verdict 2"
+    },
+    {
+     "say": "Put in a equals R to the fourth, and b equals R squared, and write t for R to the power two n. The capacity is below one exactly when t squared, plus t, is less than four.",
+     "label": "proved, given Conjecture A",
+     "src": "explore/DIMITROV-CONSTANT.md §2 'Consequence'"
+    },
+    {
+     "say": "Solve, and the constant becomes one half of the log of root seventeen, minus one, over two. About zero point two two three: almost twenty-nine percent more.",
+     "label": "computed (0.2228404, +28.6%)",
+     "src": "DIMITROV-CONSTANT-CHECK Verdict 3"
+    },
+    {
+     "say": "And it is the end of the road for this argument. For odd degree, points of the right size can form the alternating star exactly, so no argument that uses only their sizes can do better.",
+     "label": "proved (ceiling; points need not be actual conjugates)",
+     "src": "explore/DIMITROV-CONSTANT.md §2 ceiling; post/POST-DRAFT-2.md"
+    }
+   ]
+  },
+  {
+   "id": "known",
+   "lines": [
+    {
+     "say": "So, is it known?",
+     "label": "framing",
+     "src": "—"
+    },
+    {
+     "say": "Numerically, it holds up. An exact solver searched hedgehogs with up to twelve spikes, at six length ratios. Nothing beat the formula by more than one part in a trillion: the solver's own rounding.",
+     "label": "computed only",
+     "src": "DIMITROV-CONSTANT-CHECK Verdict 2 (1 + 6.7e-13)"
+    },
+    {
+     "say": "In the literature, the trail leads to Dubinin himself. His twenty fourteen book on condenser capacities, in exercise four point four, part seven, asks the four-spike case, two long and two short, in a slightly stronger form. It is posed as a question, with no answer.",
+     "label": "cited (read in the book preview)",
+     "src": "explore/DUBININ-SOURCES-2.md Verdict 1"
+    },
+    {
+     "say": "So, in every source checked, the conjecture is open. Neither a proof nor a counterexample is known.",
+     "label": "cited; some pages unread",
+     "src": "explore/DUBININ-SOURCES-2.md Verdict 1, 4; explore/DUBININ-EXERCISE-FABLE.md Verdict ('Not proved', no counterexample)"
+    },
+    {
+     "say": "And a twist. In November twenty twenty-six, two preprints, not yet refereed, raised the constant itself to one half of log two, about zero point three four seven, by entirely different methods. If they hold, the best constant has moved past the hedgehog.",
+     "label": "cited (unrefereed preprints)",
+     "src": "explore/PREPRINTS-CHECK.md Verdict 2, §1, §4"
+    }
+   ]
+  },
+  {
+   "id": "meaning",
+   "lines": [
+    {
+     "say": "So what would a proof of Conjecture A mean? If those preprints stand, not the best constant. But it would settle the limiting case of a question Dubinin left open, about the electrical size of hedgehogs with two lengths of spike.",
+     "label": "opinion",
+     "src": "explore/DUBININ-SOURCES-2.md Verdict 1 (a 'yes' for every R implies Conjecture A n = 2; Conjecture A is the R → ∞ limit)"
+    },
+    {
+     "say": "It would show that the alternating star is the most spread-out arrangement, and it would close, exactly, the one lossy step in Dimitrov's argument.",
+     "label": "conjecture's content",
+     "src": "explore/DIMITROV-CONSTANT.md §2"
+    },
+    {
+     "say": "And if it is false, somewhere among the hedgehogs is a lopsided arrangement, one that no search has found, that is electrically bigger than the star.",
+     "label": "logical consequence",
+     "src": "DIMITROV-CONSTANT-CHECK 'Strongest evidence against'"
+    },
+    {
+     "say": "Either way, a question about whole numbers has turned into a question about the shape of an electric field. And the shape is where the constant was hiding.",
+     "label": "opinion",
+     "src": "—"
+    }
+   ]
+  }
+ ]
+}

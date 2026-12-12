@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>More detail: resources</title>
+<meta name="claude:search" content="A resources page for a draft LinkedIn post about checking two preprints that appear to double Dimitrov's Schinzel–Zassenhaus constant. It lists the outside sources, the paper draft, slide decks, progress board and Lean files, each marked finished or unfinished, with how far each is checked.">
+<style>
+/* VOICE: a plain, careful reading list; honesty labels do the work
+   IDEA: a library card list, each item stamped with its status
+   PICTURE: the status stamps themselves, colour-coded, plus the ours/theirs split
+   COLOUR and TYPE: white, ink, blue = ours, orange dashed = theirs; Inter
+   LAYOUT: one calm column, two groups, rows with stamp on the right */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101215);--ink:light-dark(#1b1c20,#e9eaee);--mut:light-dark(#575a63,#a5a9b3);--rule:light-dark(#e3e4e8,#2a2d33);--ours:light-dark(#0b6aa6,#5fb4ea);--theirs:light-dark(#c45a0c,#f0954e);--ok:light-dark(#1d7a46,#5cc98a);--warn:light-dark(#9a6200,#e8b24a);--soft:light-dark(#f5f6f8,#171a1f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+main{max-width:860px;margin:0 auto;padding:clamp(28px,5vw,64px) max(5vw,16px) 64px}
+h1{font-size:clamp(30px,5vw,42px);line-height:1.08;margin:0 0 12px;text-wrap:balance;font-weight:650}
+.lede{color:var(--mut);margin:0 0 20px;max-width:64ch}
+.caveat{border:1.5px solid var(--ink);border-radius:8px;padding:14px 18px;margin:0 0 36px;background:var(--soft)}
+.caveat b{display:block;margin-bottom:2px}
+h2{font-size:20px;margin:36px 0 4px;display:flex;align-items:center;gap:10px}
+h2 .sw{width:22px;height:14px;border-radius:3px;flex:none}
+.g-ours .sw{background:var(--ours)}.g-theirs .sw{border:2px dashed var(--theirs)}
+.gsub{color:var(--mut);margin:0 0 10px;font-size:15px}
+ul{list-style:none;margin:0;padding:0}
+li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;padding:14px 0;border-top:1px solid var(--rule)}
+li:last-child{border-bottom:1px solid var(--rule)}
+.g-ours li{border-left:4px solid var(--ours);padding-left:14px}
+.g-theirs li{border-left:4px dashed var(--theirs);padding-left:14px}
+.t{font-weight:600}.t a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px}
+.d{grid-column:1;color:var(--mut);font-size:15px}
+.st{grid-row:1/span 2;grid-column:2;align-self:start;font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;white-space:nowrap;border:1.5px solid currentColor}
+.fin{color:var(--ok)}.unf{color:var(--warn)}.off{color:var(--mut);border-style:dashed}
+code{font-size:14px;overflow-wrap:anywhere}
+footer{margin-top:40px;color:var(--mut);font-size:14px}
+@media(max-width:560px){li{grid-template-columns:1fr}.st{grid-row:auto;grid-column:1;justify-self:start}}
+</style>
+</head>
+<body>
+<main>
+<h1>More detail: the doubled Schinzel–Zassenhaus constant, and what we checked</h1>
+<p class="lede">Everything behind the post, each item marked finished or unfinished. Outside work and our own work are listed apart.</p>
+<div class="caveat"><b>How far it is checked</b>Nothing here is refereed. Both November 2026 preprints are unrefereed. Our own results were checked by AI agents only; no human has checked any of them. He Qijun's inequality and his bound for non-reciprocal α are checked in Lean 4 with Mathlib (no <code>sorry</code>, standard axioms; comparator run without its sandbox, which needs Linux). Our Theorem J is not yet in Lean.</div>
+
+<section class="g-theirs">
+<h2><span class="sw"></span>Theirs: the sources</h2>
+<p class="gsub">The result that doubles the constant belongs to these authors, not to us.</p>
+<ul>
+<li><span class="t"><a href="https://arxiv.org/abs/1912.12545">V. Dimitrov, “A proof of the Schinzel–Zassenhaus conjecture on polynomials” (arXiv 1912.12545, 2019)</a></span><span class="st fin">Published</span><span class="d">house(α) ≥ 2^(1/(4n)), i.e. n·log house(α) ≥ ¼·log 2 ≈ 0.173.</span></li>
+<li><span class="t"><a href="https://zenodo.org/records/24225091">He Qijun, Zenodo 24225091 (14 Nov 2026)</a></span><span class="st unf">Preprint, unrefereed</span><span class="d">A five-page determinant inequality: house(α) ≥ 2^(1/(2n)) for every non-reciprocal α.</span></li>
+<li><span class="t"><a href="https://zenodo.org/records/24143384">“shou”, Zenodo 24143384 (v2, 12 Nov 2026)</a></span><span class="st unf">Preprint, unrefereed</span><span class="d">n·log house(α) ≥ 0.372 for every reciprocal α. The preprint says AI tools generated much of it. With He's bound: ½·log 2 ≈ 0.347 for all α, twice Dimitrov's constant.</span></li>
+</ul>
+</section>
+
+<section class="g-ours">
+<h2><span class="sw"></span>Ours: checked by AI only</h2>
+<p class="gsub">Our earlier bounds for all α (0.2114 and 0.2812) are beaten by the preprints and withdrawn.</p>
+<ul>
+<li><span class="t"><a href="https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b">Paper draft: “A multi-length hedgehog inequality and the Schinzel–Zassenhaus constant for reciprocal algebraic integers”</a></span><span class="st unf">Unfinished</span><span class="d">On the progress board, page 6. Theorem J and its reciprocal bound 0.378; credits He and shou; no human referee.</span></li>
+<li><span class="t"><a href="https://claude.ai/artifact/BQSUc6fDTo1PM2AeeGtqaU">Deck: Theorem J, simply</a></span><span class="st fin">Finished</span><span class="d">13 narrated slides: hedgehogs, capacity, Dubinin's bound, what Theorem J adds. The claim itself is AI-checked only.</span></li>
+<li><span class="t"><a href="https://claude.ai/artifact/AeRL22MH57i4dcVdypBmGP">Deck: How it fits, tonight</a></span><span class="st unf">Unfinished</span><span class="d">How the preprints, Theorem J and the Lean work fit together. Still being written.</span></li>
+<li><span class="t"><a href="https://claude.ai/artifact/4HGVJrApRp8up4vDSGpw6K">Deck: The liar in the Mandelbrot set</a></span><span class="st fin">Finished</span><span class="d">Where it began: the liar paradox with probabilities is z² + c. Checked in Lean; known in other words (Grim and co-authors).</span></li>
+<li><span class="t"><a href="https://claude.ai/artifact/MFEsuC9LidXtp5AJcVe9pH">Deck: the plan</a> · <a href="https://claude.ai/artifact/KhLuZir7p8e9FVxVk8Kj6j">Deck: the results (truth on a circle)</a></span><span class="st fin">Finished, older</span><span class="d">The first stage: the Gödel question, answered no. Written before the Dimitrov work.</span></li>
+<li><span class="t"><a href="https://claude.ai/artifact/4Cuw8QSFQ5ZkRrg4c92j2b">Progress board</a></span><span class="st unf">Live, unfinished</span><span class="d">Every finding, rated and labelled ours or not ours; the agent timeline; the post drafts.</span></li>
+<li><span class="t">Lean: He's inequality and bound, <code>lean/GodelMonodromy/SchinzelZassenhaus/He.lean</code></span><span class="st fin">Finished · not online yet</span><span class="d">He's Theorem 1.1, his determinant lemma, and house(α) ≥ 2^(1/(2n)) for non-reciprocal α, against statements frozen by a different session.</span></li>
+<li><span class="t">Lean: Theorem J, <code>lean/Challenge/TheoremJ.lean</code></span><span class="st unf">Unfinished · not online yet</span><span class="d">Statement frozen; proof in progress, on top of a public Lean proof of Dimitrov's theorem. The combined doubled bound is not proved in Lean.</span></li>
+<li><span class="t">Lean: the liar in the Mandelbrot set, <code>lean/GodelMonodromy/ProductLiar.lean</code></span><span class="st fin">Finished · not online yet</span><span class="d">The classical liar as the centre of the period-2 bulb.</span></li>
+</ul>
+</section>
+<footer>Draft resources page for an unposted LinkedIn post. Updated 8 December 2026, Vilnius time.</footer>
+</main>
+</body>
+</html>

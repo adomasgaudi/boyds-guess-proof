@@ -1,0 +1,105 @@
+{
+ "_note": "Explainer research, new angle (draft G, 12 Dec 2026): which of 40 measures actually separate the channels from ours. Numbers: data/sieve-data.js.",
+ "scenes": [
+  {
+   "id": "ask",
+   "lines": [
+    {
+     "cap": "l0",
+     "text": "Ask anyone how to make a great explainer and you'll hear the same advice: tell a story, bring in some history, open with a question.",
+     "say": "Ask anyone how to make a great explainer and you'll hear the same advice: tell a story, bring in some history, open with a question."
+    },
+    {
+     "cap": "l1",
+     "text": "We scored forty-one maths and physics explainers on thirty-nine measures, twenty-six of YouTube's best and fifteen of ours, and each row here is one measure. Which of those three pieces of advice do you think separated them?",
+     "say": "We scored forty-one maths and physics explainers on thirty-nine measures, twenty-six of YouTube's best and fifteen of [ours](/ˈWɹz/), and each row here is one measure. Which of those three pieces of advice do you think separated them?"
+    }
+   ]
+  },
+  {
+   "id": "nulls",
+   "lines": [
+    {
+     "cap": "l0",
+     "text": "Not one of them. On history, ours actually scored a little higher, and our first question came only a few seconds later than theirs.",
+     "say": "Not one of them. On history, [ours](/ˈWɹz/) actually scored a little higher, and our first question came only a few seconds later than theirs."
+    },
+    {
+     "cap": "l1",
+     "text": "Story did a little better, but the middle video on each side scored the same two out of five.",
+     "say": "Story did a little better, but the middle video on each side scored the same two out of five."
+    }
+   ]
+  },
+  {
+   "id": "sort",
+   "lines": [
+    {
+     "cap": "l0",
+     "text": "So let's sort all thirty-nine rows by how cleanly they split the two groups.",
+     "say": "So let's sort all thirty-nine rows by how cleanly they split the two groups."
+    },
+    {
+     "cap": "l1",
+     "text": "At the top, a handful split them completely, or almost: whether the video makes you think, whether it pays off its opening, whether it tells you why you'd care, and whether a person is actually speaking.",
+     "say": "At the top, a handful split them completely, or almost: whether the video makes you think, whether it pays off its opening, whether it tells you why you'd care, and whether a person is actually speaking."
+    }
+   ]
+  },
+  {
+   "id": "think",
+   "lines": [
+    {
+     "cap": "l0",
+     "text": "Making you think has a precise meaning here: you're asked to predict something, and the answer depends on what you said.",
+     "say": "Making you think has a precise meaning here: you're asked to predict something, and the answer depends on what you said."
+    },
+    {
+     "cap": "l1",
+     "text": "MinutePhysics asks why the sky is dark at night, and in its second sentence it hands you the obvious answer, the sun isn't up, just so it can break it.",
+     "say": "Minute Physics asks why the sky is dark at night, and in its second sentence it hands you the obvious answer, the sun isn't up, just so it can break it."
+    },
+    {
+     "cap": "l2",
+     "text": "One of ours opens with, this deck is about revision theory.",
+     "say": "One of [ours](/ˈWɹz/) opens with, this deck is about revision theory."
+    }
+   ]
+  },
+  {
+   "id": "muller",
+   "lines": [
+    {
+     "cap": "l0",
+     "text": "There's a reason that works. Derek Muller tested it for his PhD, before he started Veritasium: students who watched clear, tidy physics videos said they understood, and barely improved, while students shown the wrong idea first scored clearly higher.",
+     "say": "There's a reason that works. Derek Muller tested it for his PhD, before he started Veritasium: students who watched clear, tidy physics videos said they understood, and barely improved, while students shown the wrong idea first scored clearly higher."
+    }
+   ]
+  },
+  {
+   "id": "check",
+   "lines": [
+    {
+     "cap": "l0",
+     "text": "An AI did all of this scoring, so I'd keep some doubt about the judged rows, but the rows counted straight from the transcripts split the same way.",
+     "say": "An AI did all of this scoring, so I'd keep some doubt about the judged rows, but the rows counted straight from the transcripts split the same way."
+    },
+    {
+     "cap": "l1",
+     "text": "And when we rebuilt one of ours to ask you to predict, break a wrong answer and pay off its opening, a different AI reviewer moved it from 2.35 to 3.65, level with the channels' median.",
+     "say": "And when we rebuilt one of [ours](/ˈWɹz/) to ask you to predict, break a wrong answer and pay off its opening, a different AI reviewer moved it from two point three five to three point six five, level with the channels' median."
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "lines": [
+    {
+     "cap": "l0",
+     "text": "So before you explain anything, write down the wrong answer your viewer will give first.",
+     "say": "So before you explain anything, write down the wrong answer your viewer will give first."
+    }
+   ]
+  }
+ ]
+}

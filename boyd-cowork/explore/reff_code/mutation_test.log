@@ -1,0 +1,14 @@
+cert 0 mutation none | fverify: PROVED | ref2 float: OK
+cert 0 mutation a-1/1000 | fverify: rejected | ref2 float: rejected
+cert 0 mutation lam-1/1000 | fverify: rejected | ref2 float: rejected
+cert 0 mutation w0-1/1000 | fverify: rejected | ref2 float: rejected
+cert 0 mutation w1+1/100 | fverify: PROVED | ref2 float: OK
+cert 0 mutation c_q+1/100 (smallest q) | fverify: rejected | ref2 float: rejected
+cert 0 mutation sig flipped | fverify: rejected | ref2 float: rejected
+cert 44 mutation none | fverify: PROVED | ref2 float: OK
+cert 44 mutation a-1/1000 | fverify: rejected | ref2 float: rejected
+cert 44 mutation lam-1/1000 | fverify: rejected | ref2 float: rejected
+cert 44 mutation w0-1/1000 | fverify: rejected | ref2 float: rejected
+cert 44 mutation w1+1/100 | fverify: rejected | ref2 float: rejected
+cert 44 mutation c_q+1/100 (smallest q) | fverify: rejected | ref2 float: rejected
+cert 44 mutation sig flipped | fverify: rejected | ref2 float: rejected

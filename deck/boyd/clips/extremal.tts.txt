@@ -1,0 +1,1 @@
+Our small equation is the plastic number's equation, read backwards. Reading an equation backwards flips every point through the circle. Near becomes far, and far becomes near. Now two points stand outside, as a mirror pair, at the same distance. One sits inside. Three ticks of that stretch give exactly Boyd's number.

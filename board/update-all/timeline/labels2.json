@@ -1,0 +1,650 @@
+[
+ {
+  "i": 0,
+  "ask": 932.09,
+  "time": "15:32",
+  "label": "Setup - Plan the investigation"
+ },
+ {
+  "i": 1,
+  "ask": 941.27,
+  "time": "15:41",
+  "label": "Research - Gödel proposal"
+ },
+ {
+  "i": 2,
+  "ask": 947.83,
+  "time": "15:47",
+  "label": "Plan - Start phase one"
+ },
+ {
+  "i": 3,
+  "ask": 956,
+  "time": "15:56",
+  "label": "Board - Create progress board"
+ },
+ {
+  "i": 4,
+  "ask": 956.95,
+  "time": "15:56",
+  "label": "Board - Create progress board"
+ },
+ {
+  "i": 5,
+  "ask": 957.96,
+  "time": "15:57",
+  "label": "Lean - Continue the build"
+ },
+ {
+  "i": 6,
+  "ask": 960.94,
+  "time": "16:00",
+  "label": "Board - Show agent models"
+ },
+ {
+  "i": 7,
+  "ask": 964.06,
+  "time": "16:04",
+  "label": "Board - Apply design rules"
+ },
+ {
+  "i": 8,
+  "ask": 964.99,
+  "time": "16:04",
+  "label": "Board - Apply design rules"
+ },
+ {
+  "i": 9,
+  "ask": 966.53,
+  "time": "16:06",
+  "label": "Board - No cut-off frames"
+ },
+ {
+  "i": 10,
+  "ask": 966.93,
+  "time": "16:06",
+  "label": "Board - No cut-off frames"
+ },
+ {
+  "i": 11,
+  "ask": 970.25,
+  "time": "16:10",
+  "label": "Board - Mind-map layout"
+ },
+ {
+  "i": 12,
+  "ask": 970.85,
+  "time": "16:10",
+  "label": "Board - Mind-map layout"
+ },
+ {
+  "i": 13,
+  "ask": 971.66,
+  "time": "16:11",
+  "label": "Board - Sort key findings"
+ },
+ {
+  "i": 14,
+  "ask": 972.65,
+  "time": "16:12",
+  "label": "Board - Timeline as spine"
+ },
+ {
+  "i": 15,
+  "ask": 972.8,
+  "time": "16:12",
+  "label": "Board - Timeline as spine"
+ },
+ {
+  "i": 16,
+  "ask": 973.94,
+  "time": "16:13",
+  "label": "Board - Strategy vs timeline"
+ },
+ {
+  "i": 17,
+  "ask": 976.14,
+  "time": "16:16",
+  "label": "Agents - Run more parallel"
+ },
+ {
+  "i": 18,
+  "ask": 979.14,
+  "time": "16:19",
+  "label": "Board - Shorter plan spine"
+ },
+ {
+  "i": 19,
+  "ask": 981.54,
+  "time": "16:21",
+  "label": "Progress - Any wins?"
+ },
+ {
+  "i": 20,
+  "ask": 982.68,
+  "time": "16:22",
+  "label": "Lean - Show the code"
+ },
+ {
+  "i": 21,
+  "ask": 987.43,
+  "time": "16:27",
+  "label": "Research - Alpoge and tools"
+ },
+ {
+  "i": 22,
+  "ask": 988.45,
+  "time": "16:28",
+  "label": "Lean - Explain proved rows"
+ },
+ {
+  "i": 23,
+  "ask": 992.05,
+  "time": "16:32",
+  "label": "Stance - Goals keep moving"
+ },
+ {
+  "i": 24,
+  "ask": 994.07,
+  "time": "16:34",
+  "label": "Findings - Log every finding"
+ },
+ {
+  "i": 25,
+  "ask": 994.43,
+  "time": "16:34",
+  "label": "Findings - Log every finding"
+ },
+ {
+  "i": 26,
+  "ask": 995.6,
+  "time": "16:35",
+  "label": "Board - Fuller findings archive"
+ },
+ {
+  "i": 27,
+  "ask": 997.44,
+  "time": "16:37",
+  "label": "Board - Bertin encodings"
+ },
+ {
+  "i": 28,
+  "ask": 998.45,
+  "time": "16:38",
+  "label": "Audit - Check my advice"
+ },
+ {
+  "i": 29,
+  "ask": 1005.37,
+  "time": "16:45",
+  "label": "Post - Draft on tab"
+ },
+ {
+  "i": 30,
+  "ask": 1017.36,
+  "time": "16:57",
+  "label": "Findings - Absolute value scale"
+ },
+ {
+  "i": 31,
+  "ask": 1019.17,
+  "time": "16:59",
+  "label": "Board - Refresh all frames"
+ },
+ {
+  "i": 32,
+  "ask": 1023.76,
+  "time": "17:03",
+  "label": "Deck - Explain the plan"
+ },
+ {
+  "i": 33,
+  "ask": 1024.91,
+  "time": "17:04",
+  "label": "Deck - Math results"
+ },
+ {
+  "i": 34,
+  "ask": 1025.77,
+  "time": "17:05",
+  "label": "Board - Keep my layout"
+ },
+ {
+  "i": 35,
+  "ask": 1026.37,
+  "time": "17:06",
+  "label": "Board - Keep my grouping"
+ },
+ {
+  "i": 36,
+  "ask": 1027.42,
+  "time": "17:07",
+  "label": "Deck - Mandelbrot liar"
+ },
+ {
+  "i": 37,
+  "ask": 1027.93,
+  "time": "17:07",
+  "label": "Deck - Mandelbrot liar"
+ },
+ {
+  "i": 38,
+  "ask": 1029.59,
+  "time": "17:09",
+  "label": "Cost - Subscription not API"
+ },
+ {
+  "i": 39,
+  "ask": 1030.42,
+  "time": "17:10",
+  "label": "Lean - Setup status"
+ },
+ {
+  "i": 40,
+  "ask": 1031.04,
+  "time": "17:11",
+  "label": "Board - Vilnius time everywhere"
+ },
+ {
+  "i": 41,
+  "ask": 1052.42,
+  "time": "17:32",
+  "label": "Agents - Retry after error"
+ },
+ {
+  "i": 42,
+  "ask": 1071.1,
+  "time": "17:51",
+  "label": "Voice - Autoplay narration"
+ },
+ {
+  "i": 43,
+  "ask": 1071.65,
+  "time": "17:51",
+  "label": "Voice - Autoplay narration"
+ },
+ {
+  "i": 44,
+  "ask": 1073.5,
+  "time": "17:53",
+  "label": "Board - Update all frames"
+ },
+ {
+  "i": 45,
+  "ask": 1074.15,
+  "time": "17:54",
+  "label": "Voice - Use Kokoro"
+ },
+ {
+  "i": 46,
+  "ask": 1078.18,
+  "time": "17:58",
+  "label": "Board - Big deck links"
+ },
+ {
+  "i": 47,
+  "ask": 1081.79,
+  "time": "18:01",
+  "label": "Voice - Kokoro not robotic"
+ },
+ {
+  "i": 48,
+  "ask": 1099.51,
+  "time": "18:19",
+  "label": "Board - Merge duplicate frames"
+ },
+ {
+  "i": 49,
+  "ask": 1099.78,
+  "time": "18:19",
+  "label": "Board - Merge duplicate frames"
+ },
+ {
+  "i": 50,
+  "ask": 1100.22,
+  "time": "18:20",
+  "label": "Board - Merge agent timeline"
+ },
+ {
+  "i": 51,
+  "ask": 1103.74,
+  "time": "18:23",
+  "label": "Board - Live status view"
+ },
+ {
+  "i": 52,
+  "ask": 1109.93,
+  "time": "18:29",
+  "label": "Board - Label the archive"
+ },
+ {
+  "i": 53,
+  "ask": 1111.45,
+  "time": "18:31",
+  "label": "Board - Height rule refined"
+ },
+ {
+  "i": 54,
+  "ask": 1114.69,
+  "time": "18:34",
+  "label": "Board - Record as race"
+ },
+ {
+  "i": 55,
+  "ask": 1116.12,
+  "time": "18:36",
+  "label": "Voice - Still robotic"
+ },
+ {
+  "i": 56,
+  "ask": 1123.2,
+  "time": "18:43",
+  "label": "Findings - Ours vs outside"
+ },
+ {
+  "i": 57,
+  "ask": 1124.67,
+  "time": "18:44",
+  "label": "Board - Explanations aside"
+ },
+ {
+  "i": 58,
+  "ask": 1126.31,
+  "time": "18:46",
+  "label": "Handoff - New orchestrator"
+ },
+ {
+  "i": 59,
+  "ask": 1130.41,
+  "time": "18:50",
+  "label": "Session - Resumed after summary"
+ },
+ {
+  "i": 60,
+  "ask": 1140.24,
+  "time": "19:00",
+  "label": "Race - Worked vs waiting"
+ },
+ {
+  "i": 61,
+  "ask": 1141.41,
+  "time": "19:01",
+  "label": "Replies - 50 words max"
+ },
+ {
+  "i": 62,
+  "ask": 1143.63,
+  "time": "19:03",
+  "label": "Post - Start draft three"
+ },
+ {
+  "i": 63,
+  "ask": 1145.27,
+  "time": "19:05",
+  "label": "Agents - Decide, delegate all"
+ },
+ {
+  "i": 64,
+  "ask": 1147.67,
+  "time": "19:07",
+  "label": "Board - Per-agent timeline"
+ },
+ {
+  "i": 65,
+  "ask": 1149.49,
+  "time": "19:09",
+  "label": "Deck - Using Claude Science"
+ },
+ {
+  "i": 66,
+  "ask": 1150.9,
+  "time": "19:10",
+  "label": "Dimitrov - Is it new?"
+ },
+ {
+  "i": 67,
+  "ask": 1152.52,
+  "time": "19:12",
+  "label": "Notes - Restyle, no subagents"
+ },
+ {
+  "i": 68,
+  "ask": 1187.33,
+  "time": "19:47",
+  "label": "Findings - Top discoveries"
+ },
+ {
+  "i": 69,
+  "ask": 1191.07,
+  "time": "19:51",
+  "label": "Findings - Mark novel ones"
+ },
+ {
+  "i": 70,
+  "ask": 1192.96,
+  "time": "19:52",
+  "label": "Deck - Theorem J"
+ },
+ {
+  "i": 71,
+  "ask": 1197.22,
+  "time": "19:57",
+  "label": "Voice - Math-capable speech"
+ },
+ {
+  "i": 72,
+  "ask": 1200.22,
+  "time": "20:00",
+  "label": "Setup - Remove all hooks"
+ },
+ {
+  "i": 73,
+  "ask": 1202.83,
+  "time": "20:02",
+  "label": "Deck - Any presentations?"
+ },
+ {
+  "i": 74,
+  "ask": 1204.9,
+  "time": "20:04",
+  "label": "Board - Agent timeline two"
+ },
+ {
+  "i": 75,
+  "ask": 1208.11,
+  "time": "20:08",
+  "label": "App - Timeline in app"
+ },
+ {
+  "i": 76,
+  "ask": 1209.54,
+  "time": "20:09",
+  "label": "Board - Archive legacy frames"
+ },
+ {
+  "i": 77,
+  "ask": 1211.53,
+  "time": "20:11",
+  "label": "Sessions - Walk me through"
+ },
+ {
+  "i": 78,
+  "ask": 1226.69,
+  "time": "20:26",
+  "label": "Setup - Install everything"
+ },
+ {
+  "i": 79,
+  "ask": 1228.69,
+  "time": "20:28",
+  "label": "Rule - Replies under 30w"
+ },
+ {
+  "i": 80,
+  "ask": 1229.55,
+  "time": "20:29",
+  "label": "Chat - Empty message"
+ },
+ {
+  "i": 81,
+  "ask": 1273.04,
+  "time": "21:13",
+  "label": "Findings - Any novelty?"
+ },
+ {
+  "i": 82,
+  "ask": 1275.35,
+  "time": "21:15",
+  "label": "Board - Tutorial and transitions"
+ },
+ {
+  "i": 83,
+  "ask": 1275.98,
+  "time": "21:15",
+  "label": "Board - Sticky controls, LiMA"
+ },
+ {
+  "i": 84,
+  "ask": 1277.11,
+  "time": "21:17",
+  "label": "Board - Apply design systems"
+ },
+ {
+  "i": 85,
+  "ask": 1277.88,
+  "time": "21:17",
+  "label": "Deck - How it fits"
+ },
+ {
+  "i": 86,
+  "ask": 1278.54,
+  "time": "21:18",
+  "label": "Proof - Fable on Dubinin"
+ },
+ {
+  "i": 87,
+  "ask": 1281.26,
+  "time": "21:21",
+  "label": "Post - Video with voiceover"
+ },
+ {
+  "i": 88,
+  "ask": 1284.05,
+  "time": "21:24",
+  "label": "Video - Hedgehog explainer"
+ },
+ {
+  "i": 89,
+  "ask": 1287.79,
+  "time": "21:27",
+  "label": "Post - Just the math"
+ },
+ {
+  "i": 90,
+  "ask": 1302.4,
+  "time": "21:42",
+  "label": "Rule - Three layers"
+ },
+ {
+  "i": 91,
+  "ask": 1307.12,
+  "time": "21:47",
+  "label": "Rule - Messages via sub-orchs"
+ },
+ {
+  "i": 92,
+  "ask": 1341.87,
+  "time": "22:21",
+  "label": "Board - Why not fixed?"
+ },
+ {
+  "i": 93,
+  "ask": 1363.76,
+  "time": "22:43",
+  "label": "Board - Update all boards"
+ },
+ {
+  "i": 94,
+  "ask": 1367.48,
+  "time": "22:47",
+  "label": "Board - Less text, widgets"
+ },
+ {
+  "i": 95,
+  "ask": 1377.41,
+  "time": "22:57",
+  "label": "Progress - Research situation"
+ },
+ {
+  "i": 96,
+  "ask": 1381.16,
+  "time": "23:01",
+  "label": "Board - Still not fixed"
+ },
+ {
+  "i": 97,
+  "ask": 1395.85,
+  "time": "23:15",
+  "label": "Math - Non-binary truth"
+ },
+ {
+  "i": 98,
+  "ask": 1398.6,
+  "time": "23:18",
+  "label": "Rule - Only delegate"
+ },
+ {
+  "i": 99,
+  "ask": 1399.56,
+  "time": "23:19",
+  "label": "Handoff - New rules"
+ },
+ {
+  "i": 100,
+  "ask": 1408.27,
+  "time": "23:28",
+  "label": "Board - App design mockups"
+ },
+ {
+  "i": 101,
+  "ask": 1409.11,
+  "time": "23:29",
+  "label": "Post - Workflow video"
+ },
+ {
+  "i": 102,
+  "ask": 1411.37,
+  "time": "23:31",
+  "label": "Board - Hierarchy planner mockup"
+ },
+ {
+  "i": 103,
+  "ask": 1412.04,
+  "time": "23:32",
+  "label": "Board - Line race again"
+ },
+ {
+  "i": 104,
+  "ask": 1412.48,
+  "time": "23:32",
+  "label": "Board - Detail mockup"
+ },
+ {
+  "i": 105,
+  "ask": 1413.08,
+  "time": "23:33",
+  "label": "Board - Goal-oriented tool"
+ },
+ {
+  "i": 106,
+  "ask": 1415.93,
+  "time": "23:35",
+  "label": "Board - Hyperbolic PCA"
+ },
+ {
+  "i": 107,
+  "ask": 1418.76,
+  "time": "23:38",
+  "label": "Video - YouTube pop-science clips"
+ }
+]

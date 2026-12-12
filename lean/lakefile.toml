@@ -1,0 +1,29 @@
+name = "GodelMonodromy"
+defaultTargets = ["GodelMonodromy", "Smoke"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+
+# Foundation pins Lean v4.36.0 and Mathlib v4.36.0; Mathlib comes in transitively.
+[[require]]
+name = "Foundation"
+git = "https://github.com/FormalizedFormalLogic/Foundation.git"
+rev = "1a233b4f9b1ca44146563c55fa36c5567dd9fab9"
+
+[[lean_lib]]
+name = "GodelMonodromy"
+
+# `import Foundation` smoke test (separate lib so it is easy to build alone).
+[[lean_lib]]
+name = "Smoke"
+
+# Frozen statements (proofs are `sorry`); NOT a default target, so `lake build` and
+# `lake check` never see the sorries. Judged by `lake comparator` (see comparator.json).
+[[lean_lib]]
+name = "Challenge"
+
+# Vendored Apache-2.0 files from github.com/mlgraham/lean-eval-dimitrov-submission
+# (Theorem J leg; see THEOREM-J-LEG.md). Imported by GodelMonodromy.SchinzelZassenhaus.TheoremJ.
+[[lean_lib]]
+name = "Vendor"

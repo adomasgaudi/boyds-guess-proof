@@ -1,0 +1,68 @@
+[275] Updated 18:35 Vilnius time, 8 Dec 2026 · from explore/TWO-LENGTH-PROOF.md, explore/SN-ATTEMPT-PRELIM.md, explore/DIMITROV-CONSTANT-CHECK.md, explore/PRIOR-ART-2.md, explore/DIMITROV-CONSTANT.md, FINDINGS.md F243–F264; earlier outcomes from math/, explore/, review/. · notes ▶
+[22] RESULTS · what we know
+[59] No theorem that matters yet. The live lead is a conjecture.
+[60] THE LIVE LEAD · DIMITROV'S CONSTANT · CONJECTURE, NOT PROVED
+[149] Conjecture A. Draw n spikes of length ≤ a and n of length ≤ b from one point, in any directions. Then the set's capacity is at most ((aⁿ + bⁿ)/4)1/n.
+[4] 0.15
+[4] 0.20
+[4] 0.25
+[4] 0.30
+[4] 0.35
+[4] 0.40
+[4] 0.45
+[6] 0.1733
+[22] proved · Dimitrov 2019
+[6] 0.2228
+[21] if Conjecture A holds
+[6] 0.2812
+[29] Smyth · only non-reciprocal α
+[6] 0.3096
+[39] if a multi-length bound (Conj. B) holds
+[6] 0.4218
+[35] smallest value found · x¹² − x⁸ + 1
+[125] Lower bounds c in n · log(house of α) ≥ c for algebraic integers α of degree n, not roots of unity. Further right = stronger.
+[23] provedcomputed onlyopen
+[115] If Conjecture A holds, the constant 0.2228 follows with no other gapchecked independentlyDIMITROV-CONSTANT-CHECK §3
+[97] Conjecture A for one long and one short spike (n = 1), any angleproved hereTWO-LENGTH-PROOF Thm 1
+[158] Conjecture A when the 2n directions form a regular 2n-gon, any choice of long spikes; more generally along a "profile path"proved hereTWO-LENGTH-PROOF Thm 3–4
+[174] Conjecture A for every n-fold symmetric hedgehog, at any angle between long and short spikesproved here, first pass; not yet checked by a second agentSN-ATTEMPT-PRELIM Prop 2
+[137] Obstruction: the standard tool (Dubinin's dissymmetrization) cannot reach the configurations that matterproved hereTWO-LENGTH-PROOF Thm 5
+[116] Conjecture A is equivalent to one inequality about points on a circle, (Sn)proved hereTWO-LENGTH-PROOF §7; PRELIM §1
+[88] The alternating star is a strict local maximum (n = 2 … 6)computed onlySN-ATTEMPT-PRELIM
+[112] No counterexample: n ≤ 4 every order; n = 5, 6 sampled (search finishing)computed onlyDIMITROV-CONSTANT-CHECK §2
+[156] The general case: arbitrary spike directions. Needs a way to let short spikes slide toward long onesthe gap where both attempts stopTWO-LENGTH-PROOF verdict
+[107] Is it new? Not found in print, but two Dubinin sources are unreadcited search, medium confidencePRIOR-ART-2
+[76] EARLIER OUTCOMES · the Gödel and self-reference phase, 15:41–17:07 · settled
+[29] New to this project, checked5
+[81] Liar in the Mandelbrot set: doubled liar is z² + cknown in other words: Grim 1993
+[53] Product liar theorem, checked in LeanProductLiar.lean
+[53] Hidden liar in every affine paradoxLehmerParadox.lean
+[57] Monodromy and paradox are orthogonalmath/COVER.md Thm 3.1
+[52] n-fold liar has monodromy group SₙMANDELBROT-LIAR §3
+[31] True, but known in other words8
+[56] Circle-valued truth restates revision theorymath/CORE.md
+[54] Statically S¹ adds only divisibility (ℚ/ℤ)math/CORE.md
+[70] Lawvere: Gödel's diagonal lemma never sees truth valuesmath/LAWVERE.md
+[44] Covering reading: real but thinmath/COVER.md
+[74] "Least chaotic paradox" = Lehmer's problem, relabelledLEHMER-PARADOX Thm B
+[46] Review reconciled: 21 fixed, 0 rejectedreview/
+[61] Mandelbrot picture rated 2/10 for a dynamicistMANDELBROT-LIAR
+[42] Mandelbrot liar prior art foundPRIOR-ART-1
+[21] Dead ends and no-gos7
+[77] No escape from Gödel in any logic (the original question)math/CORE.md Thm 6.1
+[51] Circle quantifier (O-4) is the Kleene onemath/O4.md
+[36] Rotation liar is trivialCORE Thm 2.1
+[41] "Nothing beyond FOUR" refutedCORE Thm 3.3
+[58] Dimitrov in Lean: already done by othersdimitrov/STATUS.md
+[53] Weyl bound from GRH: hard step publicWEYL-FEASIBILITY
+[75] Killed: multilinear extension, half-negation, Yablo on a circleEXPLORE-1 §6
+[27] Still open from that phase4
+[56] Branch points in the modulus directionPRIOR-ART-1 Dir. 2
+[56] In-range branch points: full criterionMANDELBROT-LIAR §4
+[49] Berry phase of the liar (speculative)EXPLORE-1 §4
+[37] O-4 residual unknown U-1math/O4.md §7
+[12] EXPLAINED IN
+[68] ▶ Gödel × Monodromy: the plan16 slides · the starting plan (history)
+[59] ▶ Truth on a Circle: the results23 slides · the Gödel phase
+[68] ▶ The liar in the Mandelbrot set20 slides · the best finished result
+[58] ▶ Research paper draftpage 6 of this board · not submitted

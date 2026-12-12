@@ -1,0 +1,1 @@
+Now the other end: every point but one stands outside. Flip the equation through the circle. Now exactly one point stands outside. That makes it a Pisot number. Only five Pisot numbers are small enough to matter, and each one passes. So the guess holds whenever at most one point is inside. This rests on a classical list that we read only second hand.

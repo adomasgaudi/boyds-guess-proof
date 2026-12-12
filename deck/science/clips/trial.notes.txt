@@ -1,0 +1,1 @@
+A suggestion, and only an opinion: nobody has tried it yet. Open a chat on claude.ai with Claude Science switched on. Give it the reciprocal bound, in words, from our notes. Ask it to recompute the certificate in Python. It passes if it reaches our value, or shows exactly where ours fails. If it passes, use it for numbers and figures, and keep Lean and the agents where they are.

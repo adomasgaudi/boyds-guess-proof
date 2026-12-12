@@ -1,0 +1,21 @@
+[0,-1,0,0,-1,0,0,0,0,0] CLOSED nodes=5 pruned: budget=0 lemmaE=1 rouche=0 ell<=j=0 schur=0; float-prunes not re-proved=0; survivors=0; time=0.0s
+[0,-1,0,0,1,0,0,0,0,0] CLOSED nodes=5 pruned: budget=0 lemmaE=1 rouche=0 ell<=j=0 schur=0; float-prunes not re-proved=0; survivors=0; time=0.0s
+[0,-1,-1,0,0,0,0,0,0,0] TIMEOUT -> SPLIT into 1
+[0,-1,1,0,0,0,0,0,0,0] TIMEOUT -> SPLIT into 1
+[-1,0,0,0,0,0,0,0,0,-1] CLOSED nodes=3 pruned: budget=0 lemmaE=1 rouche=0 ell<=j=0 schur=0; float-prunes not re-proved=0; survivors=0; time=0.0s
+[-1,0,0,0,0,0,0,0,-1,0] CLOSED nodes=4 pruned: budget=0 lemmaE=1 rouche=0 ell<=j=0 schur=0; float-prunes not re-proved=0; survivors=0; time=0.0s
+[-1,0,0,0,0,0,0,-1,0,0] CLOSED nodes=6 pruned: budget=0 lemmaE=1 rouche=0 ell<=j=0 schur=0; float-prunes not re-proved=0; survivors=0; time=0.0s
+[-1,0,0,0,0,0,-1,0,0,0] CLOSED nodes=19 pruned: budget=0 lemmaE=0 rouche=1 ell<=j=0 schur=6; float-prunes not re-proved=0; survivors=0; time=0.2s
+[-1,0,0,0,0,-1,0,0,0,0] CLOSED nodes=9 pruned: budget=0 lemmaE=0 rouche=0 ell<=j=0 schur=1; float-prunes not re-proved=0; survivors=0; time=0.1s
+[-1,0,0,0,-1,0,0,0,0,0] TIMEOUT -> SPLIT into 1
+[-1,0,0,-1,0,0,0,0,0,0] TIMEOUT -> SPLIT into 1
+[1,0,0,0,0,0,0,0,0,-1] CLOSED nodes=3 pruned: budget=0 lemmaE=1 rouche=0 ell<=j=0 schur=0; float-prunes not re-proved=0; survivors=0; time=0.0s
+[1,0,0,0,0,0,0,0,1,0] CLOSED nodes=4 pruned: budget=0 lemmaE=1 rouche=0 ell<=j=0 schur=0; float-prunes not re-proved=0; survivors=0; time=0.0s
+[1,0,0,0,0,0,0,-1,0,0] CLOSED nodes=6 pruned: budget=0 lemmaE=1 rouche=0 ell<=j=0 schur=0; float-prunes not re-proved=0; survivors=0; time=0.0s
+[1,0,0,0,0,0,1,0,0,0] CLOSED nodes=19 pruned: budget=0 lemmaE=0 rouche=1 ell<=j=0 schur=6; float-prunes not re-proved=0; survivors=0; time=0.2s
+[1,0,0,0,0,-1,0,0,0,0] CLOSED nodes=9 pruned: budget=0 lemmaE=0 rouche=0 ell<=j=0 schur=1; float-prunes not re-proved=0; survivors=0; time=0.1s
+[1,0,0,0,1,0,0,0,0,0] TIMEOUT -> SPLIT into 1
+[1,0,0,-1,0,0,0,0,0,0] TIMEOUT -> SPLIT into 1
+[0,-1,-1,0,0,0,0,0,0,0,0,0,0,0,0,0] TIMEOUT -> SPLIT into 1
+[0,-1,1,0,0,0,0,0,0,0,0,0,0,0,0,0] TIMEOUT -> SPLIT into 1
+[-1,0,0,0,-1,0,0,0,0,0,0,0,0,0,0,0] TIMEOUT -> SPLIT into 1

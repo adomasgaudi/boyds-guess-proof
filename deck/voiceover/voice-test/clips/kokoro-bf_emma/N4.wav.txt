@@ -1,0 +1,1 @@
+partial f by partial x nabla f the gradient of f, the norm of v and x bar.

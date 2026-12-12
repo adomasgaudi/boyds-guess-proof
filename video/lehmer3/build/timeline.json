@@ -1,0 +1,393 @@
+{
+ "scenes": [
+  {
+   "id": "s01",
+   "start": 0
+  },
+  {
+   "id": "s02",
+   "start": 42.311
+  },
+  {
+   "id": "s03",
+   "start": 81.255
+  },
+  {
+   "id": "s04",
+   "start": 116.808
+  },
+  {
+   "id": "s05",
+   "start": 161.878
+  },
+  {
+   "id": "s06",
+   "start": 218.051
+  },
+  {
+   "id": "s07",
+   "start": 259.311
+  },
+  {
+   "id": "s08",
+   "start": 309.287
+  },
+  {
+   "id": "s09",
+   "start": 346.466
+  },
+  {
+   "id": "s10",
+   "start": 403.956
+  },
+  {
+   "id": "s11",
+   "start": 429.236
+  },
+  {
+   "id": "s12",
+   "start": 486.138
+  },
+  {
+   "id": "s13",
+   "start": 538.719
+  },
+  {
+   "id": "end",
+   "start": 578.93
+  }
+ ],
+ "lines": [
+  {
+   "scene": "s01",
+   "start": 1,
+   "end": 12.152,
+   "cap": "cloud"
+  },
+  {
+   "scene": "s01",
+   "start": 12.852,
+   "end": 21.923,
+   "cap": "crowding"
+  },
+  {
+   "scene": "s01",
+   "start": 22.623,
+   "end": 30.302,
+   "cap": "question"
+  },
+  {
+   "scene": "s01",
+   "start": 31.002,
+   "end": 41.411,
+   "cap": "open"
+  },
+  {
+   "scene": "s02",
+   "start": 43.211,
+   "end": 52.625,
+   "cap": "rule"
+  },
+  {
+   "scene": "s02",
+   "start": 53.325,
+   "end": 58.306,
+   "cap": "run"
+  },
+  {
+   "scene": "s02",
+   "start": 59.006,
+   "end": 70.786,
+   "cap": "ratio"
+  },
+  {
+   "scene": "s02",
+   "start": 71.486,
+   "end": 80.355,
+   "cap": "root"
+  },
+  {
+   "scene": "s03",
+   "start": 82.155,
+   "end": 92.997,
+   "cap": "plane"
+  },
+  {
+   "scene": "s03",
+   "start": 93.697,
+   "end": 103.985,
+   "cap": "motion"
+  },
+  {
+   "scene": "s03",
+   "start": 104.685,
+   "end": 115.908,
+   "cap": "three"
+  },
+  {
+   "scene": "s04",
+   "start": 117.708,
+   "end": 130.177,
+   "cap": "cat map"
+  },
+  {
+   "scene": "s04",
+   "start": 130.877,
+   "end": 139.618,
+   "cap": "stretch"
+  },
+  {
+   "scene": "s04",
+   "start": 140.318,
+   "end": 147.57,
+   "cap": "mix"
+  },
+  {
+   "scene": "s04",
+   "start": 148.27,
+   "end": 160.978,
+   "cap": "measure"
+  },
+  {
+   "scene": "s05",
+   "start": 162.778,
+   "end": 170.24,
+   "cap": "floor"
+  },
+  {
+   "scene": "s05",
+   "start": 170.94,
+   "end": 183.24,
+   "cap": "Kronecker"
+  },
+  {
+   "scene": "s05",
+   "start": 183.94,
+   "end": 194.39,
+   "cap": "amber"
+  },
+  {
+   "scene": "s05",
+   "start": 195.09,
+   "end": 209.007,
+   "cap": "cyclotomic"
+  },
+  {
+   "scene": "s05",
+   "start": 209.707,
+   "end": 217.151,
+   "cap": "gap"
+  },
+  {
+   "scene": "s06",
+   "start": 218.951,
+   "end": 229.698,
+   "cap": "Lehmer"
+  },
+  {
+   "scene": "s06",
+   "start": 230.398,
+   "end": 240.463,
+   "cap": "numbers"
+  },
+  {
+   "scene": "s06",
+   "start": 241.163,
+   "end": 252.04,
+   "cap": "growth"
+  },
+  {
+   "scene": "s06",
+   "start": 252.74,
+   "end": 258.411,
+   "cap": "asked"
+  },
+  {
+   "scene": "s07",
+   "start": 260.211,
+   "end": 269.134,
+   "cap": "rule"
+  },
+  {
+   "scene": "s07",
+   "start": 269.834,
+   "end": 277.933,
+   "cap": "roots"
+  },
+  {
+   "scene": "s07",
+   "start": 278.633,
+   "end": 285.07,
+   "cap": "outside"
+  },
+  {
+   "scene": "s07",
+   "start": 285.77,
+   "end": 297.834,
+   "cap": "measure"
+  },
+  {
+   "scene": "s07",
+   "start": 298.534,
+   "end": 308.387,
+   "cap": "Salem"
+  },
+  {
+   "scene": "s08",
+   "start": 310.187,
+   "end": 315.845,
+   "cap": "conjecture"
+  },
+  {
+   "scene": "s08",
+   "start": 316.545,
+   "end": 328.469,
+   "cap": "danger"
+  },
+  {
+   "scene": "s08",
+   "start": 329.169,
+   "end": 336.97,
+   "cap": "total"
+  },
+  {
+   "scene": "s08",
+   "start": 337.67,
+   "end": 345.566,
+   "cap": "spread"
+  },
+  {
+   "scene": "s09",
+   "start": 347.366,
+   "end": 356.482,
+   "cap": "pairs"
+  },
+  {
+   "scene": "s09",
+   "start": 357.182,
+   "end": 370.995,
+   "cap": "physics"
+  },
+  {
+   "scene": "s09",
+   "start": 371.695,
+   "end": 381.51,
+   "cap": "Smyth"
+  },
+  {
+   "scene": "s09",
+   "start": 382.21,
+   "end": 395.899,
+   "cap": "plastic"
+  },
+  {
+   "scene": "s09",
+   "start": 396.599,
+   "end": 403.056,
+   "cap": "consequence"
+  },
+  {
+   "scene": "s10",
+   "start": 404.856,
+   "end": 410.04,
+   "cap": "Dobrowolski"
+  },
+  {
+   "scene": "s10",
+   "start": 410.74,
+   "end": 421.033,
+   "cap": "curve"
+  },
+  {
+   "scene": "s10",
+   "start": 421.733,
+   "end": 428.336,
+   "cap": "gap"
+  },
+  {
+   "scene": "s11",
+   "start": 430.136,
+   "end": 441.126,
+   "cap": "house"
+  },
+  {
+   "scene": "s11",
+   "start": 441.826,
+   "end": 452.217,
+   "cap": "SZ"
+  },
+  {
+   "scene": "s11",
+   "start": 452.917,
+   "end": 468.471,
+   "cap": "hedgehog"
+  },
+  {
+   "scene": "s11",
+   "start": 469.171,
+   "end": 480.411,
+   "cap": "wall"
+  },
+  {
+   "scene": "s11",
+   "start": 481.111,
+   "end": 485.238,
+   "cap": "factor"
+  },
+  {
+   "scene": "s12",
+   "start": 487.038,
+   "end": 492.409,
+   "cap": "honest"
+  },
+  {
+   "scene": "s12",
+   "start": 493.109,
+   "end": 514.811,
+   "cap": "liar"
+  },
+  {
+   "scene": "s12",
+   "start": 515.511,
+   "end": 531.411,
+   "cap": "bounds"
+  },
+  {
+   "scene": "s12",
+   "start": 532.111,
+   "end": 537.819,
+   "cap": "no human"
+  },
+  {
+   "scene": "s13",
+   "start": 539.619,
+   "end": 546.978,
+   "cap": "spectrum"
+  },
+  {
+   "scene": "s13",
+   "start": 547.678,
+   "end": 552.316,
+   "cap": "clocks"
+  },
+  {
+   "scene": "s13",
+   "start": 553.016,
+   "end": 562.189,
+   "cap": "band"
+  },
+  {
+   "scene": "s13",
+   "start": 562.889,
+   "end": 569.797,
+   "cap": "search"
+  },
+  {
+   "scene": "s13",
+   "start": 570.497,
+   "end": 578.63,
+   "cap": "payoff"
+  }
+ ],
+ "total": 586.63
+}

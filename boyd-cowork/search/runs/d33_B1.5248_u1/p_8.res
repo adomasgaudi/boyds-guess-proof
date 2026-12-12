@@ -1,0 +1,33 @@
+HDR d=33 B=1.5248 units=1 K=99 prefix=8
+SUB -28 DONE nodes=8 leaves=0 cyc=0 surv=0
+SUB -26 DONE nodes=118 leaves=0 cyc=0 surv=0
+SUB -24 DONE nodes=902 leaves=1 cyc=1 surv=0
+SUB -22 DONE nodes=5422 leaves=4 cyc=4 surv=0
+SUB -20 DONE nodes=26113 leaves=12 cyc=12 surv=0
+SUB -18 DONE nodes=106012 leaves=33 cyc=33 surv=0
+SUB -16 DONE nodes=365998 leaves=81 cyc=81 surv=0
+SUB -14 DONE nodes=1093109 leaves=183 cyc=183 surv=0
+SUB -12 DONE nodes=2830245 leaves=381 cyc=381 surv=0
+SUB -10 DONE nodes=6396007 leaves=717 cyc=717 surv=0
+SUB -8 DONE nodes=12669394 leaves=1186 cyc=1186 surv=0
+SUB -6 DONE nodes=22046348 leaves=1707 cyc=1707 surv=0
+SUB -4 DONE nodes=33803038 leaves=2258 cyc=2258 surv=0
+SUB -2 DONE nodes=45770156 leaves=2861 cyc=2861 surv=0
+SUB 0 DONE nodes=54814996 leaves=3447 cyc=3447 surv=0
+SUB 2 DONE nodes=58103793 leaves=3941 cyc=3941 surv=0
+SUB 4 DONE nodes=54530304 leaves=4159 cyc=4159 surv=0
+SUB 6 DONE nodes=45305072 leaves=3972 cyc=3972 surv=0
+SUB 8 DONE nodes=33248956 leaves=3305 cyc=3305 surv=0
+SUB 10 DONE nodes=21509314 leaves=2368 cyc=2368 surv=0
+SUB 12 DONE nodes=12258128 leaves=1494 cyc=1494 surv=0
+SUB 14 DONE nodes=6144013 leaves=867 cyc=867 surv=0
+SUB 16 DONE nodes=2701529 leaves=475 cyc=475 surv=0
+SUB 18 DONE nodes=1037853 leaves=245 cyc=245 surv=0
+SUB 20 DONE nodes=346739 leaves=124 cyc=124 surv=0
+SUB 22 DONE nodes=100461 leaves=60 cyc=60 surv=0
+SUB 24 DONE nodes=25026 leaves=26 cyc=26 surv=0
+SUB 26 DONE nodes=5370 leaves=12 cyc=12 surv=0
+SUB 28 DONE nodes=1027 leaves=4 cyc=4 surv=0
+SUB 30 DONE nodes=203 leaves=2 cyc=2 surv=0
+SUB 32 DONE nodes=37 leaves=0 cyc=0 surv=0
+END status=DONE nodes=415245692 leaves=33925 cyc=33925 surv=0 maxslack=5.56e-08 maxel=2.23e-11 time=26.89

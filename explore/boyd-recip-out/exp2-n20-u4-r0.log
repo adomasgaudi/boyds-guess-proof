@@ -1,0 +1,12 @@
+n=20 u=4 kappa=0.400 nreal=0  (Boyd radius; negative = method works)
+  restart 0: max n log t_w = 0.06086
+  restart 1: max n log t_w = 0.01682
+  restart 2: max n log t_w = 0.04882
+  restart 3: max n log t_w = 0.03944
+  restart 4: max n log t_w = 0.00115
+  restart 5: max n log t_w = 0.00714
+BEST 0.06086
+psi/pi = [0.1376, 0.378, 0.6991, 0.8317]
+phi/pi = [0.1125, 0.5885]
+  recheck N=16: 0.06086
+  recheck N=32: 0.06086

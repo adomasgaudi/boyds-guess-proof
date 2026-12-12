@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Notes · RESULTS · All findings</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;family=Geist+Mono:wght@400;500;600&amp;display=swap">
+<style>
+body{margin:0}
+.n p{margin:0}
+.n a{color:#60a5fa}
+.n ul,.n ol{margin:0;padding-left:18px}
+.n *{max-width:100%}
+
+/* notes style dark-1 */
+.nx, .nx *{scrollbar-color:#3a3a40 #0f0f10}
+.nx a{color:#60a5fa}
+.nx b, .nx strong{color:#f2f2f2}
+.nx code, .nx .mono{color:#f2f2f2}
+</style>
+</helmet>
+<div data-ds="lima-mc-1" data-notes-style="dark-1" class="nx" style="width: 100%; min-height: 1250px; box-sizing: border-box; padding: 24px 28px; background: #0f0f10; font-family: Geist, 'Helvetica Neue', system-ui, sans-serif; color: #b5b5ba; display: flex; flex-direction: column; gap: 20px; background-image: repeating-linear-gradient(135deg, #3a3a40 0 2px, transparent 2px 9px); background-size: 100% 16px; background-repeat: no-repeat; padding-top: 40px; box-shadow: inset 0 0 0 1px #26262a">
+<div style="display: flex; flex-direction: column; gap: 4px; border-bottom: 1px solid #26262a; padding-bottom: 10px">
+<div style="font-family: 'Geist Mono', monospace; font-size: 12px; line-height: 16px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: #b5b5ba">◀ Notes for the frame on the left</div>
+<div style="font-size: 16px; line-height: 22px; font-weight: 600; color: #f2f2f2">RESULTS · All findings</div>
+<div style="font-size: 11px; line-height: 15px; color: #b5b5ba">Explanations moved here from that frame at 18:52 Vilnius time, 8 Dec 2026, so the frame shows only the tool. Nothing was rewritten.</div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="font-size: 11px; line-height: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; font-family: 'Geist Mono', monospace; color: #b5b5ba">What it says</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba"><b>Updated 19:30 Vilnius, 9 Dec, from <span class="mono">godel-monodromy/RESULTS.md</span>.</b> The top of the frame is the curated results table: 10 results, each with a novelty label and a checking label. 5 are ours and new (rows 1–5); row 10 is ours with novelty unchecked; row 6 is He Qijun's result, not ours, which we machine-checked; rows 8–9 are known; row 7, the doubled Dimitrov constant, is NOT proved in Lean yet (44 of 76 ported files build). <b>No human mathematician has checked any of this.</b><br><br>Labels. Novelty: <b>ours, new</b> = prior-art search done, nothing found; <b>novelty unchecked</b>; <b>beaten</b> = a newer outside result is better; <b>known</b> = our wording of known work. Checking: <b>Lean</b> = compiled, no sorry, standard axioms only; <b>AI-refereed</b> = proof checked by AI agents only; <b>proved given J</b> = follows from Theorem J; <b>proved on paper</b>.<br><br>Theorem J's Lean statement and proof came from the same session, so a human should confirm the statement says what we claim. Row 2 is only about 2% above shou's unrefereed 0.3723. Underneath, the surprise × novelty-evidence grid grades all 375 findings again (19:44 Vilnius, 9 Dec).</div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="font-size: 11px; line-height: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; font-family: 'Geist Mono', monospace; color: #b5b5ba">How to read it</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba"><b>Why the old grid said "restatement".</b> Its bottom row was labelled <i>expected, textbook, restatement</i>. Almost everything of ours sat there: 218 routine rows, 47 restatements, and also the new results, which are new but would not have surprised an expert (S0). So new work looked like restatement. Now the two questions are separate: <b>up</b> = how surprising, <b>across</b> = how close the nearest known work is.</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba"><b>Up: surprise level.</b> The most advanced reader to whom the result would be news. <b>12th grade</b>: a strong school student would see it · <b>Undergraduate</b>: news to a maths undergraduate · <b>Graduate</b>: news to a graduate student; a specialist expects it · <b>PhD specialist</b>: a specialist would not have predicted it · <b>Professional</b>: research mathematicians in the field take note · <b>Sub-Fields Medal</b>: a landmark result for a whole field · <b>Fields Medal</b>: a famous problem; all of mathematics notices. A bottom row, <i>Not a result</i>, holds records, checks, decisions and opinions; it shows only under "Everything". None of ours is above PhD; only Theorem J and its Lean check reach PhD.</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba"><b>Across: novelty evidence.</b> How close the nearest known work is, from our searches, left to right as the evidence that nothing close exists grows: <b>Same result known</b> (a published source already has it) → <b>Beaten</b> (a newer outside result is stronger) → <b>Close relative known</b> (standard method, or a known special case) → <b>Partial search</b> (nothing close found; search incomplete) → <b>Full search</b> (literature + Nov 2026 preprints: nothing close). <b>Not searched</b> sits apart, hatched: no prior-art search yet, so no evidence either way.</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba"><b>Fill: proof level.</b> White with blue edge = computed or observed · pale blue = proved on paper · mid blue = AI-refereed · dark blue = Lean-checked (no sorry, standard axioms). A black ring marks a new discovery of ours. Nothing is human-checked. Orange dashed cells are outside news, not ours, placed on the same two axes as they stood when they appeared. Click a row, a column or a cell to list just those findings; each row says its grade and why.</div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="font-size: 11px; line-height: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; font-family: 'Geist Mono', monospace; color: #b5b5ba">Sources and method</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba">Built 19:44 Vilnius, 9 Dec, by <span class="mono">board/surprise/build.js</span> from <span class="mono">FINDINGS.md</span> (375 rows, correction rows applied as in <span class="mono">board/gen3/single.js</span>). 23 headline rows were graded by hand from <span class="mono">RESULTS.md</span>, <span class="mono">board/gen3/status.json</span>, <span class="mono">explore/PREPRINTS-CHECK.md</span> and F363 (<span class="mono">board/surprise/grade.js</span>, table HAND). Every other row is graded by rule from its audited S and I: S0 I0 → Undergraduate; S0 I1 or S1 I0 → Graduate; S1 I1 → PhD; I2 → Professional; S2 → Sub-Fields Medal; S3 or I4+ → Fields Medal. Novelty evidence by rule from the audit labels: restatement → Same result known; superseded → Beaten; routine → Close relative known; new → Full or Partial search from status.json; novelty unchecked → Not searched. Check table: <span class="mono">board/SURPRISE-GRID-CHECK.md</span>.</div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="font-size: 11px; line-height: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; font-family: 'Geist Mono', monospace; color: #b5b5ba">Links</div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba"><span style="font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: 0.06em; color: #fb923c">NOT OURS · OUTSIDE NEWS ON THE SAME AXES, FOR COMPARISON</span></div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba"><div style="display: grid; grid-template-columns: 120px minmax(0, 1fr); column-gap: 8px; align-items: baseline"><span style="font-size: 12px; font-weight: 600; color: #fb923c">Fields Medal</span><span style="font-size: 13px; line-height: 18px">RH proof (Alpöge–Claude, Lean) <span style="color: #b5b5ba">· Full search · Nov 2026; Lean, certified by the Lean FRO</span></span></div></div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba"><div style="display: grid; grid-template-columns: 120px minmax(0, 1fr); column-gap: 8px; align-items: baseline"><span style="font-size: 12px; font-weight: 600; color: #fb923c">Fields Medal</span><span style="font-size: 13px; line-height: 18px">4D Poincaré disproof (claim) <span style="color: #b5b5ba">· Full search · Dec 2026; existence part passed an outside Lean build</span></span></div></div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba"><div style="display: grid; grid-template-columns: 120px minmax(0, 1fr); column-gap: 8px; align-items: baseline"><span style="font-size: 12px; font-weight: 600; color: #fb923c">Professional</span><span style="font-size: 13px; line-height: 18px">FLT in Lean (AI lab) <span style="color: #b5b5ba">· Same result known · Sep 2026; Wiles's theorem is known, the formalization is the news</span></span></div></div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba"><div style="display: grid; grid-template-columns: 120px minmax(0, 1fr); column-gap: 8px; align-items: baseline"><span style="font-size: 12px; font-weight: 600; color: #fb923c">Professional</span><span style="font-size: 13px; line-height: 18px">722-paper release <span style="color: #b5b5ba">· Not searched · Oct 2026; 3 withdrawn; novelty never assessed</span></span></div></div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba"><div style="display: grid; grid-template-columns: 120px minmax(0, 1fr); column-gap: 8px; align-items: baseline"><span style="font-size: 12px; font-weight: 600; color: #fb923c">PhD specialist</span><span style="font-size: 13px; line-height: 18px">easy Erdős by AI <span style="color: #b5b5ba">· Close relative known · Tao: “lowest hanging fruit”</span></span></div></div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba"><div style="display: grid; grid-template-columns: 120px minmax(0, 1fr); column-gap: 8px; align-items: baseline"><span style="font-size: 12px; font-weight: 600; color: #fb923c">PhD specialist</span><span style="font-size: 13px; line-height: 18px">Abramsky 2015: liar cycles as cohomology <span style="color: #b5b5ba">· Full search · new when published</span></span></div></div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba"><div style="display: grid; grid-template-columns: 120px minmax(0, 1fr); column-gap: 8px; align-items: baseline"><span style="font-size: 12px; font-weight: 600; color: #fb923c">Professional</span><span style="font-size: 13px; line-height: 18px">Lean kernel bug (lean4#14576) <span style="color: #b5b5ba">· Full search · a soundness bug; news to Lean users</span></span></div></div>
+<div class="n" style="font-size: 13px; line-height: 19px; color: #b5b5ba"><div style="display: grid; grid-template-columns: 120px minmax(0, 1fr); column-gap: 8px; align-items: baseline"><span style="font-size: 12px; font-weight: 600; color: #fb923c">Graduate</span><span style="font-size: 13px; line-height: 18px">Grim 1993: the emphatic liar <span style="color: #b5b5ba">· Full search · expected by a dynamicist; new to logicians</span></span></div></div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":440,"height":1250}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

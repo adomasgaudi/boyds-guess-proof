@@ -1,0 +1,31 @@
+n=20 k=7 u=6 kappa=0.350  even star: B=-0.4163
+  start near-even: local max B = -0.2596
+  start random: local max B = -0.3721
+  start near-even: local max B = -0.2435
+  start random: local max B = -0.3034
+  start near-even: local max B = -0.2552
+  start random: local max B = -0.3984
+  start near-even: local max B = -0.2442
+  start random: local max B = -0.5272
+  start near-even: local max B = -0.2529
+  start random: local max B = -0.5414
+  start near-even: local max B = -0.2449
+  start random: local max B = -0.3756
+  start near-even: local max B = -0.2451
+  start random: local max B = -0.7974
+  start near-even: local max B = -0.2481
+  start random: local max B = -0.3650
+  start near-even: local max B = -0.2453
+  start random: local max B = -0.3394
+  start near-even: local max B = -0.2468
+  start random: local max B = -0.3087
+  start near-even: local max B = -0.2559
+  start random: local max B = -0.3703
+  start near-even: local max B = -0.2564
+  start random: local max B = -0.3665
+  start near-even: local max B = -0.2420
+  start random: local max B = -0.3101
+  start near-even: local max B = -0.2516
+  start random: local max B = -0.3371
+  start near-even: local max B = -0.2394
+BEST -0.2394

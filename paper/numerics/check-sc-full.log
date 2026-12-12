@@ -1,0 +1,49 @@
+=== self-tests of the conformal-map solver
+one slit: C=1 gives length 4.000000000000 (exact 4)
+regular 2-star: cap/len = 0.500000000000  exact 4^(-1/N) = 0.500000000000
+regular 3-star: cap/len = 0.629960524947  exact 4^(-1/N) = 0.629960524947
+regular 5-star: cap/len = 0.757858283255  exact 4^(-1/N) = 0.757858283255
+regular 8-star: cap/len = 0.840896415254  exact 4^(-1/N) = 0.840896415254
+alternating n=2 b=0.5: max cap 0.5588544476  formula ((1+b^n)/4)^(1/n) = 0.5590169944
+alternating n=3 b=0.7: max cap 0.6949152323  formula ((1+b^n)/4)^(1/n) = 0.6950328642
+alternating n=5 b=0.9: max cap 0.8302417571  formula ((1+b^n)/4)^(1/n) = 0.8315611483
+random hedgehogs built by the map (C = 1): author's BEM capacity differs from 1 by at most 1.35e-4
+
+=== Conjecture A: n spikes <= 1 and n spikes <= b, all cyclic label orders up to rotation/reflection (n<=4), random orders (n>=5)
+n=1 b=0.05: 1 orders; best cap / formula - 1 = 4.374e-13 (order ab)
+n=1 b=0.3: 1 orders; best cap / formula - 1 = 6.661e-14 (order ab)
+n=1 b=0.5: 1 orders; best cap / formula - 1 = 2.338e-13 (order ab)
+n=1 b=0.7: 1 orders; best cap / formula - 1 = 1.641e-13 (order ab)
+n=1 b=0.9: 1 orders; best cap / formula - 1 = 2.442e-14 (order ab)
+n=1 b=0.99: 1 orders; best cap / formula - 1 = 2.243e-14 (order ab)
+n=2 b=0.05: 2 orders; best cap / formula - 1 = 6.746e-13 (order abab)
+n=2 b=0.3: 2 orders; best cap / formula - 1 = 4.565e-13 (order abab)
+n=2 b=0.5: 2 orders; best cap / formula - 1 = 4.017e-13 (order abab)
+n=2 b=0.7: 2 orders; best cap / formula - 1 = 4.652e-13 (order abab)
+n=2 b=0.9: 2 orders; best cap / formula - 1 = 3.426e-13 (order abab)
+n=2 b=0.99: 2 orders; best cap / formula - 1 = 3.160e-13 (order abab)
+n=3 b=0.05: 4 orders; best cap / formula - 1 = 4.425e-13 (order ababab)
+n=3 b=0.3: 4 orders; best cap / formula - 1 = 3.861e-13 (order ababab)
+n=3 b=0.5: 4 orders; best cap / formula - 1 = 3.575e-13 (order ababab)
+n=3 b=0.7: 4 orders; best cap / formula - 1 = 3.177e-13 (order ababab)
+n=3 b=0.9: 4 orders; best cap / formula - 1 = 3.200e-13 (order ababab)
+n=3 b=0.99: 4 orders; best cap / formula - 1 = 2.642e-13 (order ababab)
+n=4 b=0.05: 10 orders; best cap / formula - 1 = 2.540e-13 (order abababab)
+n=4 b=0.3: 10 orders; best cap / formula - 1 = 3.548e-13 (order abababab)
+n=4 b=0.5: 10 orders; best cap / formula - 1 = 3.728e-13 (order abababab)
+n=4 b=0.7: 10 orders; best cap / formula - 1 = 2.243e-13 (order abababab)
+n=4 b=0.9: 10 orders; best cap / formula - 1 = 2.314e-13 (order abababab)
+n=4 b=0.99: 10 orders; best cap / formula - 1 = 2.549e-13 (order abababab)
+n=5 b=0.05: 9 orders; best cap / formula - 1 = -9.905e-9 (order abababaabb)
+n=5 b=0.3: 9 orders; best cap / formula - 1 = -6.261e-5 (order abababaabb)
+n=5 b=0.5: 9 orders; best cap / formula - 1 = -5.852e-4 (order abababaabb)
+n=5 b=0.7: 9 orders; best cap / formula - 1 = -1.078e-3 (order abababaabb)
+n=5 b=0.9: 9 orders; best cap / formula - 1 = -2.010e-4 (order abababaabb)
+n=5 b=0.99: 9 orders; best cap / formula - 1 = -1.968e-6 (order abababaabb)
+n=6 b=0.05: 12 orders; best cap / formula - 1 = -3.722e-10 (order ababaabababb)
+n=6 b=0.3: 12 orders; best cap / formula - 1 = -1.347e-5 (order ababaabababb)
+n=6 b=0.5: 12 orders; best cap / formula - 1 = -2.375e-4 (order ababaabababb)
+n=6 b=0.7: 12 orders; best cap / formula - 1 = -7.758e-4 (order ababaabababb)
+n=6 b=0.9: 12 orders; best cap / formula - 1 = -2.038e-4 (order ababaabababb)
+n=6 b=0.99: 12 orders; best cap / formula - 1 = -2.067e-6 (order ababaabababb)
+WORST ratio over all searched cases: 1.000000000 at n=2 b=0.05 order abab

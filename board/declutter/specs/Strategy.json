@@ -1,0 +1,40 @@
+{
+ "for": "Strategy.dc.html",
+ "forTitle": "RESULTS · what we know",
+ "moved": "18:49",
+ "sections": [
+  {
+   "h": "What it says",
+   "items": [
+    "Best finished result: the liar inside the Mandelbrot set, checked in Lean, but already known in other words. Our own best findings rate S1 I1 on the log scales in <span style=\"font-family: 'IBM Plex Mono', monospace; font-size: 0.9em; color: #575a63\">FINDINGS.md</span> (a Riemann-level result is S3 I5).",
+    "<a href=\"https://arxiv.org/abs/1912.12545\" target=\"_blank\" rel=\"noopener\" style=\"color: #0b4a86; font-weight: 600; text-decoration: underline; text-underline-offset: 2px\">Dimitrov (2019)</a> used one length for all spikes and got (log 2)/4 = 0.1733. Using both lengths would give ½·log((√17 − 1)/2) = 0.2228."
+   ]
+  },
+  {
+   "h": "How to read it",
+   "items": [
+    "Picture: the alternating star (black = long, blue = short), where the bound is exactly attained.",
+    "bar length = number of outcomes"
+   ]
+  },
+  {
+   "h": "Sources and method",
+   "items": [
+    "Capacity tools come from Dubinin: <a href=\"https://www.mathnet.ru/eng/sm2051\" target=\"_blank\" rel=\"noopener\" style=\"color: #0b4a86; font-weight: 600; text-decoration: underline; text-underline-offset: 2px\">1984 paper</a>, <a href=\"https://www.mathnet.ru/eng/rm1153\" target=\"_blank\" rel=\"noopener\" style=\"color: #0b4a86; font-weight: 600; text-decoration: underline; text-underline-offset: 2px\">1994 survey</a>.",
+    "<span style=\"font-family: 'IBM Plex Mono', monospace; font-size: 0.9em; color: #575a63\">explore/TWO-LENGTH-PROOF.md</span> (18:15)",
+    "<span style=\"font-family: 'IBM Plex Mono', monospace; font-size: 0.9em; color: #575a63\">explore/SN-ATTEMPT-PRELIM.md</span> (18:24)",
+    "<span style=\"font-family: 'IBM Plex Mono', monospace; font-size: 0.9em; color: #575a63\">explore/DIMITROV-CONSTANT-CHECK.md</span> (17:56, search still finishing)",
+    "<span style=\"font-family: 'IBM Plex Mono', monospace; font-size: 0.9em; color: #575a63\">explore/PRIOR-ART-2.md</span> (17:54)",
+    "<span style=\"font-family: 'IBM Plex Mono', monospace; font-size: 0.9em; color: #575a63\">explore/DIMITROV-CONSTANT.md</span> (17:35)",
+    "<span style=\"font-family: 'IBM Plex Mono', monospace; font-size: 0.9em; color: #575a63\">review/</span> (unchanged since 17:07).",
+    "Project files are local, so they are named, not linked."
+   ]
+  },
+  {
+   "h": "Links",
+   "items": [
+    "the decks cover the earlier phase; post draft 2 (page 5) and the paper cover the live lead"
+   ]
+  }
+ ]
+}

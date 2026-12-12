@@ -1,0 +1,99 @@
+1
+00:00:00,600 --> 00:00:04,870
+A way to run a team of AI agents, with one person in charge.
+
+2
+00:00:04,940 --> 00:00:07,795
+Every rule in it came from something that went wrong.
+
+3
+00:00:08,145 --> 00:00:11,477
+Every agent is a session you can see in the sidebar.
+
+4
+00:00:11,547 --> 00:00:17,175
+At the top, the executive orchestrator. It talks to the person, and does no task work.
+
+5
+00:00:17,245 --> 00:00:21,032
+Below it, two general orchestrators. They only delegate.
+
+6
+00:00:21,102 --> 00:00:27,200
+Senior workers take one task each, and cut long ones into short pieces for junior workers.
+
+7
+00:00:27,270 --> 00:00:29,384
+Junior workers start nobody.
+
+8
+00:00:29,734 --> 00:00:33,774
+One task per agent: every new task goes to a fresh agent.
+
+9
+00:00:33,844 --> 00:00:37,772
+When it is done, the agent writes a handoff file, and is archived.
+
+10
+00:00:38,122 --> 00:00:43,652
+Every brief has a check loop: a pass or fail test, repeated until nothing fails.
+
+11
+00:00:43,722 --> 00:00:47,033
+And no hidden subagents. Every worker is visible.
+
+12
+00:00:47,383 --> 00:00:51,031
+Replies are a few short lines, with one widget to click.
+
+13
+00:00:51,101 --> 00:00:55,476
+The rest lives in files, on a rules board, and on a live timeline.
+
+14
+00:00:55,826 --> 00:00:58,221
+What went wrong, and the rule that fixed it.
+
+15
+00:00:58,291 --> 00:01:04,020
+Agents got task after task, until their context filled up. Fix: fresh agents.
+
+16
+00:01:04,090 --> 00:01:08,417
+Hidden subagents made work invisible. Fix: none, anywhere.
+
+17
+00:01:08,487 --> 00:01:12,826
+An agent reported done with parts untouched. Fix: check loops.
+
+18
+00:01:13,176 --> 00:01:18,203
+Long replies went unread. Fix: short replies, and one clean widget.
+
+19
+00:01:18,273 --> 00:01:23,273
+One orchestrator could not follow a flat list of agents. Fix: the layers.
+
+20
+00:01:23,343 --> 00:01:28,673
+Orchestrators started as many agents as allowed. Fix: one agent per task.
+
+21
+00:01:29,023 --> 00:01:35,939
+The app has limits too. A session can start others only in its first turn, or in a turn the person begins.
+
+22
+00:01:36,009 --> 00:01:41,330
+Only about 5 run at once per starter, and a shared page takes about 200 updates a day.
+
+23
+00:01:41,400 --> 00:01:46,154
+Agents' browsers are not signed in, so only the person sees the live board.
+
+24
+00:01:46,504 --> 00:01:50,482
+None of this is finished. The rules change with each new problem.
+
+25
+00:01:50,552 --> 00:01:54,966
+The rules board, the rules file and the live timeline are linked below.

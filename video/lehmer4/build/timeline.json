@@ -1,0 +1,353 @@
+{
+ "scenes": [
+  {
+   "id": "s01",
+   "start": 0
+  },
+  {
+   "id": "s02",
+   "start": 35.448
+  },
+  {
+   "id": "s03",
+   "start": 81.997
+  },
+  {
+   "id": "s04",
+   "start": 115.538
+  },
+  {
+   "id": "s05",
+   "start": 164.126
+  },
+  {
+   "id": "s06",
+   "start": 206.818
+  },
+  {
+   "id": "s07",
+   "start": 250.403
+  },
+  {
+   "id": "s08",
+   "start": 296.719
+  },
+  {
+   "id": "s09",
+   "start": 350.539
+  },
+  {
+   "id": "s10",
+   "start": 391.51
+  },
+  {
+   "id": "s11",
+   "start": 414.714
+  },
+  {
+   "id": "s12",
+   "start": 465.336
+  },
+  {
+   "id": "end",
+   "start": 511.365
+  }
+ ],
+ "lines": [
+  {
+   "scene": "s01",
+   "start": 1,
+   "end": 11.421,
+   "cap": "cloud"
+  },
+  {
+   "scene": "s01",
+   "start": 12.121,
+   "end": 21.367,
+   "cap": "question"
+  },
+  {
+   "scene": "s01",
+   "start": 22.067,
+   "end": 34.548,
+   "cap": "stakes"
+  },
+  {
+   "scene": "s02",
+   "start": 36.348,
+   "end": 46.467,
+   "cap": "rule"
+  },
+  {
+   "scene": "s02",
+   "start": 47.167,
+   "end": 54.821,
+   "cap": "predict"
+  },
+  {
+   "scene": "s02",
+   "start": 55.521,
+   "end": 65.058,
+   "cap": "ratio"
+  },
+  {
+   "scene": "s02",
+   "start": 65.758,
+   "end": 81.097,
+   "cap": "root"
+  },
+  {
+   "scene": "s03",
+   "start": 82.897,
+   "end": 93.904,
+   "cap": "plane"
+  },
+  {
+   "scene": "s03",
+   "start": 94.604,
+   "end": 102.868,
+   "cap": "motion"
+  },
+  {
+   "scene": "s03",
+   "start": 103.568,
+   "end": 114.638,
+   "cap": "three"
+  },
+  {
+   "scene": "s04",
+   "start": 116.438,
+   "end": 127.047,
+   "cap": "cat map"
+  },
+  {
+   "scene": "s04",
+   "start": 127.747,
+   "end": 140.691,
+   "cap": "stretch"
+  },
+  {
+   "scene": "s04",
+   "start": 141.391,
+   "end": 148.689,
+   "cap": "chaos"
+  },
+  {
+   "scene": "s04",
+   "start": 149.389,
+   "end": 156.548,
+   "cap": "measure"
+  },
+  {
+   "scene": "s04",
+   "start": 157.248,
+   "end": 163.226,
+   "cap": "name"
+  },
+  {
+   "scene": "s05",
+   "start": 165.026,
+   "end": 170.197,
+   "cap": "floor"
+  },
+  {
+   "scene": "s05",
+   "start": 170.897,
+   "end": 183.448,
+   "cap": "Kronecker"
+  },
+  {
+   "scene": "s05",
+   "start": 184.148,
+   "end": 197.412,
+   "cap": "amber"
+  },
+  {
+   "scene": "s05",
+   "start": 198.112,
+   "end": 205.918,
+   "cap": "gap"
+  },
+  {
+   "scene": "s06",
+   "start": 207.718,
+   "end": 216.842,
+   "cap": "tempting"
+  },
+  {
+   "scene": "s06",
+   "start": 217.542,
+   "end": 226.506,
+   "cap": "try"
+  },
+  {
+   "scene": "s06",
+   "start": 227.206,
+   "end": 232.731,
+   "cap": "predict"
+  },
+  {
+   "scene": "s06",
+   "start": 233.431,
+   "end": 249.503,
+   "cap": "broken"
+  },
+  {
+   "scene": "s07",
+   "start": 251.303,
+   "end": 262.119,
+   "cap": "hunt"
+  },
+  {
+   "scene": "s07",
+   "start": 262.819,
+   "end": 268.318,
+   "cap": "rule"
+  },
+  {
+   "scene": "s07",
+   "start": 269.018,
+   "end": 278.502,
+   "cap": "roots"
+  },
+  {
+   "scene": "s07",
+   "start": 279.202,
+   "end": 286.104,
+   "cap": "measure"
+  },
+  {
+   "scene": "s07",
+   "start": 286.804,
+   "end": 295.819,
+   "cap": "ask"
+  },
+  {
+   "scene": "s08",
+   "start": 297.619,
+   "end": 311.024,
+   "cap": "coxeter"
+  },
+  {
+   "scene": "s08",
+   "start": 311.724,
+   "end": 324.464,
+   "cap": "grows"
+  },
+  {
+   "scene": "s08",
+   "start": 325.164,
+   "end": 338.098,
+   "cap": "knot"
+  },
+  {
+   "scene": "s08",
+   "start": 338.798,
+   "end": 349.639,
+   "cap": "stakes"
+  },
+  {
+   "scene": "s09",
+   "start": 351.439,
+   "end": 359.45,
+   "cap": "pairs"
+  },
+  {
+   "scene": "s09",
+   "start": 360.15,
+   "end": 371.25,
+   "cap": "physics"
+  },
+  {
+   "scene": "s09",
+   "start": 371.95,
+   "end": 385.659,
+   "cap": "Smyth"
+  },
+  {
+   "scene": "s09",
+   "start": 386.359,
+   "end": 390.61,
+   "cap": "consequence"
+  },
+  {
+   "scene": "s10",
+   "start": 392.41,
+   "end": 399.207,
+   "cap": "Dobrowolski"
+  },
+  {
+   "scene": "s10",
+   "start": 399.907,
+   "end": 407.611,
+   "cap": "curve"
+  },
+  {
+   "scene": "s10",
+   "start": 408.311,
+   "end": 413.814,
+   "cap": "gap"
+  },
+  {
+   "scene": "s11",
+   "start": 415.614,
+   "end": 421.6,
+   "cap": "house"
+  },
+  {
+   "scene": "s11",
+   "start": 422.3,
+   "end": 434.174,
+   "cap": "SZ"
+  },
+  {
+   "scene": "s11",
+   "start": 434.874,
+   "end": 443.163,
+   "cap": "hedgehog"
+  },
+  {
+   "scene": "s11",
+   "start": 443.863,
+   "end": 451.86,
+   "cap": "polya"
+  },
+  {
+   "scene": "s11",
+   "start": 452.56,
+   "end": 464.436,
+   "cap": "wall"
+  },
+  {
+   "scene": "s12",
+   "start": 466.236,
+   "end": 474.275,
+   "cap": "spectrum"
+  },
+  {
+   "scene": "s12",
+   "start": 474.975,
+   "end": 483.596,
+   "cap": "predict"
+  },
+  {
+   "scene": "s12",
+   "start": 484.296,
+   "end": 491.535,
+   "cap": "band"
+  },
+  {
+   "scene": "s12",
+   "start": 492.235,
+   "end": 499.393,
+   "cap": "search"
+  },
+  {
+   "scene": "s12",
+   "start": 500.093,
+   "end": 511.065,
+   "cap": "payoff"
+  }
+ ],
+ "total": 519.065
+}

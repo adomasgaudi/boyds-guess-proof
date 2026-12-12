@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orchestration Resources</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#ffffff;--rail:#fafafa;--fg:#0b0b0c;--fg2:#4b4b4f;--fg3:#8a8a90;--line:#e6e6e8;--green:#15803d;--orange:#c2410c;--red:#b91c1c;--blue:#2563eb;
+  --sans:"Geist",Inter,"Segoe UI",system-ui,sans-serif;--mono:"Geist Mono",Consolas,monospace}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#0f0f10;--rail:#131315;--fg:#f2f2f2;--fg2:#b5b5ba;--fg3:#7f7f86;--line:#26262a;--green:#4ade80;--orange:#fb923c;--red:#f87171;--blue:#60a5fa}}
+:root[data-theme="dark"]{--bg:#0f0f10;--rail:#131315;--fg:#f2f2f2;--fg2:#b5b5ba;--fg3:#7f7f86;--line:#26262a;--green:#4ade80;--orange:#fb923c;--red:#f87171;--blue:#60a5fa}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 var(--sans)}
+main{max-width:720px;margin:0 auto;padding:48px 16px 64px}
+.k{font:500 12px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--fg3)}
+h1{font-size:30px;line-height:1.2;letter-spacing:-.02em;margin:10px 0 8px;font-weight:600}
+h2{font-size:18px;margin:40px 0 12px;font-weight:600}
+p{color:var(--fg2);margin:0 0 12px}
+.res{border-top:1px solid var(--line)}
+.res a.item{display:grid;grid-template-columns:1fr auto;gap:4px 16px;padding:18px 0;border-bottom:1px solid var(--line);color:inherit;text-decoration:none}
+.res a.item:hover .t{text-decoration:underline}
+.t{font-size:19px;font-weight:600}
+.d{grid-column:1/-1;color:var(--fg2);font-size:15px}
+.s{font:500 12px/1 var(--mono);padding:6px 8px;border-radius:6px;align-self:center}
+.fin{color:var(--green);background:color-mix(in srgb,var(--green) 12%,transparent)}
+.unf{color:var(--orange);background:color-mix(in srgb,var(--orange) 12%,transparent)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+td{padding:10px 8px 10px 0;border-bottom:1px solid var(--line);vertical-align:top}
+td:first-child{color:var(--fg2)}
+td:last-child{font-weight:600;color:var(--green)}
+code{font-family:var(--mono);font-size:13px}
+footer{margin-top:40px;color:var(--fg3);font-size:13px}
+</style>
+</head>
+<body>
+<main>
+  <div class="k">Resources · draft</div>
+  <h1>Running a team of AI agents</h1>
+  <p>The rules behind the video: three layers of orchestration above senior and junior workers, one task per fresh agent, check loops, no hidden subagents, short replies, and everything visible on a board and a live timeline.</p>
+
+  <div class="res">
+    <a class="item" href="https://claude.ai/artifact/S9PPHzfPCEFV3yp6W3Hihw">
+      <span class="t">Orchestration rules board</span><span class="s fin">finished</span>
+      <span class="d">The person's 61 messages about orchestration, word for word, the 43 rules clarified from them, and a diagram of the layers. Snapshot of 8 Dec 2026, 23:18 Vilnius; new rules since then are not on it.</span>
+    </a>
+    <a class="item" href="file:///C:/Users/fresh%20prince/Desktop/coding/ORCHESTRATION-RULES.md">
+      <span class="t">Rules file</span><span class="s unf">unfinished</span>
+      <span class="d">The working rules for orchestrators, with the person's words verbatim. A living document: sections are still being added. Not online yet.</span>
+    </a>
+    <a class="item" href="https://claude.ai/artifact/HJY3aasrzpCQrhEUN7kipC">
+      <span class="t">Live agent timeline</span><span class="s unf">unfinished</span>
+      <span class="d">One row per agent session, a bar that grows while it works. Works in the desktop app; the browser and phone view is untested, and each update asks again for permission to read the logs.</span>
+    </a>
+  </div>
+
+  <h2>What went wrong, and the rule that fixed it</h2>
+  <table>
+    <tr><td>Task after task piled onto old agents</td><td>A fresh agent for every task</td></tr>
+    <tr><td>Hidden subagents and background waits</td><td>No subagents, anywhere</td></tr>
+    <tr><td>An agent reported done with parts untouched</td><td>Check loops</td></tr>
+    <tr><td>Long replies went unread</td><td>Under 30 words, one widget</td></tr>
+    <tr><td>Too many agents for one orchestrator</td><td>The layers</td></tr>
+    <tr><td>Orchestrators filled every free slot</td><td>One agent per task; 5 is a ceiling</td></tr>
+  </table>
+
+  <h2>Limits found in the app</h2>
+  <table>
+    <tr><td>Starting sessions</td><td style="color:var(--fg);font-weight:400">Only in a session's first turn, or in a turn the person begins</td></tr>
+    <tr><td>Running at once</td><td style="color:var(--fg);font-weight:400">About 5 sessions per starter</td></tr>
+    <tr><td>Publishing</td><td style="color:var(--fg);font-weight:400">About 200 publishes a day per shared page</td></tr>
+    <tr><td>Agents' browsers</td><td style="color:var(--fg);font-weight:400">Not signed in: only the person sees the live board</td></tr>
+  </table>
+
+  <footer>Draft, 8 Dec 2026 (Vilnius). Not posted. Links are private until shared.</footer>
+</main>
+</body>
+</html>

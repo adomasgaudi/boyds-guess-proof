@@ -1,0 +1,1 @@
+Leopold Kronecker proved a rule about this. If all the points of a whole-number equation sit on or inside the circle, then they all sit exactly on it. So every equation that does not cut the circle has a point outside the wall. The distance of the farthest point is called the house. The bracket people write for it looks like a roof.

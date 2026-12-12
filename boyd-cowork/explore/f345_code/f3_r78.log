@@ -1,0 +1,30 @@
+  298 chunks, 0 already proved (cache)
+  B&B calls 41, boxes 263222  (INCOMPLETE: time limit, rerun to resume)
+k 5 degrees 78..80 certs used 50 of 50 (ALL, incl. unproved) [f3 nx=480 ns=2, schur_rig3 fixed] : NOT proved  491s
+  298 chunks, 41 already proved (cache)
+  B&B calls 39, boxes 238617  (INCOMPLETE: time limit, rerun to resume)
+k 5 degrees 78..80 certs used 50 of 50 (ALL, incl. unproved) [f3 nx=480 ns=2, schur_rig3 fixed] : NOT proved  487s
+  298 chunks, 80 already proved (cache)
+  B&B calls 41, boxes 228605  (INCOMPLETE: time limit, rerun to resume)
+k 5 degrees 78..80 certs used 50 of 50 (ALL, incl. unproved) [f3 nx=480 ns=2, schur_rig3 fixed] : NOT proved  496s
+  298 chunks, 121 already proved (cache)
+  B&B calls 39, boxes 192759  (INCOMPLETE: time limit, rerun to resume)
+k 5 degrees 78..80 certs used 50 of 50 (ALL, incl. unproved) [f3 nx=480 ns=2, schur_rig3 fixed] : NOT proved  489s
+  298 chunks, 160 already proved (cache)
+  B&B calls 138, boxes 190791
+k 5 degrees 78..80 certs used 50 of 50 (ALL, incl. unproved) [f3 nx=480 ns=2, schur_rig3 fixed] : PROOF OK  406s
+  298 chunks, 298 already proved (cache)
+  B&B calls 0, boxes 0
+k 5 degrees 78..80 certs used 50 of 50 (ALL, incl. unproved) [f3 nx=480 ns=2, schur_rig3 fixed] : PROOF OK  3s
+  298 chunks, 298 already proved (cache)
+  B&B calls 0, boxes 0
+k 5 degrees 78..80 certs used 50 of 50 (ALL, incl. unproved) [f3 nx=480 ns=2, schur_rig3 fixed] : PROOF OK  3s
+  298 chunks, 298 already proved (cache)
+  B&B calls 0, boxes 0
+k 5 degrees 78..80 certs used 50 of 50 (ALL, incl. unproved) [f3 nx=480 ns=2, schur_rig3 fixed] : PROOF OK  3s
+  298 chunks, 298 already proved (cache)
+  B&B calls 0, boxes 0
+k 5 degrees 78..80 certs used 50 of 50 (ALL, incl. unproved) [f3 nx=480 ns=2, schur_rig3 fixed] : PROOF OK  3s
+  298 chunks, 298 already proved (cache)
+  B&B calls 0, boxes 0
+k 5 degrees 78..80 certs used 50 of 50 (ALL, incl. unproved) [f3 nx=480 ns=2, schur_rig3 fixed] : PROOF OK  4s

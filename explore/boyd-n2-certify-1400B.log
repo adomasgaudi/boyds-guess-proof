@@ -1,0 +1,2 @@
+nodes=161 pruned: budget=0 lemmaE=16 rouche=20 ell<=j=1 schur=4; float-prunes not re-proved=0; survivors=0; time=0.6s
+CLOSED (certified)

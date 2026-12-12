@@ -1,0 +1,150 @@
+{
+ "_note": "Explainer research, LinkedIn cut, draft B (12 Dec 2026). 4:5 vertical. Numbers: data/video-data.js (from deck/video-quality/data.json) and CHECK.md.",
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    {
+     "cap": "threads",
+     "text": "Each of these threads is one explainer video, with every word of its transcript laid out from beginning to end.",
+     "say": "Each of these threads is one explainer video, with every word of its transcript laid out from beginning to end."
+    },
+    {
+     "cap": "who",
+     "text": "Twenty-six come from YouTube channels you've probably watched, like Veritasium and 3Blue1Brown, and sixteen are ours.",
+     "say": "Twenty-six come from YouTube channels you've probably watched, like Veritasium and Three Blue One Brown, and sixteen are ours."
+    },
+    {
+     "cap": "q",
+     "text": "Can you tell which sixteen are ours? I couldn't either, at least not until I started counting.",
+     "say": "Can you tell which sixteen are ours? I couldn't either, at least not until I started counting."
+    }
+   ]
+  },
+  {
+   "id": "hard",
+   "lines": [
+    {
+     "cap": "guess",
+     "text": "You'd probably guess that ours were simply too difficult to follow.",
+     "say": "You'd probably guess that ours were simply too difficult to follow."
+    },
+    {
+     "cap": "grade",
+     "text": "But when you measure reading level, ours come out at roughly grade six and theirs at grade eight, and their sentences run about half again as long as ours.",
+     "say": "But when you measure reading level, ours come out at roughly grade six and theirs at grade eight, and their sentences run about half again as long as ours."
+    }
+   ]
+  },
+  {
+   "id": "rhythm",
+   "lines": [
+    {
+     "cap": "two",
+     "text": "Here's every sentence of one of our decks, in order, and underneath it every sentence of a Veritasium video.",
+     "say": "Here's every sentence of one of our decks, in order, and underneath it every sentence of a Veritasium video."
+    },
+    {
+     "cap": "metronome",
+     "text": "Ours ticks along like a metronome, ten words and a pause, ten words and a pause, while theirs stretches out whenever the thought needs a because, a but or a so.",
+     "say": "Ours ticks along like a metronome, ten words and a pause, ten words and a pause, while theirs stretches out whenever the thought needs a because, a but or a so."
+    }
+   ]
+  },
+  {
+   "id": "you",
+   "lines": [
+    {
+     "cap": "light",
+     "text": "So difficulty wasn't the problem. Then I highlighted a single word, and the threads began to separate.",
+     "say": "So difficulty wasn't the problem. Then I highlighted a single word, and the threads began to separate."
+    },
+    {
+     "cap": "word",
+     "text": "That word is you. The channels say it about thirteen times in every thousand words, and we said it about once, which means our videos were explaining things to nobody in particular.",
+     "say": "That word is you. The channels say it about thirteen times in every thousand words, and we said it about once, which means our videos were explaining things to nobody in particular."
+    },
+    {
+     "cap": "sc",
+     "text": "There's one exception, though. ScienceClic hardly ever says you either, and it still scores well, because its animation carries the entire argument.",
+     "say": "There's one exception, though. Science Click hardly ever says you either, and it still scores well, because its animation carries the entire argument."
+    }
+   ]
+  },
+  {
+   "id": "me",
+   "lines": [
+    {
+     "cap": "light",
+     "text": "Now highlight I and we, the words a person uses when they're actually present, talking to you.",
+     "say": "Now highlight I and we, the words a person uses when they're actually present, talking to you."
+    },
+    {
+     "cap": "split",
+     "text": "This time the separation is perfect: every one of their videos sits above every one of ours, without a single exception in forty-two.",
+     "say": "This time the separation is perfect: every one of their videos sits above every one of ours, without a single exception in forty-two."
+    }
+   ]
+  },
+  {
+   "id": "all",
+   "lines": [
+    {
+     "cap": "all",
+     "text": "And it isn't only those words. When you put the measurements side by side, contractions, turns like but and actually, sentence length, how often the picture changes, nearly every one points in the same direction.",
+     "say": "And it isn't only those words. When you put the measurements side by side, contractions, turns like but and actually, sentence length, how often the picture changes, nearly every one points in the same direction."
+    }
+   ]
+  },
+  {
+   "id": "why",
+   "lines": [
+    {
+     "cap": "research",
+     "text": "That matters for more than style, because research on learning keeps finding that people remember more, and apply it better, when an explanation addresses them directly in a conversational voice.",
+     "say": "That matters for more than style, because research on learning keeps finding that people remember more, and apply it better, when an explanation addresses them directly in a conversational voice."
+    },
+    {
+     "cap": "cloud",
+     "text": "And it isn't that we can't make a picture worth looking at. This cloud of five hundred and sixty thousand roots, from one of our videos, scores as high for its pictures as anything MinutePhysics made.",
+     "say": "And it isn't that we can't make a picture worth looking at. This cloud of five hundred and sixty thousand roots, from one of our videos, scores as high for its pictures as anything Minute Physics made."
+    },
+    {
+     "cap": "but",
+     "text": "It still landed at two and a quarter out of five, because nobody in it is talking to you.",
+     "say": "It still landed at two and a quarter out of five, because nobody in it is talking to you."
+    }
+   ]
+  },
+  {
+   "id": "score",
+   "lines": [
+    {
+     "cap": "range",
+     "text": "Across twenty criteria, the channels' videos score between about two and three quarters and four and a quarter.",
+     "say": "Across twenty criteria, the channels' videos score between about two and three quarters and four and a quarter."
+    },
+    {
+     "cap": "remake",
+     "text": "When we rebuilt one of ours using these findings, it climbed from about two and a third to just over three, overtaking four of their videos.",
+     "say": "When we rebuilt one of ours using these findings, it climbed from about two and a third to just over three, overtaking four of their videos."
+    }
+   ]
+  },
+  {
+   "id": "self",
+   "lines": [
+    {
+     "cap": "thread",
+     "text": "So here's one more thread. It's the video you're watching, and every bright mark on it is a you, an I or a we.",
+     "say": "So here's one more thread. It's the video you're watching, and every bright mark on it is a you, an I or a we."
+    },
+    {
+     "cap": "end",
+     "text": "It didn't take a bigger budget. It took remembering that someone is listening.",
+     "say": "It didn't take a bigger budget. It took remembering that someone is listening."
+    }
+   ]
+  }
+ ]
+}

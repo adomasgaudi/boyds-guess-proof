@@ -1,0 +1,3269 @@
+{
+ "generated": "2026-12-12 (Vilnius)",
+ "paragraphs": [
+  "Each line here is one explainer video, every word of its transcript laid end to end. Twenty-six come from channels you probably know, and fifteen are ours. Before I light anything up, I'd like you to guess which fifteen are ours, because I couldn't tell either.",
+  "You'd probably guess that ours were too hard, and that's the guess I made too. But when you measure it, ours are easier to read than theirs, at about a sixth-grade level against their eighth, and their sentences are longer, because each one carries a because, a but or a so.",
+  "So what actually separates them? It isn't the maths, and it isn't the budget. It's that somebody is talking to you, about one question, and the picture moves at the moment the sentence does."
+ ],
+ "method": {
+  "wpm": "words / speech span (first to last voiced 10 ms frame) of each paragraph; summary = all words / all spans",
+  "artic_wpm": "words / (span minus pauses)",
+  "pauses": "interior silences > 150 ms (frames 35 dB below the 95th-percentile frame level)",
+  "wer": "whisper.cpp small.en (greedy, -bs 1 -bo 1, 8 threads) vs the text; lower-cased, punctuation dropped, digits spelled, maths=math",
+  "f0_sd_st": "Praat autocorrelation pitch (parselmouth, 65-450 Hz, 10 ms), SD of voiced frames in semitones; f0_range90_st = 5th-95th percentile span",
+  "synth_s": "wall-clock synthesis time per paragraph (model loaded and warmed up); the machine was shared with other heavy jobs, so CPU times are pessimistic",
+  "rank": "metrics plus reasoning; naturalness/warmth cannot be judged by script: listen"
+ },
+ "ranking": [
+  "P08-kokoropy-heart-1.0-cap0.40-ours",
+  "C07-chatterbox-narrate-tempo0.84",
+  "P07-kokoropy-heart-1.0-cap0.40",
+  "P01-kokoropy-heart-1.0",
+  "C06-chatterbox-default-stretch0.84",
+  "K03-heart-para-1.0",
+  "P03-kokoropy-bella-1.0",
+  "C04-chatterbox-exag0.3",
+  "C03-chatterbox-turbo",
+  "K07-bella-para-1.1",
+  "P04-kokoropy-michael-1.0",
+  "K04-heart-para-1.1",
+  "C01-chatterbox-default",
+  "P06-kokoropy-george-1.0",
+  "K13-george-para-1.1",
+  "P02-kokoropy-heart-1.1",
+  "K06-heart-para-1.1-misaki",
+  "K10-michael-para-1.1",
+  "K02-heart-sent-1.1-gap0.25",
+  "K01-heart-sent-1.0-gap0.70",
+  "K11-fenrir-para-1.1",
+  "K09-sarah-para-1.1",
+  "C02-chatterbox-exag0.6-cfg0.3",
+  "C05-chatterbox-cfg0.8",
+  "K05-heart-para-1.2",
+  "K14-fable-para-1.1",
+  "F02-f5-1.15",
+  "F01-f5-default-1.0",
+  "P05-kokoropy-emma-1.0",
+  "K12-emma-para-1.1",
+  "K08-nicole-para-1.1"
+ ],
+ "setups": {
+  "P08-kokoropy-heart-1.0-cap0.40-ours": {
+   "rank": 1,
+   "licence": "Apache-2.0 (Kokoro-82M weights + kokoro/misaki)",
+   "setup": {
+    "id": "P08-kokoropy-heart-1.0-cap0.40-ours",
+    "engine": "kokoro 0.9.4 Python (misaki G2P), CUDA, via narrate.py: pauses capped at 0.40 s, 'ours' forced to one syllable /ˈWɹz/",
+    "params": {
+     "engine": "kokoro",
+     "voice": "af_heart",
+     "speed": 1.0,
+     "max_pause": 0.4,
+     "para_gap": 0.65,
+     "lead": 0.3,
+     "tail": 0.5,
+     "tempo": 1.0,
+     "exaggeration": 0.5,
+     "cfg": 0.5,
+     "max_wer": 0.05,
+     "tries": 3,
+     "seed": 1234,
+     "device": null
+    },
+    "chunk": "paragraph (narrate.py)",
+    "paragraphs": []
+   },
+   "summary": {
+    "wpm": 198.7,
+    "artic_wpm": 228.9,
+    "pauses_n": 17,
+    "pause_mean": 0.312,
+    "pause_max": 0.41,
+    "wer": 0.0,
+    "f0_sd_st": 4.88,
+    "synth_s": 0,
+    "audio_s": 41.2,
+    "rtf": null
+   },
+   "paragraphs": [
+    {
+     "p": 1,
+     "dur": 15.39,
+     "speech_span": 15.05,
+     "wpm": 187.4,
+     "artic_wpm": 214.3,
+     "pauses_n": 6,
+     "pause_mean": 0.315,
+     "pause_max": 0.41,
+     "pause_total": 1.89,
+     "wer": 0.0,
+     "asr": "Each line here is one explainer video. Every word of its transcript laid end to end. 26 come from channels you probably know, and 15 are ours. Before I light anything up, I'd like you to guess which 15 are ours, because I couldn't tell either.",
+     "f0_sd_st": 5.18,
+     "f0_range90_st": 21.2,
+     "f0_median_hz": 195.0,
+     "synth_s": null,
+     "sr": 24000
+    },
+    {
+     "p": 2,
+     "dur": 15.23,
+     "speech_span": 14.89,
+     "wpm": 209.5,
+     "artic_wpm": 246.4,
+     "pauses_n": 7,
+     "pause_mean": 0.319,
+     "pause_max": 0.41,
+     "pause_total": 2.23,
+     "wer": 0.0,
+     "asr": "You'd probably guess that ours were too hard, and that's the guess I made too. But when you measure it, ours are easier to read than theirs, at about a sixth grade level against their eighth, and their sentences are longer, because each one carries a because, a but or a so.",
+     "f0_sd_st": 4.57,
+     "f0_range90_st": 17.2,
+     "f0_median_hz": 194.8,
+     "synth_s": null,
+     "sr": 24000
+    },
+    {
+     "p": 3,
+     "dur": 10.58,
+     "speech_span": 10.23,
+     "wpm": 199.4,
+     "artic_wpm": 225.4,
+     "pauses_n": 4,
+     "pause_mean": 0.295,
+     "pause_max": 0.41,
+     "pause_total": 1.18,
+     "wer": 0.0,
+     "asr": "So what actually separates them? It isn't the maths, and it isn't the budget. It's that somebody is talking to you about one question, and the picture moves at the moment the sentence does.",
+     "f0_sd_st": 4.89,
+     "f0_range90_st": 20.67,
+     "f0_median_hz": 195.3,
+     "synth_s": null,
+     "sr": 24000
+    }
+   ],
+   "mp3": [
+    "clips/P08-kokoropy-heart-1.0-cap0.40-ours/P1.mp3",
+    "clips/P08-kokoropy-heart-1.0-cap0.40-ours/P2.mp3",
+    "clips/P08-kokoropy-heart-1.0-cap0.40-ours/P3.mp3"
+   ]
+  },
+  "C07-chatterbox-narrate-tempo0.84": {
+   "rank": 2,
+   "licence": "MIT (Chatterbox code + weights); output carries Resemble's inaudible Perth watermark",
+   "setup": {
+    "id": "C07-chatterbox-narrate-tempo0.84",
+    "engine": "Chatterbox (MIT) built-in voice via narrate.py: rubberband tempo 0.84, pauses capped 0.40 s, whisper check/re-roll",
+    "params": {
+     "engine": "chatterbox",
+     "voice": "af_heart",
+     "speed": 1.0,
+     "max_pause": 0.4,
+     "para_gap": 0.65,
+     "lead": 0.3,
+     "tail": 0.5,
+     "tempo": 0.84,
+     "exaggeration": 0.5,
+     "cfg": 0.5,
+     "max_wer": 0.05,
+     "tries": 3,
+     "seed": 1234,
+     "device": null
+    },
+    "chunk": "paragraph (narrate.py)",
+    "paragraphs": []
+   },
+   "summary": {
+    "wpm": 201.3,
+    "artic_wpm": 206.7,
+    "pauses_n": 4,
+    "pause_mean": 0.26,
+    "pause_max": 0.4,
+    "wer": 0.007,
+    "f0_sd_st": 5.69,
+    "synth_s": 0,
+    "audio_s": 40.6,
+    "rtf": null
+   },
+   "paragraphs": [
+    {
+     "p": 1,
+     "dur": 15.51,
+     "speech_span": 15.18,
+     "wpm": 185.8,
+     "artic_wpm": 191.6,
+     "pauses_n": 2,
+     "pause_mean": 0.23,
+     "pause_max": 0.3,
+     "pause_total": 0.46,
+     "wer": 0.021,
+     "asr": "Each line here is one explainer video. Every word of its transcript played end to end. 26 come from channels you probably know, and 15 are ours. Before I light anything up, I'd like you to guess which 15 are ours, because I couldn't tell either.",
+     "f0_sd_st": 5.43,
+     "f0_range90_st": 17.03,
+     "f0_median_hz": 135.4,
+     "synth_s": null,
+     "sr": 24000
+    },
+    {
+     "p": 2,
+     "dur": 14.36,
+     "speech_span": 14.03,
+     "wpm": 222.4,
+     "artic_wpm": 228.9,
+     "pauses_n": 1,
+     "pause_mean": 0.4,
+     "pause_max": 0.4,
+     "pause_total": 0.4,
+     "wer": 0.0,
+     "asr": "You'd probably guess that ours were too hard, and that's the guess I made too. But when you measure it, ours are easier to read than theirs, at about a sixth grade level against their eighth, and their sentences are longer because each one carries a \"because a but or a so.\"",
+     "f0_sd_st": 5.47,
+     "f0_range90_st": 18.13,
+     "f0_median_hz": 135.9,
+     "synth_s": null,
+     "sr": 24000
+    },
+    {
+     "p": 3,
+     "dur": 10.78,
+     "speech_span": 10.43,
+     "wpm": 195.6,
+     "artic_wpm": 199.0,
+     "pauses_n": 1,
+     "pause_mean": 0.18,
+     "pause_max": 0.18,
+     "pause_total": 0.18,
+     "wer": 0.0,
+     "asr": "So, what actually separates them? It isn't the maths, and it isn't the budget. It's that somebody is talking to you about one question, and the picture moves at the moment the sentence does.",
+     "f0_sd_st": 6.18,
+     "f0_range90_st": 19.81,
+     "f0_median_hz": 173.0,
+     "synth_s": null,
+     "sr": 24000
+    }
+   ],
+   "mp3": [
+    "clips/C07-chatterbox-narrate-tempo0.84/P1.mp3",
+    "clips/C07-chatterbox-narrate-tempo0.84/P2.mp3",
+    "clips/C07-chatterbox-narrate-tempo0.84/P3.mp3"
+   ]
+  },
+  "P07-kokoropy-heart-1.0-cap0.40": {
+   "rank": 3,
+   "licence": "Apache-2.0 (Kokoro-82M weights + kokoro/misaki)",
+   "setup": {
+    "id": "P07-kokoropy-heart-1.0-cap0.40",
+    "engine": "kokoro 0.9.4 Python (misaki G2P), CUDA, via narrate.py: pauses capped at 0.40 s",
+    "params": {
+     "engine": "kokoro",
+     "voice": "af_heart",
+     "speed": 1.0,
+     "max_pause": 0.4,
+     "para_gap": 0.65,
+     "lead": 0.3,
+     "tail": 0.5,
+     "tempo": 1.0,
+     "exaggeration": 0.5,
+     "cfg": 0.5,
+     "max_wer": 0.05,
+     "tries": 3,
+     "seed": 1234,
+     "device": null
+    },
+    "chunk": "paragraph (narrate.py)",
+    "paragraphs": []
+   },
+   "summary": {
+    "wpm": 197.5,
+    "artic_wpm": 227.1,
+    "pauses_n": 17,
+    "pause_mean": 0.31,
+    "pause_max": 0.41,
+    "wer": 0.027,
+    "f0_sd_st": 4.76,
+    "synth_s": 0,
+    "audio_s": 41.4,
+    "rtf": null
+   },
+   "paragraphs": [
+    {
+     "p": 1,
+     "dur": 15.51,
+     "speech_span": 15.18,
+     "wpm": 185.8,
+     "artic_wpm": 212.5,
+     "pauses_n": 6,
+     "pause_mean": 0.318,
+     "pause_max": 0.41,
+     "pause_total": 1.91,
+     "wer": 0.043,
+     "asr": "Each line here is one explainer video. Every word of its transcript laid end to end. 26 come from channels you probably know, and 15 are hours. Before I light anything up, I'd like you to guess which 15 are hours, because I couldn't tell either.",
+     "f0_sd_st": 4.47,
+     "f0_range90_st": 11.0,
+     "f0_median_hz": 196.3,
+     "synth_s": null,
+     "sr": 24000
+    },
+    {
+     "p": 2,
+     "dur": 15.35,
+     "speech_span": 14.99,
+     "wpm": 208.1,
+     "artic_wpm": 243.6,
+     "pauses_n": 7,
+     "pause_mean": 0.311,
+     "pause_max": 0.41,
+     "pause_total": 2.18,
+     "wer": 0.038,
+     "asr": "You'd probably guess that hours were too hard, and that's the guess I made too. But when you measure it, hours are easier to read than theirs, at about a sixth grade level against their eighth, and their sentences are longer, because each one carries a because, a but, or a so.",
+     "f0_sd_st": 4.84,
+     "f0_range90_st": 20.38,
+     "f0_median_hz": 195.9,
+     "synth_s": null,
+     "sr": 24000
+    },
+    {
+     "p": 3,
+     "dur": 10.58,
+     "speech_span": 10.24,
+     "wpm": 199.2,
+     "artic_wpm": 225.2,
+     "pauses_n": 4,
+     "pause_mean": 0.295,
+     "pause_max": 0.41,
+     "pause_total": 1.18,
+     "wer": 0.0,
+     "asr": "So what actually separates them? It isn't the maths, and it isn't the budget. It's that somebody is talking to you about one question, and the picture moves at the moment the sentence does.",
+     "f0_sd_st": 4.98,
+     "f0_range90_st": 20.78,
+     "f0_median_hz": 195.4,
+     "synth_s": null,
+     "sr": 24000
+    }
+   ],
+   "mp3": [
+    "clips/P07-kokoropy-heart-1.0-cap0.40/P1.mp3",
+    "clips/P07-kokoropy-heart-1.0-cap0.40/P2.mp3",
+    "clips/P07-kokoropy-heart-1.0-cap0.40/P3.mp3"
+   ]
+  },
+  "P01-kokoropy-heart-1.0": {
+   "rank": 4,
+   "licence": "Apache-2.0 (Kokoro-82M weights + kokoro/misaki)",
+   "setup": {
+    "id": "P01-kokoropy-heart-1.0",
+    "engine": "kokoro 0.9.4 Python (Kokoro-82M v1.0 fp32, misaki G2P), CUDA",
+    "params": {
+     "voice": "af_heart",
+     "speed": 1.0
+    },
+    "chunk": "paragraph",
+    "paragraphs": [
+     {
+      "p": 1,
+      "synth_s": 0.42,
+      "phonemes": "ˈiʧ lˈIn hˈɪɹ ɪz wˈʌn ɪksplˈAnəɹ vˈɪdiO, ˈɛvəɹi wˈɜɹd ʌv ɪts tɹˈænzkɹˌɪpt lˈAd ˈɛnd tʊ ˈɛnd. twˈɛntisˌɪks kˈʌm fɹʌm ʧˈænᵊlz ju pɹˈɑbəbli nˈO, ænd fˌɪftˈin ɑɹ ˈWəɹz. bəfˈɔɹ ˌI lˈIt ˈɛniθˌɪŋ ˌʌp, ˌId lˈIk ju tə ɡˈɛs wˌɪʧ fˌɪftˈin ɑɹ ˈWəɹz, bəkˈʌz ˌI kˌʊdᵊnt tˈɛl ˈiðəɹ."
+     },
+     {
+      "p": 2,
+      "synth_s": 0.5,
+      "phonemes": "jˌud pɹˈɑbəbli ɡˈɛs ðæt ˈWəɹz wɜɹ tˈu hˈɑɹd, ænd ðˈæts ðə ɡˈɛs ˌI mˌAd tˈu. bˌʌt wˌɛn ju mˈɛʒəɹ ɪt, ˈWəɹz ɑɹ ˈiziəɹ tə ɹˈid ðən ðˈɛɹz, æt əbˈWt ɐ sˌɪksθɡɹˈAd lˈɛvᵊl əɡˈɛnst ðɛɹ ˈAθ, ænd ðɛɹ sˈɛntᵊnsᵻz ɑɹ lˈɔŋɡəɹ, bəkˈʌz ˈiʧ wˈʌn kˈɛɹiz ɐ bəkˈʌz, ɐ bˌʌt ɔɹ ɐ sˌO."
+     },
+     {
+      "p": 3,
+      "synth_s": 0.24,
+      "phonemes": "sˌO wˌʌt ˈækʧəwəli sˈɛpəɹˌAts ðˌɛm? ˌɪt ˈɪzᵊnt ðə mˈæθs, ænd ɪt ˈɪzᵊnt ðə bˈʌʤət. ˌɪts ðæt sˈʌmbədi ɪz tˈɔkɪŋ tə ju, əbˈWt wˈʌn kwˈɛsʧᵊn, ænd ðə pˈɪkʧəɹ mˈuvz æt ðə mˈOmᵊnt ðə sˈɛntᵊns dˈʌz."
+     }
+    ],
+    "sr": 24000
+   },
+   "summary": {
+    "wpm": 193.5,
+    "artic_wpm": 227.1,
+    "pauses_n": 17,
+    "pause_mean": 0.358,
+    "pause_max": 0.64,
+    "wer": 0.027,
+    "f0_sd_st": 4.84,
+    "synth_s": 1.2,
+    "audio_s": 44.6,
+    "rtf": 0.027
+   },
+   "paragraphs": [
+    {
+     "p": 1,
+     "dur": 16.68,
+     "speech_span": 15.52,
+     "wpm": 181.7,
+     "artic_wpm": 212.7,
+     "pauses_n": 6,
+     "pause_mean": 0.377,
+     "pause_max": 0.64,
+     "pause_total": 2.26,
+     "wer": 0.043,
+     "asr": "Each line here is one explainer video, every word of its transcript laid end to end. 26 come from channels you probably know, and 15 are hours. Before I light anything up, I'd like you to guess which 15 are hours, because I couldn't tell either.",
+     "f0_sd_st": 4.71,
+     "f0_range90_st": 20.01,
+     "f0_median_hz": 195.9,
+     "synth_s": 0.42,
+     "sr": 24000
+    },
+    {
+     "p": 2,
+     "dur": 16.35,
+     "speech_span": 15.23,
+     "wpm": 204.9,
+     "artic_wpm": 243.4,
+     "pauses_n": 7,
+     "pause_mean": 0.344,
+     "pause_max": 0.64,
+     "pause_total": 2.41,
+     "wer": 0.038,
+     "asr": "You'd probably guess that hours were too hard, and that's the guess I made too. But when you measure it, hours are easier to read than theirs, at about a sixth grade level against their eighth, and their sentences are longer, because each one carries a because, a but or a so.",
+     "f0_sd_st": 4.87,
+     "f0_range90_st": 20.39,
+     "f0_median_hz": 196.2,
+     "synth_s": 0.5,
+     "sr": 24000
+    },
+    {
+     "p": 3,
+     "dur": 11.53,
+     "speech_span": 10.48,
+     "wpm": 194.7,
+     "artic_wpm": 225.2,
+     "pauses_n": 4,
+     "pause_mean": 0.355,
+     "pause_max": 0.59,
+     "pause_total": 1.42,
+     "wer": 0.0,
+     "asr": "So what actually separates them? It isn't the maths, and it isn't the budget. It's that somebody is talking to you about one question and the picture moves at the moment the sentence does.",
+     "f0_sd_st": 4.93,
+     "f0_range90_st": 20.78,
+     "f0_median_hz": 195.0,
+     "synth_s": 0.24,
+     "sr": 24000
+    }
+   ],
+   "mp3": [
+    "clips/P01-kokoropy-heart-1.0/P1.mp3",
+    "clips/P01-kokoropy-heart-1.0/P2.mp3",
+    "clips/P01-kokoropy-heart-1.0/P3.mp3"
+   ]
+  },
+  "C06-chatterbox-default-stretch0.84": {
+   "rank": 5,
+   "licence": "MIT (Chatterbox code + weights); output carries Resemble's inaudible Perth watermark",
+   "setup": {
+    "id": "C06-chatterbox-default-stretch0.84",
+    "engine": "Chatterbox (Resemble AI, MIT), built-in voice, CUDA fp32 + ffmpeg rubberband time-stretch tempo 0.84 (pitch kept)",
+    "params": {
+     "exaggeration": 0.5,
+     "cfg_weight": 0.5,
+     "temperature": 0.8
+    },
+    "chunk": "paragraph",
+    "paragraphs": [
+     {
+      "p": 1,
+      "synth_s": 12.75
+     },
+     {
+      "p": 2,
+      "synth_s": 14.54
+     },
+     {
+      "p": 3,
+      "synth_s": 9.78
+     }
+    ],
+    "sr": 24000,
+    "note": "C01 audio slowed to 84% speed"
+   },
+   "summary": {
+    "wpm": 197.1,
+    "artic_wpm": 208.5,
+    "pauses_n": 6,
+    "pause_mean": 0.368,
+    "pause_max": 0.52,
+    "wer": 0.013,
+    "f0_sd_st": 5.34,
+    "synth_s": 37.1,
+    "audio_s": 42.5,
+    "rtf": 0.873
+   },
+   "paragraphs": [
+    {
+     "p": 1,
+     "dur": 14.45,
+     "speech_span": 13.78,
+     "wpm": 204.6,
+     "artic_wpm": 220.7,
+     "pauses_n": 2,
+     "pause_mean": 0.5,
+     "pause_max": 0.52,
+     "pause_total": 1.0,
+     "wer": 0.021,
+     "asr": "Each line here is one explainer video, every word of its transcript played end to end. 26 come from channels you probably know, and 15 are ours. Before I light anything up, I'd like you to guess which 15 are ours, because I couldn't tell either.",
+     "f0_sd_st": 5.56,
+     "f0_range90_st": 17.23,
+     "f0_median_hz": 145.7,
+     "synth_s": 12.75,
+     "sr": 24000
+    },
+    {
+     "p": 2,
+     "dur": 16.88,
+     "speech_span": 16.21,
+     "wpm": 192.5,
+     "artic_wpm": 200.0,
+     "pauses_n": 2,
+     "pause_mean": 0.305,
+     "pause_max": 0.4,
+     "pause_total": 0.61,
+     "wer": 0.019,
+     "asr": "You'd probably guess that ours were too hard, and not the guess I made too. But when you measure it, ours are easier to read than theirs, at about a sixth grade level against their eighth, and their sentences are longer because each one carries a \"because,\" a \"but,\" or a \"so.\"",
+     "f0_sd_st": 5.15,
+     "f0_range90_st": 16.26,
+     "f0_median_hz": 122.1,
+     "synth_s": 14.54,
+     "sr": 24000
+    },
+    {
+     "p": 3,
+     "dur": 11.21,
+     "speech_span": 10.5,
+     "wpm": 194.3,
+     "artic_wpm": 206.1,
+     "pauses_n": 2,
+     "pause_mean": 0.3,
+     "pause_max": 0.36,
+     "pause_total": 0.6,
+     "wer": 0.0,
+     "asr": "So what actually separates them? It isn't the math and it isn't the budget. It's that somebody is talking to you about one question and the picture moves at the moment the sentence does.",
+     "f0_sd_st": 5.32,
+     "f0_range90_st": 16.93,
+     "f0_median_hz": 140.1,
+     "synth_s": 9.78,
+     "sr": 24000
+    }
+   ],
+   "mp3": [
+    "clips/C06-chatterbox-default-stretch0.84/P1.mp3",
+    "clips/C06-chatterbox-default-stretch0.84/P2.mp3",
+    "clips/C06-chatterbox-default-stretch0.84/P3.mp3"
+   ]
+  },
+  "K03-heart-para-1.0": {
+   "rank": 6,
+   "licence": "Apache-2.0 (Kokoro-82M weights + kokoro-js)",
+   "setup": {
+    "id": "K03-heart-para-1.0",
+    "voice": "af_heart",
+    "speed": 1,
+    "chunk": "paragraph",
+    "gap": 0,
+    "misaki": false,
+    "engine": "kokoro-js 1.2.1 (Kokoro-82M v1.0 q8 ONNX, CPU)",
+    "paragraphs": [
+     {
+      "p": 1,
+      "synth_s": 16.22,
+      "maxTokens": 281,
+      "chunks": 1
+     },
+     {
+      "p": 2,
+      "synth_s": 15.08,
+      "maxTokens": 276,
+      "chunks": 1
+     },
+     {
+      "p": 3,
+      "synth_s": 10.66,
+      "maxTokens": 200,
+      "chunks": 1
+     }
+    ]
+   },
+   "summary": {
+    "wpm": 191.6,
+    "artic_wpm": 224.5,
+    "pauses_n": 16,
+    "pause_mean": 0.383,
+    "pause_max": 0.65,
+    "wer": 0.0,
+    "f0_sd_st": 4.11,
+    "synth_s": 42.0,
+    "audio_s": 42.7,
+    "rtf": 0.984
+   },
+   "paragraphs": [
+    {
+     "p": 1,
+     "dur": 15.74,
+     "speech_span": 15.4,
+     "wpm": 183.1,
+     "artic_wpm": 211.7,
+     "pauses_n": 5,
+     "pause_mean": 0.416,
+     "pause_max": 0.65,
+     "pause_total": 2.08,
+     "wer": 0.0,
+     "asr": "Each line here is one explainer video, every word of its transcript laid end to end. 26 come from channels you probably know, and 15 are ours. Before I light anything up, I'd like you to guess which 15 are ours, because I couldn't tell either.",
+     "f0_sd_st": 4.11,
+     "f0_range90_st": 10.1,
+     "f0_median_hz": 190.5,
+     "synth_s": 16.22,
+     "sr": 24000
+    },
+    {
+     "p": 2,
+     "dur": 15.85,
+     "speech_span": 15.5,
+     "wpm": 201.3,
+     "artic_wpm": 239.1,
+     "pauses_n": 7,
+     "pause_mean": 0.35,
+     "pause_max": 0.62,
+     "pause_total": 2.45,
+     "wer": 0.0,
+     "asr": "You'd probably guess that ours were too hard, and that's the guess I made too. But when you measure it, ours are easier to read than theirs, at about a sixth grade level against their eighth, and their sentences are longer, because each one carries a because, a but, or a so.",
+     "f0_sd_st": 3.59,
+     "f0_range90_st": 9.62,
+     "f0_median_hz": 195.9,
+     "synth_s": 15.08,
+     "sr": 24000
+    },
+    {
+     "p": 3,
+     "dur": 11.11,
+     "speech_span": 10.76,
+     "wpm": 189.6,
+     "artic_wpm": 222.5,
+     "pauses_n": 4,
+     "pause_mean": 0.398,
+     "pause_max": 0.58,
+     "pause_total": 1.59,
+     "wer": 0.0,
+     "asr": "So what actually separates them? It isn't the maths, and it isn't the budget. It's that somebody is talking to you about one question, and the picture moves at the moment the sentence does.",
+     "f0_sd_st": 4.63,
+     "f0_range90_st": 19.16,
+     "f0_median_hz": 192.9,
+     "synth_s": 10.66,
+     "sr": 24000
+    }
+   ],
+   "mp3": [
+    "clips/K03-heart-para-1.0/P1.mp3",
+    "clips/K03-heart-para-1.0/P2.mp3",
+    "clips/K03-heart-para-1.0/P3.mp3"
+   ]
+  },
+  "P03-kokoropy-bella-1.0": {
+   "rank": 7,
+   "licence": "Apache-2.0 (Kokoro-82M weights + kokoro/misaki)",
+   "setup": {
+    "id": "P03-kokoropy-bella-1.0",
+    "engine": "kokoro 0.9.4 Python (Kokoro-82M v1.0 fp32, misaki G2P), CUDA",
+    "params": {
+     "voice": "af_bella",
+     "speed": 1.0
+    },
+    "chunk": "paragraph",
+    "paragraphs": [
+     {
+      "p": 1,
+      "synth_s": 0.31,
+      "phonemes": "ˈiʧ lˈIn hˈɪɹ ɪz wˈʌn ɪksplˈAnəɹ vˈɪdiO, ˈɛvəɹi wˈɜɹd ʌv ɪts tɹˈænzkɹˌɪpt lˈAd ˈɛnd tʊ ˈɛnd. twˈɛntisˌɪks kˈʌm fɹʌm ʧˈænᵊlz ju pɹˈɑbəbli nˈO, ænd fˌɪftˈin ɑɹ ˈWəɹz. bəfˈɔɹ ˌI lˈIt ˈɛniθˌɪŋ ˌʌp, ˌId lˈIk ju tə ɡˈɛs wˌɪʧ fˌɪftˈin ɑɹ ˈWəɹz, bəkˈʌz ˌI kˌʊdᵊnt tˈɛl ˈiðəɹ."
+     },
+     {
+      "p": 2,
+      "synth_s": 0.33,
+      "phonemes": "jˌud pɹˈɑbəbli ɡˈɛs ðæt ˈWəɹz wɜɹ tˈu hˈɑɹd, ænd ðˈæts ðə ɡˈɛs ˌI mˌAd tˈu. bˌʌt wˌɛn ju mˈɛʒəɹ ɪt, ˈWəɹz ɑɹ ˈiziəɹ tə ɹˈid ðən ðˈɛɹz, æt əbˈWt ɐ sˌɪksθɡɹˈAd lˈɛvᵊl əɡˈɛnst ðɛɹ ˈAθ, ænd ðɛɹ sˈɛntᵊnsᵻz ɑɹ lˈɔŋɡəɹ, bəkˈʌz ˈiʧ wˈʌn kˈɛɹiz ɐ bəkˈʌz, ɐ bˌʌt ɔɹ ɐ sˌO."
+     },
+     {
+      "p": 3,
+      "synth_s": 0.23,
+      "phonemes": "sˌO wˌʌt ˈækʧəwəli sˈɛpəɹˌAts ðˌɛm? ˌɪt ˈɪzᵊnt ðə mˈæθs, ænd ɪt ˈɪzᵊnt ðə bˈʌʤət. ˌɪts ðæt sˈʌmbədi ɪz tˈɔkɪŋ tə ju, əbˈWt wˈʌn kwˈɛsʧᵊn, ænd ðə pˈɪkʧəɹ mˈuvz æt ðə mˈOmᵊnt ðə sˈɛntᵊns dˈʌz."
+     }
+    ],
+    "sr": 24000
+   },
+   "summary": {
+    "wpm": 189.6,
+    "artic_wpm": 221.7,
+    "pauses_n": 16,
+    "pause_mean": 0.38,
+    "pause_max": 0.67,
+    "wer": 0.027,
+    "f0_sd_st": 4.62,
+    "synth_s": 0.9,
+    "audio_s": 45.9,
+    "rtf": 0.02
+   },
+   "paragraphs": [
+    {
+     "p": 1,
+     "dur": 17.05,
+     "speech_span": 15.74,
+     "wpm": 179.2,
+     "artic_wpm": 210.1,
+     "pauses_n": 6,
+     "pause_mean": 0.387,
+     "pause_max": 0.67,
+     "pause_total": 2.32,
+     "wer": 0.043,
+     "asr": "Each line here is one explainer video, every word of its transcript laid end to end. 26 come from channels you probably know, and 15 are hours. Before I light anything up, I'd like you to guess which 15 are hours, because I couldn't tell either.",
+     "f0_sd_st": 4.87,
+     "f0_range90_st": 20.26,
+     "f0_median_hz": 204.3,
+     "synth_s": 0.31,
+     "sr": 24000
+    },
+    {
+     "p": 2,
+     "dur": 17.0,
+     "speech_span": 15.69,
+     "wpm": 198.9,
+     "artic_wpm": 235.3,
+     "pauses_n": 7,
+     "pause_mean": 0.347,
+     "pause_max": 0.67,
+     "pause_total": 2.43,
+     "wer": 0.038,
+     "asr": "You'd probably guess that hours were too hard, and that's the guess I made too. But when you measure it, hours are easier to read than theirs, at about a sixth grade level against their eighth, and their sentences are longer, because each one carries a because, a but or a so.",
+     "f0_sd_st": 4.34,
+     "f0_range90_st": 16.96,
+     "f0_median_hz": 204.0,
+     "synth_s": 0.33,
+     "sr": 24000
+    },
+    {
+     "p": 3,
+     "dur": 11.88,
+     "speech_span": 10.65,
+     "wpm": 191.5,
+     "artic_wpm": 218.9,
+     "pauses_n": 3,
+     "pause_mean": 0.443,
+     "pause_max": 0.55,
+     "pause_total": 1.33,
+     "wer": 0.0,
+     "asr": "So what actually separates them? It isn't the maths, and it isn't the budget. It's that somebody is talking to you about one question and the picture moves at the moment the sentence does.",
+     "f0_sd_st": 4.64,
+     "f0_range90_st": 19.08,
+     "f0_median_hz": 205.6,
+     "synth_s": 0.23,
+     "sr": 24000
+    }
+   ],
+   "mp3": [
+    "clips/P03-kokoropy-bella-1.0/P1.mp3",
+    "clips/P03-kokoropy-bella-1.0/P2.mp3",
+    "clips/P03-kokoropy-bella-1.0/P3.mp3"
+   ]
+  },
+  "C04-chatterbox-exag0.3": {
+   "rank": 8,
+   "licence": "MIT (Chatterbox code + weights); output carries Resemble's inaudible Perth watermark",
+   "setup": {
+    "id": "C04-chatterbox-exag0.3",
+    "engine": "Chatterbox (Resemble AI, MIT), built-in voice, CUDA fp32",
+    "params": {
+     "exaggeration": 0.3,
+     "cfg_weight": 0.5,
+     "temperature": 0.8
+    },
+    "chunk": "paragraph",
+    "paragraphs": [
+     {
+      "p": 1,
+      "synth_s": 17.4
+     },
+     {
+      "p": 2,
+      "synth_s": 13.4
+     },
+     {
+      "p": 3,
+      "synth_s": 13.12
+     }
+    ],
+    "sr": 24000
+   },
+   "summary": {
+    "wpm": 215.9,
+    "artic_wpm": 230.2,
+    "pauses_n": 7,
+    "pause_mean": 0.327,
+    "pause_max": 0.59,
+    "wer": 0.014,
+    "f0_sd_st": 5.34,
+    "synth_s": 43.9,
+    "audio_s": 38.9,
+    "rtf": 1.129
+   },
+   "paragraphs": [
+    {
+     "p": 1,
+     "dur": 14.94,
+     "speech_span": 14.26,
+     "wpm": 197.8,
+     "artic_wpm": 217.1,
+     "pauses_n": 4,
+     "pause_mean": 0.318,
+     "pause_max": 0.59,
+     "pause_total": 1.27,
+     "wer": 0.043,
+     "asr": "Each line here is one explainer video. Every word of its transcript laid end to end. 26 come from channels you probably know, and 15 are hours. Before I light anything up, I'd like you to guess which 15 are hours, because I couldn't tell either.",
+     "f0_sd_st": 5.01,
+     "f0_range90_st": 16.07,
+     "f0_median_hz": 119.6,
+     "synth_s": 17.4,
+     "sr": 24000
+    },
+    {
+     "p": 2,
+     "dur": 13.54,
+     "speech_span": 12.9,
+     "wpm": 241.9,
+     "artic_wpm": 251.8,
+     "pauses_n": 1,
+     "pause_mean": 0.51,
+     "pause_max": 0.51,
+     "pause_total": 0.51,
+     "wer": 0.0,
+     "asr": "You'd probably guess that ours were too hard, and that's the guess I made too. But when you measure it, ours are easier to read than theirs, at about a sixth grade level against their eighth, and their sentences are longer because each one carries a \"because,\" a \"but,\" or a \"so.\"",
+     "f0_sd_st": 5.86,
+     "f0_range90_st": 18.3,
+     "f0_median_hz": 107.6,
+     "synth_s": 13.4,
+     "sr": 24000
+    },
+    {
+     "p": 3,
+     "dur": 10.42,
+     "speech_span": 9.8,
+     "wpm": 208.2,
+     "artic_wpm": 219.6,
+     "pauses_n": 2,
+     "pause_mean": 0.255,
+     "pause_max": 0.34,
+     "pause_total": 0.51,
+     "wer": 0.0,
+     "asr": "So what actually separates them? It isn't the maths, and it isn't the budget. It's that somebody is talking to you about one question, and the picture moves at the moment the sentence does.",
+     "f0_sd_st": 5.14,
+     "f0_range90_st": 16.05,
+     "f0_median_hz": 120.9,
+     "synth_s": 13.12,
+     "sr": 24000
+    }
+   ],
+   "mp3": [
+    "clips/C04-chatterbox-exag0.3/P1.mp3",
+    "clips/C04-chatterbox-exag0.3/P2.mp3",
+    "clips/C04-chatterbox-exag0.3/P3.mp3"
+   ]
+  },
+  "C03-chatterbox-turbo": {
+   "rank": 9,
+   "licence": "MIT (Chatterbox code + weights); output carries Resemble's inaudible Perth watermark",
+   "setup": {
+    "id": "C03-chatterbox-turbo",
+    "engine": "Chatterbox-Turbo (Resemble AI, MIT), built-in voice, CUDA fp32",
+    "params": {
+     "temperature": 0.8
+    },
+    "chunk": "paragraph",
+    "paragraphs": [
+     {
+      "p": 1,
+      "synth_s": 10.16
+     },
+     {
+      "p": 2,
+      "synth_s": 9.8
+     },
+     {
+      "p": 3,
+      "synth_s": 7.02
+     }
+    ],
+    "sr": 24000
+   },
+   "summary": {
+    "wpm": 194.7,
+    "artic_wpm": 230.8,
+    "pauses_n": 14,
+    "pause_mean": 0.459,
+    "pause_max": 0.78,
+    "wer": 0.017,
+    "f0_sd_st": 3.61,
+    "synth_s": 27.0,
+    "audio_s": 43.1,
+    "rtf": 0.626
+   },
+   "paragraphs": [
+    {
+     "p": 1,
+     "dur": 15.58,
+     "speech_span": 14.74,
+     "wpm": 191.3,
+     "artic_wpm": 224.3,
+     "pauses_n": 4,
+     "pause_mean": 0.542,
+     "pause_max": 0.78,
+     "pause_total": 2.17,
+     "wer": 0.021,
+     "asr": "Each line here is one explainer video, every word of its transcript late end to end. 26 come from channels you probably know and 15 are ours. Before I light anything up, I'd like you to guess which 15 are ours, because I couldn't tell either.",
+     "f0_sd_st": 3.68,
+     "f0_range90_st": 11.53,
+     "f0_median_hz": 228.8,
+     "synth_s": 10.16,
+     "sr": 24000
+    },
+    {
+     "p": 2,
+     "dur": 16.5,
+     "speech_span": 15.88,
+     "wpm": 196.5,
+     "artic_wpm": 238.7,
+     "pauses_n": 7,
+     "pause_mean": 0.401,
+     "pause_max": 0.68,
+     "pause_total": 2.81,
+     "wer": 0.0,
+     "asr": "You'd probably guess that ours were too hard, and that's the guess I made too. But when you measure it, ours are easier to read than theirs, at about a sixth grade level against their eighth. And their sentences are longer, because each one carries a \"because,\" a \"but\" or a \"so.\"",
+     "f0_sd_st": 3.74,
+     "f0_range90_st": 10.69,
+     "f0_median_hz": 228.3,
+     "synth_s": 9.8,
+     "sr": 24000
+    },
+    {
+     "p": 3,
+     "dur": 10.98,
+     "speech_span": 10.37,
+     "wpm": 196.7,
+     "artic_wpm": 228.4,
+     "pauses_n": 3,
+     "pause_mean": 0.48,
+     "pause_max": 0.63,
+     "pause_total": 1.44,
+     "wer": 0.029,
+     "asr": "So what actually separates them? It isn't the maths and it isn't the budget. If that somebody is talking to you about one question and the picture moves at the moment the sentence does,",
+     "f0_sd_st": 3.4,
+     "f0_range90_st": 11.72,
+     "f0_median_hz": 227.1,
+     "synth_s": 7.02,
+     "sr": 24000
+    }
+   ],
+   "mp3": [
+    "clips/C03-chatterbox-turbo/P1.mp3",
+    "clips/C03-chatterbox-turbo/P2.mp3",
+    "clips/C03-chatterbox-turbo/P3.mp3"
+   ]
+  },
+  "K07-bella-para-1.1": {
+   "rank": 10,
+   "licence": "Apache-2.0 (Kokoro-82M weights + kokoro-js)",
+   "setup": {
+    "id": "K07-bella-para-1.1",
+    "voice": "af_bella",
+    "speed": 1.1,
+    "chunk": "paragraph",
+    "gap": 0,
+    "misaki": false,
+    "engine": "kokoro-js 1.2.1 (Kokoro-82M v1.0 q8 ONNX, CPU)",
+    "paragraphs": [
+     {
+      "p": 1,
+      "synth_s": 25.16,
+      "maxTokens": 281,
+      "chunks": 1
+     },
+     {
+      "p": 2,
+      "synth_s": 22.38,
+      "maxTokens": 276,
+      "chunks": 1
+     },
+     {
+      "p": 3,
+      "synth_s": 15.88,
+      "maxTokens": 200,
+      "chunks": 1
+     }
+    ]
+   },
+   "summary": {
+    "wpm": 198.7,
+    "artic_wpm": 232.3,
+    "pauses_n": 17,
+    "pause_mean": 0.342,
+    "pause_max": 0.65,
+    "wer": 0.0,
+    "f0_sd_st": 4.12,
+    "synth_s": 63.4,
+    "audio_s": 41.2,
+    "rtf": 1.539
+   },
+   "paragraphs": [
+    {
+     "p": 1,
+     "dur": 15.17,
+     "speech_span": 14.81,
+     "wpm": 190.4,
+     "artic_wpm": 222.9,
+     "pauses_n": 6,
+     "pause_mean": 0.36,
+     "pause_max": 0.65,
+     "pause_total": 2.16,
+     "wer": 0.0,
+     "asr": "Each line here is one explainer video, every word of its transcript laid end to end. 26 come from channels you probably know, and 15 are ours. Before I light anything up, I'd like you to guess which 15 are ours, because I couldn't tell either.",
+     "f0_sd_st": 3.61,
+     "f0_range90_st": 8.69,
+     "f0_median_hz": 201.3,
+     "synth_s": 25.16,
+     "sr": 24000
+    },
+    {
+     "p": 2,
+     "dur": 15.21,
+     "speech_span": 14.86,
+     "wpm": 210.0,
+     "artic_wpm": 247.2,
+     "pauses_n": 7,
+     "pause_mean": 0.32,
+     "pause_max": 0.56,
+     "pause_total": 2.24,
+     "wer": 0.0,
+     "asr": "You'd probably guess that ours were too hard, and that's the guess I made too. But when you measure it, ours are easier to read than theirs, at about a sixth grade level against their eighth, and their sentences are longer, because each one carries a \"because,\" a \"but,\" or a \"so.\"",
+     "f0_sd_st": 4.06,
+     "f0_range90_st": 9.2,
+     "f0_median_hz": 198.1,
+     "synth_s": 22.38,
+     "sr": 24000
+    },
+    {
+     "p": 3,
+     "dur": 10.85,
+     "speech_span": 10.5,
+     "wpm": 194.3,
+     "artic_wpm": 224.7,
+     "pauses_n": 4,
+     "pause_mean": 0.355,
+     "pause_max": 0.52,
+     "pause_total": 1.42,
+     "wer": 0.0,
+     "asr": "So what actually separates them? It isn't the maths, and it isn't the budget. It's that somebody is talking to you about one question, and the picture moves at the moment the sentence does.",
+     "f0_sd_st": 4.7,
+     "f0_range90_st": 20.38,
+     "f0_median_hz": 204.9,
+     "synth_s": 15.88,
+     "sr": 24000
+    }
+   ],
+   "mp3": [
+    "clips/K07-bella-para-1.1/P1.mp3",
+    "clips/K07-bella-para-1.1/P2.mp3",
+    "clips/K07-bella-para-1.1/P3.mp3"
+   ]
+  },
+  "P04-kokoropy-michael-1.0": {
+   "rank": 11,
+   "licence": "Apache-2.0 (Kokoro-82M weights + kokoro/misaki)",
+   "setup": {
+    "id": "P04-kokoropy-michael-1.0",
+    "engine": "kokoro 0.9.4 Python (Kokoro-82M v1.0 fp32, misaki G2P), CUDA",
+    "params": {
+     "voice": "am_michael",
+     "speed": 1.0
+    },
+    "chunk": "paragraph",
+    "paragraphs": [
+     {
+      "p": 1,
+      "synth_s": 0.37,
+      "phonemes": "ˈiʧ lˈIn hˈɪɹ ɪz wˈʌn ɪksplˈAnəɹ vˈɪdiO, ˈɛvəɹi wˈɜɹd ʌv ɪts tɹˈænzkɹˌɪpt lˈAd ˈɛnd tʊ ˈɛnd. twˈɛntisˌɪks kˈʌm fɹʌm ʧˈænᵊlz ju pɹˈɑbəbli nˈO, ænd fˌɪftˈin ɑɹ ˈWəɹz. bəfˈɔɹ ˌI lˈIt ˈɛniθˌɪŋ ˌʌp, ˌId lˈIk ju tə ɡˈɛs wˌɪʧ fˌɪftˈin ɑɹ ˈWəɹz, bəkˈʌz ˌI kˌʊdᵊnt tˈɛl ˈiðəɹ."
+     },
+     {
+      "p": 2,
+      "synth_s": 0.37,
+      "phonemes": "jˌud pɹˈɑbəbli ɡˈɛs ðæt ˈWəɹz wɜɹ tˈu hˈɑɹd, ænd ðˈæts ðə ɡˈɛs ˌI mˌAd tˈu. bˌʌt wˌɛn ju mˈɛʒəɹ ɪt, ˈWəɹz ɑɹ ˈiziəɹ tə ɹˈid ðən ðˈɛɹz, æt əbˈWt ɐ sˌɪksθɡɹˈAd lˈɛvᵊl əɡˈɛnst ðɛɹ ˈAθ, ænd ðɛɹ sˈɛntᵊnsᵻz ɑɹ lˈɔŋɡəɹ, bəkˈʌz ˈiʧ wˈʌn kˈɛɹiz ɐ bəkˈʌz, ɐ bˌʌt ɔɹ ɐ sˌO."
+     },
+     {
+      "p": 3,
+      "synth_s": 0.26,
+      "phonemes": "sˌO wˌʌt ˈækʧəwəli sˈɛpəɹˌAts ðˌɛm? ˌɪt ˈɪzᵊnt ðə mˈæθs, ænd ɪt ˈɪzᵊnt ðə bˈʌʤət. ˌɪts ðæt sˈʌmbədi ɪz tˈɔkɪŋ tə ju, əbˈWt wˈʌn kwˈɛsʧᵊn, ænd ðə pˈɪkʧəɹ mˈuvz æt ðə mˈOmᵊnt ðə sˈɛntᵊns dˈʌz."
+     }
+    ],
+    "sr": 24000
+   },
+   "summary": {
+    "wpm": 175.3,
+    "artic_wpm": 196.2,
+    "pauses_n": 13,
+    "pause_mean": 0.372,
+    "pause_max": 0.67,
+    "wer": 0.027,
+    "f0_sd_st": 3.62,
+    "synth_s": 1.0,
+    "audio_s": 49.5,
+    "rtf": 0.02
+   },
+   "paragraphs": [
+    {
+     "p": 1,
+     "dur": 18.62,
+     "speech_span": 17.3,
+     "wpm": 163.0,
+     "artic_wpm": 182.1,
+     "pauses_n": 5,
+     "pause_mean": 0.362,
+     "pause_max": 0.67,
+     "pause_total": 1.81,
+     "wer": 0.043,
+     "asr": "Each line here is one explainer video, every word of its transcript laid end to end. 26 come from channels you probably know, and 15 are hours. Before I light anything up, I'd like you to guess which 15 are hours, because I couldn't tell either.",
+     "f0_sd_st": 3.98,
+     "f0_range90_st": 11.19,
+     "f0_median_hz": 114.4,
+     "synth_s": 0.37,
+     "sr": 24000
+    },
+    {
+     "p": 2,
+     "dur": 18.3,
+     "speech_span": 16.95,
+     "wpm": 184.1,
+     "artic_wpm": 208.4,
+     "pauses_n": 6,
+     "pause_mean": 0.33,
+     "pause_max": 0.67,
+     "pause_total": 1.98,
+     "wer": 0.038,
+     "asr": "You'd probably guess that hours were too hard, and that's the guess I made too. But when you measure it, hours are easier to read than theirs, at about a sixth grade level against their eighth, and their sentences are longer because each one carries a because, a but or a so.",
+     "f0_sd_st": 3.35,
+     "f0_range90_st": 11.16,
+     "f0_median_hz": 112.4,
+     "synth_s": 0.37,
+     "sr": 24000
+    },
+    {
+     "p": 3,
+     "dur": 12.53,
+     "speech_span": 11.26,
+     "wpm": 181.2,
+     "artic_wpm": 199.8,
+     "pauses_n": 2,
+     "pause_mean": 0.525,
+     "pause_max": 0.56,
+     "pause_total": 1.05,
+     "wer": 0.0,
+     "asr": "So what actually separates them? It isn't the maths and it isn't the budget. It's that somebody is talking to you about one question and the picture moves at the moment the sentence does.",
+     "f0_sd_st": 3.52,
+     "f0_range90_st": 11.45,
+     "f0_median_hz": 114.3,
+     "synth_s": 0.26,
+     "sr": 24000
+    }
+   ],
+   "mp3": [
+    "clips/P04-kokoropy-michael-1.0/P1.mp3",
+    "clips/P04-kokoropy-michael-1.0/P2.mp3",
+    "clips/P04-kokoropy-michael-1.0/P3.mp3"
+   ]
+  },
+  "K04-heart-para-1.1": {
+   "rank": 12,
+   "licence": "Apache-2.0 (Kokoro-82M weights + kokoro-js)",
+   "setup": {
+    "id": "K04-heart-para-1.1",
+    "voice": "af_heart",
+    "speed": 1.1,
+    "chunk": "paragraph",
+    "gap": 0,
+    "misaki": false,
+    "engine": "kokoro-js 1.2.1 (Kokoro-82M v1.0 q8 ONNX, CPU)",
+    "paragraphs": [
+     {
+      "p": 1,
+      "synth_s": 13.97,
+      "maxTokens": 281,
+      "chunks": 1
+     },
+     {
+      "p": 2,
+      "synth_s": 17.59,
+      "maxTokens": 276,
+      "chunks": 1
+     },
+     {
+      "p": 3,
+      "synth_s": 15.88,
+      "maxTokens": 200,
+      "chunks": 1
+     }
+    ]
+   },
+   "summary": {
+    "wpm": 203.1,
+    "artic_wpm": 236.5,
+    "pauses_n": 16,
+    "pause_mean": 0.347,
+    "pause_max": 0.61,
+    "wer": 0.0,
+    "f0_sd_st": 4.6,
+    "synth_s": 47.4,
+    "audio_s": 40.3,
+    "rtf": 1.176
+   },
+   "paragraphs": [
+    {
+     "p": 1,
+     "dur": 14.9,
+     "speech_span": 14.55,
+     "wpm": 193.8,
+     "artic_wpm": 222.7,
+     "pauses_n": 5,
+     "pause_mean": 0.378,
+     "pause_max": 0.61,
+     "pause_total": 1.89,
+     "wer": 0.0,
+     "asr": "Each line here is one explainer video, every word of its transcript laid end to end. 26 come from channels you probably know, and 15 are ours. Before I light anything up, I'd like you to guess which 15 are ours, because I couldn't tell either.",
+     "f0_sd_st": 4.44,
+     "f0_range90_st": 18.04,
+     "f0_median_hz": 189.7,
+     "synth_s": 13.97,
+     "sr": 24000
+    },
+    {
+     "p": 2,
+     "dur": 14.86,
+     "speech_span": 14.52,
+     "wpm": 214.9,
+     "artic_wpm": 253.9,
+     "pauses_n": 7,
+     "pause_mean": 0.319,
+     "pause_max": 0.55,
+     "pause_total": 2.23,
+     "wer": 0.0,
+     "asr": "You'd probably guess that ours were too hard, and that's the guess I made too. But when you measure it, ours are easier to read than theirs, at about a sixth grade level against their eighth, and their sentences are longer, because each one carries a because, a but or a so.",
+     "f0_sd_st": 4.52,
+     "f0_range90_st": 16.52,
+     "f0_median_hz": 194.3,
+     "synth_s": 17.59,
+     "sr": 24000
+    },
+    {
+     "p": 3,
+     "dur": 10.57,
+     "speech_span": 10.22,
+     "wpm": 199.6,
+     "artic_wpm": 232.1,
+     "pauses_n": 4,
+     "pause_mean": 0.357,
+     "pause_max": 0.51,
+     "pause_total": 1.43,
+     "wer": 0.0,
+     "asr": "So what actually separates them? It isn't the maths, and it isn't the budget. It's that somebody is talking to you about one question, and the picture moves at the moment the sentence does.",
+     "f0_sd_st": 4.84,
+     "f0_range90_st": 19.95,
+     "f0_median_hz": 190.6,
+     "synth_s": 15.88,
+     "sr": 24000
+    }
+   ],
+   "mp3": [
+    "clips/K04-heart-para-1.1/P1.mp3",
+    "clips/K04-heart-para-1.1/P2.mp3",
+    "clips/K04-heart-para-1.1/P3.mp3"
+   ]
+  },
+  "C01-chatterbox-default": {
+   "rank": 13,
+   "licence": "MIT (Chatterbox code + weights); output carries Resemble's inaudible Perth watermark",
+   "setup": {
+    "id": "C01-chatterbox-default",
+    "engine": "Chatterbox (Resemble AI, MIT), built-in voice, CUDA fp32",
+    "params": {
+     "exaggeration": 0.5,
+     "cfg_weight": 0.5,
+     "temperature": 0.8
+    },
+    "chunk": "paragraph",
+    "paragraphs": [
+     {
+      "p": 1,
+      "synth_s": 12.75
+     },
+     {
+      "p": 2,
+      "synth_s": 14.54
+     },
+     {
+      "p": 3,
+      "synth_s": 9.78
+     }
+    ],
+    "sr": 24000
+   },
+   "summary": {
+    "wpm": 235.4,
+    "artic_wpm": 250.6,
+    "pauses_n": 6,
+    "pause_mean": 0.343,
+    "pause_max": 0.46,
+    "wer": 0.007,
+    "f0_sd_st": 5.31,
+    "synth_s": 37.1,
+    "audio_s": 35.7,
+    "rtf": 1.039
+   },
+   "paragraphs": [
+    {
+     "p": 1,
+     "dur": 12.14,
+     "speech_span": 11.52,
+     "wpm": 244.8,
+     "artic_wpm": 265.8,
+     "pauses_n": 2,
+     "pause_mean": 0.455,
+     "pause_max": 0.46,
+     "pause_total": 0.91,
+     "wer": 0.021,
+     "asr": "Each line here is one explainer video, every word of its transcript played end to end. 26 come from channels you probably know, and 15 are ours. Before I light anything up, I'd like you to guess which 15 are ours, because I couldn't tell either.",
+     "f0_sd_st": 5.54,
+     "f0_range90_st": 17.32,
+     "f0_median_hz": 140.1,
+     "synth_s": 12.75,
+     "sr": 24000
+    },
+    {
+     "p": 2,
+     "dur": 14.18,
+     "speech_span": 13.59,
+     "wpm": 229.6,
+     "artic_wpm": 240.0,
+     "pauses_n": 2,
+     "pause_mean": 0.295,
+     "pause_max": 0.38,
+     "pause_total": 0.59,
+     "wer": 0.0,
+     "asr": "You'd probably guess that ours were too hard, and that's the guess I made too. But when you measure it, ours are easier to read than theirs, at about a sixth grade level against their eighth, and their sentences are longer because each one carries a \"because,\" a \"but,\" or a \"so.\"",
+     "f0_sd_st": 5.04,
+     "f0_range90_st": 16.93,
+     "f0_median_hz": 116.4,
+     "synth_s": 14.54,
+     "sr": 24000
+    },
+    {
+     "p": 3,
+     "dur": 9.42,
+     "speech_span": 8.79,
+     "wpm": 232.1,
+     "artic_wpm": 247.9,
+     "pauses_n": 2,
+     "pause_mean": 0.28,
+     "pause_max": 0.33,
+     "pause_total": 0.56,
+     "wer": 0.0,
+     "asr": "So what actually separates them? It isn't the math, and it isn't the budget. It's that somebody is talking to you about one question, and the picture moves at the moment the sentence does.",
+     "f0_sd_st": 5.34,
+     "f0_range90_st": 16.56,
+     "f0_median_hz": 137.5,
+     "synth_s": 9.78,
+     "sr": 24000
+    }
+   ],
+   "mp3": [
+    "clips/C01-chatterbox-default/P1.mp3",
+    "clips/C01-chatterbox-default/P2.mp3",
+    "clips/C01-chatterbox-default/P3.mp3"
+   ]
+  },
+  "P06-kokoropy-george-1.0": {
+   "rank": 14,
+   "licence": "Apache-2.0 (Kokoro-82M weights + kokoro/misaki)",
+   "setup": {
+    "id": "P06-kokoropy-george-1.0",
+    "engine": "kokoro 0.9.4 Python (Kokoro-82M v1.0 fp32, misaki G2P), CUDA",
+    "params": {
+     "voice": "bm_george",
+     "speed": 1.0
+    },
+    "chunk": "paragraph",
+    "paragraphs": [
+     {
+      "p": 1,
+      "synth_s": 0.32,
+      "phonemes": "ˈiːʧ lˈIn hˈɪə ɪz wˈʌn ɪksplˈAnə vˈɪdɪQ, ˈɛvəɹi wˈɜːd ɒv ɪts tɹˈɑːnskɹɪpt lˈAd ˈɛnd tʊ ˈɛnd. twˈɛntisˌɪks kˈʌm fɹɒm ʧˈanᵊlz juː pɹˈɒbəbli nˈQ, and fˌɪftˈiːn ɑː ˈWəz. bɪfˈɔː ˌI lˈIt ˈɛnɪθɪŋ ˌʌp, ˌId lˈIk juː tə ɡˈɛs wˌɪʧ fˌɪftˈiːn ɑː ˈWəz, bɪkˈɒz ˌI kˌʊdᵊnt tˈɛl ˈIðə."
+     },
+     {
+      "p": 2,
+      "synth_s": 0.31,
+      "phonemes": "jˌuːd pɹˈɒbəbli ɡˈɛs ðat ˈWəz wɜː tˈuː hˈɑːd, and ðˈats ðə ɡˈɛs ˌI mˌAd tˈuː. bˌʌt wˌɛn juː mˈɛʒə ɪt, ˈWəz ɑː ˈiːzɪə tə ɹˈiːd ðən ðˈɛːz, at əbˈWt ɐ sˌɪksθɡɹˈAd lˈɛvᵊl əɡˈɛnst ðɛː ˈAtθ, and ðɛː sˈɛntᵊnsɪz ɑː lˈɒŋɡə, bɪkˈɒz ˈiːʧ wˈʌn kˈaɹiz ɐ bɪkˈɒz, ɐ bˌʌt ɔː ɐ sˌQ."
+     },
+     {
+      "p": 3,
+      "synth_s": 0.24,
+      "phonemes": "sˌQ wˌɒt ˈakʧʊəli sˈɛpəɹAts ðˌɛm? ˌɪt ˈɪzᵊnt ðə mˈaθs, and ɪt ˈɪzᵊnt ðə bˈʌʤɪt. ˌɪts ðat sˈʌmbədi ɪz tˈɔːkɪŋ tə juː, əbˈWt wˈʌn kwˈɛsʧᵊn, and ðə pˈɪkʧə mˈuːvz at ðə mˈQmᵊnt ðə sˈɛntᵊns dˈʌz."
+     }
+    ],
+    "sr": 24000
+   },
+   "summary": {
+    "wpm": 183.3,
+    "artic_wpm": 215.5,
+    "pauses_n": 18,
+    "pause_mean": 0.361,
+    "pause_max": 0.53,
+    "wer": 0.014,
+    "f0_sd_st": 3.24,
+    "synth_s": 0.9,
+    "audio_s": 46.9,
+    "rtf": 0.019
+   },
+   "paragraphs": [
+    {
+     "p": 1,
+     "dur": 17.05,
+     "speech_span": 15.89,
+     "wpm": 177.5,
+     "artic_wpm": 208.0,
+     "pauses_n": 6,
+     "pause_mean": 0.388,
+     "pause_max": 0.53,
+     "pause_total": 2.33,
+     "wer": 0.043,
+     "asr": "Each line here is one explainer video, every word of its transcript laid end to end. 26 come from channels you probably know and 15 are hours. Before I light anything up, I'd like you to guess which 15 are hours because I couldn't tell either.",
+     "f0_sd_st": 3.4,
+     "f0_range90_st": 12.09,
+     "f0_median_hz": 136.6,
+     "synth_s": 0.32,
+     "sr": 24000
+    },
+    {
+     "p": 2,
+     "dur": 17.32,
+     "speech_span": 16.18,
+     "wpm": 192.8,
+     "artic_wpm": 228.4,
+     "pauses_n": 7,
+     "pause_mean": 0.36,
+     "pause_max": 0.53,
+     "pause_total": 2.52,
+     "wer": 0.0,
+     "asr": "You'd probably guess that ours were too hard, and that's the guess I made too. But when you measure it, ours are easier to read than theirs at about a sixth grade level against their eighth, and their sentences are longer because each one carries a because, a but or a so.",
+     "f0_sd_st": 3.17,
+     "f0_range90_st": 10.71,
+     "f0_median_hz": 137.3,
+     "synth_s": 0.31,
+     "sr": 24000
+    },
+    {
+     "p": 3,
+     "dur": 12.55,
+     "speech_span": 11.46,
+     "wpm": 178.0,
+     "artic_wpm": 208.0,
+     "pauses_n": 5,
+     "pause_mean": 0.33,
+     "pause_max": 0.49,
+     "pause_total": 1.65,
+     "wer": 0.0,
+     "asr": "So what actually separates them? It isn't the maths and it isn't the budget. It's that somebody is talking to you about one question and the picture moves at the moment the sentence does.",
+     "f0_sd_st": 3.16,
+     "f0_range90_st": 10.58,
+     "f0_median_hz": 137.5,
+     "synth_s": 0.24,
+     "sr": 24000
+    }
+   ],
+   "mp3": [
+    "clips/P06-kokoropy-george-1.0/P1.mp3",
+    "clips/P06-kokoropy-george-1.0/P2.mp3",
+    "clips/P06-kokoropy-george-1.0/P3.mp3"
+   ]
+  },
+  "K13-george-para-1.1": {
+   "rank": 15,
+   "licence": "Apache-2.0 (Kokoro-82M weights + kokoro-js)",
+   "setup": {
+    "id": "K13-george-para-1.1",
+    "voice": "bm_george",
+    "speed": 1.1,
+    "chunk": "paragraph",
+    "gap": 0,
+    "misaki": false,
+    "engine": "kokoro-js 1.2.1 (Kokoro-82M v1.0 q8 ONNX, CPU)",
+    "paragraphs": [
+     {
+      "p": 1,
+      "synth_s": 18.29,
+      "maxTokens": 281,
+      "chunks": 1
+     },
+     {
+      "p": 2,
+      "synth_s": 17.87,
+      "maxTokens": 274,
+      "chunks": 1
+     },
+     {
+      "p": 3,
+      "synth_s": 12.61,
+      "maxTokens": 199,
+      "chunks": 1
+     }
+    ]
+   },
+   "summary": {
+    "wpm": 190.3,
+    "artic_wpm": 223.5,
+    "pauses_n": 19,
+    "pause_mean": 0.328,
+    "pause_max": 0.49,
+    "wer": 0.0,
+    "f0_sd_st": 3.11,
+    "synth_s": 48.8,
+    "audio_s": 43.0,
+    "rtf": 1.135
+   },
+   "paragraphs": [
+    {
+     "p": 1,
+     "dur": 15.82,
+     "speech_span": 15.46,
+     "wpm": 182.4,
+     "artic_wpm": 212.0,
+     "pauses_n": 6,
+     "pause_mean": 0.36,
+     "pause_max": 0.49,
+     "pause_total": 2.16,
+     "wer": 0.0,
+     "asr": "Each line here is one explainer video, every word of its transcript laid end to end. 26 come from channels you probably know and 15 are ours. Before I light anything up, I'd like you to guess which 15 are ours because I couldn't tell either.",
+     "f0_sd_st": 3.07,
+     "f0_range90_st": 10.24,
+     "f0_median_hz": 133.5,
+     "synth_s": 18.29,
+     "sr": 24000
+    },
+    {
+     "p": 2,
+     "dur": 15.83,
+     "speech_span": 15.49,
+     "wpm": 201.4,
+     "artic_wpm": 238.0,
+     "pauses_n": 7,
+     "pause_mean": 0.34,
+     "pause_max": 0.47,
+     "pause_total": 2.38,
+     "wer": 0.0,
+     "asr": "You'd probably guess that ours were too hard, and that's the guess I made too. But when you measure it, ours are easier to read than theirs at about a sixth grade level against their eighth, and their sentences are longer because each one carries a because, a but or a so.",
+     "f0_sd_st": 3.14,
+     "f0_range90_st": 10.54,
+     "f0_median_hz": 133.7,
+     "synth_s": 17.87,
+     "sr": 24000
+    },
+    {
+     "p": 3,
+     "dur": 11.33,
+     "speech_span": 10.98,
+     "wpm": 185.8,
+     "artic_wpm": 219.6,
+     "pauses_n": 6,
+     "pause_mean": 0.282,
+     "pause_max": 0.45,
+     "pause_total": 1.69,
+     "wer": 0.0,
+     "asr": "So what actually separates them? It isn't the maths and it isn't the budget. It's that somebody is talking to you about one question and the picture moves at the moment the sentence does.",
+     "f0_sd_st": 3.11,
+     "f0_range90_st": 9.98,
+     "f0_median_hz": 135.3,
+     "synth_s": 12.61,
+     "sr": 24000
+    }
+   ],
+   "mp3": [
+    "clips/K13-george-para-1.1/P1.mp3",
+    "clips/K13-george-para-1.1/P2.mp3",
+    "clips/K13-george-para-1.1/P3.mp3"
+   ]
+  },
+  "P02-kokoropy-heart-1.1": {
+   "rank": 16,
+   "licence": "Apache-2.0 (Kokoro-82M weights + kokoro/misaki)",
+   "setup": {
+    "id": "P02-kokoropy-heart-1.1",
+    "engine": "kokoro 0.9.4 Python (Kokoro-82M v1.0 fp32, misaki G2P), CUDA",
+    "params": {
+     "voice": "af_heart",
+     "speed": 1.1
+    },
+    "chunk": "paragraph",
+    "paragraphs": [
+     {
+      "p": 1,
+      "synth_s": 0.34,
+      "phonemes": "ˈiʧ lˈIn hˈɪɹ ɪz wˈʌn ɪksplˈAnəɹ vˈɪdiO, ˈɛvəɹi wˈɜɹd ʌv ɪts tɹˈænzkɹˌɪpt lˈAd ˈɛnd tʊ ˈɛnd. twˈɛntisˌɪks kˈʌm fɹʌm ʧˈænᵊlz ju pɹˈɑbəbli nˈO, ænd fˌɪftˈin ɑɹ ˈWəɹz. bəfˈɔɹ ˌI lˈIt ˈɛniθˌɪŋ ˌʌp, ˌId lˈIk ju tə ɡˈɛs wˌɪʧ fˌɪftˈin ɑɹ ˈWəɹz, bəkˈʌz ˌI kˌʊdᵊnt tˈɛl ˈiðəɹ."
+     },
+     {
+      "p": 2,
+      "synth_s": 0.35,
+      "phonemes": "jˌud pɹˈɑbəbli ɡˈɛs ðæt ˈWəɹz wɜɹ tˈu hˈɑɹd, ænd ðˈæts ðə ɡˈɛs ˌI mˌAd tˈu. bˌʌt wˌɛn ju mˈɛʒəɹ ɪt, ˈWəɹz ɑɹ ˈiziəɹ tə ɹˈid ðən ðˈɛɹz, æt əbˈWt ɐ sˌɪksθɡɹˈAd lˈɛvᵊl əɡˈɛnst ðɛɹ ˈAθ, ænd ðɛɹ sˈɛntᵊnsᵻz ɑɹ lˈɔŋɡəɹ, bəkˈʌz ˈiʧ wˈʌn kˈɛɹiz ɐ bəkˈʌz, ɐ bˌʌt ɔɹ ɐ sˌO."
+     },
+     {
+      "p": 3,
+      "synth_s": 0.28,
+      "phonemes": "sˌO wˌʌt ˈækʧəwəli sˈɛpəɹˌAts ðˌɛm? ˌɪt ˈɪzᵊnt ðə mˈæθs, ænd ɪt ˈɪzᵊnt ðə bˈʌʤət. ˌɪts ðæt sˈʌmbədi ɪz tˈɔkɪŋ tə ju, əbˈWt wˈʌn kwˈɛsʧᵊn, ænd ðə pˈɪkʧəɹ mˈuvz æt ðə mˈOmᵊnt ðə sˈɛntᵊns dˈʌz."
+     }
+    ],
+    "sr": 24000
+   },
+   "summary": {
+    "wpm": 203.8,
+    "artic_wpm": 234.4,
+    "pauses_n": 15,
+    "pause_mean": 0.341,
+    "pause_max": 0.58,
+    "wer": 0.014,
+    "f0_sd_st": 4.41,
+    "synth_s": 1.0,
+    "audio_s": 42.3,
+    "rtf": 0.024
+   },
+   "paragraphs": [
+    {
+     "p": 1,
+     "dur": 15.75,
+     "speech_span": 14.66,
+     "wpm": 192.4,
+     "artic_wpm": 222.9,
+     "pauses_n": 6,
+     "pause_mean": 0.335,
+     "pause_max": 0.58,
+     "pause_total": 2.01,
+     "wer": 0.043,
+     "asr": "Each line here is one explainer video, every word of its transcript laid end to end. 26 come from channels you probably know, and 15 are hours. Before I light anything up, I'd like you to guess which 15 are hours, because I couldn't tell either.",
+     "f0_sd_st": 4.25,
+     "f0_range90_st": 10.12,
+     "f0_median_hz": 197.2,
+     "synth_s": 0.34,
+     "sr": 24000
+    },
+    {
+     "p": 2,
+     "dur": 15.62,
+     "speech_span": 14.55,
+     "wpm": 214.4,
+     "artic_wpm": 252.0,
+     "pauses_n": 7,
+     "pause_mean": 0.31,
+     "pause_max": 0.58,
+     "pause_total": 2.17,
+     "wer": 0.0,
+     "asr": "You'd probably guess that ours were too hard, and that's the guess I made too. But when you measure it, ours are easier to read than theirs, at about a sixth grade level against their eighth, and their sentences are longer, because each one carries a because, a but or a so.",
+     "f0_sd_st": 4.47,
+     "f0_range90_st": 9.91,
+     "f0_median_hz": 196.3,
+     "synth_s": 0.35,
+     "sr": 24000
+    },
+    {
+     "p": 3,
+     "dur": 10.93,
+     "speech_span": 9.94,
+     "wpm": 205.2,
+     "artic_wpm": 226.4,
+     "pauses_n": 2,
+     "pause_mean": 0.465,
+     "pause_max": 0.51,
+     "pause_total": 0.93,
+     "wer": 0.0,
+     "asr": "So what actually separates them? It isn't the maths, and it isn't the budget. It's that somebody is talking to you about one question, and the picture moves at the moment the sentence does.",
+     "f0_sd_st": 4.51,
+     "f0_range90_st": 15.0,
+     "f0_median_hz": 195.9,
+     "synth_s": 0.28,
+     "sr": 24000
+    }
+   ],
+   "mp3": [
+    "clips/P02-kokoropy-heart-1.1/P1.mp3",
+    "clips/P02-kokoropy-heart-1.1/P2.mp3",
+    "clips/P02-kokoropy-heart-1.1/P3.mp3"
+   ]
+  },
+  "K06-heart-para-1.1-misaki": {
+   "rank": 17,
+   "licence": "Apache-2.0 (Kokoro-82M weights + kokoro-js)",
+   "setup": {
+    "id": "K06-heart-para-1.1-misaki",
+    "voice": "af_heart",
+    "speed": 1.1,
+    "chunk": "paragraph",
+    "gap": 0,
+    "misaki": true,
+    "engine": "kokoro-js 1.2.1 (Kokoro-82M v1.0 q8 ONNX, CPU)",
+    "paragraphs": [
+     {
+      "p": 1,
+      "synth_s": 19.9,
+      "maxTokens": 266,
+      "chunks": 1
+     },
+     {
+      "p": 2,
+      "synth_s": 21.24,
+      "maxTokens": 267,
+      "chunks": 1
+     },
+     {
+      "p": 3,
+      "synth_s": 14.9,
+      "maxTokens": 192,
+      "chunks": 1
+     }
+    ]
+   },
+   "summary": {
+    "wpm": 207.3,
+    "artic_wpm": 238.6,
+    "pauses_n": 14,
+    "pause_mean": 0.361,
+    "pause_max": 0.58,
+    "wer": 0.007,
+    "f0_sd_st": 4.54,
+    "synth_s": 56.0,
+    "audio_s": 39.5,
+    "rtf": 1.418
+   },
+   "paragraphs": [
+    {
+     "p": 1,
+     "dur": 14.73,
+     "speech_span": 14.39,
+     "wpm": 196.0,
+     "artic_wpm": 229.5,
+     "pauses_n": 6,
+     "pause_mean": 0.35,
+     "pause_max": 0.58,
+     "pause_total": 2.1,
+     "wer": 0.021,
+     "asr": "Each line here is one explainer video. Every word of its transcript laid end to end. 26 come from channels you probably know, and 15 are ours. Before I light anything up, I'd like you to guess which 15 are ours, because couldn't tell either.",
+     "f0_sd_st": 4.24,
+     "f0_range90_st": 10.81,
+     "f0_median_hz": 194.2,
+     "synth_s": 19.9,
+     "sr": 24000
+    },
+    {
+     "p": 2,
+     "dur": 14.34,
+     "speech_span": 14.0,
+     "wpm": 222.9,
+     "artic_wpm": 259.6,
+     "pauses_n": 6,
+     "pause_mean": 0.33,
+     "pause_max": 0.55,
+     "pause_total": 1.98,
+     "wer": 0.0,
+     "asr": "You'd probably guess that ours were too hard, and that's the guess I made too. But when you measure it, ours are easier to read than theirs, at about a sixth grade level against their eighth, and their sentences are longer, because each one carries a because, a but, or a so.",
+     "f0_sd_st": 5.18,
+     "f0_range90_st": 20.7,
+     "f0_median_hz": 191.1,
+     "synth_s": 21.24,
+     "sr": 24000
+    },
+    {
+     "p": 3,
+     "dur": 10.45,
+     "speech_span": 10.1,
+     "wpm": 202.0,
+     "artic_wpm": 223.4,
+     "pauses_n": 2,
+     "pause_mean": 0.485,
+     "pause_max": 0.53,
+     "pause_total": 0.97,
+     "wer": 0.0,
+     "asr": "So what actually separates them? It isn't the maths, and it isn't the budget. It's that somebody is talking to you about one question and the picture moves at the moment the sentence does.",
+     "f0_sd_st": 4.21,
+     "f0_range90_st": 10.34,
+     "f0_median_hz": 192.6,
+     "synth_s": 14.9,
+     "sr": 24000
+    }
+   ],
+   "mp3": [
+    "clips/K06-heart-para-1.1-misaki/P1.mp3",
+    "clips/K06-heart-para-1.1-misaki/P2.mp3",
+    "clips/K06-heart-para-1.1-misaki/P3.mp3"
+   ]
+  },
+  "K10-michael-para-1.1": {
+   "rank": 18,
+   "licence": "Apache-2.0 (Kokoro-82M weights + kokoro-js)",
+   "setup": {
+    "id": "K10-michael-para-1.1",
+    "voice": "am_michael",
+    "speed": 1.1,
+    "chunk": "paragraph",
+    "gap": 0,
+    "misaki": false,
+    "engine": "kokoro-js 1.2.1 (Kokoro-82M v1.0 q8 ONNX, CPU)",
+    "paragraphs": [
+     {
+      "p": 1,
+      "synth_s": 23.99,
+      "maxTokens": 281,
+      "chunks": 1
+     },
+     {
+      "p": 2,
+      "synth_s": 25.78,
+      "maxTokens": 276,
+      "chunks": 1
+     },
+     {
+      "p": 3,
+      "synth_s": 15.69,
+      "maxTokens": 200,
+      "chunks": 1
+     }
+    ]
+   },
+   "summary": {
+    "wpm": 184.7,
+    "artic_wpm": 204.6,
+    "pauses_n": 12,
+    "pause_mean": 0.35,
+    "pause_max": 0.58,
+    "wer": 0.0,
+    "f0_sd_st": 3.39,
+    "synth_s": 65.5,
+    "audio_s": 44.2,
+    "rtf": 1.482
+   },
+   "paragraphs": [
+    {
+     "p": 1,
+     "dur": 16.16,
+     "speech_span": 15.83,
+     "wpm": 178.1,
+     "artic_wpm": 198.2,
+     "pauses_n": 5,
+     "pause_mean": 0.32,
+     "pause_max": 0.58,
+     "pause_total": 1.6,
+     "wer": 0.0,
+     "asr": "Each line here is one explainer video, every word of its transcript laid end to end. 26 come from channels you probably know, and 15 are ours. Before I light anything up, I'd like you to guess which 15 are ours, because I couldn't tell either.",
+     "f0_sd_st": 3.52,
+     "f0_range90_st": 10.09,
+     "f0_median_hz": 112.1,
+     "synth_s": 23.99,
+     "sr": 24000
+    },
+    {
+     "p": 2,
+     "dur": 16.66,
+     "speech_span": 16.32,
+     "wpm": 191.2,
+     "artic_wpm": 211.4,
+     "pauses_n": 5,
+     "pause_mean": 0.312,
+     "pause_max": 0.5,
+     "pause_total": 1.56,
+     "wer": 0.0,
+     "asr": "You'd probably guess that ours were too hard, and that's the guess I made too. But when you measure it, ours are easier to read than theirs, at about a sixth grade level against their eighth, and their sentences are longer because each one carries a because, a but or a so.",
+     "f0_sd_st": 3.18,
+     "f0_range90_st": 10.42,
+     "f0_median_hz": 111.1,
+     "synth_s": 25.78,
+     "sr": 24000
+    },
+    {
+     "p": 3,
+     "dur": 11.4,
+     "speech_span": 11.06,
+     "wpm": 184.4,
+     "artic_wpm": 203.6,
+     "pauses_n": 2,
+     "pause_mean": 0.52,
+     "pause_max": 0.53,
+     "pause_total": 1.04,
+     "wer": 0.0,
+     "asr": "So what actually separates them? It isn't the maths and it isn't the budget. It's that somebody is talking to you about one question and the picture moves at the moment the sentence does.",
+     "f0_sd_st": 3.47,
+     "f0_range90_st": 10.32,
+     "f0_median_hz": 113.2,
+     "synth_s": 15.69,
+     "sr": 24000
+    }
+   ],
+   "mp3": [
+    "clips/K10-michael-para-1.1/P1.mp3",
+    "clips/K10-michael-para-1.1/P2.mp3",
+    "clips/K10-michael-para-1.1/P3.mp3"
+   ]
+  },
+  "K02-heart-sent-1.1-gap0.25": {
+   "rank": 19,
+   "licence": "Apache-2.0 (Kokoro-82M weights + kokoro-js)",
+   "setup": {
+    "id": "K02-heart-sent-1.1-gap0.25",
+    "voice": "af_heart",
+    "speed": 1.1,
+    "chunk": "sentence",
+    "gap": 0.25,
+    "misaki": false,
+    "engine": "kokoro-js 1.2.1 (Kokoro-82M v1.0 q8 ONNX, CPU)",
+    "paragraphs": [
+     {
+      "p": 1,
+      "synth_s": 22.61,
+      "maxTokens": 109,
+      "chunks": 3
+     },
+     {
+      "p": 2,
+      "synth_s": 19.79,
+      "maxTokens": 197,
+      "chunks": 2
+     },
+     {
+      "p": 3,
+      "synth_s": 15.08,
+      "maxTokens": 116,
+      "chunks": 3
+     }
+    ]
+   },
+   "summary": {
+    "wpm": 209.0,
+    "artic_wpm": 242.9,
+    "pauses_n": 17,
+    "pause_mean": 0.314,
+    "pause_max": 0.42,
+    "wer": 0.0,
+    "f0_sd_st": 4.25,
+    "synth_s": 57.5,
+    "audio_s": 39.2,
+    "rtf": 1.467
+   },
+   "paragraphs": [
+    {
+     "p": 1,
+     "dur": 14.49,
+     "speech_span": 14.15,
+     "wpm": 199.3,
+     "artic_wpm": 229.8,
+     "pauses_n": 6,
+     "pause_mean": 0.313,
+     "pause_max": 0.39,
+     "pause_total": 1.88,
+     "wer": 0.0,
+     "asr": "Each line here is one explainer video. Every word of its transcript laid end to end. 26 come from channels you probably know, and 15 are ours. Before I light anything up, I'd like you to guess which 15 are ours, because I couldn't tell either.",
+     "f0_sd_st": 4.5,
+     "f0_range90_st": 18.88,
+     "f0_median_hz": 190.8,
+     "synth_s": 22.61,
+     "sr": 24000
+    },
+    {
+     "p": 2,
+     "dur": 14.47,
+     "speech_span": 14.13,
+     "wpm": 220.8,
+     "artic_wpm": 257.6,
+     "pauses_n": 6,
+     "pause_mean": 0.337,
+     "pause_max": 0.42,
+     "pause_total": 2.02,
+     "wer": 0.0,
+     "asr": "You'd probably guess that ours were too hard, and that's the guess I made too. But when you measure it, ours are easier to read than theirs, at about a sixth grade level against their eighth, and their sentences are longer, because each one carries a \"because,\" a \"but\" or a \"so.\"",
+     "f0_sd_st": 3.73,
+     "f0_range90_st": 9.39,
+     "f0_median_hz": 195.8,
+     "synth_s": 19.79,
+     "sr": 24000
+    },
+    {
+     "p": 3,
+     "dur": 10.26,
+     "speech_span": 9.9,
+     "wpm": 206.1,
+     "artic_wpm": 240.9,
+     "pauses_n": 5,
+     "pause_mean": 0.286,
+     "pause_max": 0.37,
+     "pause_total": 1.43,
+     "wer": 0.0,
+     "asr": "So what actually separates them? It isn't the maths, and it isn't the budget. It's that somebody is talking to you about one question, and the picture moves at the moment the sentence does.",
+     "f0_sd_st": 4.51,
+     "f0_range90_st": 18.84,
+     "f0_median_hz": 193.4,
+     "synth_s": 15.08,
+     "sr": 24000
+    }
+   ],
+   "mp3": [
+    "clips/K02-heart-sent-1.1-gap0.25/P1.mp3",
+    "clips/K02-heart-sent-1.1-gap0.25/P2.mp3",
+    "clips/K02-heart-sent-1.1-gap0.25/P3.mp3"
+   ]
+  },
+  "K01-heart-sent-1.0-gap0.70": {
+   "rank": 20,
+   "licence": "Apache-2.0 (Kokoro-82M weights + kokoro-js)",
+   "setup": {
+    "id": "K01-heart-sent-1.0-gap0.70",
+    "voice": "af_heart",
+    "speed": 1,
+    "chunk": "sentence",
+    "gap": 0.7,
+    "misaki": false,
+    "note": "current pipeline (baseline)",
+    "engine": "kokoro-js 1.2.1 (Kokoro-82M v1.0 q8 ONNX, CPU)",
+    "paragraphs": [
+     {
+      "p": 1,
+      "synth_s": 16.97,
+      "maxTokens": 109,
+      "chunks": 3
+     },
+     {
+      "p": 2,
+      "synth_s": 16.2,
+      "maxTokens": 197,
+      "chunks": 2
+     },
+     {
+      "p": 3,
+      "synth_s": 16.1,
+      "maxTokens": 116,
+      "chunks": 3
+     }
+    ]
+   },
+   "summary": {
+    "wpm": 188.9,
+    "artic_wpm": 233.9,
+    "pauses_n": 18,
+    "pause_mean": 0.452,
+    "pause_max": 0.75,
+    "wer": 0.0,
+    "f0_sd_st": 4.44,
+    "synth_s": 49.3,
+    "audio_s": 43.3,
+    "rtf": 1.139
+   },
+   "paragraphs": [
+    {
+     "p": 1,
+     "dur": 15.91,
+     "speech_span": 15.57,
+     "wpm": 181.1,
+     "artic_wpm": 223.3,
+     "pauses_n": 6,
+     "pause_mean": 0.49,
+     "pause_max": 0.75,
+     "pause_total": 2.94,
+     "wer": 0.0,
+     "asr": "Each line here is one explainer video, every word of its transcript laid end to end. 26 come from channels you probably know, and 15 are ours. Before I light anything up, I'd like you to guess which 15 are ours, because I couldn't tell either.",
+     "f0_sd_st": 4.25,
+     "f0_range90_st": 9.73,
+     "f0_median_hz": 192.2,
+     "synth_s": 16.97,
+     "sr": 24000
+    },
+    {
+     "p": 2,
+     "dur": 15.71,
+     "speech_span": 15.37,
+     "wpm": 203.0,
+     "artic_wpm": 248.2,
+     "pauses_n": 7,
+     "pause_mean": 0.4,
+     "pause_max": 0.75,
+     "pause_total": 2.8,
+     "wer": 0.0,
+     "asr": "You'd probably guess that ours were too hard, and that's the guess I made too. But when you measure it, ours are easier to read than theirs, at about a sixth grade level against their eighth, and their sentences are longer, because each one carries a because, a but or a so.",
+     "f0_sd_st": 4.12,
+     "f0_range90_st": 9.96,
+     "f0_median_hz": 196.0,
+     "synth_s": 16.2,
+     "sr": 24000
+    },
+    {
+     "p": 3,
+     "dur": 11.66,
+     "speech_span": 11.31,
+     "wpm": 180.4,
+     "artic_wpm": 228.7,
+     "pauses_n": 5,
+     "pause_mean": 0.478,
+     "pause_max": 0.75,
+     "pause_total": 2.39,
+     "wer": 0.0,
+     "asr": "So what actually separates them? It isn't the maths, and it isn't the budget. It's that somebody is talking to you about one question, and the picture moves at the moment the sentence does.",
+     "f0_sd_st": 4.94,
+     "f0_range90_st": 20.92,
+     "f0_median_hz": 194.7,
+     "synth_s": 16.1,
+     "sr": 24000
+    }
+   ],
+   "mp3": [
+    "clips/K01-heart-sent-1.0-gap0.70/P1.mp3",
+    "clips/K01-heart-sent-1.0-gap0.70/P2.mp3",
+    "clips/K01-heart-sent-1.0-gap0.70/P3.mp3"
+   ]
+  },
+  "K11-fenrir-para-1.1": {
+   "rank": 21,
+   "licence": "Apache-2.0 (Kokoro-82M weights + kokoro-js)",
+   "setup": {
+    "id": "K11-fenrir-para-1.1",
+    "voice": "am_fenrir",
+    "speed": 1.1,
+    "chunk": "paragraph",
+    "gap": 0,
+    "misaki": false,
+    "engine": "kokoro-js 1.2.1 (Kokoro-82M v1.0 q8 ONNX, CPU)",
+    "paragraphs": [
+     {
+      "p": 1,
+      "synth_s": 20.05,
+      "maxTokens": 281,
+      "chunks": 1
+     },
+     {
+      "p": 2,
+      "synth_s": 21.44,
+      "maxTokens": 276,
+      "chunks": 1
+     },
+     {
+      "p": 3,
+      "synth_s": 14.55,
+      "maxTokens": 200,
+      "chunks": 1
+     }
+    ]
+   },
+   "summary": {
+    "wpm": 211.1,
+    "artic_wpm": 220.6,
+    "pauses_n": 5,
+    "pause_mean": 0.328,
+    "pause_max": 0.44,
+    "wer": 0.0,
+    "f0_sd_st": 4.76,
+    "synth_s": 56.0,
+    "audio_s": 38.9,
+    "rtf": 1.44
+   },
+   "paragraphs": [
+    {
+     "p": 1,
+     "dur": 14.04,
+     "speech_span": 13.69,
+     "wpm": 206.0,
+     "artic_wpm": 216.3,
+     "pauses_n": 2,
+     "pause_mean": 0.325,
+     "pause_max": 0.38,
+     "pause_total": 0.65,
+     "wer": 0.0,
+     "asr": "Each line here is one explainer video, every word of its transcript laid end-to-end. 26 come from channels you probably know and 15 are ours. Before I light anything up, I'd like you to guess which 15 are ours because I couldn't tell either.",
+     "f0_sd_st": 4.36,
+     "f0_range90_st": 14.34,
+     "f0_median_hz": 135.6,
+     "synth_s": 20.05,
+     "sr": 24000
+    },
+    {
+     "p": 2,
+     "dur": 14.53,
+     "speech_span": 14.18,
+     "wpm": 220.0,
+     "artic_wpm": 227.1,
+     "pauses_n": 1,
+     "pause_mean": 0.44,
+     "pause_max": 0.44,
+     "pause_total": 0.44,
+     "wer": 0.0,
+     "asr": "You'd probably guess that ours were too hard and that's the guess I made too. But when you measure it, ours are easier to read than theirs at about a sixth grade level against their eighth and their sentences are longer because each one carries a because, a but, or a so.",
+     "f0_sd_st": 4.68,
+     "f0_range90_st": 14.71,
+     "f0_median_hz": 130.8,
+     "synth_s": 21.44,
+     "sr": 24000
+    },
+    {
+     "p": 3,
+     "dur": 10.29,
+     "speech_span": 9.94,
+     "wpm": 205.2,
+     "artic_wpm": 217.3,
+     "pauses_n": 2,
+     "pause_mean": 0.275,
+     "pause_max": 0.34,
+     "pause_total": 0.55,
+     "wer": 0.0,
+     "asr": "So what actually separates them? It isn't the maths and it isn't the budget. It's that somebody is talking to you about one question and the picture moves at the moment the sentence does.",
+     "f0_sd_st": 5.23,
+     "f0_range90_st": 16.06,
+     "f0_median_hz": 133.7,
+     "synth_s": 14.55,
+     "sr": 24000
+    }
+   ],
+   "mp3": [
+    "clips/K11-fenrir-para-1.1/P1.mp3",
+    "clips/K11-fenrir-para-1.1/P2.mp3",
+    "clips/K11-fenrir-para-1.1/P3.mp3"
+   ]
+  },
+  "K09-sarah-para-1.1": {
+   "rank": 22,
+   "licence": "Apache-2.0 (Kokoro-82M weights + kokoro-js)",
+   "setup": {
+    "id": "K09-sarah-para-1.1",
+    "voice": "af_sarah",
+    "speed": 1.1,
+    "chunk": "paragraph",
+    "gap": 0,
+    "misaki": false,
+    "engine": "kokoro-js 1.2.1 (Kokoro-82M v1.0 q8 ONNX, CPU)",
+    "paragraphs": [
+     {
+      "p": 1,
+      "synth_s": 15.75,
+      "maxTokens": 281,
+      "chunks": 1
+     },
+     {
+      "p": 2,
+      "synth_s": 20.93,
+      "maxTokens": 276,
+      "chunks": 1
+     },
+     {
+      "p": 3,
+      "synth_s": 15,
+      "maxTokens": 200,
+      "chunks": 1
+     }
+    ]
+   },
+   "summary": {
+    "wpm": 209.2,
+    "artic_wpm": 244.2,
+    "pauses_n": 14,
+    "pause_mean": 0.391,
+    "pause_max": 0.67,
+    "wer": 0.0,
+    "f0_sd_st": 3.74,
+    "synth_s": 51.7,
+    "audio_s": 39.2,
+    "rtf": 1.319
+   },
+   "paragraphs": [
+    {
+     "p": 1,
+     "dur": 14.35,
+     "speech_span": 14.0,
+     "wpm": 201.4,
+     "artic_wpm": 237.4,
+     "pauses_n": 6,
+     "pause_mean": 0.353,
+     "pause_max": 0.67,
+     "pause_total": 2.12,
+     "wer": 0.0,
+     "asr": "Each line here is one explainer video. Every word of its transcript laid end to end. 26 come from channels you probably know, and 15 are ours. Before I light anything up, I'd like you to guess which 15 are ours, because I couldn't tell either.",
+     "f0_sd_st": 3.54,
+     "f0_range90_st": 11.86,
+     "f0_median_hz": 192.0,
+     "synth_s": 15.75,
+     "sr": 24000
+    },
+    {
+     "p": 2,
+     "dur": 14.44,
+     "speech_span": 14.1,
+     "wpm": 221.3,
+     "artic_wpm": 257.4,
+     "pauses_n": 5,
+     "pause_mean": 0.396,
+     "pause_max": 0.63,
+     "pause_total": 1.98,
+     "wer": 0.0,
+     "asr": "You'd probably guess that ours were too hard, and that's the guess I made too. But when you measure it, ours are easier to read than theirs, at about a sixth grade level against their eighth, and their sentences are longer because each one carries a \"because,\" a \"but\" or a \"so.\"",
+     "f0_sd_st": 3.62,
+     "f0_range90_st": 11.42,
+     "f0_median_hz": 189.9,
+     "synth_s": 20.93,
+     "sr": 24000
+    },
+    {
+     "p": 3,
+     "dur": 10.41,
+     "speech_span": 10.05,
+     "wpm": 203.0,
+     "artic_wpm": 235.0,
+     "pauses_n": 3,
+     "pause_mean": 0.457,
+     "pause_max": 0.56,
+     "pause_total": 1.37,
+     "wer": 0.0,
+     "asr": "So what actually separates them? It isn't the maths, and it isn't the budget. It's that somebody is talking to you about one question and the picture moves at the moment the sentence does.",
+     "f0_sd_st": 4.06,
+     "f0_range90_st": 11.8,
+     "f0_median_hz": 196.3,
+     "synth_s": 15,
+     "sr": 24000
+    }
+   ],
+   "mp3": [
+    "clips/K09-sarah-para-1.1/P1.mp3",
+    "clips/K09-sarah-para-1.1/P2.mp3",
+    "clips/K09-sarah-para-1.1/P3.mp3"
+   ]
+  },
+  "C02-chatterbox-exag0.6-cfg0.3": {
+   "rank": 23,
+   "licence": "MIT (Chatterbox code + weights); output carries Resemble's inaudible Perth watermark",
+   "setup": {
+    "id": "C02-chatterbox-exag0.6-cfg0.3",
+    "engine": "Chatterbox (Resemble AI, MIT), built-in voice, CUDA fp32",
+    "params": {
+     "exaggeration": 0.6,
+     "cfg_weight": 0.3,
+     "temperature": 0.8
+    },
+    "chunk": "paragraph",
+    "paragraphs": [
+     {
+      "p": 1,
+      "synth_s": 12.67
+     },
+     {
+      "p": 2,
+      "synth_s": 13.6
+     },
+     {
+      "p": 3,
+      "synth_s": 8.93
+     }
+    ],
+    "sr": 24000
+   },
+   "summary": {
+    "wpm": 247.3,
+    "artic_wpm": 255.4,
+    "pauses_n": 4,
+    "pause_mean": 0.255,
+    "pause_max": 0.31,
+    "wer": 0.014,
+    "f0_sd_st": 5.58,
+    "synth_s": 35.2,
+    "audio_s": 34.2,
+    "rtf": 1.029
+   },
+   "paragraphs": [
+    {
+     "p": 1,
+     "dur": 12.34,
+     "speech_span": 11.66,
+     "wpm": 241.9,
+     "artic_wpm": 254.1,
+     "pauses_n": 2,
+     "pause_mean": 0.28,
+     "pause_max": 0.31,
+     "pause_total": 0.56,
+     "wer": 0.043,
+     "asr": "Each line here is one explainer video. Every word of its transcript laid end to end. 26 come from channels you probably know, and 15 are hours. Before I light anything up, I'd like you to guess which 15 are hours, because I couldn't tell either.",
+     "f0_sd_st": 5.28,
+     "f0_range90_st": 17.9,
+     "f0_median_hz": 126.1,
+     "synth_s": 12.67,
+     "sr": 24000
+    },
+    {
+     "p": 2,
+     "dur": 13.1,
+     "speech_span": 12.43,
+     "wpm": 251.0,
+     "artic_wpm": 260.7,
+     "pauses_n": 2,
+     "pause_mean": 0.23,
+     "pause_max": 0.23,
+     "pause_total": 0.46,
+     "wer": 0.0,
+     "asr": "You'd probably guess that ours were too hard, and that's the guess I made, too. But when you measure it, ours are easier to read than theirs at about a sixth grade level against their eighth, and their sentences are longer, because each one carries a \"because,\" a \"but,\" or a \"so.\"",
+     "f0_sd_st": 5.44,
+     "f0_range90_st": 17.62,
+     "f0_median_hz": 138.5,
+     "synth_s": 13.6,
+     "sr": 24000
+    },
+    {
+     "p": 3,
+     "dur": 8.78,
+     "speech_span": 8.18,
+     "wpm": 249.4,
+     "artic_wpm": 249.4,
+     "pauses_n": 0,
+     "pause_mean": 0,
+     "pause_max": 0,
+     "pause_total": 0,
+     "wer": 0.0,
+     "asr": "So what actually separates them? It isn't the maths, and it isn't the budget. It's that somebody is talking to you about one question, and the picture moves at the moment the sentence does.",
+     "f0_sd_st": 6.02,
+     "f0_range90_st": 20.28,
+     "f0_median_hz": 134.6,
+     "synth_s": 8.93,
+     "sr": 24000
+    }
+   ],
+   "mp3": [
+    "clips/C02-chatterbox-exag0.6-cfg0.3/P1.mp3",
+    "clips/C02-chatterbox-exag0.6-cfg0.3/P2.mp3",
+    "clips/C02-chatterbox-exag0.6-cfg0.3/P3.mp3"
+   ]
+  },
+  "C05-chatterbox-cfg0.8": {
+   "rank": 24,
+   "licence": "MIT (Chatterbox code + weights); output carries Resemble's inaudible Perth watermark",
+   "setup": {
+    "id": "C05-chatterbox-cfg0.8",
+    "engine": "Chatterbox (Resemble AI, MIT), built-in voice, CUDA fp32",
+    "params": {
+     "exaggeration": 0.5,
+     "cfg_weight": 0.8,
+     "temperature": 0.8
+    },
+    "chunk": "paragraph",
+    "paragraphs": [
+     {
+      "p": 1,
+      "synth_s": 15.13
+     },
+     {
+      "p": 2,
+      "synth_s": 12.9
+     },
+     {
+      "p": 3,
+      "synth_s": 9.29
+     }
+    ],
+    "sr": 24000
+   },
+   "summary": {
+    "wpm": 251.7,
+    "artic_wpm": 261.0,
+    "pauses_n": 4,
+    "pause_mean": 0.28,
+    "pause_max": 0.37,
+    "wer": 0.013,
+    "f0_sd_st": 5.77,
+    "synth_s": 37.3,
+    "audio_s": 33.7,
+    "rtf": 1.107
+   },
+   "paragraphs": [
+    {
+     "p": 1,
+     "dur": 12.02,
+     "speech_span": 11.32,
+     "wpm": 249.1,
+     "artic_wpm": 266.0,
+     "pauses_n": 2,
+     "pause_mean": 0.36,
+     "pause_max": 0.37,
+     "pause_total": 0.72,
+     "wer": 0.021,
+     "asr": "Each line here is one explainer video, every word of its transcript late end to end. 26 come from channels you probably know, and 15 are ours. Before I light anything up, I'd like you to guess which 15 are ours, because I couldn't tell either.",
+     "f0_sd_st": 5.55,
+     "f0_range90_st": 17.77,
+     "f0_median_hz": 133.5,
+     "synth_s": 15.13,
+     "sr": 24000
+    },
+    {
+     "p": 2,
+     "dur": 12.34,
+     "speech_span": 11.76,
+     "wpm": 265.3,
+     "artic_wpm": 274.6,
+     "pauses_n": 2,
+     "pause_mean": 0.2,
+     "pause_max": 0.22,
+     "pause_total": 0.4,
+     "wer": 0.019,
+     "asr": "You'd probably guess that ours were too hard, and that's the gift I made too. But when you measure it, ours are easier to read than theirs, at about a sixth grade level against their eighth, and their sentences are longer because each one carries a \"because,\" a \"but,\" or a \"so.\"",
+     "f0_sd_st": 6.16,
+     "f0_range90_st": 18.7,
+     "f0_median_hz": 123.1,
+     "synth_s": 12.9,
+     "sr": 24000
+    },
+    {
+     "p": 3,
+     "dur": 9.3,
+     "speech_span": 8.62,
+     "wpm": 236.7,
+     "artic_wpm": 236.7,
+     "pauses_n": 0,
+     "pause_mean": 0,
+     "pause_max": 0,
+     "pause_total": 0,
+     "wer": 0.0,
+     "asr": "So what actually separates them? It isn't the math and it isn't the budget. It's that somebody is talking to you about one question and the picture moves at the moment the sentence does.",
+     "f0_sd_st": 5.59,
+     "f0_range90_st": 16.66,
+     "f0_median_hz": 157.8,
+     "synth_s": 9.29,
+     "sr": 24000
+    }
+   ],
+   "mp3": [
+    "clips/C05-chatterbox-cfg0.8/P1.mp3",
+    "clips/C05-chatterbox-cfg0.8/P2.mp3",
+    "clips/C05-chatterbox-cfg0.8/P3.mp3"
+   ]
+  },
+  "K05-heart-para-1.2": {
+   "rank": 25,
+   "licence": "Apache-2.0 (Kokoro-82M weights + kokoro-js)",
+   "setup": {
+    "id": "K05-heart-para-1.2",
+    "voice": "af_heart",
+    "speed": 1.2,
+    "chunk": "paragraph",
+    "gap": 0,
+    "misaki": false,
+    "engine": "kokoro-js 1.2.1 (Kokoro-82M v1.0 q8 ONNX, CPU)",
+    "paragraphs": [
+     {
+      "p": 1,
+      "synth_s": 19.61,
+      "maxTokens": 281,
+      "chunks": 1
+     },
+     {
+      "p": 2,
+      "synth_s": 21.77,
+      "maxTokens": 276,
+      "chunks": 1
+     },
+     {
+      "p": 3,
+      "synth_s": 13.73,
+      "maxTokens": 200,
+      "chunks": 1
+     }
+    ]
+   },
+   "summary": {
+    "wpm": 214.9,
+    "artic_wpm": 249.8,
+    "pauses_n": 16,
+    "pause_mean": 0.325,
+    "pause_max": 0.55,
+    "wer": 0.0,
+    "f0_sd_st": 4.87,
+    "synth_s": 55.1,
+    "audio_s": 38.2,
+    "rtf": 1.442
+   },
+   "paragraphs": [
+    {
+     "p": 1,
+     "dur": 14.02,
+     "speech_span": 13.67,
+     "wpm": 206.3,
+     "artic_wpm": 239.6,
+     "pauses_n": 6,
+     "pause_mean": 0.317,
+     "pause_max": 0.53,
+     "pause_total": 1.9,
+     "wer": 0.0,
+     "asr": "Each line here is one explainer video, every word of its transcript laid end to end. 26 come from channels you probably know, and 15 are ours. Before I light anything up, I'd like you to guess which 15 are ours, because I couldn't tell either.",
+     "f0_sd_st": 5.38,
+     "f0_range90_st": 21.65,
+     "f0_median_hz": 187.1,
+     "synth_s": 19.61,
+     "sr": 24000
+    },
+    {
+     "p": 2,
+     "dur": 14.23,
+     "speech_span": 13.88,
+     "wpm": 224.8,
+     "artic_wpm": 261.3,
+     "pauses_n": 6,
+     "pause_mean": 0.323,
+     "pause_max": 0.52,
+     "pause_total": 1.94,
+     "wer": 0.0,
+     "asr": "You'd probably guess that ours were too hard, and that's the guess I made too. But when you measure it, ours are easier to read than theirs, at about a sixth grade level against their eighth, and their sentences are longer, because each one carries a \"because,\" a \"but,\" or a \"so.\"",
+     "f0_sd_st": 4.27,
+     "f0_range90_st": 10.17,
+     "f0_median_hz": 192.0,
+     "synth_s": 21.77,
+     "sr": 24000
+    },
+    {
+     "p": 3,
+     "dur": 9.95,
+     "speech_span": 9.59,
+     "wpm": 212.7,
+     "artic_wpm": 247.9,
+     "pauses_n": 4,
+     "pause_mean": 0.34,
+     "pause_max": 0.55,
+     "pause_total": 1.36,
+     "wer": 0.0,
+     "asr": "So what actually separates them? It isn't the maths and it isn't the budget. It's that somebody is talking to you about one question and the picture moves at the moment the sentence does.",
+     "f0_sd_st": 4.97,
+     "f0_range90_st": 21.01,
+     "f0_median_hz": 191.3,
+     "synth_s": 13.73,
+     "sr": 24000
+    }
+   ],
+   "mp3": [
+    "clips/K05-heart-para-1.2/P1.mp3",
+    "clips/K05-heart-para-1.2/P2.mp3",
+    "clips/K05-heart-para-1.2/P3.mp3"
+   ]
+  },
+  "K14-fable-para-1.1": {
+   "rank": 26,
+   "licence": "Apache-2.0 (Kokoro-82M weights + kokoro-js)",
+   "setup": {
+    "id": "K14-fable-para-1.1",
+    "voice": "bm_fable",
+    "speed": 1.1,
+    "chunk": "paragraph",
+    "gap": 0,
+    "misaki": false,
+    "engine": "kokoro-js 1.2.1 (Kokoro-82M v1.0 q8 ONNX, CPU)",
+    "paragraphs": [
+     {
+      "p": 1,
+      "synth_s": 14.85,
+      "maxTokens": 281,
+      "chunks": 1
+     },
+     {
+      "p": 2,
+      "synth_s": 14.32,
+      "maxTokens": 274,
+      "chunks": 1
+     },
+     {
+      "p": 3,
+      "synth_s": 11.37,
+      "maxTokens": 199,
+      "chunks": 1
+     }
+    ]
+   },
+   "summary": {
+    "wpm": 236.9,
+    "artic_wpm": 236.9,
+    "pauses_n": 0,
+    "pause_mean": 0.0,
+    "pause_max": 0,
+    "wer": 0.0,
+    "f0_sd_st": 4.32,
+    "synth_s": 40.5,
+    "audio_s": 34.7,
+    "rtf": 1.167
+   },
+   "paragraphs": [
+    {
+     "p": 1,
+     "dur": 12.82,
+     "speech_span": 12.49,
+     "wpm": 225.8,
+     "artic_wpm": 225.8,
+     "pauses_n": 0,
+     "pause_mean": 0,
+     "pause_max": 0,
+     "pause_total": 0,
+     "wer": 0.0,
+     "asr": "Each line here is one explainer video, every word of its transcript laid end to end. 26 come from channels you probably know, and 15 are ours. Before I light anything up, I'd like you to guess which 15 are ours because I couldn't tell either.",
+     "f0_sd_st": 4.26,
+     "f0_range90_st": 12.34,
+     "f0_median_hz": 113.4,
+     "synth_s": 14.85,
+     "sr": 24000
+    },
+    {
+     "p": 2,
+     "dur": 12.54,
+     "speech_span": 12.23,
+     "wpm": 255.1,
+     "artic_wpm": 255.1,
+     "pauses_n": 0,
+     "pause_mean": 0,
+     "pause_max": 0,
+     "pause_total": 0,
+     "wer": 0.0,
+     "asr": "You'd probably guess that ours were too hard, and that's the guess I made too. But when you measure it, ours are easier to read than theirs, at about a sixth grade level against their eighth, and their sentences are longer, because each one carries a because, a but or a so.",
+     "f0_sd_st": 4.16,
+     "f0_range90_st": 12.75,
+     "f0_median_hz": 110.5,
+     "synth_s": 14.32,
+     "sr": 24000
+    },
+    {
+     "p": 3,
+     "dur": 9.3,
+     "speech_span": 8.97,
+     "wpm": 227.4,
+     "artic_wpm": 227.4,
+     "pauses_n": 0,
+     "pause_mean": 0,
+     "pause_max": 0,
+     "pause_total": 0,
+     "wer": 0.0,
+     "asr": "So what actually separates them? It isn't the maths and it isn't the budget. It's that somebody is talking to you about one question and the picture moves at the moment the sentence does.",
+     "f0_sd_st": 4.53,
+     "f0_range90_st": 12.46,
+     "f0_median_hz": 117.3,
+     "synth_s": 11.37,
+     "sr": 24000
+    }
+   ],
+   "mp3": [
+    "clips/K14-fable-para-1.1/P1.mp3",
+    "clips/K14-fable-para-1.1/P2.mp3",
+    "clips/K14-fable-para-1.1/P3.mp3"
+   ]
+  },
+  "F02-f5-1.15": {
+   "rank": 27,
+   "licence": "code MIT, weights CC BY-NC 4.0 (non-commercial only)",
+   "setup": {
+    "id": "F02-f5-1.15",
+    "engine": "F5-TTS v1 Base (code MIT, weights CC BY-NC 4.0), shipped example reference voice, CUDA",
+    "params": {
+     "speed": 1.15
+    },
+    "chunk": "paragraph (F5 auto-chunks ~by reference rate)",
+    "paragraphs": [
+     {
+      "p": 1,
+      "synth_s": 9.92
+     },
+     {
+      "p": 2,
+      "synth_s": 10.84
+     },
+     {
+      "p": 3,
+      "synth_s": 7.75
+     }
+    ],
+    "sr": 24000
+   },
+   "summary": {
+    "wpm": 139.9,
+    "artic_wpm": 194.2,
+    "pauses_n": 20,
+    "pause_mean": 0.797,
+    "pause_max": 1.8,
+    "wer": 0.0,
+    "f0_sd_st": 4.6,
+    "synth_s": 28.5,
+    "audio_s": 61.0,
+    "rtf": 0.467
+   },
+   "paragraphs": [
+    {
+     "p": 1,
+     "dur": 21.93,
+     "speech_span": 20.51,
+     "wpm": 137.5,
+     "artic_wpm": 185.3,
+     "pauses_n": 6,
+     "pause_mean": 0.882,
+     "pause_max": 1.8,
+     "pause_total": 5.29,
+     "wer": 0.0,
+     "asr": "Each line here is one explainer video. Every word of its transcript laid end to end. Twenty-six come from channels you probably know, and fifteen are ours. Before I light anything up, I'd like you to guess which fifteen are ours, because I couldn't tell either.",
+     "f0_sd_st": 3.55,
+     "f0_range90_st": 12.72,
+     "f0_median_hz": 93.4,
+     "synth_s": 9.92,
+     "sr": 24000
+    },
+    {
+     "p": 2,
+     "dur": 23.01,
+     "speech_span": 21.93,
+     "wpm": 142.3,
+     "artic_wpm": 200.0,
+     "pauses_n": 8,
+     "pause_mean": 0.791,
+     "pause_max": 1.47,
+     "pause_total": 6.33,
+     "wer": 0.0,
+     "asr": "You'd probably guess that ours were too hard, and that's the guess I made too. But when you measure it, ours are easier to read than theirs, at about a sixth grade level against their eighth, and their sentences are longer, because each one carries a because, a but, or a so.",
+     "f0_sd_st": 4.46,
+     "f0_range90_st": 13.83,
+     "f0_median_hz": 93.8,
+     "synth_s": 10.84,
+     "sr": 24000
+    },
+    {
+     "p": 3,
+     "dur": 16.04,
+     "speech_span": 14.59,
+     "wpm": 139.8,
+     "artic_wpm": 198.6,
+     "pauses_n": 6,
+     "pause_mean": 0.72,
+     "pause_max": 1.79,
+     "pause_total": 4.32,
+     "wer": 0.0,
+     "asr": "So what actually separates them? It isn't the maths, and it isn't the budget. It's that somebody is talking to you about one question, and the picture moves at the moment the sentence does.",
+     "f0_sd_st": 5.8,
+     "f0_range90_st": 17.02,
+     "f0_median_hz": 105.2,
+     "synth_s": 7.75,
+     "sr": 24000
+    }
+   ],
+   "mp3": [
+    "clips/F02-f5-1.15/P1.mp3",
+    "clips/F02-f5-1.15/P2.mp3",
+    "clips/F02-f5-1.15/P3.mp3"
+   ]
+  },
+  "F01-f5-default-1.0": {
+   "rank": 28,
+   "licence": "code MIT, weights CC BY-NC 4.0 (non-commercial only)",
+   "setup": {
+    "id": "F01-f5-default-1.0",
+    "engine": "F5-TTS v1 Base (code MIT, weights CC BY-NC 4.0), shipped example reference voice, CUDA",
+    "params": {
+     "speed": 1.0
+    },
+    "chunk": "paragraph (F5 auto-chunks ~by reference rate)",
+    "paragraphs": [
+     {
+      "p": 1,
+      "synth_s": 10.58
+     },
+     {
+      "p": 2,
+      "synth_s": 11.26
+     },
+     {
+      "p": 3,
+      "synth_s": 8.12
+     }
+    ],
+    "sr": 24000
+   },
+   "summary": {
+    "wpm": 124.5,
+    "artic_wpm": 181.7,
+    "pauses_n": 22,
+    "pause_mean": 0.917,
+    "pause_max": 1.73,
+    "wer": 0.0,
+    "f0_sd_st": 4.57,
+    "synth_s": 30.0,
+    "audio_s": 69.5,
+    "rtf": 0.432
+   },
+   "paragraphs": [
+    {
+     "p": 1,
+     "dur": 24.92,
+     "speech_span": 23.06,
+     "wpm": 122.3,
+     "artic_wpm": 177.4,
+     "pauses_n": 6,
+     "pause_mean": 1.193,
+     "pause_max": 1.73,
+     "pause_total": 7.16,
+     "wer": 0.0,
+     "asr": "Each line here is one explainer video. Every word of its transcript laid end to end. 26 come from channels you probably know, and 15 are ours. Before I light anything up, I'd like you to guess which 15 are ours, because I couldn't tell either.",
+     "f0_sd_st": 4.6,
+     "f0_range90_st": 15.12,
+     "f0_median_hz": 107.6,
+     "synth_s": 10.58,
+     "sr": 24000
+    },
+    {
+     "p": 2,
+     "dur": 26.17,
+     "speech_span": 24.16,
+     "wpm": 129.1,
+     "artic_wpm": 180.0,
+     "pauses_n": 9,
+     "pause_mean": 0.759,
+     "pause_max": 1.23,
+     "pause_total": 6.83,
+     "wer": 0.0,
+     "asr": "You'd probably guess that ours were too hard, and that's the guess I made too. But when you measure it, ours are easier to read than theirs at about a sixth grade level against their eighth, and their sentences are longer because each one carries a because, a but, or a so.",
+     "f0_sd_st": 4.81,
+     "f0_range90_st": 14.61,
+     "f0_median_hz": 101.0,
+     "synth_s": 11.26,
+     "sr": 24000
+    },
+    {
+     "p": 3,
+     "dur": 18.41,
+     "speech_span": 16.88,
+     "wpm": 120.9,
+     "artic_wpm": 190.8,
+     "pauses_n": 7,
+     "pause_mean": 0.884,
+     "pause_max": 1.65,
+     "pause_total": 6.19,
+     "wer": 0.0,
+     "asr": "So, what actually separates them? It isn't the maths, and it isn't the budget. It's that somebody is talking to you about one question, and the picture moves at the moment the sentence does.",
+     "f0_sd_st": 4.31,
+     "f0_range90_st": 11.28,
+     "f0_median_hz": 98.7,
+     "synth_s": 8.12,
+     "sr": 24000
+    }
+   ],
+   "mp3": [
+    "clips/F01-f5-default-1.0/P1.mp3",
+    "clips/F01-f5-default-1.0/P2.mp3",
+    "clips/F01-f5-default-1.0/P3.mp3"
+   ]
+  },
+  "P05-kokoropy-emma-1.0": {
+   "rank": 29,
+   "licence": "Apache-2.0 (Kokoro-82M weights + kokoro/misaki)",
+   "setup": {
+    "id": "P05-kokoropy-emma-1.0",
+    "engine": "kokoro 0.9.4 Python (Kokoro-82M v1.0 fp32, misaki G2P), CUDA",
+    "params": {
+     "voice": "bf_emma",
+     "speed": 1.0
+    },
+    "chunk": "paragraph",
+    "paragraphs": [
+     {
+      "p": 1,
+      "synth_s": 0.3,
+      "phonemes": "ˈiːʧ lˈIn hˈɪə ɪz wˈʌn ɪksplˈAnə vˈɪdɪQ, ˈɛvəɹi wˈɜːd ɒv ɪts tɹˈɑːnskɹɪpt lˈAd ˈɛnd tʊ ˈɛnd. twˈɛntisˌɪks kˈʌm fɹɒm ʧˈanᵊlz juː pɹˈɒbəbli nˈQ, and fˌɪftˈiːn ɑː ˈWəz. bɪfˈɔː ˌI lˈIt ˈɛnɪθɪŋ ˌʌp, ˌId lˈIk juː tə ɡˈɛs wˌɪʧ fˌɪftˈiːn ɑː ˈWəz, bɪkˈɒz ˌI kˌʊdᵊnt tˈɛl ˈIðə."
+     },
+     {
+      "p": 2,
+      "synth_s": 0.33,
+      "phonemes": "jˌuːd pɹˈɒbəbli ɡˈɛs ðat ˈWəz wɜː tˈuː hˈɑːd, and ðˈats ðə ɡˈɛs ˌI mˌAd tˈuː. bˌʌt wˌɛn juː mˈɛʒə ɪt, ˈWəz ɑː ˈiːzɪə tə ɹˈiːd ðən ðˈɛːz, at əbˈWt ɐ sˌɪksθɡɹˈAd lˈɛvᵊl əɡˈɛnst ðɛː ˈAtθ, and ðɛː sˈɛntᵊnsɪz ɑː lˈɒŋɡə, bɪkˈɒz ˈiːʧ wˈʌn kˈaɹiz ɐ bɪkˈɒz, ɐ bˌʌt ɔː ɐ sˌQ."
+     },
+     {
+      "p": 3,
+      "synth_s": 0.27,
+      "phonemes": "sˌQ wˌɒt ˈakʧʊəli sˈɛpəɹAts ðˌɛm? ˌɪt ˈɪzᵊnt ðə mˈaθs, and ɪt ˈɪzᵊnt ðə bˈʌʤɪt. ˌɪts ðat sˈʌmbədi ɪz tˈɔːkɪŋ tə juː, əbˈWt wˈʌn kwˈɛsʧᵊn, and ðə pˈɪkʧə mˈuːvz at ðə mˈQmᵊnt ðə sˈɛntᵊns dˈʌz."
+     }
+    ],
+    "sr": 24000
+   },
+   "summary": {
+    "wpm": 216.8,
+    "artic_wpm": 249.9,
+    "pauses_n": 11,
+    "pause_mean": 0.443,
+    "pause_max": 0.81,
+    "wer": 0.014,
+    "f0_sd_st": 2.42,
+    "synth_s": 0.9,
+    "audio_s": 40.8,
+    "rtf": 0.022
+   },
+   "paragraphs": [
+    {
+     "p": 1,
+     "dur": 15.12,
+     "speech_span": 13.77,
+     "wpm": 204.8,
+     "artic_wpm": 237.0,
+     "pauses_n": 4,
+     "pause_mean": 0.467,
+     "pause_max": 0.75,
+     "pause_total": 1.87,
+     "wer": 0.043,
+     "asr": "Each line here is one explainer video, every word of its transcript laid end to end. 26 come from channels you probably know, and 15 are hours. Before I light anything up, I'd like you to guess which 15 are hours because I couldn't tell either.",
+     "f0_sd_st": 2.4,
+     "f0_range90_st": 6.99,
+     "f0_median_hz": 181.7,
+     "synth_s": 0.3,
+     "sr": 24000
+    },
+    {
+     "p": 2,
+     "dur": 14.9,
+     "speech_span": 13.52,
+     "wpm": 230.8,
+     "artic_wpm": 268.5,
+     "pauses_n": 5,
+     "pause_mean": 0.38,
+     "pause_max": 0.81,
+     "pause_total": 1.9,
+     "wer": 0.0,
+     "asr": "You'd probably guess that ours were too hard, and that's the guess I made too. But when you measure it, ours are easier to read than theirs, at about a sixth grade level against their eighth, and their sentences are longer, because each one carries a because, a but or a so.",
+     "f0_sd_st": 2.18,
+     "f0_range90_st": 7.61,
+     "f0_median_hz": 181.6,
+     "synth_s": 0.33,
+     "sr": 24000
+    },
+    {
+     "p": 3,
+     "dur": 10.82,
+     "speech_span": 9.51,
+     "wpm": 214.5,
+     "artic_wpm": 242.6,
+     "pauses_n": 2,
+     "pause_mean": 0.55,
+     "pause_max": 0.59,
+     "pause_total": 1.1,
+     "wer": 0.0,
+     "asr": "So what actually separates them? It isn't the maths and it isn't the budget. It's that somebody is talking to you about one question and the picture moves at the moment the sentence does.",
+     "f0_sd_st": 2.68,
+     "f0_range90_st": 7.18,
+     "f0_median_hz": 181.3,
+     "synth_s": 0.27,
+     "sr": 24000
+    }
+   ],
+   "mp3": [
+    "clips/P05-kokoropy-emma-1.0/P1.mp3",
+    "clips/P05-kokoropy-emma-1.0/P2.mp3",
+    "clips/P05-kokoropy-emma-1.0/P3.mp3"
+   ]
+  },
+  "K12-emma-para-1.1": {
+   "rank": 30,
+   "licence": "Apache-2.0 (Kokoro-82M weights + kokoro-js)",
+   "setup": {
+    "id": "K12-emma-para-1.1",
+    "voice": "bf_emma",
+    "speed": 1.1,
+    "chunk": "paragraph",
+    "gap": 0,
+    "misaki": false,
+    "engine": "kokoro-js 1.2.1 (Kokoro-82M v1.0 q8 ONNX, CPU)",
+    "paragraphs": [
+     {
+      "p": 1,
+      "synth_s": 20.08,
+      "maxTokens": 281,
+      "chunks": 1
+     },
+     {
+      "p": 2,
+      "synth_s": 17.71,
+      "maxTokens": 274,
+      "chunks": 1
+     },
+     {
+      "p": 3,
+      "synth_s": 12.42,
+      "maxTokens": 199,
+      "chunks": 1
+     }
+    ]
+   },
+   "summary": {
+    "wpm": 222.6,
+    "artic_wpm": 255.0,
+    "pauses_n": 11,
+    "pause_mean": 0.414,
+    "pause_max": 0.76,
+    "wer": 0.014,
+    "f0_sd_st": 2.3,
+    "synth_s": 50.2,
+    "audio_s": 36.9,
+    "rtf": 1.36
+   },
+   "paragraphs": [
+    {
+     "p": 1,
+     "dur": 13.76,
+     "speech_span": 13.4,
+     "wpm": 210.4,
+     "artic_wpm": 243.3,
+     "pauses_n": 4,
+     "pause_mean": 0.453,
+     "pause_max": 0.73,
+     "pause_total": 1.81,
+     "wer": 0.043,
+     "asr": "Each line here is one explainer video, every word of its transcript laid end to end. 26 come from channels you probably know, and 15 are hours. Before I light anything up, I'd like you to guess which 15 are hours because I couldn't tell either.",
+     "f0_sd_st": 2.26,
+     "f0_range90_st": 6.53,
+     "f0_median_hz": 178.5,
+     "synth_s": 20.08,
+     "sr": 24000
+    },
+    {
+     "p": 2,
+     "dur": 13.35,
+     "speech_span": 13.01,
+     "wpm": 239.8,
+     "artic_wpm": 272.0,
+     "pauses_n": 4,
+     "pause_mean": 0.385,
+     "pause_max": 0.76,
+     "pause_total": 1.54,
+     "wer": 0.0,
+     "asr": "You'd probably guess that ours were too hard, and that's the guess I made too. But when you measure it, ours are easier to read than theirs, at about a sixth grade level against their eighth, and their sentences are longer because each one carries a because, a but or a so.",
+     "f0_sd_st": 2.09,
+     "f0_range90_st": 7.52,
+     "f0_median_hz": 177.5,
+     "synth_s": 17.71,
+     "sr": 24000
+    },
+    {
+     "p": 3,
+     "dur": 9.8,
+     "speech_span": 9.44,
+     "wpm": 216.1,
+     "artic_wpm": 247.6,
+     "pauses_n": 3,
+     "pause_mean": 0.4,
+     "pause_max": 0.54,
+     "pause_total": 1.2,
+     "wer": 0.0,
+     "asr": "So what actually separates them? It isn't the maths and it isn't the budget. It's that somebody is talking to you about one question and the picture moves at the moment the sentence does.",
+     "f0_sd_st": 2.54,
+     "f0_range90_st": 6.99,
+     "f0_median_hz": 181.2,
+     "synth_s": 12.42,
+     "sr": 24000
+    }
+   ],
+   "mp3": [
+    "clips/K12-emma-para-1.1/P1.mp3",
+    "clips/K12-emma-para-1.1/P2.mp3",
+    "clips/K12-emma-para-1.1/P3.mp3"
+   ]
+  },
+  "K08-nicole-para-1.1": {
+   "rank": 31,
+   "licence": "Apache-2.0 (Kokoro-82M weights + kokoro-js)",
+   "setup": {
+    "id": "K08-nicole-para-1.1",
+    "voice": "af_nicole",
+    "speed": 1.1,
+    "chunk": "paragraph",
+    "gap": 0,
+    "misaki": false,
+    "engine": "kokoro-js 1.2.1 (Kokoro-82M v1.0 q8 ONNX, CPU)",
+    "paragraphs": [
+     {
+      "p": 1,
+      "synth_s": 22.38,
+      "maxTokens": 281,
+      "chunks": 1
+     },
+     {
+      "p": 2,
+      "synth_s": 19.71,
+      "maxTokens": 276,
+      "chunks": 1
+     },
+     {
+      "p": 3,
+      "synth_s": 15.88,
+      "maxTokens": 200,
+      "chunks": 1
+     }
+    ]
+   },
+   "summary": {
+    "wpm": 132.4,
+    "artic_wpm": 189.5,
+    "pauses_n": 22,
+    "pause_mean": 0.825,
+    "pause_max": 1.61,
+    "wer": 0.0,
+    "f0_sd_st": 5.33,
+    "synth_s": 58.0,
+    "audio_s": 61.3,
+    "rtf": 0.946
+   },
+   "paragraphs": [
+    {
+     "p": 1,
+     "dur": 22.82,
+     "speech_span": 22.47,
+     "wpm": 125.5,
+     "artic_wpm": 176.6,
+     "pauses_n": 7,
+     "pause_mean": 0.929,
+     "pause_max": 1.61,
+     "pause_total": 6.5,
+     "wer": 0.0,
+     "asr": "Each line here is one explainer video. Every word of its transcript laid end to end. Twenty-six come from channels you probably know, and fifteen are ours. Before I light anything up, I'd like you to guess which fifteen are ours, because I couldn't tell either.",
+     "f0_sd_st": 5.83,
+     "f0_range90_st": 19.25,
+     "f0_median_hz": 147.0,
+     "synth_s": 22.38,
+     "sr": 24000
+    },
+    {
+     "p": 2,
+     "dur": 22.6,
+     "speech_span": 22.27,
+     "wpm": 140.1,
+     "artic_wpm": 201.2,
+     "pauses_n": 9,
+     "pause_mean": 0.751,
+     "pause_max": 1.21,
+     "pause_total": 6.76,
+     "wer": 0.0,
+     "asr": "you'd probably guess that ours were too hard, and that's the guess I made too. But when you measure it, ours are easier to read than theirs, at about a sixth grade level against their eighth, and their sentences are longer because each one carries a because, a but or a so.",
+     "f0_sd_st": 5.11,
+     "f0_range90_st": 17.83,
+     "f0_median_hz": 148.7,
+     "synth_s": 19.71,
+     "sr": 24000
+    },
+    {
+     "p": 3,
+     "dur": 15.88,
+     "speech_span": 15.52,
+     "wpm": 131.4,
+     "artic_wpm": 192.1,
+     "pauses_n": 6,
+     "pause_mean": 0.817,
+     "pause_max": 1.26,
+     "pause_total": 4.9,
+     "wer": 0.0,
+     "asr": "So what actually separates them? It isn't the maths, and it isn't the budget. It's that somebody is talking to you about one question, and the picture moves at the moment the sentence does.",
+     "f0_sd_st": 5.04,
+     "f0_range90_st": 17.31,
+     "f0_median_hz": 147.2,
+     "synth_s": 15.88,
+     "sr": 24000
+    }
+   ],
+   "mp3": [
+    "clips/K08-nicole-para-1.1/P1.mp3",
+    "clips/K08-nicole-para-1.1/P2.mp3",
+    "clips/K08-nicole-para-1.1/P3.mp3"
+   ]
+  }
+ }
+}
