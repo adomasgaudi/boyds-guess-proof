@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "GodelMonodromy",
+  "theorem_names": [
+    "GodelMonodromy.TheoremJ.theorem_J",
+    "GodelMonodromy.SchinzelZassenhaus.he_product_ineq",
+    "GodelMonodromy.SchinzelZassenhaus.house_ge_of_not_reciprocal",
+    "GodelMonodromy.SchinzelZassenhaus.house_ge_of_not_unit"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

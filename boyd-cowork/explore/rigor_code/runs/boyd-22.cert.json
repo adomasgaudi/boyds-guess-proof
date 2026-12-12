@@ -1,0 +1,84 @@
+{
+ "mode": "boyd",
+ "n": 22,
+ "G": null,
+ "survivors": 33295,
+ "in_disc": 33293,
+ "family_factors": [],
+ "other_factors": 2,
+ "other_factors_all_certified_outside": true,
+ "generated_cyclotomic_family_products_a1_ge_0": 33293,
+ "in_disc_equals_generated": true,
+ "generated_all_found_by_search": true,
+ "others": [
+  {
+   "coeffs": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "deg": 21,
+   "house_pow_deg": [
+    1.5247025799298517,
+    1.5247025799298517
+   ],
+   "roots_certified_outside_disc": 14,
+   "above_boyd_own_degree": false
+  },
+  {
+   "coeffs": [
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "deg": 21,
+   "house_pow_deg": [
+    1.5247025799298517,
+    1.5247025799298517
+   ],
+   "roots_certified_outside_disc": 14,
+   "above_boyd_own_degree": false
+  }
+ ],
+ "float_search_survivors": 33295,
+ "float_search_same_set": true,
+ "in_disc_subset_of_float_search": true
+}

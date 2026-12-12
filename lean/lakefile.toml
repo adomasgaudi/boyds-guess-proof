@@ -1,0 +1,20 @@
+name = "GodelMonodromy"
+defaultTargets = ["GodelMonodromy"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+
+[[require]]
+name = "Foundation"
+git = "https://github.com/FormalizedFormalLogic/Foundation.git"
+rev = "1a233b4f9b1ca44146563c55fa36c5567dd9fab9"
+
+[[lean_lib]]
+name = "GodelMonodromy"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Vendor"
