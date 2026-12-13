@@ -1,0 +1,8 @@
+[  24s] d 41 K 12 gamma [0. 0. 0.]: no-integrality 0.98286, with integrality 0.97774 S=(0, 0, 0, -7, 0, 0, 0, -11)
+[  47s] d 41 K 12 gamma [-0.0223 -0.      0.0061]: no-integrality 0.98216, with integrality 0.97814 S=(0, 0, 0, -7, 0, 0, 1, -10)
+[  67s] d 41 K 12 gamma [-0.0283 -0.0211  0.0257]: no-integrality 0.98039, with integrality 0.97747 S=(0, 0, 0, -7, 0, 0, 1, -10)
+[  91s] d 41 K 12 gamma [-0.0258 -0.0222  0.0269]: no-integrality 0.98051, with integrality 0.97761 S=(0, 0, 0, -7, 0, 0, 1, -10)
+[ 112s] d 41 K 12 gamma [ 0.0073 -0.0079  0.0007]: no-integrality 0.98282, with integrality 0.97770 S=(0, 0, 0, -7, 0, 0, 0, -11)
+[ 132s] d 41 K 12 gamma [ 0.0098 -0.0135 -0.0217]: no-integrality 0.98200, with integrality 0.97825 S=(0, 0, 0, -7, 0, 0, -1, -10)
+[ 157s] d 41 K 12 gamma [0.0173 0.0102 0.0007]: no-integrality 0.98262, with integrality 0.97780 S=(0, 0, 0, -7, 0, 0, 0, -10)
+[ 170s] d 41 K 12 gamma [0.019  0.0029 0.0289]: no-integrality 0.98284, with integrality 0.97769 S=(0, 0, 0, -7, 0, 0, 1, -11)

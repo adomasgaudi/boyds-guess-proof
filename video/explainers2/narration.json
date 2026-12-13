@@ -1,13 +1,13 @@
 {
- "_note": "Angle H cut 3 (12 Dec 2026), after the H2 critique (2.85): claim + six rows from frame 0, LinkedIn stakes, held silence after questions, median markers, honest labels, shorter remake chart.",
+ "_note": "Angle H cut 4 (12 Dec 2026), after the H2 critique (2.85): claim + six rows from frame 0, LinkedIn stakes, held silence after questions, median markers, honest labels, shorter remake chart. H4: differ, not beat; 17 of 20 judged; Vsauce framed as Muller at work; ending names the experiment.",
  "scenes": [
   {
    "id": "hook",
    "lines": [
     {
      "cap": "l0",
-     "text": "YouTube's best maths explainers beat our AI-drafted ones on twenty-nine of the thirty-nine things we measured. Here are six of them, ours in red and theirs in blue. Which one would you fix first?",
-     "say": "YouTube's best maths explainers beat our AI-drafted ones on twenty-nine of the thirty-nine things we measured. Here are six of them, [ours](/ˈWɹz/) in red and theirs in blue. Which one would you fix first?",
+     "text": "Twenty-six of YouTube's best maths and physics explainers differ from fifteen of our AI-drafted ones on twenty-nine of the thirty-nine things we measured, and an AI judge rated theirs higher on seventeen of twenty quality scores. Here are six of them, ours in red and theirs in blue. Which one would you fix first?",
+     "say": "Twenty-six of YouTube's best maths and physics explainers differ from fifteen of our AI-drafted ones on twenty-nine of the thirty-nine things we measured, and an AI judge rated theirs higher on seventeen of twenty quality scores. Here are six of them, [ours](/ˈWɹz/) in red and theirs in blue. Which one would you fix first?",
      "gap": 1.8
     },
     {
@@ -63,8 +63,8 @@
    "lines": [
     {
      "cap": "l0",
-     "text": "Vsauce does something similar in its first ninety seconds. Its Banach–Tarski video opens with a famous trick that seems to make chocolate out of nothing, shows you that each square along the cut gets a bit shorter, and only then tells you that a real version exists.",
-     "say": "Vee sauce does something similar in its first ninety seconds. Its Banach Tarski video opens with a famous trick that seems to make chocolate out of nothing, shows you that each square along the cut gets a bit shorter, and only then tells you that a real version exists."
+     "text": "You can see the idea Muller tested on YouTube, too. Vsauce's Banach–Tarski video opens with a famous trick that seems to make chocolate out of nothing, shows you that each square along the cut gets a bit shorter, and only then tells you that a real version exists.",
+     "say": "You can see the idea Muller tested on YouTube, too. Vee sauce's Banach Tarski video opens with a famous trick that seems to make chocolate out of nothing, shows you that each square along the cut gets a bit shorter, and only then tells you that a real version exists."
     }
    ]
   },
@@ -88,8 +88,8 @@
    "lines": [
     {
      "cap": "l0",
-     "text": "So don't copy the winners' habits. Change one thing, starting with the wrong answer your viewer will give, and measure what happens.",
-     "say": "So don't copy the winners' habits. Change one thing, starting with the wrong answer your viewer will give, and measure what happens."
+     "text": "So don't copy the winners' habits. Change one thing, and start with the one that has an experiment behind it, the wrong answer your viewer will give, then measure what happens.",
+     "say": "So don't copy the winners' habits. Change one thing, and start with the one that has an experiment behind it, the wrong answer your viewer will give, then measure what happens."
     }
    ]
   }

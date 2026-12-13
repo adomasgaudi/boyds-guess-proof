@@ -1,0 +1,35 @@
+std 42 30
+std 43 30
+level 1.0 0.97 leaves 28 worst lp 0.98755 82s
+level 0.97 0.94 leaves 22 worst lp 0.98814 140s
+level 0.94 0.9 leaves 16 worst lp 0.98552 185s
+level 0.9 0.85 leaves 10 worst lp 0.98849 215s
+level 0.85 0.78 leaves 4 worst lp 0.98099 222s
+level 0.78 0.7 leaves 2 worst lp 0.96234 225s
+level 0.7 0.58 leaves 1 worst lp 0.94418 226s
+designed 84 certificates -> C:\Users\fresh prince\Desktop\coding\godel-monodromy\boyd-cowork\explore\f345_code\certs\k4OPUC_d42_s-1.json
+level 1.0 0.97 leaves 28 worst lp 0.98941 91s
+level 0.97 0.94 leaves 19 worst lp 0.98999 152s
+level 0.94 0.9 leaves 7 worst lp 0.98682 186s
+level 0.9 0.85 leaves 2 worst lp 0.98289 195s
+level 0.85 0.78 leaves 2 worst lp 0.96603 202s
+level 0.78 0.7 leaves 1 worst lp 0.95705 205s
+level 0.7 0.58 leaves 1 worst lp 0.90623 207s
+designed 61 certificates -> C:\Users\fresh prince\Desktop\coding\godel-monodromy\boyd-cowork\explore\f345_code\certs\k4OPUC_d42_s+1.json
+level 1.0 0.97 leaves 26 worst lp 0.98973 69s
+level 0.97 0.94 leaves 18 worst lp 0.98997 118s
+level 0.94 0.9 leaves 16 worst lp 0.98493 162s
+level 0.9 0.85 leaves 10 worst lp 0.98805 192s
+level 0.85 0.78 leaves 4 worst lp 0.98094 199s
+level 0.78 0.7 leaves 2 worst lp 0.96257 201s
+level 0.7 0.58 leaves 1 worst lp 0.94476 202s
+designed 78 certificates -> C:\Users\fresh prince\Desktop\coding\godel-monodromy\boyd-cowork\explore\f345_code\certs\k4OPUC_d43_s-1.json
+level 1.0 0.97 leaves 26 worst lp 0.98988 97s
+level 0.97 0.94 leaves 14 worst lp 0.98995 156s
+level 0.94 0.9 leaves 4 worst lp 0.98958 179s
+level 0.9 0.85 leaves 2 worst lp 0.98231 189s
+level 0.85 0.78 leaves 2 worst lp 0.96573 199s
+level 0.78 0.7 leaves 1 worst lp 0.95704 203s
+level 0.7 0.58 leaves 1 worst lp 0.90638 205s
+designed 51 certificates -> C:\Users\fresh prince\Desktop\coding\godel-monodromy\boyd-cowork\explore\f345_code\certs\k4OPUC_d43_s+1.json
+CHAIN DONE

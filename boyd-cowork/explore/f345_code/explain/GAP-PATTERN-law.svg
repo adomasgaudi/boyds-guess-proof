@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11">
+  <rect width="900" height="540" fill="#ffffff"/>
+  <text x="90" y="24" font-size="15" font-weight="600" fill="#111827">The law: certificate loss λ_k/√D must fall below the margin μ + ε/D (AI-only, unrefereed)</text>
+  <text x="90" y="42" fill="#4b5563">x: D = d/k (degrees per inside root) · y: size per inside root, in the units of |S_k|/k ≥ 1 · curves from fitted λ_k [N]</text>
+
+  <!-- grid -->
+  <g stroke="#e5e7eb">
+    <line x1="90" y1="424" x2="840" y2="424"/><line x1="90" y1="378" x2="840" y2="378"/><line x1="90" y1="332" x2="840" y2="332"/>
+    <line x1="90" y1="286" x2="840" y2="286"/><line x1="90" y1="240" x2="840" y2="240"/><line x1="90" y1="194" x2="840" y2="194"/>
+    <line x1="90" y1="148" x2="840" y2="148"/><line x1="90" y1="102" x2="840" y2="102"/>
+  </g>
+
+  <!-- margin mu (asymptote) and mu + eps/D -->
+  <line x1="90" y1="349" x2="840" y2="349" stroke="#6b7280" stroke-dasharray="4 3"/>
+  <text x="96" y="362" fill="#6b7280">μ = 1 − θ^(−1/2): the d → ∞ margin</text>
+  <polyline points="90,317.3 140,323.1 190,327.2 240,330.4 340,334.8 440,337.7 540,339.8 640,341.2 740,342.6 840,343.5" fill="none" stroke="#111827" stroke-width="2.2"/>
+  <text x="845" y="336" fill="#111827" text-anchor="end" font-weight="600">margin μ + ε/D</text>
+
+  <!-- loss curves lambda/sqrt(D) -->
+  <polyline points="90,262.1 140,296.3 190,322.8 240,344.2 340,376.8 440,401 540,419.9 640,434.8 740,447.5 840,458" fill="none" stroke="#9ca3af" stroke-width="2"/>
+  <text x="742" y="440" fill="#6b7280">k = 1 (λ ≈ 0.38)</text>
+  <polyline points="90,165.6 140,208.1 190,240.9 240,267.6 340,308.5 440,338.7 540,361.9 640,380.8 740,396.4 840,409.7" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <text x="742" y="390" fill="#2563eb">k = 4 (λ ≈ 0.48)</text>
+  <polyline points="90,90.3 140,139.5 190,177.7 240,208.3 340,255.4 440,290.1 540,317.1 640,338.9 740,356.8 840,372.3" fill="none" stroke="#dc2626" stroke-width="2"/>
+  <text x="742" y="372" fill="#dc2626">k = 7 (λ ≈ 0.55)</text>
+
+  <!-- crossings -->
+  <g stroke="#111827" stroke-dasharray="2 3">
+    <line x1="200" y1="327.8" x2="200" y2="470"/><line x1="435" y1="337.6" x2="435" y2="470"/><line x1="655" y1="341.4" x2="655" y2="470"/>
+  </g>
+  <circle cx="200" cy="327.8" r="4.5" fill="#9ca3af" stroke="#111827"/>
+  <circle cx="435" cy="337.6" r="4.5" fill="#2563eb" stroke="#111827"/>
+  <circle cx="655" cy="341.4" r="4.5" fill="#dc2626" stroke="#111827"/>
+  <text x="204" y="462" fill="#111827">D* ≈ 7.2 → d0 ≈ 7</text>
+  <text x="439" y="462" fill="#111827">D* ≈ 11.9 → d0 = 4·D* ≈ 48</text>
+  <text x="659" y="462" fill="#111827">D* ≈ 16.3 → d0 ≈ 114</text>
+
+  <!-- annotation -->
+  <rect x="470" y="70" width="370" height="104" fill="#ffffff" stroke="#d1d5db"/>
+  <text x="480" y="88" fill="#111827" font-weight="600">Reading</text>
+  <text x="480" y="104" fill="#374151">Left of a crossing: loss above margin → certificates fail.</text>
+  <text x="480" y="119" fill="#374151">Loss falls only like 1/√D (Erdős–Turán rate); margin is flat.</text>
+  <text x="480" y="134" fill="#374151">Each extra inside root raises λ by ≈ 0.03, so D* ≈ (λ/μ)² grows</text>
+  <text x="480" y="149" fill="#374151">≈ linearly in k and d0 = k·D* grows ≈ quadratically.</text>
+  <text x="480" y="164" fill="#374151">Ideal (equidistributed) certificates: loss 0, no crossing at all.</text>
+
+  <!-- axes -->
+  <line x1="90" y1="470" x2="840" y2="470" stroke="#111827"/>
+  <line x1="90" y1="60" x2="90" y2="470" stroke="#111827"/>
+  <g fill="#374151" text-anchor="middle">
+    <text x="90" y="488">5</text><text x="140" y="488">6</text><text x="190" y="488">7</text><text x="240" y="488">8</text>
+    <text x="340" y="488">10</text><text x="440" y="488">12</text><text x="540" y="488">14</text><text x="640" y="488">16</text>
+    <text x="740" y="488">18</text><text x="840" y="488">20</text>
+  </g>
+  <text x="465" y="506" text-anchor="middle" fill="#111827">D = d/k</text>
+  <g fill="#374151" text-anchor="end">
+    <text x="84" y="428">0.10</text><text x="84" y="382">0.12</text><text x="84" y="336">0.14</text><text x="84" y="290">0.16</text>
+    <text x="84" y="244">0.18</text><text x="84" y="198">0.20</text><text x="84" y="152">0.22</text><text x="84" y="106">0.24</text>
+  </g>
+  <text x="34" y="265" fill="#111827" transform="rotate(-90 34 265)" text-anchor="middle">loss + remainder per root</text>
+  <text x="90" y="522" fill="#6b7280">μ = 1 − θ^(−1/2); ε = 2 L_B (cosh L_B − 1); L_B = (3/2) log θ. Curves λ_k/√D use λ_k measured at the threshold [N, gp_run1.log];</text><text x="90" y="535" fill="#6b7280">their crossings reproduce the float limits 6.9, 47.5, 113.6 by construction (the law is a fit, not a proof).</text>
+</svg>

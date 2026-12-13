@@ -1,0 +1,1 @@
+Why? The tree is not paying for the answers, which grow only about 1.3 per degree. It pays for prefixes that look feasible but have no completion. Boyd's disc is barely larger than the unit disc, so prefixes near cyclotomic products pass every test, and the contradiction appears only near full depth. This is an explanation, not a proof of the rate.

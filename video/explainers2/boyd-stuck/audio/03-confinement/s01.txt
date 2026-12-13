@@ -1,0 +1,1 @@
+This line proved something. For k=4, inside root confinement moved the proved border from degree 49 down to 44. It is AI only and unrefereed, but checked in interval arithmetic.

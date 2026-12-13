@@ -1,0 +1,28 @@
+{
+ "id": "03-confinement",
+ "title": "Confinement: k = 4 from 49 down to 44",
+ "source": "boyd-cowork/explore/f345_code/explain/CONFINEMENT.md",
+ "voice": {"engine": "ming", "voice": "uk_george", "label": "UK_George (Ming-3.0-tts 0.5B)"},
+ "slides": [
+  {"h": "Inside-root confinement for k = 4",
+   "pts": ["Proved border for k = 4: 49 → 44 [P]", "Checked in interval arithmetic (Arb)", "AI-only, unrefereed"],
+   "say": "This line proved something. For k equals four, inside-root confinement moved the proved border from degree forty-nine down to forty-four. It is AI-only and unrefereed, but checked in interval arithmetic."},
+  {"h": "The problem: inside roots could hug the circle",
+   "svg": "CONFINEMENT-annulus.svg",
+   "pts": ["Old lemma: depths positive, summing to x = log M", "Worst case: roots against |z| = 1, under the peaks of W"],
+   "say": "The old certificate knew almost nothing about the four inside roots: only that their depths are positive and add up to x, the log of the Mahler measure. In the worst case they sit right against the unit circle, under the peaks of the certificate's weight function."},
+  {"h": "Lemma A and Lemma B",
+   "pts": ["A: Schur–Cohn test in Arb over a box of (x, g<sub>1</sub>, g<sub>2</sub>, g<sub>3</sub>): all 4 roots in a thin ring", "B: maximum principle on the ring; certificate only needs to be good there", "900 of 900 random tests decided, no wrong positive [N]"],
+   "say": "At m equals k, the inside part is a degree-four Blaschke product, fixed by x, three Verblunsky parameters and a sign. Lemma A runs a Schur-Cohn test in ball arithmetic over a box of those numbers, and proves that all four roots lie in a thin ring. Lemma B, a maximum principle on the ring, means the certificate only has to be good there."},
+  {"h": "Results",
+   "svg": "CONFINEMENT-values.svg",
+   "pts": ["d = 46, 47, 48: PROOF OK, lemma not needed [P]", "d = 45: 12 boxes use a ring · d = 44: 532 boxes [P]", "d = 41 probe: stopped, no verdict"],
+   "say": "Results. Degrees forty-six to forty-eight passed without the lemma, thanks to new per-degree certificates. Confinement carries forty-five and forty-four. A probe at forty-one was stopped before it gave a verdict."},
+  {"h": "Why only about 0.010",
+   "pts": ["d = 41: 1.0071 → 0.9976 [N]", "One ring must hold over a whole box", "Angles carry nothing; Schur remainder untouched"],
+   "say": "The gain is only about zero point zero one, in floating point. One ring has to hold across a whole box, where the roots spread from depth zero point zero two three to zero point one six six. The angles carry no information. And the Schur remainder, which comes from box corners, is untouched."},
+  {"h": "Plan",
+   "pts": ["1. Probe + verify d = 43, 42, 41: about 1 CPU h each", "d = 41: float 0.9976 vs pass line ≈ 0.999 → predicted pass [C]", "2. Finer ladder of rings: up to about 0.003 [C]", "3. Merge into the coupled bound: 0.985 at d = 41 [N]"],
+   "say": "The plan. First, probe and verify degrees forty-three down to forty-one, about one CPU hour each. Forty-one sits at zero point nine nine seven six in floats, against a pass line near zero point nine nine nine, so it should pass; but that line comes from only two calibration points. Second, a finer ladder of rings, worth up to zero point zero zero three. Third, merge confinement into the coupled bound."}
+ ]
+}

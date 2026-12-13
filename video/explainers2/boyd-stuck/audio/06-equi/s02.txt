@@ -1,0 +1,1 @@
+At the top point, the EM equals 4 condition depends only on the frequency 4 Vial sum of the outer root angles. At degree 41, it must be at most 10.36. The current cyclotomic LP gives 10.54. So, the outer roots must be spread evenly at the resolution of a quarter turn.

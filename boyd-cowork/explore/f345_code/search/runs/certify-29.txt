@@ -1,0 +1,1 @@
+{"mode": "boyd", "n": 29, "G": null, "survivors": 282273, "in_disc": 282265, "family_factors": [], "other_factors": 2, "other_factors_all_certified_outside": true, "generated_cyclotomic_family_products_a1_ge_0": 282265, "in_disc_equals_generated": true, "generated_all_found_by_search": true}

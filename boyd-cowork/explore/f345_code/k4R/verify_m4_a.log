@@ -1,0 +1,16 @@
+certs_m4_d33.json 0 n 1 sig -1 x0 0.3826 PROVED 28883 56s
+certs_m4_d33.json 1 n 1 sig -1 x0 0.3774 PROVED 29371 47s
+certs_m4_d33.json 2 n 1 sig -1 x0 0.3560 PROVED 34425 56s
+certs_m4_d33.json 3 n 1 sig -1 x0 0.3450 PROVED 31611 54s
+certs_m4_d33.json 4 n 1 sig -1 x0 0.3300 PROVED 24881 40s
+certs_m4_d33.json 5 n 1 sig -1 x0 0.3100 PROVED 29081 45s
+certs_m4_d33.json 6 n 1 sig -1 x0 0.2800 PROVED 27251 49s
+certs_m4_d33.json 7 n 1 sig -1 x0 0.2500 PROVED 18345 55s
+certs_m4_d33.json 8 n 1 sig 1 x0 0.3826 PROVED 28883 38s
+certs_m4_d33.json 9 n 1 sig 1 x0 0.3774 PROVED 33279 46s
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\fresh prince\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\spawn.py", line 108, in spawn_main
+    source_process = _winapi.OpenProcess(
+                     ^^^^^^^^^^^^^^^^^^^^
+OSError: [WinError 87] The parameter is incorrect

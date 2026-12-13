@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="900" height="520" fill="#ffffff"/>
+  <!-- plot area: x from d=30 (px 90) to d=100 (px 850): 10.857 px per degree; y from 0.975 (px 440) to 1.040 (px 60): 5846 px per unit -->
+  <text x="450" y="28" text-anchor="middle" font-size="17" fill="#111">k = 5: worst condition value g_5 = (10 sinh x + rem + B_5)/5 against degree d</text>
+  <text x="450" y="48" text-anchor="middle" font-size="12" fill="#555">Boyd's bound holds at degree d if g_m &lt; 1 for every m &lt;= 5 (and every x). AI-only, unrefereed.</text>
+  <!-- grid -->
+  <g stroke="#e5e7eb" stroke-width="1">
+    <line x1="90" y1="440" x2="850" y2="440"/><line x1="90" y1="352" x2="850" y2="352"/>
+    <line x1="90" y1="264" x2="850" y2="264"/><line x1="90" y1="177" x2="850" y2="177"/>
+    <line x1="90" y1="89" x2="850" y2="89"/>
+  </g>
+  <!-- y axis labels: 0.975 440, 0.990 352, 1.005 264, 1.020 177, 1.035 89 -->
+  <g font-size="11" fill="#444" text-anchor="end">
+    <text x="84" y="444">0.975</text><text x="84" y="356">0.990</text><text x="84" y="268">1.005</text>
+    <text x="84" y="181">1.020</text><text x="84" y="93">1.035</text>
+  </g>
+  <!-- x axis: d = 30..100 every 10 -->
+  <line x1="90" y1="440" x2="850" y2="440" stroke="#111"/>
+  <line x1="90" y1="60" x2="90" y2="440" stroke="#111"/>
+  <g font-size="11" fill="#444" text-anchor="middle">
+    <text x="90" y="458">30</text><text x="199" y="458">40</text><text x="307" y="458">50</text>
+    <text x="416" y="458">60</text><text x="524" y="458">70</text><text x="633" y="458">80</text>
+    <text x="741" y="458">90</text><text x="850" y="458">100</text>
+  </g>
+  <text x="470" y="480" text-anchor="middle" font-size="12" fill="#111">degree d</text>
+  <text x="30" y="250" text-anchor="middle" font-size="12" fill="#111" transform="rotate(-90 30 250)">worst g_m over x</text>
+  <!-- cut line g = 1 : y = 440 - (1-0.975)*5846 = 293.9 -->
+  <line x1="90" y1="294" x2="850" y2="294" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="846" y="287" text-anchor="end" font-size="12" fill="#dc2626">cut: g = 1 (above: method fails)</text>
+  <!-- search wall: d <= 31 covered -->
+  <rect x="90" y="60" width="11" height="380" fill="#9ca3af" opacity="0.35"/>
+  <text x="104" y="74" font-size="11" fill="#374151">search covers d &lt;= 31</text>
+  <!-- proved band d >= 75 -->
+  <rect x="579" y="60" width="271" height="380" fill="#2563eb" opacity="0.07"/>
+  <text x="710" y="74" text-anchor="middle" font-size="12" fill="#2563eb">proved [P]: every d &gt;= 75 (Arb certificates)</text>
+  <!-- open gap -->
+  <text x="330" y="74" text-anchor="middle" font-size="12" fill="#dc2626">open: 32 &lt;= d &lt;= 74</text>
+  <!-- old float per-degree curve (sampled remainder, standard certs, explore.py) [N]:
+       d=41 1.0325 ; 50 1.0208 ; 60 1.0114 ; 70 1.0041 ; 80 0.9987 ; 90 0.9941
+       y = 440 - (v-0.975)*5846 -->
+  <polyline fill="none" stroke="#6b7280" stroke-width="2" points="210,104 307,173 416,228 524,270 633,302 741,329"/>
+  <g fill="#6b7280"><circle cx="210" cy="104" r="3"/><circle cx="307" cy="173" r="3"/><circle cx="416" cy="228" r="3"/><circle cx="524" cy="270" r="3"/><circle cx="633" cy="302" r="3"/><circle cx="741" cy="329" r="3"/></g>
+  <text x="214" y="98" font-size="11" fill="#4b5563">[N] standard certificates, 3-5 design points</text>
+  <!-- precision per-degree certificates, f3_where.py point maxima [N]:
+       72 0.9957 ; 73 0.9951 ; 74 0.9946 ; 75 0.9942 ; 77 0.9938 ; 80 0.9927 -->
+  <polyline fill="none" stroke="#2563eb" stroke-width="2" points="546,319 557,323 568,325 579,328 600,330 633,337"/>
+  <g fill="#2563eb"><circle cx="546" cy="319" r="3"/><circle cx="557" cy="323" r="3"/><circle cx="568" cy="325" r="3"/><circle cx="579" cy="328" r="3"/><circle cx="600" cy="330" r="3"/><circle cx="633" cy="337" r="3"/></g>
+  <text x="640" y="352" font-size="11" fill="#2563eb">[N] fine designs (5-8 points) used by fork 3</text>
+  <!-- ideal-LP law, GAP-PATTERN [N]: g5 = 1 at 66.9 ; g5(65) = 1.0012 ; g5(74) ~ 0.9958 (top) / 0.9971 (x/top .93) -->
+  <polyline fill="none" stroke="#111" stroke-width="1.5" stroke-dasharray="2 3" points="470,287 491,294 568,311"/>
+  <g fill="#111"><circle cx="470" cy="287" r="3"/><circle cx="491" cy="294" r="3.5"/></g>
+  <text x="640" y="250" font-size="11" fill="#111">[N] ideal per-x LP (GAP-PATTERN):</text>
+  <text x="640" y="264" font-size="11" fill="#111">method limit d* = 66.9 (about 67-69)</text>
+  <!-- m = 4 wall at d about 47.5 -->
+  <line x1="280" y1="60" x2="280" y2="440" stroke="#111" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="284" y="410" font-size="11" fill="#111">m = 4 wall, d about 47.5 [N]</text>
+  <text x="284" y="424" font-size="11" fill="#111">(g_4 = 1 there; top-only tools stop here)</text>
+  <!-- confinement point at d=60 (f9): 1.0046 base -> 0.9949 confined -->
+  <g><circle cx="416" cy="267" r="3.5" fill="#fff" stroke="#111"/><circle cx="416" cy="324" r="3.5" fill="#111"/>
+  <line x1="416" y1="271" x2="416" y2="320" stroke="#111" stroke-width="1"/>
+  <text x="410" y="318" text-anchor="end" font-size="11" fill="#111">d = 60: confinement 1.0046 to 0.9949 [N]</text></g>
+  <!-- probes status markers -->
+  <text x="640" y="366" font-size="10" fill="#2563eb">d = 73, 74: rigorous probes pass, certificates unverified</text>
+</svg>

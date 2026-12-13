@@ -1,0 +1,1 @@
+75 is a campaign position, not a wall. The work went top-down at about three hours per degree. But the float margin shrinks by about five ten-thousandths per degree, while the rigorous check loses about half a percent at the corners of its X cells. A three times finer grid passed 75 to 80, going lower needs finer or adaptive cells.

@@ -1,0 +1,1 @@
+To the plan, all projections. First, make the coupled Verblonsky LP at M=K rigorous. It might bring K=4 down to about 32 to 36, and K=5 to about 48. Second A, similar bound for M below K for each step down the staircase. Third, lower Lambda 1 itself, which helps every K. More keys or more search CPU are not worth it.

@@ -1,0 +1,1 @@
+--- 2026-12-12 21:11 fork 3 STOPPED (owner: no more number crunching). State: d=74 f3P_p480 Arb-verify 4/79 proved (probe PROOF OK 'all' 19:16); d=73 probe PROOF OK 'all' 19:56, 0/80 verified; d=72 probe INCOMPLETE (time limit, 37 B&B calls, no stuck cell), 0/80 verified. Proved for k=5 by fork 3: 75..80 (Arb-only). ---

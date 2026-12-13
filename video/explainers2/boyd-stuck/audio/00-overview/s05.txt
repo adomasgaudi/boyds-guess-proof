@@ -1,0 +1,2 @@
+The plan. For K=4, couple the inside routes and the outside moments through Verblonsky parameters, and add non-cyclotomic keys. In floating point, the hardest condition then drops to about 0.98 at degrees 32 to 41. That is not proved yet, and at 32 to 36 the next condition, aim=3, becomes the binding one. For K=5, the pipeline should reach about 67, below that we need a new idea.
+Theoretical distribution theorems gave little or nothing.

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="900" height="520" fill="#ffffff"/>
+  <text x="450" y="28" text-anchor="middle" font-size="17" font-weight="600" fill="#111827">k = 4, top condition m = 4: ideal float value of sig S_4 / 4 bound vs degree d (need &lt; 1)</text>
+  <text x="450" y="46" text-anchor="middle" font-size="12" fill="#6b7280">max over sig and x in {1, 0.96, 0.92} x_top; ideal per-x LP, no rationalisation [N]; AI-only, unrefereed</text>
+  <!-- proved band -->
+  <rect x="504.6" y="60" width="148.1" height="380" fill="#dbeafe" opacity="0.6"/>
+  <text x="578.6" y="76" text-anchor="middle" font-size="11" fill="#2563eb">[P] 44..48 via confinement</text>
+  <rect x="652.7" y="60" width="207.3" height="380" fill="#f3f4f6"/>
+  <text x="756" y="76" text-anchor="middle" font-size="11" fill="#6b7280">[P] d &gt;= 49 (fork 7 and earlier)</text>
+  <!-- axes -->
+  <line x1="90" y1="440" x2="860" y2="440" stroke="#374151"/>
+  <line x1="90" y1="60" x2="90" y2="440" stroke="#374151"/>
+  <g font-size="11" fill="#374151" text-anchor="end">
+    <text x="84" y="444">0.975</text><text x="84" y="389.7">0.980</text><text x="84" y="335.4">0.985</text><text x="84" y="281.1">0.990</text>
+    <text x="84" y="226.9">0.995</text><text x="84" y="172.6">1.000</text><text x="84" y="118.3">1.005</text><text x="84" y="64">1.010</text>
+  </g>
+  <g stroke="#e5e7eb"><line x1="90" y1="385.7" x2="860" y2="385.7"/><line x1="90" y1="331.4" x2="860" y2="331.4"/><line x1="90" y1="277.1" x2="860" y2="277.1"/><line x1="90" y1="222.9" x2="860" y2="222.9"/><line x1="90" y1="114.3" x2="860" y2="114.3"/></g>
+  <g font-size="11" fill="#374151" text-anchor="middle">
+    <text x="90" y="458">30</text><text x="149.2" y="458">32</text><text x="267.7" y="458">36</text><text x="386.2" y="458">40</text>
+    <text x="504.6" y="458">44</text><text x="563.8" y="458">46</text><text x="623.1" y="458">48</text><text x="682.3" y="458">50</text><text x="741.5" y="458">52</text><text x="800.8" y="458">54</text>
+  </g>
+  <text x="475" y="478" text-anchor="middle" font-size="12" fill="#374151">degree d</text>
+  <!-- cut lines -->
+  <line x1="90" y1="168.6" x2="860" y2="168.6" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="96" y="162" font-size="11" fill="#dc2626">1 = the integer bound |S_4|/4 &gt;= 1 (must stay below)</text>
+  <line x1="90" y1="179.4" x2="860" y2="179.4" stroke="#dc2626" stroke-width="1" stroke-dasharray="5 4"/>
+  <text x="96" y="194" font-size="11" fill="#dc2626">0.999: empirical pass line (see md)</text>
+  <!-- base -->
+  <polyline fill="none" stroke="#6b7280" stroke-width="2" points="415.8,91.5 504.6,130.6 563.8,153.4 593.5,163.1 652.7,182.6 771.2,216.2"/>
+  <g fill="#6b7280"><circle cx="415.8" cy="91.5" r="3.5"/><circle cx="504.6" cy="130.6" r="3.5"/><circle cx="563.8" cy="153.4" r="3.5"/><circle cx="593.5" cy="163.1" r="3.5"/><circle cx="652.7" cy="182.6" r="3.5"/><circle cx="771.2" cy="216.2" r="3.5"/></g>
+  <text x="300" y="96" font-size="11" fill="#6b7280">standard lemma (base)</text>
+  <!-- confined -->
+  <polyline fill="none" stroke="#2563eb" stroke-width="2" points="415.8,194.4 504.6,227.2 563.8,247.8 593.5,257.6 652.7,275.0 771.2,314.1"/>
+  <g fill="#2563eb"><circle cx="415.8" cy="194.4" r="3.5"/><circle cx="504.6" cy="227.2" r="3.5"/><circle cx="563.8" cy="247.8" r="3.5"/><circle cx="593.5" cy="257.6" r="3.5"/><circle cx="652.7" cy="275.0" r="3.5"/><circle cx="771.2" cy="314.1" r="3.5"/></g>
+  <text x="240" y="222" font-size="11" fill="#2563eb">with one sampled annulus</text>
+  <text x="240" y="236" font-size="11" fill="#2563eb">(gain about 0.009-0.010)</text>
+  <!-- coupled -->
+  <polyline fill="none" stroke="#111827" stroke-width="1.5" stroke-dasharray="4 3" points="149.2,256.5 267.7,306.5 415.8,353.1"/>
+  <g fill="#111827"><circle cx="149.2" cy="256.5" r="3"/><circle cx="267.7" cy="306.5" r="3"/><circle cx="415.8" cy="353.1" r="3"/></g>
+  <rect x="411.8" y="327.4" width="8" height="8" fill="none" stroke="#111827" stroke-width="1.5"/>
+  <text x="160" y="380" font-size="11" fill="#111827">K4-OPUC coupled bound [N]: dots at g = 0 (d = 32, 36, 41),</text>
+  <text x="160" y="394" font-size="11" fill="#111827">square = finite cover of the whole g-cube at d = 41 (0.9850)</text>
+  <!-- untested -->
+  <text x="415.8" y="128" text-anchor="middle" font-size="11" fill="#dc2626">d = 41: probe killed,</text>
+  <text x="415.8" y="141" text-anchor="middle" font-size="11" fill="#dc2626">no verdict</text>
+</svg>

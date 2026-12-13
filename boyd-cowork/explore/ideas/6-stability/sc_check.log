@@ -1,0 +1,12 @@
+theta^(3/2) = 1.524702579929852
+x^3+x^2-1              d= 3 k= 1  house^d=1.52470  detH=1  Res(P,P*)=1  #ev+=1 #ev-=2  min|ev|=0.414  leading minors [0, -1, 1]
+x^6+x^4-1              d= 6 k= 2  house^d=1.52470  detH=1  Res(P,P*)=1  #ev+=2 #ev-=4  min|ev|=0.414  leading minors [0, 0, 0, 1, -1, 1]
+x^9+x^6-1              d= 9 k= 3  house^d=1.52470  detH=1  Res(P,P*)=1  #ev+=3 #ev-=6  min|ev|=0.414  leading minors [0, 0, 0, 0, 0, -1, 1, -1, 1]
+x^12+x^8-1             d=12 k= 4  house^d=1.52470  detH=1  Res(P,P*)=1  #ev+=4 #ev-=8  min|ev|=0.414  leading minors [0, 0, 0, 0, 0, 0, 0, 1, -1, 1, -1, 1]
+x^15+x^10-1            d=15 k= 5  house^d=1.52470  detH=1  Res(P,P*)=1  #ev+=5 #ev-=10  min|ev|=0.414  leading minors [0, 0, 0, 0, 0, 0, 0, 0, 0, -1, 1, -1]
+x^18+x^12-1            d=18 k= 6  house^d=1.52470  detH=1  Res(P,P*)=1  #ev+=6 #ev-=12  min|ev|=0.414  leading minors [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+x^3-x-1                d= 3 k= 2  house^d=2.32472  detH=-1  Res(P,P*)=-1  #ev+=2 #ev-=1  min|ev|=0.414  leading minors [0, -1, -1]
+x^5+x^4+x-1            d= 5 k= 3  house^d=4.37921  detH=64  Res(P,P*)=64  #ev+=3 #ev-=2  min|ev|=1.24  leading minors [0, -4, 0, 16, 64]
+x^7+x^2+1              d= 7 k= 4  house^d=2.26278  detH=0  Res(P,P*)=0  #ev+=4 #ev-=3  min|ev|=3.47e-16  leading minors [0, 0, 0, 1, -1, 0, 0]
+x^4-x-1                d= 4 k= 1  house^d=2.22074  detH=-1  Res(P,P*)=-1  #ev+=1 #ev-=3  min|ev|=0.382  leading minors [0, -1, 1, -1]
+rnd12                  d=12 k= 8  house^d=15.17290  detH=845  Res(P,P*)=845  #ev+=8 #ev-=4  min|ev|=0.501  leading minors [0, -1, 3, 7, 16, 16, 0, 0, 0, 81, 351, 845]

@@ -1,0 +1,313 @@
+GodelMonodromy.BoydTeam.T7.K3S04.Part00 done 113s 02:11 
+GodelMonodromy.BoydTeam.T7.K3S04.Part01 done 122s 02:13 
+GodelMonodromy.BoydTeam.T7.K3S04.Part02 done 136s 02:15 
+GodelMonodromy.BoydTeam.T7.K3S04.Part03 done 149s 02:17 
+GodelMonodromy.BoydTeam.T7.K3S04.Part04 done 197s 02:21 
+GodelMonodromy.BoydTeam.T7.K3S04.Part05 done 269s 02:25 
+GodelMonodromy.BoydTeam.T7.K3S04.Part06 done 259s 02:30 
+GodelMonodromy.BoydTeam.T7.K3S04.Part07 done 223s 02:33 
+GodelMonodromy.BoydTeam.T7.K3S04.Part08 done 212s 02:37 
+GodelMonodromy.BoydTeam.T7.K3S04.Part09 done 158s 02:39 
+info: GodelMonodromy/BoydTeam/T7/K3S04/All.lean:29:0: 'BoydTeam.T7.K3S04.all_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (18361 jobs).
+GodelMonodromy.BoydTeam.T7.K3S04.All done 38s 02:40 
+info: GodelMonodromy/BoydTeam/T7/K3S04/All.lean:29:0: 'BoydTeam.T7.K3S04.all_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18364/18365] Built GodelMonodromy.BoydTeam.T7.K3S04.Acc (25s)
+warning: GodelMonodromy/BoydTeam/T7/K3S04/Acc.lean:32:19: Unused tactic linter: `<;>` can be replaced with `;`.
+
+--
+info: GodelMonodromy/BoydTeam/T7/K3S04/Acc.lean:51:0: 'BoydTeam.T7.K3S04.stage_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18365/18365] Ran GodelMonodromy.BoydTeam.T7.K3S04.Acc:irArts
+Build completed successfully (18365 jobs).
+GodelMonodromy.BoydTeam.T7.K3S04.Acc done 47s 02:41 
+GodelMonodromy.BoydTeam.T7.K3S05.Part00 done 111s 02:43 
+GodelMonodromy.BoydTeam.T7.K3S05.Part01 done 125s 02:45 
+GodelMonodromy.BoydTeam.T7.K3S05.Part02 done 137s 02:47 
+GodelMonodromy.BoydTeam.T7.K3S05.Part03 done 152s 02:50 
+GodelMonodromy.BoydTeam.T7.K3S05.Part04 done 209s 02:53 
+GodelMonodromy.BoydTeam.T7.K3S05.Part05 done 254s 02:57 
+GodelMonodromy.BoydTeam.T7.K3S05.Part06 done 237s 03:01 
+GodelMonodromy.BoydTeam.T7.K3S05.Part07 done 202s 03:05 
+GodelMonodromy.BoydTeam.T7.K3S05.Part08 done 182s 03:08 
+GodelMonodromy.BoydTeam.T7.K3S05.Part09 done 124s 03:10 
+info: GodelMonodromy/BoydTeam/T7/K3S05/All.lean:29:0: 'BoydTeam.T7.K3S05.all_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (18361 jobs).
+GodelMonodromy.BoydTeam.T7.K3S05.All done 41s 03:11 
+info: GodelMonodromy/BoydTeam/T7/K3S05/All.lean:29:0: 'BoydTeam.T7.K3S05.all_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18364/18365] Built GodelMonodromy.BoydTeam.T7.K3S05.Acc (26s)
+warning: GodelMonodromy/BoydTeam/T7/K3S05/Acc.lean:32:19: Unused tactic linter: `<;>` can be replaced with `;`.
+
+--
+info: GodelMonodromy/BoydTeam/T7/K3S05/Acc.lean:51:0: 'BoydTeam.T7.K3S05.stage_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18365/18365] Ran GodelMonodromy.BoydTeam.T7.K3S05.Acc:irArts
+Build completed successfully (18365 jobs).
+GodelMonodromy.BoydTeam.T7.K3S05.Acc done 49s 03:11 
+GodelMonodromy.BoydTeam.T7.K3S06.Part00 done 107s 03:13 
+GodelMonodromy.BoydTeam.T7.K3S06.Part01 done 126s 03:15 
+GodelMonodromy.BoydTeam.T7.K3S06.Part02 done 124s 03:17 
+GodelMonodromy.BoydTeam.T7.K3S06.Part03 done 137s 03:20 
+GodelMonodromy.BoydTeam.T7.K3S06.Part04 done 200s 03:23 
+GodelMonodromy.BoydTeam.T7.K3S06.Part05 done 227s 03:27 
+GodelMonodromy.BoydTeam.T7.K3S06.Part06 done 182s 03:30 
+GodelMonodromy.BoydTeam.T7.K3S06.Part07 done 164s 03:33 
+GodelMonodromy.BoydTeam.T7.K3S06.Part08 done 147s 03:35 
+GodelMonodromy.BoydTeam.T7.K3S06.Part09 done 80s 03:36 
+info: GodelMonodromy/BoydTeam/T7/K3S06/All.lean:29:0: 'BoydTeam.T7.K3S06.all_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (18361 jobs).
+GodelMonodromy.BoydTeam.T7.K3S06.All done 41s 03:37 
+info: GodelMonodromy/BoydTeam/T7/K3S06/All.lean:29:0: 'BoydTeam.T7.K3S06.all_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18364/18365] Built GodelMonodromy.BoydTeam.T7.K3S06.Acc (27s)
+warning: GodelMonodromy/BoydTeam/T7/K3S06/Acc.lean:32:19: Unused tactic linter: `<;>` can be replaced with `;`.
+
+--
+info: GodelMonodromy/BoydTeam/T7/K3S06/Acc.lean:51:0: 'BoydTeam.T7.K3S06.stage_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18365/18365] Ran GodelMonodromy.BoydTeam.T7.K3S06.Acc:irArts
+Build completed successfully (18365 jobs).
+GodelMonodromy.BoydTeam.T7.K3S06.Acc done 51s 03:38 
+GodelMonodromy.BoydTeam.T7.K3S07.Part00 done 108s 03:40 
+GodelMonodromy.BoydTeam.T7.K3S07.Part01 done 123s 03:42 
+GodelMonodromy.BoydTeam.T7.K3S07.Part02 done 123s 03:44 
+GodelMonodromy.BoydTeam.T7.K3S07.Part03 done 137s 03:46 
+GodelMonodromy.BoydTeam.T7.K3S07.Part04 done 183s 03:49 
+GodelMonodromy.BoydTeam.T7.K3S07.Part05 done 211s 03:53 
+GodelMonodromy.BoydTeam.T7.K3S07.Part06 done 170s 03:56 
+GodelMonodromy.BoydTeam.T7.K3S07.Part07 done 146s 03:58 
+GodelMonodromy.BoydTeam.T7.K3S07.Part08 done 134s 04:00 
+GodelMonodromy.BoydTeam.T7.K3S07.Part09 done 75s 04:02 
+info: GodelMonodromy/BoydTeam/T7/K3S07/All.lean:29:0: 'BoydTeam.T7.K3S07.all_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (18361 jobs).
+GodelMonodromy.BoydTeam.T7.K3S07.All done 37s 04:02 
+info: GodelMonodromy/BoydTeam/T7/K3S07/All.lean:29:0: 'BoydTeam.T7.K3S07.all_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18364/18365] Built GodelMonodromy.BoydTeam.T7.K3S07.Acc (26s)
+warning: GodelMonodromy/BoydTeam/T7/K3S07/Acc.lean:32:19: Unused tactic linter: `<;>` can be replaced with `;`.
+
+--
+info: GodelMonodromy/BoydTeam/T7/K3S07/Acc.lean:51:0: 'BoydTeam.T7.K3S07.stage_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18365/18365] Ran GodelMonodromy.BoydTeam.T7.K3S07.Acc:irArts
+Build completed successfully (18365 jobs).
+GodelMonodromy.BoydTeam.T7.K3S07.Acc done 52s 04:03 
+GodelMonodromy.BoydTeam.T7.K3S08.Part00 done 101s 04:05 
+GodelMonodromy.BoydTeam.T7.K3S08.Part01 done 113s 04:07 
+GodelMonodromy.BoydTeam.T7.K3S08.Part02 done 113s 04:09 
+GodelMonodromy.BoydTeam.T7.K3S08.Part03 done 134s 04:11 
+GodelMonodromy.BoydTeam.T7.K3S08.Part04 done 176s 04:14 
+GodelMonodromy.BoydTeam.T7.K3S08.Part05 done 184s 04:17 
+GodelMonodromy.BoydTeam.T7.K3S08.Part06 done 149s 04:19 
+GodelMonodromy.BoydTeam.T7.K3S08.Part07 done 126s 04:21 
+GodelMonodromy.BoydTeam.T7.K3S08.Part08 done 118s 04:23 
+GodelMonodromy.BoydTeam.T7.K3S08.Part09 done 61s 04:24 
+info: GodelMonodromy/BoydTeam/T7/K3S08/All.lean:29:0: 'BoydTeam.T7.K3S08.all_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (18361 jobs).
+GodelMonodromy.BoydTeam.T7.K3S08.All done 35s 04:25 
+info: GodelMonodromy/BoydTeam/T7/K3S08/All.lean:29:0: 'BoydTeam.T7.K3S08.all_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18364/18365] Built GodelMonodromy.BoydTeam.T7.K3S08.Acc (23s)
+warning: GodelMonodromy/BoydTeam/T7/K3S08/Acc.lean:32:19: Unused tactic linter: `<;>` can be replaced with `;`.
+
+--
+info: GodelMonodromy/BoydTeam/T7/K3S08/Acc.lean:51:0: 'BoydTeam.T7.K3S08.stage_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18365/18365] Ran GodelMonodromy.BoydTeam.T7.K3S08.Acc:irArts
+Build completed successfully (18365 jobs).
+GodelMonodromy.BoydTeam.T7.K3S08.Acc done 46s 04:26 
+GodelMonodromy.BoydTeam.T7.K3S09.Part00 done 103s 04:28 
+GodelMonodromy.BoydTeam.T7.K3S09.Part01 done 117s 04:29 
+GodelMonodromy.BoydTeam.T7.K3S09.Part02 done 114s 04:31 
+GodelMonodromy.BoydTeam.T7.K3S09.Part03 done 128s 04:34 
+GodelMonodromy.BoydTeam.T7.K3S09.Part04 done 179s 04:37 
+GodelMonodromy.BoydTeam.T7.K3S09.Part05 done 161s 04:39 
+GodelMonodromy.BoydTeam.T7.K3S09.Part06 done 138s 04:42 
+GodelMonodromy.BoydTeam.T7.K3S09.Part07 done 118s 04:44 
+GodelMonodromy.BoydTeam.T7.K3S09.Part08 done 91s 04:45 
+GodelMonodromy.BoydTeam.T7.K3S09.Part09 done 42s 04:46 
+info: GodelMonodromy/BoydTeam/T7/K3S09/All.lean:29:0: 'BoydTeam.T7.K3S09.all_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (18361 jobs).
+GodelMonodromy.BoydTeam.T7.K3S09.All done 32s 04:46 
+info: GodelMonodromy/BoydTeam/T7/K3S09/All.lean:29:0: 'BoydTeam.T7.K3S09.all_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18364/18365] Built GodelMonodromy.BoydTeam.T7.K3S09.Acc (23s)
+warning: GodelMonodromy/BoydTeam/T7/K3S09/Acc.lean:32:19: Unused tactic linter: `<;>` can be replaced with `;`.
+
+--
+info: GodelMonodromy/BoydTeam/T7/K3S09/Acc.lean:51:0: 'BoydTeam.T7.K3S09.stage_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18365/18365] Ran GodelMonodromy.BoydTeam.T7.K3S09.Acc:irArts
+Build completed successfully (18365 jobs).
+GodelMonodromy.BoydTeam.T7.K3S09.Acc done 43s 04:47 
+GodelMonodromy.BoydTeam.T7.K3S11.Part00 done 81s 04:48 
+GodelMonodromy.BoydTeam.T7.K3S11.Part01 done 74s 04:50 
+GodelMonodromy.BoydTeam.T7.K3S11.Part02 done 108s 04:51 
+GodelMonodromy.BoydTeam.T7.K3S11.Part03 done 103s 04:53 
+GodelMonodromy.BoydTeam.T7.K3S11.Part04 done 113s 04:55 
+GodelMonodromy.BoydTeam.T7.K3S11.Part05 done 120s 04:57 
+GodelMonodromy.BoydTeam.T7.K3S11.Part06 done 127s 04:59 
+GodelMonodromy.BoydTeam.T7.K3S11.Part07 done 150s 05:02 
+GodelMonodromy.BoydTeam.T7.K3S11.Part08 done 140s 05:04 
+GodelMonodromy.BoydTeam.T7.K3S11.Part09 done 120s 05:06 
+GodelMonodromy.BoydTeam.T7.K3S11.Part10 done 105s 05:08 
+GodelMonodromy.BoydTeam.T7.K3S11.Part11 done 74s 05:09 
+GodelMonodromy.BoydTeam.T7.K3S11.Part12 done 78s 05:10 
+GodelMonodromy.BoydTeam.T7.K3S11.Part13 done 74s 05:12 
+GodelMonodromy.BoydTeam.T7.K3S11.Part14 done 107s 05:13 
+GodelMonodromy.BoydTeam.T7.K3S11.Part15 done 109s 05:15 
+GodelMonodromy.BoydTeam.T7.K3S11.Part16 done 116s 05:17 
+GodelMonodromy.BoydTeam.T7.K3S11.Part17 done 114s 05:19 
+GodelMonodromy.BoydTeam.T7.K3S11.Part18 done 118s 05:21 
+GodelMonodromy.BoydTeam.T7.K3S11.Part19 done 143s 05:23 
+GodelMonodromy.BoydTeam.T7.K3S11.Part20 done 139s 05:26 
+GodelMonodromy.BoydTeam.T7.K3S11.Part21 done 128s 05:28 
+GodelMonodromy.BoydTeam.T7.K3S11.Part22 done 103s 05:30 
+GodelMonodromy.BoydTeam.T7.K3S11.Part23 done 82s 05:31 
+GodelMonodromy.BoydTeam.T7.K3S11.Part24 done 78s 05:32 
+GodelMonodromy.BoydTeam.T7.K3S11.Part25 done 80s 05:34 
+GodelMonodromy.BoydTeam.T7.K3S11.Part26 done 118s 05:36 
+GodelMonodromy.BoydTeam.T7.K3S11.Part27 done 127s 05:38 
+GodelMonodromy.BoydTeam.T7.K3S11.Part28 done 132s 05:40 
+GodelMonodromy.BoydTeam.T7.K3S11.Part29 done 138s 05:42 
+GodelMonodromy.BoydTeam.T7.K3S11.Part30 done 139s 05:45 
+GodelMonodromy.BoydTeam.T7.K3S11.Part31 done 160s 05:47 
+GodelMonodromy.BoydTeam.T7.K3S11.Part32 done 155s 05:50 
+GodelMonodromy.BoydTeam.T7.K3S11.Part33 done 134s 05:52 
+GodelMonodromy.BoydTeam.T7.K3S11.Part34 done 119s 05:54 
+GodelMonodromy.BoydTeam.T7.K3S11.Part35 done 94s 05:56 
+GodelMonodromy.BoydTeam.T7.K3S11.Part36 done 46s 05:57 
+info: GodelMonodromy/BoydTeam/T7/K3S11/All.lean:56:0: 'BoydTeam.T7.K3S11.all_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (18415 jobs).
+GodelMonodromy.BoydTeam.T7.K3S11.All done 37s 05:57 
+info: GodelMonodromy/BoydTeam/T7/K3S11/All.lean:56:0: 'BoydTeam.T7.K3S11.all_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18418/18419] Built GodelMonodromy.BoydTeam.T7.K3S11.Acc (51s)
+info: GodelMonodromy/BoydTeam/T7/K3S11/Acc.lean:67:0: 'BoydTeam.T7.K3S11.stage_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18419/18419] Ran GodelMonodromy.BoydTeam.T7.K3S11.Acc:irArts
+Build completed successfully (18419 jobs).
+GodelMonodromy.BoydTeam.T7.K3S11.Acc done 75s 05:58 
+GodelMonodromy.BoydTeam.T7.K3S12.Part00 done 106s 06:00 
+GodelMonodromy.BoydTeam.T7.K3S12.Part01 done 99s 06:02 
+GodelMonodromy.BoydTeam.T7.K3S12.Part02 done 98s 06:03 
+GodelMonodromy.BoydTeam.T7.K3S12.Part03 done 104s 06:05 
+GodelMonodromy.BoydTeam.T7.K3S12.Part04 done 98s 06:07 
+GodelMonodromy.BoydTeam.T7.K3S12.Part05 done 88s 06:08 
+GodelMonodromy.BoydTeam.T7.K3S12.Part06 done 81s 06:10 
+GodelMonodromy.BoydTeam.T7.K3S12.Part07 done 72s 06:11 
+GodelMonodromy.BoydTeam.T7.K3S12.Part08 done 57s 06:12 
+GodelMonodromy.BoydTeam.T7.K3S12.Part09 done 95s 06:13 
+GodelMonodromy.BoydTeam.T7.K3S12.Part10 done 89s 06:15 
+GodelMonodromy.BoydTeam.T7.K3S12.Part11 done 88s 06:16 
+GodelMonodromy.BoydTeam.T7.K3S12.Part12 done 102s 06:18 
+GodelMonodromy.BoydTeam.T7.K3S12.Part13 done 92s 06:20 
+GodelMonodromy.BoydTeam.T7.K3S12.Part14 done 87s 06:21 
+GodelMonodromy.BoydTeam.T7.K3S12.Part15 done 77s 06:22 
+GodelMonodromy.BoydTeam.T7.K3S12.Part16 done 65s 06:24 
+GodelMonodromy.BoydTeam.T7.K3S12.Part17 done 63s 06:25 
+GodelMonodromy.BoydTeam.T7.K3S12.Part18 done 95s 06:26 
+GodelMonodromy.BoydTeam.T7.K3S12.Part19 done 91s 06:28 
+GodelMonodromy.BoydTeam.T7.K3S12.Part20 done 92s 06:29 
+GodelMonodromy.BoydTeam.T7.K3S12.Part21 done 100s 06:31 
+GodelMonodromy.BoydTeam.T7.K3S12.Part22 done 87s 06:32 
+GodelMonodromy.BoydTeam.T7.K3S12.Part23 done 80s 06:34 
+GodelMonodromy.BoydTeam.T7.K3S12.Part24 done 69s 06:35 
+GodelMonodromy.BoydTeam.T7.K3S12.Part25 done 59s 06:36 
+GodelMonodromy.BoydTeam.T7.K3S12.Part26 done 44s 06:37 
+info: GodelMonodromy/BoydTeam/T7/K3S12/All.lean:46:0: 'BoydTeam.T7.K3S12.all_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (18395 jobs).
+GodelMonodromy.BoydTeam.T7.K3S12.All done 31s 06:37 
+info: GodelMonodromy/BoydTeam/T7/K3S12/All.lean:46:0: 'BoydTeam.T7.K3S12.all_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18398/18399] Built GodelMonodromy.BoydTeam.T7.K3S12.Acc (58s)
+info: GodelMonodromy/BoydTeam/T7/K3S12/Acc.lean:67:0: 'BoydTeam.T7.K3S12.stage_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18399/18399] Ran GodelMonodromy.BoydTeam.T7.K3S12.Acc:irArts
+Build completed successfully (18399 jobs).
+GodelMonodromy.BoydTeam.T7.K3S12.Acc done 78s 06:38 
+GodelMonodromy.BoydTeam.T7.K3S13.Part00 done 71s 06:40 
+GodelMonodromy.BoydTeam.T7.K3S13.Part01 done 72s 06:41 
+GodelMonodromy.BoydTeam.T7.K3S13.Part02 done 82s 06:42 
+GodelMonodromy.BoydTeam.T7.K3S13.Part03 done 84s 06:44 
+GodelMonodromy.BoydTeam.T7.K3S13.Part04 done 85s 06:45 
+GodelMonodromy.BoydTeam.T7.K3S13.Part05 done 84s 06:46 
+GodelMonodromy.BoydTeam.T7.K3S13.Part06 done 76s 06:48 
+GodelMonodromy.BoydTeam.T7.K3S13.Part07 done 62s 06:49 
+GodelMonodromy.BoydTeam.T7.K3S13.Part08 done 54s 06:50 
+GodelMonodromy.BoydTeam.T7.K3S13.Part09 done 58s 06:51 
+GodelMonodromy.BoydTeam.T7.K3S13.Part10 done 76s 06:52 
+GodelMonodromy.BoydTeam.T7.K3S13.Part11 done 78s 06:53 
+GodelMonodromy.BoydTeam.T7.K3S13.Part12 done 88s 06:55 
+GodelMonodromy.BoydTeam.T7.K3S13.Part13 done 87s 06:56 
+GodelMonodromy.BoydTeam.T7.K3S13.Part14 done 89s 06:58 
+GodelMonodromy.BoydTeam.T7.K3S13.Part15 done 84s 06:59 
+GodelMonodromy.BoydTeam.T7.K3S13.Part16 done 71s 07:00 
+GodelMonodromy.BoydTeam.T7.K3S13.Part17 done 59s 07:01 
+GodelMonodromy.BoydTeam.T7.K3S13.Part18 done 58s 07:02 
+GodelMonodromy.BoydTeam.T7.K3S13.Part19 done 74s 07:03 
+GodelMonodromy.BoydTeam.T7.K3S13.Part20 done 74s 07:05 
+GodelMonodromy.BoydTeam.T7.K3S13.Part21 done 88s 07:06 
+GodelMonodromy.BoydTeam.T7.K3S13.Part22 done 91s 07:08 
+GodelMonodromy.BoydTeam.T7.K3S13.Part23 done 89s 07:09 
+GodelMonodromy.BoydTeam.T7.K3S13.Part24 done 86s 07:11 
+GodelMonodromy.BoydTeam.T7.K3S13.Part25 done 74s 07:12 
+GodelMonodromy.BoydTeam.T7.K3S13.Part26 done 61s 07:13 
+GodelMonodromy.BoydTeam.T7.K3S13.Part27 done 57s 07:14 
+GodelMonodromy.BoydTeam.T7.K3S13.Part28 done 35s 07:14 
+info: GodelMonodromy/BoydTeam/T7/K3S13/All.lean:48:0: 'BoydTeam.T7.K3S13.all_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (18399 jobs).
+GodelMonodromy.BoydTeam.T7.K3S13.All done 33s 07:15 
+info: GodelMonodromy/BoydTeam/T7/K3S13/All.lean:48:0: 'BoydTeam.T7.K3S13.all_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18402/18403] Built GodelMonodromy.BoydTeam.T7.K3S13.Acc (47s)
+info: GodelMonodromy/BoydTeam/T7/K3S13/Acc.lean:67:0: 'BoydTeam.T7.K3S13.stage_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18403/18403] Ran GodelMonodromy.BoydTeam.T7.K3S13.Acc:irArts
+Build completed successfully (18403 jobs).
+GodelMonodromy.BoydTeam.T7.K3S13.Acc done 67s 07:16 
+GodelMonodromy.BoydTeam.T7.K3S14.Part00 done 75s 07:17 
+GodelMonodromy.BoydTeam.T7.K3S14.Part01 done 71s 07:19 
+GodelMonodromy.BoydTeam.T7.K3S14.Part02 done 74s 07:20 
+GodelMonodromy.BoydTeam.T7.K3S14.Part03 done 81s 07:21 
+GodelMonodromy.BoydTeam.T7.K3S14.Part04 done 76s 07:22 
+GodelMonodromy.BoydTeam.T7.K3S14.Part05 done 62s 07:23 
+GodelMonodromy.BoydTeam.T7.K3S14.Part06 done 67s 07:25 
+GodelMonodromy.BoydTeam.T7.K3S14.Part07 done 77s 07:26 
+GodelMonodromy.BoydTeam.T7.K3S14.Part08 done 64s 07:27 
+GodelMonodromy.BoydTeam.T7.K3S14.Part09 done 81s 07:28 
+GodelMonodromy.BoydTeam.T7.K3S14.Part10 done 77s 07:30 
+GodelMonodromy.BoydTeam.T7.K3S14.Part11 done 65s 07:31 
+GodelMonodromy.BoydTeam.T7.K3S14.Part12 done 62s 07:32 
+GodelMonodromy.BoydTeam.T7.K3S14.Part13 done 75s 07:33 
+GodelMonodromy.BoydTeam.T7.K3S14.Part14 done 66s 07:34 
+GodelMonodromy.BoydTeam.T7.K3S14.Part15 done 81s 07:35 
+GodelMonodromy.BoydTeam.T7.K3S14.Part16 done 80s 07:37 
+GodelMonodromy.BoydTeam.T7.K3S14.Part17 done 66s 07:38 
+GodelMonodromy.BoydTeam.T7.K3S14.Part18 done 50s 07:39 
+info: GodelMonodromy/BoydTeam/T7/K3S14/All.lean:38:0: 'BoydTeam.T7.K3S14.all_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (18379 jobs).
+GodelMonodromy.BoydTeam.T7.K3S14.All done 31s 07:39 
+info: GodelMonodromy/BoydTeam/T7/K3S14/All.lean:38:0: 'BoydTeam.T7.K3S14.all_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18382/18383] Built GodelMonodromy.BoydTeam.T7.K3S14.Acc (48s)
+info: GodelMonodromy/BoydTeam/T7/K3S14/Acc.lean:67:0: 'BoydTeam.T7.K3S14.stage_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18383/18383] Ran GodelMonodromy.BoydTeam.T7.K3S14.Acc:irArts
+Build completed successfully (18383 jobs).
+GodelMonodromy.BoydTeam.T7.K3S14.Acc done 67s 07:40 
+GodelMonodromy.BoydTeam.T7.K3S15.Part00 done 73s 07:42 
+GodelMonodromy.BoydTeam.T7.K3S15.Part01 done 79s 07:43 
+GodelMonodromy.BoydTeam.T7.K3S15.Part02 done 82s 07:44 
+GodelMonodromy.BoydTeam.T7.K3S15.Part03 done 71s 07:46 
+GodelMonodromy.BoydTeam.T7.K3S15.Part04 done 72s 07:47 
+GodelMonodromy.BoydTeam.T7.K3S15.Part05 done 84s 07:48 
+GodelMonodromy.BoydTeam.T7.K3S15.Part06 done 75s 07:49 
+GodelMonodromy.BoydTeam.T7.K3S15.Part07 done 77s 07:51 
+GodelMonodromy.BoydTeam.T7.K3S15.Part08 done 80s 07:52 
+GodelMonodromy.BoydTeam.T7.K3S15.Part09 done 98s 07:54 
+GodelMonodromy.BoydTeam.T7.K3S15.Part10 done 90s 07:55 
+GodelMonodromy.BoydTeam.T7.K3S15.Part11 done 102s 07:57 
+GodelMonodromy.BoydTeam.T7.K3S15.Part12 done 106s 07:59 
+GodelMonodromy.BoydTeam.T7.K3S15.Part13 done 114s 08:01 
+GodelMonodromy.BoydTeam.T7.K3S15.Part14 done 121s 08:03 
+GodelMonodromy.BoydTeam.T7.K3S15.Part15 done 123s 08:05 
+GodelMonodromy.BoydTeam.T7.K3S15.Part16 done 139s 08:07 
+GodelMonodromy.BoydTeam.T7.K3S15.Part17 done 125s 08:09 
+GodelMonodromy.BoydTeam.T7.K3S15.Part18 done 125s 08:11 
+GodelMonodromy.BoydTeam.T7.K3S15.Part19 done 121s 08:13 
+GodelMonodromy.BoydTeam.T7.K3S15.Part20 done 134s 08:16 
+GodelMonodromy.BoydTeam.T7.K3S15.Part21 done 119s 08:18 
+GodelMonodromy.BoydTeam.T7.K3S15.Part22 done 73s 08:19 
+info: GodelMonodromy/BoydTeam/T7/K3S15/All.lean:42:0: 'BoydTeam.T7.K3S15.all_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (18387 jobs).
+GodelMonodromy.BoydTeam.T7.K3S15.All done 66s 08:20 
+info: GodelMonodromy/BoydTeam/T7/K3S15/All.lean:42:0: 'BoydTeam.T7.K3S15.all_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18390/18391] Built GodelMonodromy.BoydTeam.T7.K3S15.Acc (116s)
+info: GodelMonodromy/BoydTeam/T7/K3S15/Acc.lean:91:0: 'BoydTeam.T7.K3S15.stage_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18391/18391] Ran GodelMonodromy.BoydTeam.T7.K3S15.Acc:irArts
+Build completed successfully (18391 jobs).
+GodelMonodromy.BoydTeam.T7.K3S15.Acc done 158s 08:23 
+ALLDONE

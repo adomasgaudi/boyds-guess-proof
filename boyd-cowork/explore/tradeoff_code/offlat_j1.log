@@ -1,0 +1,31 @@
+m= 1: 1 prefixes; least off-lattice bound 1.332922; below 1.3793: 1
+      1.332922  a=(1,)  (class bound of a: 1.280776)
+m= 2: 2 prefixes; least off-lattice bound 1.356014; below 1.3793: 2
+      1.356014  a=(1, 1)  (class bound of a: 1.324718)
+      1.356014  a=(1, 0)  (class bound of a: 1.324718)
+m= 3: 2 prefixes; least off-lattice bound 1.368910; below 1.3793: 2
+      1.368910  a=(1, 1, 1)  (class bound of a: 1.324718)
+      1.368910  a=(1, 0, 0)  (class bound of a: 1.324718)
+m= 4: 4 prefixes; least off-lattice bound 1.372543; below 1.3793: 2
+      1.372543  a=(1, 0, 0, 0)  (class bound of a: 1.352399)
+      1.372543  a=(1, 1, 1, 1)  (class bound of a: 1.352399)
+m= 5: 6 prefixes; least off-lattice bound 1.374340; below 1.3793: 2
+      1.374340  a=(1, 1, 1, 1, 1)  (class bound of a: 1.359914)
+      1.374340  a=(1, 0, 0, 0, 0)  (class bound of a: 1.359914)
+m= 6: 6 prefixes; least off-lattice bound 1.376672; below 1.3793: 2
+      1.376672  a=(1, 1, 1, 1, 1, 1)  (class bound of a: 1.359914)
+      1.376672  a=(1, 0, 0, 0, 0, 0)  (class bound of a: 1.359914)
+m= 7: 8 prefixes; least off-lattice bound 1.377633; below 1.3793: 2
+      1.377633  a=(1, 0, 0, 0, 0, 0, 0)  (class bound of a: 1.367691)
+      1.377633  a=(1, 1, 1, 1, 1, 1, 1)  (class bound of a: 1.367691)
+m= 8: 10 prefixes; least off-lattice bound 1.378101; below 1.3793: 2
+      1.378101  a=(1, 0, 0, 0, 0, 0, 0, 0)  (class bound of a: 1.370227)
+      1.378101  a=(1, 1, 1, 1, 1, 1, 1, 1)  (class bound of a: 1.370227)
+m= 9: 10 prefixes; least off-lattice bound 1.378903; below 1.3793: 2
+      1.378903  a=(1, 1, 1, 1, 1, 1, 1, 1, 1)  (class bound of a: 1.370227)
+      1.378903  a=(1, 0, 0, 0, 0, 0, 0, 0, 0)  (class bound of a: 1.370227)
+m=10: 12 prefixes; least off-lattice bound 1.379287; below 1.3793: 2
+      1.379287  a=(1, 0, 0, 0, 0, 0, 0, 0, 0, 0)  (class bound of a: 1.373423)
+      1.379287  a=(1, 1, 1, 1, 1, 1, 1, 1, 1, 1)  (class bound of a: 1.373423)
+m=11: 12 prefixes; least off-lattice bound >= thr; below 1.3793: 0
+m=12: 12 prefixes; least off-lattice bound >= thr; below 1.3793: 0

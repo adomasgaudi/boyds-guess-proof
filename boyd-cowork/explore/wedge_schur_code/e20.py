@@ -5,6 +5,8 @@
 from lib import *
 import json, itertools, sys
 certs=json.load(open('e17_certs.json')); nodes=[(r,l) for t,r,l,ce in certs]
+import os
+if os.path.exists('e33_certs.json'): nodes+=[(r,l) for t,r,l,ce in json.load(open('e33_certs.json'))]
 def lam(rho):
     for r,l in nodes:
         if rho<=r: return l

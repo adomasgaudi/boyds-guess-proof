@@ -1,0 +1,24 @@
+6 n 1 sig -1 PROVED {'ncell': 13874, 'nroots': 396} 43s
+proved 7 failed 0 of 50
+12 n 2 sig 1 PROVED {'ncell': 26572, 'nroots': 460} 94s
+proved 13 failed 0 of 50
+18 n 2 sig -1 PROVED {'ncell': 26748, 'nroots': 336} 65s
+proved 19 failed 0 of 50
+    new_handle = reduction.duplicate(pipe_handle,
+PermissionError: [WinError 5] Access is denied
+    new_handle = reduction.duplicate(pipe_handle,
+PermissionError: [WinError 5] Access is denied
+27 n 3 sig -1 PROVED {'ncell': 36322, 'nroots': 384} 96s
+proved 28 failed 0 of 50
+31 n 4 sig 1 PROVED {'ncell': 49784, 'nroots': 392} 172s
+proved 32 failed 0 of 50
+34 n 4 sig 1 PROVED {'ncell': 49544, 'nroots': 544} 177s
+proved 35 failed 0 of 50
+38 n 4 sig -1 PROVED {'ncell': 45272, 'nroots': 320} 110s
+proved 39 failed 0 of 50
+    new_handle = reduction.duplicate(pipe_handle,
+PermissionError: [WinError 5] Access is denied
+    new_handle = reduction.duplicate(pipe_handle,
+PermissionError: [WinError 5] Access is denied
+45 n 5 sig -1 PROVED {'ncell': 78202, 'nroots': 390} 195s
+proved 46 failed 0 of 50

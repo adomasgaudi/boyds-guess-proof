@@ -1,0 +1,220 @@
+[   6s] d 41 top relaxed sig -1: g_4 = 0.99702 (tau = 0.01029)
+   q  1 n_q   2    c_q  0.0000  E_q   0.0000  (tau E_q 0.00000 vs tau log n_q 0.00713)  ACTIVE
+   q  2 n_q   2    c_q  0.0000  E_q   0.0000  (tau E_q 0.00000 vs tau log n_q 0.00713)  ACTIVE
+   q  3 n_q   3    c_q  0.0213  E_q   0.0000  (tau E_q 0.00000 vs tau log n_q 0.01130)  ACTIVE
+   q  4 n_q   2    c_q  0.0000  E_q   0.0000  (tau E_q 0.00000 vs tau log n_q 0.00713)  ACTIVE
+   q  5 n_q   5    c_q  0.0089  E_q   0.0000  (tau E_q 0.00000 vs tau log n_q 0.01656)  ACTIVE
+   q  6 n_q   3    c_q  0.0213  E_q  -0.0000  (tau E_q -0.00000 vs tau log n_q 0.01130)  ACTIVE
+   q  7 n_q   7    c_q  0.0054  E_q  -0.0000  (tau E_q -0.00000 vs tau log n_q 0.02002)  ACTIVE
+   q  8 n_q   2    c_q  0.0555  E_q   0.0000  (tau E_q 0.00000 vs tau log n_q 0.00713)  ACTIVE
+   q  9 n_q   3    c_q  0.0000  E_q  -0.0000  (tau E_q -0.00000 vs tau log n_q 0.01130)  zero-slack
+   q 10 n_q   5    c_q  0.0089  E_q  -0.0000  (tau E_q -0.00000 vs tau log n_q 0.01656)  ACTIVE
+   q 11 n_q   11   c_q  0.0002  E_q   0.0000  (tau E_q 0.00000 vs tau log n_q 0.02467)  ACTIVE
+   q 12 n_q   4    c_q  0.0213  E_q   0.0000  (tau E_q 0.00000 vs tau log n_q 0.01426)  ACTIVE
+   q 13 n_q   13   c_q  0.0000  E_q   3.5065  (tau E_q 0.03607 vs tau log n_q 0.02639)  outside
+   q 14 n_q   7    c_q  0.0054  E_q  -0.0000  (tau E_q -0.00000 vs tau log n_q 0.02002)  ACTIVE
+   q 15 n_q   16   c_q  0.0000  E_q   9.9802  (tau E_q 0.10268 vs tau log n_q 0.02852)  outside
+   q 16 n_q   2    c_q  0.0058  E_q  -0.0000  (tau E_q -0.00000 vs tau log n_q 0.00713)  ACTIVE
+   q 17 n_q   17   c_q  0.0000  E_q   9.5961  (tau E_q 0.09872 vs tau log n_q 0.02915)  outside
+   q 18 n_q   3    c_q  0.0000  E_q   6.9421  (tau E_q 0.07142 vs tau log n_q 0.01130)  outside
+   q 19 n_q   19   c_q  0.0000  E_q   5.2329  (tau E_q 0.05384 vs tau log n_q 0.03029)  outside
+   q 20 n_q   5    c_q  0.0089  E_q   0.0000  (tau E_q 0.00000 vs tau log n_q 0.01656)  ACTIVE
+   q 21 n_q   7    c_q  0.0000  E_q   9.5251  (tau E_q 0.09799 vs tau log n_q 0.02002)  outside
+   q 22 n_q   11   c_q  0.0002  E_q   0.0000  (tau E_q 0.00000 vs tau log n_q 0.02467)  ACTIVE
+   q 23 n_q >=23   c_q  0.0000  E_q   9.8533  (tau E_q 0.10137 vs tau log n_q 0.03226)  outside
+   q 24 n_q   4    c_q  0.0000  E_q  11.8858  (tau E_q 0.12228 vs tau log n_q 0.01426)  outside
+   q 25 n_q   5    c_q  0.0000  E_q  17.1835  (tau E_q 0.17678 vs tau log n_q 0.01656)  outside
+   q 26 n_q   13   c_q  0.0000  E_q   1.1769  (tau E_q 0.01211 vs tau log n_q 0.02639)  IN-WINDOW
+   q 27 n_q   3    c_q  0.0000  E_q  12.8002  (tau E_q 0.13169 vs tau log n_q 0.01130)  outside
+   q 28 n_q   8    c_q  0.0054  E_q   0.0000  (tau E_q 0.00000 vs tau log n_q 0.02139)  ACTIVE
+   q 29 n_q >=29   c_q  0.0000  E_q   6.4849  (tau E_q 0.06672 vs tau log n_q 0.03464)  outside
+   q 30 n_q   16   c_q  0.0000  E_q   0.0000  (tau E_q 0.00000 vs tau log n_q 0.02852)  zero-slack
+   q 31 n_q >=31   c_q  0.0000  E_q   9.6067  (tau E_q 0.09883 vs tau log n_q 0.03533)  outside
+   q 32 n_q   2    c_q  0.0022  E_q   0.0000  (tau E_q 0.00000 vs tau log n_q 0.00713)  ACTIVE
+   q 33 n_q   67   c_q  0.0000  E_q  10.9645  (tau E_q 0.11280 vs tau log n_q 0.04326)  outside
+   q 34 n_q   17   c_q  0.0000  E_q   8.6246  (tau E_q 0.08873 vs tau log n_q 0.02915)  outside
+   q 35 n_q   71   c_q  0.0000  E_q  11.6645  (tau E_q 0.12000 vs tau log n_q 0.04385)  outside
+   q 36 n_q   9    c_q  0.0000  E_q  -0.0000  (tau E_q -0.00000 vs tau log n_q 0.02260)  zero-slack
+   q 37 n_q >=37   c_q  0.0000  E_q  12.9398  (tau E_q 0.13312 vs tau log n_q 0.03715)  outside
+   q 38 n_q   19   c_q  0.0000  E_q   0.1721  (tau E_q 0.00177 vs tau log n_q 0.03029)  IN-WINDOW
+   q 39 n_q >=13   c_q  0.0000  E_q   6.0756  (tau E_q 0.06251 vs tau log n_q 0.02639)  outside
+   q 40 n_q   16   c_q  0.0000  E_q   7.7539  (tau E_q 0.07977 vs tau log n_q 0.02852)  outside
+   dichotomy branches (gain = g_4 - max(branch E_q = 0, branch E_q >= log n_q)), largest first:
+     q 23: E=0 -> 0.99702, E>=log n -> 0.99702, gain -0.000000
+     q 24: E=0 -> 0.99274, E>=log n -> 0.99702, gain -0.000000
+     q 35: E=0 -> 0.99668, E>=log n -> 0.99702, gain -0.000000
+     q 26: E=0 -> 0.99702, E>=log n -> 0.99702, gain -0.000000
+     q 18: E=0 -> 0.99702, E>=log n -> 0.99702, gain -0.000000
+     q 37: E=0 -> 0.99702, E>=log n -> 0.99702, gain -0.000000
+     q 27: E=0 -> 0.99702, E>=log n -> 0.99702, gain -0.000000
+     q 19: E=0 -> 0.99702, E>=log n -> 0.99702, gain -0.000000
+     q 15: E=0 -> 0.99702, E>=log n -> 0.99702, gain -0.000000
+     q 13: E=0 -> 0.99702, E>=log n -> 0.99702, gain -0.000000
+     q 30: E=0 -> 0.99702, E>=log n -> 0.99702, gain -0.000000
+     q 29: E=0 -> 0.99702, E>=log n -> 0.99702, gain -0.000000
+   max single-key gain: -0.000000  [239s]
+[ 242s] d 41 top relaxed sig +1: g_4 = 0.99702 (tau = 0.01029)
+   q  1 n_q   2    c_q  0.0555  E_q  -0.0000  (tau E_q -0.00000 vs tau log n_q 0.00713)  ACTIVE
+   q  2 n_q   2    c_q  0.0555  E_q   0.0000  (tau E_q 0.00000 vs tau log n_q 0.00713)  ACTIVE
+   q  3 n_q   3    c_q  0.0000  E_q   0.0000  (tau E_q 0.00000 vs tau log n_q 0.01130)  zero-slack
+   q  4 n_q   2    c_q  0.0555  E_q  -0.0000  (tau E_q -0.00000 vs tau log n_q 0.00713)  ACTIVE
+   q  5 n_q   5    c_q  0.0000  E_q   0.0000  (tau E_q 0.00000 vs tau log n_q 0.01656)  zero-slack
+   q  6 n_q   3    c_q  0.0000  E_q   6.3185  (tau E_q 0.06500 vs tau log n_q 0.01130)  outside
+   q  7 n_q   7    c_q  0.0000  E_q  10.6173  (tau E_q 0.10923 vs tau log n_q 0.02002)  outside
+   q  8 n_q   2    c_q  0.0000  E_q   0.0000  (tau E_q 0.00000 vs tau log n_q 0.00713)  ACTIVE
+   q  9 n_q   3    c_q  0.0024  E_q  -0.0000  (tau E_q -0.00000 vs tau log n_q 0.01130)  ACTIVE
+   q 10 n_q   5    c_q  0.0000  E_q  -0.0000  (tau E_q -0.00000 vs tau log n_q 0.01656)  zero-slack
+   q 11 n_q   11   c_q  0.0000  E_q  10.6732  (tau E_q 0.10981 vs tau log n_q 0.02467)  outside
+   q 12 n_q   4    c_q  0.0000  E_q   5.5672  (tau E_q 0.05728 vs tau log n_q 0.01426)  outside
+   q 13 n_q   13   c_q  0.0000  E_q  -0.0000  (tau E_q -0.00000 vs tau log n_q 0.02639)  zero-slack
+   q 14 n_q   7    c_q  0.0000  E_q   0.8837  (tau E_q 0.00909 vs tau log n_q 0.02002)  IN-WINDOW
+   q 15 n_q   16   c_q  0.0019  E_q  -0.0000  (tau E_q -0.00000 vs tau log n_q 0.02852)  ACTIVE
+   q 16 n_q   2    c_q  0.0058  E_q  -0.0000  (tau E_q -0.00000 vs tau log n_q 0.00713)  ACTIVE
+   q 17 n_q   17   c_q -0.0000  E_q   0.0000  (tau E_q 0.00000 vs tau log n_q 0.02915)  zero-slack
+   q 18 n_q   3    c_q  0.0024  E_q   0.0000  (tau E_q 0.00000 vs tau log n_q 0.01130)  ACTIVE
+   q 19 n_q   19   c_q  0.0000  E_q   0.5619  (tau E_q 0.00578 vs tau log n_q 0.03029)  IN-WINDOW
+   q 20 n_q   5    c_q  0.0000  E_q   7.7539  (tau E_q 0.07977 vs tau log n_q 0.01656)  outside
+   q 21 n_q   7    c_q -0.0000  E_q   0.0000  (tau E_q 0.00000 vs tau log n_q 0.02002)  zero-slack
+   q 22 n_q   11   c_q  0.0000  E_q   1.7315  (tau E_q 0.01781 vs tau log n_q 0.02467)  IN-WINDOW
+   q 23 n_q >=23   c_q  0.0000  E_q   8.1496  (tau E_q 0.08384 vs tau log n_q 0.03226)  outside
+   q 24 n_q   4    c_q  0.0213  E_q  -0.0000  (tau E_q -0.00000 vs tau log n_q 0.01426)  ACTIVE
+   q 25 n_q   5    c_q  0.0000  E_q  19.6692  (tau E_q 0.20236 vs tau log n_q 0.01656)  outside
+   q 26 n_q   13   c_q  0.0000  E_q   7.4620  (tau E_q 0.07677 vs tau log n_q 0.02639)  outside
+   q 27 n_q   3    c_q  0.0000  E_q  14.8441  (tau E_q 0.15272 vs tau log n_q 0.01130)  outside
+   q 28 n_q   8    c_q  0.0000  E_q   9.9745  (tau E_q 0.10262 vs tau log n_q 0.02139)  outside
+   q 29 n_q >=29   c_q  0.0000  E_q  14.8536  (tau E_q 0.15281 vs tau log n_q 0.03464)  outside
+   q 30 n_q   16   c_q  0.0019  E_q   0.0000  (tau E_q 0.00000 vs tau log n_q 0.02852)  ACTIVE
+   q 31 n_q >=31   c_q  0.0000  E_q  13.7688  (tau E_q 0.14165 vs tau log n_q 0.03533)  outside
+   q 32 n_q   2    c_q  0.0022  E_q   0.0000  (tau E_q 0.00000 vs tau log n_q 0.00713)  ACTIVE
+   q 33 n_q   67   c_q  0.0000  E_q   4.8036  (tau E_q 0.04942 vs tau log n_q 0.04326)  outside
+   q 34 n_q   17   c_q  0.0000  E_q  12.4952  (tau E_q 0.12855 vs tau log n_q 0.02915)  outside
+   q 35 n_q   71   c_q -0.0000  E_q   0.0000  (tau E_q 0.00000 vs tau log n_q 0.04385)  zero-slack
+   q 36 n_q   9    c_q  0.0024  E_q  -0.0000  (tau E_q -0.00000 vs tau log n_q 0.02260)  ACTIVE
+   q 37 n_q >=37   c_q  0.0000  E_q  15.8445  (tau E_q 0.16301 vs tau log n_q 0.03715)  outside
+   q 38 n_q   19   c_q  0.0000  E_q  19.5720  (tau E_q 0.20136 vs tau log n_q 0.03029)  outside
+   q 39 n_q >=13   c_q  0.0000  E_q  13.5108  (tau E_q 0.13900 vs tau log n_q 0.02639)  outside
+   q 40 n_q   16   c_q  0.0089  E_q   0.0000  (tau E_q 0.00000 vs tau log n_q 0.02852)  ACTIVE
+   dichotomy branches (gain = g_4 - max(branch E_q = 0, branch E_q >= log n_q)), largest first:
+     q 21: E=0 -> 0.99702, E>=log n -> 0.99675, gain 0.000000
+     q 38: E=0 -> 0.99702, E>=log n -> 0.99702, gain 0.000000
+     q 37: E=0 -> 0.99701, E>=log n -> 0.99702, gain 0.000000
+     q 35: E=0 -> 0.99702, E>=log n -> 0.99702, gain 0.000000
+     q 33: E=0 -> 0.99702, E>=log n -> 0.99702, gain 0.000000
+     q 20: E=0 -> 0.99702, E>=log n -> 0.99702, gain 0.000000
+     q 25: E=0 -> 0.99702, E>=log n -> 0.99702, gain 0.000000
+     q  6: E=0 -> 0.99702, E>=log n -> 0.99702, gain 0.000000
+     q 29: E=0 -> 0.99697, E>=log n -> 0.99702, gain 0.000000
+     q 12: E=0 -> 0.99699, E>=log n -> 0.99702, gain 0.000000
+     q 31: E=0 -> 0.99702, E>=log n -> 0.99702, gain 0.000000
+     q 19: E=0 -> 0.99702, E>=log n -> 0.99702, gain 0.000000
+   max single-key gain: 0.000000  [403s]
+[ 404s] d 41 top exact sig -1: g_4 = 0.98349 (tau = 0.01029)
+   q  1 n_q   2    c_q  0.0000  E_q   1.9525  (tau E_q 0.02009 vs tau log n_q 0.00713)  outside
+   q  2 n_q   2    c_q  0.0000  E_q   1.6264  (tau E_q 0.01673 vs tau log n_q 0.00713)  outside
+   q  3 n_q   3    c_q  0.0213  E_q  -0.0000  (tau E_q -0.00000 vs tau log n_q 0.01130)  ACTIVE
+   q  4 n_q   2    c_q  0.0000  E_q   4.6708  (tau E_q 0.04805 vs tau log n_q 0.00713)  outside
+   q  5 n_q   5    c_q  0.0089  E_q  -0.0000  (tau E_q -0.00000 vs tau log n_q 0.01656)  ACTIVE
+   q  6 n_q   3    c_q  0.0213  E_q  -0.0000  (tau E_q -0.00000 vs tau log n_q 0.01130)  ACTIVE
+   q  7 n_q   7    c_q  0.0054  E_q  -0.0000  (tau E_q -0.00000 vs tau log n_q 0.02002)  ACTIVE
+   q  8 n_q   2    c_q  0.0555  E_q  -0.0000  (tau E_q -0.00000 vs tau log n_q 0.00713)  ACTIVE
+   q  9 n_q   3    c_q -0.0000  E_q   0.0000  (tau E_q 0.00000 vs tau log n_q 0.01130)  zero-slack
+   q 10 n_q   5    c_q  0.0089  E_q   0.0000  (tau E_q 0.00000 vs tau log n_q 0.01656)  ACTIVE
+   q 11 n_q   11   c_q  0.0003  E_q   0.0000  (tau E_q 0.00000 vs tau log n_q 0.02467)  ACTIVE
+   q 12 n_q   4    c_q  0.0213  E_q   0.0000  (tau E_q 0.00000 vs tau log n_q 0.01426)  ACTIVE
+   q 13 n_q   13   c_q  0.0000  E_q   3.8212  (tau E_q 0.03931 vs tau log n_q 0.02639)  outside
+   q 14 n_q   7    c_q  0.0054  E_q  -0.0000  (tau E_q -0.00000 vs tau log n_q 0.02002)  ACTIVE
+   q 15 n_q   16   c_q  0.0000  E_q  11.5505  (tau E_q 0.11883 vs tau log n_q 0.02852)  outside
+   q 16 n_q   2    c_q  0.0059  E_q   0.0000  (tau E_q 0.00000 vs tau log n_q 0.00713)  ACTIVE
+   q 17 n_q   17   c_q  0.0000  E_q   6.9695  (tau E_q 0.07170 vs tau log n_q 0.02915)  outside
+   q 18 n_q   3    c_q  0.0000  E_q   0.0000  (tau E_q 0.00000 vs tau log n_q 0.01130)  zero-slack
+   q 19 n_q   19   c_q -0.0000  E_q   0.0000  (tau E_q 0.00000 vs tau log n_q 0.03029)  zero-slack
+   q 20 n_q   5    c_q  0.0089  E_q   0.0000  (tau E_q 0.00000 vs tau log n_q 0.01656)  ACTIVE
+   q 21 n_q   7    c_q  0.0000  E_q   3.2632  (tau E_q 0.03357 vs tau log n_q 0.02002)  outside
+   q 22 n_q   11   c_q  0.0003  E_q  -0.0000  (tau E_q -0.00000 vs tau log n_q 0.02467)  ACTIVE
+   q 23 n_q >=23   c_q  0.0000  E_q   7.0619  (tau E_q 0.07265 vs tau log n_q 0.03226)  outside
+   q 24 n_q   4    c_q  0.0000  E_q  12.5108  (tau E_q 0.12871 vs tau log n_q 0.01426)  outside
+   q 25 n_q   5    c_q  0.0000  E_q   8.9895  (tau E_q 0.09248 vs tau log n_q 0.01656)  outside
+   q 26 n_q   13   c_q  0.0000  E_q   4.1483  (tau E_q 0.04268 vs tau log n_q 0.02639)  outside
+   q 27 n_q   3    c_q  0.0000  E_q  11.2386  (tau E_q 0.11562 vs tau log n_q 0.01130)  outside
+   q 28 n_q   8    c_q  0.0054  E_q   0.0000  (tau E_q 0.00000 vs tau log n_q 0.02139)  ACTIVE
+   q 29 n_q >=29   c_q  0.0000  E_q  15.9261  (tau E_q 0.16385 vs tau log n_q 0.03464)  outside
+   q 30 n_q   16   c_q  0.0000  E_q   0.0000  (tau E_q 0.00000 vs tau log n_q 0.02852)  zero-slack
+   q 31 n_q >=31   c_q  0.0000  E_q   7.1451  (tau E_q 0.07351 vs tau log n_q 0.03533)  outside
+   q 32 n_q   2    c_q  0.0023  E_q   0.0000  (tau E_q 0.00000 vs tau log n_q 0.00713)  ACTIVE
+   q 33 n_q   67   c_q  0.0000  E_q   8.2453  (tau E_q 0.08483 vs tau log n_q 0.04326)  outside
+   q 34 n_q   17   c_q  0.0000  E_q   0.6459  (tau E_q 0.00665 vs tau log n_q 0.02915)  IN-WINDOW
+   q 35 n_q   71   c_q  0.0000  E_q  14.2358  (tau E_q 0.14646 vs tau log n_q 0.04385)  outside
+   q 36 n_q   9    c_q  0.0000  E_q   1.5301  (tau E_q 0.01574 vs tau log n_q 0.02260)  IN-WINDOW
+   q 37 n_q >=37   c_q  0.0000  E_q   8.9807  (tau E_q 0.09239 vs tau log n_q 0.03715)  outside
+   q 38 n_q   19   c_q  0.0000  E_q   9.6128  (tau E_q 0.09890 vs tau log n_q 0.03029)  outside
+   q 39 n_q >=13   c_q  0.0000  E_q   5.8689  (tau E_q 0.06038 vs tau log n_q 0.02639)  outside
+   q 40 n_q   16   c_q  0.0000  E_q   4.0954  (tau E_q 0.04213 vs tau log n_q 0.02852)  outside
+   dichotomy branches (gain = g_4 - max(branch E_q = 0, branch E_q >= log n_q)), largest first:
+     q 40: E=0 -> 0.98212, E>=log n -> 0.98349, gain 0.000000
+     q 36: E=0 -> 0.98349, E>=log n -> 0.98349, gain 0.000000
+     q 29: E=0 -> 0.98349, E>=log n -> 0.98349, gain 0.000000
+     q 24: E=0 -> 0.97965, E>=log n -> 0.98349, gain 0.000000
+     q 31: E=0 -> 0.98349, E>=log n -> 0.98349, gain 0.000000
+     q 39: E=0 -> 0.98349, E>=log n -> 0.98349, gain 0.000000
+     q 37: E=0 -> 0.98346, E>=log n -> 0.98349, gain 0.000000
+     q 27: E=0 -> 0.98349, E>=log n -> 0.98349, gain 0.000000
+     q 26: E=0 -> 0.98349, E>=log n -> 0.98349, gain 0.000000
+     q 25: E=0 -> 0.98349, E>=log n -> 0.98349, gain 0.000000
+     q 38: E=0 -> 0.98349, E>=log n -> 0.98349, gain 0.000000
+     q 17: E=0 -> 0.98349, E>=log n -> 0.98349, gain 0.000000
+   max single-key gain: 0.000000  [451s]
+[ 452s] d 41 top exact sig +1: g_4 = 0.98349 (tau = 0.01029)
+   q  1 n_q   2    c_q  0.0555  E_q   0.0000  (tau E_q 0.00000 vs tau log n_q 0.00713)  ACTIVE
+   q  2 n_q   2    c_q  0.0555  E_q  -0.0000  (tau E_q -0.00000 vs tau log n_q 0.00713)  ACTIVE
+   q  3 n_q   3    c_q  0.0000  E_q   4.0466  (tau E_q 0.04163 vs tau log n_q 0.01130)  outside
+   q  4 n_q   2    c_q  0.0555  E_q  -0.0000  (tau E_q -0.00000 vs tau log n_q 0.00713)  ACTIVE
+   q  5 n_q   5    c_q  0.0000  E_q  -0.0000  (tau E_q -0.00000 vs tau log n_q 0.01656)  zero-slack
+   q  6 n_q   3    c_q  0.0000  E_q  -0.0000  (tau E_q -0.00000 vs tau log n_q 0.01130)  zero-slack
+   q  7 n_q   7    c_q  0.0000  E_q   5.1868  (tau E_q 0.05336 vs tau log n_q 0.02002)  outside
+   q  8 n_q   2    c_q  0.0000  E_q   8.2497  (tau E_q 0.08487 vs tau log n_q 0.00713)  outside
+   q  9 n_q   3    c_q  0.0023  E_q  -0.0000  (tau E_q -0.00000 vs tau log n_q 0.01130)  ACTIVE
+   q 10 n_q   5    c_q  0.0000  E_q   4.0954  (tau E_q 0.04213 vs tau log n_q 0.01656)  outside
+   q 11 n_q   11   c_q  0.0000  E_q   8.7268  (tau E_q 0.08978 vs tau log n_q 0.02467)  outside
+   q 12 n_q   4    c_q  0.0000  E_q   8.4643  (tau E_q 0.08708 vs tau log n_q 0.01426)  outside
+   q 13 n_q   13   c_q  0.0000  E_q   9.2251  (tau E_q 0.09491 vs tau log n_q 0.02639)  outside
+   q 14 n_q   7    c_q  0.0000  E_q   2.1124  (tau E_q 0.02173 vs tau log n_q 0.02002)  outside
+   q 15 n_q   16   c_q  0.0019  E_q  -0.0000  (tau E_q -0.00000 vs tau log n_q 0.02852)  ACTIVE
+   q 16 n_q   2    c_q  0.0059  E_q  -0.0000  (tau E_q -0.00000 vs tau log n_q 0.00713)  ACTIVE
+   q 17 n_q   17   c_q  0.0000  E_q   8.2700  (tau E_q 0.08508 vs tau log n_q 0.02915)  outside
+   q 18 n_q   3    c_q  0.0023  E_q   0.0000  (tau E_q 0.00000 vs tau log n_q 0.01130)  ACTIVE
+   q 19 n_q   19   c_q  0.0000  E_q   4.7280  (tau E_q 0.04864 vs tau log n_q 0.03029)  outside
+   q 20 n_q   5    c_q  0.0000  E_q   0.0000  (tau E_q 0.00000 vs tau log n_q 0.01656)  zero-slack
+   q 21 n_q   7    c_q  0.0000  E_q   1.1832  (tau E_q 0.01217 vs tau log n_q 0.02002)  IN-WINDOW
+   q 22 n_q   11   c_q  0.0000  E_q   7.5602  (tau E_q 0.07778 vs tau log n_q 0.02467)  outside
+   q 23 n_q >=23   c_q  0.0000  E_q  -0.0000  (tau E_q -0.00000 vs tau log n_q 0.03226)  zero-slack
+   q 24 n_q   4    c_q  0.0213  E_q  -0.0000  (tau E_q -0.00000 vs tau log n_q 0.01426)  ACTIVE
+   q 25 n_q   5    c_q  0.0000  E_q   9.5817  (tau E_q 0.09858 vs tau log n_q 0.01656)  outside
+   q 26 n_q   13   c_q  0.0000  E_q   3.6550  (tau E_q 0.03760 vs tau log n_q 0.02639)  outside
+   q 27 n_q   3    c_q  0.0000  E_q   0.9268  (tau E_q 0.00954 vs tau log n_q 0.01130)  IN-WINDOW
+   q 28 n_q   8    c_q  0.0000  E_q  10.9527  (tau E_q 0.11268 vs tau log n_q 0.02139)  outside
+   q 29 n_q >=29   c_q  0.0000  E_q  14.2896  (tau E_q 0.14701 vs tau log n_q 0.03464)  outside
+   q 30 n_q   16   c_q  0.0019  E_q   0.0000  (tau E_q 0.00000 vs tau log n_q 0.02852)  ACTIVE
+   q 31 n_q >=31   c_q  0.0000  E_q  12.5635  (tau E_q 0.12925 vs tau log n_q 0.03533)  outside
+   q 32 n_q   2    c_q  0.0023  E_q   0.0000  (tau E_q 0.00000 vs tau log n_q 0.00713)  ACTIVE
+   q 33 n_q   67   c_q  0.0000  E_q   0.0000  (tau E_q 0.00000 vs tau log n_q 0.04326)  zero-slack
+   q 34 n_q   17   c_q  0.0000  E_q   0.0000  (tau E_q 0.00000 vs tau log n_q 0.02915)  zero-slack
+   q 35 n_q   71   c_q  0.0000  E_q   8.0043  (tau E_q 0.08235 vs tau log n_q 0.04385)  outside
+   q 36 n_q   9    c_q  0.0023  E_q   0.0000  (tau E_q 0.00000 vs tau log n_q 0.02260)  ACTIVE
+   q 37 n_q >=37   c_q  0.0000  E_q  11.4380  (tau E_q 0.11767 vs tau log n_q 0.03715)  outside
+   q 38 n_q   19   c_q  0.0000  E_q  11.9923  (tau E_q 0.12338 vs tau log n_q 0.03029)  outside
+   q 39 n_q >=13   c_q  0.0000  E_q   5.4579  (tau E_q 0.05615 vs tau log n_q 0.02639)  outside
+   q 40 n_q   16   c_q  0.0089  E_q  -0.0000  (tau E_q -0.00000 vs tau log n_q 0.02852)  ACTIVE
+   dichotomy branches (gain = g_4 - max(branch E_q = 0, branch E_q >= log n_q)), largest first:
+     q  6: E=0 -> 0.98349, E>=log n -> 0.98349, gain -0.000000
+     q 31: E=0 -> 0.98349, E>=log n -> 0.98349, gain -0.000000
+     q 37: E=0 -> 0.98325, E>=log n -> 0.98349, gain -0.000000
+     q 28: E=0 -> 0.98311, E>=log n -> 0.98349, gain -0.000000
+     q 38: E=0 -> 0.98349, E>=log n -> 0.98349, gain -0.000000
+     q 17: E=0 -> 0.98349, E>=log n -> 0.98349, gain -0.000000
+     q  8: E=0 -> 0.97739, E>=log n -> 0.98349, gain -0.000000
+     q 19: E=0 -> 0.98349, E>=log n -> 0.98349, gain -0.000000
+     q 12: E=0 -> 0.98344, E>=log n -> 0.98349, gain -0.000000
+     q 35: E=0 -> 0.98349, E>=log n -> 0.98349, gain -0.000000
+     q 26: E=0 -> 0.98349, E>=log n -> 0.98349, gain -0.000000
+     q 11: E=0 -> 0.98349, E>=log n -> 0.98349, gain -0.000000
+   max single-key gain: -0.000000  [503s]

@@ -1,0 +1,11 @@
+pool 41
+d 36 sig -1 xf 1.00 start keys 41: LP 0.89194
+round 1: added 4, LP 0.89185  g4(x0) 0.99052  active 12  (38s)
+round 2: nothing violated
+honest value (nt=100000, 10 radii) 0.89219   g_4(rem=0) 0.99060   a 8.3572->8.3575  w0 8.3572->8.3573
+round 1: added 4, LP 0.95865  g4(x0) 0.99468  active 16  (25s)
+round 2: added 1, LP 0.95865  g4(x0) 0.99468  active 17  (48s)
+round 3: nothing violated
+honest value (nt=100000, 10 radii) 0.95886   g_4(rem=0) 0.99474   a 8.0458->8.0460  w0 8.0458->8.0458
+d 41 sig -1 xf 1.00 confinement u in [0.023, 0.166], cyclotomic only: B_4 0.82679  g4(rem=0) 0.98651
+d 41 sig -1 xf 1.00 confinement u in [0.023, 0.166], new keys: B_4 0.78731  g4(rem=0) 0.97664

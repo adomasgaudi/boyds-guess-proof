@@ -1,0 +1,43 @@
+{
+ "id": "00-overview",
+ "voice": {
+  "engine": "phonon",
+  "voice": "Teddy",
+  "label": "Teddy (Phonon 31M)"
+ },
+ "tempo": 1.05,
+ "slides": [
+  {
+   "slide": 1,
+   "file": "s01.mp3",
+   "dur": 16.6,
+   "words": 51
+  },
+  {
+   "slide": 2,
+   "file": "s02.mp3",
+   "dur": 18.82,
+   "words": 49
+  },
+  {
+   "slide": 3,
+   "file": "s03.mp3",
+   "dur": 8.79,
+   "words": 25
+  },
+  {
+   "slide": 4,
+   "file": "s04.mp3",
+   "dur": 24.96,
+   "words": 74
+  },
+  {
+   "slide": 5,
+   "file": "s05.mp3",
+   "dur": 31.85,
+   "words": 87
+  }
+ ],
+ "speech_total": 101.0,
+ "wpm": 170
+}

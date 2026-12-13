@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="900" height="500" fill="#ffffff"/>
+  <text x="90" y="30" font-size="17" fill="#111">Scale to resolve (1/k) vs error floor of energy-based equidistribution (√(log d / d)), k = 4</text>
+  <text x="90" y="49" font-size="12" fill="#666">AI-only, unrefereed. Points [N] from INSIGHT-B §3 (d = 41, 100, 200, 400) and K4-EQUI §0–2; d = 32, 36, 1000 hand arithmetic.</text>
+  <!-- open range shading -->
+  <rect x="104" y="60" width="64" height="360" fill="#dc2626" fill-opacity="0.08"/>
+  <text x="108" y="76" font-size="11" fill="#dc2626">open</text>
+  <text x="108" y="89" font-size="11" fill="#dc2626">32–43</text>
+  <!-- grid -->
+  <g stroke="#e5e7eb" stroke-width="1">
+    <line x1="90" y1="60" x2="850" y2="60"/><line x1="90" y1="150" x2="850" y2="150"/>
+    <line x1="90" y1="240" x2="850" y2="240"/><line x1="90" y1="330" x2="850" y2="330"/>
+  </g>
+  <line x1="90" y1="420" x2="850" y2="420" stroke="#333"/><line x1="90" y1="60" x2="90" y2="420" stroke="#333"/>
+  <g font-size="12" fill="#444" text-anchor="end">
+    <text x="82" y="424">0</text><text x="82" y="334">0.1</text><text x="82" y="244">0.2</text><text x="82" y="154">0.3</text><text x="82" y="64">0.4</text>
+  </g>
+  <g font-size="12" fill="#444" text-anchor="middle">
+    <text x="90" y="440">30</text><text x="201" y="440">50</text><text x="351" y="440">100</text><text x="501" y="440">200</text><text x="700" y="440">500</text><text x="850" y="440">1000</text>
+    <text x="470" y="470">degree d (log scale)</text>
+  </g>
+  <text x="30" y="240" font-size="12" fill="#444" transform="rotate(-90 30 240)" text-anchor="middle">dimensionless scale / normalised Weyl sum</text>
+  <!-- 1/k line -->
+  <line x1="90" y1="195" x2="850" y2="195" stroke="#2563eb" stroke-width="2" stroke-dasharray="7 5"/>
+  <text x="845" y="187" font-size="12" fill="#2563eb" text-anchor="end">1/k = 1/4: angular scale to resolve (frequency k)</text>
+  <!-- sqrt(log d / d) curve -->
+  <polyline fill="none" stroke="#555" stroke-width="2" points="104,124 129,136 158,149 351,227 501,273 651,310 850,345"/>
+  <g fill="#555"><circle cx="104" cy="124" r="3.5"/><circle cx="129" cy="136" r="3.5"/><circle cx="158" cy="149" r="3.5"/><circle cx="351" cy="227" r="3.5"/><circle cx="501" cy="273" r="3.5"/><circle cx="651" cy="310" r="3.5"/><circle cx="850" cy="345" r="3.5"/></g>
+  <text x="520" y="262" font-size="12" fill="#555">√(log d / d): self-energy floor of any |disc| ≥ 1 argument [P]</text>
+  <!-- crossing -->
+  <line x1="274" y1="195" x2="274" y2="420" stroke="#999" stroke-dasharray="3 4"/>
+  <text x="280" y="410" font-size="11" fill="#777">crossing near d ≈ 70 (hand arithmetic)</text>
+  <!-- d = 41 points -->
+  <circle cx="158" cy="168" r="5" fill="#2563eb"/>
+  <line x1="163" y1="168" x2="374" y2="168" stroke="#2563eb" stroke-width="0.6"/><text x="380" y="172" font-size="11" fill="#2563eb">needed |S₄|/N ≤ 0.280 at d = 41 [N]</text>
+  <circle cx="158" cy="163.5" r="4" fill="none" stroke="#111" stroke-width="1.5"/>
+  <line x1="162" y1="160" x2="374" y2="154" stroke="#111" stroke-width="0.6"/><text x="380" y="158" font-size="11" fill="#111">cyclotomic LP proves ≈ 0.285 [N]</text>
+  <rect x="154" y="147" width="8" height="8" fill="#dc2626"/>
+  <line x1="162" y1="150" x2="374" y2="140" stroke="#dc2626" stroke-width="0.6"/><text x="380" y="144" font-size="11" fill="#dc2626">Res(P,P*) best case 0.299 (invalid allowance 0) [N]</text>
+  <path d="M158 112 L158 72" stroke="#dc2626" stroke-width="1.5" marker-end="url(#a)"/>
+  <defs><marker id="a" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#dc2626"/></marker></defs>
+  <text x="178" y="100" font-size="11" fill="#dc2626">discriminant / FRL mechanism: 0.761 (off scale) [N]</text>
+  <text x="178" y="86" font-size="11" fill="#dc2626">Erdős–Turán (4/√π, h = log M): trivial, ≥ 1 [N]</text>
+</svg>

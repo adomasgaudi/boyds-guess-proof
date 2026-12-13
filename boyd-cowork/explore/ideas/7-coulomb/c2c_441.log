@@ -1,0 +1,11 @@
+(n,k,d)=(4,4,41) v*=0.86670  N=37  p_n at vertex -10.53  single-mode estimate p_n^2/(nN) = 0.749
+   vertex: e = 1.012
+   FW  0  e_face <= 0.189   e_face >= -2.342   value 0.86669   p_n -10.53  (2s)
+   FW  5  e_face <= 0.058   e_face >= 0.014   value 0.86669   p_n -10.53  (10s)
+   FW 10  e_face <= 0.057   e_face >= 0.043   value 0.86669   p_n -10.53  (18s)
+   FW 15  e_face <= 0.057   e_face >= 0.048   value 0.86669   p_n -10.53  (24s)
+   FW 20  e_face <= 0.057   e_face >= 0.051   value 0.86669   p_n -10.53  (30s)
+   FW 25  e_face <= 0.057   e_face >= 0.053   value 0.86669   p_n -10.53  (37s)
+   FW 30  e_face <= 0.057   e_face >= 0.053   value 0.86669   p_n -10.53  (41s)
+   FW 35  e_face <= 0.057   e_face >= 0.053   value 0.86669   p_n -10.53  (47s)
+   FW 39  e_face <= 0.057   e_face >= 0.054   value 0.86669   p_n -10.53  (50s)

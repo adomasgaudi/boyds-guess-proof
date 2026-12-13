@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Proof length over time</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0;background:#ffffff}
+</style>
+</helmet>
+<div style="width: 1600px; height: 640px; box-sizing: border-box; padding: 48px 64px; background: #ffffff; font-family: system-ui, sans-serif; color: #18181b; display: flex; flex-direction: column; gap: 14px">
+<h1 style="margin: 0; font-size: 34px; font-weight: 700">How long the computer proof is</h1>
+
+<svg width="1472" height="420" viewBox="0 0 1472 420" role="img" aria-label="Lines of proof code at five moments on 12 December, and Lean lines">
+<line x1="240" y1="30" x2="240" y2="330" stroke="#d4d4d8"></line>
+<line x1="240" y1="330" x2="1400" y2="330" stroke="#d4d4d8"></line>
+<text x="240" y="352" font-size="13" fill="#52525b" text-anchor="middle">0</text>
+<text x="530" y="352" font-size="13" fill="#52525b" text-anchor="middle">500</text>
+<text x="820" y="352" font-size="13" fill="#52525b" text-anchor="middle">1000</text>
+<text x="1110" y="352" font-size="13" fill="#52525b" text-anchor="middle">1500</text>
+<line x1="530" y1="30" x2="530" y2="330" stroke="#f4f4f5"></line><line x1="820" y1="30" x2="820" y2="330" stroke="#f4f4f5"></line><line x1="1110" y1="30" x2="1110" y2="330" stroke="#f4f4f5"></line>
+<text x="820" y="378" font-size="13" fill="#52525b" text-anchor="middle">lines of checking code</text>
+
+<text x="228" y="55" font-size="14" font-weight="600" text-anchor="end" fill="#18181b">06:42 · k = 2</text>
+<rect x="240" y="42" width="60.3" height="20" fill="#0f766e"></rect><rect x="300.3" y="42" width="191.4" height="20" fill="#a1a1aa"></rect>
+<text x="502" y="57" font-size="13" fill="#3f3f46">434 = certificate check 104 + search 330</text>
+
+<text x="228" y="113" font-size="14" font-weight="600" text-anchor="end" fill="#18181b">11:15 · k = 3–5 added</text>
+<rect x="240" y="100" width="611.3" height="20" fill="#0f766e"></rect><rect x="851.3" y="100" width="191.4" height="20" fill="#a1a1aa"></rect>
+<text x="1053" y="115" font-size="13" fill="#3f3f46">1384 = 1054 (3 Schur versions etc.) + 330</text>
+
+<text x="228" y="171" font-size="14" font-weight="600" text-anchor="end" fill="#18181b">12:16 · adaptive cells</text>
+<rect x="240" y="158" width="650.8" height="20" fill="#0f766e"></rect><rect x="890.8" y="158" width="191.4" height="20" fill="#a1a1aa"></rect>
+<text x="1092" y="173" font-size="13" fill="#3f3f46">1452 = 1122 + 330</text>
+
+<text x="228" y="229" font-size="14" font-weight="600" text-anchor="end" fill="#18181b">16:20 · unified checker</text>
+<rect x="240" y="216" width="182.1" height="20" fill="#0f766e"></rect><rect x="422.1" y="216" width="191.4" height="20" fill="#a1a1aa"></rect>
+<text x="624" y="231" font-size="13" fill="#3f3f46">644 = 314 (engine 63 + specs 190 + Schur polynomials 61) + 330 · re-run of every result in progress</text>
+
+<text x="228" y="287" font-size="14" font-weight="600" text-anchor="end" fill="#18181b">Lean so far</text>
+<rect x="240" y="274" width="1160" height="20" fill="#7c3aed"></rect>
+<text x="1392" y="289" font-size="13" fill="#ffffff" text-anchor="end">2585 Lean lines (axis cut): chain 441, algebra 503 + 1026, engine and search 615</text>
+
+<rect x="240" y="396" width="22" height="12" fill="#0f766e"></rect><text x="270" y="407" font-size="13">certificate and Schur checks</text>
+<rect x="490" y="396" width="22" height="12" fill="#a1a1aa"></rect><text x="520" y="407" font-size="13">exact search (d ≤ 30)</text>
+<rect x="720" y="396" width="22" height="12" fill="#7c3aed"></rect><text x="750" y="407" font-size="13">Lean (counts every line, so it grows)</text>
+</svg>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1600,"height":640}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,69 @@
+{
+ "id": "00-overview",
+ "voice": "Teddy (Phonon 31M)",
+ "wer": 0.042,
+ "missed": [],
+ "slides": [
+  {
+   "slide": 1,
+   "wer": 0.019,
+   "terms": {
+    "Boyd": {
+     "ok": true,
+     "score": 1.0
+    },
+    "theta": {
+     "ok": true,
+     "score": 1.0
+    },
+    "plastic": {
+     "ok": true,
+     "score": 1.0
+    },
+    "non-reciprocal": {
+     "ok": true,
+     "score": 1.0
+    }
+   },
+   "asr": "A short tour of an AI-only, unrefeared attack on Boyd's guess. For a non-reciprocal unit P of degree D, the house of P to the power D should be at least theta to the power 3 over 2 with theta the plastic number. K counts the roots inside the unit circle."
+  },
+  {
+   "slide": 2,
+   "wer": 0.0,
+   "terms": {},
+   "asr": "An exact search proves every degree up to 31, for all k at once. Certificates prove each k from some degree on, k equals 3 from 31, 4 from 44, and 5 from 75. Open, k equals 4, degrees 32 to 43, and k equals 5, 32 to 74."
+  },
+  {
+   "slide": 3,
+   "wer": 0.0,
+   "terms": {},
+   "asr": "The search cannot simply go further. Each degree costs about 1.6 times more CPU, so degree 43 alone would take about three core months."
+  },
+  {
+   "slide": 4,
+   "wer": 0.013,
+   "terms": {
+    "theta": {
+     "ok": true,
+     "score": 1.0
+    }
+   },
+   "asr": "The certificates start late for a structural reason. The margin, 1 minus theta to the minus one half, is fixed, but the certificates waste shrinks only like 1 over the square root of the degree per inside root. So, in floating point, the first certified degree grows like k squared, about 47 for k equals 4, and 67 for k equals 5. The gaps mark where tools stop, not where the problem gets hard."
+  },
+  {
+   "slide": 5,
+   "wer": 0.118,
+   "terms": {
+    "Verblunsky": {
+     "ok": true,
+     "score": 1.0
+    },
+    "cyclotomic": {
+     "ok": true,
+     "score": 1.0
+    }
+   },
+   "asr": "The plan. For K=4, couple the inside routes and the outside moments through Verblonsky parameters, and add non-cyclotomic keys. In floating point, the hardest condition then drops to about 0.98 at degrees 32 to 41. That is not proved yet, and at 32 to 36 the next condition, aim=3, becomes the binding one. For K=5, the pipeline should reach about 67, below that we need a new idea.\nTheoretical distribution theorems gave little or nothing."
+  }
+ ]
+}

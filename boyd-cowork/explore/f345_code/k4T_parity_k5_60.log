@@ -1,0 +1,12 @@
+[   6s] k 5 d 60 m 5 xf 1.00 relaxed sig -1 | g base 0.99279 | parity b~+1: 0.99233 (s/tau 1.00) b~-1: 0.97469 (s/tau 1.00) | max 0.99233 GAIN 0.00046
+[  18s] k 5 d 60 m 5 xf 1.00 relaxed sig +1 | g base 0.99279 | parity b~+1: 0.97469 (s/tau 1.00) b~-1: 0.99233 (s/tau 1.00) | max 0.99233 GAIN 0.00046
+[  27s] k 5 d 60 m 5 xf 0.96 relaxed sig -1 | g base 0.98826 | parity b~+1: 0.98802 (s/tau 0.12) b~-1: 0.97142 (s/tau 1.00) | max 0.98802 GAIN 0.00024
+[  38s] k 5 d 60 m 5 xf 0.96 relaxed sig +1 | g base 0.98826 | parity b~+1: 0.97142 (s/tau 1.00) b~-1: 0.98802 (s/tau 0.12) | max 0.98802 GAIN 0.00024
+[  48s] k 5 d 60 m 5 xf 0.90 relaxed sig -1 | g base 0.97685 | parity b~+1: 0.97650 (s/tau 0.05) b~-1: 0.96157 (s/tau 1.00) | max 0.97650 GAIN 0.00035
+[  59s] k 5 d 60 m 5 xf 0.90 relaxed sig +1 | g base 0.97685 | parity b~+1: 0.96157 (s/tau 1.00) b~-1: 0.97648 (s/tau 0.05) | max 0.97648 GAIN 0.00037
+[  67s] k 5 d 60 m 4 xf 1.00 relaxed sig -1 | g base 0.98159 | parity b~+1: 0.98129 (s/tau 1.00) b~-1: 0.98129 (s/tau 1.00) | max 0.98129 GAIN 0.00030
+[  80s] k 5 d 60 m 4 xf 1.00 relaxed sig +1 | g base 0.98152 | parity b~+1: 0.96298 (s/tau 1.00) b~-1: 0.96298 (s/tau 1.00) | max 0.96298 GAIN 0.01854
+[  89s] k 5 d 60 m 4 xf 0.96 relaxed sig -1 | g base 0.97711 | parity b~+1: 0.97653 (s/tau 0.15) b~-1: 0.97653 (s/tau 0.15) | max 0.97653 GAIN 0.00058
+[ 101s] k 5 d 60 m 4 xf 0.96 relaxed sig +1 | g base 0.97710 | parity b~+1: 0.95959 (s/tau 1.00) b~-1: 0.95959 (s/tau 1.00) | max 0.95959 GAIN 0.01751
+[ 110s] k 5 d 60 m 4 xf 0.90 relaxed sig -1 | g base 0.96698 | parity b~+1: 0.96641 (s/tau 0.07) b~-1: 0.96641 (s/tau 0.07) | max 0.96641 GAIN 0.00057
+[ 122s] k 5 d 60 m 4 xf 0.90 relaxed sig +1 | g base 0.96687 | parity b~+1: 0.95031 (s/tau 1.00) b~-1: 0.95031 (s/tau 1.00) | max 0.95031 GAIN 0.01656

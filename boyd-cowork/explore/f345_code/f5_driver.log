@@ -1,1 +1,6 @@
 probe ok certs/k5_d91_100_M.json
+verify done certs/k5_d91_100_M.json
+FINAL OK certs/k5_d91_100_M.json
+2026-12-12 14:36 k5_d91_100_M.json | k 5 degrees 91..100 certs used 50 of 50 (Arb-proved only) : PROOF OK  1s
+probe ok certs/k5_d101_120_M.json
+probe ok certs/k5_d101_120_M.json

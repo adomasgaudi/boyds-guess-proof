@@ -1,0 +1,5 @@
+file 'C:/Users/fresh prince/Desktop/coding/godel-monodromy/video/explainers2/boyd-stuck/build/video/06-equi/s01.mp4'
+file 'C:/Users/fresh prince/Desktop/coding/godel-monodromy/video/explainers2/boyd-stuck/build/video/06-equi/s02.mp4'
+file 'C:/Users/fresh prince/Desktop/coding/godel-monodromy/video/explainers2/boyd-stuck/build/video/06-equi/s03.mp4'
+file 'C:/Users/fresh prince/Desktop/coding/godel-monodromy/video/explainers2/boyd-stuck/build/video/06-equi/s04.mp4'
+file 'C:/Users/fresh prince/Desktop/coding/godel-monodromy/video/explainers2/boyd-stuck/build/video/06-equi/s05.mp4'

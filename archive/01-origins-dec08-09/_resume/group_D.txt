@@ -1,0 +1,6 @@
+12-08_1734__Lean-He-Inequality-Leg__473d5196-2a27-4fff-b.txt
+12-08_1800__Lean-Freeze-Doubled-Statements__fe67c915-fc00-4bcd-9.txt
+12-08_1828__Lean-Theorem-J-Leg__9f5a5d22-733b-4ebc-b.txt
+12-08_2119__Lean-Assemble-Doubled-Constant__85e13acf-3657-47c7-8.txt
+12-08_2158__Referee-Lean-Statements__c0ff31a2-3b1f-43cb-8.txt
+12-08_2244__Lean-Assemble-Part-2__f9dab849-983b-4d82-b.txt

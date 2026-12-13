@@ -1,0 +1,1 @@
+At m = k, the inside part is a degree-four Bluschka product fixed by x, three Verblonsky parameters and a sine. Lemma A runs a sure-cone test in ball arithmetic over a box of those numbers and proves that all four roots lie in a thin ring. Lemma B, a maximum principle on the ring, means the certificate only has to be good there.

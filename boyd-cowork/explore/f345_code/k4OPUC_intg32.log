@@ -1,0 +1,4 @@
+[  20s] d 32 K 12 gamma [0. 0. 0.]: no-integrality 0.99187, with integrality 0.99158 S=(0, 0, 0, -7, 0, 0, 0, -10)
+[  39s] d 32 K 12 gamma [-0.0223 -0.      0.0061]: no-integrality 0.99118, with integrality 0.99105 S=(0, 0, 0, -7, 0, 0, 1, -10)
+[  60s] d 32 K 12 gamma [-0.0283 -0.0211  0.0257]: no-integrality 0.98944, with integrality 0.98593 S=(0, 0, 0, -7, 0, 0, 1, -10)
+[  73s] d 32 K 12 gamma [-0.0258 -0.0222  0.0269]: no-integrality 0.98955, with integrality 0.98612 S=(0, 0, 0, -7, 0, 0, 1, -10)

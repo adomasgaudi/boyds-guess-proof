@@ -1,0 +1,1 @@
+The search cannot simply go further. Each degree costs about 1.6 times more CPU, so degree 43 alone would take about three core months.

@@ -1,0 +1,17 @@
+LB = 0.4217993614844101  2 sinh LB = 0.868836961832638  theta^-1/2 = 0.8688369618327187
+(k,d)=(4,41): x0=0.3806 2sinh x0=0.7798 | E1 honest=1.544 (log1/eps=5.0)  E1+Odlyzko=1.354  E1 ideal(Lambda=0)=1.0888  E2 ET=4.842
+(k,d)=(5,60): x0=0.3866 2sinh x0=0.7927 | E1 honest=1.511 (log1/eps=5.4)  E1+Odlyzko=1.342  E1 ideal(Lambda=0)=1.0748  E2 ET=4.975
+(k,d)=(4,100): x0=0.4049 2sinh x0=0.8322 | E1 honest=1.329 (log1/eps=5.7)  E1+Odlyzko=1.217  E1 ideal(Lambda=0)=1.0172  E2 ET=3.413
+(k,d)=(10,1000): x0=0.4176 2sinh x0=0.8596 | E1 honest=1.131 (log1/eps=7.9)  E1+Odlyzko=1.084  E1 ideal(Lambda=0)=0.9451  E2 ET=2.882
+
+largest k passing at the top (necessary condition only):
+d=    41: E1 ideal k<=1 (k/d=0.0244); E1 honest k<=0; E1+Odl k<=0; E2 k<=0
+d=    60: E1 ideal k<=1 (k/d=0.0167); E1 honest k<=0; E1+Odl k<=0; E2 k<=0
+d=   100: E1 ideal k<=3 (k/d=0.0300); E1 honest k<=0; E1+Odl k<=0; E2 k<=0
+d=   300: E1 ideal k<=9 (k/d=0.0300); E1 honest k<=0; E1+Odl k<=1; E2 k<=0
+d=  1000: E1 ideal k<=30 (k/d=0.0300); E1 honest k<=2; E1+Odl k<=3; E2 k<=0  honest*log(d)/d=0.0138
+d=  3000: E1 ideal k<=92 (k/d=0.0307); E1 honest k<=6; E1+Odl k<=9; E2 k<=1  honest*log(d)/d=0.0160
+d= 10000: E1 ideal k<=307 (k/d=0.0307); E1 honest k<=20; E1+Odl k<=27; E2 k<=2  honest*log(d)/d=0.0184
+d= 30000: E1 ideal k<=922 (k/d=0.0307); E1 honest k<=None; E1+Odl k<=None; E2 k<=None
+
+E1 ideal, d->inf: k <= c d with c = 0.03075 = 1/32.5

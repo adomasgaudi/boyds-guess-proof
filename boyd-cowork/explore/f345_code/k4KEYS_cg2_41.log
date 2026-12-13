@@ -1,0 +1,7 @@
+d 41 sig -1 round 0: LP 0.86907
+round 1: cand 126 best eff -0.1082, LP 0.85636  g4 0.99392  active 5  degs [36, 64, 72, 76, 76]  (12s)
+round 2: cand 20 best eff -0.0491, LP 0.85330  g4 0.99315  active 5  degs [36, 64, 72, 96, 116]  (21s)
+round 3: cand 26 best eff -0.0501, LP 0.85126  g4 0.99265  active 13  degs [36, 40, 44, 52, 56, 64, 72, 72, 72, 116, 120, 124]  (31s)
+round 4: cand 3 best eff -0.0311, LP 0.84849  g4 0.99195  active 11  degs [36, 40, 44, 52, 56, 56, 64, 72, 88, 116, 120]  (39s)
+round 5: cand 5 best eff -0.0403, LP 0.84768  g4 0.99175  active 13  degs [36, 40, 44, 52, 56, 64, 64, 76, 80, 80, 88, 116]  (45s)
+round 6: nothing violated

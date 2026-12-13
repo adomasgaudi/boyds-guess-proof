@@ -1,0 +1,6 @@
+d=41: w_E1 honest=0.649  w_E1 ideal=0.258  w_LP=0.182  ratio honest/LP=3.57
+d=100: w_E1 honest=0.414  w_E1 ideal=0.151  w_LP=0.125  ratio honest/LP=3.31
+d=200: w_E1 honest=0.297  w_E1 ideal=0.102  w_LP=0.097  ratio honest/LP=3.06
+d=400: w_E1 honest=0.215  w_E1 ideal=0.070  w_LP=0.076  ratio honest/LP=2.83
+Boyd x^3+x^2-1: outer arg phi=2.43773; pair gap (2pi-2phi)/k = 1.4077/k holds 2 of 2k outer roots; uniform count there = 0.448; concentration factor = 4.46
+trace of Q: s_1 = -1.0 -> |mu_hat(k)| of the stretch = 0.33333333333333326

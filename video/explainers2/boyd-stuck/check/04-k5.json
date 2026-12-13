@@ -1,0 +1,61 @@
+{
+ "id": "04-k5",
+ "voice": "UK_Charlotte (Ming-3.0-tts 0.5B)",
+ "wer": 0.046,
+ "missed": [],
+ "slides": [
+  {
+   "slide": 1,
+   "wer": 0.023,
+   "terms": {
+    "Boyd": {
+     "ok": true,
+     "score": 1.0
+    }
+   },
+   "asr": "For K=5, Boyd's bound is proved, AI only, and unrefereed, for every degree from 75 up. Degrees 73 and 74 pass rigorous probes, but with certificates that are not yet verified. 32 to 74 is open."
+  },
+  {
+   "slide": 2,
+   "wer": 0.041,
+   "terms": {
+    "Schur": {
+     "ok": true,
+     "score": 1.0
+    },
+    "sinh": {
+     "ok": true,
+     "score": 1.0
+    }
+   },
+   "asr": "For each first index m up to 5, and every x up to the top, 2m cinch x plus the sure remainder, plus the certificate bound, all divided by m, must stay below 1. For k equals 5, m equals 5 always binds, a little below the top."
+  },
+  {
+   "slide": 3,
+   "wer": 0.0,
+   "terms": {},
+   "asr": "75 is a campaign position, not a wall. The work went top-down at about three hours per degree. But the float margin shrinks by about five ten-thousandths per degree, while the rigorous check loses about half a percent at the corners of its X cells. A three times finer grid passed 75 to 80, going lower needs finer or adaptive cells."
+  },
+  {
+   "slide": 4,
+   "wer": 0.048,
+   "terms": {},
+   "asr": "even run to its end, the method has a limit. The quadratic law puts the float front for k=5 at about 67. So the realistic certified floor is about 67 to 69. And below, about 47 and a half. The condition m=4 takes over, any tool that only improves m=5 stops there."
+  },
+  {
+   "slide": 5,
+   "wer": 0.108,
+   "terms": {
+    "Verblunsky": {
+     "ok": true,
+     "score": 0.95
+    },
+    "pull-back": {
+     "ok": true,
+     "score": 1.0
+    }
+   },
+   "asr": "The plan, by range. 67-74. Just continue the pipeline. About 25 CPU hours. 48-67. Confinement, which in float suggests that 60 passes, or better the, coupled Verbalonsky LP, projected near 48. 32-47 needs a genuinely new input, such as the pullback principle, for which there is no proof idea yet."
+  }
+ ]
+}

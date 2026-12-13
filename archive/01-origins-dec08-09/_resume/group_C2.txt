@@ -1,0 +1,9 @@
+12-08_1759__Orchestrator-Math__7428c39a-5635-4433-9.txt
+12-08_1800__Paper-Preprints-Update__0ba61fd8-4631-41c1-8.txt
+12-08_1800__Prior-He-Inequality-Novelty__758e551b-d048-4858-b.txt
+12-08_1801____758e551b_agent-aab4c.txt
+12-08_1828__Scout-Theorem-J-Uses__991a78b7-4a34-4f43-8.txt
+12-08_1829__Prior-Dubinin-Sources__066e5d23-08ae-44a6-a.txt
+12-08_1913__Proof-Dubinin-Exercise__dc4147c4-fd6f-4b0f-a.txt
+12-08_1913__Referee-Ruzsa-Corollary__d2c66893-9b72-439a-8.txt
+12-08_1918__Proof-Dubinin-Exercise-Fable-__4f2582e2-9eb5-443c-8.txt

@@ -5,3 +5,5 @@ import GodelMonodromy.ProductLiar
 import GodelMonodromy.SchinzelZassenhaus.He
 import GodelMonodromy.TheoremJ.Main
 import GodelMonodromy.SchinzelZassenhaus.TheoremRNumerics
+import GodelMonodromy.NeuroBoyd.Dictionary
+import GodelMonodromy.NeuroBoyd.RingBump

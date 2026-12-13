@@ -1,0 +1,1 @@
+Boyd's bound for K equals 4 is open for degrees 32 to 43. At degree 41A, the hardest condition, AMP equals 4, comes out at about 1.007. It fails by less than 1%.

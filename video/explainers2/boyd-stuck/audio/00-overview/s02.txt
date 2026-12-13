@@ -1,0 +1,1 @@
+An exact search proves every degree up to 31, for all k at once. Certificates prove each k from some degree on, k equals 3 from 31, 4 from 44, and 5 from 75. Open, k equals 4, degrees 32 to 43, and k equals 5, 32 to 74.

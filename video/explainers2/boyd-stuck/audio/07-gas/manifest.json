@@ -1,0 +1,49 @@
+{
+ "id": "07-gas",
+ "voice": {
+  "engine": "qwen",
+  "voice": "aiden",
+  "label": "Aiden (Qwen3-TTS 1.7B)"
+ },
+ "tempo": 1.12,
+ "slides": [
+  {
+   "slide": 1,
+   "file": "s01.mp3",
+   "dur": 9.62,
+   "words": 28
+  },
+  {
+   "slide": 2,
+   "file": "s02.mp3",
+   "dur": 14.82,
+   "words": 48
+  },
+  {
+   "slide": 3,
+   "file": "s03.mp3",
+   "dur": 18.34,
+   "words": 55
+  },
+  {
+   "slide": 4,
+   "file": "s04.mp3",
+   "dur": 19.75,
+   "words": 43
+  },
+  {
+   "slide": 5,
+   "file": "s05.mp3",
+   "dur": 14.68,
+   "words": 45
+  },
+  {
+   "slide": 6,
+   "file": "s06.mp3",
+   "dur": 20.74,
+   "words": 58
+  }
+ ],
+ "speech_total": 98.0,
+ "wpm": 170
+}

@@ -1,0 +1,54 @@
+CbetaE expected e (n=40 / n->inf): beta=1: 0.705/0.730, beta=2: 0.410/0.423, beta=4: 0.223/0.230, beta=10: 0.094/0.097, beta=20: 0.048/0.049
+
+Boyd family x^(3k)+x^(2k)-1 (exact pull-back of w^3+w^2-1):
+  k  1 d   3  e_full 0.0534  e_out 0.2946  e_ang 0.4352   (log d = 1.099)
+  k  2 d   6  e_full 0.0534  e_out 0.2243  e_ang 0.4352   (log d = 1.792)
+  k  3 d   9  e_full 0.0534  e_out 0.2008  e_ang 0.4352   (log d = 2.197)
+  k  4 d  12  e_full 0.0534  e_out 0.1891  e_ang 0.4352   (log d = 2.485)
+  k  5 d  15  e_full 0.0534  e_out 0.1821  e_ang 0.4352   (log d = 2.708)
+  k  6 d  18  e_full 0.0534  e_out 0.1774  e_ang 0.4352   (log d = 2.890)
+  k  8 d  24  e_full 0.0534  e_out 0.1715  e_ang 0.4352   (log d = 3.178)
+  k 10 d  30  e_full 0.0534  e_out 0.1680  e_ang 0.4352   (log d = 3.401)
+  k 13 d  39  e_full 0.0534  e_out 0.1648  e_ang 0.4352   (log d = 3.664)
+  k 20 d  60  e_full 0.0534  e_out 0.1610  e_ang 0.4352   (log d = 4.094)
+
+Selmer x^n - x - 1:
+  d   5  e_full 0.0171  e_out 0.0733  e_ang 0.3037  (house^d 0.000)
+  d  10  e_full -0.0038  e_out 0.3871  e_ang 0.6660  (house^d 0.000)
+  d  20  e_full -0.0009  e_out 1.9121  e_ang 2.2126  (house^d 0.000)
+  d  41  e_full 0.0002  e_out 4.6525  e_ang 4.9645  (house^d 0.000)
+  d  60  e_full -0.0001  e_out 7.4799  e_ang 7.7950  (house^d 0.000)
+
+All non-reciprocal units with G <= 2.1 from search/small_G.csv: 361 polynomials, d = 4..33
+  e_full  max 0.3299 (d 10, G 2.0109, k 4: 1 -1 0 0 0 1 0 0 -1 0 1)   min -0.1364   median 0.0279
+  e_out   max 3.9476 (d 30, G 1.9329, k 10: 1 -1 0 1 -1 0 1 -1 0 1 -1 0 1 -1 0 1 -1 0 1 -1 0 1 -1 0 1 -1 0 1 -1 0 1)   min -0.4396   median 0.3605
+  e_ang   max 4.2542 (d 30, G 1.9329, k 10: 1 -1 0 1 -1 0 1 -1 0 1 -1 0 1 -1 0 1 -1 0 1 -1 0 1 -1 0 1 -1 0 1 -1 0 1)   min 0.0414   median 0.6697
+  per degree, max e_out / max e_ang:
+   d  4  n   2  max e_full 0.028  max e_out 0.507  max e_ang 0.675
+   d  5  n   4  max e_full 0.133  max e_out 0.012  max e_ang 0.212
+   d  6  n   8  max e_full 0.192  max e_out 0.741  max e_ang 0.972
+   d  7  n   7  max e_full 0.203  max e_out 0.613  max e_ang 0.884
+   d  8  n   8  max e_full 0.253  max e_out 0.515  max e_ang 0.823
+   d  9  n   9  max e_full 0.187  max e_out 1.154  max e_ang 1.418
+   d 10  n  11  max e_full 0.330  max e_out 1.659  max e_ang 1.957
+   d 11  n   7  max e_full 0.179  max e_out 0.767  max e_ang 1.056
+   d 12  n  19  max e_full 0.265  max e_out 1.559  max e_ang 1.838
+   d 13  n   3  max e_full 0.180  max e_out 1.155  max e_ang 1.441
+   d 14  n  18  max e_full 0.203  max e_out 1.143  max e_ang 1.434
+   d 15  n  12  max e_full 0.170  max e_out 1.960  max e_ang 2.248
+   d 16  n  17  max e_full 0.253  max e_out 1.542  max e_ang 1.835
+   d 17  n   5  max e_full 0.159  max e_out 1.526  max e_ang 1.822
+   d 18  n  25  max e_full 0.192  max e_out 2.359  max e_ang 2.653
+   d 19  n   5  max e_full 0.168  max e_out 1.932  max e_ang 2.230
+   d 20  n  18  max e_full 0.330  max e_out 1.912  max e_ang 2.213
+   d 21  n  17  max e_full 0.246  max e_out 2.757  max e_ang 3.056
+   d 22  n  17  max e_full 0.179  max e_out 2.323  max e_ang 2.624
+   d 23  n   6  max e_full 0.189  max e_out 2.301  max e_ang 2.604
+   d 24  n  35  max e_full 0.265  max e_out 3.154  max e_ang 3.456
+   d 25  n   9  max e_full 0.133  max e_out 2.715  max e_ang 3.019
+   d 26  n  10  max e_full 0.180  max e_out 2.691  max e_ang 2.996
+   d 27  n  17  max e_full 0.187  max e_out 3.551  max e_ang 3.856
+   d 28  n  28  max e_full 0.203  max e_out 3.108  max e_ang 3.414
+   d 29  n   8  max e_full 0.134  max e_out 3.082  max e_ang 3.389
+   d 30  n  35  max e_full 0.330  max e_out 3.948  max e_ang 4.254
+   d 33  n   1  max e_full 0.053  max e_out 0.167  max e_ang 0.435

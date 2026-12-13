@@ -1,0 +1,4 @@
+[   23s] d 32 sig -1 xf 1.00 x 0.3691 | E0 (relaxed inside, rem 0) 1.00768 | E2 (exact c_in, gamma=0) 0.99187 | E3 (+ S_n in Z, n<=8) 0.99164  S=(0, 0, 0, -7) free=[ 1.440e-01 -5.600e-02  4.000e-03 -7.056e+00] LPs 20
+[   35s]     max E2 over 12 random gamma with |gamma| in {0.005,0.02,0.05}: 0.99187 (gamma=0: 0.99187)
+[   44s] d 32 sig -1 xf 0.96 x 0.3543 | E0 (relaxed inside, rem 0) 1.00042 | E2 (exact c_in, gamma=0) 0.98679 | E3 (+ S_n in Z, n<=8) 0.98658  S=(0, 0, 0, -7) free=[ 0.179 -0.015 -0.077 -6.881] LPs 20
+[   56s]     max E2 over 12 random gamma with |gamma| in {0.005,0.02,0.05}: 0.98680 (gamma=0: 0.98679)

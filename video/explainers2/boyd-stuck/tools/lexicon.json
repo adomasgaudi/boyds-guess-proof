@@ -1,0 +1,32 @@
+{
+ "_note": "Respellings applied to the spoken text before synthesis (whole-word, case-sensitive, longest first). 'all' applies to every engine; an engine block overrides it. Edit after the whisper check (tools/asr_check.py).",
+ "all": {
+  "Erdős–Turán": "Air-dosh Too-rahn",
+  "Schur-Cohn": "Shoor-Cone",
+  "Schur": "Shoor",
+  "Smyth's": "Smith's",
+  "Blaschke": "Blahshka",
+  "Toeplitz": "Teplitz",
+  "Rhin and Wu": "Ran and Woo",
+  "Bilu": "Bee-loo",
+  "Favre": "Fahv",
+  "Rivera-Letelier": "Rivera Leh-tel-yay",
+  "LLL": "L L L",
+  "LP": "L P",
+  "sinh": "sinch",
+  "p-adic": "pee-adic",
+  "x-cells": "x cells",
+  "CPU": "C P U",
+  "Weyl": "Vile",
+  "Smyth": "Smith"
+ },
+ "phonon": {},
+ "ming": {
+  "Schur-Cohn": "Shure Cohn",
+  "Schur": "Shure",
+  "Verblunsky": "Ver-blunsky"
+ },
+ "qwen": {
+  "Toeplitz": "Toeplitz"
+ }
+}

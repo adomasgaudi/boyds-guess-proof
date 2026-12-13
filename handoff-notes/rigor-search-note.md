@@ -1,0 +1,4 @@
+Rigorous search note (AI-only, 12 Dec 2026). Report: boyd-cowork/explore/BOYD-SEARCH-RIGOR.md; code and runs: boyd-cowork/explore/rigor_code/.
+Degrees 1..21 at Boyd's radius are now searched with exact integer (BigInt) pruning. In-disc polynomials = cyclotomic products + the two family members of degree d (3 | d). Survivor sets identical to the float search. Rhin-Wu minima d <= 20 reproduced. 419 CPU s for d = 14..21.
+The program scales at about 8 microseconds per node; d = 22..28 would be feasible (d = 28 about 1.8 CPU hours) if anyone needs the float caveat removed there too.
+Update: degrees 22..27 are now rigorous too (7,706 CPU s). Degree 28 stopped at about 23%, checkpointed, resumable with `bash rigor_code/run_chunk.sh 550 28`. See BOYD-SEARCH-RIGOR.md section 9 for projected costs up to d = 40.

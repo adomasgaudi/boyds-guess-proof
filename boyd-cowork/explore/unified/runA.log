@@ -1,0 +1,48 @@
+k3_d35_35_M_S2.json k 3 degrees 35..35 certs 12 of 12 (Arb-proved only) | adaptive nx=160, splits 0, B&B calls 96, boxes 2072, code f5241ec083 | PROOF OK  1s
+k3_d36_36_M_S2.json k 3 degrees 36..36 certs 12 of 12 (Arb-proved only) | adaptive nx=160, splits 0, B&B calls 96, boxes 1886, code f5241ec083 | PROOF OK  1s
+k3_d37_37_M_S2.json k 3 degrees 37..37 certs 12 of 12 (Arb-proved only) | adaptive nx=160, splits 0, B&B calls 94, boxes 1782, code f5241ec083 | PROOF OK  1s
+k3_d38_38_M_S2.json k 3 degrees 38..38 certs 12 of 12 (Arb-proved only) | adaptive nx=160, splits 0, B&B calls 94, boxes 1734, code f5241ec083 | PROOF OK  1s
+k3_d39_39_M_S2.json k 3 degrees 39..39 certs 12 of 12 (Arb-proved only) | adaptive nx=160, splits 0, B&B calls 94, boxes 1660, code f5241ec083 | PROOF OK  1s
+k3_d40_40_M_S2.json k 3 degrees 40..40 certs 12 of 12 (Arb-proved only) | adaptive nx=160, splits 0, B&B calls 92, boxes 1566, code f5241ec083 | PROOF OK  1s
+k3_d41_44.json k 3 degrees 41..44 certs 60 of 60 (Arb-proved only) | adaptive nx=160, splits 0, B&B calls 0, boxes 0, code f5241ec083 | PROOF OK  0s
+Traceback (most recent call last):
+  File "C:\Users\fresh prince\Desktop\coding\godel-monodromy\boyd-cowork\explore\unified\run.py", line 20, in <module>
+    ok, msg = region(fn, k, a, b)
+              ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\fresh prince\Desktop\coding\godel-monodromy\boyd-cowork\explore\unified\spec_region.py", line 51, in region
+    done.add('%d,%d' % (i, j)); json.dump(sorted(done), open(cfile + '.tmp', 'w')); os.replace(cfile + '.tmp', cfile)
+                                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\boyd-cowork\\explore\\unified\\cache\\fe2c97e6ee7cc81a73d19a11.json.tmp' -> 'C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\boyd-cowork\\explore\\unified\\cache\\fe2c97e6ee7cc81a73d19a11.json'
+Traceback (most recent call last):
+  File "C:\Users\fresh prince\Desktop\coding\godel-monodromy\boyd-cowork\explore\unified\run.py", line 20, in <module>
+    ok, msg = region(fn, k, a, b)
+              ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\fresh prince\Desktop\coding\godel-monodromy\boyd-cowork\explore\unified\spec_region.py", line 51, in region
+    done.add('%d,%d' % (i, j)); json.dump(sorted(done), open(cfile + '.tmp', 'w')); os.replace(cfile + '.tmp', cfile)
+                                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\boyd-cowork\\explore\\unified\\cache\\fe2c97e6ee7cc81a73d19a11.json.tmp' -> 'C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\boyd-cowork\\explore\\unified\\cache\\fe2c97e6ee7cc81a73d19a11.json'
+k3_d44_50_p.json k 3 degrees 44..50 certs 8 of 8 (Arb-proved only) | adaptive nx=160, splits 0, B&B calls 242, boxes 3688, code f5241ec083 | PROOF OK  2s
+Traceback (most recent call last):
+  File "C:\Users\fresh prince\Desktop\coding\godel-monodromy\boyd-cowork\explore\unified\run.py", line 20, in <module>
+    ok, msg = region(fn, k, a, b)
+              ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\fresh prince\Desktop\coding\godel-monodromy\boyd-cowork\explore\unified\spec_region.py", line 51, in region
+    done.add('%d,%d' % (i, j)); json.dump(sorted(done), open(cfile + '.tmp', 'w')); os.replace(cfile + '.tmp', cfile)
+                                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\boyd-cowork\\explore\\unified\\cache\\19395af522c5bd4f72462b70.json.tmp' -> 'C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\boyd-cowork\\explore\\unified\\cache\\19395af522c5bd4f72462b70.json'
+k3_d50_60_L.json k 3 degrees 50..60 certs 18 of 18 (Arb-proved only) | adaptive nx=160, splits 0, B&B calls 266, boxes 3350, code f5241ec083 | PROOF OK  3s
+k3_d60_80_p.json k 3 degrees 60..80 certs 10 of 10 (Arb-proved only) | adaptive nx=160, splits 0, B&B calls 281, boxes 3253, code f5241ec083 | PROOF OK  2s
+k3_d80_120_p.json k 3 degrees 80..120 certs 10 of 10 (Arb-proved only) | adaptive nx=160, splits 0, B&B calls 187, boxes 2183, code f5241ec083 | PROOF OK  2s
+k3_d120_inf_p.json k 3 degrees 120..inf certs 10 of 10 (Arb-proved only) | adaptive nx=160, splits 0, B&B calls 222, boxes 2442, code f5241ec083 | PROOF OK  4s
+k4_d49_53_f7.json k 4 degrees 49..53 certs 24 of 24 (Arb-proved only) | adaptive nx=160, splits 189, B&B calls 2113, boxes 378056, code f5241ec083 | PROOF OK  413s
+k4_d54_55_L.json k 4 degrees 54..55 certs 24 of 24 (Arb-proved only) | adaptive nx=160, splits 0, B&B calls 594, boxes 89840, code f5241ec083 | PROOF OK  91s
+BUDGET; rerun to resume
+k3_d41_44.json k 3 degrees 41..44 certs 60 of 60 (Arb-proved only) | adaptive nx=160, splits 0, B&B calls 280, boxes 4248, code f5241ec083 | PROOF OK  4s
+k4_d56_60_L.json k 4 degrees 56..60 certs 24 of 24 (Arb-proved only) | adaptive nx=160, splits 0, B&B calls 597, boxes 84049, code f5241ec083 | PROOF OK  78s
+k4_d60_66_L.json k 4 degrees 60..66 certs 24 of 24 (Arb-proved only) | adaptive nx=160, splits 0, B&B calls 581, boxes 73803, code f5241ec083 | PROOF OK  69s
+k4_d66_76_L.json k 4 degrees 66..76 certs 24 of 24 (Arb-proved only) | adaptive nx=160, splits 0, B&B calls 552, boxes 65050, code f5241ec083 | PROOF OK  65s
+k4_d76_95_L.json k 4 degrees 76..95 certs 24 of 24 (Arb-proved only) | adaptive nx=160, splits 0, B&B calls 511, boxes 57313, code f5241ec083 | PROOF OK  75s
+k4_d95_130_L.json k 4 degrees 95..130 certs 24 of 24 (Arb-proved only) | adaptive nx=160, splits 0, B&B calls 457, boxes 48637, code f5241ec083 | PROOF OK  74s
+k4_d130_inf_L.json k 4 degrees 130..inf certs 24 of 24 (Arb-proved only) | adaptive nx=160, splits 0, B&B calls 819, boxes 87083, code f5241ec083 | PROOF OK  189s
+ALL DONE A
+LOOP-A-END

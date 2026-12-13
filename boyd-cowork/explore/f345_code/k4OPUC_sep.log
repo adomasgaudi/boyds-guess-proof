@@ -1,0 +1,4 @@
+[    5s] d 41 sig -1 xf 1.00 | radius-only inside 0.98285 | exact 0.98286
+[    9s] d 36 sig -1 xf 1.00 | radius-only inside 0.98726 | exact 0.98727
+[   13s] d 32 sig -1 xf 1.00 | radius-only inside 0.99186 | exact 0.99187
+[   17s] d 32 sig -1 xf 0.90 | radius-only inside 0.97502 | exact 0.97502

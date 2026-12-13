@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Boyd tree</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&amp;family=Geist+Mono:wght@400;500&amp;display=swap">
+<style>
+body{margin:0;background:#ffffff}
+button{font:inherit;cursor:pointer}
+button:focus-visible{outline:2px solid #0b0b0c;outline-offset:2px}
+</style>
+</helmet>
+<div style="width: 1200px; height: 880px; box-sizing: border-box; padding: 32px 36px; background: #ffffff; font-family: Geist, system-ui, sans-serif; color: #0b0b0c; display: flex; flex-direction: column; gap: 18px">
+<div style="display: flex; flex-direction: column; gap: 4px">
+<span style="font-family: 'Geist Mono', monospace; font-size: 12px; letter-spacing: 0.08em; color: #71717a">MOCKUP E · BOYD’S GUESS</span>
+<h1 style="margin: 0; font-size: 26px; font-weight: 600">Tree: Boyd’s guess split into its parts</h1>
+<p style="margin: 0; font-size: 14px; color: #52525b">Read top-down: the guess, its regions, then the pieces. The five dots on the right are the proof ladder: idea, conjecture, numbers, paper, AI referee.</p>
+</div>
+<div style="display: flex; gap: 28px; align-items: flex-start; flex: 1 1 auto; min-height: 0">
+<div style="flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column">
+<sc-for list="{{rows}}" as="r" hint-placeholder-count="16">
+<div onMouseEnter="{{r.hov}}" onClick="{{r.hov}}" style="{{r.style}}">
+<span style="{{r.pad}}"></span><span style="{{r.g}}"></span>
+<span style="{{r.nStyle}}">{{r.n}}</span>
+<span style="display: flex; gap: 4px"><sc-for list="{{r.dots}}" as="d" hint-placeholder-count="5"><span style="{{d}}"></span></sc-for></span>
+</div>
+</sc-for>
+</div>
+<aside style="flex: 0 0 300px; display: flex; flex-direction: column; gap: 10px; padding: 18px 20px; border-left: 2px solid #0b0b0c; min-height: 420px">
+<span style="font-family: 'Geist Mono', monospace; font-size: 11px; letter-spacing: 0.08em; color: #71717a">HOVER A PART · DETAIL</span>
+<h2 style="margin: 0; font-size: 20px; font-weight: 600; line-height: 1.25">{{side.n}}</h2>
+<span style="{{side.statStyle}}">{{side.stat}}</span>
+<div style="display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 4px 10px; font-size: 13px"><span style="color: #71717a">Proof reached</span><span style="font-weight: 600">{{side.stage}}</span><span style="color: #71717a">Surprise</span><span style="font-weight: 600">{{side.surp}}</span></div>
+<p style="margin: 0; font-size: 14px; line-height: 1.5">{{side.d}}</p>
+<p style="margin: 0; font-size: 13px; line-height: 1.45"><b>Next:</b> {{side.nx}}</p>
+<p style="margin: 0; font-family: 'Geist Mono', monospace; font-size: 11px; color: #71717a; overflow-wrap: anywhere">{{side.src}}</p>
+</aside>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px 22px; align-items: center; font-size: 13px; color: #3f3f46; border-top: 1px solid #e4e4e7; padding-top: 12px">
+<span style="display: inline-flex; align-items: center; gap: 8px"><span style="display: inline-block; width: 16px; height: 16px; background: #0b0b0c"></span>done</span>
+<span style="display: inline-flex; align-items: center; gap: 8px"><span style="display: inline-block; width: 16px; height: 16px; box-sizing: border-box; background: linear-gradient(135deg, #0b0b0c 50%, #ffffff 50%); border: 1.5px solid #0b0b0c"></span>in progress</span>
+<span style="display: inline-flex; align-items: center; gap: 8px"><span style="display: inline-block; width: 16px; height: 16px; box-sizing: border-box; border: 1.5px solid #dc2626"></span>open</span>
+<span style="display: inline-flex; align-items: center; gap: 8px"><span style="display: inline-block; width: 16px; height: 2px; background: #d4d4d8"></span>not reached</span>
+<span style="color: #71717a">All AI-only; no human has checked any of it. 12 Dec 2026.</span>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1200,"height":880}}'>
+const P = [{"id": "nu", "n": "Non-units", "g": "Non-reciprocal", "st": 4, "s": "done", "sp": 1, "d": "If |P(0)| ≥ 2 the product of roots forces house^d ≥ 2 at once.", "src": "explore/BOYD-REDUCTION.md Lemma 2", "nx": "Nothing left."}, {"id": "k1", "n": "1 root inside", "g": "Non-reciprocal", "st": 4, "s": "done", "sp": 2, "d": "Reversal turns it into a Pisot number; the Dufresnoy–Pisot list of the smallest Pisot numbers finishes it.", "src": "explore/BOYD-REDUCTION.md Thm 2; BOYD-LIT-FIRSTHAND.md", "nx": "Nothing left."}, {"id": "k2", "n": "2 roots inside, every degree", "g": "Non-reciprocal", "st": 4, "s": "done", "sp": 4, "d": "Theorem F(2): 112 exact certificates for d ≥ 22, AI-refereed, plus the rigorous search for d ≤ 21. Closed 12 Dec 08:10.", "src": "boyd-cowork/explore/BOYD-REFEREE-F.md", "nx": "Human check of two pages and one certificate."}, {"id": "k35", "n": "3–5 roots inside", "g": "Non-reciprocal", "st": 2, "s": "prog", "sp": 3, "d": "Float LP says it holds from degree 41 / 56 / about 90; the Schur remainder is being made rigorous. Older local certificates already cover d ≥ 5,750.", "src": "boyd-cowork/explore/BOYD-F.md §10; BOYD-F345.md", "nx": "Rigorous certificates down to d = 41."}, {"id": "wedge", "n": "Wedge: 6 ≤ k < d/3", "g": "Non-reciprocal", "st": 1, "s": "open", "sp": 5, "d": "Non-reciprocal units with k ≥ 6 roots inside, fewer than a third, degree above 40. The only open region. Three idea sessions since 08:25.", "src": "boyd-cowork/MERGED.md", "nx": "Linear range via Schur, trade-off (T), fresh lenses."}, {"id": "third", "n": "≥ d/3 roots inside", "g": "Non-reciprocal", "st": 4, "s": "done", "sp": 2, "d": "Theorem A: Smyth’s M ≥ θ for non-reciprocal P gives house^d ≥ θ^(3/2) once a third of the roots are inside.", "src": "explore/BOYD-REDUCTION.md Thm A", "nx": "Nothing left."}, {"id": "five", "n": "Five-term family (j = k)", "g": "Non-reciprocal", "st": 4, "s": "done", "sp": 3, "d": "(z^N − c)(z^2k − 1) − c′z^k satisfies Boyd for all N, k, with equality only on Boyd’s family.", "src": "boyd-cowork/explore/BOYD-JK.md Thm 3", "nx": "Nothing left."}, {"id": "T", "n": "Trade-off (T)", "g": "Non-reciprocal", "st": 2, "s": "prog", "sp": 4, "d": "log M ≥ (1 − t)(3/2) log θ with t the share of roots inside. No violation in any data; it would imply Boyd outright.", "src": "boyd-cowork/explore/BOYD-CURVE.md", "nx": "Wedge idea session 2 is trying to prove it."}, {"id": "d21", "n": "Degrees ≤ 21", "g": "Small degrees", "st": 4, "s": "done", "sp": 2, "d": "Exhaustive search with interval arithmetic: nothing below θ^(3/2) except Boyd’s family.", "src": "boyd-cowork/explore/BOYD-SEARCH-RIGOR.md", "nx": "Nothing left."}, {"id": "d40", "n": "Degrees 22–40", "g": "Small degrees", "st": 2, "s": "prog", "sp": 2, "d": "Float-pruned exhaustive search agrees; making it rigorous is deferred (about 20 CPU days at degree 40).", "src": "explore/BOYD-VERIFY.md", "nx": "Deferred: hardcore checking later."}, {"id": "r748", "n": "Reciprocal, s ≤ 187/250", "g": "Reciprocal", "st": 4, "s": "done", "sp": 4, "d": "Generalised Theorem J plus Theorem K, Arb-checked; an AI referee found no error.", "src": "explore/BOYD-CONJ-H.md; boyd-cowork/explore/BOYD-RECIP3.md", "nx": "Nothing left."}, {"id": "rall", "n": "Reciprocal, every s", "g": "Reciprocal", "st": 3, "s": "prog", "sp": 4, "d": "Capacity lemma proved; closure via Haliste 1989 claimed with only a 0.8% margin.", "src": "boyd-cowork/explore/BOYD-RECIP3.md", "nx": "Referee the needle counts and Haliste’s hypotheses."}, {"id": "all", "n": "Boyd’s guess, as a whole", "g": "Whole", "st": 1, "s": "open", "sp": 5, "d": "house^d ≥ θ^(3/2) for every non-cyclotomic algebraic integer, θ³ = θ + 1. Open since 1985.", "src": "boyd-cowork/MERGED.md", "nx": "Close the wedge, then the reciprocal referee."}];
+const STG = ["Idea", "Conjecture", "Numbers", "Paper proof", "AI referee", "Lean"];
+const SP = {"1": "12th grade", "2": "Undergraduate", "3": "Graduate", "4": "PhD specialist", "5": "Professional"};
+const STAT = {done: 'done', prog: 'in progress', open: 'open'};
+const GLYPH = {
+  done: 'display: inline-block; width: 16px; height: 16px; box-sizing: border-box; background: #0b0b0c; border: 1.5px solid #0b0b0c;',
+  prog: 'display: inline-block; width: 16px; height: 16px; box-sizing: border-box; background: linear-gradient(135deg, #0b0b0c 50%, #ffffff 50%); border: 1.5px solid #0b0b0c;',
+  open: 'display: inline-block; width: 16px; height: 16px; box-sizing: border-box; background: #ffffff; border: 1.5px solid #dc2626;',
+  none: 'display: inline-block; width: 16px; height: 2px; background: #d4d4d8;'};
+class Component extends DCLogic {
+constructor(props) { super(props); this.state = { sel: 'wedge' }; }
+renderVals() {
+const st = this.state;
+const S = P.find(p => p.id === st.sel) || P[0];
+const hov = id => () => this.setState({ sel: id });
+const base = { side: { n: S.n, stat: STAT[S.s], statStyle: 'display: inline-block; align-self: flex-start; padding: 2px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; ' + ({done: 'background: #0b0b0c; color: #ffffff;', prog: 'background: #f4f4f5; color: #0b0b0c; border: 1.5px dashed #0b0b0c;', open: 'background: #ffffff; color: #dc2626; border: 1.5px solid #dc2626;'})[S.s], stage: STG[S.st], surp: SP[S.sp], d: S.d, src: S.src, nx: S.nx } };
+const T = [[0, 'all'], [1, null, 'Non-units'], [2, 'nu'], [1, null, 'Non-reciprocal units'], [2, 'k1'], [2, 'k2'], [2, 'k35'], [2, 'wedge'], [3, 'five'], [3, 'T'], [2, 'third'], [1, null, 'Small degrees'], [2, 'd21'], [2, 'd40'], [1, null, 'Reciprocal'], [2, 'r748'], [2, 'rall']];
+const rows = T.map(([lv, id, lab]) => { const p = id ? P.find(q => q.id === id) : null;
+  return { pad: 'display: inline-block; width: ' + (lv * 26) + 'px; flex: none;', g: p ? GLYPH[p.s] : 'display: none;', n: p ? p.n : lab,
+    nStyle: p ? 'flex: 1 1 auto; font-size: 15px; font-weight: ' + (lv === 0 ? 700 : 500) + '; color: ' + (p.s === 'open' ? '#dc2626' : '#0b0b0c') + ';' : "flex: 1 1 auto; font-family: 'Geist Mono', monospace; font-size: 11px; letter-spacing: 0.08em; color: #71717a; text-transform: uppercase;",
+    hov: p ? hov(p.id) : (() => {}),
+    dots: p ? [0, 1, 2, 3, 4].map(c => 'display: inline-block; width: 9px; height: 9px; border-radius: 50%; box-sizing: border-box; ' + (c <= p.st ? 'background: #0b0b0c;' : 'border: 1px solid #d4d4d8;')) : [],
+    style: 'display: flex; align-items: center; gap: 10px; padding: ' + (p ? '7px 6px' : '12px 6px 2px') + '; border-bottom: 1px solid ' + (p ? '#f4f4f5' : 'transparent') + ';' + (p && st.sel === p.id ? ' background: #fafafa; box-shadow: inset 3px 0 0 #0b0b0c;' : '') }; });
+return Object.assign(base, { rows });
+}
+}
+</script>
+</body>
+</html>

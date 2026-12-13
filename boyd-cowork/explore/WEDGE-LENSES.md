@@ -1,4 +1,4 @@
-Status: SIXTH REPORT (12 Dec 2026, one AI session, Fable 5.2; nothing refereed, nothing read by a human). Boyd's guess is NOT proved. NEW (section 11): a LINEAR RANGE, proved on paper: Theorem L, Boyd's guess holds whenever the first asymmetric index j <= d/58, in particular for every k <= d/58 (borders k = 3: 172, 5: 286, 10: 571, 100: 5704). Sharpened in 11.5 (Theorem L2, tail of the energy): j <= d/47 for every k <= d/3, and every k <= d/38 (borders k = 3: 112, 5: 187, 10: 372, 100: 3720). Three inputs: Theorem H* (section 10: Newton's identity for Psi plus Parseval), the energy identity sum sigma_K^2/K <= 2 d log M (from |Res(P,P*)| >= 1; WEDGE-SCHUR's, re-derived in 11.1), and the new Lemma D: every outside root has height <= c/d (house), so the outside height measure has bounded density and its Fourier coefficients up to j have l^2 norm <= about 0.21, independent of j. The clustering statement about the inside roots (10.4) is not needed. Open: d/58 < j < d/3 (contains the low-degree problem by stretch invariance; needs exact tools, see 11.4). Earlier passes: sections 2-10 (Psi, Theorems G1, G4, U, R, H, H*, U2, U3). Fifth pass (section 12, joint step with WEDGE-SCHUR): Theorem WH (their B-type exact head with my l^2 remainder), Theorem L3 (j <= d/23.8 when c_j s_(-j) <= 0), Lemma Z2 (second-order remainder, constant 0.578 e^(j w_max)); and a negative finding: no inequality at the single index j passes about k = d/25, even with the conjectured second-order bound (S2*), because |s_j| near 0.155 d makes Psi_j small. The strip needs coefficients beyond j (a tree at the house radius). Sixth pass (section 13): the tree at the house radius is NEGATIVE as a j-free tool (about 5d children per node: the symmetric part of each coefficient pair has weight 2nc/d and absorbs the integer part); the strip d/18 < j, k < 0.289 d reduces to joint caps for (Tr beta, Tr beta^2)/d, beta = alpha^j.
+Status: EIGHTH REPORT (12 Dec 2026, one AI session, Fable 5.2; nothing refereed, nothing read by a human). Boyd's guess is NOT proved. NEW (section 11): a LINEAR RANGE, proved on paper: Theorem L, Boyd's guess holds whenever the first asymmetric index j <= d/58, in particular for every k <= d/58 (borders k = 3: 172, 5: 286, 10: 571, 100: 5704). Sharpened in 11.5 (Theorem L2, tail of the energy): j <= d/47 for every k <= d/3, and every k <= d/38 (borders k = 3: 112, 5: 187, 10: 372, 100: 3720). Three inputs: Theorem H* (section 10: Newton's identity for Psi plus Parseval), the energy identity sum sigma_K^2/K <= 2 d log M (from |Res(P,P*)| >= 1; WEDGE-SCHUR's, re-derived in 11.1), and the new Lemma D: every outside root has height <= c/d (house), so the outside height measure has bounded density and its Fourier coefficients up to j have l^2 norm <= about 0.21, independent of j. The clustering statement about the inside roots (10.4) is not needed. Open: d/58 < j < d/3 (contains the low-degree problem by stretch invariance; needs exact tools, see 11.4). Earlier passes: sections 2-10 (Psi, Theorems G1, G4, U, R, H, H*, U2, U3). Fifth pass (section 12, joint step with WEDGE-SCHUR): Theorem WH (their B-type exact head with my l^2 remainder), Theorem L3 (j <= d/23.8 when c_j s_(-j) <= 0), Lemma Z2 (second-order remainder, constant 0.578 e^(j w_max)); and a negative finding: no inequality at the single index j passes about k = d/25, even with the conjectured second-order bound (S2*), because |s_j| near 0.155 d makes Psi_j small. The strip needs coefficients beyond j (a tree at the house radius). Sixth pass (section 13): the tree at the house radius is NEGATIVE as a j-free tool (about 5d children per node: the symmetric part of each coefficient pair has weight 2nc/d and absorbs the integer part); the strip d/18 < j, k < 0.289 d reduces to joint caps for (Tr beta, Tr beta^2)/d, beta = alpha^j. Seventh pass (section 14): branch (A) of WEDGE-SCHUR (s_j = c_j j) is NOT killed above tau = 0.1 by a proof. New: Theorem D0 (head-free: if c_j s_(-j) <= 0 and no inside root is deeper than c(1 - tau)/j then Boyd, every tau <= 1/3; certifies all 83 wedge polynomials of the data); the true second-order constant is about 0.17 against H2's 1.52 (expansion proved to second order, global value numerical), which would kill (A) up to tau = 0.245; the obstruction is one deep inside root. Eighth pass (section 15): the depth statement is NOT proved; pointwise it fails for some units with G = 1.97 (none found with G < B), the averaged form Exc <= 0 never failed for tau <= 1/3 below G = 7.4. Proved: Theorem D1 (branch (A) dead unless an inside root is deeper than Y1(tau)/j, Y1 = 0.87, 0.68, 0.56 at tau = 0.1, 0.2, 0.25), the proximity lemma (|h(b)| <= 2|b|^j: a deep inside root needs a cluster of outside roots), depth O(1/sqrt(j)) unconditionally.
 
 Labels: [P] proved on paper here; [N] numbers only (script named); [S] sounds good, not tested; [DEAD] with reason. Scripts: `explore/lenses_code/` (Python 3.12, numpy/scipy/sympy; each runs in under 3 minutes on one core).
 
@@ -410,3 +410,84 @@ In WEDGE-SCHUR's H2 the constant G^2 can be replaced by G_<^2, G_< := || T_(j-1)
 
 ### 13.5 Dead in this pass
 - Prefix tree in (u_n, v_n) at the house radius (13.1). - Zero-free h as an extra SDP constraint (13.2). - Depth 2 with independent real s_j, s_(2j) (13.3). - M(r) = max_{|z|=r} |Psi| by Hadamard three circles or Schwarz-Pick: equals G at depth 1/j. - Dilation in H2: costs r^(-2j) as in Lemma Z2.
+
+---------------------------------------------------------------------------------------------------
+
+## 14. Seventh pass: the constant of the second-order bound, and branch (A) of WEDGE-SCHUR 12.4
+
+Target: branch (A): s_j = c_j j (Boyd's value), so X = c_j R^(-j) exactly, and a counterexample needs Delta := |X| - (G - 1/G) >= R^(-j) - (G - 1/G) >= 0.3665 (1/3 - tau). With WEDGE-SCHUR's H2 (Delta <= G E ||l|| <= 1.52 lam^2, lam^2 := sum_{m<j} l_m^2) the branch dies only below tau = 0.1.
+Result: NOT killed above 0.1 by a proof. Found: (1) a head-free exact criterion (Theorem D0) that kills the branch unless one inside root is much deeper than the others, and certifies every wedge polynomial in the data; (2) the true constant is about 0.17, not 1.52 [second-order expansion P, global value N]; (3) why the proof does not close.
+
+### 14.1 The zero form of X and Theorem D0 (no condition on the head) [P]
+With lam_i := log(R/|a_i|) >= 0 (depth below the house; sum lam_i = c) and phi_i the angle of a_i:
+  j X = sum_i [ (a_i/R)^j - (R/conj a_i)^j ] = - sum_i 2 sinh(j lam_i) e^(i j phi_i),   so   |X| <= (2/j) sum_i sinh(j lam_i).
+Put phi_c(y) := sinh y - (sinh c / c) y (convex, <= 0 on [0, c]) and Exc := (2/j) sum_i phi_c(j lam_i). Since sum j lam_i = j c:
+  |X| <= (G - 1/G) + Exc.
+Theorem D0. If every root has j lam_i <= c, then |X| <= G - 1/G. Outside roots always qualify (lam <= c/d). An inside root b qualifies iff |b|^j >= G^(-(1 - tau)), i.e. its depth w_b <= c (1 - tau)/j. Hence: if c_j s_(-j) <= 0 (so |X| >= R^(-j)) and no inside root is deeper than c (1 - tau)/j, then G - 1/G >= G^(-tau) and Boyd's guess holds, for every tau <= 1/3 and every head.
+Tight at Boyd's family (all inside roots have j lam = c exactly; Exc = 0). The product of the j smallest moduli is always >= G^(-(1-tau)) (the roots multiply to 1), so D0 can fail only when the deepest inside root is deeper than the average of the j deepest; it holds automatically for stretches and whenever the j deepest roots have equal modulus.
+[N] `depth_excess.py`: Exc <= 0 for all 363 data polynomials; D0's hypothesis holds for 348 of them and for ALL 83 wedge polynomials, where also c_j s_(-j) <= 0; median of j lam_max / c in the wedge 0.42, largest 0.98. So D0 alone certifies the whole wedge data with no head information.
+Consequence for branch (A): it needs Exc >= 0.3665 (1/3 - tau): an inside root deeper than c(1 - tau)/j, by an amount that grows as tau falls. This replaces "the head must be large" by "the inside depths must be very unequal at scale 1/j".
+
+### 14.2 The true constant [P to second order, N globally]
+Write Psi = (1 + G u)/(1 + u/G), u a Schur function with u(0) = 0, eta^2 := sum_{0<n<j} u_n^2, S := G - 1/G. To second order in the head: l_n = -S u_n; X = S u_j - S ((G + 1/G)/2) (u^2)_j; and the Schur disc for u_j has radius 1 - eta^2 (rigorous: prod (1 - gamma_i^2) <= 1 - eta^2 by Jensen) and a centre of third order. So
+  max |X| = S + S ( ((G + 1/G)/2) |(u^2)_j| - eta^2 ) + O(eta^3) <= S + (tanh(c/2)/2) lam^2 + O(lam^3),   tanh(c/2)/2 = 0.104 at G = B.
+The head costs twice: it shrinks the room of Psi_j (the term -S eta^2, absent from H2 and from 12.3) and it shifts X (the term in (u^2)_j). The two nearly cancel (0.947 against 0.869 per unit eta^2). In zero language: perturbing Boyd's configuration by depths delta_i gains (jS/2) sum delta_i^2 in |X| and creates a head of energy >= 4 j sum delta_i^2, ratio S/8 = 0.109.
+[N] `delta_opt.py`: maximising Delta / lam^2 over all jets of functions bounded by G (Schur parameters, zeros allowed): 0.104 (j = 2, the formula), 0.132, 0.154, 0.169, 0.170, 0.170, 0.170 for j = 3, 4, 6, 8, 12, 16 at G = B (0.158 at G = 1.35). The maxima sit at large heads (lam^2 between 1.4 and 5.7).
+Conjecture (Delta). |[z^j] log Psi| <= (G - 1/G) + C lam^2 with C = 0.17 at G = B, for every Psi bounded by G with Psi(0) = 1. Compare: H2 gives 1.52, (S2*) of 12.4 would give 0.578.
+What each constant buys for branch (A) (`branchA.py`; lam^2 bounded by Lemma T and Lemma D with all the energy in the head; needed C = margin / lam^2):
+
+| tau | 0.10 | 0.12 | 0.15 | 0.18 | 0.20 | 0.23 | 0.25 | 0.27 | 0.289 |
+|---|---|---|---|---|---|---|---|---|---|
+| needed C (t = tau) | 1.69 | 1.20 | 0.75 | 0.48 | 0.35 | 0.22 | 0.16 | 0.105 | 0.067 |
+
+So C = 1.52 kills (A) up to tau = 0.105, C = 0.578 up to 0.17, C = 0.17 up to 0.245. Above 0.25 no constant of this kind is enough: the bound for the head energy must improve as well.
+
+### 14.3 Why the proof does not close [P for the reductions]
+- Exact reduction: X = S (u_j - m) + X^0, |u_j - m| <= 1 - eta^2, where X^0 is the j-th log-coefficient of the maximal-entropy extension of the head (trailing Schur parameters 0). So Delta <= |X^0| - S eta^2, and one needs |X^0| <= (0.947 + small) eta^2. Any crude bound for the third-order terms (they come with sup-type norms: sup |u_<| or e^(j w_max)) is larger than the gap 0.078 eta^2 at the sizes that matter (eta about 0.4 to 0.5).
+- In zero language the statement is: head energy >= (1/C) Exc. The extremal configurations are a few deep zeros on a balanced background; a deep zero at depth y/j costs head energy about 4 y^2 I(y)/j and gains 2 phi_c(y)/j, ratio bounded (0.107 at y = 2), but the background may cancel part of its head, and I have no lower bound for a sum of exponentials with cancellation.
+- Inside-root route [P, too weak]: by a Polya kernel (weights (1 - m/j) e^(-2mW), W >= the deepest depth; cross terms then >= -2 w_b w_b') and Lemma D: sum_b sum_{m<j} (1 - m/j) e^(-2mW) (2 sinh(m w_b)/m)^2 <= Omega + 2 x^2, Omega := sum_{m<j} (O_m/m)^2. The damping e^(-2mW) needed for positivity removes exactly the deep roots: the linear programme over depth distributions is unbounded (`inside_lp.py`). Dead as it stands.
+- So the obstruction is the same for the third time (12.3, 13.4, here): one inside root much deeper than 1/j. Soft tools see it only at order 1/j.
+
+### 14.4 The statement that would finish branch (A)
+(Depth) For an irreducible non-reciprocal unit with G < B and first asymmetric index j: (2/j) sum_i phi_c(j lam_i) < R^(-j) - (G - 1/G). Sufficient: every inside root has |b|^j >= G^(-(1 - tau)), i.e. house(P*) <= house(P)^((d - j)/j). True for j = 1 (product of the roots), for all 83 wedge polynomials of the data, and in Boyd's family with equality. It is a statement about moduli only: R^(2j) sum |a_i|^(-j) - sum |a_i|^j < j. Not proved.
+
+---------------------------------------------------------------------------------------------------
+
+## 15. Eighth pass: the depth statement
+
+Statement tried: in a counterexample every inside root has |b|^j >= G^(-(1-tau)) (then Theorem D0 kills branch (A)). Result: NOT proved, and in this pointwise form it is false for general units; the correct target is the averaged form Exc < R^(-j) - (G - 1/G). Proved in this pass: Theorem D1 (the shallow threshold of D0 doubles), the proximity lemma (a deep inside root needs a cluster of outside roots), an unconditional depth bound of order 1/sqrt(j), and an identity for the cross terms of the energy.
+
+### 15.1 What is true numerically [N]
+`depth_test3.py`, 223,335 random units (degree 6 to 21, height <= 3, symmetric head imposed, reducible ones included):
+- tau <= 0.2: no failure of the pointwise statement, Exc <= 0 always.
+- 0.2 < tau <= 1/3: the pointwise statement fails 232 times (smallest G among the failures 1.968: d = 7, j = 2, deepest root 4.7 per cent too deep), but Exc <= 0 except 4 cases, all with G >= 7.4.
+- tau > 0.42: both fail often (Exc > 0 from G = 3.18).
+On the search data (G <= 2.1) and on all 812 height-1 units of degree 5 to 11 with G <= 3 (`depth_fail.py`): no failure of either; equality cases exist (ratio 1.00).
+So the pointwise statement is not a theorem about all units; nothing found against it for G < B. The robust statement is Exc <= 0, i.e. (2/j) sum_i sinh(j lam_i) <= G - 1/G, for small G and tau <= 1/3.
+
+### 15.2 Theorem D1 (shallow inside roots, twice the threshold of D0) [P]
+If every inside root has j w_b <= Y, then (phi_c convex, the outside roots contribute <= 0, extreme distribution on {0, Y}):
+  Exc <= 2 [ (x/Y) phi_c(Y + c tau) + (t/tau - x/Y) phi_c(c tau) ].
+Hence branch (A) (and every case with c_j s_(-j) <= 0) is dead unless some inside root has j w_b > Y1(tau):
+
+| tau | 0.06 | 0.10 | 0.15 | 0.20 | 0.25 | 0.289 | 0.32 |
+|---|---|---|---|---|---|---|---|
+| D0 threshold c(1 - tau) | 0.396 | 0.380 | 0.359 | 0.337 | 0.316 | 0.300 | 0.287 |
+| D1 threshold Y1 | 0.936 | 0.870 | 0.779 | 0.677 | 0.556 | 0.444 | 0.336 |
+
+(worst case t = tau, x = (1 - t) c, G = B). The mean of j w_b is x tau/t <= 0.42, so a counterexample in branch (A) has an inside root at least 1.5 to 2.4 times deeper than the mean.
+
+### 15.3 Proximity lemma: a deep inside root needs a cluster of outside roots [P]
+f = eps P/P* = A/h, A the Blaschke product of the inside roots, h that of the reflected outside roots 1/conj(a), A(0) = h(0) = 1/M. Since f = 1 mod w^j: A - h = w^j q with q analytic in the disc and |q| <= 2 (maximum principle). At an inside root A(b) = 0, so
+  |h(b)| = |b|^j |q(b)| <= 2 |b|^j,   i.e.   j w_b <= log 2 + sum_{a out} log( |a - b| / |1 - conj(a) b| ).
+Each term is about lam_a times the Poisson kernel of b at the angle of a, and lam_a <= c/d. So j w_b <= log 2 + c n_b, where n_b is the number of outside roots seen from b at angular scale w_b, divided by d (n_b = 1 - t for a uniform distribution). An inside root with j w_b = 2 needs three times the average density of outside roots in a window of width about 2/j around its direction.
+Unconditional consequence (Harnack): j w_b <= log 2 + x coth(w_b'/2) with w_b' = w_b - c/d, so w_b <= about sqrt(2x/j): every inside root has depth O(1/sqrt(j)). With the energy bound on root counts this improves to j w_b = O(d^(1/4)). The statement needs O(1). The missing step is again a count of roots in a window of size 1/j, where the energy allows a surplus of order sqrt(d).
+[N] `proximity_check.py`: 2369 inside roots of the data: the inequality holds with slack >= 0.38, and |q(b)| <= 1.37 (the bound 2 is crude; |q(0)| = 1/M).
+
+### 15.4 The cross terms of the energy identity are the depths [P]
+sum_{a out} log(|a - b|/|1 - conj(a) b|) = -log|h(b)|. So the term dropped in 11.1 is exactly -2 sum_b log|h(b)| = 2 j x - 2 sum_b log|q(b)|, and
+  sum_{K>=1} sigma_K^2/K = 2 (d - j) x - log|Res(P, Q)| + 2 sum_{b in} log|q(b)|,
+where eps P - P* = w^j Q(w), Q an integer polynomial of degree d - 2j ((anti)palindromic), and |Res(P,P*)| = |Res(P,Q)|. With |q| <= 2 this is weaker than 11.1 (2k log 2 against 2jx); with |q(b)| <= 1 it would lower the energy budget from 2dx to 2(d - j)x. Not proved; in the data |q(b)| exceeds 1 for some roots.
+
+### 15.5 Where branch (A) stands
+Dead if no inside root is deeper than Y1(tau)/j (15.2). Alive only with an inside root deeper than that, which needs a local cluster of outside roots (15.3). No proof that such a cluster is impossible for G < B: every soft bound for root counts at scale 1/j has an error of order sqrt(d), and the statement is an equality at Boyd's family. Two exact handles remain untested: (i) the function q = (A - h)/w^j, bounded by 2 with q(0) = +-1/M, whose values at the inside roots are the depths; (ii) Res(P, Q) with Q of degree d - 2j.

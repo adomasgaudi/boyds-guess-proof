@@ -1,0 +1,81 @@
+{
+ "id": "06-equi",
+ "voice": "Delia (Phonon 31M)",
+ "wer": 0.054,
+ "missed": [],
+ "slides": [
+  {
+   "slide": 1,
+   "wer": 0.0,
+   "terms": {},
+   "asr": "Can theorems on the equidistribution of conjugates close k equals 4 at degrees 32 to 43? Our verdict is no."
+  },
+  {
+   "slide": 2,
+   "wer": 0.034,
+   "terms": {
+    "Weyl": {
+     "ok": true,
+     "score": 1.0
+    },
+    "cyclotomic": {
+     "ok": true,
+     "score": 1.0
+    }
+   },
+   "asr": "At the top point, the EM equals 4 condition depends only on the frequency 4 Vial sum of the outer root angles. At degree 41, it must be at most 10.36. The current cyclotomic LP gives 10.54. So, the outer roots must be spread evenly at the resolution of a quarter turn."
+  },
+  {
+   "slide": 3,
+   "wer": 0.102,
+   "terms": {
+    "Erdős": {
+     "ok": true,
+     "score": 0.92
+    },
+    "Turán": {
+     "ok": true,
+     "score": 1.0
+    },
+    "Bilu": {
+     "ok": true,
+     "score": 1.0
+    },
+    "Favre": {
+     "ok": true,
+     "score": 1.0
+    },
+    "Rivera": {
+     "ok": true,
+     "score": 1.0
+    },
+    "Letelier": {
+     "ok": true,
+     "score": 1.0
+    }
+   },
+   "asr": "The known theorems of Beelu, of Favre and Rivera-Lettelier, and of Erdosch 2 Ron type have errors of size the square root of log D over D. At these degrees, that is about 0.3, larger than the scale we need to resolve, 1 over K, a quarter. The two curves cross only near degree 70."
+  },
+  {
+   "slide": 4,
+   "wer": 0.077,
+   "terms": {
+    "Erdős": {
+     "ok": true,
+     "score": 1.0
+    },
+    "Turán": {
+     "ok": true,
+     "score": 1.0
+    }
+   },
+   "asr": "In floating point, at degree 41, Airdosh 2 Ron gives 1.54, which is trivial. The discriminant energy gives 1.36, and the resultant of P with its reciprocal gives 1.03. We need less than 0.993. The cause is a self-energy floor, regularizing each root cost about log D. And the certificate LP is already an equidistribution bound, about 2.7 times sharper."
+  },
+  {
+   "slide": 5,
+   "wer": 0.0,
+   "terms": {},
+   "asr": "So we recommend closing this line for these degrees. Two cheap checks remain. Read the mixed inner-outer energy off nearly extremal polynomials from the exact search and test on paper rotated resultants, which pair roots a quarter turn apart."
+  }
+ ]
+}

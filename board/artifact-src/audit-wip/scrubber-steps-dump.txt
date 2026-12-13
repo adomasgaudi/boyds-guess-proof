@@ -1,0 +1,404 @@
+N0 s = 1 (Pritsker) · d ≤ 28 literature
+N1 s = 1 only (Pritsker 2021)
+N2 literature: Rhin–Wu 2007, not yet read
+N3 open
+N4 s = 1: Pritsker 2021 (literature)
+N5 s ≤ 0.70 (Theorem K) and s = 1
+N6 s ≤ 0.70: Theorem K (given J and D)
+N7 Theorem 2: reversal + Pisot list
+N8 Theorem A: house^(d-k) ≥ M ≥ θ (Smyth 1971, cited)
+N9 Theorem A (Smyth)
+N10 float search d ≤ 40
+N11 Theorem F effective, d ≥ 9,353
+N12 Theorem F effective, d ≥ 38,162
+N13 Theorem F effective, d ≥ 108,371
+N14 Theorem F effective, d ≥ 234,226
+N15 fixed k only (k = 6 from d ≥ 447,135)
+N16 Theorem 2, refereed 10 Dec
+N17 Theorem A, refereed 10 Dec (Smyth cited, not read first-hand)
+N18 Theorem A, refereed 10 Dec
+N19 certificates, d ≥ 1,400
+N20 certificates, d ≥ 5,750
+N21 s ≤ 187/250 (= 0.748, a certificate parameter) (J_G) and s = 1
+N22 s ≤ 187/250: J_G (Arb)
+N23 float LP from d = 41
+N24 F(2): 48 Arb certificates, d ≥ 41
+N25 s ≤ s₁ (≈ 0.992) (two-cut) and s = 1
+N26 s ≤ s₁ (≈ 0.992): two-cut bound
+N27 float certificates from d = 41
+N28 float certificates from d = 56
+N29 float certificates, borderline below 100
+N30 Theorem T, all s, given Haliste (not yet read)
+N31 s₁ (≈ 0.992)–1: Theorem T, given Haliste (second hand)
+N32 exact search
+N33 F(2) certificates, d 22–40 (by the referee session)
+N34 Theorem T, given Robinson, Dimitrov, Haliste
+N35 s₁ (≈ 0.992)–1: Theorem T (Haliste read first-hand)
+N36 Arb-proved before the 11:13 pruning fix
+N37 Theorem T refereed (rests on 3 cited theorems)
+N38 Theorem T, refereed (all s)
+N39 Theorem U, d ≥ 2,621
+N40 Theorem U, d ≥ 4,633
+N41 Theorem R: k + 1 ≤ c_R·√d (c_R = (2·log φ/(3·log θ) − 1)/√((3/2)·log θ) ≈ 0.2169) (k = 6 from d ≈ 1,042)
+N42 F(2), refereed 09:05
+N43 float certificates
+N44 single degree passes (float)
+N45 certificates
+N46 Theorem L, d ≥ 286 (paper)
+N47 k ≤ d/58 proved (Theorem L; k = 6 from d ≥ 343)
+N48 Theorem L: k ≤ d/58 (paper)
+N49 certificates fail
+N50 Theorem L2, d ≥ 187 (paper)
+N51 k ≤ d/38 proved (Theorem L2; k = 6 from d ≥ 224)
+N52 Theorem L2: k ≤ d/38 (paper)
+N53 float search; certificates fail
+N54 only k ≥ τ₂·d (τ₂ = 1 − (2/3)·log M(x⁵ − x⁴ + x² − x + 1)/log θ ≈ 0.289) numerical: see the k/d strip
+N55 k ≥ τ₂·d (τ₂ ≈ 0.289): SDP floor (floats)
+N56 certificates (adaptive cells)
+N57 certificates pass (not yet Arb-verified)
+N58 certificates fail (the earlier sampled float LP passed)
+N59 certificates pass in floats; Arb re-run fails
+N60 exact search d 28–30
+N61 exact search running
+N62 passes with the confinement lemma (not yet Arb-verified)
+N63 exact search d 28–31
+N64 per-degree certificates, run through the confinement code (no annulus was needed, so the lemma is not used)
+N65 per-degree certificates + confinement lemma (lemma unrefereed)
+N66 Lean: search pruning and leaf test sound (Toeplitz.lean); Newton identities, scaling and the run itself are hypotheses
+N67 Lean: chain, engine, S0, index lemma, certificate lemma steps; Schur theorem, resultant fact, root count and the Arb numerics are hypotheses
+N68 float: coupled Schur bound + new R(z⁴) keys pass (worst box 0.976 < 0.993 at d = 41); not yet Arb-verified
+N69 exact search stopped at d = 32 (about 90 % done, resumable); owner: no more number crunching
+N70 Lean: Smyth's theorem and the row fully proved in Lean (kernel), no hypothesis
+N71 Lean: row proved from one cited hypothesis (Dufresnoy–Pisot list)
+N72 Lean: row proved from one hypothesis (Theorem T, unrefereed); Kronecker proved
+N73 Lean: reduction data, index lemma, Schur formulas m ≤ 5, stage and certificate data proved; remaining: certificate and box numerics
+N74 Lean: search start-up, Newton, reductions, classification proved; remaining: completeness of the search output
+N75 Lean: k = 1 row proved in Lean for d ≥ 9 with no hypothesis (Dufresnoy–Pisot tree kernel-checked)
+N76 Lean: confinement lemma proved; left: program output (box tests, annulus certificates, split trees)
+N77 Lean: search re-run in the Lean kernel for d ≤ 9 (no hypothesis); 10 ≤ d ≤ 31 still trusts the search output
+N78 Lean: fully kernel-checked (acceptance of all 480 cells and all 16 certificates), no trusted input
+N79 Lean: acceptance kernel-checked; 48 certificate bounds being kernel-checked (T6)
+N80 exact search d = 32 PROVED (13 Dec 08:30), all k; not yet in Lean
+N81 coupled Schur bound + R(z⁴) keys, Arb-proved (13 Dec 10:20); new code unrefereed
+N82 Lean v24–v25 (08:42, 10:01): acceptance of every uniform k = 3 stage (d ≥ 35) kernel-checked; split trees of d = 32–34 logged and kernel-checked (audit C5 closed); certificate bounds still hypotheses
+N83 coupled Schur bound + R(z⁴) keys, Arb-proved (13 Dec 10:20); AI referee (10:34): SOUND WITH FIXES, no soundness error, procedural fixes F1–F7 (applied 10:37, re-verification running)
+N84 Lean: acceptance kernel-checked; certificate bounds of stage 41–∞ being kernel-checked (T6): 14 of 48 so far
+
+#0 8 Dec ≈ | Start: only the literature (Rhin–Wu, d ≤ 28, not yet read) and Pritsker (reciprocal, s = 1)
+   rc 1-28:A/N0 29-∞:A/N1
+   k1 1-28:N/N2 29-∞:O/N3
+   k2 1-28:N/N2 29-∞:O/N3
+   k3 1-28:N/N2 29-∞:O/N3
+   k4 1-28:N/N2 29-∞:O/N3
+   k5 1-28:N/N2 29-∞:O/N3
+   kw 1-28:N/N2 29-∞:O/N3
+   ka 1-28:N/N2 29-∞:O/N3
+   ts [[0, 0.3333333333333333, 'O', 3]]
+   ss [[0, 0.995, 'O', 3], [0.995, 1, 'P', 4]]
+   ks [[0.3333333333333333, 1, 'O', 3]]
+
+#1 8 Dec 19:32 ≈ | Theorem K: reciprocal, s ≤ 0.70 (given J and D)
+   rc 1-∞:A/N5
+   ss [[0, 0.7036, 'P', 6], [0.7036, 0.995, 'O', 3], [0.995, 1, 'P', 4]]
+
+#2 10 Dec 03:48 | Theorem 2: k = 1 for every degree (Pisot list); Theorem A: k ≥ d/3 (Smyth)
+   k1 1-∞:P/N7
+   ka 1-∞:P/N8
+   ks [[0.3333333333333333, 1, 'P', 9]]
+
+#3 10 Dec 08:50 | Float search: every degree ≤ 40
+   k2 1-40:N/N10 41-∞:O/N3
+   k3 1-40:N/N10 41-∞:O/N3
+   k4 1-40:N/N10 41-∞:O/N3
+   k5 1-40:N/N10 41-∞:O/N3
+   kw 1-40:N/N10 41-∞:O/N3
+
+#4 10 Dec 09:07 | Theorem F made effective (fixed k, huge d)
+   k2 1-40:N/N10 41-9352:O/N3 9353-∞:P/N11
+   k3 1-40:N/N10 41-38161:O/N3 38162-∞:P/N12
+   k4 1-40:N/N10 41-108370:O/N3 108371-∞:P/N13
+   k5 1-40:N/N10 41-234225:O/N3 234226-∞:P/N14
+   kw 1-40:N/N10 41-447134:O/N3 447135-∞:A/N15
+
+#5 10 Dec 09:23 | AI referee: Theorem 2 (k = 1) correct, given the Pisot list
+   k1 1-∞:R/N16
+   ka 1-∞:R/N17
+   ks [[0.3333333333333333, 1, 'R', 18]]
+
+#6 10 Dec 11:23 | Local route: k = 2 from d ≥ 1,400, k = 3 from 5,750
+   k2 1-40:N/N10 41-1399:O/N3 1400-∞:P/N19
+   k3 1-40:N/N10 41-5749:O/N3 5750-∞:P/N20
+
+#7 10 Dec 12:01 | Reciprocal: s ≤ 187/250 by J_G (Arb)
+   rc 1-∞:A/N21
+   ss [[0, 0.748, 'P', 22], [0.748, 0.995, 'O', 3], [0.995, 1, 'P', 4]]
+
+#8 12 Dec 05:40 | Integer-series route: k = 2 passes from d = 41 (float)
+   k2 1-40:N/N10 41-1399:N/N23 1400-∞:P/N19
+
+#9 12 Dec 05:55 ≈ | F(2): k = 2 proved for every d ≥ 41
+   k2 1-40:N/N10 41-∞:P/N24
+
+#10 12 Dec 06:30 | Reciprocal: two-cut bound, s ≤ s₁ (≈ 0.992)
+   rc 1-∞:A/N25
+   ss [[0, 0.992, 'P', 26], [0.992, 0.995, 'O', 3], [0.995, 1, 'P', 4]]
+
+#11 12 Dec 06:42 | Float certificates for k = 3, 4, 5
+   k3 1-40:N/N10 41-5749:N/N27 5750-∞:P/N20
+   k4 1-40:N/N10 41-55:O/N3 56-108370:N/N28 108371-∞:P/N13
+   k5 1-40:N/N10 41-79:O/N3 80-234225:N/N29 234226-∞:P/N14
+
+#12 12 Dec 07:49 | Theorem T: every reciprocal P, given Haliste (read second hand)
+   rc 1-∞:A/N30
+   ss [[0, 0.992, 'P', 26], [0.992, 0.995, 'A', 31], [0.995, 1, 'P', 4]]
+
+#13 12 Dec 08:07 | Exact search: d ≤ 21
+   k2 1-21:P/N32 22-40:N/N10 41-∞:P/N24
+   k3 1-21:P/N32 22-40:N/N10 41-5749:N/N27 5750-∞:P/N20
+   k4 1-21:P/N32 22-40:N/N10 41-55:O/N3 56-108370:N/N28 108371-∞:P/N13
+   k5 1-21:P/N32 22-40:N/N10 41-79:O/N3 80-234225:N/N29 234226-∞:P/N14
+   kw 1-21:P/N32 22-40:N/N10 41-447134:O/N3 447135-∞:A/N15
+
+#14 12 Dec 08:10 | k = 2 closed: F(2) extended to d ≥ 22
+   k2 1-21:P/N32 22-40:P/N33 41-∞:P/N24
+
+#15 12 Dec 08:17 | Haliste read first-hand: Theorem T unconditional on paper
+   rc 1-∞:P/N34
+   ss [[0, 0.992, 'P', 26], [0.992, 0.995, 'P', 35], [0.995, 1, 'P', 4]]
+
+#16 12 Dec 08:35 | k = 3: first Arb certificates (41–44)
+   k3 1-21:P/N32 22-40:N/N10 41-44:A/N36 45-5749:N/N27 5750-∞:P/N20
+
+#17 12 Dec 08:42 | Reciprocal closure refereed: no error
+   rc 1-∞:R/N37
+   ss [[0, 1, 'R', 38]]
+
+#18 12 Dec 08:47 | k = 3: 44–50 Arb (before the fix)
+   k3 1-21:P/N32 22-40:N/N10 41-50:A/N36 51-5749:N/N27 5750-∞:P/N20
+
+#19 12 Dec 08:53 | k = 3: 60–80 Arb (before the fix)
+   k3 1-21:P/N32 22-40:N/N10 41-50:A/N36 51-59:N/N27 60-80:A/N36 81-5749:N/N27 5750-∞:P/N20
+
+#20 12 Dec 08:57 | Theorems U and R (no computer)
+   k3 1-21:P/N32 22-40:N/N10 41-50:A/N36 51-59:N/N27 60-80:A/N36 81-2620:N/N27 2621-5749:P/N39 5750-∞:P/N20
+   k4 1-21:P/N32 22-40:N/N10 41-55:O/N3 56-4632:N/N28 4633-108370:P/N40 108371-∞:P/N13
+   kw 1-21:P/N32 22-40:N/N10 41-1041:O/N3 1042-∞:A/N41
+
+#21 12 Dec 09:05 | Referee of F(2): correct (d ≥ 41)
+   k2 1-21:P/N32 22-40:P/N33 41-∞:R/N42
+
+#22 12 Dec 09:06 | Exact search: d ≤ 27
+   k2 1-27:P/N32 28-40:P/N33 41-∞:R/N42
+   k3 1-27:P/N32 28-40:N/N10 41-50:A/N36 51-59:N/N27 60-80:A/N36 81-2620:N/N27 2621-5749:P/N39 5750-∞:P/N20
+   k4 1-27:P/N32 28-40:N/N10 41-55:O/N3 56-4632:N/N28 4633-108370:P/N40 108371-∞:P/N13
+   k5 1-27:P/N32 28-40:N/N10 41-79:O/N3 80-234225:N/N29 234226-∞:P/N14
+   kw 1-27:P/N32 28-40:N/N10 41-1041:O/N3 1042-∞:A/N41
+
+#23 12 Dec 09:24 | k = 3: 80–∞ Arb (before the fix)
+   k3 1-27:P/N32 28-40:N/N10 41-50:A/N36 51-59:N/N27 60-2620:A/N36 2621-5749:P/N39 5750-∞:P/N20
+
+#24 12 Dec 09:28 | k = 3: 50–60 Arb (before the fix)
+   k3 1-27:P/N32 28-40:N/N10 41-2620:A/N36 2621-5749:P/N39 5750-∞:P/N20
+
+#25 12 Dec 09:34 | k = 4: all stages from 54 pass (float)
+   k4 1-27:P/N32 28-40:N/N10 41-53:O/N3 54-55:N/N43 56-4632:N/N28 4633-108370:P/N40 108371-∞:P/N13
+
+#26 12 Dec 10:11 | k = 5: degrees 76 and 82 pass (float)
+   k5 1-27:P/N32 28-40:N/N10 41-75:O/N3 76-76:N/N44 77-79:O/N3 80-234225:N/N29 234226-∞:P/N14
+
+#27 12 Dec 10:31 | k = 4: 54–55 Arb (before the fix)
+   k4 1-27:P/N32 28-40:N/N10 41-53:O/N3 54-55:A/N36 56-4632:N/N28 4633-108370:P/N40 108371-∞:P/N13
+
+#28 12 Dec 11:09 | k = 4: 56–95 Arb (before the fix)
+   k4 1-27:P/N32 28-40:N/N10 41-53:O/N3 54-95:A/N36 96-4632:N/N28 4633-108370:P/N40 108371-∞:P/N13
+
+#29 12 Dec 11:14 | k = 3 proved for every d ≥ 41 (after the fix)
+   k3 1-27:P/N32 28-40:N/N10 41-∞:P/N45
+
+#30 12 Dec 11:18 | k = 4: 54–95 proved (after the fix)
+   k4 1-27:P/N32 28-40:N/N10 41-53:O/N3 54-95:P/N45 96-4632:N/N28 4633-108370:P/N40 108371-∞:P/N13
+
+#31 12 Dec 11:22 | k = 5: 70–75 fail
+
+#32 12 Dec 11:24 | k = 4: 95–130 proved
+   k4 1-27:P/N32 28-40:N/N10 41-53:O/N3 54-130:P/N45 131-4632:N/N28 4633-108370:P/N40 108371-∞:P/N13
+
+#33 12 Dec 11:25 | Theorem L: k ≤ d/58 (k = 5 from d ≥ 286)
+   k5 1-27:P/N32 28-40:N/N10 41-75:O/N3 76-76:N/N44 77-79:O/N3 80-285:N/N29 286-234225:P/N46 234226-∞:P/N14
+   kw 1-27:P/N32 28-40:N/N10 41-342:O/N3 343-∞:A/N47
+   ts [[0, 0.017241379310344827, 'P', 48], [0.017241379310344827, 0.3333333333333333, 'O', 3]]
+
+#34 12 Dec 11:30 ≈ | Theorem L2: k ≤ d/38 (k = 5 from d ≥ 187)
+   k5 1-27:P/N32 28-40:N/N10 41-69:O/N3 70-75:O/N49 76-76:N/N44 77-79:O/N3 80-186:N/N29 187-285:P/N50 286-234225:P/N46 234226-∞:P/N14
+   kw 1-27:P/N32 28-40:N/N10 41-223:O/N3 224-∞:A/N51
+   ts [[0, 0.02631578947368421, 'P', 52], [0.02631578947368421, 0.3333333333333333, 'O', 3]]
+
+#35 12 Dec 11:34 | k = 3: 31–34 fail with certificates
+   k3 1-27:P/N32 28-30:N/N10 31-34:N/N53 35-40:N/N10 41-∞:P/N45
+
+#36 12 Dec 11:40 | k = 4: 49–53 pass (float), 47 fails
+   k4 1-27:P/N32 28-40:N/N10 41-46:O/N3 47-48:O/N49 49-53:N/N43 54-130:P/N45 131-4632:N/N28 4633-108370:P/N40 108371-∞:P/N13
+
+#37 12 Dec 11:46 | k = 4 ≥ 130 proved; k = 3: d = 40
+   k3 1-27:P/N32 28-30:N/N10 31-34:N/N53 35-39:N/N10 40-∞:P/N45
+   k4 1-27:P/N32 28-40:N/N10 41-46:O/N3 47-48:O/N49 49-53:N/N43 54-∞:P/N45
+
+#38 12 Dec 11:55 | k = 3: d = 38
+   k3 1-27:P/N32 28-30:N/N10 31-34:N/N53 35-37:N/N10 38-38:P/N45 39-39:N/N10 40-∞:P/N45
+
+#39 12 Dec 12:00 ≈ | Wedge: k ≥ τ₂·d (τ₂ ≈ 0.289) numerical (SDP) · Wedge: SDP floor, k ≥ τ₂·d (τ₂ ≈ 0.289) (floats)
+   kw 1-27:P/N32 28-40:N/N10 41-223:O/N54 224-∞:A/N51
+   ts [[0, 0.02631578947368421, 'P', 52], [0.02631578947368421, 0.289, 'O', 3], [0.289, 0.3333333333333333, 'N', 55]]
+
+#40 12 Dec 12:04 | k = 3: d = 37; k = 5: 91–100 pass
+   k3 1-27:P/N32 28-30:N/N10 31-34:N/N53 35-36:N/N10 37-38:P/N45 39-39:N/N10 40-∞:P/N45
+
+#41 12 Dec 12:13 | k = 3: d = 36
+   k3 1-27:P/N32 28-30:N/N10 31-34:N/N53 35-35:N/N10 36-38:P/N45 39-39:N/N10 40-∞:P/N45
+
+#42 12 Dec 12:16 | k = 4: 49–53 proved
+   k4 1-27:P/N32 28-40:N/N10 41-46:O/N3 47-48:O/N49 49-53:P/N56 54-∞:P/N45
+
+#43 12 Dec 12:25 | k = 3: d = 35
+   k3 1-27:P/N32 28-30:N/N10 31-34:N/N53 35-38:P/N45 39-39:N/N10 40-∞:P/N45
+
+#44 12 Dec 12:27 | k = 5: 78–80 pass (float)
+   k5 1-27:P/N32 28-40:N/N10 41-69:O/N3 70-75:O/N49 76-76:N/N44 77-77:O/N3 78-79:N/N43 80-186:N/N29 187-285:P/N50 286-234225:P/N46 234226-∞:P/N14
+
+#45 12 Dec 12:35 | k = 3: d = 39
+   k3 1-27:P/N32 28-30:N/N10 31-34:N/N53 35-∞:P/N45
+
+#46 12 Dec 13:23 | k = 5: 121–160 proved
+   k5 1-27:P/N32 28-40:N/N10 41-69:O/N3 70-75:O/N49 76-76:N/N44 77-77:O/N3 78-79:N/N43 80-120:N/N29 121-160:P/N45 161-186:N/N29 187-285:P/N50 286-234225:P/N46 234226-∞:P/N14
+
+#47 12 Dec 13:31 | k = 5: 81–84 proved
+   k5 1-27:P/N32 28-40:N/N10 41-69:O/N3 70-75:O/N49 76-76:N/N44 77-77:O/N3 78-79:N/N43 80-80:N/N29 81-84:P/N45 85-120:N/N29 121-160:P/N45 161-186:N/N29 187-285:P/N50 286-234225:P/N46 234226-∞:P/N14
+
+#48 12 Dec 13:58 | k = 5: 161–∞ passes (not yet Arb)
+   k5 1-27:P/N32 28-40:N/N10 41-69:O/N3 70-75:O/N49 76-76:N/N44 77-77:O/N3 78-79:N/N43 80-80:N/N29 81-84:P/N45 85-120:N/N29 121-160:P/N45 161-186:N/N57 187-285:P/N50 286-234225:P/N46 234226-∞:P/N14
+
+#49 12 Dec 14:14 | k = 5: 85–90 passes (not yet Arb)
+   k5 1-27:P/N32 28-40:N/N10 41-69:O/N3 70-75:O/N49 76-76:N/N44 77-77:O/N3 78-79:N/N43 80-80:N/N29 81-84:P/N45 85-90:N/N57 91-120:N/N29 121-160:P/N45 161-186:N/N57 187-285:P/N50 286-234225:P/N46 234226-∞:P/N14
+
+#50 12 Dec 14:18 | Exact search proved for every d ≤ 30 (28, 29, 30 added)
+   k3 1-27:P/N32 28-30:P/N60 31-34:N/N53 35-∞:P/N45
+   k4 1-27:P/N32 28-30:P/N60 31-40:N/N10 41-46:O/N3 47-48:O/N49 49-53:P/N56 54-∞:P/N45
+   k5 1-27:P/N32 28-30:P/N60 31-40:N/N10 41-69:O/N3 70-75:O/N49 76-76:N/N44 77-77:O/N3 78-79:N/N43 80-80:N/N29 81-84:P/N45 85-90:N/N57 91-120:N/N29 121-160:P/N45 161-186:N/N57 187-285:P/N50 286-234225:P/N46 234226-∞:P/N14
+   kw 1-27:P/N32 28-30:P/N60 31-40:N/N10 41-223:O/N54 224-∞:A/N51
+
+#51 12 Dec 14:36 | k = 5: 91–100 proved
+   k5 1-27:P/N32 28-30:P/N60 31-40:N/N10 41-69:O/N3 70-75:O/N49 76-76:N/N44 77-77:O/N3 78-79:N/N43 80-80:N/N29 81-84:P/N45 85-90:N/N57 91-100:P/N45 101-120:N/N29 121-160:P/N45 161-186:N/N57 187-285:P/N50 286-234225:P/N46 234226-∞:P/N14
+
+#52 12 Dec 14:45 | k = 5: 101–120 fails
+   k5 1-27:P/N32 28-30:P/N60 31-40:N/N10 41-69:O/N3 70-75:O/N49 76-76:N/N44 77-77:O/N3 78-79:N/N43 80-80:N/N29 81-84:P/N45 85-90:N/N57 91-100:P/N45 101-120:O/N58 121-160:P/N45 161-186:N/N57 187-285:P/N50 286-234225:P/N46 234226-∞:P/N14
+
+#53 12 Dec 14:50 | k = 5: 78–80 Arb re-run still fails
+   k5 1-27:P/N32 28-30:P/N60 31-40:N/N10 41-69:O/N3 70-75:O/N49 76-76:N/N44 77-77:O/N3 78-80:N/N59 81-84:P/N45 85-90:N/N57 91-100:P/N45 101-120:O/N58 121-160:P/N45 161-186:N/N57 187-285:P/N50 286-234225:P/N46 234226-∞:P/N14
+
+#54 12 Dec 14:54 | k = 5: 78–80 proved (finer cells)
+   k5 1-27:P/N32 28-30:P/N60 31-40:N/N10 41-69:O/N3 70-75:O/N49 76-76:N/N44 77-77:O/N3 78-80:P/N45 81-84:P/N45 85-90:N/N57 91-100:P/N45 101-120:O/N58 121-160:P/N45 161-186:N/N57 187-285:P/N50 286-234225:P/N46 234226-∞:P/N14
+
+#55 12 Dec 15:31 | k = 5: 85–90 proved
+   k5 1-27:P/N32 28-30:P/N60 31-40:N/N10 41-69:O/N3 70-75:O/N49 76-76:N/N44 77-77:O/N3 78-80:P/N45 81-84:P/N45 85-90:P/N45 91-100:P/N45 101-120:O/N58 121-160:P/N45 161-186:N/N57 187-285:P/N50 286-234225:P/N46 234226-∞:P/N14
+
+#56 12 Dec 15:50 | k = 5: d ≥ 121 proved (161–∞ added)
+   k5 1-27:P/N32 28-30:P/N60 31-40:N/N10 41-69:O/N3 70-75:O/N49 76-76:N/N44 77-77:O/N3 78-80:P/N45 81-84:P/N45 85-90:P/N45 91-100:P/N45 101-120:O/N58 121-∞:P/N45
+
+#57 12 Dec 16:02 | k = 3: 32–34 proved (adaptive cells)
+   k3 1-27:P/N32 28-30:P/N60 31-31:N/N61 32-34:P/N56 35-∞:P/N45
+
+#58 12 Dec 16:15 | k = 3: d ≥ 32 and d ≤ 30 (only 31 left, search running); k = 4: d ≥ 49; k = 5: 78–100 and d ≥ 121
+   k4 1-27:P/N32 28-30:P/N60 31-40:N/N10 41-43:O/N3 44-46:N/N62 47-48:O/N49 49-53:P/N56 54-∞:P/N45
+   k5 1-27:P/N32 28-30:P/N60 31-40:N/N10 41-69:O/N3 70-74:O/N49 75-77:N/N57 78-100:P/N45 101-120:N/N57 121-∞:P/N45
+
+#59 12 Dec 16:37 | k = 3 closed: exact search d = 31 proved, certificates d ≥ 32
+   k3 1-27:P/N32 28-31:P/N63 32-34:P/N56 35-∞:P/N45
+   k4 1-27:P/N32 28-31:P/N63 32-40:N/N10 41-43:O/N3 44-46:N/N62 47-48:O/N49 49-53:P/N56 54-∞:P/N45
+   k5 1-27:P/N32 28-31:P/N63 32-40:N/N10 41-69:O/N3 70-74:O/N49 75-77:N/N57 78-100:P/N45 101-120:N/N57 121-∞:P/N45
+   kw 1-27:P/N32 28-31:P/N63 32-40:N/N10 41-223:O/N54 224-∞:A/N51
+
+#60 12 Dec 17:00 | No new proof since 16:37. Running: search d = 32–33; k = 5 certificates 101–120 (43/50) and 76–77 (45/50); k = 4 at 44 with the confinement lemma (certificates proved, final check running)
+
+#61 12 Dec 17:04 | k = 4: d = 48 proved with the confinement lemma
+   k4 1-27:P/N32 28-31:P/N63 32-40:N/N10 41-43:O/N3 44-46:N/N62 47-47:O/N49 48-48:P/N64 49-53:P/N56 54-∞:P/N45
+
+#62 12 Dec 17:13 | k = 3 at d = 31 also proved by certificates (finer design); k = 3 now has two independent proofs at 31
+
+#63 12 Dec 17:20 | k = 5: 101–120 proved, so k = 5 holds for d ≤ 31 and every d ≥ 78
+   k5 1-27:P/N32 28-31:P/N63 32-40:N/N10 41-69:O/N3 70-74:O/N49 75-77:N/N57 78-∞:P/N45
+
+#64 12 Dec 17:37 | k = 4: d = 47 proved with the confinement lemma, so k = 4 holds for d ≥ 47
+   k4 1-27:P/N32 28-31:P/N63 32-40:N/N10 41-43:O/N3 44-46:N/N62 47-48:P/N64 49-53:P/N56 54-∞:P/N45
+
+#65 12 Dec 18:10 | k = 4: d = 46 proved with the confinement lemma, so k = 4 holds for d ≥ 46
+   k4 1-27:P/N32 28-31:P/N63 32-40:N/N10 41-43:O/N3 44-45:N/N62 46-48:P/N64 49-53:P/N56 54-∞:P/N45
+
+#66 12 Dec 18:28 | k = 5: 76–77 proved (finer cells)
+   k5 1-27:P/N32 28-31:P/N63 32-40:N/N10 41-69:O/N3 70-74:O/N49 75-75:N/N57 76-∞:P/N45
+
+#67 12 Dec 18:41 | k = 4: d = 45 proved with the confinement lemma
+   k4 1-27:P/N32 28-31:P/N63 32-40:N/N10 41-43:O/N3 44-44:N/N62 45-45:P/N65 46-48:P/N64 49-53:P/N56 54-∞:P/N45
+
+#68 12 Dec 18:57 | k = 5: d = 75 proved, so k = 5 holds for d ≥ 75
+   k5 1-27:P/N32 28-31:P/N63 32-40:N/N10 41-69:O/N3 70-74:O/N49 75-∞:P/N45
+
+#69 12 Dec 18:59 | k = 4: d = 44 proved with the confinement lemma, so k = 4 holds for d ≥ 44
+   k4 1-27:P/N32 28-31:P/N63 32-40:N/N10 41-43:O/N3 44-45:P/N65 46-48:P/N64 49-53:P/N56 54-∞:P/N45
+
+#70 12 Dec 19:25 | Partly in Lean: exact search d ≤ 31 (all k rows) and the k = 3–5 certificate ranges
+   k2 1-27:PL/N66 28-40:P/N33 41-∞:R/N42
+   k3 1-27:PL/N66 28-31:PL/N66 32-34:PL/N67 35-∞:PL/N67
+   k4 1-27:PL/N66 28-31:PL/N66 32-40:N/N10 41-43:O/N3 44-45:PL/N67 46-48:PL/N67 49-53:PL/N67 54-∞:PL/N67
+   k5 1-27:PL/N66 28-31:PL/N66 32-40:N/N10 41-69:O/N3 70-74:O/N49 75-∞:PL/N67
+   kw 1-27:PL/N66 28-31:PL/N66 32-40:N/N10 41-223:O/N54 224-∞:A/N51
+
+#71 12 Dec 21:05 | k = 4, d = 41–43: coupled Schur bound + new keys pass in floats; k = 5, d = 73–74 pass probes; exact search d = 32 near done
+   k2 1-27:PL/N66 28-31:PL/N66 32-40:P/N33 41-∞:R/N42
+   k4 1-27:PL/N66 28-31:PL/N66 32-34:N/N61 35-40:N/N10 41-43:N/N68 44-45:PL/N67 46-48:PL/N67 49-53:PL/N67 54-∞:PL/N67
+   k5 1-27:PL/N66 28-31:PL/N66 32-34:N/N61 35-40:N/N10 41-69:O/N3 70-72:O/N49 73-74:N/N57 75-∞:PL/N67
+   kw 1-27:PL/N66 28-31:PL/N66 32-34:N/N61 35-40:N/N10 41-223:O/N54 224-∞:A/N51
+
+#72 12 Dec 21:45 | Number crunching stopped (search halted at d = 32, about 90 %); all lines explained (Why it's stuck board); Lean assembly builds, |P(0)| ≥ 2 fully in Lean
+   k4 1-27:PL/N66 28-31:PL/N66 32-34:N/N69 35-40:N/N10 41-43:N/N68 44-45:PL/N67 46-48:PL/N67 49-53:PL/N67 54-∞:PL/N67
+   k5 1-27:PL/N66 28-31:PL/N66 32-34:N/N69 35-40:N/N10 41-69:O/N3 70-72:O/N49 73-74:N/N57 75-∞:PL/N67
+   kw 1-27:PL/N66 28-31:PL/N66 32-34:N/N69 35-40:N/N10 41-223:O/N54 224-∞:A/N51
+
+#73 12 Dec 23:26 | Lean team: k ≥ d/3 fully in Lean (Smyth proved); k = 1 and reciprocal rows from one cited theorem each; reduction data for k = 2–5 proved
+   rc 1-∞:PL/N72
+   k1 1-∞:PL/N71
+   k2 1-27:PL/N74 28-31:PL/N74 32-40:P/N33 41-∞:R/N42
+   k3 1-27:PL/N74 28-31:PL/N74 32-34:PL/N73 35-∞:PL/N73
+   k4 1-27:PL/N74 28-31:PL/N74 32-34:N/N69 35-40:N/N10 41-43:N/N68 44-45:PL/N73 46-48:PL/N73 49-53:PL/N73 54-∞:PL/N73
+   k5 1-27:PL/N74 28-31:PL/N74 32-34:N/N69 35-40:N/N10 41-69:O/N3 70-72:O/N49 73-74:N/N57 75-∞:PL/N73
+   kw 1-27:PL/N74 28-31:PL/N74 32-34:N/N69 35-40:N/N10 41-223:O/N54 224-∞:A/N51
+   ka 1-∞:L1/N70
+
+#74 13 Dec 00:35 | Lean: k = 1 proved for d ≥ 9 (Dufresnoy–Pisot tree in the kernel); confinement lemma proved; first certificate fully kernel-checked; affine law for every m
+   k1 1-31:PL/N74 32-∞:L1/N75
+   k4 1-27:PL/N74 28-31:PL/N74 32-34:N/N69 35-40:N/N10 41-43:N/N68 44-45:PL/N76 46-48:PL/N73 49-53:PL/N73 54-∞:PL/N73
+
+#75 13 Dec 03:59 | Lean overnight: search kernel-checked to d = 9; k = 3 stages d = 35–37 and 41–44 kernel-checked; clean main theorem with P-free trusted inputs
+   k1 1-9:L1/N77 10-31:PL/N74 32-∞:L1/N75
+   k2 1-9:L1/N77 10-27:PL/N74 28-31:PL/N74 32-40:P/N33 41-∞:R/N42
+   k3 1-9:L1/N77 10-27:PL/N74 28-31:PL/N74 32-34:PL/N73 35-∞:PL/N73
+   k4 1-9:L1/N77 10-27:PL/N74 28-31:PL/N74 32-34:N/N69 35-40:N/N10 41-43:N/N68 44-45:PL/N76 46-48:PL/N73 49-53:PL/N73 54-∞:PL/N73
+   k5 1-9:L1/N77 10-27:PL/N74 28-31:PL/N74 32-34:N/N69 35-40:N/N10 41-69:O/N3 70-72:O/N49 73-74:N/N57 75-∞:PL/N73
+   kw 1-9:L1/N77 10-27:PL/N74 28-31:PL/N74 32-34:N/N69 35-40:N/N10 41-223:O/N54 224-∞:A/N51
+
+#76 13 Dec 05:59 | Lean: k = 2 stage d = 32–41 fully kernel-checked (no trusted input); k = 2 d ≥ 41 only its 48 certificates left; k = 3 stages 35–44 kernel-checked
+   k2 1-9:L1/N77 10-27:PL/N74 28-31:PL/N74 32-41:L1/N78 42-∞:PL/N79
+
+#77 13 Dec 08:30 | Exact search d = 32 PROVED for every k: the k = 4 gap is now 33–43 and the k = 5 gap 33–74
+   k4 1-9:L1/N77 10-27:PL/N74 28-31:PL/N74 32-32:P/N80 33-34:N/N69 35-40:N/N10 41-43:N/N68 44-45:PL/N76 46-48:PL/N73 49-53:PL/N73 54-∞:PL/N73
+   k5 1-9:L1/N77 10-27:PL/N74 28-31:PL/N74 32-32:P/N80 33-34:N/N69 35-40:N/N10 41-69:O/N3 70-72:O/N49 73-74:N/N57 75-∞:PL/N73
+   kw 1-9:L1/N77 10-27:PL/N74 28-31:PL/N74 32-32:P/N80 33-34:N/N69 35-40:N/N10 41-223:O/N54 224-∞:A/N51
+
+#78 13 Dec 10:01 | Lean v25: every uniform k = 3 stage kernel-checked (v24, 08:42); split trees of k = 3, d = 32–34 and k = 4, d = 44–53 fixed to the logged ones (audit C5 closed)
+   k3 1-9:L1/N77 10-27:PL/N74 28-31:PL/N74 32-34:PL/N82 35-∞:PL/N82
+
+#79 13 Dec 10:20 | k = 4, d = 41 PROVED by the coupled bound (Arb-proved only; new code, unrefereed): first new k = 4 degree
+   k4 1-9:L1/N77 10-27:PL/N74 28-31:PL/N74 32-32:P/N80 33-34:N/N69 35-40:N/N10 41-41:P/N81 42-43:N/N68 44-45:PL/N76 46-48:PL/N73 49-53:PL/N73 54-∞:PL/N73
+
+#80 13 Dec 10:34 | AI referee: k = 4, d = 41 (coupled bound) SOUND WITH FIXES, no soundness error; fixes applied 10:37. Lean: k = 2 stage 41–∞ at 14 of 48 certificates; k = 4/5 certificate queue (about 860 h kernel time) running
+   k2 1-9:L1/N77 10-27:PL/N74 28-31:PL/N74 32-41:L1/N78 42-∞:PL/N84
+   k4 1-9:L1/N77 10-27:PL/N74 28-31:PL/N74 32-32:P/N80 33-34:N/N69 35-40:N/N10 41-41:R/N83 42-43:N/N68 44-45:PL/N76 46-48:PL/N73 49-53:PL/N73 54-∞:PL/N73

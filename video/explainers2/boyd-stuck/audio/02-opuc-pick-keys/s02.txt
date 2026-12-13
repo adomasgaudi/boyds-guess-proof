@@ -1,0 +1,1 @@
+At degree 41, the budget is 2 Cinch X, 0.78, plus the cyclotomic certificate, 0.217, plus the Schur remainder, about 0.01. The method charges the worst placement of the inside roots, the worst box corner, and the worst outer measure all at once, although no single polynomial realizes all three.

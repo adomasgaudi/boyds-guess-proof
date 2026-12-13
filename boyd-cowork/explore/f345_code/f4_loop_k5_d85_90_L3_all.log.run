@@ -1,0 +1,4 @@
+  crude remainder fails on 18 (s-cell, m, sig) groups, 835 x-cells in all; running Schur branch and bound
+  159 chunks, 77 already proved (cache)
+  B&B calls 82, boxes 221257
+k 5 degrees 85..90 certs used 30 of 30 (ALL, incl. unproved) : PROOF OK  300s

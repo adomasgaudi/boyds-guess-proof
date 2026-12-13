@@ -1,0 +1,9 @@
+k5_d121_160_L2.json k 5 degrees 121..160 certs 20 of 20 (Arb-proved only) | adaptive nx=160, splits 0, B&B calls 123, boxes 179277, code f5241ec083 | PROOF OK  520s
+BUDGET; rerun to resume
+k5_d78_80_M.json k 5 degrees 78..80 certs 50 of 50 (Arb-proved only) | adaptive nx=160, splits 0, B&B calls 40, boxes 75122, code f5241ec083 | PROOF OK  295s
+k5_d91_100_M.json k 5 degrees 91..100 certs 50 of 50 (Arb-proved only) | adaptive nx=160, splits 0, B&B calls 44, boxes 39894, code f5241ec083 | PROOF OK  632s
+BUDGET; rerun to resume
+k5_d85_90_L3.json k 5 degrees 85..90 certs 30 of 30 (Arb-proved only) | adaptive nx=160, splits 0, B&B calls 0, boxes 0, code f5241ec083 | PROOF OK  0s
+k5_d81_84_L3.json k 5 degrees 81..84 certs 30 of 30 (Arb-proved only) | adaptive nx=160, splits 0, B&B calls 0, boxes 0, code f5241ec083 | PROOF OK  0s
+ALL DONE B2
+LOOP-B2-END

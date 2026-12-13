@@ -1,0 +1,1 @@
+Why? A one-body constraint. A sum over roots of one function cannot see how many roots share a site. Two-body constraints can, but their energy budget is of the same order as the cost of splitting each site into a few roots, slightly off symmetry.

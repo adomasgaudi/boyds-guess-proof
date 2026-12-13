@@ -1,0 +1,84 @@
+{
+ "id": "05-search",
+ "voice": "Ryan (Qwen3-TTS 1.7B)",
+ "wer": 0.028,
+ "missed": [],
+ "slides": [
+  {
+   "slide": 1,
+   "wer": 0.0,
+   "terms": {
+    "Boyd": {
+     "ok": true,
+     "score": 1.0
+    }
+   },
+   "asr": "The exact search proves Boyd's bound for every degree up to 31, for every K at once. Degree 32 was about 90% done when it was stopped."
+  },
+  {
+   "slide": 2,
+   "wer": 0.034,
+   "terms": {
+    "Boyd": {
+     "ok": true,
+     "score": 1.0
+    },
+    "Toeplitz": {
+     "ok": true,
+     "score": 0.93
+    },
+    "cyclotomic": {
+     "ok": true,
+     "score": 1.0
+    }
+   },
+   "asr": "It lists every monic integer polynomial whose roots all lie in the disk of Boyd's radius. Coefficients are chosen one at a time. A prefix is cut when a toplet's matrix of its power sums cannot be positive, checked in exact integers. Every survivor is factored and must be a cyclotomic product or a member of Boyd's family."
+  },
+  {
+   "slide": 3,
+   "wer": 0.073,
+   "terms": {},
+   "asr": "The cost grows by about 1.62 per degree. 3.5 billion nodes at degree 31. Extrapolated, degree 40 takes about three weeks of core time. 43, about three months, and 74 is impossible."
+  },
+  {
+   "slide": 4,
+   "wer": 0.0,
+   "terms": {
+    "Boyd": {
+     "ok": true,
+     "score": 1.0
+    },
+    "cyclotomic": {
+     "ok": true,
+     "score": 1.0
+    }
+   },
+   "asr": "Why? The tree is not paying for the answers, which grow only about 1.3 per degree. It pays for prefixes that look feasible but have no completion. Boyd's disc is barely larger than the unit disc, so prefixes near cyclotomic products pass every test, and the contradiction appears only near full depth. This is an explanation, not a proof of the rate."
+  },
+  {
+   "slide": 5,
+   "wer": 0.0,
+   "terms": {},
+   "asr": "Searching only for K equals 4 or 5 does not help. The pruning sees only moments and moving a root across the unit circle changes no prefix test."
+  },
+  {
+   "slide": 6,
+   "wer": 0.044,
+   "terms": {
+    "Smyth": {
+     "ok": true,
+     "score": 1.0
+    },
+    "Rhin": {
+     "ok": true,
+     "score": 1.0
+    },
+    "Wu": {
+     "ok": true,
+     "score": 1.0
+    }
+   },
+   "asr": "The plan, first, prune with arithmetic, resultant conditions in the measure window of Smith in the style of Ran and Wu. That might lower the growth factor to about 1.3, which is still exponential. Second, enumerate the asymmetric part of P instead of P itself. With plain CPU alone, K equals 4 would take about six core months, and K equals 5 stays out of reach."
+  }
+ ]
+}

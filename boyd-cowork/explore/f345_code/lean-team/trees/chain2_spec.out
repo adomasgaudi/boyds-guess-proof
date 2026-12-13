@@ -1,0 +1,9 @@
+k4_d54_55_spec | k 4 degrees 54..55 certs 24 of 24 (Arb-proved only) [unified/spec_region.py, nx=160 maxdepth=8, splits 0, stats {'bb': 594, 'boxes': 89840, 'splits': 0}, NO cache, trees logged] : PROOF OK  125s
+k4_d56_60_spec | k 4 degrees 56..60 certs 24 of 24 (Arb-proved only) [unified/spec_region.py, nx=160 maxdepth=8, splits 0, stats {'bb': 597, 'boxes': 84049, 'splits': 0}, NO cache, trees logged] : PROOF OK  108s
+k4_d60_66_spec | k 4 degrees 60..66 certs 24 of 24 (Arb-proved only) [unified/spec_region.py, nx=160 maxdepth=8, splits 0, stats {'bb': 581, 'boxes': 73803, 'splits': 0}, NO cache, trees logged] : PROOF OK  99s
+k4_d66_76_spec | k 4 degrees 66..76 certs 24 of 24 (Arb-proved only) [unified/spec_region.py, nx=160 maxdepth=8, splits 0, stats {'bb': 552, 'boxes': 65050, 'splits': 0}, NO cache, trees logged] : PROOF OK  120s
+k4_d76_95_spec | k 4 degrees 76..95 certs 24 of 24 (Arb-proved only) [unified/spec_region.py, nx=160 maxdepth=8, splits 0, stats {'bb': 511, 'boxes': 57313, 'splits': 0}, NO cache, trees logged] : PROOF OK  102s
+k4_d95_130_spec | k 4 degrees 95..130 certs 24 of 24 (Arb-proved only) [unified/spec_region.py, nx=160 maxdepth=8, splits 0, stats {'bb': 457, 'boxes': 48637, 'splits': 0}, NO cache, trees logged] : PROOF OK  66s
+waiting for 5 GB free 10:14
+k4_d130_inf_spec | k 4 degrees 130..inf certs 24 of 24 (Arb-proved only) [unified/spec_region.py, nx=160 maxdepth=8, splits 0, stats {'bb': 819, 'boxes': 87083, 'splits': 0}, NO cache, trees logged] : PROOF OK  111s
+waiting for 5 GB free 10:17

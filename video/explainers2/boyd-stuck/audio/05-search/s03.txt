@@ -1,0 +1,1 @@
+The cost grows by about 1.62 per degree. 3.5 billion nodes at degree 31. Extrapolated, degree 40 takes about three weeks of core time. 43, about three months, and 74 is impossible.

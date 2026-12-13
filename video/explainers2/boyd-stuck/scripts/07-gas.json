@@ -1,0 +1,29 @@
+{
+ "id": "07-gas",
+ "title": "Log-gas: what the worst case looks like",
+ "source": "boyd-cowork/explore/f345_code/explain/GAS.md",
+ "voice": {"engine": "qwen", "voice": "aiden", "label": "Aiden (Qwen3-TTS 1.7B)"},
+ "slides": [
+  {"h": "A log-gas view of k = 4",
+   "pts": ["Does the LP's worst case break an arithmetic property?", "If so, imposing it lowers the bound", "AI-only, unrefereed"],
+   "say": "This line asked: does the worst case of the certificate LP break some arithmetic property of real integer polynomials? If so, imposing that property would lower the bound."},
+  {"h": "The drop that is needed",
+   "pts": ["m = 4 value at the top, zero remainder [N]:", "d = 32: 1.008 · d = 36: 1.002 · d = 41: 0.997", "Target 0.993, plus about 0.006 rationalisation loss"],
+   "say": "With zero remainder, the m equals four value at the top is one point zero zero eight at degree thirty-two, and zero point nine nine seven at forty-one. It must drop below zero point nine nine three, and in practice by about one percent once rounding is counted."},
+  {"h": "The worst case is a crystal",
+   "svg": "GAS-atoms.svg",
+   "pts": ["23 outer atoms; positions fixed on the whole optimal face", "Under z ↦ z⁴ they merge into about 12 points: a pull-back", "Same mechanism as Boyd's x¹² + x⁸ − 1"],
+   "say": "The worst fake polynomial puts its outer mass on twenty-three points. Rotating by a quarter turn maps them almost onto each other; under z to the fourth they merge into about twelve. So the worst case is a k equals one configuration, pulled back by z to the fourth, exactly like Boyd's own extremal polynomial."},
+  {"h": "Each constraint buys little",
+   "svg": "GAS-constraints.svg",
+   "pts": ["Unit charges ≤ 0.0005 · inner roots as points 0.0014", "LLL keys, p-adic congruences, Hankel minors: 0", "Rotated self-resultants ≤ 0.0025 [N]"],
+   "say": "Each arithmetic constraint buys little. Unit charges: at most five ten-thousandths. Inner roots as genuine points: one point four thousandths. Keys found by LLL, p-adic congruences, and Hankel minors: nothing. Rotated self-resultants: at most two and a half thousandths. All in floating point."},
+  {"h": "Why",
+   "svg": "GAS-why.svg",
+   "pts": ["One-body inputs cannot count roots per site", "Two-body inputs can, but their budget matches the cost of splitting sites"],
+   "say": "Why? A one-body constraint, a sum over roots of one function, cannot see how many roots share a site. Two-body constraints can, but their energy budget is of the same order as the cost of splitting each site into a few roots, slightly off symmetry."},
+  {"h": "What would be needed",
+   "pts": ["Detect near-invariance under z ↦ iz; spare true pull-backs", "Budget not growing like d log d", "Cheapest test: convex disc + E<sub>2</sub> + E<sub>4</sub> constraint, 0.001–0.0025 [H]", "None reaches d = 41 alone"],
+   "say": "A useful input must detect near-invariance under a quarter turn, spare true pull-backs, and have a budget that does not grow like d log d. The cheapest real test is one convex constraint combining the discriminant and the rotated resultants, worth perhaps one to two and a half thousandths. None of these reaches degree forty-one on its own."}
+ ]
+}

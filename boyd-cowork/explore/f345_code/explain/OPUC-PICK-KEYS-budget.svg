@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="900" height="500" fill="#ffffff"/>
+  <text x="20" y="28" font-size="17" font-weight="600" fill="#111827">Budget of the m = 4 condition for k = 4 at x = top: g_4 = (bound on sig S_4)/4, need g_4 &lt; 1</text>
+  <text x="20" y="48" font-size="12" fill="#6b7280">All values [N] float, ideal LP, AI-only, unrefereed. Axis is truncated at 0.95: every bar also contains 2 sinh x (about 0.76 to 0.78).</text>
+  <!-- grid -->
+  <g stroke="#e5e7eb" stroke-width="1">
+    <line x1="120" y1="65" x2="120" y2="370"/><line x1="225.7" y1="65" x2="225.7" y2="370"/><line x1="331.4" y1="65" x2="331.4" y2="370"/>
+    <line x1="437.1" y1="65" x2="437.1" y2="370"/><line x1="542.9" y1="65" x2="542.9" y2="370"/><line x1="754.3" y1="65" x2="754.3" y2="370"/><line x1="860" y1="65" x2="860" y2="370"/>
+  </g>
+  <line x1="648.6" y1="60" x2="648.6" y2="370" stroke="#dc2626" stroke-width="2"/>
+  <text x="652" y="72" font-size="11" fill="#dc2626">1 (contradiction needs &lt; 1)</text>
+  <line x1="574.6" y1="60" x2="574.6" y2="370" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <text x="500" y="384" font-size="11" fill="#6b7280">0.993 playbook bar (room for rationalisation)</text>
+  <g font-size="11" fill="#374151" text-anchor="middle">
+    <text x="120" y="398">0.95</text><text x="225.7" y="398">0.96</text><text x="331.4" y="398">0.97</text><text x="437.1" y="398">0.98</text>
+    <text x="542.9" y="398">0.99</text><text x="648.6" y="398">1.00</text><text x="754.3" y="398">1.01</text><text x="860" y="398">1.02</text>
+  </g>
+  <!-- d = 41 -->
+  <text x="20" y="106" font-size="14" font-weight="600" fill="#111827">d = 41</text>
+  <rect x="120" y="84" width="497.9" height="18" fill="#9ca3af"/><rect x="617.9" y="84" width="104.7" height="18" fill="#dc2626" opacity="0.75"/>
+  <text x="728" y="97" font-size="11" fill="#111827">current + rem: 1.007</text>
+  <rect x="120" y="106" width="370" height="18" fill="#93c5fd"/><rect x="490" y="106" width="24.3" height="18" fill="#93c5fd" opacity="0.45"/>
+  <text x="520" y="119" font-size="11" fill="#111827">coupled, 114-box cover: 0.9850 (+0.0023 staged est.)</text>
+  <rect x="120" y="128" width="272.7" height="18" fill="#2563eb"/><rect x="392.7" y="128" width="24.3" height="18" fill="#2563eb" opacity="0.4"/>
+  <text x="423" y="141" font-size="11" fill="#111827">coupled + R(z^4) keys, 68-box cover: 0.9758</text>
+  <!-- d = 36 -->
+  <text x="20" y="196" font-size="14" font-weight="600" fill="#111827">d = 36</text>
+  <rect x="120" y="174" width="559.2" height="18" fill="#9ca3af"/>
+  <text x="685" y="187" font-size="11" fill="#111827">current (rem = 0): 1.0029</text>
+  <rect x="120" y="196" width="394.3" height="18" fill="#93c5fd"/>
+  <text x="520" y="209" font-size="11" fill="#111827">coupled, point g = 0 only: 0.9873</text>
+  <rect x="120" y="218" width="316.1" height="18" fill="#2563eb"/>
+  <text x="442" y="231" font-size="11" fill="#111827">coupled + keys, 58-box cover: 0.9799</text>
+  <!-- d = 32 -->
+  <text x="20" y="286" font-size="14" font-weight="600" fill="#111827">d = 32</text>
+  <rect x="120" y="264" width="615.3" height="18" fill="#9ca3af"/>
+  <text x="741" y="277" font-size="11" fill="#111827">current (rem = 0): 1.0082</text>
+  <rect x="120" y="286" width="442.9" height="18" fill="#93c5fd"/>
+  <text x="569" y="299" font-size="11" fill="#111827">coupled, point g = 0 only: 0.9919</text>
+  <rect x="120" y="308" width="347.8" height="18" fill="#2563eb"/>
+  <text x="474" y="321" font-size="11" fill="#111827">coupled + keys, 58-box cover: 0.9829</text>
+  <!-- legend -->
+  <g font-size="11" fill="#374151">
+    <rect x="20" y="425" width="14" height="10" fill="#9ca3af"/><text x="40" y="434">current: box + Schur remainder + separate certificates (cyclotomic keys)</text>
+    <rect x="20" y="443" width="14" height="10" fill="#dc2626" opacity="0.75"/><text x="40" y="452">exact Schur remainder rem/4 (fork 9, sig = -1)</text>
+    <rect x="460" y="425" width="14" height="10" fill="#93c5fd"/><text x="480" y="434">coupled Verblunsky bound (OPUC), cyclotomic keys</text>
+    <rect x="460" y="443" width="14" height="10" fill="#2563eb"/><text x="480" y="452">coupled + KEYS agent's R(z^4) keys</text>
+    <text x="20" y="476">Pale tail = measured per-box staging/rounding loss 0.0017 + angle-grid 0.0006 (2 boxes only). Covers at d = 36, 32 at x = top only.</text>
+    <text x="20" y="492">Margin at d = infinity for every method: 1 - theta^(-1/2) (theta^3 = theta + 1). Nothing in this figure is proved.</text>
+  </g>
+</svg>

@@ -1,0 +1,1 @@
+even run to its end, the method has a limit. The quadratic law puts the float front for k=5 at about 67. So the realistic certified floor is about 67 to 69. And below, about 47 and a half. The condition m=4 takes over, any tool that only improves m=5 stops there.

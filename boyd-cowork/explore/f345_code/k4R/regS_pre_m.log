@@ -1,0 +1,2 @@
+d 33..43 sigma -1: REG PROVED {'discarded': 115167, 'accepted': 30131, 'boxes': 290595}
+certs_m4_d33.json | k 4 degrees 33..43 row m=4 Theorem R REG, sigma -1, certs 88 of 88 (ALL, incl. unproved) [k4R_regS, code 84464931b2e2, x in [2473/10000, L0(1-4/43)], boxes 290595, closed by region 115167, by REG 30131] : REG OK  461s

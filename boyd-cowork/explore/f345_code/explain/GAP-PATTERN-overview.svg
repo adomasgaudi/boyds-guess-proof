@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11">
+  <defs>
+    <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#dc2626" stroke-width="1.6" stroke-opacity="0.55"/>
+    </pattern>
+  </defs>
+  <rect width="900" height="540" fill="#ffffff"/>
+  <text x="80" y="24" font-size="15" font-weight="600" fill="#111827">Boyd, non-reciprocal, k roots inside: what is proved, where the tools stop (AI-only, unrefereed)</text>
+  <text x="80" y="42" fill="#4b5563">x: degree d (scale 6.24 px per degree) · y: k = number of roots inside the unit circle · state 12 Dec 2026, 21:00</text>
+
+  <!-- legend -->
+  <g transform="translate(80,58)">
+    <rect x="0" y="0" width="22" height="10" fill="#d1d5db"/><text x="28" y="9" fill="#374151">exact search, all k, d ≤ 31 [P]</text>
+    <rect x="178" y="0" width="22" height="10" fill="#2563eb" fill-opacity="0.75"/><text x="206" y="9" fill="#374151">certificates proved [P]</text>
+    <rect x="330" y="0" width="22" height="10" fill="url(#hatch)" stroke="#dc2626" stroke-width="0.8"/><text x="358" y="9" fill="#374151">gap: nothing proved</text>
+    <line x1="465" y1="5" x2="487" y2="5" stroke="#2563eb" stroke-width="2" stroke-dasharray="5 3"/><circle cx="476" cy="5" r="3" fill="#2563eb"/><text x="493" y="9" fill="#374151">certificate front d*(k) [N]</text>
+    <path d="M 655 5 L 637 5" stroke="#111827" stroke-width="1.6"/><path d="M 637 5 l 5 -3 l 0 6 z" fill="#111827"/><text x="661" y="9" fill="#374151">coupled LP would move front [C]</text>
+  </g>
+
+  <!-- search region (all k, d <= 31) -->
+  <rect x="80" y="80" width="196.6" height="390" fill="#d1d5db" fill-opacity="0.55"/>
+  <!-- search wall -->
+  <line x1="276.6" y1="78" x2="276.6" y2="470" stroke="#111827" stroke-width="1.5" stroke-dasharray="6 3"/>
+  <text x="281" y="412" fill="#111827" font-weight="600">search wall d = 31</text>
+  <text x="281" y="425" fill="#4b5563">cost ×1.6 per degree: 10× CPU ≈ +5 degrees</text>
+
+  <!-- rows: y(k) = 440 - 58 (k - 1); band height 26 -->
+  <!-- k = 2 : proved 22 -> inf -->
+  <rect x="217.3" y="369" width="642.7" height="26" fill="#2563eb" fill-opacity="0.75"/>
+  <text x="864" y="386" fill="#2563eb">∞</text>
+  <text x="560" y="386" fill="#ffffff">k = 2: certified d ≥ 22 (method limit ≈ 18)</text>
+  <!-- k = 3 : proved 31 -> inf -->
+  <rect x="273.4" y="311" width="586.6" height="26" fill="#2563eb" fill-opacity="0.75"/>
+  <text x="560" y="328" fill="#ffffff">k = 3: certified d ≥ 31 (= method limit)</text>
+  <!-- k = 4 : gap 32-43, proved 44 -> inf (44-45 confinement lemma) -->
+  <rect x="279.7" y="253" width="68.6" height="26" fill="url(#hatch)" stroke="#dc2626" stroke-width="1"/>
+  <rect x="354.6" y="253" width="12.5" height="26" fill="#2563eb" fill-opacity="0.4"/>
+  <rect x="367.1" y="253" width="492.9" height="26" fill="#2563eb" fill-opacity="0.75"/>
+  <text x="560" y="270" fill="#ffffff">k = 4: certified d ≥ 46; 44–45 via confinement lemma</text>
+  <text x="284" y="249" fill="#dc2626">gap 32–43</text>
+  <!-- k = 5 : gap 32-74, proved 75 -> inf -->
+  <rect x="279.7" y="195" width="262.1" height="26" fill="url(#hatch)" stroke="#dc2626" stroke-width="1"/>
+  <rect x="548" y="195" width="312" height="26" fill="#2563eb" fill-opacity="0.75"/>
+  <text x="620" y="212" fill="#ffffff">k = 5: certified d ≥ 75 (73, 74 probes pass)</text>
+  <text x="284" y="191" fill="#dc2626">gap 32–74 (method limit ≈ 67–69: the rest is campaign position)</text>
+  <!-- k = 6, 7 : nothing beyond search; certificates predicted to work above the front -->
+  <rect x="279.7" y="137" width="360" height="26" fill="url(#hatch)" stroke="#dc2626" stroke-width="1"/>
+  <rect x="639.7" y="137" width="220.3" height="26" fill="none" stroke="#2563eb" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="646" y="154" fill="#2563eb">k = 6: certificates predicted ≥ ≈ 90, not run</text>
+  <rect x="279.7" y="79" width="509.2" height="26" fill="url(#hatch)" stroke="#dc2626" stroke-width="1"/>
+  <rect x="788.9" y="79" width="71.1" height="26" fill="none" stroke="#2563eb" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="793" y="122" fill="#2563eb">k = 7: ≥ ≈ 114?</text>
+
+  <!-- Boyd line d = 3k (the problem's only tight ratio) -->
+  <line x1="98.7" y1="440" x2="211" y2="92" stroke="#6b7280" stroke-width="1.2"/>
+  <text x="178" y="300" fill="#374151" transform="rotate(-72 178 300)">d = 3k: Boyd's family (equality)</text>
+
+  <!-- certificate front d*(k) [N] -->
+  <polyline points="123.1,440 189.8,382 273.4,324 376.4,266 497.5,208 639.7,150 788.9,92" fill="none" stroke="#2563eb" stroke-width="2.2" stroke-dasharray="6 3"/>
+  <g fill="#2563eb">
+    <circle cx="123.1" cy="440" r="3.5"/><circle cx="189.8" cy="382" r="3.5"/><circle cx="273.4" cy="324" r="3.5"/>
+    <circle cx="376.4" cy="266" r="3.5"/><circle cx="497.5" cy="208" r="3.5"/><circle cx="639.7" cy="150" r="3.5"/><circle cx="788.9" cy="92" r="3.5"/>
+  </g>
+  <text x="128" y="436" fill="#2563eb">6.9</text>
+  <text x="194" y="378" fill="#2563eb">17.6</text>
+  <text x="380" y="262" fill="#2563eb">47.5</text>
+  <text x="501" y="204" fill="#2563eb">66.9</text>
+  <text x="608" y="146" fill="#2563eb">89.7</text>
+  <text x="755" y="88" fill="#2563eb">113.6</text>
+
+  <!-- staircase: coupled LP at m = k would move the front left, to about the m = k-1 wall [C] -->
+  <g stroke="#111827" stroke-width="1.6" fill="#111827">
+    <line x1="370" y1="266" x2="298" y2="266"/><path d="M 292.2 266 l 7 -4 l 0 8 z"/>
+    <line x1="491" y1="208" x2="386" y2="208"/><path d="M 379.5 208 l 7 -4 l 0 8 z"/>
+    <line x1="633" y1="150" x2="517" y2="150"/><path d="M 510.6 150 l 7 -4 l 0 8 z"/>
+    <line x1="782" y1="92" x2="660" y2="92"/><path d="M 654.1 92 l 7 -4 l 0 8 z"/>
+  </g>
+  <g fill="#111827" font-weight="600">
+    <text x="300" y="262">≈ 32–36</text>
+    <text x="386" y="204">≈ 48 (m = 4 wall)</text>
+    <text x="517" y="146">≈ 69</text>
+    <text x="660" y="88">≈ 92</text>
+  </g>
+  <!-- k = 1 row note -->
+  <text x="330" y="458" fill="#4b5563">k = 1: method alone would start at d* ≈ 7 (float); k = 1 row not part of this campaign</text>
+
+  <!-- axes -->
+  <line x1="80" y1="470" x2="860" y2="470" stroke="#111827"/>
+  <line x1="80" y1="78" x2="80" y2="470" stroke="#111827"/>
+  <g fill="#374151" text-anchor="middle">
+    <line x1="80" y1="470" x2="80" y2="475" stroke="#111827"/><text x="80" y="488">0</text>
+    <line x1="142.4" y1="470" x2="142.4" y2="475" stroke="#111827"/><text x="142.4" y="488">10</text>
+    <line x1="204.8" y1="470" x2="204.8" y2="475" stroke="#111827"/><text x="204.8" y="488">20</text>
+    <line x1="267.2" y1="470" x2="267.2" y2="475" stroke="#111827"/><text x="267.2" y="488">30</text>
+    <line x1="329.6" y1="470" x2="329.6" y2="475" stroke="#111827"/><text x="329.6" y="488">40</text>
+    <line x1="392" y1="470" x2="392" y2="475" stroke="#111827"/><text x="392" y="488">50</text>
+    <line x1="454.4" y1="470" x2="454.4" y2="475" stroke="#111827"/><text x="454.4" y="488">60</text>
+    <line x1="516.8" y1="470" x2="516.8" y2="475" stroke="#111827"/><text x="516.8" y="488">70</text>
+    <line x1="579.2" y1="470" x2="579.2" y2="475" stroke="#111827"/><text x="579.2" y="488">80</text>
+    <line x1="641.6" y1="470" x2="641.6" y2="475" stroke="#111827"/><text x="641.6" y="488">90</text>
+    <line x1="704" y1="470" x2="704" y2="475" stroke="#111827"/><text x="704" y="488">100</text>
+    <line x1="766.4" y1="470" x2="766.4" y2="475" stroke="#111827"/><text x="766.4" y="488">110</text>
+    <line x1="828.8" y1="470" x2="828.8" y2="475" stroke="#111827"/><text x="828.8" y="488">120</text>
+  </g>
+  <text x="470" y="506" text-anchor="middle" fill="#111827">degree d</text>
+  <g fill="#374151" text-anchor="end">
+    <text x="72" y="444">1</text><text x="72" y="386">2</text><text x="72" y="328">3</text><text x="72" y="270">4</text>
+    <text x="72" y="212">5</text><text x="72" y="154">6</text><text x="72" y="96">7</text>
+  </g>
+  <text x="40" y="275" fill="#111827" transform="rotate(-90 40 275)" text-anchor="middle">k (roots inside)</text>
+  <text x="80" y="528" fill="#6b7280">[P] = Arb-proved lines in region.log after the bug marker, or SEARCH-LOG.md. [N] = float budget (GAP-PATTERN.md). [C] = projection, not computed for k ≥ 5.</text>
+</svg>

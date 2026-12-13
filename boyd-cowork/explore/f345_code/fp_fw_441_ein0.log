@@ -1,0 +1,19 @@
+Ein (allowance for pairs with an inner root) = 0.000
+n 4 k 4 d 41 sig -1 mode res: LP optimum 0.86670; at the LP vertex energy margin F = -37.145
+  FW   0  sum w p^2 = 49.02  (allowed C = 36.13 for the fixed majorant)   re-optimised majorant margin F = -13.664   value 0.86669
+  FW  10  sum w p^2 = 45.03  (allowed C = 36.13 for the fixed majorant)   re-optimised majorant margin F = -10.121   value 0.86669
+  FW  20  sum w p^2 = 45.02  (allowed C = 36.13 for the fixed majorant)   re-optimised majorant margin F = -10.111   value 0.86669
+  FW  30  sum w p^2 = 45.02  (allowed C = 36.13 for the fixed majorant)   re-optimised majorant margin F = -10.108   value 0.86669
+  FW  40  sum w p^2 = 45.02  (allowed C = 36.13 for the fixed majorant)   re-optimised majorant margin F = -10.106   value 0.86669
+  FW  50  sum w p^2 = 45.01  (allowed C = 36.13 for the fixed majorant)   re-optimised majorant margin F = -10.105   value 0.86669
+  FW  60  sum w p^2 = 45.01  (allowed C = 36.13 for the fixed majorant)   re-optimised majorant margin F = -10.105   value 0.86669
+  FW  70  sum w p^2 = 45.01  (allowed C = 36.13 for the fixed majorant)   re-optimised majorant margin F = -10.104   value 0.86669
+  FW  80  sum w p^2 = 45.01  (allowed C = 36.13 for the fixed majorant)   re-optimised majorant margin F = -10.104   value 0.86669
+  FW  90  sum w p^2 = 45.01  (allowed C = 36.13 for the fixed majorant)   re-optimised majorant margin F = -10.103   value 0.86669
+  FW 100  sum w p^2 = 45.01  (allowed C = 36.13 for the fixed majorant)   re-optimised majorant margin F = -10.103   value 0.86669
+  FW 110  sum w p^2 = 45.01  (allowed C = 36.13 for the fixed majorant)   re-optimised majorant margin F = -10.103   value 0.86669
+  FW 120  sum w p^2 = 45.01  (allowed C = 36.13 for the fixed majorant)   re-optimised majorant margin F = -10.103   value 0.86669
+  FW 130  sum w p^2 = 45.01  (allowed C = 36.13 for the fixed majorant)   re-optimised majorant margin F = -10.103   value 0.86669
+  FW 140  sum w p^2 = 45.01  (allowed C = 36.13 for the fixed majorant)   re-optimised majorant margin F = -10.103   value 0.86669
+  FW 149  sum w p^2 = 45.01  (allowed C = 36.13 for the fixed majorant)   re-optimised majorant margin F = -10.102   value 0.86669
+  -> not decided within the iteration budget

@@ -1,0 +1,1 @@
+It lists every monic integer polynomial whose roots all lie in the disk of Boyd's radius. Coefficients are chosen one at a time. A prefix is cut when a toplet's matrix of its power sums cannot be positive, checked in exact integers. Every survivor is factored and must be a cyclotomic product or a member of Boyd's family.

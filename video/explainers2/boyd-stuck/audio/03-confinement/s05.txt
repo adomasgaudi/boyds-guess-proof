@@ -1,0 +1,1 @@
+The gain is only about 0.01 in floating point. One ring has to hold across a whole box where the root spread from depth 0.023 to 0.166. The angles carry no information and the sure remainder which comes from box corners is untouched.

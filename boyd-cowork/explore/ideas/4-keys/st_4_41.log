@@ -1,0 +1,17 @@
+n 4 k 4 d 41 xf 1.00 cyclotomic LP 0.86670 g 0.99649
+family sizes: {'R': 880, 'B': 52, 'T': 1686, 'S': 8}
+  it 0 best R: reduced cost 0.08460  [2, 0, 0, 0, 3, 0, 0, 0, 2]
+  it 0 best B: reduced cost 0.02181  [1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0]
+  it 0 best T: reduced cost -0.02974  [1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0]
+  it 0 best S: reduced cost -0.24891  [1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0]
+  LP 0.86369 (gain 0.347%) g 0.99574  #keys 9 active [((1, 0, 0, 0, 1, 0, 0, 0), np.float64(0.1598)), ((1, 0, 0, 0, 1, 0, 0, 0), np.float64(0.1443)), ((1, 0, 0, 0, 1, 0, 0, 0), np.float64(0.1139))]
+  it 1 best R: reduced cost 0.14575  [2, 0, 0, 0, 3, 0, 0, 0, 2]
+  it 1 best B: reduced cost 0.02804  [1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0]
+  it 1 best T: reduced cost -0.00777  [1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  it 1 best S: reduced cost 0.09488  [1, -1, 0, 1, -1, 1, -1, 1, 0, -1, 1]
+  LP 0.86351 (gain 0.367%) g 0.99569  #keys 10 active [((1, 0, 0, 0, 1, 0, 0, 0), np.float64(0.1395)), ((1, 0, 0, 0, 1, 0, 0, 0), np.float64(0.1344)), ((1, 0, 0, 0, 1, 0, 0, 0), np.float64(0.124)), ((1, 0, 0, 0, 0, 0, 0, 0), np.float64(0.03))]
+  it 2 best R: reduced cost 0.14372  [2, 0, 0, 0, 3, 0, 0, 0, 2]
+  it 2 best B: reduced cost 0.02648  [1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0]
+  it 2 best T: reduced cost 0.02648  [1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0]
+  it 2 best S: reduced cost 0.11056  [1, -1, 0, 1, -1, 1, -1, 1, 0, -1, 1]
+  no family member has negative reduced cost

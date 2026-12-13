@@ -1,0 +1,70 @@
+{
+ "id": "01-gap-pattern",
+ "title": "Gap pattern: why the gaps sit where they do",
+ "source": "boyd-cowork/explore/f345_code/explain/GAP-PATTERN.md",
+ "voice": {
+  "engine": "ming",
+  "voice": "designed-presenter",
+  "label": "Designed presenter (Ming-3.0-tts 0.5B)"
+ },
+ "slides": [
+  {
+   "h": "Gap pattern: why the gaps sit where they do",
+   "pts": [
+    "Open: k = 4, d 32–43 · k = 5, d 32–74",
+    "Gaps = the stretch between two tools",
+    "AI-only, unrefereed"
+   ],
+   "say": "Why are the open gaps exactly k equals four, degrees thirty-two to forty-three, and k equals five, degrees thirty-two to seventy-four? Because we have two tools, and the gaps are simply the stretch between where each one stops."
+  },
+  {
+   "h": "Two fronts",
+   "svg": "GAP-PATTERN-overview.svg",
+   "pts": [
+    "Exact search: d ≤ 31, any k; × 1.6 CPU per degree",
+    "Certificates: all large d, one k at a time",
+    "They need D = d/k ≈ 7 (k = 1), 12 (k = 4), 13–14 (k = 5)"
+   ],
+   "say": "The exact search checks every candidate up to degree thirty-one, for every k, but each extra degree costs about one point six times more CPU. The certificates prove all large degrees at once, one k at a time, but only once D, the degree per inside root, is large enough: about twelve for k equals four, and thirteen to fourteen for k equals five."
+  },
+  {
+   "h": "The mechanism",
+   "svg": "GAP-PATTERN-law.svg",
+   "pts": [
+    "Need: loss + remainder &lt; μ + ε/D, μ = 1 − θ<sup>−1/2</sup>",
+    "Left side ≈ λ<sub>k</sub> / √D (Erdős–Turán rate)",
+    "Front: D* ≈ (λ<sub>k</sub> / μ)²"
+   ],
+   "say": "At the top condition, where m equals k, the certificate loss plus the Schur remainder must stay below a fixed margin: mu, one minus theta to the minus one half. The loss behaves like lambda k over the square root of D, the Erdős–Turán rate of cyclotomic certificates. So the front sits roughly at D equals lambda over mu, squared."
+  },
+  {
+   "h": "Measured in floating point",
+   "pts": [
+    "λ<sub>k</sub>: 0.381 (k = 1) → 0.548 (k = 7) [N]",
+    "Front d0: 31.0 · 47.5 · 66.9 for k = 3, 4, 5 [N]",
+    "Fit d0 ≈ 1.54 k² + 5.67 k predicted k = 6, 7 before they ran",
+    "Excess: inside-root relaxation + Schur remainder"
+   ],
+   "say": "In floating point, lambda grows from zero point three eight at k equals one to zero point five five at k equals seven. The fronts come out at thirty-one, forty-seven and a half, and sixty-seven, for k equals three, four and five. A quadratic fit predicted k equals six and seven before those runs finished."
+  },
+  {
+   "h": "A limit of the tools, not of the problem",
+   "pts": [
+    "Tight only at d/k = 3: x<sup>3k</sup> + x<sup>2k</sup> − 1",
+    "Height 1, d ≤ 14: ≥ 65 % room at d/k ≥ 6 [N, heuristic]",
+    "k ≤ 3 gap-free by luck: d0(3) = 31.0 = search wall"
+   ],
+   "say": "This is a limit of the tools, not of the problem. Boyd's problem is tight only at d over k equals three, on his family: x to the three k, plus x to the two k, minus one. In small examples at d over k of six or more, there is at least sixty-five percent room. And k up to three has no gap only by luck: its front, thirty-one, coincides with the search wall."
+  },
+  {
+   "h": "Plan (all projections)",
+   "pts": [
+    "1. Coupled Verblunsky LP at m = k, made rigorous: k = 4 → about 32–36, k = 5 → about 48 [C]",
+    "2. An m &lt; k analogue for each step down the staircase",
+    "3. Lower λ<sub>1</sub> itself: helps every k",
+    "Not worth it: more cyclotomic keys, more search CPU"
+   ],
+   "say": "The plan, all projection. First, make the coupled Verblunsky LP at m equals k rigorous: it might bring k equals four down to about thirty-two to thirty-six, and k equals five to about forty-eight. Second, a similar bound for m below k, for each step down the staircase. Third, lower lambda one itself, which helps every k. More keys or more search CPU are not worth it."
+  }
+ ]
+}

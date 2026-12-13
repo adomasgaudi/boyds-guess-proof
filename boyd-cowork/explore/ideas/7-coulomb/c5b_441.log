@@ -1,0 +1,6 @@
+      re-optimised majorant at the FW measure: e_rel = 0.351 (fixed-majorant value 0.058)
+(n,k,d)=(4,4,41)  B_n <= 0.8667 (1.00 v*)  needs e_rel < 0.058 [FW lower 0.057]   ->  2sinh(x0)+B_n/n = 0.9965
+      re-optimised majorant at the FW measure: e_rel = 0.305 (fixed-majorant value -0.244)
+(n,k,d)=(4,4,41)  B_n <= 0.8494 (0.98 v*)  needs e_rel < -0.244 [FW lower -0.283]   ->  2sinh(x0)+B_n/n = 0.9922
+      re-optimised majorant at the FW measure: e_rel = 0.246 (fixed-majorant value -0.429)
+(n,k,d)=(4,4,41)  B_n <= 0.8234 (0.95 v*)  needs e_rel < -0.429 [FW lower -0.479]   ->  2sinh(x0)+B_n/n = 0.9857

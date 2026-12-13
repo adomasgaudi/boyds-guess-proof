@@ -1,0 +1,2 @@
+[   49s] sweep d 43 x 1.00 top: 0 region points from 200000 samples (+ g = 0)
+[   49s] sweep d 43 x 1.00 top: 0 feasible (g, eps, a4) cases | max |O_n|/n: n5 0.0000 n6 0.0000 n7 0.0000 n8 0.0000 | max |S_n|/n (need < 1): n5 0.0000 at None n6 0.0000 at None n7 0.0000 at None | min S_8 (need > -12): 99.000 at None

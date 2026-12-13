@@ -1,0 +1,5 @@
+n = 2 grid points 341
+   n=2 depth 1: nodes 11, alive grid points 1793, kills {'C1': 0, 'S': 0, 'C2': 0}, LPs so far 0
+   n=2 depth 2: nodes 2, alive grid points 4, kills {'C1': 0, 'S': 37924, 'C2': 84}, LPs so far 88
+   n=2 depth 3: nodes 0, alive grid points 0, kills {'C1': 0, 'S': 68, 'C2': 0}, LPs so far 88
+time 5

@@ -1,0 +1,40 @@
+⚠ [2045/2075] Replayed GodelMonodromy.BoydTeam.T6.FixedPoint
+warning: GodelMonodromy\BoydTeam\T6\FixedPoint.lean: imports `Mathlib.Basic.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GodelMonodromy\BoydTeam\T6\FixedPoint.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GodelMonodromy\BoydTeam\T6\FixedPoint.lean: imports `Mathlib.Algebra.Order.Field.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GodelMonodromy\BoydTeam\T6\FixedPoint.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GodelMonodromy\BoydTeam\T6\FixedPoint.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GodelMonodromy\BoydTeam\T6\FixedPoint.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GodelMonodromy\BoydTeam\T6\FixedPoint.lean: imports `Mathlib.Tactic.Rify` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GodelMonodromy\BoydTeam\T6\FixedPoint.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2046/2075] Ran GodelMonodromy.BoydTeam.T6.FixedPoint:irArts
+warning: GodelMonodromy\BoydTeam\T6\FixedPoint.lean: imports `Mathlib.Basic.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GodelMonodromy\BoydTeam\T6\FixedPoint.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GodelMonodromy\BoydTeam\T6\FixedPoint.lean: imports `Mathlib.Algebra.Order.Field.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GodelMonodromy\BoydTeam\T6\FixedPoint.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GodelMonodromy\BoydTeam\T6\FixedPoint.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GodelMonodromy\BoydTeam\T6\FixedPoint.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GodelMonodromy\BoydTeam\T6\FixedPoint.lean: imports `Mathlib.Tactic.Rify` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GodelMonodromy\BoydTeam\T6\FixedPoint.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4594/4621] Replayed GodelMonodromy.BoydTeam.T6.Trig
+warning: GodelMonodromy\BoydTeam\T6\Trig.lean: imports `Mathlib.Analysis.Real.Pi.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GodelMonodromy\BoydTeam\T6\Trig.lean: imports `Mathlib.Analysis.Complex.Trigonometric` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GodelMonodromy\BoydTeam\T6\Trig.lean: imports `Mathlib.Analysis.Complex.Exponential` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4595/4621] Ran GodelMonodromy.BoydTeam.T6.Trig:irArts
+warning: GodelMonodromy\BoydTeam\T6\Trig.lean: imports `Mathlib.Analysis.Real.Pi.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GodelMonodromy\BoydTeam\T6\Trig.lean: imports `Mathlib.Analysis.Complex.Trigonometric` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GodelMonodromy\BoydTeam\T6\Trig.lean: imports `Mathlib.Analysis.Complex.Exponential` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4602/4621] Replayed GodelMonodromy.BoydTeam.T6.LogBound
+warning: GodelMonodromy\BoydTeam\T6\LogBound.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GodelMonodromy\BoydTeam\T6\LogBound.lean: imports `Mathlib.Analysis.Complex.ExponentialBounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4603/4621] Ran GodelMonodromy.BoydTeam.T6.LogBound:irArts
+warning: GodelMonodromy\BoydTeam\T6\LogBound.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GodelMonodromy\BoydTeam\T6\LogBound.lean: imports `Mathlib.Analysis.Complex.ExponentialBounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4604/4621] Replayed GodelMonodromy.BoydTeam.T6.CellReal
+warning: GodelMonodromy\BoydTeam\T6\CellReal.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GodelMonodromy\BoydTeam\T6\CellReal.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4605/4621] Ran GodelMonodromy.BoydTeam.T6.CellReal:irArts
+warning: GodelMonodromy\BoydTeam\T6\CellReal.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GodelMonodromy\BoydTeam\T6\CellReal.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [4620/4621] Built GodelMonodromy.BoydTeam.K45.K4Ann.Chk0 (1927s)
+Build completed successfully (4621 jobs).

@@ -1,0 +1,13 @@
+K4Ann 0 leaves 728
+13 10:12 K4Ann Chk0 try 1: EXIT 0 PEAK 1.68 SECS 1946
+K4Ann 1 leaves 728
+K4Ann 1 leaves 728
+K4Ann 2 leaves 728
+K4Ann 3 leaves 728
+13 10:17 w1 K4Ann Chk2 try 1: EXIT 1 PEAK 1.61 SECS 78
+13 10:27 w2 K4Ann Chk3 try 1: EXIT 1 PEAK 1.63 SECS 596
+13 10:28 w1 K4Ann Chk2 try 2: EXIT 1 PEAK 1.63 SECS 601
+13 10:28 w1 CHK FAIL K4Ann 2
+K4Ann 4 leaves 724
+13 10:49 w0 K4Ann Chk1 try 1: EXIT 0 PEAK 1.64 SECS 2055
+K4Ann 5 leaves 724

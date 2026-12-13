@@ -1,0 +1,24 @@
+{
+ "id": "04-k5",
+ "title": "k = 5: proved from 75, open from 32 to 74",
+ "source": "boyd-cowork/explore/f345_code/explain/K5.md",
+ "voice": {"engine": "ming", "voice": "uk_charlotte", "label": "UK_Charlotte (Ming-3.0-tts 0.5B)"},
+ "slides": [
+  {"h": "k = 5: proved from 75, open from 32 to 74",
+   "pts": ["Every d ≥ 75: proved [P]", "d = 73, 74: rigorous probes pass, certificates not yet verified", "32 ≤ d ≤ 74: open"],
+   "say": "For k equals five, Boyd's bound is proved, AI-only and unrefereed, for every degree from seventy-five up. Degrees seventy-three and seventy-four pass rigorous probes, but with certificates that are not yet verified. Thirty-two to seventy-four is open."},
+  {"h": "What must hold",
+   "pts": ["g<sub>m</sub> = (2m sinh x + rem<sub>m</sub> + B<sub>m</sub>) / m &lt; 1, for m = 1 … 5", "Binding: m = 5, at x ≈ 0.93–0.97 of the top [N]"],
+   "say": "For each first index m up to five, and every x up to the top, two m sinh x, plus the Schur remainder, plus the certificate bound, all divided by m, must stay below one. For k equals five, m equals five always binds, a little below the top."},
+  {"h": "Why it stops at 75 right now",
+   "svg": "K5-value-vs-d.svg",
+   "pts": ["Top-down campaign, about 3 h per degree", "Float margin shrinks ≈ 0.0005 per degree", "x-cell corners cost ≈ 0.005: nx = 160 failed, nx = 480 passed 75–80"],
+   "say": "Seventy-five is a campaign position, not a wall. The work went top-down, at about three hours per degree. But the float margin shrinks by about five ten-thousandths per degree, while the rigorous check loses about half a percent at the corners of its x-cells. A three times finer grid passed seventy-five to eighty; going lower needs finer or adaptive cells."},
+  {"h": "The method's own limit",
+   "pts": ["Float front d* ≈ 66.9 → realistic floor 67–69 [C]", "Below ≈ 47.5 the condition m = 4 binds [N]"],
+   "say": "Even run to its end, the method has a limit. The quadratic law puts the float front for k equals five at about sixty-seven, so the realistic certified floor is about sixty-seven to sixty-nine. And below about forty-seven and a half, the condition m equals four takes over: any tool that only improves m equals five stops there."},
+  {"h": "Plan, by range",
+   "pts": ["67–74: continue the pipeline, about 25 CPU h", "48–67: confinement (float: to about 60) or coupled LP (about 48) [C]", "32–47: a new input, e.g. the pull-back principle (no proof idea yet)"],
+   "say": "The plan, by range. Sixty-seven to seventy-four: just continue the pipeline, about twenty-five CPU hours. Forty-eight to sixty-seven: confinement, which in floats suggests that sixty passes, or better, the coupled Verblunsky LP, projected near forty-eight. Thirty-two to forty-seven needs a genuinely new input, such as the pull-back principle, for which there is no proof idea yet."}
+ ]
+}

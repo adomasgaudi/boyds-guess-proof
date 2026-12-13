@@ -1,0 +1,67 @@
+{
+ "id": "07-gas",
+ "voice": "Aiden (Qwen3-TTS 1.7B)",
+ "wer": 0.024,
+ "missed": [],
+ "slides": [
+  {
+   "slide": 1,
+   "wer": 0.0,
+   "terms": {},
+   "asr": "This line asked, does the worst case of the certificate LP break some arithmetic property of real integer polynomials? If so, imposing that property would lower the bound."
+  },
+  {
+   "slide": 2,
+   "wer": 0.06,
+   "terms": {},
+   "asr": "With zero remainder, the M = 4 value at the top is 1.008 at degree 32 and 0.997 at 41. It must drop below 0.993 and in practice by about 1%, one surrounding is counted."
+  },
+  {
+   "slide": 3,
+   "wer": 0.0,
+   "terms": {
+    "Boyd": {
+     "ok": true,
+     "score": 1.0
+    }
+   },
+   "asr": "The worst fake polynomial puts its outer mass on 23 points. Rotating by a quarter turn maps them almost onto each other. Under z to the fourth, they merge into about 12. So the worst case is a k equals 1 configuration, pulled back by z to the fourth, exactly like Boyd's own extremal polynomial."
+  },
+  {
+   "slide": 4,
+   "wer": 0.043,
+   "terms": {
+    "Hankel": {
+     "ok": true,
+     "score": 1.0
+    },
+    "LLL": {
+     "ok": true,
+     "score": 1.0
+    },
+    "adic": {
+     "ok": true,
+     "score": 1.0
+    }
+   },
+   "asr": "Each arithmetic constraint buys little. Unit charges, at most, five ten-thousandths. Inner routes as genuine points, one point four-thousandths. Keys found by LLL, P-adic congruences, and Hankel miners, nothing. Rotated self-resultants, at most, two and a half-thousandths. All in floating point."
+  },
+  {
+   "slide": 5,
+   "wer": 0.0,
+   "terms": {},
+   "asr": "Why? A one-body constraint. A sum over roots of one function cannot see how many roots share a site. Two-body constraints can, but their energy budget is of the same order as the cost of splitting each site into a few roots, slightly off symmetry."
+  },
+  {
+   "slide": 6,
+   "wer": 0.033,
+   "terms": {
+    "pull-back": {
+     "ok": true,
+     "score": 0.94
+    }
+   },
+   "asr": "A useful input must detect near-invariance under a quarter turn, spare true pullbacks, and have a budget that does not grow like D log D. The cheapest real test is one convex constraint, combining the discriminant and the rotated resultants worth perhaps one to two and a half thousandths. None of these reaches degree 41 on its own."
+  }
+ ]
+}

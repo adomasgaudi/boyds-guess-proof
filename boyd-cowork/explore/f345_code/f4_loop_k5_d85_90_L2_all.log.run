@@ -1,0 +1,3 @@
+  crude remainder fails on 18 (s-cell, m, sig) groups, 853 x-cells in all; running Schur branch and bound
+  162 chunks, 22 already proved (cache)
+  NOT PROVED m=5 sig=1: (0.34359695208333335, 0.34608678506944446, 0.121307, ([0.34391919883913463, 0.3269564427523054, -0.23547418519174046, 0.225649644696396], '[0.121307000025702789 +/- 3.57e-19]'))

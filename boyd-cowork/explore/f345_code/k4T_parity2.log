@@ -1,0 +1,10 @@
+[  41s] nt 2400 k 4 d 41 m 4 top sig -1 relaxed: base 0.99708 parity 0.99630 GAIN 0.00078
+[  81s] nt 2400 k 4 d 33 m 4 top sig -1 relaxed: base 1.00674 parity 1.00364 GAIN 0.00310
+[ 105s] k 5 d 60 m 5 xf 1.00 sig -1 relaxed: base 0.99279 | real inside root 0.99277 (gain 0.00002) | + real outer root 0.99231 (gain 0.00048)
+[ 136s] k 5 d 60 m 5 xf 1.00 sig +1 relaxed: base 0.99279 | real inside root 0.99277 (gain 0.00002) | + real outer root 0.99231 (gain 0.00048)
+[ 166s] k 5 d 60 m 5 xf 0.96 sig -1 relaxed: base 0.98826 | real inside root 0.98823 (gain 0.00003) | + real outer root 0.98799 (gain 0.00027)
+[ 199s] k 5 d 60 m 5 xf 0.96 sig +1 relaxed: base 0.98826 | real inside root 0.98823 (gain 0.00003) | + real outer root 0.98799 (gain 0.00027)
+[ 231s] k 5 d 60 m 4 xf 1.00 sig -1 relaxed: base 0.98159 | real inside root 0.98157 (gain 0.00002) | + real outer root 0.98127 (gain 0.00032)
+[ 265s] k 5 d 60 m 4 xf 1.00 sig +1 relaxed: base 0.98152 | real inside root 0.97477 (gain 0.00675) | + real outer root 0.95598 (gain 0.02554)
+[ 299s] k 5 d 60 m 4 xf 0.96 sig -1 relaxed: base 0.97711 | real inside root 0.97707 (gain 0.00004) | + real outer root 0.97648 (gain 0.00062)
+[ 336s] k 5 d 60 m 4 xf 0.96 sig +1 relaxed: base 0.97710 | real inside root 0.97005 (gain 0.00705) | + real outer root 0.95235 (gain 0.02476)

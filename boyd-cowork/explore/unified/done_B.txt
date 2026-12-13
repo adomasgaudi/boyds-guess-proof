@@ -1,0 +1,5 @@
+../f345_code/certs/k5_d81_84_L3.json 5 81 84
+../f345_code/certs/k5_d85_90_L3.json 5 85 90
+../f345_code/certs/k5_d91_100_M.json 5 91 100
+../f345_code/certs/k5_d78_80_M.json 5 78 80
+../f345_code/certs/k5_d121_160_L2.json 5 121 160

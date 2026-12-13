@@ -1,0 +1,117 @@
+{
+ "qwen3-ryan": [
+  "Qwen3-TTS 1.7B",
+  "Ryan",
+  "stock voice, 'brisk presenter' instruction"
+ ],
+ "qwen3-aiden": [
+  "Qwen3-TTS 1.7B",
+  "Aiden",
+  "stock voice, 'brisk presenter' instruction"
+ ],
+ "qwen3-designed-presenter": [
+  "Qwen3-TTS 1.7B",
+  "Designed",
+  "voice from text: curious male presenter"
+ ],
+ "clone-qwen3-xvec": [
+  "Qwen3-TTS 1.7B Base",
+  "Your voice",
+  "Qwen3 clone of 15 s of your speech"
+ ],
+ "clone-qwen3-icl": [
+  "Qwen3-TTS 1.7B Base",
+  "Your voice (ICL)",
+  "clone with Lithuanian transcript"
+ ],
+ "clone-chatterbox": [
+  "Chatterbox",
+  "Your voice",
+  "Chatterbox clone, same 15 s"
+ ],
+ "phonon-miles": [
+  "Phonon 31M",
+  "Miles",
+  "stock US male voice, runs on CPU"
+ ],
+ "phonon-preston": [
+  "Phonon 31M",
+  "Preston",
+  "stock US male, lower voice, CPU"
+ ],
+ "ming-designed-presenter": [
+  "Ming-3.0-tts 0.5B",
+  "Designed",
+  "voice from text: curious male presenter"
+ ],
+ "ming-us_emma": [
+  "Ming-3.0-tts 0.5B",
+  "US_Emma",
+  "built-in voice"
+ ],
+ "magpie-aria": [
+  "NVIDIA Magpie 357M",
+  "Aria",
+  "stock voice"
+ ],
+ "phonon-easton": [
+  "Phonon 31M",
+  "Easton",
+  "stock voice"
+ ],
+ "phonon-trevor": [
+  "Phonon 31M",
+  "Trevor",
+  "stock voice"
+ ],
+ "phonon-teddy": [
+  "Phonon 31M",
+  "Teddy",
+  "stock voice"
+ ],
+ "phonon-hugh": [
+  "Phonon 31M",
+  "Hugh",
+  "stock voice"
+ ],
+ "phonon-bryony": [
+  "Phonon 31M",
+  "Bryony",
+  "stock voice"
+ ],
+ "phonon-delia": [
+  "Phonon 31M",
+  "Delia",
+  "stock voice"
+ ],
+ "ming-uk_george": [
+  "Ming-3.0-tts 0.5B",
+  "UK_George",
+  "stock voice"
+ ],
+ "ming-uk_charlotte": [
+  "Ming-3.0-tts 0.5B",
+  "UK_Charlotte",
+  "stock voice"
+ ],
+ "magpie-jason": [
+  "NVIDIA Magpie 357M",
+  "Jason",
+  "stock voice"
+ ],
+ "magpie-leo": [
+  "NVIDIA Magpie 357M",
+  "Leo",
+  "stock voice"
+ ],
+ "magpie-sofia": [
+  "NVIDIA Magpie 357M",
+  "Sofia",
+  "stock voice"
+ ],
+ "magpie-john": [
+  "NVIDIA Magpie 357M",
+  "John",
+  "stock voice"
+ ]
+}

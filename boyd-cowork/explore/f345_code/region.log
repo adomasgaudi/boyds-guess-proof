@@ -127,3 +127,81 @@
 2026-12-12 12:27 k5_d78_80_M.json | k 5 degrees 78..80 certs used 50 of 50 (ALL, incl. unproved) [f3 nx=480 ns=2, schur_rig3 fixed] : PROOF OK  3s
 2026-12-12 12:27 k5_d78_80_M.json | k 5 degrees 78..80 certs used 50 of 50 (ALL, incl. unproved) [f3 nx=480 ns=2, schur_rig3 fixed] : PROOF OK  4s
 2026-12-12 12:35 k3_d39_39_M_S2.json | k 3 degrees 39..39 certs used 12 of 12 (Arb-proved only) : PROOF OK  0s
+2026-12-12 13:11 k5_d121_160_L2.json | k 5 degrees 121..160 certs used 20 of 20 (Arb-proved only) : NOT proved  519s
+2026-12-12 13:20 k5_d121_160_L2.json | k 5 degrees 121..160 certs used 20 of 20 (Arb-proved only) : NOT proved  515s
+2026-12-12 13:23 k5_d121_160_L2.json | k 5 degrees 121..160 certs used 20 of 20 (Arb-proved only) : PROOF OK  199s
+2026-12-12 13:31 k5_d81_84_L3.json | k 5 degrees 81..84 certs used 30 of 30 (Arb-proved only) : PROOF OK  1s
+2026-12-12 13:32 k5_d161_inf_L2.json | k 5 degrees 161..inf certs used 20 of 20 (ALL, incl. unproved) : NOT proved  506s
+2026-12-12 13:40 k5_d161_inf_L2.json | k 5 degrees 161..inf certs used 20 of 20 (ALL, incl. unproved) : NOT proved  513s
+2026-12-12 13:49 k5_d161_inf_L2.json | k 5 degrees 161..inf certs used 20 of 20 (ALL, incl. unproved) : NOT proved  507s
+2026-12-12 13:52 k5_d85_90_L3.json | k 5 degrees 85..90 certs used 30 of 30 (ALL, incl. unproved) : NOT proved  543s
+2026-12-12 13:57 k5_d161_inf_L2.json | k 5 degrees 161..inf certs used 20 of 20 (ALL, incl. unproved) : NOT proved  506s
+2026-12-12 13:58 k5_d161_inf_L2.json | k 5 degrees 161..inf certs used 20 of 20 (ALL, incl. unproved) : PROOF OK  65s
+2026-12-12 14:01 k5_d85_90_L3.json | k 5 degrees 85..90 certs used 30 of 30 (ALL, incl. unproved) : NOT proved  511s
+2026-12-12 14:09 k5_d85_90_L3.json | k 5 degrees 85..90 certs used 30 of 30 (ALL, incl. unproved) : NOT proved  504s
+2026-12-12 14:14 k5_d85_90_L3.json | k 5 degrees 85..90 certs used 30 of 30 (ALL, incl. unproved) : PROOF OK  300s
+2026-12-12 14:34 k5_d78_80_M.json | k 5 degrees 78..80 certs used 50 of 50 (Arb-proved only) [f3 nx=480 ns=2, schur_rig3 fixed] : NOT proved  484s
+2026-12-12 14:36 k5_d91_100_M.json | k 5 degrees 91..100 certs used 50 of 50 (Arb-proved only) : PROOF OK  1s
+2026-12-12 14:42 k5_d78_80_M.json | k 5 degrees 78..80 certs used 50 of 50 (Arb-proved only) [f3 nx=480 ns=2, schur_rig3 fixed] : NOT proved  489s
+2026-12-12 14:45 k5_d101_120_M.json | k 5 degrees 101..120 certs used 50 of 50 (ALL, incl. unproved) : NOT proved  525s
+2026-12-12 14:50 k5_d78_80_M.json | k 5 degrees 78..80 certs used 50 of 50 (Arb-proved only) [f3 nx=480 ns=2, schur_rig3 fixed] : NOT proved  492s
+2026-12-12 14:54 k5_d101_120_M.json | k 5 degrees 101..120 certs used 50 of 50 (ALL, incl. unproved) : NOT proved  514s
+2026-12-12 14:54 k5_d78_80_M.json | k 5 degrees 78..80 certs used 50 of 50 (Arb-proved only) [f3 nx=480 ns=2, schur_rig3 fixed] : PROOF OK  239s
+2026-12-12 14:56 k5_d101_120_M.json | k 5 degrees 101..120 certs used 50 of 50 (ALL, incl. unproved) : PROOF OK  144s
+2026-12-12 15:02 k5_d76_77_M.json | k 5 degrees 76..77 certs used 50 of 50 (ALL, incl. unproved) [f3 nx=480 ns=1, schur_rig3 fixed] : NOT proved  486s
+2026-12-12 15:06 k4_d46_46_M.json + fc_k4_d46.json | k 4 degrees 46..46 std certs 40 of 40, annulus certs 20 of 20 (ALL, incl. unproved) [fc confinement, code 210e27c560b7, adaptive nx=160 maxdepth=8, splits 8, B&B calls 35, boxes 6662, boxes with annulus 0] : NOT proved (fail at (0.021739130434782608, 0.021739130434782608, 0.3827210796195652, 0.38273048216181216, 4, -1))  4s
+2026-12-12 15:21 k5_d101_120_M.json | k 5 degrees 101..120 certs used 50 of 50 (ALL, incl. unproved) : PROOF OK  1s
+2026-12-12 15:22 k5_d76_77_M.json | k 5 degrees 76..77 certs used 50 of 50 (ALL, incl. unproved) [f3 nx=480 ns=1, schur_rig3 fixed] : PROOF OK  64s
+2026-12-12 15:23 k4_d46_46_M.json + fc_k4_d46.json | k 4 degrees 46..46 std certs 40 of 40, annulus certs 20 of 20 (ALL, incl. unproved) [fc confinement, code d7b1fe9d0c61, adaptive nx=160 maxdepth=8, splits 0, B&B calls 200, boxes 44773, boxes with annulus 4894] : PROOF OK  118s
+2026-12-12 15:29 k4_d44_44_M.json + fc_k4_d44.json | k 4 degrees 44..44 std certs 40 of 40, annulus certs 20 of 20 (ALL, incl. unproved) [fc confinement, code d7b1fe9d0c61, adaptive nx=160 maxdepth=8, splits 0, B&B calls 200, boxes 63208, boxes with annulus 10950] : PROOF OK  275s
+2026-12-12 15:30 k5_d75_75_M.json | k 5 degrees 75..75 certs used 50 of 50 (ALL, incl. unproved) [f3 nx=480 ns=1, schur_rig3 fixed] : NOT proved  489s
+2026-12-12 15:31 k5_d85_90_L3.json | k 5 degrees 85..90 certs used 30 of 30 (Arb-proved only) : PROOF OK  1s
+2026-12-12 15:33 k5_d161_inf_L2.json | k 5 degrees 161..inf certs used 20 of 20 (Arb-proved only) : NOT proved  502s
+2026-12-12 15:34 k5_d75_75_M.json | k 5 degrees 75..75 certs used 50 of 50 (ALL, incl. unproved) [f3 nx=480 ns=1, schur_rig3 fixed] : PROOF OK  234s
+2026-12-12 15:41 k5_d161_inf_L2.json | k 5 degrees 161..inf certs used 20 of 20 (Arb-proved only) : NOT proved  504s
+2026-12-12 15:43 k3_d34_34_M.json | k 3 degrees 34..34 certs used 30 of 30 (ALL, incl. unproved) [f7 adaptive x-cells nx=160 maxdepth=8, splits 3, B&B calls 105, boxes 2106] : PROOF OK  1s
+2026-12-12 15:44 k3_d34_34_M.json | k 3 degrees 34..34 certs used 30 of 30 (ALL, incl. unproved) [f7 adaptive x-cells nx=160 maxdepth=3, splits 3, B&B calls 105, boxes 2106] : PROOF OK  1s
+2026-12-12 15:44 k3_d33_33_M.json | k 3 degrees 33..33 certs used 30 of 30 (ALL, incl. unproved) [f7 adaptive x-cells nx=160 maxdepth=3, splits 7, B&B calls 117, boxes 2394] : PROOF OK  1s
+2026-12-12 15:44 k3_d32_32_M.json | k 3 degrees 32..32 certs used 30 of 30 (ALL, incl. unproved) [f7 adaptive x-cells nx=160 maxdepth=3, splits 16, B&B calls 146, boxes 3008] : PROOF OK  1s
+2026-12-12 15:44 k3_d31_31_M.json | k 3 degrees 31..31 certs used 30 of 30 (ALL, incl. unproved) [f7 adaptive x-cells nx=160 maxdepth=3, splits 22, B&B calls 153, boxes 2998] : NOT proved (fail at (0.03225806451612903, 0.03225806451612903, 0.3738434620967742, 0.3741411081653226))  1s
+2026-12-12 15:44 k3_d34_34_M_S2.json | k 3 degrees 34..34 certs used 12 of 12 (ALL, incl. unproved) [f7 adaptive x-cells nx=160 maxdepth=3, splits 6, B&B calls 114, boxes 2582] : PROOF OK  1s
+2026-12-12 15:44 k3_d34_34_M_S3.json | k 3 degrees 34..34 certs used 18 of 18 (ALL, incl. unproved) [f7 adaptive x-cells nx=160 maxdepth=3, splits 5, B&B calls 111, boxes 2336] : PROOF OK  1s
+2026-12-12 15:44 k3_d33_33_M_S2.json | k 3 degrees 33..33 certs used 12 of 12 (ALL, incl. unproved) [f7 adaptive x-cells nx=160 maxdepth=3, splits 22, B&B calls 162, boxes 3554] : PROOF OK  1s
+2026-12-12 15:44 k3_d33_33_M_S3.json | k 3 degrees 33..33 certs used 18 of 18 (ALL, incl. unproved) [f7 adaptive x-cells nx=160 maxdepth=3, splits 8, B&B calls 120, boxes 2508] : PROOF OK  1s
+2026-12-12 15:44 k3_d32_32_M_S2.json | k 3 degrees 32..32 certs used 12 of 12 (ALL, incl. unproved) [f7 adaptive x-cells nx=160 maxdepth=3, splits 38, B&B calls 212, boxes 4684] : PROOF OK  1s
+2026-12-12 15:44 k3_d32_32_M_S3.json | k 3 degrees 32..32 certs used 18 of 18 (ALL, incl. unproved) [f7 adaptive x-cells nx=160 maxdepth=3, splits 22, B&B calls 164, boxes 3348] : PROOF OK  1s
+2026-12-12 15:45 k3_d31_31_M_S2.json | k 3 degrees 31..31 certs used 12 of 12 (ALL, incl. unproved) [f7 adaptive x-cells nx=160 maxdepth=3, splits 78, B&B calls 319, boxes 6846] : NOT proved (fail at (0.03225806451612903, 0.03225806451612903, 0.3714622935483871, 0.3717599396169355))  3s
+2026-12-12 15:45 k3_d31_31_M_S3.json | k 3 degrees 31..31 certs used 18 of 18 (ALL, incl. unproved) [f7 adaptive x-cells nx=160 maxdepth=3, splits 26, B&B calls 167, boxes 3372] : NOT proved (fail at (0.03225806451612903, 0.03225806451612903, 0.37235523175403223, 0.37265287782258066))  2s
+2026-12-12 15:45 k3_d31_31_M.json | k 3 degrees 31..31 certs used 30 of 30 (ALL, incl. unproved) [f7 adaptive x-cells nx=160 maxdepth=8, splits 150, B&B calls 541, boxes 10348] : NOT proved (fail at (0.03225806451612903, 0.03225806451612903, 0.38035446984627014, 0.3803637712859123))  4s
+2026-12-12 15:46 k3_d31_31_MX.json | k 3 degrees 31..31 certs used 66 of 66 (ALL, incl. unproved) [f7 adaptive x-cells nx=160 maxdepth=8, splits 141, B&B calls 516, boxes 10214] : NOT proved (fail at (0.03225806451612903, 0.03225806451612903, 0.3803637712859123, 0.38037307272555443))  4s
+2026-12-12 15:50 k5_d161_inf_L2.json | k 5 degrees 161..inf certs used 20 of 20 (Arb-proved only) : NOT proved  502s
+2026-12-12 15:50 k5_d161_inf_L2.json | k 5 degrees 161..inf certs used 20 of 20 (Arb-proved only) : NOT proved  503s
+2026-12-12 15:50 k5_d161_inf_L2.json | k 5 degrees 161..inf certs used 20 of 20 (Arb-proved only) : PROOF OK  17s
+2026-12-12 15:50 k5_d161_inf_L2.json | k 5 degrees 161..inf certs used 20 of 20 (Arb-proved only) : PROOF OK  1s
+2026-12-12 15:51 k3_d34_34_M_S2.json | k 3 degrees 34..34 certs used 12 of 12 (Arb-proved only) [f7 adaptive x-cells nx=160 maxdepth=3, splits 6, B&B calls 114, boxes 2582] : PROOF OK  1s
+2026-12-12 15:56 k3_d33_33_M_S2.json | k 3 degrees 33..33 certs used 12 of 12 (Arb-proved only) [f7 adaptive x-cells nx=160 maxdepth=3, splits 22, B&B calls 162, boxes 3554] : PROOF OK  2s
+2026-12-12 16:02 k3_d32_32_M_S2.json | k 3 degrees 32..32 certs used 12 of 12 (Arb-proved only) [f7 adaptive x-cells nx=160 maxdepth=3, splits 38, B&B calls 212, boxes 4684] : PROOF OK  2s
+2026-12-12 16:05 k3_d31_31_T.json | k 3 degrees 31..31 certs used 18 of 18 (ALL, incl. unproved) [f7 adaptive x-cells nx=160 maxdepth=6, splits 130, B&B calls 481, boxes 9986] : NOT proved (fail at (0.03225806451612903, 0.03225806451612903, 0.3802428525705645, 0.3802800583291331))  5s
+2026-12-12 16:10 k3_d31_31_U.json | k 3 degrees 31..31 certs used 30 of 30 (ALL, incl. unproved) [f7 adaptive x-cells nx=160 maxdepth=8, splits 126, B&B calls 476, boxes 9788] : PROOF OK  5s
+2026-12-12 17:04 k4_d44_44_M_L.json + fc_k4_d44_t.json | k 4 degrees 48..48 std certs 24 of 24, annulus certs 10 of 10 (Arb-proved only) [fc confinement, code bc57af29fd49, adaptive nx=160 maxdepth=8, splits 8, B&B calls 208, boxes 65545, boxes with annulus 0, cells from cache 15] : PROOF OK  104s
+2026-12-12 17:13 k3_d31_31_U_f7u.json | k 3 degrees 31..31 certs used 28 of 28 (Arb-proved only) [f7 adaptive x-cells nx=160 maxdepth=8, splits 126, B&B calls 476, boxes 9788] : PROOF OK  3s
+2026-12-12 17:20 k5_d101_120_M.json | k 5 degrees 101..120 certs used 50 of 50 (Arb-proved only) : PROOF OK  1s
+2026-12-12 17:37 k4_d44_44_M_L.json + fc_k4_d44_t.json | k 4 degrees 47..47 std certs 24 of 24, annulus certs 10 of 10 (Arb-proved only) [fc confinement, code bc57af29fd49, adaptive nx=160 maxdepth=8, splits 6, B&B calls 192, boxes 56811, boxes with annulus 0, cells from cache 15] : PROOF OK  64s
+2026-12-12 18:10 k4_d44_44_M_L.json + fc_k4_d44_t.json | k 4 degrees 46..46 std certs 24 of 24, annulus certs 10 of 10 (Arb-proved only) [fc confinement, code bc57af29fd49, adaptive nx=160 maxdepth=8, splits 5, B&B calls 182, boxes 52593, boxes with annulus 0, cells from cache 15] : PROOF OK  64s
+2026-12-12 18:21 k5_d76_77_M.json | k 5 degrees 76..77 certs used 50 of 50 (Arb-proved only) [f3 nx=480 ns=1, schur_rig3 fixed] : NOT proved  483s
+2026-12-12 18:28 k5_d76_77_M.json | k 5 degrees 76..77 certs used 50 of 50 (Arb-proved only) [f3 nx=480 ns=1, schur_rig3 fixed] : PROOF OK  407s
+2026-12-12 18:41 k4_d44_44_M_L.json + fc_k4_d44_t.json | k 4 degrees 45..45 std certs 24 of 24, annulus certs 10 of 10 (Arb-proved only) [fc confinement, code bc57af29fd49, adaptive nx=160 maxdepth=8, splits 5, B&B calls 184, boxes 65428, boxes with annulus 12, cells from cache 14] : PROOF OK  454s
+2026-12-12 18:50 k5_d75_75_M.json | k 5 degrees 75..75 certs used 50 of 50 (Arb-proved only) [f3 nx=480 ns=1, schur_rig3 fixed] : NOT proved  485s
+2026-12-12 18:57 k5_d75_75_M.json | k 5 degrees 75..75 certs used 50 of 50 (Arb-proved only) [f3 nx=480 ns=1, schur_rig3 fixed] : PROOF OK  436s
+2026-12-12 18:59 k4_d44_44_M_L.json + fc_k4_d44_t.json | k 4 degrees 44..44 std certs 24 of 24, annulus certs 10 of 10 (Arb-proved only) [fc confinement, code bc57af29fd49, adaptive nx=160 maxdepth=8, splits 6, B&B calls 204, boxes 72826, boxes with annulus 532, cells from cache 11] : PROOF OK  463s
+2026-12-12 19:10 k5_d74_74_f3P.json | k 5 degrees 74..74 certs used 80 of 80 (ALL, incl. unproved) [f3 nx=480 ns=1, schur_rig3 fixed] : NOT proved  493s
+2026-12-12 19:16 k5_d74_74_f3P.json | k 5 degrees 74..74 certs used 80 of 80 (ALL, incl. unproved) [f3 nx=480 ns=1, schur_rig3 fixed] : PROOF OK  335s
+2026-12-12 19:31 k5_d73_73_f3P.json | k 5 degrees 73..73 certs used 80 of 80 (ALL, incl. unproved) [f3 nx=480 ns=1, schur_rig3 fixed] : NOT proved  495s
+2026-12-12 19:40 k5_d73_73_f3P.json | k 5 degrees 73..73 certs used 80 of 80 (ALL, incl. unproved) [f3 nx=480 ns=1, schur_rig3 fixed] : NOT proved  503s
+2026-12-12 19:49 k5_d73_73_f3P.json | k 5 degrees 73..73 certs used 80 of 80 (ALL, incl. unproved) [f3 nx=480 ns=1, schur_rig3 fixed] : NOT proved  518s
+2026-12-12 19:56 k5_d73_73_f3P.json | k 5 degrees 73..73 certs used 80 of 80 (ALL, incl. unproved) [f3 nx=480 ns=1, schur_rig3 fixed] : PROOF OK  370s
+2026-12-12 21:07 k5_d72_72_f3P.json | k 5 degrees 72..72 certs used 80 of 80 (ALL, incl. unproved) [f3 nx=480 ns=1, schur_rig3 fixed] : NOT proved  488s
+2026-12-13 08:17 k4OPUC_d41 | k 4 degree 41 coupled m=4 [k4OPUC, code 703a839cbfc003fb] std m<=3 certs k4OPUC_d41_std (ALL, incl. unproved) : NOT proved  2s
+2026-12-13 08:25 k4OPUC_d41 | k 4 degree 41 coupled m=4 [k4OPUC, code 703a839cbfc003fb] std m<=3 certs k4OPUC_d41_std (ALL, incl. unproved) : NOT proved  210s
+2026-12-13 09:42 k4OPUC_d41 | k 4 degree 41 coupled m=4 [k4OPUC, code 94d22b368aa7bf22] std m<=3 certs k4OPUC_d41_std (ALL, incl. unproved) : PROOF OK  2980s
+2026-12-13 10:20 k4OPUC_d41 | k 4 degree 41 coupled m=4 [k4OPUC, code 94d22b368aa7bf22] std m<=3 certs k4OPUC_d41_std (Arb-proved only) : PROOF OK  2324s

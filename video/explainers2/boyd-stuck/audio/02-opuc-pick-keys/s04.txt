@@ -1,0 +1,1 @@
+Non-cyclotomic keys, of the form R of Z to the fourth, add more. Together on a full box cover, the M=4 value becomes 0.976 at degree 41, 0.980 at 36, and 0.983 at 32, all floating point, all below 1.

@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="12">
+  <rect width="900" height="540" fill="#ffffff"/>
+  <text x="80" y="28" font-size="16" font-weight="600" fill="#111827">Exhaustive search at Boyd's radius: cost per degree, and the gaps it would have to close</text>
+  <text x="80" y="46" fill="#6b7280">Nodes of the exact Toeplitz search tree (log scale). Measured [P runs] d = 28..31, partial d = 32; extrapolated [N] at the measured ratio of about 1.62 per degree. AI-only, unrefereed.</text>
+
+  <!-- proved-by-search zone -->
+  <rect x="80" y="60" width="79.5" height="380" fill="#f3f4f6"/>
+  <text x="84" y="76" fill="#374151">all d &lt;= 31</text>
+  <text x="84" y="90" fill="#374151">proved by search</text>
+
+  <!-- axes -->
+  <line x1="80" y1="440" x2="860" y2="440" stroke="#9ca3af"/>
+  <line x1="80" y1="60" x2="80" y2="440" stroke="#9ca3af"/>
+  <!-- y ticks: log10 nodes 8..20, y = 440 - (l-8)*31.67 -->
+  <g fill="#6b7280" text-anchor="end">
+    <text x="74" y="444">10^8</text>
+    <text x="74" y="380.7">10^10</text>
+    <text x="74" y="317.3">10^12</text>
+    <text x="74" y="254">10^14</text>
+    <text x="74" y="190.7">10^16</text>
+    <text x="74" y="127.3">10^18</text>
+    <text x="74" y="64">10^20</text>
+  </g>
+  <g stroke="#e5e7eb">
+    <line x1="80" y1="376.7" x2="860" y2="376.7"/>
+    <line x1="80" y1="313.3" x2="860" y2="313.3"/>
+    <line x1="80" y1="250" x2="860" y2="250"/>
+    <line x1="80" y1="186.7" x2="860" y2="186.7"/>
+    <line x1="80" y1="123.3" x2="860" y2="123.3"/>
+  </g>
+  <!-- x ticks: x = 80 + (d-26)*14.44 -->
+  <g fill="#6b7280" text-anchor="middle">
+    <text x="108.9" y="456">28</text>
+    <text x="166.7" y="456">32</text>
+    <text x="224.4" y="456">36</text>
+    <text x="282.2" y="456">40</text>
+    <text x="368.9" y="456">46</text>
+    <text x="455.5" y="456">52</text>
+    <text x="571" y="456">60</text>
+    <text x="715.4" y="456">70</text>
+    <text x="830.9" y="456">78</text>
+  </g>
+  <text x="470" y="472" fill="#374151" text-anchor="middle">degree d</text>
+  <text x="22" y="250" fill="#374151" transform="rotate(-90 22 250)" text-anchor="middle">search nodes</text>
+
+  <!-- budget lines (at about 1.5e5 nodes per core-second, measured) -->
+  <line x1="80" y1="346.3" x2="860" y2="346.3" stroke="#6b7280" stroke-dasharray="5 4"/>
+  <text x="856" y="341" fill="#6b7280" text-anchor="end">1 core-week</text>
+  <line x1="80" y1="292.1" x2="860" y2="292.1" stroke="#6b7280" stroke-dasharray="5 4"/>
+  <text x="856" y="287" fill="#6b7280" text-anchor="end">1 core-year</text>
+
+  <!-- extrapolation [N] -->
+  <polyline points="152.2,391.2 166.7,383.8 282.2,331.5 412.2,271.8 498.8,232 830.9,79.6" fill="none" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="520" y="215" fill="#2563eb">extrapolated x1.62 per degree [N]</text>
+  <!-- measured -->
+  <polyline points="108.9,411.1 123.3,404.4 137.8,397.8 152.2,391.2" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+  <g fill="#2563eb">
+    <circle cx="108.9" cy="411.1" r="4"/><circle cx="123.3" cy="404.4" r="4"/>
+    <circle cx="137.8" cy="397.8" r="4"/><circle cx="152.2" cy="391.2" r="4"/>
+  </g>
+  <circle cx="166.7" cy="384.9" r="4" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+  <text x="174" y="400" fill="#2563eb">d = 32 stopped at about 90%</text>
+  <g fill="#111827">
+    <text x="96" y="430">0.82e9</text>
+    <text x="150" y="380" text-anchor="end">3.47e9</text>
+  </g>
+  <!-- marks at gap ends -->
+  <circle cx="282.2" cy="331.5" r="3.5" fill="#dc2626"/>
+  <text x="288" y="326" fill="#dc2626">d = 40: about 3e11 nodes, weeks</text>
+  <circle cx="325.5" cy="311.6" r="3.5" fill="#dc2626"/>
+  <text x="331" y="306" fill="#dc2626">d = 43: about 1e12, months</text>
+  <circle cx="773.1" cy="106.1" r="3.5" fill="#dc2626"/>
+  <text x="767" y="101" fill="#dc2626" text-anchor="end">d = 74: about 3e18</text>
+
+  <!-- gap bars: search proves d <= 31; certificates [P, AI] prove k=3 d>=31, k=4 d>=44, k=5 d>=75 -->
+  <text x="80" y="492" fill="#374151">gaps left between the search and the certificates:</text>
+  <g font-size="11">
+    <text x="166.7" y="508" fill="#111827">k = 3: no gap (d &gt;= 31 proved by certificates)</text>
+    <rect x="166.7" y="512" width="173.3" height="9" fill="#dc2626" opacity="0.8"/>
+    <text x="344" y="520" fill="#111827">k = 4: 32..43</text>
+    <rect x="166.7" y="524" width="620.9" height="9" fill="#dc2626" opacity="0.6"/>
+    <text x="792" y="532" fill="#111827">k = 5: 32..74</text>
+  </g>
+</svg>

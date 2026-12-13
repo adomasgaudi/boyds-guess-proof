@@ -1,0 +1,6 @@
+file 'C:/Users/fresh prince/Desktop/coding/godel-monodromy/video/explainers2/boyd-stuck/build/video/01-gap-pattern/s01.mp4'
+file 'C:/Users/fresh prince/Desktop/coding/godel-monodromy/video/explainers2/boyd-stuck/build/video/01-gap-pattern/s02.mp4'
+file 'C:/Users/fresh prince/Desktop/coding/godel-monodromy/video/explainers2/boyd-stuck/build/video/01-gap-pattern/s03.mp4'
+file 'C:/Users/fresh prince/Desktop/coding/godel-monodromy/video/explainers2/boyd-stuck/build/video/01-gap-pattern/s04.mp4'
+file 'C:/Users/fresh prince/Desktop/coding/godel-monodromy/video/explainers2/boyd-stuck/build/video/01-gap-pattern/s05.mp4'
+file 'C:/Users/fresh prince/Desktop/coding/godel-monodromy/video/explainers2/boyd-stuck/build/video/01-gap-pattern/s06.mp4'

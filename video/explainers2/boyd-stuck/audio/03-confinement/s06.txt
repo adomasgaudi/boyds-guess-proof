@@ -1,0 +1,1 @@
+The plan, first, probe and verify degrees 43 down to 41, about one CPU hour each. 41 sits at 0.9976 in floats, against a pass line near 0.999, so it should pass, but that line comes from only two calibration points. Second, a finer ladder of rings, worth up to 0.003. Third, merge confinement into the coupled bound.

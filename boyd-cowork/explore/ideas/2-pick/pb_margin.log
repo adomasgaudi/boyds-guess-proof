@@ -1,0 +1,21 @@
+PB   k=4 d=41 m=1 D=41.00: max_x value 0.9464 at x/x_top=1.00
+PB   k=4 d=41 m=2 D=20.50: max_x value 0.9624 at x/x_top=1.00
+PB   k=4 d=41 m=3 D=13.67: max_x value 0.9745 at x/x_top=1.00
+PB   k=4 d=41 m=4 D=10.25: max_x value 0.9843 at x/x_top=1.00
+LITE k=4 d=41 m=k : value 0.9971 at x/x_top=1.00
+PB   k=5 d=60 m=1 D=60.00: max_x value 0.9419 at x/x_top=1.00
+PB   k=5 d=60 m=2 D=30.00: max_x value 0.9540 at x/x_top=1.00
+PB   k=5 d=60 m=3 D=20.00: max_x value 0.9643 at x/x_top=1.00
+PB   k=5 d=60 m=4 D=15.00: max_x value 0.9726 at x/x_top=1.00
+PB   k=5 d=60 m=5 D=12.00: max_x value 0.9799 at x/x_top=1.00
+LITE k=5 d=60 m=k : value 0.9929 at x/x_top=1.00
+PB m=k, D=d/k=3.46: value 1.0068 at x/x_top=1.00
+PB m=k, D=d/k=6: value 1.0061 at x/x_top=1.00
+PB m=k, D=d/k=9: value 0.9886 at x/x_top=1.00
+PB m=k, D=d/k=10: value 0.9851 at x/x_top=1.00
+PB m=k, D=d/k=12: value 0.9799 at x/x_top=1.00
+PB m=k, D=d/k=15: value 0.9740 at x/x_top=1.00
+PB m=k, D=d/k=20: value 0.9670 at x/x_top=1.00
+PB m=k, D=d/k=38: value 0.9537 at x/x_top=1.00
+PB m=k, D=d/k=100: value 0.9402 at x/x_top=1.00
+PB m=k, D=d/k=400: value 0.9304 at x/x_top=1.00

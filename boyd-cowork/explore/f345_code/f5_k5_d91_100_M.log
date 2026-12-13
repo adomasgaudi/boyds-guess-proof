@@ -26,3 +26,59 @@ proved 10 failed 0 of 50
 11 n 2 sig 1 PROVED {'ncell': 30816, 'nroots': 488} 153s
 12 n 2 sig 1 PROVED {'ncell': 29536, 'nroots': 548} 167s
     new_handle = reduction.duplicate(pipe_handle,
+13 n 2 sig 1 PROVED {'ncell': 27840, 'nroots': 684} 208s
+14 n 2 sig 1 PROVED {'ncell': 30316, 'nroots': 544} 146s
+15 n 2 sig -1 PROVED {'ncell': 24320, 'nroots': 296} 68s
+16 n 2 sig -1 PROVED {'ncell': 24320, 'nroots': 296} 73s
+proved 17 failed 0 of 50
+17 n 2 sig -1 PROVED {'ncell': 26720, 'nroots': 312} 80s
+18 n 2 sig -1 PROVED {'ncell': 23136, 'nroots': 368} 73s
+19 n 2 sig -1 PROVED {'ncell': 19844, 'nroots': 416} 66s
+20 n 3 sig 1 PROVED {'ncell': 46018, 'nroots': 794} 300s
+proved 21 failed 0 of 50
+21 n 3 sig 1 PROVED {'ncell': 47362, 'nroots': 658} 309s
+    new_handle = reduction.duplicate(pipe_handle,
+22 n 3 sig 1 PROVED {'ncell': 48220, 'nroots': 740} 232s
+23 n 3 sig 1 PROVED {'ncell': 35696, 'nroots': 852} 218s
+    new_handle = reduction.duplicate(pipe_handle,
+24 n 3 sig 1 PROVED {'ncell': 37788, 'nroots': 850} 286s
+25 n 3 sig -1 PROVED {'ncell': 41886, 'nroots': 478} 140s
+    new_handle = reduction.duplicate(pipe_handle,
+26 n 3 sig -1 PROVED {'ncell': 42634, 'nroots': 466} 168s
+27 n 3 sig -1 PROVED {'ncell': 33968, 'nroots': 502} 142s
+28 n 3 sig -1 PROVED {'ncell': 41276, 'nroots': 536} 144s
+    new_handle = reduction.duplicate(pipe_handle,
+29 n 3 sig -1 PROVED {'ncell': 33796, 'nroots': 586} 109s
+30 n 4 sig 1 PROVED {'ncell': 49648, 'nroots': 408} 167s
+31 n 4 sig 1 PROVED {'ncell': 50728, 'nroots': 408} 169s
+    new_handle = reduction.duplicate(pipe_handle,
+32 n 4 sig 1 PROVED {'ncell': 53936, 'nroots': 392} 157s
+33 n 4 sig 1 PROVED {'ncell': 49744, 'nroots': 616} 220s
+    new_handle = reduction.duplicate(pipe_handle,
+34 n 4 sig 1 PROVED {'ncell': 54648, 'nroots': 536} 247s
+35 n 4 sig -1 PROVED {'ncell': 46720, 'nroots': 352} 120s
+36 n 4 sig -1 PROVED {'ncell': 44784, 'nroots': 312} 123s
+proved 37 failed 0 of 50
+37 n 4 sig -1 PROVED {'ncell': 56160, 'nroots': 280} 120s
+38 n 4 sig -1 PROVED {'ncell': 47864, 'nroots': 416} 143s
+39 n 4 sig -1 PROVED {'ncell': 48640, 'nroots': 336} 115s
+    new_handle = reduction.duplicate(pipe_handle,
+40 n 5 sig 1 PROVED {'ncell': 68458, 'nroots': 490} 230s
+41 n 5 sig 1 PROVED {'ncell': 74302, 'nroots': 440} 241s
+    new_handle = reduction.duplicate(pipe_handle,
+42 n 5 sig 1 PROVED {'ncell': 72114, 'nroots': 450} 212s
+43 n 5 sig 1 PROVED {'ncell': 61984, 'nroots': 460} 172s
+    new_handle = reduction.duplicate(pipe_handle,
+44 n 5 sig 1 PROVED {'ncell': 69518, 'nroots': 630} 285s
+45 n 5 sig -1 PROVED {'ncell': 63956, 'nroots': 390} 171s
+    new_handle = reduction.duplicate(pipe_handle,
+46 n 5 sig -1 PROVED {'ncell': 67640, 'nroots': 370} 172s
+47 n 5 sig -1 PROVED {'ncell': 68538, 'nroots': 350} 161s
+48 n 5 sig -1 PROVED {'ncell': 54216, 'nroots': 360} 129s
+    new_handle = reduction.duplicate(pipe_handle,
+49 n 5 sig -1 PROVED {'ncell': 78344, 'nroots': 410} 216s
+proved 50 failed 0 of 50
+  crude remainder fails on 18 (s-cell, m, sig) groups, 825 x-cells in all; running Schur branch and bound
+  158 chunks, 158 already proved (cache)
+  B&B calls 0, boxes 0
+k 5 degrees 91..100 certs used 50 of 50 (Arb-proved only) : PROOF OK  1s

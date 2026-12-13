@@ -1,0 +1,362 @@
+[
+ {
+  "id": "01-gap-pattern",
+  "slide": 1,
+  "chunk": 1,
+  "voice": "designed-presenter",
+  "text": "Why are the open gaps exactly k equals four, degrees thirty-two to forty-three, and k equals five, degrees thirty-two to seventy-four? Because we have two tools, and the gaps are simply the stretch between where each one stops.",
+  "out": "C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\video\\explainers2\\boyd-stuck\\build\\raw\\01-gap-pattern\\s01c1.wav"
+ },
+ {
+  "id": "01-gap-pattern",
+  "slide": 2,
+  "chunk": 1,
+  "voice": "designed-presenter",
+  "text": "The exact search checks every candidate up to degree thirty-one, for every k, but each extra degree costs about one point six times more C P U.",
+  "out": "C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\video\\explainers2\\boyd-stuck\\build\\raw\\01-gap-pattern\\s02c1.wav"
+ },
+ {
+  "id": "01-gap-pattern",
+  "slide": 2,
+  "chunk": 2,
+  "voice": "designed-presenter",
+  "text": "The certificates prove all large degrees at once, one k at a time, but only once D, the degree per inside root, is large enough: about twelve for k equals four, and thirteen to fourteen for k equals five.",
+  "out": "C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\video\\explainers2\\boyd-stuck\\build\\raw\\01-gap-pattern\\s02c2.wav"
+ },
+ {
+  "id": "01-gap-pattern",
+  "slide": 3,
+  "chunk": 1,
+  "voice": "designed-presenter",
+  "text": "At the top condition, where m equals k, the certificate loss plus the Shure remainder must stay below a fixed margin: mu, one minus theta to the minus one half.",
+  "out": "C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\video\\explainers2\\boyd-stuck\\build\\raw\\01-gap-pattern\\s03c1.wav"
+ },
+ {
+  "id": "01-gap-pattern",
+  "slide": 3,
+  "chunk": 2,
+  "voice": "designed-presenter",
+  "text": "The loss behaves like lambda k over the square root of D, the Air-dosh Too-rahn rate of cyclotomic certificates. So the front sits roughly at D equals lambda over mu, squared.",
+  "out": "C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\video\\explainers2\\boyd-stuck\\build\\raw\\01-gap-pattern\\s03c2.wav"
+ },
+ {
+  "id": "01-gap-pattern",
+  "slide": 4,
+  "chunk": 1,
+  "voice": "designed-presenter",
+  "text": "In floating point, lambda grows from zero point three eight at k equals one to zero point five five at k equals seven. The fronts come out at thirty-one, forty-seven and a half, and sixty-seven, for k equals three, four and five.",
+  "out": "C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\video\\explainers2\\boyd-stuck\\build\\raw\\01-gap-pattern\\s04c1.wav"
+ },
+ {
+  "id": "01-gap-pattern",
+  "slide": 4,
+  "chunk": 2,
+  "voice": "designed-presenter",
+  "text": "A quadratic fit predicted k equals six and seven before those runs finished.",
+  "out": "C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\video\\explainers2\\boyd-stuck\\build\\raw\\01-gap-pattern\\s04c2.wav"
+ },
+ {
+  "id": "01-gap-pattern",
+  "slide": 5,
+  "chunk": 1,
+  "voice": "designed-presenter",
+  "text": "This is a limit of the tools, not of the problem. Boyd's problem is tight only at d over k equals three, on his family: x to the three k, plus x to the two k, minus one.",
+  "out": "C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\video\\explainers2\\boyd-stuck\\build\\raw\\01-gap-pattern\\s05c1.wav"
+ },
+ {
+  "id": "01-gap-pattern",
+  "slide": 5,
+  "chunk": 2,
+  "voice": "designed-presenter",
+  "text": "In small examples at d over k of six or more, there is at least sixty-five percent room. And k up to three has no gap only by luck: its front, thirty-one, coincides with the search wall.",
+  "out": "C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\video\\explainers2\\boyd-stuck\\build\\raw\\01-gap-pattern\\s05c2.wav"
+ },
+ {
+  "id": "01-gap-pattern",
+  "slide": 6,
+  "chunk": 1,
+  "voice": "designed-presenter",
+  "text": "The plan, all projection. First, make the coupled Ver-blunsky L P at m equals k rigorous: it might bring k equals four down to about thirty-two to thirty-six, and k equals five to about forty-eight.",
+  "out": "C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\video\\explainers2\\boyd-stuck\\build\\raw\\01-gap-pattern\\s06c1.wav"
+ },
+ {
+  "id": "01-gap-pattern",
+  "slide": 6,
+  "chunk": 2,
+  "voice": "designed-presenter",
+  "text": "Second, a similar bound for m below k, for each step down the staircase. Third, lower lambda one itself, which helps every k. More keys or more search C P U are not worth it.",
+  "out": "C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\video\\explainers2\\boyd-stuck\\build\\raw\\01-gap-pattern\\s06c2.wav"
+ },
+ {
+  "id": "02-opuc-pick-keys",
+  "slide": 1,
+  "chunk": 1,
+  "voice": "us_emma",
+  "text": "Boyd's bound for k equals four is open for degrees thirty-two to forty-three. At degree forty-one, the hardest condition, m equals four, comes out at about one point zero zero seven. It fails by less than one percent.",
+  "out": "C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\video\\explainers2\\boyd-stuck\\build\\raw\\02-opuc-pick-keys\\s01c1.wav"
+ },
+ {
+  "id": "02-opuc-pick-keys",
+  "slide": 2,
+  "chunk": 1,
+  "voice": "us_emma",
+  "text": "At degree forty-one the budget is two sinch x, zero point seven eight, plus the cyclotomic certificate, zero point two one seven, plus the Shure remainder, about zero point zero one.",
+  "out": "C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\video\\explainers2\\boyd-stuck\\build\\raw\\02-opuc-pick-keys\\s02c1.wav"
+ },
+ {
+  "id": "02-opuc-pick-keys",
+  "slide": 2,
+  "chunk": 2,
+  "voice": "us_emma",
+  "text": "The method charges the worst placement of the inside roots, the worst box corner, and the worst outer measure all at once, although no single polynomial realises all three.",
+  "out": "C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\video\\explainers2\\boyd-stuck\\build\\raw\\02-opuc-pick-keys\\s02c2.wav"
+ },
+ {
+  "id": "02-opuc-pick-keys",
+  "slide": 3,
+  "chunk": 1,
+  "voice": "us_emma",
+  "text": "The fix is coupling. When m equals k equals four, the inside Blahshka product is pinned down by three Ver-blunsky numbers, and the outside product shares them. So one linear program can know the exact inside roots and the shared low moments.",
+  "out": "C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\video\\explainers2\\boyd-stuck\\build\\raw\\02-opuc-pick-keys\\s03c1.wav"
+ },
+ {
+  "id": "02-opuc-pick-keys",
+  "slide": 3,
+  "chunk": 2,
+  "voice": "us_emma",
+  "text": "On a finite cover of the g cube, with a tilt, the value at degree forty-one is zero point nine eight five, in floating point.",
+  "out": "C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\video\\explainers2\\boyd-stuck\\build\\raw\\02-opuc-pick-keys\\s03c2.wav"
+ },
+ {
+  "id": "02-opuc-pick-keys",
+  "slide": 4,
+  "chunk": 1,
+  "voice": "us_emma",
+  "text": "Non-cyclotomic keys, of the form R of z to the fourth, add more.",
+  "out": "C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\video\\explainers2\\boyd-stuck\\build\\raw\\02-opuc-pick-keys\\s04c1.wav"
+ },
+ {
+  "id": "02-opuc-pick-keys",
+  "slide": 4,
+  "chunk": 2,
+  "voice": "us_emma",
+  "text": "Together, on a full box cover, the m equals four value becomes zero point nine seven six at degree forty-one, zero point nine eight zero at thirty-six, and zero point nine eight three at thirty-two. All floating point, all below one.",
+  "out": "C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\video\\explainers2\\boyd-stuck\\build\\raw\\02-opuc-pick-keys\\s04c2.wav"
+ },
+ {
+  "id": "02-opuc-pick-keys",
+  "slide": 5,
+  "chunk": 1,
+  "voice": "us_emma",
+  "text": "Two things block it. Nothing is proved: the sup over each box, the annuli and the key validity are all floats.",
+  "out": "C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\video\\explainers2\\boyd-stuck\\build\\raw\\02-opuc-pick-keys\\s05c1.wav"
+ },
+ {
+  "id": "02-opuc-pick-keys",
+  "slide": 5,
+  "chunk": 2,
+  "voice": "us_emma",
+  "text": "And once m equals four is fixed, m equals three becomes binding: about zero point nine nine six at degree thirty-two, and zero point nine nine three at thirty-six.",
+  "out": "C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\video\\explainers2\\boyd-stuck\\build\\raw\\02-opuc-pick-keys\\s05c2.wav"
+ },
+ {
+  "id": "02-opuc-pick-keys",
+  "slide": 5,
+  "chunk": 3,
+  "voice": "us_emma",
+  "text": "There, one inside root can approach the unit circle, so a two-annulus version is needed. Its script was never run.",
+  "out": "C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\video\\explainers2\\boyd-stuck\\build\\raw\\02-opuc-pick-keys\\s05c3.wav"
+ },
+ {
+  "id": "02-opuc-pick-keys",
+  "slide": 6,
+  "chunk": 1,
+  "voice": "us_emma",
+  "text": "The plan. First, make the coupled bound with keys rigorous at degree forty-one, then forty down to thirty-seven: about one agent day, then three to five C P U hours per degree. Second, the coupled m equals three bound with two annuli.",
+  "out": "C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\video\\explainers2\\boyd-stuck\\build\\raw\\02-opuc-pick-keys\\s06c1.wav"
+ },
+ {
+  "id": "02-opuc-pick-keys",
+  "slide": 6,
+  "chunk": 2,
+  "voice": "us_emma",
+  "text": "The honest forecast: forty-one to forty-three likely, thirty-seven to forty plausible, thirty-two to thirty-six open.",
+  "out": "C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\video\\explainers2\\boyd-stuck\\build\\raw\\02-opuc-pick-keys\\s06c2.wav"
+ },
+ {
+  "id": "03-confinement",
+  "slide": 1,
+  "chunk": 1,
+  "voice": "uk_george",
+  "text": "This line proved something. For k equals four, inside-root confinement moved the proved border from degree forty-nine down to forty-four. It is AI-only and unrefereed, but checked in interval arithmetic.",
+  "out": "C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\video\\explainers2\\boyd-stuck\\build\\raw\\03-confinement\\s01c1.wav"
+ },
+ {
+  "id": "03-confinement",
+  "slide": 2,
+  "chunk": 1,
+  "voice": "uk_george",
+  "text": "The old certificate knew almost nothing about the four inside roots: only that their depths are positive and add up to x, the log of the Mahler measure.",
+  "out": "C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\video\\explainers2\\boyd-stuck\\build\\raw\\03-confinement\\s02c1.wav"
+ },
+ {
+  "id": "03-confinement",
+  "slide": 2,
+  "chunk": 2,
+  "voice": "uk_george",
+  "text": "In the worst case they sit right against the unit circle, under the peaks of the certificate's weight function.",
+  "out": "C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\video\\explainers2\\boyd-stuck\\build\\raw\\03-confinement\\s02c2.wav"
+ },
+ {
+  "id": "03-confinement",
+  "slide": 3,
+  "chunk": 1,
+  "voice": "uk_george",
+  "text": "At m equals k, the inside part is a degree-four Blahshka product, fixed by x, three Ver-blunsky parameters and a sign.",
+  "out": "C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\video\\explainers2\\boyd-stuck\\build\\raw\\03-confinement\\s03c1.wav"
+ },
+ {
+  "id": "03-confinement",
+  "slide": 3,
+  "chunk": 2,
+  "voice": "uk_george",
+  "text": "Lemma A runs a Shure Cohn test in ball arithmetic over a box of those numbers, and proves that all four roots lie in a thin ring.",
+  "out": "C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\video\\explainers2\\boyd-stuck\\build\\raw\\03-confinement\\s03c2.wav"
+ },
+ {
+  "id": "03-confinement",
+  "slide": 3,
+  "chunk": 3,
+  "voice": "uk_george",
+  "text": "Lemma B, a maximum principle on the ring, means the certificate only has to be good there.",
+  "out": "C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\video\\explainers2\\boyd-stuck\\build\\raw\\03-confinement\\s03c3.wav"
+ },
+ {
+  "id": "03-confinement",
+  "slide": 4,
+  "chunk": 1,
+  "voice": "uk_george",
+  "text": "Results. Degrees forty-six to forty-eight passed without the lemma, thanks to new per-degree certificates. Confinement carries forty-five and forty-four. A probe at forty-one was stopped before it gave a verdict.",
+  "out": "C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\video\\explainers2\\boyd-stuck\\build\\raw\\03-confinement\\s04c1.wav"
+ },
+ {
+  "id": "03-confinement",
+  "slide": 5,
+  "chunk": 1,
+  "voice": "uk_george",
+  "text": "The gain is only about zero point zero one, in floating point. One ring has to hold across a whole box, where the roots spread from depth zero point zero two three to zero point one six six.",
+  "out": "C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\video\\explainers2\\boyd-stuck\\build\\raw\\03-confinement\\s05c1.wav"
+ },
+ {
+  "id": "03-confinement",
+  "slide": 5,
+  "chunk": 2,
+  "voice": "uk_george",
+  "text": "The angles carry no information. And the Shure remainder, which comes from box corners, is untouched.",
+  "out": "C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\video\\explainers2\\boyd-stuck\\build\\raw\\03-confinement\\s05c2.wav"
+ },
+ {
+  "id": "03-confinement",
+  "slide": 6,
+  "chunk": 1,
+  "voice": "uk_george",
+  "text": "The plan. First, probe and verify degrees forty-three down to forty-one, about one C P U hour each.",
+  "out": "C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\video\\explainers2\\boyd-stuck\\build\\raw\\03-confinement\\s06c1.wav"
+ },
+ {
+  "id": "03-confinement",
+  "slide": 6,
+  "chunk": 2,
+  "voice": "uk_george",
+  "text": "Forty-one sits at zero point nine nine seven six in floats, against a pass line near zero point nine nine nine, so it should pass; but that line comes from only two calibration points.",
+  "out": "C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\video\\explainers2\\boyd-stuck\\build\\raw\\03-confinement\\s06c2.wav"
+ },
+ {
+  "id": "03-confinement",
+  "slide": 6,
+  "chunk": 3,
+  "voice": "uk_george",
+  "text": "Second, a finer ladder of rings, worth up to zero point zero zero three. Third, merge confinement into the coupled bound.",
+  "out": "C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\video\\explainers2\\boyd-stuck\\build\\raw\\03-confinement\\s06c3.wav"
+ },
+ {
+  "id": "04-k5",
+  "slide": 1,
+  "chunk": 1,
+  "voice": "uk_charlotte",
+  "text": "For k equals five, Boyd's bound is proved, AI-only and unrefereed, for every degree from seventy-five up. Degrees seventy-three and seventy-four pass rigorous probes, but with certificates that are not yet verified. Thirty-two to seventy-four is open.",
+  "out": "C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\video\\explainers2\\boyd-stuck\\build\\raw\\04-k5\\s01c1.wav"
+ },
+ {
+  "id": "04-k5",
+  "slide": 2,
+  "chunk": 1,
+  "voice": "uk_charlotte",
+  "text": "For each first index m up to five, and every x up to the top, two m sinch x, plus the Shure remainder, plus the certificate bound, all divided by m, must stay below one.",
+  "out": "C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\video\\explainers2\\boyd-stuck\\build\\raw\\04-k5\\s02c1.wav"
+ },
+ {
+  "id": "04-k5",
+  "slide": 2,
+  "chunk": 2,
+  "voice": "uk_charlotte",
+  "text": "For k equals five, m equals five always binds, a little below the top.",
+  "out": "C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\video\\explainers2\\boyd-stuck\\build\\raw\\04-k5\\s02c2.wav"
+ },
+ {
+  "id": "04-k5",
+  "slide": 3,
+  "chunk": 1,
+  "voice": "uk_charlotte",
+  "text": "Seventy-five is a campaign position, not a wall. The work went top-down, at about three hours per degree.",
+  "out": "C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\video\\explainers2\\boyd-stuck\\build\\raw\\04-k5\\s03c1.wav"
+ },
+ {
+  "id": "04-k5",
+  "slide": 3,
+  "chunk": 2,
+  "voice": "uk_charlotte",
+  "text": "But the float margin shrinks by about five ten-thousandths per degree, while the rigorous check loses about half a percent at the corners of its x cells.",
+  "out": "C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\video\\explainers2\\boyd-stuck\\build\\raw\\04-k5\\s03c2.wav"
+ },
+ {
+  "id": "04-k5",
+  "slide": 3,
+  "chunk": 3,
+  "voice": "uk_charlotte",
+  "text": "A three times finer grid passed seventy-five to eighty; going lower needs finer or adaptive cells.",
+  "out": "C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\video\\explainers2\\boyd-stuck\\build\\raw\\04-k5\\s03c3.wav"
+ },
+ {
+  "id": "04-k5",
+  "slide": 4,
+  "chunk": 1,
+  "voice": "uk_charlotte",
+  "text": "Even run to its end, the method has a limit. The quadratic law puts the float front for k equals five at about sixty-seven, so the realistic certified floor is about sixty-seven to sixty-nine.",
+  "out": "C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\video\\explainers2\\boyd-stuck\\build\\raw\\04-k5\\s04c1.wav"
+ },
+ {
+  "id": "04-k5",
+  "slide": 4,
+  "chunk": 2,
+  "voice": "uk_charlotte",
+  "text": "And below about forty-seven and a half, the condition m equals four takes over: any tool that only improves m equals five stops there.",
+  "out": "C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\video\\explainers2\\boyd-stuck\\build\\raw\\04-k5\\s04c2.wav"
+ },
+ {
+  "id": "04-k5",
+  "slide": 5,
+  "chunk": 1,
+  "voice": "uk_charlotte",
+  "text": "The plan, by range. Sixty-seven to seventy-four: just continue the pipeline, about twenty-five C P U hours. Forty-eight to sixty-seven: confinement, which in floats suggests that sixty passes, or better, the coupled Ver-blunsky L P, projected near forty-eight.",
+  "out": "C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\video\\explainers2\\boyd-stuck\\build\\raw\\04-k5\\s05c1.wav"
+ },
+ {
+  "id": "04-k5",
+  "slide": 5,
+  "chunk": 2,
+  "voice": "uk_charlotte",
+  "text": "Thirty-two to forty-seven needs a genuinely new input, such as the pull-back principle, for which there is no proof idea yet.",
+  "out": "C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\video\\explainers2\\boyd-stuck\\build\\raw\\04-k5\\s05c2.wav"
+ }
+]

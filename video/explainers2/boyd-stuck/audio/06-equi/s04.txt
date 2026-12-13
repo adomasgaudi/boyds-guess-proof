@@ -1,0 +1,1 @@
+In floating point, at degree 41, Airdosh 2 Ron gives 1.54, which is trivial. The discriminant energy gives 1.36, and the resultant of P with its reciprocal gives 1.03. We need less than 0.993. The cause is a self-energy floor, regularizing each root cost about log D. And the certificate LP is already an equidistribution bound, about 2.7 times sharper.

@@ -1,0 +1,21 @@
+proved 12 failed 0 of 50
+proved 20 failed 0 of 50
+proved 23 failed 0 of 50
+proved 27 failed 0 of 50
+proved 31 failed 0 of 50
+33 n 4 sig 1 PROVED {'ncell': 41504, 'nroots': 512} 166s
+proved 38 failed 0 of 50
+39 n 4 sig -1 PROVED {'ncell': 46288, 'nroots': 336} 188s
+proved 43 failed 0 of 50
+proved 46 failed 0 of 50
+proved 50 failed 0 of 50
+proved 12 failed 0 of 50
+proved 21 failed 0 of 50
+23 n 3 sig 1 PROVED {'ncell': 37752, 'nroots': 624} 137s
+29 n 3 sig -1 PROVED {'ncell': 28930, 'nroots': 470} 73s
+proved 35 failed 0 of 50
+39 n 4 sig -1 PROVED {'ncell': 45688, 'nroots': 336} 82s
+41 n 5 sig 1 PROVED {'ncell': 78484, 'nroots': 440} 209s
+44 n 5 sig 1 PROVED {'ncell': 40410, 'nroots': 370} 79s
+proved 47 failed 0 of 50
+proved 50 failed 0 of 50

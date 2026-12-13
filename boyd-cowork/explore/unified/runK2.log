@@ -1,0 +1,6 @@
+k2_d41.json k 2 degrees 41..inf certs 48 of 48 (Arb-proved only) | adaptive nx=160, splits 0, B&B calls 0, boxes 0, code f5241ec083 | PROOF OK  6s
+k2_d31.json k 2 degrees 31..41 certs 16 of 16 (Arb-proved only) | adaptive nx=160, splits 0, B&B calls 0, boxes 0, code f5241ec083 | PROOF OK  3s
+k2_d27.json k 2 degrees 27..31 certs 16 of 16 (Arb-proved only) | adaptive nx=160, splits 0, B&B calls 0, boxes 0, code f5241ec083 | PROOF OK  3s
+k2_d24.json k 2 degrees 24..27 certs 16 of 16 (Arb-proved only) | adaptive nx=160, splits 0, B&B calls 0, boxes 0, code f5241ec083 | PROOF OK  3s
+k2_d22.json k 2 degrees 22..24 certs 16 of 16 (Arb-proved only) | adaptive nx=160, splits 0, B&B calls 0, boxes 0, code f5241ec083 | PROOF OK  0s
+ALL DONE K2

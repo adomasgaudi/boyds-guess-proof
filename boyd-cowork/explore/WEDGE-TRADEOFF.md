@@ -1,4 +1,4 @@
-Status: SEVENTH PASS DONE (12 Dec 2026, one AI session, model Fable 5.2, AI-ONLY, unrefereed, all semidefinite values float and uncertified). (T), (S1) and the joint flatness statement are NOT proved. Section 15 (new): the joint flatness statement (k < d/3, M <= theta^(3/2) imply log M/((1 - t) log G) <= 0.843) is equivalent to G >= M^(1.186/(1 - t)); it holds in exhaustive searches up to degree 13 and in all pools, with the maximum 0.8432 at one polynomial of degree 11 and about 0.70 at large degree; for bounded j it follows in the limit from L3 (lim inf G >= 2); the obvious routes to a finite-degree proof are dead (15.4); for j proportional to d the right object is a two-variable polynomial Pi(x^j, x) whose branches give M, G, t and flatness (15.5). Settled so far, modulo certification and a referee: floor M >= 1.349716 for every j (Theorem F, section 13), hence Boyd for k/d >= 0.2890. Floor 1.359914 verified for j = 2, 3, 4, 5 only. Sections 11-14: Late Deviation Theorem, Rotation Lemma, weak depth law, limit series (L1, L2), limit form of Boyd (L3), lattice relaxations.
+Status: NINTH PASS IN PROGRESS (12 Dec 2026, one AI session, model Fable 5.2, AI-ONLY, unrefereed, floats uncertified). (T), (S1) and the joint flatness statement are NOT proved. Section 17: the (S1) tree at 1.3793 is complete for j = 1 to index 30 (only Boyd's paths and nine polynomials, one of them, x^6 - x^5 - 1, new to the lists) and clean for j = 2 to index 21 (j = 3, 4, 5 still running); off-lattice deviations from the alive j = 1 nodes are dead except along the limit path 1 + z^g in its first blocks, so (S1) for all j is reduced to the j = 1 and j = 2 trees plus the two-generator classes f = 1 +- z^g + e z^(m g + r), m <= 5 (17.4). The two-variable measures below theta^(3/2) are at least 27, not 18 (17.2). The series cannot bound the head of the Schur session's hypothesis; in the pool the head size is at most 1.68 j/d and exceeds their threshold for 31 to 87 per cent of the polynomials with j/d above 0.15 (17.5). Settled so far, modulo certification and a referee: floor M >= 1.349716 for every j (Theorem F, section 13), hence Boyd for k/d >= 0.2890; floor 1.359914 for j = 2..7 only. Sections 11-16: Late Deviation Theorem, Rotation Lemma, weak depth law, limit series (L1, L2), limit form of Boyd (L3), lattice relaxations, flatness, two-variable limit table with Lemma N. A usage note for the relaxations is in the shared notes folder (wedge-tradeoff-relaxation-howto.md).
 
 Labels: [P] proved here on paper (unrefereed) / [N] numbers only / [S] sounds good, not tested beyond what is said / [DEAD] with reason / [C] cited from our own files.
 Code: `explore/tradeoff_code/` (tlib.py and one script per check; python 3.12, numpy). Data: `curve_code/exact_table.pkl` (1258 entries) plus `search/small_G.csv` (317), merged: 1332 distinct polynomials, degree <= 33.
@@ -26,6 +26,7 @@ A = Blaschke product of the inside roots, h = Blaschke product of the reflected 
 | 19 | Theorem L3: lim inf house^d >= sup abs(U/V); limit points of house^d for bounded j are >= 1.5268 (14.1) | [P sketch] (Bilu) | Boyd's family is the excluded constant sequence | n/a | acts on G directly |
 | 20 | Lattice relaxation of any rank; third generator >= 1.41; pattern rho -> 0 valid for all large j (14.3, 14.4) | [P] as bounds + float, sampled | n/a | n/a | no |
 | 21 | Joint flatness: k < d/3 and M <= B imply log M/((1-t) log G) <= 0.843 (15) | [N] exhaustive to degree 13; limit for bounded j [P sketch]; finite-degree routes [DEAD] | n/a (M = theta, t = 1/3) | n/a | yes: it is a bound on G |
+| 22 | Two-variable limit: P = Pi(x^N, x), M, G, t, flatness from the branches; Lemma N (explicit 1/N error) (16) | [P sketch] + table [N] | Boyd's cubic is a row without xi | n/a | yes |
 | 15 | Rotation Lemma and j-free relaxations: weak depth law 1.429 for every j (12.1-12.3) | [P] + float SDP | excluded | N = 3j: no information | no; uniform in j |
 | 16 | Limit j -> infinity of an irregular node = geometric mean of complex j = 1 nodes (12.4) | [P sketch], 5 digits at m = 1 | n/a | n/a | no |
 | 17 | Limit series: class bound of U/V is M(U + yV); dichotomy for sequences (12.5) | [P], one citation from memory | exact (M(P)) | exact | limit form of (T) has ratio >= 1.14 [N] |
@@ -471,7 +472,7 @@ The classes still open after 13.2 were f = 1 +- z^j + e z^(j+r) + .. at their se
 - generic N': >= 1.414 (14.3).
 - rho = 3/11, all lattice points with abs(p) <= 2, all half-lattice points with abs(b) <= 4 (`level2.py`): the least child is 1.371644 (the coefficient at 2j equal to Boyd's 0 or 1); all others are between 1.3840 and 1.4702. Not seen by this relaxation: the lattice points (1, 3) and (3, -4) (abs(p) = 3, 4; they need P = 3, 4). Zeros up to just below 2j: 1.3538 (relaxation), so the class dies only at index 2j if nothing happens before.
 - lexicographic limit (r fixed, j -> infinity; `lexblock.py`): with f = 1 + w phi_1(xi) + .. the first block costs inf over the unknown tail of exp mean log X(abs(phi_1)), X - 1/X = abs(phi_1)/2. After -1 + xi: one known zero gives 1.360844, a coefficient +1 gives 1.4770, -1 gives 1.3888. The whole first block: 1.363664 for phi_1 = +-1 +- xi^a and at least 1.409094 for every other non-constant integer phi_1 (height <= 2, degree <= 5).
-- exact trees for single j (`alltree.py`, threshold 1.3599, depth 6 blocks, alive nodes matched against the known polynomials): j = 2 and j = 3 close: after index 5j the only alive nodes are prefixes of Boyd's series and (j = 2) of the quintic. j = 5 closes as well: its irregular second-block nodes (1.3515 to 1.3595) all die at or before index 2j = 10. j = 4 closes too (only Boyd's paths and the quintic's remain after index 5j). j = 6, 7 were still running at the end of the seventh pass.
+- exact trees for single j (`alltree.py`, threshold 1.3599, depth 6 blocks, alive nodes matched against the known polynomials): j = 2 and j = 3 close: after index 5j the only alive nodes are prefixes of Boyd's series and (j = 2) of the quintic. j = 5 closes as well: its irregular second-block nodes (1.3515 to 1.3595) all die at or before index 2j = 10. j = 4 closes too (only Boyd's paths and the quintic's remain after index 5j). j = 6 and j = 7 close too (finished after the eighth pass): after index 5j only Boyd's paths are alive, plus the quintic's for j = 6; the only other nodes alive beyond 2j are the node N = 4j (sextic class), dead at 5j.
 - the passage from the limit to finite j exists (`lexlat.py`) [P as a bound + float]: the lattice relaxation with second generator z itself (pattern rho -> 0) and inputs p in [-P, P] is valid for EVERY j > 4P + 2 + 2r, does not depend on j, and converges to the lexicographic values with tiny matrices:
 
 | class f = 1 - z^j + z^(j+r) .. | node | + 1 zero | + 2 zeros | + 3 zeros | next coefficient +1 / -1 |
@@ -557,3 +558,131 @@ This is the natural joint object with the sibling sessions: their head is the sy
 
 ### 15.8 Files added
 `tradeoff_code/`: flatsearch.py (exhaustive small degrees), limflat.py (limit polynomials U); logs flatsearch_h2.log, flatsearch_h1.log.
+
+---------------------------------------------------------------------------------------------------
+
+## 16. Eighth pass (12 Dec 2026): the two-variable limit table and the explicit 1/N error
+
+Asked: items 1 and 2 of 15.7. Notation: Pi(w, xi) = sum over q <= D of w^q pi_q(xi) with integer polynomials pi_q; P_N(x) = Pi(x^N, x); G = house^degree. Unrefereed; floats.
+
+### 16.1 Which Pi can have a bounded house [P]
+The D N roots of P_N near the circle are the N-th roots of the branches w_i(xi), abs(xi) = 1. The remaining roots stay near the roots of pi_D (if any lies outside the closed disc, G -> infinity geometrically) and of pi_0. A monic integer pi_D with no root outside the open disc is a power of xi (Kronecker). So a bounded house forces pi_D = xi^a: the leading block of P is a single monomial.
+
+### 16.2 The table [N] (`pitable.py`)
+Pool: D = 2 with xi-degree E <= 4; D = 3 with E <= 2; D = 4 and D = 5 with E = 1; coefficients of pi_0 .. pi_(D-1) in {-1, 0, 1}, pi_0(0) = +-1, pi_D = xi^a; reciprocal Pi and Pi with a branch on the unit circle removed; limits by quadrature on 1536 points of the circle. Kept: M(Pi) <= B.
+- 1840 genuinely two-variable rows (xi really occurs), with only 18 distinct values of M: 1.381356, 1.458359, 1.475133, 1.4875, 1.4985, 1.5018, 1.5057, 1.5085, 1.5096, 1.5099, 1.5112, 1.5151, 1.5171, 1.5187, 1.5196, 1.5205, 1.5208, 1.5211 and nothing else. These are exactly the 18 values of 12.5 (polynomials linear in one variable): raising the w-degree to 5 produced no new measure below B. (CORRECTED in 17.2: the list of 18 is not complete; it was cut by the degree of the pools. There are at least 27.)
+- Least limit house over all genuinely two-variable rows: G = 2.0000 (the trinomial limit 1 + z). So Boyd's bound holds in the two-scale limit with the factor 2/1.5247 to spare, for every Pi of the pool.
+- Wedge rows (limit share t < 1/3): 7 distinct (M, G) pairs; least G = 2.1547 = 1 + 2/sqrt 3 (M = 1.475133, t = 1/4: x^(2N) +- x^N + 1 - x^3 and its relatives), largest limit flatness 0.6752 (the same family). The joint flatness statement holds in the limit with 0.675 against 0.843.
+- Rows in which xi does not occur are ordinary one-variable polynomials in w = x^N: Boyd's cubic (G = 1.5247), w^3 + w - 1 (1.7742), w^5 - w^3 - w^2 + w + 1 type (1.7753, flatness 0.799), etc. They are the 'stretches', not limits.
+
+### 16.3 Finite N: first-order formula and a lower bound [P sketch + N] (`pierr.py`)
+Let w(x) be a branch of Pi(w, x) = 0, analytic and non-zero near the arc, rho(phi) = abs(w(e^(i phi))), alpha(phi) = Re(x w'/w) = d arg w/d phi.
+First order: a root of P_N near angle phi has log abs(x) = log rho(phi)/(N - alpha(phi)) up to higher order in 1/N, so
+   log G(P_N) = max over phi of (D N + a) log rho(phi)/(N - alpha(phi)) + O(1/N^2) = D log rho_0 (1 + (alpha_0 + a/D)/N) + O(1/N^2).
+Lemma N (lower bound). Let phi_0 be a maximum of rho on the circle, rho_0 = rho(phi_0) > 1, and on the region {e^(s + i phi): abs(phi - phi_0) <= pi/(N - A), 0 <= s <= log rho_0/(N - A)} let A >= abs(x w'/w) and K_1 >= abs((log rho)''). If N > A then P_N has a root x* there with
+   log abs(x*) >= (log rho_0 - K_1 pi^2/(2 (N - A)^2))/(N + A),   so   log G(P_N) >= ((D N + a)/(N + A)) (log rho_0 - K_1 pi^2/(2 (N - A)^2)).
+Proof. u + i v := N log x - log w(x). u_s = v_phi = N - Re(x w'/w) lies in [N - A, N + A]. u < 0 on the circle (rho > 1) and u increases in s at rate >= N - A, so u = 0 is a graph s = S(phi) inside the region. Along it dv/d phi = u_s + u_phi^2/u_s >= N - A, so v gains at least 2 pi over the arc and takes a value in 2 pi Z: a root. At the root N s = log abs(w(x*)) >= log rho(phi*) - A s. QED
+(For a reducible P_N the bound is for house^(D N + a); the factor carrying x* has a smaller degree. In the pool the lost degree is bounded.)
+Numbers:
+
+| family | G limit | alpha_0 | N = 6 | 12 | 24 | 48 | 96 |
+|---|---|---|---|---|---|---|---|
+| x^(2N+1) - x^(N+1) - 1, true | 2.6180 | -0.276 | 2.7108 | 2.6647 | 2.6414 | 2.6298 | 2.6239 |
+| first order | | | 2.7094 | 2.6643 | 2.6413 | 2.6297 | 2.6239 |
+| Lemma N | | | 2.6295 | 2.6465 | 2.6371 | 2.6287 | 2.6236 |
+| x^(2N+1) + x + 1, true | 2.0000 | -0.250 | 2.0401 | 2.0244 | 2.0133 | 2.0069 | 2.0035 |
+| Lemma N | | | 1.9696 | 2.0095 | 2.0098 | 2.0061 | 2.0033 |
+| x^(2N) + x^N + 1 - x^3, true | 2.1547 | -0.268 | 2.4212 | 2.2537 | 2.1961 | 2.1795 | 2.1680 |
+| Lemma N | | | n/a | n/a | 2.0558 | 2.1168 | 2.1384 |
+
+The first-order formula is within 0.002 from N = 12 on for regular branches; it blows up when N - alpha is small near a branch point (the maximum must then be taken away from it). Lemma N is below the truth in every case tried. Since the limits are at least 2, Lemma N gives Boyd's bound for each family from a small explicit N on (N >= 6 in the first two rows; N >= 24 in the third, where K_1 is large).
+
+### 16.4 The families at finite N, exactly [N] (`pifamily.py`)
+For the 25 distinct genuinely two-variable rows with limit G < 3.2, P_N was factored over Z for N = 3..40 and every irreducible non-reciprocal unit factor recorded (about 38 per family).
+- Least G over everything: 1.5247, Boyd's family, which appears as a factor at N = 3, 5, 6 in three families. Next: 1.7118 (the sextic 1.3599, t = 1/3), 1.7742, 1.7917, 1.7919 (the quintic 1.3497). All at N <= 11. No factor has G below theta^(3/2).
+- Largest flatness among wedge factors with M < B: 0.8428, at N = 11 in the family x^(2N) - x^(N+1) + x^2 - 1 (degree 16 = the degree-8 polynomial of 15.2 in x^2), whose limit flatness is 0.675. So the extremal polynomials of the joint flatness statement are small-N members of two-scale families whose limits are far inside; the constant 0.843 is a finite-N effect, the limit constant is 0.675.
+- In every family the minimum of G over N is at N <= 11 or is approached monotonically from above as N grows.
+
+### 16.5 What this gives and what it does not
+- In the regime 'P = Pi(x^N, x) with Pi from a finite pool, N large', Boyd's bound and the joint flatness statement both hold with explicit margins, and Lemma N makes 'N large' explicit per family. Together with exact factorisation for small N this is a complete verification for the 25 families up to N = 40, not for all N (Lemma N constants were computed for three families only).
+- It is not a theorem about all polynomials in the strip: (a) the pool is finite (height 1, D <= 5, small E); (b) nothing shows that a polynomial with d/j bounded and M <= B is of the form Pi(x^N, x) with Pi small. The evidence for (b) is the 18 values: larger D gave no new measure, i.e. all small two-variable measures found are those of 12.5 in other coordinates.
+- For the sibling sessions (data, not an instruction): in this picture a counterexample to Boyd with many blocks would have to be a new two-variable (or more) polynomial with measure below 1.5247 and top branch below B^(1/D) on the whole circle. The known ones have top branch at least 2^(1/D).
+
+### 16.6 Constants
+- 2.1547 = 1 + 2/sqrt 3 (numerical identification, 4 digits). 2.6180 = golden ratio squared. 2.0000 = sup abs(1 + z).
+- 0.6752: limit flatness of x^(2N) +- x^N + 1 - x^3. 0.8428: its member N = 11 after factoring.
+- alpha_0 = -0.276, -0.250, -0.268: d arg w/d phi at the maximum of the top branch, computed.
+
+### 16.7 Next steps
+1. (Done numerically in 16.9.) Make Lemma N rigorous for the 36 families: A and K_1 on the full region, interval arithmetic.
+2. Is the list of 18 complete? A two-variable Smyth tree (letters = integer polynomials in xi, cost = geometric mean, 12.4/14.5) would decide it below B; the j = 1 part is the tree of 13.3.
+3. Back to (S1): the all-j tree at 1.3793672.
+
+### 16.8 Files added
+`tradeoff_code/`: pitable.py, pierr.py, pifamily.py; logs pitable_D_E.log, pifamily.log; tables pitable_D_E.pkl.
+
+### 16.9 Addendum: Lemma N for every family; the families are closed for all N up to 2000 [N] (`pilemma.py`)
+With the D = 5 table included there are 36 distinct genuinely two-variable families with M(Pi) <= B and limit house below 3.2.
+- Exact factorisation, N = 3..40, all 36 (`pifamily.py`, rerun): the least house^degree of an irreducible non-reciprocal factor is 1.5247, attained only by members of Boyd's own family (N = 3, 5, 6 in three families); the next values are 1.7118 (the sextic 1.3599) and 1.7742. Largest wedge flatness with M < B: 0.8428 (unchanged).
+- Lemma N, all 36, N = 3..2000, with the degree lost to reciprocal and cyclotomic factors taken into account (measured at N = 30..40: between 0 and 8): the bound is at least theta^(3/2) for every N >= N_0, with N_0 between 3 and 25 (25 for two families; 12 to 15 for five; at most 9 for the other 29). At N = 41 the bound is between 1.99 and 3.19.
+- Since N_0 <= 25 < 40, the two checks overlap: for each of the 36 families Boyd's bound holds for every N from 3 to 2000, with equality only at Boyd's family. Beyond 2000 the bound increases to the limit (its two error terms are of order 1/N and 1/N^2).
+Limits of this statement: the constants A and K_1 of Lemma N were measured on the arc of the unit circle only, not on the thin region of the lemma (it has radial width log rho_0/(N - A)); floating point; the lost degree is assumed to stay at its value for N <= 40.
+
+---------------------------------------------------------------------------------------------------
+
+## 17. Ninth pass (12 Dec 2026): the all-j tree for (S1), and the list of two-variable measures
+
+Asked: the all-j tree for (S1); then whether the list of 18 measures is complete; keep the hand-over note usable for the Schur session (done: `wedge-tradeoff-relaxation-howto.md` in the shared folder, with API, validity conditions, reference values and pitfalls). Unrefereed, floats.
+
+### 17.1 The tree at 1.3793, one j at a time [N] (`alltree2.py`, `ident.py`)
+Improvements: every semidefinite programme is contracted by the Rotation Lemma (a prefix supported on multiples of g is solved at size N/g); alive nodes are matched against the known polynomials and against the limit paths 1 + z^j and 1/(1 + z^j); unknown nodes are identified by rational reconstruction of their series (Berlekamp-Massey), which returns the polynomial, or the limit series U/V.
+j = 1 (to index 20 so far): 18 alive nodes = Boyd's two paths, the limit path and its inverse, and seven polynomials with both orientations: 1.359914, 1.370227, 1.370957, 1.374571, 1.376796, 1.377364, 1.378083, with 1.378894 entering at depth 20.
+- 1.370957 was NOT in my lists: it is x^6 - x^5 - 1 (and x^6 + x - 1 etc.), d = 6, k = 3. The pools drop polynomials with k = d/2. The tree found it by itself and `ident.py` named it; this is the mechanism working as intended. It has t = 1/2, so it does not touch (S1), but the count '33 values below 1.3793672' of earlier sections is a count of the pools, not of all polynomials.
+- No node of any other kind up to index 20.
+j = 2..5: running when this was written (two processes, the machine is shared); results will be appended as 17.4.
+
+### 17.2 The list of 18 two-variable measures is not complete [N]
+- Seventeen of the eighteen values are members of one family, M(a, b) := M((1 - x^a) + y(1 - x^b)), a < b coprime (in the pools they appear as quotients of cyclotomic polynomials). The family increases to the three-variable measure M((1 - u) + y(1 - v)) = 1.531546 = M(1 + x + y + z), which is above B, so only finitely many members are below B: exactly 26 for b <= 80, all with b <= 11:
+  (1,2) 1.3814, (2,3) 1.4584, (1,3) 1.4752, (3,4) 1.4875, (1,4) 1.4985, (4,5) 1.5018, (3,5) 1.5086, (2,5) 1.5097, (5,6) 1.5100, (1,5) 1.5112, (6,7) 1.5151, (1,6) 1.5172, (7,8) 1.5186, (5,7) 1.5188, (4,7) 1.5196, (3,7) 1.5206, (2,7) 1.5208, (8,9) 1.5210, (1,7) 1.5212, (5,8) 1.5222, (9,10) 1.5228, (3,8) 1.5232, (7,9) 1.5233, (1,8) 1.5236, (10,11) 1.5242, (5,9) 1.5246.
+  Nine of them have degree above the pools of 12.5 and 16.2 and were missed there.
+- The eighteenth value, 1.5056886 = M((1 - x) + y(1 - x + x^3)), is not in the family.
+- So the list has at least 27 values. Height 2 adds nothing up to degree 5 (`twovar_h.py`: 12 values, all in the list). Degree 8, height 1: 25 values (`twovar_h.py 8`), namely the 24 family members with b <= 9 and the sporadic one; no second sporadic value. With (9,10) and (10,11) the list is 27 values: 26 in the family, 1 outside. [N: complete for height 1 and degree <= 8, and for the family with b <= 80.]
+- Consequences for sections 15 and 16: none for the houses. For every member of the family the limit series U/V = (1 - x^a)/(1 - x^b) has a pole on the circle in one orientation and is a polynomial with sup norm b/gcd-type >= 2 in the other, so the limit house is infinite or at least 2 (L3). The statement 'least limit house 2.0000' stands; the statement 'raising D produced no new measure' was true of the pool and says nothing about completeness.
+- Why the family is natural: these are the limits of polynomials of the form (x^a - 1) x^N +- (x^b - 1) divided by cyclotomic factors, i.e. quotients of four-term polynomials. Everything found below B is of this shape or the one sporadic value.
+
+### 17.3 What the tree must still do for all j
+At 1.3793 the first nodes that are alive for every j are (from 12.3b, 13.1, 13.2): the regular node N = 4j; the half-regular nodes at 1.5 blocks (1.363957) and at 2.5 blocks in one sign model (1.349716); the irregular nodes of the second, third and fourth block (at least 1.3515, 1.3729, 1.3774). Everything else is dead at its first node. Their subtrees:
+- regular node: the j = 1 tree of 17.1, plus an off-lattice check at each of its alive nodes (`strip2d.py` with a = the node);
+- half-regular nodes: the j = 2 tree;
+- irregular nodes with r small and j large: the lexicographic tree (`lexlat.py`), where the families of 14.5 live; they have members below 1.3793 exactly for j <= 12, so the uniform statement can only start at j = 13 or so;
+- irregular nodes with r comparable to j: `level2.py` over all patterns; third generators cost 1.41.
+None of this beyond 17.1 has been run at 1.3793.
+
+### 17.4 j = 1 complete to index 30; off-lattice checks at its alive nodes [N] (`offlat.py`)
+- j = 1 at threshold 1.3793, index 30: 18 alive nodes. `ident.py` names 12 of them: Boyd's cubic, the sextic 1.359914, 1.370227 (d = 9), 1.370957 (x^6 - x^5 - 1), 1.374571 (d = 12), 1.377364 (d = 9, k = 4), each in both orientations; the other 6 are matched to 1.376796, 1.378083, 1.378894 (degrees 15, 18, 21; too long for reconstruction from 31 coefficients). The limit path 1 + z and its inverse died between index 20 and 30, as predicted. Nothing else is alive.
+- Off-lattice deviations. For every prefix a of an alive j = 1 node and every lattice step g and offset r with g/gcd(g, r) >= 3, the second relaxation bounds the class f = a(z^g) + e z^(m g + r) + .. from below. Result for m = 1..12 (at m = 10 the limit path still gives 1.379287; at m = 11 and 12 no prefix at all is below 1.3793): at every m the only prefixes with a bound below 1.3793 are those of the limit path 1 + z and of its inverse: 1.332922, 1.356014, 1.368910, 1.372543, 1.374340, 1.376672, 1.377633, 1.378101, 1.378903 for m = 1..9. Every polynomial path, once it has left the limit path, and Boyd's paths beyond three blocks, are dead off the lattice.
+- With the sharper strip relaxation the limit-path values are 1.3515 (m = 1), 1.3729 (2), 1.3774 (3), 1.3786 to 1.3790 (4) (sections 13.1, 13.2), so the off-lattice nodes that are really alive at 1.3793 sit in the first four or five blocks of the limit path.
+- Limits: the prefixes are those of the nodes alive at index 30, not of every node that was alive at some depth and died later (a few short side branches are not checked); half-lattice deviations (ratio 2) belong to the j = 2 tree.
+
+Reduction [N]. (S1) for all j now consists of: (a) the j = 1 tree, done to index 30 (a list of lattice polynomials); (b) the j = 2 tree for half-lattice deviations; (c) the two-generator classes f = 1 +- z^g + e z^(m g + r) + .. with m <= 5, which are exactly where the families of 14.5 live (members below 1.3793 for g <= 12).
+
+### 17.5 The head: what the series picture can and cannot say (for the Schur session's hypothesis)
+Their remaining hypothesis: the symmetric part of P below 2j, off the lattice, has l^2 size lam above lam_0(tau), lam_0 = 0.237, 0.212, 0.169, 0.119, 0.037 at tau = j/d = 0.056, 0.115, 0.175, 0.235, 0.288; lam^2 = sum over 0 < m < 2j, j not dividing m, of (2 sinh(m L/d) s_m/m)^2.
+(a) f does not bound it [P]. log f = sum (s_m - s_(-m)) z^m/m: the series sees only the antisymmetric power sums. The head enters f only through f - 1 = (eps P - P*)/P*, i.e. c_n = sum over j <= i <= n of alpha_i q_(n-i) (alpha = coefficients of eps P - P*, q = coefficients of 1/P* = exp(sum s_m z^m/m)), always multiplied by unknown asymmetric coefficients. Under their hypothesis (L2j) (f has no coefficient strictly between j and 2j) this gives the exact dictionary p_(d-i) = c_j (eps p_(j+i) - p_(d-j-i)) for 0 < i < j: the head equals the asymmetric part of the second block. A relation, not a bound.
+(b) In the two-scale picture the head is quantised [P for the families]. For P = Pi(x^N, x) with pi_D = xi^a: s_m = 0 for 0 < m < N, and s_(N+a-i) = -(N + a - i) c_i for the coefficients c_i of pi_(D-1). So lam = 2 sinh(L N/d) norm_2(off-monomial part of pi_(D-1)), up to O(1/N): either 0 or at least 2 sinh(L N/d), about 0.84 N/d. If instead P times a cyclotomic polynomial is sparse (the other way small measures arise), the power sums below the first gap are bounded by the degree C of the cyclotomic factor and lam <= 1.19 C sqrt(tau/d), which is below lam_0 once d >= (1.19 C/lam_0)^2 tau (about 300 C^2 at tau = 0.288, 9 C^2 at tau = 0.175).
+(c) Data [N] (`headsize.py`, the 1989 pool polynomials with k < d/3 and M < B, lam computed with L = log B):
+
+| tau = j/d | n | share with lam = 0 | median lam | max lam | lam_0 | share above lam_0 |
+|---|---|---|---|---|---|---|
+| below 0.056 | 482 | 0.98 | 0 | 0.065 | 0.237 | 0 |
+| 0.056 - 0.10 | 464 | 0.76 | 0 | 0.128 | 0.218 - 0.237 | 0 |
+| 0.10 - 0.15 | 404 | 0.61 | 0 | 0.248 | 0.187 - 0.218 | 0.02 |
+| 0.15 - 0.20 | 275 | 0.36 | 0.099 | 0.285 | 0.148 - 0.187 | 0.31 |
+| 0.20 - 0.25 | 200 | 0.32 | 0.184 | 0.380 | 0.096 - 0.148 | 0.61 |
+| 0.25 - 1/3 | 164 | 0.13 | 0.293 | 0.443 | 0.037 - 0.096 | 0.87 |
+
+  360 of the 1989 are above the threshold; all of them have G >= 1.9933 and M >= 1.4580. In the whole pool lam <= 1.68 tau, and 1.68 = 4 log B is what a single coefficient +-1 just below 2j contributes: the heads that occur are one or two unit coefficients, weighted by their position.
+(d) Reading. The hypothesis is not exotic: for tau above 0.15 it holds for a third to nine tenths of the small-measure polynomials, simply because with few blocks one unit coefficient in the head already has size 0.84 tau. An empirical law lam <= 1.68 tau would close their strip only for tau <= 0.12. What the head hypothesis leaves is the regime 'few blocks (d/j below about 8) and a non-empty quantised head', which is the regime of the two-variable table of section 16 (done for w-degree up to 5 in a pool, with houses at least 2). So the two methods are complementary there too, but the table is a pool, not a theorem.
+
+### 17.6 j = 2 (interim)
+At index 21 (10.5 blocks): 44 alive nodes: Boyd's family, the quintics 1.349716 and 1.3642, the further j = 2 polynomials 1.37291, 1.377543, 1.378672, 1.379199 of the pools, the inflations of the j = 1 polynomials (including x^12 - x^10 - 1), and the limit paths 1 +- z^2 and their inverses. `ident.py` finds no node of another kind. j = 3, 4, 5 are queued behind it.

@@ -1,0 +1,216 @@
+{
+  "v": 3,
+  "attachments": {},
+  "boards": {
+    "Artboard-c61h.dc.html": {
+      "h": 5851,
+      "handmade": true,
+      "is_interactive": true,
+      "page": "page-hc27c3",
+      "title": "History by time",
+      "w": 1200,
+      "x": -740,
+      "y": 11964
+    },
+    "BoydMockE-Tree-hbff-55z3.dc.html": {
+      "h": 880,
+      "is_interactive": true,
+      "page": "page-hc27c3",
+      "title": "E · Tree copy",
+      "w": 1200,
+      "x": -5832,
+      "y": 9143
+    },
+    "EstimatesPerTask.dc.html": {
+      "h": 1040,
+      "page": "page-hc27c3",
+      "title": "Agent-hours per task",
+      "w": 1400,
+      "x": -4726,
+      "y": 18144
+    },
+    "Findings-s8ux.dc.html": {
+      "h": 2870,
+      "is_interactive": true,
+      "page": "page-hc27c3",
+      "title": "ARCHIVE · RESULTS · All findings (S × I log scales, click the matrix to filter, list scrolls) copy",
+      "w": 1200,
+      "x": -19139,
+      "y": 12031
+    },
+    "FindingsPCA-ogxf.dc.html": {
+      "h": 1540,
+      "is_interactive": true,
+      "page": "page-hc27c3",
+      "title": "RESULTS · Findings PCA map (press Play for options: features in the PCA, axes PC1–PC4, colour, size, areas by  copy",
+      "w": 1200,
+      "x": -9638,
+      "y": 12696
+    },
+    "HistoryByLogic.dc.html": {
+      "h": 1500,
+      "page": "page-hc27c3",
+      "title": "History by logic",
+      "w": 1800,
+      "x": -6526,
+      "y": 13093
+    },
+    "HistoryMock2-ProblemLanes-sxal.dc.html": {
+      "h": 7544,
+      "page": "page-hc27c3",
+      "title": "Mockup 2 · Regions as columns (derivation map), time down",
+      "w": 2030,
+      "x": 830,
+      "y": 11637
+    },
+    "HistoryMock3-ResultLadder-sxxc.dc.html": {
+      "h": 1606,
+      "page": "page-hc27c3",
+      "title": "Mockup 3 · Result ladder: each result once, proof level on one line",
+      "w": 1200,
+      "x": -9638,
+      "y": 14901
+    },
+    "HistoryMock4-ConstantsAxis-xex9.dc.html": {
+      "h": 1158,
+      "page": "page-hc27c3",
+      "title": "Mockup 4 · Constants axis: target values as points",
+      "w": 1200,
+      "x": -2496,
+      "y": 13328
+    },
+    "HowFitsRubric3-Rich-m252.dc.html": {
+      "h": 1970,
+      "is_interactive": true,
+      "page": "page-hc27c3",
+      "title": "3 · Rubric, richest: now, outside, links copy",
+      "w": 1420,
+      "x": -2160,
+      "y": 9047
+    },
+    "LinkedInPostAgents-p3m8-szse.dc.html": {
+      "h": 1380,
+      "page": "post",
+      "title": "07 · LinkedIn post draft: orchestration agents copy",
+      "w": 760,
+      "x": -2244,
+      "y": 887
+    },
+    "LinkedInPostTime-4oac-jxph.dc.html": {
+      "h": 1090,
+      "page": "post",
+      "title": "10 · LinkedIn post draft: estimating task time copy",
+      "w": 760,
+      "x": -1404,
+      "y": 887
+    },
+    "MathsDerivation-hsjj.dc.html": {
+      "h": 1170,
+      "page": "page-hc27c3",
+      "title": "Derivation copy",
+      "w": 1600,
+      "x": -4401,
+      "y": 13258
+    },
+    "ProofLength.dc.html": {
+      "h": 640,
+      "page": "page-hc27c3",
+      "title": "Proof length over time",
+      "w": 1600,
+      "x": -4826,
+      "y": 19464
+    },
+    "RubricRemakeB-Text-6ukw.dc.html": {
+      "h": 2300,
+      "is_interactive": true,
+      "page": "page-hc27c3",
+      "title": "B · Coloured text copy",
+      "w": 1600,
+      "x": -4096,
+      "y": 8963
+    },
+    "T3TimeB-Scrubber-tln1.dc.html": {
+      "h": 760,
+      "is_interactive": true,
+      "title": "Mockup B · Time scrubber: replay table 3 event by event copy",
+      "w": 1600,
+      "x": -3041,
+      "y": 17275
+    },
+    "T3TimeF-EffortLogD.dc.html": {
+      "h": 2310,
+      "is_interactive": true,
+      "page": "page-hc27c3",
+      "title": "Mockup F · Effort along the log-degree axis (hours / tokens)",
+      "w": 1600,
+      "x": -3041,
+      "y": 18095
+    },
+    "WhyStuck.dc.html": {
+      "h": 6700,
+      "page": "page-hc27c3",
+      "title": "Why it's stuck: k = 4 and k = 5 explained",
+      "w": 1600,
+      "x": -3041,
+      "y": 20560
+    },
+    "HistoryGraphs-1213.dc.html": {
+      "h": 3000,
+      "page": "page-hc27c3",
+      "title": "History and graphs, 13 Dec: proved degrees, Lean coverage, agents over time",
+      "w": 1600,
+      "x": -3041,
+      "y": 27380
+    }
+  },
+  "createdOnFiles": {
+    "at": "2026-12-08T12:00:00Z",
+    "v": 1
+  },
+  "designSystems": [
+    {
+      "artifact": "https://claude.ai/artifact/91bawBwaVZCX7MgzorSeUW",
+      "copiedAt": "2026-12-08T14:05:16Z",
+      "namespace": "marks-channels",
+      "title": "Marks & Channels",
+      "version": "1796644067-7e26"
+    }
+  ],
+  "launch": {
+    "view": "canvas"
+  },
+  "noteOrder": [],
+  "notes": {},
+  "order": [
+    "LinkedInPostAgents-p3m8-szse.dc.html",
+    "LinkedInPostTime-4oac-jxph.dc.html",
+    "Artboard-c61h.dc.html",
+    "EstimatesPerTask.dc.html",
+    "HistoryByLogic.dc.html",
+    "HowFitsRubric3-Rich-m252.dc.html",
+    "BoydMockE-Tree-hbff-55z3.dc.html",
+    "Findings-s8ux.dc.html",
+    "FindingsPCA-ogxf.dc.html",
+    "RubricRemakeB-Text-6ukw.dc.html",
+    "MathsDerivation-hsjj.dc.html",
+    "HistoryMock2-ProblemLanes-sxal.dc.html",
+    "HistoryMock3-ResultLadder-sxxc.dc.html",
+    "HistoryMock4-ConstantsAxis-xex9.dc.html",
+    "T3TimeB-Scrubber-tln1.dc.html",
+    "T3TimeF-EffortLogD.dc.html",
+    "ProofLength.dc.html",
+    "WhyStuck.dc.html",
+    "HistoryGraphs-1213.dc.html"
+  ],
+  "pages": [
+    {
+      "id": "page-hc27c3",
+      "name": "STATUS"
+    },
+    {
+      "id": "post",
+      "name": "Linkedin Draft"
+    }
+  ],
+  "title": "Gödel × Monodromy — Progress Board"
+}

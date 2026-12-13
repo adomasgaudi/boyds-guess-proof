@@ -1,0 +1,21 @@
+ann u in [0.030,0.165] x0 1.00 top sig +1: LP 0.82516
+ann u in [0.030,0.165] x0 1.00 top sig -1: LP 0.82516
+ann u in [0.030,0.165] x0 0.95 top sig +1: LP 0.96881
+ann u in [0.030,0.165] x0 0.95 top sig -1: LP 0.96881
+ann u in [0.022,0.168] x0 1.00 top sig +1: LP 0.82725
+ann u in [0.022,0.168] x0 1.00 top sig -1: LP 0.82725
+ann u in [0.022,0.168] x0 0.95 top sig +1: LP 0.97082
+ann u in [0.022,0.168] x0 0.95 top sig -1: LP 0.97082
+ann u in [0.015,0.172] x0 1.00 top sig +1: LP 0.82954
+ann u in [0.015,0.172] x0 1.00 top sig -1: LP 0.82954
+ann u in [0.015,0.172] x0 0.95 top sig +1: LP 0.97305
+ann u in [0.015,0.172] x0 0.95 top sig -1: LP 0.97305
+ann u in [0.008,0.175] x0 1.00 top sig +1: LP 0.83194
+ann u in [0.008,0.175] x0 1.00 top sig -1: LP 0.83194
+ann u in [0.008,0.175] x0 0.95 top sig +1: LP 0.97545
+ann u in [0.008,0.175] x0 0.95 top sig -1: LP 0.97545
+ann u in [0.000,0.180] x0 1.00 top sig +1: LP 0.83530
+ann u in [0.000,0.180] x0 1.00 top sig -1: LP 0.83530
+ann u in [0.000,0.180] x0 0.95 top sig +1: LP 0.97878
+ann u in [0.000,0.180] x0 0.95 top sig -1: LP 0.97878
+C:\Users\fresh prince\Desktop\coding\godel-monodromy\boyd-cowork\explore\f345_code\certs\k4_d41_41_M.json 40 certificates 60s

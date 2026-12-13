@@ -1,0 +1,2 @@
+00-overview WER 0.042 missed []
+06-equi WER 0.054 missed [(2, 'Weyl'), (3, 'Turán'), (4, 'Turán')]

@@ -1,0 +1,49 @@
+{
+ "id": "02-opuc-pick-keys",
+ "voice": {
+  "engine": "ming",
+  "voice": "us_emma",
+  "label": "US_Emma (Ming-3.0-tts 0.5B)"
+ },
+ "tempo": 1.07,
+ "slides": [
+  {
+   "slide": 1,
+   "file": "s01.mp3",
+   "dur": 12.87,
+   "words": 38
+  },
+  {
+   "slide": 2,
+   "file": "s02.mp3",
+   "dur": 20.72,
+   "words": 60
+  },
+  {
+   "slide": 3,
+   "file": "s03.mp3",
+   "dur": 20.95,
+   "words": 67
+  },
+  {
+   "slide": 4,
+   "file": "s04.mp3",
+   "dur": 17.65,
+   "words": 54
+  },
+  {
+   "slide": 5,
+   "file": "s05.mp3",
+   "dur": 23.62,
+   "words": 70
+  },
+  {
+   "slide": 6,
+   "file": "s06.mp3",
+   "dur": 21.58,
+   "words": 55
+  }
+ ],
+ "speech_total": 117.4,
+ "wpm": 176
+}

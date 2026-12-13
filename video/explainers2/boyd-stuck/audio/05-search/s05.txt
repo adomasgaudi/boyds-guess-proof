@@ -1,0 +1,1 @@
+Searching only for K equals 4 or 5 does not help. The pruning sees only moments and moving a root across the unit circle changes no prefix test.

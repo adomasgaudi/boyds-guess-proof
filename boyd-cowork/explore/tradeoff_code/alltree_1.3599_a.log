@@ -90,3 +90,91 @@ j=4 index 21 (5.25 blocks): 8 alive, 0 not on a known path; known measures alive
 j=4 index 22 (5.50 blocks): 8 alive, 0 not on a known path; known measures alive: [1.324718, 1.349716]
 j=4 index 23 (5.75 blocks): 8 alive, 0 not on a known path; known measures alive: [1.324718, 1.349716]
 j=4 index 24 (6.00 blocks): 8 alive, 0 not on a known path; known measures alive: [1.324718, 1.349716]
+j=7 index 8 (1.14 blocks): 3 alive, 2 not on a known path; known measures alive: [1.324718]
+      unknown: [(7, 1), (8, -1)] 1.354401; [(7, 1), (8, 1)] 1.354401
+j=7 index 9 (1.29 blocks): 3 alive, 2 not on a known path; known measures alive: [1.324718]
+      unknown: [(7, 1), (9, -1)] 1.355297; [(7, 1), (9, 1)] 1.353721
+j=7 index 10 (1.43 blocks): 5 alive, 4 not on a known path; known measures alive: [1.324718]
+      unknown: [(7, 1), (9, -1)] 1.355297; [(7, 1), (10, -1)] 1.355592; [(7, 1), (10, 1)] 1.355592; [(7, 1), (9, 1)] 1.353721
+j=7 index 11 (1.57 blocks): 6 alive, 5 not on a known path; known measures alive: [1.324718]
+      unknown: [(7, 1), (10, -1)] 1.355834; [(7, 1), (11, -1)] 1.355928; [(7, 1), (11, 1)] 1.358716; [(7, 1), (10, 1)] 1.355834; [(7, 1), (9, 1)] 1.357840
+j=7 index 12 (1.71 blocks): 8 alive, 7 not on a known path; known measures alive: [1.324718]
+j=7 index 13 (1.86 blocks): 4 alive, 3 not on a known path; known measures alive: [1.324718]
+      unknown: [(7, 1), (11, -1)] 1.356988; [(7, 1), (13, 1)] 1.357809; [(7, 1), (9, 1)] 1.358102
+j=7 index 14 (2.00 blocks): 2 alive, 0 not on a known path; known measures alive: [1.324718]
+j=7 index 15 (2.14 blocks): 2 alive, 0 not on a known path; known measures alive: [1.324718]
+j=7 index 16 (2.29 blocks): 2 alive, 0 not on a known path; known measures alive: [1.324718]
+j=7 index 17 (2.43 blocks): 2 alive, 0 not on a known path; known measures alive: [1.324718]
+j=7 index 18 (2.57 blocks): 2 alive, 0 not on a known path; known measures alive: [1.324718]
+j=7 index 19 (2.71 blocks): 2 alive, 0 not on a known path; known measures alive: [1.324718]
+j=7 index 20 (2.86 blocks): 2 alive, 0 not on a known path; known measures alive: [1.324718]
+j=7 index 21 (3.00 blocks): 2 alive, 0 not on a known path; known measures alive: [1.324718]
+j=7 index 22 (3.14 blocks): 2 alive, 0 not on a known path; known measures alive: [1.324718]
+j=7 index 23 (3.29 blocks): 2 alive, 0 not on a known path; known measures alive: [1.324718]
+j=7 index 24 (3.43 blocks): 2 alive, 0 not on a known path; known measures alive: [1.324718]
+j=7 index 25 (3.57 blocks): 2 alive, 0 not on a known path; known measures alive: [1.324718]
+j=7 index 26 (3.71 blocks): 2 alive, 0 not on a known path; known measures alive: [1.324718]
+j=7 index 27 (3.86 blocks): 2 alive, 0 not on a known path; known measures alive: [1.324718]
+j=7 index 28 (4.00 blocks): 4 alive, 2 not on a known path; known measures alive: [1.324718]
+      unknown: [(7, 1)] 1.352399; [(7, 1), (14, 1), (21, 1), (28, 1)] 1.352399
+j=7 index 29 (4.14 blocks): 4 alive, 2 not on a known path; known measures alive: [1.324718]
+      unknown: [(7, 1)] 1.352399; [(7, 1), (14, 1), (21, 1), (28, 1)] 1.352399
+j=7 index 30 (4.29 blocks): 4 alive, 2 not on a known path; known measures alive: [1.324718]
+      unknown: [(7, 1)] 1.352399; [(7, 1), (14, 1), (21, 1), (28, 1)] 1.352399
+j=7 index 31 (4.43 blocks): 4 alive, 2 not on a known path; known measures alive: [1.324718]
+      unknown: [(7, 1)] 1.352399; [(7, 1), (14, 1), (21, 1), (28, 1)] 1.352399
+j=7 index 32 (4.57 blocks): 4 alive, 2 not on a known path; known measures alive: [1.324718]
+      unknown: [(7, 1)] 1.352399; [(7, 1), (14, 1), (21, 1), (28, 1)] 1.352399
+j=7 index 33 (4.71 blocks): 4 alive, 2 not on a known path; known measures alive: [1.324718]
+      unknown: [(7, 1)] 1.352399; [(7, 1), (14, 1), (21, 1), (28, 1)] 1.352399
+j=7 index 34 (4.86 blocks): 4 alive, 2 not on a known path; known measures alive: [1.324718]
+      unknown: [(7, 1)] 1.352399; [(7, 1), (14, 1), (21, 1), (28, 1)] 1.352399
+j=7 index 35 (5.00 blocks): 2 alive, 0 not on a known path; known measures alive: [1.324718]
+j=7 index 36 (5.14 blocks): 2 alive, 0 not on a known path; known measures alive: [1.324718]
+j=7 index 37 (5.29 blocks): 2 alive, 0 not on a known path; known measures alive: [1.324718]
+j=7 index 38 (5.43 blocks): 2 alive, 0 not on a known path; known measures alive: [1.324718]
+j=7 index 39 (5.57 blocks): 2 alive, 0 not on a known path; known measures alive: [1.324718]
+j=7 index 40 (5.71 blocks): 2 alive, 0 not on a known path; known measures alive: [1.324718]
+j=7 index 41 (5.86 blocks): 2 alive, 0 not on a known path; known measures alive: [1.324718]
+j=7 index 42 (6.00 blocks): 2 alive, 0 not on a known path; known measures alive: [1.324718]
+j=6 index 7 (1.17 blocks): 6 alive, 4 not on a known path; known measures alive: [1.324718, 1.349716]
+      unknown: [(6, 1), (7, -1)] 1.354414; [(6, 1), (7, 1)] 1.354414; [(6, -1), (7, -1)] 1.354414; [(6, -1), (7, 1)] 1.354414
+j=6 index 8 (1.33 blocks): 6 alive, 4 not on a known path; known measures alive: [1.324718, 1.349716]
+      unknown: [(6, 1), (8, -1)] 1.356585; [(6, 1), (8, 1)] 1.356585; [(6, -1), (8, -1)] 1.356585; [(6, -1), (8, 1)] 1.356585
+j=6 index 9 (1.50 blocks): 6 alive, 4 not on a known path; known measures alive: [1.324718, 1.349716]
+      unknown: [(6, 1), (8, -1)] 1.356585; [(6, 1), (8, 1)] 1.356585; [(6, -1), (8, -1)] 1.356585; [(6, -1), (8, 1)] 1.356585
+j=6 index 10 (1.67 blocks): 4 alive, 2 not on a known path; known measures alive: [1.324718, 1.349716]
+      unknown: [(6, 1), (10, 1)] 1.341627; [(6, -1), (10, -1)] 1.341627
+j=6 index 11 (1.83 blocks): 8 alive, 6 not on a known path; known measures alive: [1.324718, 1.349716]
+      unknown: [(6, 1), (11, -1)] 1.359414; [(6, 1), (11, 1)] 1.359414; [(6, 1), (10, 1)] 1.341627; [(6, -1), (10, -1)] 1.341627; [(6, -1), (11, -1)] 1.359414; [(6, -1), (11, 1)] 1.359414
+j=6 index 12 (2.00 blocks): 4 alive, 0 not on a known path; known measures alive: [1.324718, 1.349716]
+j=6 index 13 (2.17 blocks): 4 alive, 0 not on a known path; known measures alive: [1.324718, 1.349716]
+j=6 index 14 (2.33 blocks): 4 alive, 0 not on a known path; known measures alive: [1.324718, 1.349716]
+j=6 index 15 (2.50 blocks): 8 alive, 0 not on a known path; known measures alive: [1.324718, 1.349716]
+j=6 index 16 (2.67 blocks): 8 alive, 0 not on a known path; known measures alive: [1.324718, 1.349716]
+j=6 index 17 (2.83 blocks): 8 alive, 0 not on a known path; known measures alive: [1.324718, 1.349716]
+j=6 index 18 (3.00 blocks): 8 alive, 0 not on a known path; known measures alive: [1.324718, 1.349716]
+j=6 index 19 (3.17 blocks): 8 alive, 0 not on a known path; known measures alive: [1.324718, 1.349716]
+j=6 index 20 (3.33 blocks): 8 alive, 0 not on a known path; known measures alive: [1.324718, 1.349716]
+j=6 index 21 (3.50 blocks): 8 alive, 0 not on a known path; known measures alive: [1.324718, 1.349716]
+j=6 index 22 (3.67 blocks): 8 alive, 0 not on a known path; known measures alive: [1.324718, 1.349716]
+j=6 index 23 (3.83 blocks): 8 alive, 0 not on a known path; known measures alive: [1.324718, 1.349716]
+j=6 index 24 (4.00 blocks): 12 alive, 4 not on a known path; known measures alive: [1.324718, 1.349716]
+      unknown: [(6, 1)] 1.352399; [(6, 1), (12, 1), (18, 1), (24, 1)] 1.352399; [(6, -1)] 1.352399; [(6, -1), (12, 1), (18, -1), (24, 1)] 1.352399
+j=6 index 25 (4.17 blocks): 12 alive, 4 not on a known path; known measures alive: [1.324718, 1.349716]
+      unknown: [(6, 1)] 1.352399; [(6, 1), (12, 1), (18, 1), (24, 1)] 1.352399; [(6, -1)] 1.352399; [(6, -1), (12, 1), (18, -1), (24, 1)] 1.352399
+j=6 index 26 (4.33 blocks): 12 alive, 4 not on a known path; known measures alive: [1.324718, 1.349716]
+      unknown: [(6, 1)] 1.352399; [(6, 1), (12, 1), (18, 1), (24, 1)] 1.352399; [(6, -1)] 1.352399; [(6, -1), (12, 1), (18, -1), (24, 1)] 1.352399
+j=6 index 27 (4.50 blocks): 12 alive, 4 not on a known path; known measures alive: [1.324718, 1.349716]
+      unknown: [(6, 1)] 1.352399; [(6, 1), (12, 1), (18, 1), (24, 1)] 1.352399; [(6, -1)] 1.352399; [(6, -1), (12, 1), (18, -1), (24, 1)] 1.352399
+j=6 index 28 (4.67 blocks): 12 alive, 4 not on a known path; known measures alive: [1.324718, 1.349716]
+      unknown: [(6, 1)] 1.352399; [(6, 1), (12, 1), (18, 1), (24, 1)] 1.352399; [(6, -1)] 1.352399; [(6, -1), (12, 1), (18, -1), (24, 1)] 1.352399
+j=6 index 29 (4.83 blocks): 12 alive, 4 not on a known path; known measures alive: [1.324718, 1.349716]
+      unknown: [(6, 1)] 1.352399; [(6, 1), (12, 1), (18, 1), (24, 1)] 1.352399; [(6, -1)] 1.352399; [(6, -1), (12, 1), (18, -1), (24, 1)] 1.352399
+j=6 index 30 (5.00 blocks): 8 alive, 0 not on a known path; known measures alive: [1.324718, 1.349716]
+j=6 index 31 (5.17 blocks): 8 alive, 0 not on a known path; known measures alive: [1.324718, 1.349716]
+j=6 index 32 (5.33 blocks): 8 alive, 0 not on a known path; known measures alive: [1.324718, 1.349716]
+j=6 index 33 (5.50 blocks): 8 alive, 0 not on a known path; known measures alive: [1.324718, 1.349716]
+j=6 index 34 (5.67 blocks): 8 alive, 0 not on a known path; known measures alive: [1.324718, 1.349716]
+j=6 index 35 (5.83 blocks): 8 alive, 0 not on a known path; known measures alive: [1.324718, 1.349716]
+j=6 index 36 (6.00 blocks): 8 alive, 0 not on a known path; known measures alive: [1.324718, 1.349716]

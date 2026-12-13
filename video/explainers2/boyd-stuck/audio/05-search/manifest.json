@@ -1,0 +1,49 @@
+{
+ "id": "05-search",
+ "voice": {
+  "engine": "qwen",
+  "voice": "ryan",
+  "label": "Ryan (Qwen3-TTS 1.7B)"
+ },
+ "tempo": 1.07,
+ "slides": [
+  {
+   "slide": 1,
+   "file": "s01.mp3",
+   "dur": 9.09,
+   "words": 28
+  },
+  {
+   "slide": 2,
+   "file": "s02.mp3",
+   "dur": 22.13,
+   "words": 58
+  },
+  {
+   "slide": 3,
+   "file": "s03.mp3",
+   "dur": 14.93,
+   "words": 38
+  },
+  {
+   "slide": 4,
+   "file": "s04.mp3",
+   "dur": 21.88,
+   "words": 64
+  },
+  {
+   "slide": 5,
+   "file": "s05.mp3",
+   "dur": 12.84,
+   "words": 28
+  },
+  {
+   "slide": 6,
+   "file": "s06.mp3",
+   "dur": 26.66,
+   "words": 67
+  }
+ ],
+ "speech_total": 107.5,
+ "wpm": 158
+}

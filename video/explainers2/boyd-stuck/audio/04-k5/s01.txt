@@ -1,0 +1,1 @@
+For K=5, Boyd's bound is proved, AI only, and unrefereed, for every degree from 75 up. Degrees 73 and 74 pass rigorous probes, but with certificates that are not yet verified. 32 to 74 is open.

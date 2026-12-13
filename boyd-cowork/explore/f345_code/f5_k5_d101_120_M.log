@@ -1,0 +1,41 @@
+  crude remainder fails on 18 (s-cell, m, sig) groups, 792 x-cells in all; running Schur branch and bound
+  153 chunks, 0 already proved (cache)
+  B&B calls 42, boxes 337903  (INCOMPLETE: time limit, rerun to resume)
+k 5 degrees 101..120 certs used 50 of 50 (ALL, incl. unproved) : NOT proved  525s
+  crude remainder fails on 18 (s-cell, m, sig) groups, 792 x-cells in all; running Schur branch and bound
+  153 chunks, 42 already proved (cache)
+  B&B calls 46, boxes 335021  (INCOMPLETE: time limit, rerun to resume)
+k 5 degrees 101..120 certs used 50 of 50 (ALL, incl. unproved) : NOT proved  514s
+  crude remainder fails on 18 (s-cell, m, sig) groups, 792 x-cells in all; running Schur branch and bound
+  153 chunks, 88 already proved (cache)
+  B&B calls 65, boxes 100730
+k 5 degrees 101..120 certs used 50 of 50 (ALL, incl. unproved) : PROOF OK  144s
+0 n 1 sig 1 PROVED {'ncell': 17574, 'nroots': 658} 85s
+1 n 1 sig 1 PROVED {'ncell': 18790, 'nroots': 658} 90s
+2 n 1 sig 1 PROVED {'ncell': 16932, 'nroots': 694} 82s
+3 n 1 sig 1 PROVED {'ncell': 14252, 'nroots': 640} 65s
+4 n 1 sig 1 PROVED {'ncell': 15940, 'nroots': 778} 85s
+5 n 1 sig -1 PROVED {'ncell': 16110, 'nroots': 530} 60s
+6 n 1 sig -1 PROVED {'ncell': 16110, 'nroots': 530} 50s
+proved 7 failed 0 of 50
+  crude remainder fails on 18 (s-cell, m, sig) groups, 792 x-cells in all; running Schur branch and bound
+  153 chunks, 153 already proved (cache)
+  B&B calls 0, boxes 0
+k 5 degrees 101..120 certs used 50 of 50 (ALL, incl. unproved) : PROOF OK  1s
+9 n 1 sig -1 PROVED {'ncell': 13440, 'nroots': 574} 38s
+10 n 2 sig 1 PROVED {'ncell': 27640, 'nroots': 544} 84s
+11 n 2 sig 1 PROVED {'ncell': 29712, 'nroots': 628} 102s
+12 n 2 sig 1 PROVED {'ncell': 31808, 'nroots': 624} 110s
+13 n 2 sig 1 PROVED {'ncell': 30312, 'nroots': 740} 122s
+    new_handle = reduction.duplicate(pipe_handle,
+14 n 2 sig 1 PROVED {'ncell': 28536, 'nroots': 644} 94s
+15 n 2 sig -1 PROVED {'ncell': 25188, 'nroots': 340} 48s
+16 n 2 sig -1 PROVED {'ncell': 24352, 'nroots': 324} 42s
+17 n 2 sig -1 PROVED {'ncell': 25572, 'nroots': 312} 41s
+18 n 2 sig -1 PROVED {'ncell': 25240, 'nroots': 364} 46s
+19 n 2 sig -1 PROVED {'ncell': 19968, 'nroots': 416} 41s
+20 n 3 sig 1 PROVED {'ncell': 50424, 'nroots': 664} 177s
+proved 21 failed 0 of 50
+21 n 3 sig 1 PROVED {'ncell': 49042, 'nroots': 718} 188s
+22 n 3 sig 1 PROVED {'ncell': 45302, 'nroots': 722} 186s
+    new_handle = reduction.duplicate(pipe_handle,

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="900" height="500" fill="#ffffff"/>
+  <text x="20" y="28" font-size="17" font-weight="600" fill="#111827">Box cover of the Verblunsky cube (g1, g2, g3) in [-1,1]^3, m = k = 4, d = 41</text>
+  <text x="20" y="48" font-size="12" fill="#6b7280">SCHEMATIC slice in the (g1, g3) plane; the counts and widths on the right are the real ones from k4OPUC_bb41_0985.log [N].</text>
+  <!-- square [-1,1]^2 at (60..460, 60..460) mapped px = 260 + 200 g -->
+  <rect x="60" y="70" width="400" height="400" fill="#f3f4f6" stroke="#374151" stroke-width="1.5"/>
+  <g stroke="#9ca3af" stroke-width="1">
+    <line x1="260" y1="70" x2="260" y2="470"/><line x1="60" y1="270" x2="460" y2="270"/>
+    <line x1="160" y1="70" x2="160" y2="470"/><line x1="360" y1="70" x2="360" y2="470"/>
+    <line x1="60" y1="170" x2="460" y2="170"/><line x1="60" y1="370" x2="460" y2="370"/>
+    <line x1="210" y1="170" x2="210" y2="370"/><line x1="310" y1="170" x2="310" y2="370"/>
+    <line x1="160" y1="220" x2="360" y2="220"/><line x1="160" y1="320" x2="360" y2="320"/>
+    <line x1="235" y1="220" x2="235" y2="320"/><line x1="285" y1="220" x2="285" y2="320"/>
+    <line x1="210" y1="245" x2="310" y2="245"/><line x1="210" y1="295" x2="310" y2="295"/>
+  </g>
+  <!-- worst leaves (accent) -->
+  <rect x="210" y="270" width="50" height="50" fill="#2563eb" opacity="0.28"/>
+  <rect x="260" y="220" width="50" height="50" fill="#2563eb" opacity="0.28"/>
+  <circle cx="260" cy="270" r="4" fill="#111827"/>
+  <text x="266" y="286" font-size="11" fill="#111827">g = 0 (pull-back, Boyd-type): 0.98285</text>
+  <g font-size="11" fill="#374151">
+    <text x="252" y="482">g1</text><text x="36" y="274">g3</text>
+    <text x="54" y="484">-1</text><text x="452" y="484">1</text><text x="44" y="474">-1</text><text x="48" y="76">1</text>
+  </g>
+  <text x="66" y="90" font-size="11" fill="#374151">outer boxes (|g| up to 1): closed by the tilt beta,</text>
+  <text x="66" y="104" font-size="11" fill="#374151">i.e. joint infeasibility of O_n = -I_n(g), n &lt; 4</text>
+  <text x="66" y="456" font-size="11" fill="#dc2626">without the tilt: 406 of 430 leaves fail, up to 1.31 near |g| = 1</text>
+  <!-- right panel -->
+  <g font-size="12" fill="#111827">
+    <text x="500" y="90" font-weight="600">Per box (float version):</text>
+    <text x="500" y="110">1. annulus [u1, u2] of the 4 inside-root depths over the box (Lemma A)</text>
+    <text x="500" y="128">2. one LP: Lemma T (tilt beta_1..3 on O_1..O_3) + Lemma B</text>
+    <text x="512" y="144">(inside roots on the two annulus circles) + cyclotomic/R(z^4) keys</text>
+    <text x="500" y="162">3. bound = [ sup_box (sig I_4 + beta.I) + Cert ] / 4 ;  bisect if too big</text>
+    <text x="500" y="200" font-weight="600">Real covers [N], x = top:</text>
+    <text x="500" y="220">target 0.990: 46 leaves, worst 0.9896</text>
+    <text x="500" y="238">target 0.985: 114 leaves, worst 0.9850</text>
+    <text x="512" y="254" fill="#374151">widths 1:16, 1/2:24, 1/4:24, 1/8:18, 1/16:22, 1/32:10</text>
+    <text x="500" y="272">x = 0.96 top, target 0.985: 48 leaves, worst 0.9849</text>
+    <text x="500" y="290">with R(z^4) keys, target 0.976: 68 leaves, worst 0.9758</text>
+    <text x="500" y="308">keys, d = 36: 58 leaves, 0.9799; d = 32: 58 leaves, 0.9829</text>
+    <text x="500" y="346" font-weight="600">Worst leaves sit off-centre:</text>
+    <text x="500" y="366">e.g. [-0.25,0] x [0,0.25] x [-0.25,0] (0.9896 at width 1/4),</text>
+    <text x="500" y="384">on the "ridge" g3 ~ +-g1 found by PICK (excess over g = 0</text>
+    <text x="500" y="402">up to +0.0006, so g = 0 is NOT the exact maximum).</text>
+    <text x="500" y="440" fill="#6b7280">Float sup over each box by cutting planes: can under-estimate.</text>
+    <text x="500" y="458" fill="#6b7280">The Arb version must replace it by a schur_rig3-type B&amp;B.</text>
+  </g>
+</svg>

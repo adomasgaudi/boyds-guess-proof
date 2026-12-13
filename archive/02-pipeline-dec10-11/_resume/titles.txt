@@ -1,0 +1,103 @@
+12-09T15:34 12-10T14:37 C-- 06343b7d 42445 0 445 Exec - Godel
+12-09T18:07 12-10T00:16 C--Use a525053b 4432 0 5 Deck - Doubled Constant Impact
+12-10T00:22 12-10T00:44 C--Use cb294a39 11450 0 3 Deck - Dubinin's Bound
+12-10T00:28 12-10T00:36 C--Use 12f51833 4162 0 1 Board - Findings PCA Map
+12-10T00:46 12-10T00:56 C--Use 7c642c0c 3199 0 14 Bifurcation - Add Our Work Notes
+12-10T01:13 12-10T01:16 C--Use ea8e6081 1899 0 11 Bifurcation - Show Theorem K Line
+12-10T01:22 12-10T02:04 C--Use 3457c92b 9057 0 1 Video - Lehmer Conjecture (PBS style)
+12-10T01:26 12-10T02:07 C--Use 1722ab23 24093 0 1 Deck - Remake Dubinin (watchable)
+12-10T01:33 12-10T01:34 C--Use 012d2a5c 1127 0 2 Conj A - counterexample hunt + literature
+12-10T01:33 12-10T01:34 C--Use 9338c81b 1084 0 3 Conj A - general n attack
+12-10T01:34 12-10T01:48 C--Use bf68b951 1926 0 54 Boyd - Smyth reduction, many-roots-out case
+12-10T01:34 12-10T01:50 C--Use 623ab5ea 1340 0 24 Boyd - push He's 0.3466 toward 0.4218
+12-10T01:34 12-10T07:14 C--Use f2839046 2888 0 183 Boyd - verify for small degrees + literature
+12-10T06:01 12-10T06:15 C-- 05a31932 1552 0 33 Boyd - Conjecture S, two roots inside
+12-10T06:01 12-10T06:23 C-- 978a3ecb 1802 0 47 Boyd - graded Smyth inequality (Conj S)
+12-10T06:43 12-10T07:23 C--Use 168946d8 1710 0 109 Boyd - referee tonight's proofs
+12-10T06:43 12-10T10:01 C--Use 87bebe52 3439 0 181 Boyd - reciprocal side (roots on circle)
+12-10T06:43 12-10T12:47 C-- a0fd4d08 4011 0 225 Boyd - make Theorem F effective
+12-10T06:44 12-10T07:37 C--Use 2abad08b 16447 0 211 Deck - Boyd progress
+12-10T06:44 12-10T07:45 C--Use 63884bb5 4370 0 369 Board - add Boyd progress to all frames
+12-10T10:09 12-10T10:14 C--Use 44549392 3361 0 36 Board - rebuild 'How it fits' map
+12-10T10:09 12-10T10:15 C--Use 2d138f31 2554 0 178 Board - update Timeline frame
+12-10T10:10 12-10T10:13 C--Use 542b192c 1637 0 42 Boyd - organise everything so far
+12-10T10:15 12-10T10:43 C--Use 4e542481 4354 0 71 Fable - what makes great maths videos
+12-10T10:16 12-10T17:03 C--Use 992cd870 9199 0 17 Board - PCA map: add areas
+12-10T10:23 12-10T11:02 C--Use a71fc000 2032 0 31 Explain - palindromic record (in chat)
+12-10T10:30 12-10T10:36 C--Use 895861ce 3429 0 3 Explainers - add our other videos
+12-10T10:35 12-10T10:40 C--Use d147507d 4555 0 7 Artifact - Links (voice test first)
+12-10T10:44 12-10T11:37 C--Use 1a39c8cd 7911 0 6 Voice test - hard maths lines
+12-10T13:48 12-10T14:07 C-- 0aa63c49 1767 0 1 
+12-10T13:48 12-10T14:07 C-- 209e2426 1769 0 1 Senior ------
+12-10T13:48 12-10T20:24 C-- f016481b 1875 0 2 Senior ------ (fork)
+12-10T13:48 12-12T05:16 C-- ceace7e0 5099 8 13 Senior godel (fork)
+12-10T13:48 12-12T05:54 C-- 870dd899 7122 12 249 Senior godel
+12-10T13:48 12-12T07:28 C-- 735faed7 5353 0 6 Senior ------ (fork 2)
+12-10T13:48 12-12T12:28 C-- 0ba5bceb 17552 1 259 Senior godel
+12-10T13:48 12-12T14:43 C-- 0788b2f7 20735 0 651 Senior ------ (fork)
+12-10T14:02 12-10T14:37 C--Use 82e08e36 2733 0 2 Voice - mathematics TTS
+12-11T13:18 12-12T17:16 C-- ea4a90d9 10404 0 1 Sleep research
+12-11T14:28 12-12T11:52 C-- dc2cd039 2120 0 1 --- Voice
+12-11T17:09 12-11T18:44 C-- ad1fbcab 11813 0 2 board - youtube1
+12-11T17:09 12-11T18:44 C-- ed90576a 10414 0 2 Hostinger prices for adomasgaudi domains
+12-11T17:09 12-11T18:51 C-- 7271f21d 11689 0 2 profile - replicas1
+12-11T17:09 12-12T00:44 C-- 00458698 19884 0 3 quantum - pipeline1
+12-11T17:09 12-12T00:54 C-- 73a9d5da 10959 0 2 profile - pages1
+12-11T17:09 12-12T00:58 C-- afcaf2d7 20304 0 2 board - content1
+12-11T17:09 12-12T01:43 C-- 9a7a03d9 33126 0 3 Personal profile website
+12-11T19:42 12-11T19:57 C-- f3d6975e 28086 0 1 slides - cat1
+12-11T20:06 12-11T20:39 C-- ec8ebac4 32668 0 5 sleep - redraw1
+12-11T20:06 12-11T20:42 C-- 1ddea1db 78799 0 5 sleep - redraw3
+12-11T20:22 12-12T01:43 C-- 950fab7b 31379 0 2 youtube - history1
+12-11T20:47 12-11T21:07 C-- 49274577 2667 0 1 youtube - channels1
+12-11T21:18 12-11T21:53 C-- 373307cd 2299 0 1 youtube - history2
+12-11T21:37 12-12T00:03 C-- aa8f7d91 4281 0 1 youtube - consolidate1
+12-11T21:53 12-11T21:56 C-- 3567829b 4091 0 1 youtube - subs1
+12-11T21:53 12-12T00:04 C-- d9f6a672 4975 0 1 youtube - explorer1
+12-11T22:20 12-11T22:28 C-- d4cc62cf 4507 0 1 youtube - timeline1
+12-11T22:29 12-12T00:18 C-- 62ac2f20 3598 0 1 youtube - split1
+12-11T23:53 12-12T01:01 C-- 521c3c3d 6829 0 1 instagram - download1
+12-12T00:17 12-12T00:27 C-- 6e681be8 2439 0 1 youtube - verify1
+12-12T00:18 12-12T00:28 C-- 94bb0809 3558 0 2 youtube - anomalies1
+12-12T01:20 12-12T13:07 C-- e821d2cd 5127 0 1 Gut–brain–sleep mathematical model
+12-12T05:13 12-12T05:49 C--Use 4adb9c71 2213 2 176 Boyd: reciprocal side with Theorems J and K
+12-12T05:13 12-12T07:05 C--Use 855b3f0d 2021 0 227 Boyd: referee Theorem F(2) certificates
+12-12T05:13 12-12T13:55 C--Use ae3e27ea 8688 21 1017 btw: Lemma naming question
+12-12T05:13 12-12T17:39 C--Use 6c93cea2 14708 27 1405 btw: What's that?
+12-12T05:13 12-13T06:47 C--Use 8125a0c8 14382 27 1394 AINEURO - general
+12-12T05:13 12-13T08:53 C--Use 454a3a68 34831 73 5112 Boyd: Master
+12-12T05:47 12-12T07:06 C--Use 4297244f 1640 0 145 Boyd: rigorous search for degrees 14–21
+12-12T05:57 12-12T06:18 C--Use e16c858e 6083 0 57 Boyd: check cited literature first-hand
+12-12T05:57 12-12T06:48 C--Use be5d1913 2188 3 198 Boyd: referee the reciprocal closure
+12-12T06:16 12-12T07:08 C--Use 56284117 12023 0 97 Project history maps: by time and by logic
+12-12T06:18 12-12T11:06 C--Use 2af2950d 4766 1 399 Wedge idea 3: fresh lenses, idea triage
+12-12T06:18 12-12T12:17 C--Use 195a25cd 6462 0 1001 Wedge idea 2: trade-off (T) and conjecture (S1)
+12-12T06:18 12-12T12:28 C--Use 05cea069 5914 0 696 Wedge idea 1: linear range via Schur parameters
+12-12T06:33 12-12T06:35 C--Use 53e75c16 969 0 11 Triage the old 'Needs you' list
+12-12T06:33 12-12T06:47 C--Use 4684d3a7 2704 0 72 Minimalist remakes of the 'How it fits' map
+12-12T06:39 12-12T06:54 C--Use bd5377df 2075 11 41 Survey of recent AI-assisted proofs and claims
+12-12T06:51 12-12T07:06 C--Use 9028f81c 3409 0 46 Findings rubric remake: 5 minimalist mockups
+12-12T06:58 12-12T07:00 C--Use d9bd4f86 1659 0 40 Refresh the Boyd budget tracker
+12-12T07:13 12-12T09:08 C-- 14f4df92 6519 1 2 Lehmer's conjecture playground in Bifurcation artifact
+12-12T07:19 12-12T10:10 C-- ee61b2a8 17139 8 12 Remake Lehmer video in roots style + revise rubric visuals
+12-12T07:21 12-12T10:42 C-- 35569592 52355 10 46 Video on explainer-quality research + hook analytics
+12-12T07:21 12-12T10:52 C-- 41a5c413 58422 13 44 Explainer research video: angle H, voices
+12-12T07:35 12-12T09:37 C-- c0ea065e 9531 0 66 Make 'History by time' frame vertical
+12-12T10:14 12-12T12:51 C-- ccd48a99 8965 0 185 Mockups: Boyd k × degree table across time since 8 Dec
+12-12T10:20 12-12T10:34 C-- d42b77ba 3633 0 9 Move all 393 findings into Surprise × proof B; archive Findings
+12-12T10:41 12-12T10:51 C-- 7a980e9a 1947 0 1 Voice - New Models Try-out
+12-12T11:02 12-12T13:01 C-- 0af48c7c 3787 0 1 Voice - Non-Kokoro Models
+12-12T11:58 12-12T12:56 C-- cc28a744 6319 0 96 Decomplect Neighbours + Derivation into problem-map style
+12-12T12:54 12-12T13:06 C-- 3d95b24d 1024 0 1 Voice - Non-Kokoro Models
+12-12T17:16 12-12T17:22 C-- 607e366f 879 0 1 Verified group-theoretic models of neural codes (Lean)
+12-12T17:17 12-12T17:20 C-- 5e9c69e2 946 0 1 Structure-preserving neural computation models
+12-12T17:22 12-13T06:57 C-- e86a335d 5501 1 219 Neural computation and representation theory
+12-12T17:34 12-12T19:35 C-- 398073fb 2719 0 93 Verified mathematical neuroscience
+12-12T17:34 12-13T06:47 C-- f2f8f144 2101 0 132 Verified neuroscience via Boyd toolchain
+12-12T17:52 12-12T18:05 C--Use 72ef0e11 1063 0 51 Boyd wedge idea 3: quantitative arithmetic equidistribution
+12-12T17:52 12-12T18:08 C--Use 3e2ef780 1259 0 66 Boyd wedge idea 1: OPUC / Verblunsky coupling
+12-12T17:52 12-12T18:11 C--Use b3718889 1155 0 88 Boyd wedge idea 2: Nevanlinna–Pick pull-back principle
+12-12T17:52 12-12T18:15 C--Use 84dd0027 1764 0 244 Boyd wedge idea 4: structured trace-problem keys
+12-12T17:53 12-12T18:05 C--Use 4effd3fd 1028 0 59 Boyd wedge idea 5: Beurling–Selberg auxiliary functions
+12-12T17:53 12-12T18:52 C--Use 30f4c5f1 1456 0 192 Boyd wedge idea 7: Coulomb-gas large deviations
+12-12T17:53 12-12T19:06 C--Use 7caab637 1881 0 233 Boyd wedge idea 6: stability theory and entropy

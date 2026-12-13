@@ -1,0 +1,48 @@
+{
+ "00-overview": {
+  "voice": "Teddy (Phonon 31M)",
+  "wer": 0.042,
+  "missed": []
+ },
+ "06-equi": {
+  "voice": "Delia (Phonon 31M)",
+  "wer": 0.054,
+  "missed": []
+ },
+ "03-confinement": {
+  "voice": "UK_George (Ming-3.0-tts 0.5B)",
+  "wer": 0.029,
+  "missed": []
+ },
+ "04-k5": {
+  "voice": "UK_Charlotte (Ming-3.0-tts 0.5B)",
+  "wer": 0.046,
+  "missed": []
+ },
+ "05-search": {
+  "voice": "Ryan (Qwen3-TTS 1.7B)",
+  "wer": 0.028,
+  "missed": []
+ },
+ "07-gas": {
+  "voice": "Aiden (Qwen3-TTS 1.7B)",
+  "wer": 0.024,
+  "missed": []
+ },
+ "01-gap-pattern": {
+  "voice": "Designed presenter (Ming-3.0-tts 0.5B)",
+  "wer": 0.037,
+  "missed": [
+   {
+    "slide": 3,
+    "term": "Schur",
+    "score": 0.8
+   }
+  ]
+ },
+ "02-opuc-pick-keys": {
+  "voice": "US_Emma (Ming-3.0-tts 0.5B)",
+  "wer": 0.036,
+  "missed": []
+ }
+}

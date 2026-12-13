@@ -1,0 +1,4 @@
+26 n 3 sig -1 PROVED {'ncell': 176656, 'nroots': 168} 188s
+27 n 3 sig -1 PROVED {'ncell': 155272, 'nroots': 156} 136s
+proved 28 failed 0 of 28
+k 3 degrees 31..31 certs used 28 of 28 (Arb-proved only) [f7 adaptive x-cells nx=160 maxdepth=8, splits 126, B&B calls 476, boxes 9788] : PROOF OK  3s

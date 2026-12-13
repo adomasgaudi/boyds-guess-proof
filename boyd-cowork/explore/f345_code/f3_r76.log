@@ -1,0 +1,3 @@
+  150 chunks, 0 already proved (cache)
+  B&B calls 60, boxes 303010  (INCOMPLETE: time limit, rerun to resume)
+k 5 degrees 76..77 certs used 50 of 50 (ALL, incl. unproved) [f3 nx=480 ns=1, schur_rig3 fixed] : NOT proved  486s

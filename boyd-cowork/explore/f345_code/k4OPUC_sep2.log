@@ -1,0 +1,3 @@
+[    7s] d 41 sig -1 xf 1.00 | radius-only inside 0.98285 | exact 0.98286
+[   41s]     integrality n=5..12: 0.97774 at S=(0, 0, 0, -7, 0, 0, 0, -11) (I_n=[ -0.      0.     -0.     -6.696  -0.      0.     -0.    -11.255]) LPs 27
+[   48s] d 100 sig -1 xf 1.00 | radius-only inside 0.96048 | exact 0.96048

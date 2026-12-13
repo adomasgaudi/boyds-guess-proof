@@ -1,0 +1,75 @@
+{
+ "id": "03-confinement",
+ "voice": "UK_George (Ming-3.0-tts 0.5B)",
+ "wer": 0.029,
+ "missed": [],
+ "slides": [
+  {
+   "slide": 1,
+   "wer": 0.029,
+   "terms": {},
+   "asr": "This line proved something. For k=4, inside root confinement moved the proved border from degree 49 down to 44. It is AI only and unrefereed, but checked in interval arithmetic."
+  },
+  {
+   "slide": 2,
+   "wer": 0.0,
+   "terms": {
+    "Mahler": {
+     "ok": true,
+     "score": 1.0
+    }
+   },
+   "asr": "The old certificate knew almost nothing about the four inside roots, only that their depths are positive and add up to x, the log of the Mahler measure. In the worst case, they sit right against the unit circle, under the peaks of the certificate's weight function."
+  },
+  {
+   "slide": 3,
+   "wer": 0.091,
+   "terms": {
+    "Verblunsky": {
+     "ok": true,
+     "score": 1.0
+    },
+    "Schur": {
+     "ok": true,
+     "score": 1.0
+    },
+    "Blaschke": {
+     "ok": true,
+     "score": 0.88
+    },
+    "Cohn": {
+     "ok": true,
+     "score": 1.0
+    },
+    "Lemma": {
+     "ok": true,
+     "score": 1.0
+    }
+   },
+   "asr": "At m = k, the inside part is a degree-four Bluschka product fixed by x, three Verblonsky parameters and a sine. Lemma A runs a sure-cone test in ball arithmetic over a box of those numbers and proves that all four roots lie in a thin ring. Lemma B, a maximum principle on the ring, means the certificate only has to be good there."
+  },
+  {
+   "slide": 4,
+   "wer": 0.0,
+   "terms": {},
+   "asr": "Results, degrees 46 to 48 passed without the lemma thanks to new per degree certificates. Confinement carries 45 and 44. A probe at 41 was stopped before it gave a verdict."
+  },
+  {
+   "slide": 5,
+   "wer": 0.037,
+   "terms": {
+    "Schur": {
+     "ok": true,
+     "score": 1.0
+    }
+   },
+   "asr": "The gain is only about 0.01 in floating point. One ring has to hold across a whole box where the root spread from depth 0.023 to 0.166. The angles carry no information and the sure remainder which comes from box corners is untouched."
+  },
+  {
+   "slide": 6,
+   "wer": 0.0,
+   "terms": {},
+   "asr": "The plan, first, probe and verify degrees 43 down to 41, about one CPU hour each. 41 sits at 0.9976 in floats, against a pass line near 0.999, so it should pass, but that line comes from only two calibration points. Second, a finer ladder of rings, worth up to 0.003. Third, merge confinement into the coupled bound."
+  }
+ ]
+}

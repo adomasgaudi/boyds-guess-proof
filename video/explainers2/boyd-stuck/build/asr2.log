@@ -1,0 +1,4 @@
+01-gap-pattern WER 0.054 missed [(3, 'Schur'), (3, 'Turán')]
+02-opuc-pick-keys WER 0.039 missed [(2, 'Schur')]
+03-confinement WER 0.032 missed [(3, 'Schur')]
+05-search WER 0.028 missed [(2, 'Toeplitz')]

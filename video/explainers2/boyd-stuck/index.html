@@ -1,0 +1,39 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Boyd's guess: where we are stuck (narrated)</title><style>
+body{margin:0;font:16px/1.5 system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;color:#111;background:#fff}
+main{max-width:1180px;margin:0 auto;padding:40px 24px 64px} h1{font-weight:600;font-size:34px;margin:0 0 6px}
+.rule{width:64px;height:4px;background:#2563eb;margin:10px 0 18px} p{color:#444;max-width:78ch}
+table{border-collapse:collapse;width:100%;margin-top:22px;font-size:15px} th,td{text-align:left;padding:10px 10px;border-bottom:1px solid #e5e7eb;vertical-align:top}
+th{color:#6b7280;font-weight:600;font-size:13px;text-transform:uppercase;letter-spacing:.04em} a{color:#2563eb;text-decoration:none} a:hover{text-decoration:underline}
+.src{color:#6b7280;font-size:13px} code{font-size:13px} .scroll{overflow-x:auto}
+</style></head><body><main>
+<h1>Boyd's guess: where the AI-only attack is stuck</h1><div class="rule"></div>
+<p>Narrated slide presentations of the seven explainers in <code>boyd-cowork/explore/f345_code/explain/</code>, plus an overview. Each deck is one self-contained HTML file (diagrams and audio inside): press Play and it advances by itself; arrow keys move between slides, <b>c</b> shows captions. Every presentation uses a different voice from the shortlist, so they can be compared. All research content is AI-only and unrefereed; [P] proved (unrefereed), [N] floating point, [C] conjecture.</p>
+<div class="scroll"><table><thead><tr><th>Presentation</th><th>Voice</th><th>Length</th><th>Slides</th><th>Files</th><th>Whisper WER</th><th>Terms not heard</th></tr></thead><tbody>
+<tr><td><a href="decks/00-overview.html"><b>Boyd&#x27;s guess: what is proved, what is open</b></a><div class="src">all seven explainers in boyd-cowork/explore/f345_code/explain/</div></td>
+<td>Teddy (Phonon 31M)<div class="src">tempo × 1.05</div></td><td>1:45</td><td>5</td>
+<td><a href="decks/00-overview.html">deck</a> · <a href="video/00-overview.mp4">MP4</a> · <a href="scripts/00-overview.json">script</a></td>
+<td>4.2 %</td><td>none</td></tr><tr><td><a href="decks/01-gap-pattern.html"><b>Gap pattern: why the gaps sit where they do</b></a><div class="src">boyd-cowork/explore/f345_code/explain/GAP-PATTERN.md</div></td>
+<td>Designed presenter (Ming-3.0-tts 0.5B)<div class="src">tempo × 0.92</div></td><td>2:03</td><td>6</td>
+<td><a href="decks/01-gap-pattern.html">deck</a> · <a href="video/01-gap-pattern.mp4">MP4</a> · <a href="scripts/01-gap-pattern.json">script</a></td>
+<td>3.7 %</td><td>Schur (slide 3)</td></tr><tr><td><a href="decks/02-opuc-pick-keys.html"><b>OPUC + PICK + KEYS: coupling for k = 4</b></a><div class="src">boyd-cowork/explore/f345_code/explain/OPUC-PICK-KEYS.md</div></td>
+<td>US_Emma (Ming-3.0-tts 0.5B)<div class="src">tempo × 1.07</div></td><td>2:02</td><td>6</td>
+<td><a href="decks/02-opuc-pick-keys.html">deck</a> · <a href="video/02-opuc-pick-keys.mp4">MP4</a> · <a href="scripts/02-opuc-pick-keys.json">script</a></td>
+<td>3.6 %</td><td>none</td></tr><tr><td><a href="decks/03-confinement.html"><b>Confinement: k = 4 from 49 down to 44</b></a><div class="src">boyd-cowork/explore/f345_code/explain/CONFINEMENT.md</div></td>
+<td>UK_George (Ming-3.0-tts 0.5B)<div class="src">tempo × 1.08</div></td><td>1:54</td><td>6</td>
+<td><a href="decks/03-confinement.html">deck</a> · <a href="video/03-confinement.mp4">MP4</a> · <a href="scripts/03-confinement.json">script</a></td>
+<td>2.9 %</td><td>none</td></tr><tr><td><a href="decks/04-k5.html"><b>k = 5: proved from 75, open from 32 to 74</b></a><div class="src">boyd-cowork/explore/f345_code/explain/K5.md</div></td>
+<td>UK_Charlotte (Ming-3.0-tts 0.5B)<div class="src">tempo × 1.06</div></td><td>1:41</td><td>5</td>
+<td><a href="decks/04-k5.html">deck</a> · <a href="video/04-k5.mp4">MP4</a> · <a href="scripts/04-k5.json">script</a></td>
+<td>4.6 %</td><td>none</td></tr><tr><td><a href="decks/05-search.html"><b>Exact search: proved to 31, then a wall</b></a><div class="src">boyd-cowork/explore/f345_code/explain/SEARCH.md</div></td>
+<td>Ryan (Qwen3-TTS 1.7B)<div class="src">tempo × 1.07</div></td><td>1:52</td><td>6</td>
+<td><a href="decks/05-search.html">deck</a> · <a href="video/05-search.mp4">MP4</a> · <a href="scripts/05-search.json">script</a></td>
+<td>2.8 %</td><td>none</td></tr><tr><td><a href="decks/06-equi.html"><b>Equidistribution: a dead end for k = 4</b></a><div class="src">boyd-cowork/explore/f345_code/explain/EQUI.md</div></td>
+<td>Delia (Phonon 31M)<div class="src">tempo × 1.0</div></td><td>1:34</td><td>5</td>
+<td><a href="decks/06-equi.html">deck</a> · <a href="video/06-equi.mp4">MP4</a> · <a href="scripts/06-equi.json">script</a></td>
+<td>5.4 %</td><td>none</td></tr><tr><td><a href="decks/07-gas.html"><b>Log-gas: what the worst case looks like</b></a><div class="src">boyd-cowork/explore/f345_code/explain/GAS.md</div></td>
+<td>Aiden (Qwen3-TTS 1.7B)<div class="src">tempo × 1.12</div></td><td>1:42</td><td>6</td>
+<td><a href="decks/07-gas.html">deck</a> · <a href="video/07-gas.mp4">MP4</a> · <a href="scripts/07-gas.json">script</a></td>
+<td>2.4 %</td><td>none</td></tr></tbody></table></div>
+<p style="margin-top:28px;font-size:14px">Name check: each slide was transcribed by whisper.cpp <code>small.en</code> (no prompt) and compared with the script; WER is approximate (number formatting and hyphenation count as errors). Names were respelled for the voices where needed (<code>tools/lexicon.json</code>). Details per slide: <code>check/&lt;id&gt;.json</code>. Rebuild: <code>python tools/prep.py</code> → <code>tools/gen_phonon.py</code> / <code>tools/run_gpu.sh</code> → <code>tools/post.py</code> → <code>tools/asr_check.py</code> → <code>tools/deck.py</code> → <code>node tools/render.mjs</code> → <code>tools/index.py</code>.</p>
+</main></body></html>

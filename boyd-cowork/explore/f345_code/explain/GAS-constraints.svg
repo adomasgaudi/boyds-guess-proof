@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500">
+<rect width="100%" height="100%" fill="white"/>
+<text x="450.0" y="30.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" fill="#111" text-anchor="middle" font-weight="600">Drop of the m = 4 term at d = 41 (zero remainder), per arithmetic constraint  [AI-only, unrefereed]</text>
+<line x1="330.0" y1="70" x2="330.0" y2="400" stroke="#e5e7eb"/>
+<text x="330.0" y="420.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#4b5563" text-anchor="middle" font-weight="normal">0</text>
+<line x1="396.2" y1="70" x2="396.2" y2="400" stroke="#e5e7eb"/>
+<text x="396.2" y="420.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#4b5563" text-anchor="middle" font-weight="normal">0.005</text>
+<line x1="462.5" y1="70" x2="462.5" y2="400" stroke="#e5e7eb"/>
+<text x="462.5" y="420.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#4b5563" text-anchor="middle" font-weight="normal">0.01</text>
+<line x1="595.0" y1="70" x2="595.0" y2="400" stroke="#e5e7eb"/>
+<text x="595.0" y="420.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#4b5563" text-anchor="middle" font-weight="normal">0.02</text>
+<line x1="727.5" y1="70" x2="727.5" y2="400" stroke="#e5e7eb"/>
+<text x="727.5" y="420.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#4b5563" text-anchor="middle" font-weight="normal">0.03</text>
+<line x1="860.0" y1="70" x2="860.0" y2="400" stroke="#e5e7eb"/>
+<text x="860.0" y="420.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#4b5563" text-anchor="middle" font-weight="normal">0.04</text>
+<text x="595.0" y="442.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#374151" text-anchor="middle" font-weight="normal">drop of (2 m sinh x + B_4)/m, i.e. Delta B_4 / 4</text>
+<line x1="379.0" y1="62" x2="379.0" y2="400" stroke="#dc2626" stroke-width="2" stroke-dasharray="6,4"/>
+<text x="385.0" y="64.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#dc2626" text-anchor="start" font-weight="normal">needed: 0.9967 -> 0.993  (0.0037)</text>
+<line x1="458.5" y1="62" x2="458.5" y2="400" stroke="#dc2626" stroke-width="1" stroke-dasharray="2,3"/>
+<text x="464.5" y="80.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#dc2626" text-anchor="start" font-weight="normal">+ rationalisation loss 0.006</text>
+<text x="320.0" y="104.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#111" text-anchor="end" font-weight="normal">Rotated self-resultants E_2, E_4 >= 0</text>
+<text x="320.0" y="119.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="10" fill="#6b7280" text-anchor="end" font-weight="normal">P lemma, N upper bound</text>
+<rect x="330.0" y="92" width="33.1" height="16" fill="#2563eb"/>
+<text x="368.1" y="105.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#111" text-anchor="start" font-weight="normal"><= 0.0025</text>
+<text x="320.0" y="154.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#111" text-anchor="end" font-weight="normal">Inner roots as points, |P(0)| = 1</text>
+<text x="320.0" y="169.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="10" fill="#6b7280" text-anchor="end" font-weight="normal">N; overlaps confinement</text>
+<rect x="330.0" y="142" width="18.6" height="16" fill="#2563eb"/>
+<text x="353.6" y="155.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#111" text-anchor="start" font-weight="normal">0.0014</text>
+<text x="320.0" y="204.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#111" text-anchor="end" font-weight="normal">Unit charges, certified by B&B (450 s)</text>
+<text x="320.0" y="219.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="10" fill="#6b7280" text-anchor="end" font-weight="normal">P invisible to 1-body certs</text>
+<rect x="330.0" y="192" width="450.5" height="16" fill="none" stroke="#9ca3af" stroke-dasharray="4,3"/>
+<text x="776.5" y="222.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="10" fill="#6b7280" text-anchor="end" font-weight="normal">open window, only by enumeration (LP 0.8667 vs best integer point 0.731)</text>
+<rect x="330.0" y="192" width="6.6" height="16" fill="#2563eb"/>
+<text x="341.6" y="205.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#111" text-anchor="start" font-weight="normal">0.0005</text>
+<text x="320.0" y="254.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#111" text-anchor="end" font-weight="normal">Adapted integer keys (LLL, deg <= 40)</text>
+<text x="320.0" y="269.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="10" fill="#6b7280" text-anchor="end" font-weight="normal">N: none violated</text>
+<rect x="330.0" y="242" width="1.5" height="16" fill="#9ca3af"/>
+<text x="336.5" y="255.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#111" text-anchor="start" font-weight="normal">0.0000</text>
+<text x="320.0" y="304.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#111" text-anchor="end" font-weight="normal">p-adic / congruences / Newton polygon</text>
+<text x="320.0" y="319.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="10" fill="#6b7280" text-anchor="end" font-weight="normal">P: binding pattern r_q = 1 passes</text>
+<rect x="330.0" y="292" width="1.5" height="16" fill="#9ca3af"/>
+<text x="336.5" y="305.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#111" text-anchor="start" font-weight="normal">0.0000</text>
+<text x="320.0" y="354.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#111" text-anchor="end" font-weight="normal">Power sums / Hankel / Toeplitz</text>
+<text x="320.0" y="369.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="10" fill="#6b7280" text-anchor="end" font-weight="normal">P sketch</text>
+<rect x="330.0" y="342" width="1.5" height="16" fill="#9ca3af"/>
+<text x="336.5" y="355.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#111" text-anchor="start" font-weight="normal">0.0000</text>
+<text x="450.0" y="480.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal">Even the sum of the three nonzero bars (<= 0.0044, overlaps not removed) does not clear the needed drop plus the 0.006 rounding loss.</text>
+</svg>

@@ -1,0 +1,1 @@
+A useful input must detect near-invariance under a quarter turn, spare true pullbacks, and have a budget that does not grow like D log D. The cheapest real test is one convex constraint, combining the discriminant and the rotated resultants worth perhaps one to two and a half thousandths. None of these reaches degree 41 on its own.

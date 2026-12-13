@@ -1,0 +1,162 @@
+[
+ {
+  "id": "05-search",
+  "slide": 1,
+  "chunk": 1,
+  "voice": "ryan",
+  "text": "The exact search proves Boyd's bound for every degree up to thirty-one, for every k at once. Degree thirty-two was about ninety percent done when it was stopped.",
+  "out": "C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\video\\explainers2\\boyd-stuck\\build\\raw\\05-search\\s01c1.wav"
+ },
+ {
+  "id": "05-search",
+  "slide": 2,
+  "chunk": 1,
+  "voice": "ryan",
+  "text": "It lists every monic integer polynomial whose roots all lie in the disc of Boyd's radius. Coefficients are chosen one at a time. A prefix is cut when a Toeplitz matrix of its power sums cannot be positive, checked in exact integers.",
+  "out": "C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\video\\explainers2\\boyd-stuck\\build\\raw\\05-search\\s02c1.wav"
+ },
+ {
+  "id": "05-search",
+  "slide": 2,
+  "chunk": 2,
+  "voice": "ryan",
+  "text": "Every survivor is factored, and must be a cyclotomic product or a member of Boyd's family.",
+  "out": "C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\video\\explainers2\\boyd-stuck\\build\\raw\\05-search\\s02c2.wav"
+ },
+ {
+  "id": "05-search",
+  "slide": 3,
+  "chunk": 1,
+  "voice": "ryan",
+  "text": "The cost grows by about one point six two per degree: three and a half billion nodes at degree thirty-one. Extrapolated, degree forty takes about three weeks of core time, forty-three about three months, and seventy-four is impossible.",
+  "out": "C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\video\\explainers2\\boyd-stuck\\build\\raw\\05-search\\s03c1.wav"
+ },
+ {
+  "id": "05-search",
+  "slide": 4,
+  "chunk": 1,
+  "voice": "ryan",
+  "text": "Why? The tree is not paying for the answers, which grow only about one point three per degree. It pays for prefixes that look feasible but have no completion.",
+  "out": "C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\video\\explainers2\\boyd-stuck\\build\\raw\\05-search\\s04c1.wav"
+ },
+ {
+  "id": "05-search",
+  "slide": 4,
+  "chunk": 2,
+  "voice": "ryan",
+  "text": "Boyd's disc is barely larger than the unit disc, so prefixes near cyclotomic products pass every test, and the contradiction appears only near full depth. This is an explanation, not a proof of the rate.",
+  "out": "C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\video\\explainers2\\boyd-stuck\\build\\raw\\05-search\\s04c2.wav"
+ },
+ {
+  "id": "05-search",
+  "slide": 5,
+  "chunk": 1,
+  "voice": "ryan",
+  "text": "Searching only for k equals four or five does not help. The pruning sees only moments, and moving a root across the unit circle changes no prefix test.",
+  "out": "C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\video\\explainers2\\boyd-stuck\\build\\raw\\05-search\\s05c1.wav"
+ },
+ {
+  "id": "05-search",
+  "slide": 6,
+  "chunk": 1,
+  "voice": "ryan",
+  "text": "The plan. First, prune with arithmetic: resultant conditions, and the measure window of Smith, in the style of Ran and Woo. That might lower the growth factor to about one point three, which is still exponential.",
+  "out": "C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\video\\explainers2\\boyd-stuck\\build\\raw\\05-search\\s06c1.wav"
+ },
+ {
+  "id": "05-search",
+  "slide": 6,
+  "chunk": 2,
+  "voice": "ryan",
+  "text": "Second, enumerate the asymmetric part of P instead of P itself. With plain C P U alone, k equals four would take about six core-months, and k equals five stays out of reach.",
+  "out": "C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\video\\explainers2\\boyd-stuck\\build\\raw\\05-search\\s06c2.wav"
+ },
+ {
+  "id": "07-gas",
+  "slide": 1,
+  "chunk": 1,
+  "voice": "aiden",
+  "text": "This line asked: does the worst case of the certificate L P break some arithmetic property of real integer polynomials? If so, imposing that property would lower the bound.",
+  "out": "C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\video\\explainers2\\boyd-stuck\\build\\raw\\07-gas\\s01c1.wav"
+ },
+ {
+  "id": "07-gas",
+  "slide": 2,
+  "chunk": 1,
+  "voice": "aiden",
+  "text": "With zero remainder, the m equals four value at the top is one point zero zero eight at degree thirty-two, and zero point nine nine seven at forty-one.",
+  "out": "C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\video\\explainers2\\boyd-stuck\\build\\raw\\07-gas\\s02c1.wav"
+ },
+ {
+  "id": "07-gas",
+  "slide": 2,
+  "chunk": 2,
+  "voice": "aiden",
+  "text": "It must drop below zero point nine nine three, and in practice by about one percent once rounding is counted.",
+  "out": "C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\video\\explainers2\\boyd-stuck\\build\\raw\\07-gas\\s02c2.wav"
+ },
+ {
+  "id": "07-gas",
+  "slide": 3,
+  "chunk": 1,
+  "voice": "aiden",
+  "text": "The worst fake polynomial puts its outer mass on twenty-three points. Rotating by a quarter turn maps them almost onto each other; under z to the fourth they merge into about twelve.",
+  "out": "C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\video\\explainers2\\boyd-stuck\\build\\raw\\07-gas\\s03c1.wav"
+ },
+ {
+  "id": "07-gas",
+  "slide": 3,
+  "chunk": 2,
+  "voice": "aiden",
+  "text": "So the worst case is a k equals one configuration, pulled back by z to the fourth, exactly like Boyd's own extremal polynomial.",
+  "out": "C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\video\\explainers2\\boyd-stuck\\build\\raw\\07-gas\\s03c2.wav"
+ },
+ {
+  "id": "07-gas",
+  "slide": 4,
+  "chunk": 1,
+  "voice": "aiden",
+  "text": "Each arithmetic constraint buys little. Unit charges: at most five ten-thousandths. Inner roots as genuine points: one point four thousandths. Keys found by L L L, pee-adic congruences, and Hankel minors: nothing. Rotated self-resultants: at most two and a half thousandths.",
+  "out": "C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\video\\explainers2\\boyd-stuck\\build\\raw\\07-gas\\s04c1.wav"
+ },
+ {
+  "id": "07-gas",
+  "slide": 4,
+  "chunk": 2,
+  "voice": "aiden",
+  "text": "All in floating point.",
+  "out": "C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\video\\explainers2\\boyd-stuck\\build\\raw\\07-gas\\s04c2.wav"
+ },
+ {
+  "id": "07-gas",
+  "slide": 5,
+  "chunk": 1,
+  "voice": "aiden",
+  "text": "Why? A one-body constraint, a sum over roots of one function, cannot see how many roots share a site.",
+  "out": "C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\video\\explainers2\\boyd-stuck\\build\\raw\\07-gas\\s05c1.wav"
+ },
+ {
+  "id": "07-gas",
+  "slide": 5,
+  "chunk": 2,
+  "voice": "aiden",
+  "text": "Two-body constraints can, but their energy budget is of the same order as the cost of splitting each site into a few roots, slightly off symmetry.",
+  "out": "C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\video\\explainers2\\boyd-stuck\\build\\raw\\07-gas\\s05c2.wav"
+ },
+ {
+  "id": "07-gas",
+  "slide": 6,
+  "chunk": 1,
+  "voice": "aiden",
+  "text": "A useful input must detect near-invariance under a quarter turn, spare true pull-backs, and have a budget that does not grow like d log d.",
+  "out": "C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\video\\explainers2\\boyd-stuck\\build\\raw\\07-gas\\s06c1.wav"
+ },
+ {
+  "id": "07-gas",
+  "slide": 6,
+  "chunk": 2,
+  "voice": "aiden",
+  "text": "The cheapest real test is one convex constraint combining the discriminant and the rotated resultants, worth perhaps one to two and a half thousandths. None of these reaches degree forty-one on its own.",
+  "out": "C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\video\\explainers2\\boyd-stuck\\build\\raw\\07-gas\\s06c2.wav"
+ }
+]

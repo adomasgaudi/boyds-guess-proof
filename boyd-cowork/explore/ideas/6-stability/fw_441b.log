@@ -1,0 +1,2 @@
+  slack 0.0040 outer 0: H = 0.895 (E_ii -8.32, E_io 24.32, outer-outer bound -15.10), value 0.86427, |b| [0.757 0.96  0.97  0.97 ]
+RESULT n 4 k 4 d 41 sig -1 slack 0.0040: LP 0.86670; feasible with Res(P,P*) at value >= 0.86270: True (best H 0.895) [30s]

@@ -1,0 +1,4 @@
+(n,k,d)=(5,5,60) Fekete with own best majorant: e_rel = -0.406 (true e = 0)
+   value >= 1.00 v* (B_n/n 0.1991, 2sinh x0 + B_n/n 0.9918):  E(v) in [0.376, 0.377]
+   value >= 0.95 v* (B_n/n 0.1891, 2sinh x0 + B_n/n 0.9818):  E(v) in [0.226, 0.238]
+   value >= 0.90 v* (B_n/n 0.1792, 2sinh x0 + B_n/n 0.9719):  E(v) in [0.142, 0.153]

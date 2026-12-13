@@ -1,0 +1,2 @@
+  slack 0.0000 outer 0: H = -0.641 (E_ii -8.32, E_io 25.05, outer-outer bound -17.42), value 0.86669, |b| [0.757 0.96  0.97  0.97 ]
+  slack 0.0000 outer 1: H = -0.349 (E_ii -8.15, E_io 25.32, outer-outer bound -17.50), value 0.86669, |b| [0.758 0.961 0.969 0.969]

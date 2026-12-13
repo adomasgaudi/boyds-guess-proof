@@ -1,0 +1,1 @@
+The exact search proves Boyd's bound for every degree up to 31, for every K at once. Degree 32 was about 90% done when it was stopped.

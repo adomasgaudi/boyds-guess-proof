@@ -1,0 +1,24 @@
+round 3: added 24, LP 0.91716  g4(x0) 0.99685  active 20  (16s)
+round 4: added 8, LP 0.91431  g4(x0) 0.99613  active 16  (20s)
+round 5: added 1, LP 0.91430  g4(x0) 0.99613  active 17  (25s)
+round 6: nothing violated
+honest value (nt=100000, 10 radii) 0.91466   g_4(rem=0) 0.99622   a 8.2623->8.2626  w0 8.2623->8.2624
+baseline d 36 sig -1 xf 1.0: B_4 0.94119 g4 1.00285
+round 3: added 14, LP 0.95954  g4(x0) 0.99491  active 14  (18s)
+round 4: added 1, LP 0.95952  g4(x0) 0.99490  active 14  (23s)
+round 5: added 4, LP 0.95949  g4(x0) 0.99489  active 14  (28s)
+round 6: nothing violated
+honest value (nt=100000, 10 radii) 0.95975   g_4(rem=0) 0.99496   a 8.0407->8.0411  w0 8.0407->8.0407
+baseline d 32 sig -1 xf 1.0: B_4 1.01258 g4 1.00817
+round 4: added 8, LP 0.82908  g4(x0) 0.98709  active 13  (41s)
+round 5: added 3, LP 0.82907  g4(x0) 0.98708  active 16  (51s)
+round 6: added 1, LP 0.82906  g4(x0) 0.98708  active 16  (62s)
+round 7: nothing violated
+honest value (nt=100000, 10 radii) 0.82934   g_4(rem=0) 0.98715   a 8.3972->8.3975  w0 8.3972->8.3972
+baseline d 41 sig 1 xf 1.0: B_4 0.86922 g4 0.99712
+round 3: added 6, LP 0.93432  g4(x0) 0.98080  active 15  (20s)
+round 4: added 1, LP 0.93431  g4(x0) 0.98080  active 15  (26s)
+round 5: added 2, LP 0.93430  g4(x0) 0.98079  active 17  (32s)
+round 6: nothing violated
+honest value (nt=100000, 10 radii) 0.93465   g_4(rem=0) 0.98088   a 8.0668->8.0672  w0 8.0668->8.0668
+baseline d 41 sig -1 xf 0.96: B_4 0.97968 g4 0.99214

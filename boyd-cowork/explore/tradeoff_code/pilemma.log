@@ -1,0 +1,73 @@
+M=1.38136 G_inf=2.0000 t=0.333 [[-1, -1, 0], [0, 0, 0], [1, 0, 0]]
+    lost degree 0; A at the maximum 0.250; bound >= B for every N in [4, 2000]; bound at N=41: 1.9901, at N=2000: 1.9998
+M=1.38136 G_inf=2.1673 t=0.400 [[-1, 0], [0, -1], [0, 0], [0, 0], [0, 0], [1, 0]]
+    lost degree 0; A at the maximum 0.121; bound >= B for every N in [6, 2000]; bound at N=41: 2.1602, at N=2000: 2.1672
+M=1.38136 G_inf=2.2207 t=0.417 [[-1, 0], [0, -1], [0, 0], [0, 0], [1, 0]]
+    lost degree 8; A at the maximum 0.159; bound >= B for every N in [6, 2000]; bound at N=41: 2.1274, at N=2000: 2.2188
+M=1.38136 G_inf=2.3247 t=0.444 [[-1, 0], [0, -1], [0, 0], [1, 0]]
+    lost degree 0; A at the maximum 0.234; bound >= B for every N in [4, 2000]; bound at N=41: 2.3104, at N=2000: 2.3245
+M=1.38136 G_inf=2.3247 t=0.445 [[-1, 0, 0], [0, 0, -1], [0, 0, 0], [1, 0, 0]]
+    lost degree 0; A at the maximum 0.469; bound >= B for every N in [7, 2000]; bound at N=41: 2.2899, at N=2000: 2.3243
+M=1.38136 G_inf=2.4253 t=0.467 [[-1, 0], [0, 0], [0, -1], [0, 0], [0, 0], [1, 0]]
+    lost degree 0; A at the maximum 0.154; bound >= B for every N in [6, 2000]; bound at N=41: 2.4134, at N=2000: 2.4251
+M=1.38136 G_inf=2.6180 t=0.500 [[-1, 0, 0], [0, -1, 0], [1, 0, 0]]
+    lost degree 0; A at the maximum 0.447; bound >= B for every N in [4, 2000]; bound at N=41: 2.5855, at N=2000: 2.6175
+M=1.38136 G_inf=2.8906 t=0.533 [[-1, 0], [0, 0], [0, 0], [0, -1], [0, 0], [1, 0]]
+    lost degree 2; A at the maximum 0.215; bound >= B for every N in [6, 2000]; bound at N=41: 2.8367, at N=2000: 2.8896
+M=1.38136 G_inf=3.1479 t=0.555 [[-1, 0, 0], [0, 0, 0], [0, 0, -1], [1, 0, 0]]
+    lost degree 0; A at the maximum 0.834; bound >= B for every N in [8, 2000]; bound at N=41: 3.0271, at N=2000: 3.1464
+M=1.38136 G_inf=3.1479 t=0.556 [[-1, 0], [0, 0], [0, -1], [1, 0]]
+    lost degree 0; A at the maximum 0.417; bound >= B for every N in [4, 2000]; bound at N=41: 3.0994, at N=2000: 3.1471
+M=1.45836 G_inf=2.6667 t=0.400 [[1, -1, 0], [-1, 1, 0], [1, 0, 0]]
+    lost degree 4; A at the maximum 0.438; bound >= B for every N in [6, 2000]; bound at N=41: 2.5121, at N=2000: 2.6635
+M=1.45836 G_inf=2.7745 t=0.440 [[-1, 0], [0, 1], [-1, 0], [0, 1], [0, 0], [0, 1]]
+    lost degree 4; A at the maximum 0.156; bound >= B for every N in [25, 2000]; bound at N=41: 2.2056, at N=2000: 2.7734
+M=1.45836 G_inf=2.9063 t=0.467 [[-1, 0], [-1, 1], [0, 1], [0, 1]]
+    lost degree 4; A at the maximum 0.245; bound >= B for every N in [4, 2000]; bound at N=41: 2.8112, at N=2000: 2.9043
+M=1.45836 G_inf=3.1851 t=0.500 [[-1, 0], [-1, 0], [0, 1], [0, 1], [0, 1]]
+    lost degree 0; A at the maximum 0.174; bound >= B for every N in [25, 2000]; bound at N=41: 3.1894, at N=2000: 3.1852
+M=1.47513 G_inf=2.1547 t=0.250 [[-1, 0, 1], [0, -1, 0], [1, 0, 0]]
+    lost degree 6; A at the maximum 0.464; bound >= B for every N in [9, 2000]; bound at N=41: 2.0152, at N=2000: 2.1518
+M=1.47513 G_inf=2.3400 t=0.300 [[-1, 0], [0, 1], [0, 0], [0, -1], [0, 0], [0, 1]]
+    lost degree 6; A at the maximum 0.110; bound >= B for every N in [13, 2000]; bound at N=41: 2.2855, at N=2000: 2.3389
+M=1.47513 G_inf=2.4437 t=0.375 [[1, 0], [0, -1], [-1, 0], [0, 0], [1, 0]]
+    lost degree 6; A at the maximum 0.173; bound >= B for every N in [15, 2000]; bound at N=41: 2.3540, at N=2000: 2.4419
+M=1.47513 G_inf=2.5145 t=0.333 [[-1, 0], [0, 1], [0, -1], [0, 1]]
+    lost degree 1; A at the maximum 0.187; bound >= B for every N in [12, 2000]; bound at N=41: 2.5026, at N=2000: 2.5143
+M=1.47513 G_inf=2.8399 t=0.375 [[-1, 0], [0, 0], [0, 1], [0, -1], [0, 1]]
+    lost degree 3; A at the maximum 0.145; bound >= B for every N in [3, 2000]; bound at N=41: 2.7924, at N=2000: 2.8389
+M=1.47513 G_inf=3.0000 t=0.500 [[-1, -1, -1], [0, 0, 0], [1, 0, 0]]
+    lost degree 1; A at the maximum 0.500; bound >= B for every N in [4, 2000]; bound at N=41: 2.9158, at N=2000: 2.9984
+M=1.47513 G_inf=3.1424 t=0.400 [[-1, 0], [0, 0], [0, 0], [0, 1], [0, -1], [0, 1]]
+    lost degree 1; A at the maximum 0.118; bound >= B for every N in [5, 2000]; bound at N=41: 3.1307, at N=2000: 3.1422
+M=1.47516 G_inf=3.0000 t=0.500 [[1, 0, 0, 0], [-1, 0, 0, -1], [1, 0, 0, 0]]
+    lost degree 3; A at the maximum 1.500; bound >= B for every N in [15, 2000]; bound at N=41: 2.7140, at N=2000: 2.9950
+M=1.49846 G_inf=2.4780 t=0.267 [[-1, -1], [1, 0], [-1, 0], [1, 0]]
+    lost degree 0; A at the maximum 0.195; bound >= B for every N in [3, 2000]; bound at N=41: 2.4657, at N=2000: 2.4777
+M=1.49846 G_inf=2.7748 t=0.333 [[-1, 0], [0, -1], [0, 1], [0, -1], [0, 1]]
+    lost degree 0; A at the maximum 0.149; bound >= B for every N in [3, 2000]; bound at N=41: 2.7801, at N=2000: 2.7749
+M=1.49846 G_inf=3.0499 t=0.373 [[-1, 0], [0, 0], [0, -1], [0, 1], [0, -1], [0, 1]]
+    lost degree 2; A at the maximum 0.122; bound >= B for every N in [3, 2000]; bound at N=41: 3.0219, at N=2000: 3.0494
+M=1.49846 G_inf=3.1479 t=0.422 [[-1, 0], [1, -1], [-1, 0], [1, 0]]
+    lost degree 4; A at the maximum 0.285; bound >= B for every N in [4, 2000]; bound at N=41: 3.0060, at N=2000: 3.1450
+M=1.50569 G_inf=2.8724 t=0.333 [[-1, -1], [0, -1], [1, 0], [1, 0]]
+    lost degree 0; A at the maximum 0.185; bound >= B for every N in [3, 2000]; bound at N=41: 2.8550, at N=2000: 2.8721
+M=1.50851 G_inf=3.1973 t=0.375 [[1, -1], [-1, 1], [1, -1], [-1, 0], [1, 0]]
+    lost degree 7; A at the maximum 0.231; bound >= B for every N in [6, 2000]; bound at N=41: 3.0186, at N=2000: 3.1937
+M=1.50964 G_inf=2.7523 t=0.322 [[1, -1], [-1, 1], [1, 0], [-1, 0], [1, 0]]
+    lost degree 6; A at the maximum 0.176; bound >= B for every N in [7, 2000]; bound at N=41: 2.6387, at N=2000: 2.7500
+M=1.50964 G_inf=2.9562 t=0.362 [[-1, 0], [-1, 1], [0, 1], [0, 1], [0, 1], [0, 1]]
+    lost degree 6; A at the maximum 0.137; bound >= B for every N in [3, 2000]; bound at N=41: 2.8668, at N=2000: 2.9544
+M=1.51117 G_inf=2.5044 t=0.250 [[1, -1], [-1, 0], [1, 0], [-1, 0], [1, 0]]
+    lost degree 5; A at the maximum 0.148; bound >= B for every N in [8, 2000]; bound at N=41: 2.4259, at N=2000: 2.5028
+M=1.51117 G_inf=2.7309 t=0.300 [[-1, 0], [0, 1], [0, -1], [0, 1], [0, -1], [0, 1]]
+    lost degree 3; A at the maximum 0.120; bound >= B for every N in [15, 2000]; bound at N=41: 2.6948, at N=2000: 2.7302
+M=1.51117 G_inf=2.9656 t=0.375 [[1, 0], [-1, -1], [1, 0], [-1, 0], [1, 0]]
+    lost degree 5; A at the maximum 0.194; bound >= B for every N in [4, 2000]; bound at N=41: 2.8518, at N=2000: 2.9633
+M=1.51714 G_inf=2.6463 t=0.257 [[-1, -1], [1, 0], [-1, 0], [1, 0], [-1, 0], [1, 0]]
+    lost degree 0; A at the maximum 0.123; bound >= B for every N in [4, 2000]; bound at N=41: 2.6369, at N=2000: 2.6461
+M=1.51714 G_inf=3.0499 t=0.354 [[-1, 0], [1, -1], [-1, 0], [1, 0], [-1, 0], [1, 0]]
+    lost degree 6; A at the maximum 0.152; bound >= B for every N in [4, 2000]; bound at N=41: 2.9376, at N=2000: 3.0476
+M=1.52438 G_inf=3.0000 t=0.333 [[1, -1, 1], [-1, 1, 0], [1, 0, 0]]
+    lost degree 4; A at the maximum 0.500; bound >= B for every N in [5, 2000]; bound at N=41: 2.8022, at N=2000: 2.9959
+largest N0 over the 36 families: 25

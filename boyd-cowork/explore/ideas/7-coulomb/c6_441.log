@@ -1,0 +1,4 @@
+(n,k,d)=(4,4,41) Fekete with own best majorant: e_rel = -0.382 (true e = 0)
+   value >= 1.00 v* (B_n/n 0.2167, 2sinh x0 + B_n/n 0.9965):  E(v) in [0.350, 0.351]
+   value >= 0.95 v* (B_n/n 0.2058, 2sinh x0 + B_n/n 0.9857):  E(v) in [0.220, 0.227]
+   value >= 0.90 v* (B_n/n 0.1950, 2sinh x0 + B_n/n 0.9748):  E(v) in [0.140, 0.150]

@@ -1,0 +1,59 @@
+{
+ "id": "06-equi",
+ "title": "Equidistribution: a dead end for k = 4",
+ "source": "boyd-cowork/explore/f345_code/explain/EQUI.md",
+ "voice": {
+  "engine": "phonon",
+  "voice": "Delia",
+  "label": "Delia (Phonon 31M)"
+ },
+ "slides": [
+  {
+   "h": "Equidistribution of conjugates",
+   "pts": [
+    "Can it close k = 4, d 32–43?",
+    "Verdict: no (dead end)",
+    "AI-only, unrefereed"
+   ],
+   "say": "Can theorems on the equidistribution of conjugates close k equals four, at degrees thirty-two to forty-three? Our verdict is no."
+  },
+  {
+   "h": "What would be needed",
+   "pts": [
+    "At the top, the m = 4 value depends only on the frequency-4 Weyl sum S<sub>4</sub>",
+    "Need |S<sub>4</sub>| ≤ 10.36 at d = 41",
+    "Cyclotomic LP gives 10.54 → 0.997 [N]"
+   ],
+   "say": "At the top point, the m equals four condition depends only on the frequency-four Weyl sum of the outer root angles. At degree forty-one it must be at most ten point three six. The current cyclotomic LP gives ten point five four. So the outer roots must be spread evenly at the resolution of a quarter turn."
+  },
+  {
+   "h": "Error floor versus the scale needed",
+   "svg": "EQUI-scale.svg",
+   "pts": [
+    "Error ≈ √(log d / d) ≈ 0.30 at d = 41",
+    "Scale needed: 1/k = 0.25",
+    "They cross only near d ≈ 70 (hand arithmetic)"
+   ],
+   "say": "The known theorems, of Bilu, of Favre and Rivera-Letelier, and of Erdős–Turán type, have errors of size the square root of log d over d. At these degrees that is about zero point three, larger than the scale we need to resolve: one over k, a quarter. The two curves cross only near degree seventy."
+  },
+  {
+   "h": "Every input at d = 41",
+   "svg": "EQUI-bar.svg",
+   "pts": [
+    "Erdős–Turán: 1.54 (trivial) · discriminant: 1.359 · Res(P, P*): 1.029 [N]",
+    "Needed: below 0.993",
+    "Cause: self-energy floor; the LP is already 2.7 × sharper"
+   ],
+   "say": "In floating point, at degree forty-one: Erdős–Turán gives one point five four, which is trivial. The discriminant energy gives one point three six, and the resultant of P with its reciprocal gives one point zero three. We need less than zero point nine nine three. The cause is a self-energy floor: regularising each root costs about log d. And the certificate LP is already an equidistribution bound, about two point seven times sharper."
+  },
+  {
+   "h": "Plan",
+   "pts": [
+    "Close this line for d 32–43",
+    "Check the mixed inner–outer energy on near-extremal P from the search",
+    "Paper test: rotated resultants Res(P(z), P(iz)) at Boyd's family"
+   ],
+   "say": "So we recommend closing this line for these degrees. Two cheap checks remain: read the mixed inner-outer energy off nearly extremal polynomials from the exact search, and test on paper rotated resultants, which pair roots a quarter turn apart."
+  }
+ ]
+}

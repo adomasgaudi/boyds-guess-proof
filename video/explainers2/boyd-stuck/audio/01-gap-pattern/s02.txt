@@ -1,0 +1,1 @@
+The exact search checks every candidate up to degree 31, for every k, but each extra degree costs about 1.6 times more CPU. The certificates prove all large degrees at once, one k at a time, but only once d the degree per inside root, is large enough, about 12 for k equals 4, and 13 to 14 for k equals 5.

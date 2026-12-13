@@ -1,0 +1,7 @@
+18 n 4 sig 1 PROVED {'ncell': 49216, 'nroots': 240} 77s
+19 n 4 sig 1 PROVED {'ncell': 39712, 'nroots': 168} 42s
+20 n 4 sig 1 PROVED {'ncell': 47264, 'nroots': 208} 62s
+21 n 4 sig -1 PROVED {'ncell': 49216, 'nroots': 240} 77s
+22 n 4 sig -1 PROVED {'ncell': 39712, 'nroots': 168} 42s
+23 n 4 sig -1 PROVED {'ncell': 47264, 'nroots': 208} 60s
+proved 24 failed 0 of 24

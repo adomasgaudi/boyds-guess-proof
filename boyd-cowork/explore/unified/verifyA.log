@@ -1,0 +1,125 @@
+k2_d41.json 15 PROVED 10001 13s
+k2_d41.json 16 PROVED 10229 11s
+k2_d41.json 17 PROVED 11393 11s
+k2_d41.json 18 PROVED 10283 14s
+k2_d41.json 19 PROVED 10407 15s
+k2_d41.json 20 PROVED 10289 11s
+k2_d41.json 21 PROVED 10085 11s
+k2_d41.json 22 PROVED 9831 11s
+k2_d41.json 23 PROVED 9757 13s
+k2_d41.json 24 PROVED 20747 27s
+k2_d41.json 25 PROVED 21435 22s
+k2_d41.json 26 PROVED 21891 33s
+k2_d41.json 27 PROVED 28459 42s
+k2_d41.json 28 PROVED 21687 27s
+k2_d41.json 29 PROVED 20923 23s
+k2_d41.json 30 PROVED 24747 42s
+k2_d41.json 31 PROVED 27031 52s
+k2_d41.json 32 PROVED 20467 31s
+k2_d41.json 33 PROVED 20071 30s
+k2_d41.json 34 PROVED 20791 39s
+k2_d41.json 35 PROVED 24979 48s
+BUDGET
+PARTIAL k2_d41.json proved 36 failed 0 of 48
+k2_d41.json 36 PROVED 18559 25s
+k2_d41.json 37 PROVED 19407 23s
+k2_d41.json 38 PROVED 18123 30s
+k2_d41.json 39 PROVED 21171 26s
+k2_d41.json 40 PROVED 18147 24s
+k2_d41.json 41 PROVED 18523 20s
+k2_d41.json 42 PROVED 19323 23s
+k2_d41.json 43 PROVED 20871 35s
+k2_d41.json 44 PROVED 17827 22s
+k2_d41.json 45 PROVED 18207 19s
+k2_d41.json 46 PROVED 16863 20s
+k2_d41.json 47 PROVED 22323 28s
+COMPLETE k2_d41.json proved 48 failed 0 of 48
+k2_d31.json 0 PROVED 10287 14s
+k2_d31.json 1 PROVED 10499 17s
+k2_d31.json 2 PROVED 9305 16s
+k2_d31.json 3 PROVED 8875 12s
+k2_d31.json 4 PROVED 10287 15s
+k2_d31.json 5 PROVED 10735 14s
+k2_d31.json 6 PROVED 8693 13s
+k2_d31.json 7 PROVED 8875 12s
+k2_d31.json 8 PROVED 23099 35s
+k2_d31.json 9 PROVED 22439 32s
+k2_d31.json 10 PROVED 18859 25s
+k2_d31.json 11 PROVED 18971 25s
+k2_d31.json 12 PROVED 23091 28s
+k2_d31.json 13 PROVED 19247 21s
+k2_d31.json 14 PROVED 16471 17s
+k2_d31.json 15 PROVED 18971 22s
+COMPLETE k2_d31.json proved 16 failed 0 of 16
+k2_d27.json 0 PROVED 10083 13s
+k2_d27.json 1 PROVED 9037 12s
+k2_d27.json 2 PROVED 9591 13s
+k2_d27.json 3 PROVED 8709 16s
+k2_d27.json 4 PROVED 10083 12s
+k2_d27.json 5 PROVED 9037 12s
+k2_d27.json 6 PROVED 9591 13s
+k2_d27.json 7 PROVED 8807 10s
+k2_d27.json 8 PROVED 18775 20s
+k2_d27.json 9 PROVED 20167 18s
+k2_d27.json 10 PROVED 18575 22s
+k2_d27.json 11 PROVED 16611 17s
+k2_d27.json 12 PROVED 18775 19s
+k2_d27.json 13 PROVED 20167 19s
+k2_d27.json 14 PROVED 16455 16s
+k2_d27.json 15 PROVED 16611 17s
+COMPLETE k2_d27.json proved 16 failed 0 of 16
+k2_d24.json 0 PROVED 7549 7s
+k2_d24.json 1 PROVED 8393 8s
+k2_d24.json 2 PROVED 8247 8s
+k2_d24.json 3 PROVED 8829 14s
+k2_d24.json 4 PROVED 7549 6s
+k2_d24.json 5 PROVED 8393 8s
+k2_d24.json 6 PROVED 8247 8s
+k2_d24.json 7 PROVED 9025 10s
+k2_d24.json 8 PROVED 19007 20s
+k2_d24.json 9 PROVED 18219 14s
+k2_d24.json 10 PROVED 18967 20s
+k2_d24.json 11 PROVED 18191 13s
+k2_d24.json 12 PROVED 19007 16s
+k2_d24.json 13 PROVED 18219 13s
+k2_d24.json 14 PROVED 18559 14s
+k2_d24.json 15 PROVED 18191 13s
+COMPLETE k2_d24.json proved 16 failed 0 of 16
+k2_d22.json 0 PROVED 7447 5s
+k2_d22.json 1 PROVED 7463 5s
+k2_d22.json 2 PROVED 7837 6s
+k2_d22.json 3 PROVED 8873 13s
+k2_d22.json 4 PROVED 7447 5s
+k2_d22.json 5 PROVED 7463 4s
+k2_d22.json 6 PROVED 7837 6s
+k2_d22.json 7 PROVED 8961 9s
+k2_d22.json 8 PROVED 17803 13s
+k2_d22.json 9 PROVED 16131 10s
+k2_d22.json 10 PROVED 19447 13s
+k2_d22.json 11 PROVED 19091 12s
+k2_d22.json 12 PROVED 17803 14s
+k2_d22.json 13 PROVED 16131 10s
+k2_d22.json 14 PROVED 19447 15s
+k2_d22.json 15 PROVED 19091 13s
+COMPLETE k2_d22.json proved 16 failed 0 of 16
+SAMPLE k4_d60_66_L.json 16 n 3 old flag proved, spec_cert: PROVED 31865 120s
+SAMPLE k4_d76_95_L.json 3 n 1 old flag proved, spec_cert: PROVED 14383 68s
+SAMPLE k4_d66_76_L.json 7 n 2 old flag proved, spec_cert: PROVED 30135 121s
+SAMPLE k3_d41_44.json 29 n 2 old flag proved, spec_cert: PROVED 28595 75s
+SAMPLE k3_d60_80_p.json 3 n 2 old flag proved, spec_cert: PROVED 27791 81s
+SAMPLE k5_d78_80_M.json 8 n 1 old flag proved, spec_cert: PROVED 16895 102s
+SAMPLE k5_d121_160_L2.json 14 n 4 old flag proved, spec_cert: PROVED 55711 209s
+SAMPLE k3_d36_36_M_S2.json 1 n 1 old flag proved, spec_cert: PROVED 9757 18s
+SAMPLE k3_d41_44.json 13 n 1 old flag proved, spec_cert: PROVED 10677 13s
+SAMPLE k3_d44_50_p.json 1 n 1 old flag proved, spec_cert: PROVED 10765 18s
+SAMPLE k4_d130_inf_L.json 19 n 4 old flag proved, spec_cert: PROVED 49063 184s
+SAMPLE k5_d91_100_M.json 35 n 4 old flag proved, spec_cert: PROVED 46975 114s
+SAMPLE k4_d56_60_L.json 1 n 1 old flag proved, spec_cert: PROVED 12765 43s
+SAMPLE k5_d78_80_M.json 14 n 2 old flag proved, spec_cert: PROVED 29739 117s
+SAMPLE k5_d81_84_L3.json 5 n 1 old flag proved, spec_cert: PROVED 13061 38s
+SAMPLE k4_d66_76_L.json 17 n 3 old flag proved, spec_cert: PROVED 35317 80s
+SAMPLE k3_d41_44.json 28 n 2 old flag proved, spec_cert: PROVED 23327 36s
+SAMPLE k5_d78_80_M.json 31 n 4 old flag proved, spec_cert: PROVED 50031 120s
+SAMPLE k5_d91_100_M.json 3 n 1 old flag proved, spec_cert: PROVED 18013 73s
+SAMPLE k5_d78_80_M.json 13 n 2 old flag proved, spec_cert: PROVED 26851 73s
+SAMPLE DONE

@@ -1,0 +1,1 @@
+Two things block it. Nothing is proved. The sup over each box, the annulae and the key validity are all floats. And once m=4 is fixed, m=3 becomes binding, about 0.996 at degree 32, and 0.993 at 36. There, one inside root can approach the unit circle, so a two-annulus version is needed. Its script was never run.

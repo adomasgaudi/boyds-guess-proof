@@ -1,0 +1,6 @@
+proved 12 failed 0 of 12
+k 3 degrees 34..34 certs used 12 of 12 (Arb-proved only) [f7 adaptive x-cells nx=160 maxdepth=3, splits 6, B&B calls 114, boxes 2582] : PROOF OK  1s
+proved 12 failed 0 of 12
+k 3 degrees 33..33 certs used 12 of 12 (Arb-proved only) [f7 adaptive x-cells nx=160 maxdepth=3, splits 22, B&B calls 162, boxes 3554] : PROOF OK  2s
+proved 12 failed 0 of 12
+k 3 degrees 32..32 certs used 12 of 12 (Arb-proved only) [f7 adaptive x-cells nx=160 maxdepth=3, splits 38, B&B calls 212, boxes 4684] : PROOF OK  2s

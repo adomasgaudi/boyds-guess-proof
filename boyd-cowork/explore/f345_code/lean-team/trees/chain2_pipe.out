@@ -1,0 +1,10 @@
+  crude remainder fails on 6 (s-cell, m, sig) groups, 824 x-cells in all; running Schur branch and bound
+  151 chunks, 0 already proved (cache)
+  B&B calls 151, boxes 591274
+k5_d75_75_pipe | k 5 degrees 75..75 certs used 50 of 50 (Arb-proved only) [pipe.region fixed grid ns=1 nx=480, no split path, B&B calls 151, boxes 591274, NO cache] : PROOF OK  1254s
+  crude remainder fails on 6 (s-cell, m, sig) groups, 821 x-cells in all; running Schur branch and bound
+  150 chunks, 0 already proved (cache)
+  B&B calls 150, boxes 582169
+k5_d76_77_pipe | k 5 degrees 76..77 certs used 50 of 50 (Arb-proved only) [pipe.region fixed grid ns=1 nx=480, no split path, B&B calls 150, boxes 582169, NO cache] : PROOF OK  1442s
+  crude remainder fails on 18 (s-cell, m, sig) groups, 792 x-cells in all; running Schur branch and bound
+  153 chunks, 0 already proved (cache)

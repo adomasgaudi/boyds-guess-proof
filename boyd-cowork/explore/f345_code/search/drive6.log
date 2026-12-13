@@ -1,0 +1,42 @@
+12-12 15:42 drive6 start pid 1586
+12-12 16:47 chunk: 32 33 -> pending jobs: 12
+12-12 16:56 chunk: 32 33 -> pending jobs: 12
+12-12 17:05 chunk: 32 33 -> pending jobs: 12
+12-12 17:15 chunk: 32 33 -> pending jobs: 12
+12-12 17:24 chunk: 32 33 -> pending jobs: 12
+12-12 17:33 chunk: 32 33 -> pending jobs: 12
+12-12 17:42 chunk: 32 33 -> pending jobs: 12
+12-12 17:51 chunk: 32 33 -> pending jobs: 12
+12-12 18:00 chunk: 32 33 -> pending jobs: 12
+12-12 18:10 chunk: 32 33 -> pending jobs: 12
+12-12 18:14 drive6n start pid 12843 degrees 34
+12-12 18:19 chunk: 32 33 -> pending jobs: 11
+12-12 18:28 chunk: 32 33 -> pending jobs: 10
+12-12 18:37 chunk: 32 33 -> pending jobs: 10
+12-12 18:46 chunk: 32 33 -> pending jobs: 9
+12-12 18:56 chunk: 32 33 -> pending jobs: 9
+12-12 19:05 chunk: 32 33 -> pending jobs: 9
+12-12 19:14 chunk: 32 33 -> pending jobs: 9
+12-12 19:23 chunk: 32 33 -> pending jobs: 9
+12-12 19:33 chunk: 32 33 -> pending jobs: 9
+12-12 19:43 chunk: 32 33 -> pending jobs: 9
+12-12 19:54 chunk: 32 33 -> pending jobs: 9
+12-12 20:04 chunk: 32 33 -> pending jobs: 9
+12-12 20:13 chunk: 32 33 -> pending jobs: 9
+12-12 20:23 chunk: 32 33 -> pending jobs: 9
+12-12 20:33 chunk: 32 33 -> pending jobs: 9
+12-12 20:43 chunk: 32 33 -> pending jobs: 9
+12-12 20:52 chunk: 32 33 -> pending jobs: 9
+12-12 21:01 chunk: 32 33 -> pending jobs: 9
+12-12 21:11 chunk: 32 33 -> pending jobs: 9
+12-12 21:12 STOPPED by owner's instruction (no more number crunching): drivers, chunk shells, node workers, prio_watch killed by PID; checkpoints consistent
+12-13 07:59 RESUME on owner's re-approval (normal priority, no prio_watch)
+12-13 07:59 drive6 start pid 134335
+12-13 07:59 drive6n start pid 134334 degrees 34
+12-13 08:09 chunk: 32 33 -> pending jobs: 8
+12-13 08:18 chunk: 32 33 -> pending jobs: 7
+12-13 08:27 chunk: 32 33 -> pending jobs: 6
+12-13 08:27 d=32 search ALL DONE; certifying
+12-13 08:30 d=32 certify exit 0
+12-13 08:39 chunk: 33 -> pending jobs: 6
+12-13 11:00 STOP (owner's order): no driver/worker process alive at stop time; d = 33 checkpoints consistent

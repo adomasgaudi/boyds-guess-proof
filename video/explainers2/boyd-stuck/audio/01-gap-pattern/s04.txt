@@ -1,0 +1,1 @@
+In floating point, lambda grows from 0.38 at k equals 1 to 0.55 at k equals 7. The fronts come out at 31, 47, and half, and 67 for k equals 3, 4, and 5. A quadratic fit predicted k equals 6 and 7 before those runs finished.

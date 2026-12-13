@@ -1,0 +1,1077 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Why it's stuck</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0;background:#ffffff}
+</style>
+</helmet>
+<div style="width: 1600px; min-height: 6586px; box-sizing: border-box; padding: 48px 64px; background: #ffffff; font-family: system-ui, sans-serif; color: #18181b; display: flex; flex-direction: column; gap: 28px">
+<div style="display:flex;flex-direction:column;gap:8px">
+<h1 style="margin:0;font-size:34px;font-weight:700">Why it's stuck: k = 4 and k = 5, line by line</h1>
+<div style="font-size:15px;color:#52525b">Written 12 Dec, about 21:40; status boxes updated 13 Dec, about 10:45. Each agent's own explanation, condensed. AI-only, unrefereed unless marked. "Float" means numerical evidence only, not a proof. Computation was re-approved by the owner on 13 Dec, about 07:50.</div>
+<div style="font-size:15px;line-height:1.45;border:1px solid #16a34a;background:#f0fdf4;padding:12px 18px"><b>Since 12 Dec 21:40:</b> exact search d = 32 PROVED for every k (13 Dec 08:30; d = 33 running). k = 4, d = 41 PROVED by the coupled Schur bound + R(z⁴) keys (Arb-proved only, 10:20); an independent AI referee found it SOUND WITH FIXES (no soundness error; procedural fixes F1–F7 applied 10:37, re-verification running). So strategy step 1 worked at d = 41 and step 3 is one degree further. Charts below still show the 12 Dec state unless they say otherwise.</div>
+</div>
+<div style="display:flex;gap:24px;font-size:15px;line-height:1.45">
+<div style="flex:1;border:1px solid #e4e4e7;padding:16px 20px"><div style="font-weight:700;margin-bottom:6px">Proved</div>every k for d ≤ 32 (search) · k = 2, 3 all d · k = 4 at d = 41 (coupled bound, AI-refereed: sound with fixes) and d ≥ 44 · k = 5 d ≥ 75 · k ≥ d/3 (Smyth)</div>
+<div style="flex:1;border:1px solid #e4e4e7;padding:16px 20px"><div style="font-weight:700;margin-bottom:6px;color:#dc2626">Open</div>k = 4: 33–40, 42–43 · k = 5: 33–74 · 6 ≤ k &lt; d/3 below the general bounds</div>
+<div style="flex:1.4;border:1px solid #2563eb;padding:16px 20px"><div style="font-weight:700;margin-bottom:6px;color:#2563eb">Strategy</div>1. coupled bound rigorous: DONE for d = 41 (13 Dec 10:20, refereed 10:34); next 42–43, then 40 down · 2. a coupled m &lt; k version (the staircase) · 3. search: d = 32 DONE, 33 running, 34 queued · 4. k = 5 down to about 67 with current tools · dead: equidistribution, root-gas constraints, k-restricted search</div>
+</div>
+<section style="display:flex;flex-direction:column;gap:14px;border-top:1px solid #e4e4e7;padding-top:24px">
+<div style="display:flex;align-items:baseline;gap:16px"><h2 style="margin:0;font-size:26px;font-weight:700">The law behind the gaps</h2><span style="font-size:14px;color:#2563eb;font-weight:600">tool limit, not a problem limit</span><span style="font-size:13px;color:#71717a">explain/GAP-PATTERN.md</span></div>
+<ul style="margin:0;padding-left:22px;font-size:16px;line-height:1.45;color:#27272a;max-width:1400px"><li style="margin:0 0 6px 0">The certificates waste part of a fixed margin μ = 1 − θ^(−1/2). The waste shrinks only like λ_k/√(d/k), and each extra inside root raises λ_k. So the certificate front grows about quadratically: d₀ ≈ 1.54·k² + 5.7·k (7, 18, 31, 48, 67, 90, 114 for k = 1..7).</li><li style="margin:0 0 6px 0">The exact search covers every k up to d = 31, but costs about 1.6× per degree. The gaps (k = 4: 32–43, k = 5: 32–74) are where these two fronts fail to meet. k = 3 has no gap only because its front lands exactly on 31.</li><li style="margin:0 0 6px 0">Boyd&#x27;s extremal ratio d/k = 3 plays no part: the problem itself has large slack in the gap region.</li><li style="margin:0 0 6px 0">Staircase: fixing the top condition m = k moves the front for k down to roughly the old front for k − 1, where m = k − 1 takes over.</li></ul>
+<div style="display:flex;gap:32px"><div style="width:720px;height:432px;border:1px solid #e4e4e7;box-sizing:content-box"><svg width="720" height="432" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11">
+  <defs>
+    <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#dc2626" stroke-width="1.6" stroke-opacity="0.55"/>
+    </pattern>
+  </defs>
+  <rect width="900" height="540" fill="#ffffff"/>
+  <text x="80" y="24" font-size="15" font-weight="600" fill="#111827">Boyd, non-reciprocal, k roots inside: what is proved, where the tools stop (AI-only, unrefereed)</text>
+  <text x="80" y="42" fill="#4b5563">x: degree d (scale 6.24 px per degree) · y: k = number of roots inside the unit circle · state 12 Dec 2026, 21:00</text>
+
+  <!-- legend -->
+  <g transform="translate(80,58)">
+    <rect x="0" y="0" width="22" height="10" fill="#d1d5db"/><text x="28" y="9" fill="#374151">exact search, all k, d ≤ 31 [P]</text>
+    <rect x="178" y="0" width="22" height="10" fill="#2563eb" fill-opacity="0.75"/><text x="206" y="9" fill="#374151">certificates proved [P]</text>
+    <rect x="330" y="0" width="22" height="10" fill="url(#hatch)" stroke="#dc2626" stroke-width="0.8"/><text x="358" y="9" fill="#374151">gap: nothing proved</text>
+    <line x1="465" y1="5" x2="487" y2="5" stroke="#2563eb" stroke-width="2" stroke-dasharray="5 3"/><circle cx="476" cy="5" r="3" fill="#2563eb"/><text x="493" y="9" fill="#374151">certificate front d*(k) [N]</text>
+    <path d="M 655 5 L 637 5" stroke="#111827" stroke-width="1.6"/><path d="M 637 5 l 5 -3 l 0 6 z" fill="#111827"/><text x="661" y="9" fill="#374151">coupled LP would move front [C]</text>
+  </g>
+
+  <!-- search region (all k, d <= 31) -->
+  <rect x="80" y="80" width="196.6" height="390" fill="#d1d5db" fill-opacity="0.55"/>
+  <!-- search wall -->
+  <line x1="276.6" y1="78" x2="276.6" y2="470" stroke="#111827" stroke-width="1.5" stroke-dasharray="6 3"/>
+  <text x="281" y="412" fill="#111827" font-weight="600">search wall d = 31</text>
+  <text x="281" y="425" fill="#4b5563">cost ×1.6 per degree: 10× CPU ≈ +5 degrees</text>
+
+  <!-- rows: y(k) = 440 - 58 (k - 1); band height 26 -->
+  <!-- k = 2 : proved 22 -> inf -->
+  <rect x="217.3" y="369" width="642.7" height="26" fill="#2563eb" fill-opacity="0.75"/>
+  <text x="864" y="386" fill="#2563eb">∞</text>
+  <text x="560" y="386" fill="#ffffff">k = 2: certified d ≥ 22 (method limit ≈ 18)</text>
+  <!-- k = 3 : proved 31 -> inf -->
+  <rect x="273.4" y="311" width="586.6" height="26" fill="#2563eb" fill-opacity="0.75"/>
+  <text x="560" y="328" fill="#ffffff">k = 3: certified d ≥ 31 (= method limit)</text>
+  <!-- k = 4 : gap 32-43, proved 44 -> inf (44-45 confinement lemma) -->
+  <rect x="279.7" y="253" width="68.6" height="26" fill="url(#hatch)" stroke="#dc2626" stroke-width="1"/>
+  <rect x="354.6" y="253" width="12.5" height="26" fill="#2563eb" fill-opacity="0.4"/>
+  <rect x="367.1" y="253" width="492.9" height="26" fill="#2563eb" fill-opacity="0.75"/>
+  <text x="560" y="270" fill="#ffffff">k = 4: certified d ≥ 46; 44–45 via confinement lemma</text>
+  <text x="284" y="249" fill="#dc2626">gap 32–43</text>
+  <!-- k = 5 : gap 32-74, proved 75 -> inf -->
+  <rect x="279.7" y="195" width="262.1" height="26" fill="url(#hatch)" stroke="#dc2626" stroke-width="1"/>
+  <rect x="548" y="195" width="312" height="26" fill="#2563eb" fill-opacity="0.75"/>
+  <text x="620" y="212" fill="#ffffff">k = 5: certified d ≥ 75 (73, 74 probes pass)</text>
+  <text x="284" y="191" fill="#dc2626">gap 32–74 (method limit ≈ 67–69: the rest is campaign position)</text>
+  <!-- k = 6, 7 : nothing beyond search; certificates predicted to work above the front -->
+  <rect x="279.7" y="137" width="360" height="26" fill="url(#hatch)" stroke="#dc2626" stroke-width="1"/>
+  <rect x="639.7" y="137" width="220.3" height="26" fill="none" stroke="#2563eb" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="646" y="154" fill="#2563eb">k = 6: certificates predicted ≥ ≈ 90, not run</text>
+  <rect x="279.7" y="79" width="509.2" height="26" fill="url(#hatch)" stroke="#dc2626" stroke-width="1"/>
+  <rect x="788.9" y="79" width="71.1" height="26" fill="none" stroke="#2563eb" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="793" y="122" fill="#2563eb">k = 7: ≥ ≈ 114?</text>
+
+  <!-- Boyd line d = 3k (the problem's only tight ratio) -->
+  <line x1="98.7" y1="440" x2="211" y2="92" stroke="#6b7280" stroke-width="1.2"/>
+  <text x="178" y="300" fill="#374151" transform="rotate(-72 178 300)">d = 3k: Boyd's family (equality)</text>
+
+  <!-- certificate front d*(k) [N] -->
+  <polyline points="123.1,440 189.8,382 273.4,324 376.4,266 497.5,208 639.7,150 788.9,92" fill="none" stroke="#2563eb" stroke-width="2.2" stroke-dasharray="6 3"/>
+  <g fill="#2563eb">
+    <circle cx="123.1" cy="440" r="3.5"/><circle cx="189.8" cy="382" r="3.5"/><circle cx="273.4" cy="324" r="3.5"/>
+    <circle cx="376.4" cy="266" r="3.5"/><circle cx="497.5" cy="208" r="3.5"/><circle cx="639.7" cy="150" r="3.5"/><circle cx="788.9" cy="92" r="3.5"/>
+  </g>
+  <text x="128" y="436" fill="#2563eb">6.9</text>
+  <text x="194" y="378" fill="#2563eb">17.6</text>
+  <text x="380" y="262" fill="#2563eb">47.5</text>
+  <text x="501" y="204" fill="#2563eb">66.9</text>
+  <text x="608" y="146" fill="#2563eb">89.7</text>
+  <text x="755" y="88" fill="#2563eb">113.6</text>
+
+  <!-- staircase: coupled LP at m = k would move the front left, to about the m = k-1 wall [C] -->
+  <g stroke="#111827" stroke-width="1.6" fill="#111827">
+    <line x1="370" y1="266" x2="298" y2="266"/><path d="M 292.2 266 l 7 -4 l 0 8 z"/>
+    <line x1="491" y1="208" x2="386" y2="208"/><path d="M 379.5 208 l 7 -4 l 0 8 z"/>
+    <line x1="633" y1="150" x2="517" y2="150"/><path d="M 510.6 150 l 7 -4 l 0 8 z"/>
+    <line x1="782" y1="92" x2="660" y2="92"/><path d="M 654.1 92 l 7 -4 l 0 8 z"/>
+  </g>
+  <g fill="#111827" font-weight="600">
+    <text x="300" y="262">≈ 32–36</text>
+    <text x="386" y="204">≈ 48 (m = 4 wall)</text>
+    <text x="517" y="146">≈ 69</text>
+    <text x="660" y="88">≈ 92</text>
+  </g>
+  <!-- k = 1 row note -->
+  <text x="330" y="458" fill="#4b5563">k = 1: method alone would start at d* ≈ 7 (float); k = 1 row not part of this campaign</text>
+
+  <!-- axes -->
+  <line x1="80" y1="470" x2="860" y2="470" stroke="#111827"/>
+  <line x1="80" y1="78" x2="80" y2="470" stroke="#111827"/>
+  <g fill="#374151" text-anchor="middle">
+    <line x1="80" y1="470" x2="80" y2="475" stroke="#111827"/><text x="80" y="488">0</text>
+    <line x1="142.4" y1="470" x2="142.4" y2="475" stroke="#111827"/><text x="142.4" y="488">10</text>
+    <line x1="204.8" y1="470" x2="204.8" y2="475" stroke="#111827"/><text x="204.8" y="488">20</text>
+    <line x1="267.2" y1="470" x2="267.2" y2="475" stroke="#111827"/><text x="267.2" y="488">30</text>
+    <line x1="329.6" y1="470" x2="329.6" y2="475" stroke="#111827"/><text x="329.6" y="488">40</text>
+    <line x1="392" y1="470" x2="392" y2="475" stroke="#111827"/><text x="392" y="488">50</text>
+    <line x1="454.4" y1="470" x2="454.4" y2="475" stroke="#111827"/><text x="454.4" y="488">60</text>
+    <line x1="516.8" y1="470" x2="516.8" y2="475" stroke="#111827"/><text x="516.8" y="488">70</text>
+    <line x1="579.2" y1="470" x2="579.2" y2="475" stroke="#111827"/><text x="579.2" y="488">80</text>
+    <line x1="641.6" y1="470" x2="641.6" y2="475" stroke="#111827"/><text x="641.6" y="488">90</text>
+    <line x1="704" y1="470" x2="704" y2="475" stroke="#111827"/><text x="704" y="488">100</text>
+    <line x1="766.4" y1="470" x2="766.4" y2="475" stroke="#111827"/><text x="766.4" y="488">110</text>
+    <line x1="828.8" y1="470" x2="828.8" y2="475" stroke="#111827"/><text x="828.8" y="488">120</text>
+  </g>
+  <text x="470" y="506" text-anchor="middle" fill="#111827">degree d</text>
+  <g fill="#374151" text-anchor="end">
+    <text x="72" y="444">1</text><text x="72" y="386">2</text><text x="72" y="328">3</text><text x="72" y="270">4</text>
+    <text x="72" y="212">5</text><text x="72" y="154">6</text><text x="72" y="96">7</text>
+  </g>
+  <text x="40" y="275" fill="#111827" transform="rotate(-90 40 275)" text-anchor="middle">k (roots inside)</text>
+  <text x="80" y="528" fill="#6b7280">[P] = Arb-proved lines in region.log after the bug marker, or SEARCH-LOG.md. [N] = float budget (GAP-PATTERN.md). [C] = projection, not computed for k ≥ 5.</text>
+</svg></div><div style="width:720px;height:432px;border:1px solid #e4e4e7;box-sizing:content-box"><svg width="720" height="432" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11">
+  <rect width="900" height="540" fill="#ffffff"/>
+  <text x="90" y="24" font-size="15" font-weight="600" fill="#111827">The law: certificate loss λ_k/√D must fall below the margin μ + ε/D (AI-only, unrefereed)</text>
+  <text x="90" y="42" fill="#4b5563">x: D = d/k (degrees per inside root) · y: size per inside root, in the units of |S_k|/k ≥ 1 · curves from fitted λ_k [N]</text>
+
+  <!-- grid -->
+  <g stroke="#e5e7eb">
+    <line x1="90" y1="424" x2="840" y2="424"/><line x1="90" y1="378" x2="840" y2="378"/><line x1="90" y1="332" x2="840" y2="332"/>
+    <line x1="90" y1="286" x2="840" y2="286"/><line x1="90" y1="240" x2="840" y2="240"/><line x1="90" y1="194" x2="840" y2="194"/>
+    <line x1="90" y1="148" x2="840" y2="148"/><line x1="90" y1="102" x2="840" y2="102"/>
+  </g>
+
+  <!-- margin mu (asymptote) and mu + eps/D -->
+  <line x1="90" y1="349" x2="840" y2="349" stroke="#6b7280" stroke-dasharray="4 3"/>
+  <text x="96" y="362" fill="#6b7280">μ = 1 − θ^(−1/2): the d → ∞ margin</text>
+  <polyline points="90,317.3 140,323.1 190,327.2 240,330.4 340,334.8 440,337.7 540,339.8 640,341.2 740,342.6 840,343.5" fill="none" stroke="#111827" stroke-width="2.2"/>
+  <text x="845" y="336" fill="#111827" text-anchor="end" font-weight="600">margin μ + ε/D</text>
+
+  <!-- loss curves lambda/sqrt(D) -->
+  <polyline points="90,262.1 140,296.3 190,322.8 240,344.2 340,376.8 440,401 540,419.9 640,434.8 740,447.5 840,458" fill="none" stroke="#9ca3af" stroke-width="2"/>
+  <text x="742" y="440" fill="#6b7280">k = 1 (λ ≈ 0.38)</text>
+  <polyline points="90,165.6 140,208.1 190,240.9 240,267.6 340,308.5 440,338.7 540,361.9 640,380.8 740,396.4 840,409.7" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <text x="742" y="390" fill="#2563eb">k = 4 (λ ≈ 0.48)</text>
+  <polyline points="90,90.3 140,139.5 190,177.7 240,208.3 340,255.4 440,290.1 540,317.1 640,338.9 740,356.8 840,372.3" fill="none" stroke="#dc2626" stroke-width="2"/>
+  <text x="742" y="372" fill="#dc2626">k = 7 (λ ≈ 0.55)</text>
+
+  <!-- crossings -->
+  <g stroke="#111827" stroke-dasharray="2 3">
+    <line x1="200" y1="327.8" x2="200" y2="470"/><line x1="435" y1="337.6" x2="435" y2="470"/><line x1="655" y1="341.4" x2="655" y2="470"/>
+  </g>
+  <circle cx="200" cy="327.8" r="4.5" fill="#9ca3af" stroke="#111827"/>
+  <circle cx="435" cy="337.6" r="4.5" fill="#2563eb" stroke="#111827"/>
+  <circle cx="655" cy="341.4" r="4.5" fill="#dc2626" stroke="#111827"/>
+  <text x="204" y="462" fill="#111827">D* ≈ 7.2 → d0 ≈ 7</text>
+  <text x="439" y="462" fill="#111827">D* ≈ 11.9 → d0 = 4·D* ≈ 48</text>
+  <text x="659" y="462" fill="#111827">D* ≈ 16.3 → d0 ≈ 114</text>
+
+  <!-- annotation -->
+  <rect x="470" y="70" width="370" height="104" fill="#ffffff" stroke="#d1d5db"/>
+  <text x="480" y="88" fill="#111827" font-weight="600">Reading</text>
+  <text x="480" y="104" fill="#374151">Left of a crossing: loss above margin → certificates fail.</text>
+  <text x="480" y="119" fill="#374151">Loss falls only like 1/√D (Erdős–Turán rate); margin is flat.</text>
+  <text x="480" y="134" fill="#374151">Each extra inside root raises λ by ≈ 0.03, so D* ≈ (λ/μ)² grows</text>
+  <text x="480" y="149" fill="#374151">≈ linearly in k and d0 = k·D* grows ≈ quadratically.</text>
+  <text x="480" y="164" fill="#374151">Ideal (equidistributed) certificates: loss 0, no crossing at all.</text>
+
+  <!-- axes -->
+  <line x1="90" y1="470" x2="840" y2="470" stroke="#111827"/>
+  <line x1="90" y1="60" x2="90" y2="470" stroke="#111827"/>
+  <g fill="#374151" text-anchor="middle">
+    <text x="90" y="488">5</text><text x="140" y="488">6</text><text x="190" y="488">7</text><text x="240" y="488">8</text>
+    <text x="340" y="488">10</text><text x="440" y="488">12</text><text x="540" y="488">14</text><text x="640" y="488">16</text>
+    <text x="740" y="488">18</text><text x="840" y="488">20</text>
+  </g>
+  <text x="465" y="506" text-anchor="middle" fill="#111827">D = d/k</text>
+  <g fill="#374151" text-anchor="end">
+    <text x="84" y="428">0.10</text><text x="84" y="382">0.12</text><text x="84" y="336">0.14</text><text x="84" y="290">0.16</text>
+    <text x="84" y="244">0.18</text><text x="84" y="198">0.20</text><text x="84" y="152">0.22</text><text x="84" y="106">0.24</text>
+  </g>
+  <text x="34" y="265" fill="#111827" transform="rotate(-90 34 265)" text-anchor="middle">loss + remainder per root</text>
+  <text x="90" y="522" fill="#6b7280">μ = 1 − θ^(−1/2); ε = 2 L_B (cosh L_B − 1); L_B = (3/2) log θ. Curves λ_k/√D use λ_k measured at the threshold [N, gp_run1.log];</text><text x="90" y="535" fill="#6b7280">their crossings reproduce the float limits 6.9, 47.5, 113.6 by construction (the law is a fit, not a proof).</text>
+</svg></div></div></section><section style="display:flex;flex-direction:column;gap:14px;border-top:1px solid #e4e4e7;padding-top:24px">
+<div style="display:flex;align-items:baseline;gap:16px"><h2 style="margin:0;font-size:26px;font-weight:700">k = 4: the coupled bound (OPUC + PICK + KEYS)</h2><span style="font-size:14px;color:#2563eb;font-weight:600">most promising · float only</span><span style="font-size:13px;color:#71717a">explain/OPUC-PICK-KEYS.md</span></div>
+<ul style="margin:0;padding-left:22px;font-size:16px;line-height:1.45;color:#27272a;max-width:1400px"><li style="margin:0 0 6px 0">Why the current method fails: it charges the worst inside-root placement, the worst Schur-remainder corner and the worst outside roots at the same time, but no single polynomial does all three.</li><li style="margin:0 0 6px 0">Fix: when m = k = 4 the inside part is pinned by three shared Schur parameters g. One LP with the exact inside roots, the shared low moments and new keys R(z⁴) replaces box + remainder + separate certificates.</li><li style="margin:0 0 6px 0">Full box cover, m = 4 value: 0.976 / 0.980 / 0.983 at d = 41 / 36 / 32 (needed below 0.993 / 1 / 1). Current method: 1.007 / 1.003 / 1.008.</li><li style="margin:0 0 6px 0"><b>13 Dec:</b> d = 41 is now rigorous: Arb-proved, PROOF OK 10:20 (region.log line 207), AI referee SOUND WITH FIXES (K4-OPUC-REFEREE.md). Fixes F1 (hash the whole driver) and F2 (NaN fallback) are needed before 42, 43.</li><li style="margin:0 0 6px 0">Stuck because (12 Dec): nothing is rigorous yet; next the m = 3 condition binds at d = 32–36 (about 0.996 / 0.993), and a coupled m = 3 version needs a two-annulus inside condition.</li><li style="margin:0 0 6px 0">Plan: rigorous coupled + keys check from d = 41 down (3–5 CPU h per degree plus a soundness note with 6 referee steps). Honest scope: 41–43 likely, 37–40 plausible, 32–36 open.</li></ul>
+<div style="display:flex;gap:32px"><div style="width:720px;height:400px;border:1px solid #e4e4e7;box-sizing:content-box"><svg width="720" height="400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="900" height="500" fill="#ffffff"/>
+  <text x="20" y="28" font-size="17" font-weight="600" fill="#111827">Budget of the m = 4 condition for k = 4 at x = top: g_4 = (bound on sig S_4)/4, need g_4 &lt; 1</text>
+  <text x="20" y="48" font-size="12" fill="#6b7280">All values [N] float, ideal LP, AI-only, unrefereed. Axis is truncated at 0.95: every bar also contains 2 sinh x (about 0.76 to 0.78).</text>
+  <!-- grid -->
+  <g stroke="#e5e7eb" stroke-width="1">
+    <line x1="120" y1="65" x2="120" y2="370"/><line x1="225.7" y1="65" x2="225.7" y2="370"/><line x1="331.4" y1="65" x2="331.4" y2="370"/>
+    <line x1="437.1" y1="65" x2="437.1" y2="370"/><line x1="542.9" y1="65" x2="542.9" y2="370"/><line x1="754.3" y1="65" x2="754.3" y2="370"/><line x1="860" y1="65" x2="860" y2="370"/>
+  </g>
+  <line x1="648.6" y1="60" x2="648.6" y2="370" stroke="#dc2626" stroke-width="2"/>
+  <text x="652" y="72" font-size="11" fill="#dc2626">1 (contradiction needs &lt; 1)</text>
+  <line x1="574.6" y1="60" x2="574.6" y2="370" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <text x="500" y="384" font-size="11" fill="#6b7280">0.993 playbook bar (room for rationalisation)</text>
+  <g font-size="11" fill="#374151" text-anchor="middle">
+    <text x="120" y="398">0.95</text><text x="225.7" y="398">0.96</text><text x="331.4" y="398">0.97</text><text x="437.1" y="398">0.98</text>
+    <text x="542.9" y="398">0.99</text><text x="648.6" y="398">1.00</text><text x="754.3" y="398">1.01</text><text x="860" y="398">1.02</text>
+  </g>
+  <!-- d = 41 -->
+  <text x="20" y="106" font-size="14" font-weight="600" fill="#111827">d = 41</text>
+  <rect x="120" y="84" width="497.9" height="18" fill="#9ca3af"/><rect x="617.9" y="84" width="104.7" height="18" fill="#dc2626" opacity="0.75"/>
+  <text x="728" y="97" font-size="11" fill="#111827">current + rem: 1.007</text>
+  <rect x="120" y="106" width="370" height="18" fill="#93c5fd"/><rect x="490" y="106" width="24.3" height="18" fill="#93c5fd" opacity="0.45"/>
+  <text x="520" y="119" font-size="11" fill="#111827">coupled, 114-box cover: 0.9850 (+0.0023 staged est.)</text>
+  <rect x="120" y="128" width="272.7" height="18" fill="#2563eb"/><rect x="392.7" y="128" width="24.3" height="18" fill="#2563eb" opacity="0.4"/>
+  <text x="423" y="141" font-size="11" fill="#111827">coupled + R(z^4) keys, 68-box cover: 0.9758</text>
+  <!-- d = 36 -->
+  <text x="20" y="196" font-size="14" font-weight="600" fill="#111827">d = 36</text>
+  <rect x="120" y="174" width="559.2" height="18" fill="#9ca3af"/>
+  <text x="685" y="187" font-size="11" fill="#111827">current (rem = 0): 1.0029</text>
+  <rect x="120" y="196" width="394.3" height="18" fill="#93c5fd"/>
+  <text x="520" y="209" font-size="11" fill="#111827">coupled, point g = 0 only: 0.9873</text>
+  <rect x="120" y="218" width="316.1" height="18" fill="#2563eb"/>
+  <text x="442" y="231" font-size="11" fill="#111827">coupled + keys, 58-box cover: 0.9799</text>
+  <!-- d = 32 -->
+  <text x="20" y="286" font-size="14" font-weight="600" fill="#111827">d = 32</text>
+  <rect x="120" y="264" width="615.3" height="18" fill="#9ca3af"/>
+  <text x="741" y="277" font-size="11" fill="#111827">current (rem = 0): 1.0082</text>
+  <rect x="120" y="286" width="442.9" height="18" fill="#93c5fd"/>
+  <text x="569" y="299" font-size="11" fill="#111827">coupled, point g = 0 only: 0.9919</text>
+  <rect x="120" y="308" width="347.8" height="18" fill="#2563eb"/>
+  <text x="474" y="321" font-size="11" fill="#111827">coupled + keys, 58-box cover: 0.9829</text>
+  <!-- legend -->
+  <g font-size="11" fill="#374151">
+    <rect x="20" y="425" width="14" height="10" fill="#9ca3af"/><text x="40" y="434">current: box + Schur remainder + separate certificates (cyclotomic keys)</text>
+    <rect x="20" y="443" width="14" height="10" fill="#dc2626" opacity="0.75"/><text x="40" y="452">exact Schur remainder rem/4 (fork 9, sig = -1)</text>
+    <rect x="460" y="425" width="14" height="10" fill="#93c5fd"/><text x="480" y="434">coupled Verblunsky bound (OPUC), cyclotomic keys</text>
+    <rect x="460" y="443" width="14" height="10" fill="#2563eb"/><text x="480" y="452">coupled + KEYS agent's R(z^4) keys</text>
+    <text x="20" y="476">Pale tail = measured per-box staging/rounding loss 0.0017 + angle-grid 0.0006 (2 boxes only). Covers at d = 36, 32 at x = top only.</text>
+    <text x="20" y="492">Margin at d = infinity for every method: 1 - theta^(-1/2) (theta^3 = theta + 1). Nothing in this figure is proved.</text>
+  </g>
+</svg></div><div style="width:720px;height:400px;border:1px solid #e4e4e7;box-sizing:content-box"><svg width="720" height="400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="900" height="500" fill="#ffffff"/>
+  <text x="20" y="28" font-size="17" font-weight="600" fill="#111827">Box cover of the Verblunsky cube (g1, g2, g3) in [-1,1]^3, m = k = 4, d = 41</text>
+  <text x="20" y="48" font-size="12" fill="#6b7280">SCHEMATIC slice in the (g1, g3) plane; the counts and widths on the right are the real ones from k4OPUC_bb41_0985.log [N].</text>
+  <!-- square [-1,1]^2 at (60..460, 60..460) mapped px = 260 + 200 g -->
+  <rect x="60" y="70" width="400" height="400" fill="#f3f4f6" stroke="#374151" stroke-width="1.5"/>
+  <g stroke="#9ca3af" stroke-width="1">
+    <line x1="260" y1="70" x2="260" y2="470"/><line x1="60" y1="270" x2="460" y2="270"/>
+    <line x1="160" y1="70" x2="160" y2="470"/><line x1="360" y1="70" x2="360" y2="470"/>
+    <line x1="60" y1="170" x2="460" y2="170"/><line x1="60" y1="370" x2="460" y2="370"/>
+    <line x1="210" y1="170" x2="210" y2="370"/><line x1="310" y1="170" x2="310" y2="370"/>
+    <line x1="160" y1="220" x2="360" y2="220"/><line x1="160" y1="320" x2="360" y2="320"/>
+    <line x1="235" y1="220" x2="235" y2="320"/><line x1="285" y1="220" x2="285" y2="320"/>
+    <line x1="210" y1="245" x2="310" y2="245"/><line x1="210" y1="295" x2="310" y2="295"/>
+  </g>
+  <!-- worst leaves (accent) -->
+  <rect x="210" y="270" width="50" height="50" fill="#2563eb" opacity="0.28"/>
+  <rect x="260" y="220" width="50" height="50" fill="#2563eb" opacity="0.28"/>
+  <circle cx="260" cy="270" r="4" fill="#111827"/>
+  <text x="266" y="286" font-size="11" fill="#111827">g = 0 (pull-back, Boyd-type): 0.98285</text>
+  <g font-size="11" fill="#374151">
+    <text x="252" y="482">g1</text><text x="36" y="274">g3</text>
+    <text x="54" y="484">-1</text><text x="452" y="484">1</text><text x="44" y="474">-1</text><text x="48" y="76">1</text>
+  </g>
+  <text x="66" y="90" font-size="11" fill="#374151">outer boxes (|g| up to 1): closed by the tilt beta,</text>
+  <text x="66" y="104" font-size="11" fill="#374151">i.e. joint infeasibility of O_n = -I_n(g), n &lt; 4</text>
+  <text x="66" y="456" font-size="11" fill="#dc2626">without the tilt: 406 of 430 leaves fail, up to 1.31 near |g| = 1</text>
+  <!-- right panel -->
+  <g font-size="12" fill="#111827">
+    <text x="500" y="90" font-weight="600">Per box (float version):</text>
+    <text x="500" y="110">1. annulus [u1, u2] of the 4 inside-root depths over the box (Lemma A)</text>
+    <text x="500" y="128">2. one LP: Lemma T (tilt beta_1..3 on O_1..O_3) + Lemma B</text>
+    <text x="512" y="144">(inside roots on the two annulus circles) + cyclotomic/R(z^4) keys</text>
+    <text x="500" y="162">3. bound = [ sup_box (sig I_4 + beta.I) + Cert ] / 4 ;  bisect if too big</text>
+    <text x="500" y="200" font-weight="600">Real covers [N], x = top:</text>
+    <text x="500" y="220">target 0.990: 46 leaves, worst 0.9896</text>
+    <text x="500" y="238">target 0.985: 114 leaves, worst 0.9850</text>
+    <text x="512" y="254" fill="#374151">widths 1:16, 1/2:24, 1/4:24, 1/8:18, 1/16:22, 1/32:10</text>
+    <text x="500" y="272">x = 0.96 top, target 0.985: 48 leaves, worst 0.9849</text>
+    <text x="500" y="290">with R(z^4) keys, target 0.976: 68 leaves, worst 0.9758</text>
+    <text x="500" y="308">keys, d = 36: 58 leaves, 0.9799; d = 32: 58 leaves, 0.9829</text>
+    <text x="500" y="346" font-weight="600">Worst leaves sit off-centre:</text>
+    <text x="500" y="366">e.g. [-0.25,0] x [0,0.25] x [-0.25,0] (0.9896 at width 1/4),</text>
+    <text x="500" y="384">on the "ridge" g3 ~ +-g1 found by PICK (excess over g = 0</text>
+    <text x="500" y="402">up to +0.0006, so g = 0 is NOT the exact maximum).</text>
+    <text x="500" y="440" fill="#6b7280">Float sup over each box by cutting planes: can under-estimate.</text>
+    <text x="500" y="458" fill="#6b7280">The Arb version must replace it by a schur_rig3-type B&amp;B.</text>
+  </g>
+</svg></div></div><div style="display:flex;gap:32px"><div style="width:720px;height:400px;border:1px solid #e4e4e7;box-sizing:content-box"><svg width="720" height="400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="900" height="500" fill="#ffffff"/>
+  <text x="20" y="28" font-size="17" font-weight="600" fill="#111827">The staircase: once m = 4 is fixed by coupling + keys, m = k - 1 = 3 binds next</text>
+  <text x="20" y="48" font-size="12" fill="#6b7280">g_m = (bound on sig S_m)/m for k = 4 at x = top, need g_m &lt; 1 for every m &lt;= 4. [N] float, AI-only. Axis truncated at 0.94.</text>
+  <g stroke="#e5e7eb"><line x1="90" y1="383.3" x2="860" y2="383.3"/><line x1="90" y1="346.7" x2="860" y2="346.7"/><line x1="90" y1="310" x2="860" y2="310"/>
+    <line x1="90" y1="273.3" x2="860" y2="273.3"/><line x1="90" y1="236.7" x2="860" y2="236.7"/><line x1="90" y1="163.3" x2="860" y2="163.3"/><line x1="90" y1="126.7" x2="860" y2="126.7"/></g>
+  <line x1="90" y1="420" x2="860" y2="420" stroke="#374151"/>
+  <line x1="90" y1="200" x2="860" y2="200" stroke="#dc2626" stroke-width="2" stroke-dasharray="6,4"/>
+  <text x="810" y="194" font-size="11" fill="#dc2626">1.00</text>
+  <g font-size="11" fill="#374151" text-anchor="end">
+    <text x="84" y="424">0.94</text><text x="84" y="387">0.95</text><text x="84" y="350">0.96</text><text x="84" y="314">0.97</text>
+    <text x="84" y="277">0.98</text><text x="84" y="240">0.99</text><text x="84" y="204">1.00</text><text x="84" y="167">1.01</text><text x="84" y="130">1.02</text>
+  </g>
+  <!-- d = 32 -->
+  <rect x="130" y="390.7" width="34" height="29.3" fill="#d1d5db"/><rect x="174" y="288" width="34" height="132" fill="#d1d5db"/>
+  <rect x="218" y="212.8" width="34" height="207.2" fill="#9ca3af"/><rect x="262" y="126.7" width="34" height="293.3" fill="#d1d5db"/>
+  <rect x="306" y="262.7" width="34" height="157.3" fill="#2563eb"/>
+  <text x="147" y="384" font-size="10" text-anchor="middle">0.948</text><text x="191" y="282" font-size="10" text-anchor="middle">0.976</text>
+  <text x="235" y="207" font-size="10" text-anchor="middle" fill="#dc2626">0.996</text><text x="279" y="121" font-size="10" text-anchor="middle">1.020</text>
+  <text x="323" y="257" font-size="10" text-anchor="middle">0.983</text>
+  <!-- d = 36 -->
+  <rect x="370" y="394.3" width="34" height="25.7" fill="#d1d5db"/><rect x="414" y="295.3" width="34" height="124.7" fill="#d1d5db"/>
+  <rect x="458" y="227.5" width="34" height="192.5" fill="#9ca3af"/><rect x="502" y="152.3" width="34" height="267.7" fill="#d1d5db"/>
+  <rect x="546" y="273.7" width="34" height="146.3" fill="#2563eb"/>
+  <text x="387" y="388" font-size="10" text-anchor="middle">0.947</text><text x="431" y="289" font-size="10" text-anchor="middle">0.974</text>
+  <text x="475" y="222" font-size="10" text-anchor="middle" fill="#dc2626">0.993</text><text x="519" y="147" font-size="10" text-anchor="middle">1.013</text>
+  <text x="563" y="268" font-size="10" text-anchor="middle">0.980</text>
+  <!-- d = 41 -->
+  <rect x="698" y="240.3" width="34" height="179.7" fill="#9ca3af"/><rect x="742" y="174.3" width="34" height="245.7" fill="#d1d5db"/>
+  <rect x="786" y="288.9" width="34" height="131.1" fill="#2563eb"/>
+  <text x="715" y="235" font-size="10" text-anchor="middle">&lt;=0.989</text><text x="759" y="169" font-size="10" text-anchor="middle">1.007</text>
+  <text x="803" y="283" font-size="10" text-anchor="middle">0.976</text>
+  <text x="625" y="410" font-size="10" fill="#6b7280">m = 1, 2: not</text><text x="625" y="398" font-size="10" fill="#6b7280">tabulated</text>
+  <g font-size="11" fill="#374151" text-anchor="middle">
+    <text x="147" y="436">m=1</text><text x="191" y="436">m=2</text><text x="235" y="436">m=3</text><text x="279" y="436">m=4</text><text x="323" y="436">m=4 new</text>
+    <text x="387" y="436">m=1</text><text x="431" y="436">m=2</text><text x="475" y="436">m=3</text><text x="519" y="436">m=4</text><text x="563" y="436">m=4 new</text>
+    <text x="715" y="436">m=3</text><text x="759" y="436">m=4</text><text x="803" y="436">m=4 new</text>
+    <text x="235" y="456" font-size="13" font-weight="600" fill="#111827">d = 32</text><text x="475" y="456" font-size="13" font-weight="600" fill="#111827">d = 36</text><text x="759" y="456" font-size="13" font-weight="600" fill="#111827">d = 41</text>
+  </g>
+  <g font-size="11" fill="#374151">
+    <rect x="20" y="468" width="14" height="10" fill="#d1d5db"/><text x="40" y="477">box method with exact remainder (K4-PICK.md table; d = 41 m = 4 from fork 9)</text>
+    <rect x="20" y="482" width="14" height="10" fill="#2563eb"/><text x="40" y="491">m = 4 after coupling + R(z^4) keys (box cover, ideal LP; add about 0.002 staging)</text>
+    <rect x="560" y="468" width="14" height="10" fill="#9ca3af"/><text x="580" y="477">m = 3: the new binding step at d = 32, 36</text>
+  </g>
+</svg></div></div></section><section style="display:flex;flex-direction:column;gap:14px;border-top:1px solid #e4e4e7;padding-top:24px">
+<div style="display:flex;align-items:baseline;gap:16px"><h2 style="margin:0;font-size:26px;font-weight:700">k = 4: the confinement lemma</h2><span style="font-size:14px;color:#2563eb;font-weight:600">proved d = 44–45 · lemma unrefereed</span><span style="font-size:13px;color:#71717a">explain/CONFINEMENT.md</span></div>
+<ul style="margin:0;padding-left:22px;font-size:16px;line-height:1.45;color:#27272a;max-width:1400px"><li style="margin:0 0 6px 0">A Schur–Cohn test in Arb proves that, on each small box of Schur parameters, the 4 inside roots lie in a thin ring. The certificate then only has to hold on the ring&#x27;s two circles.</li><li style="margin:0 0 6px 0">It moved k = 4 from d ≥ 49 down to d ≥ 44 (needed only at 44 and 45).</li><li style="margin:0 0 6px 0">Why only about 0.01 of gain: one ring must cover a whole box, so it stays wide; the inside angles carry no information; the remainder from lower moments is untouched.</li><li style="margin:0 0 6px 0">It is a coarse version of the coupled bound and supplies two of its three ingredients. Main risk: the new code for 44–45 has had no independent review.</li></ul>
+<div style="display:flex;gap:32px"><div style="width:720px;height:416px;border:1px solid #e4e4e7;box-sizing:content-box"><svg width="720" height="416" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="900" height="520" fill="#ffffff"/>
+  <text x="450" y="28" text-anchor="middle" font-size="17" font-weight="600" fill="#111827">Where the k = 4 inside roots may lie (top condition m = k, d = 41, x = x_top = L_B(1 - 4/41), about 0.381)</text>
+  <text x="450" y="48" text-anchor="middle" font-size="12" fill="#6b7280">radii to scale; u = log(1/|z|) is the depth of a root; AI-only, unrefereed</text>
+
+  <!-- left: standard -->
+  <text x="225" y="78" text-anchor="middle" font-size="14" font-weight="600" fill="#374151">Standard certificate lemma</text>
+  <text x="225" y="96" text-anchor="middle" font-size="12" fill="#6b7280">only known: depths u_i &gt; 0, sum u_i = x</text>
+  <circle cx="225" cy="290" r="180" fill="#e5e7eb" stroke="#374151" stroke-width="1.5"/>
+  <circle cx="225" cy="290" r="123" fill="#ffffff" stroke="#9ca3af" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="225" y="294" text-anchor="middle" font-size="11" fill="#6b7280">|z| = e^(-x), about 0.68</text>
+  <text x="225" y="310" text-anchor="middle" font-size="11" fill="#6b7280">(one root alone at full depth)</text>
+  <circle cx="404" cy="282" r="4.5" fill="#dc2626"/>
+  <circle cx="225" cy="111" r="4.5" fill="#dc2626"/>
+  <circle cx="110" cy="200" r="4.5" fill="#dc2626"/>
+  <circle cx="150" cy="390" r="4.5" fill="#dc2626"/>
+  <text x="225" y="492" text-anchor="middle" font-size="12" fill="#dc2626">worst case [N]: roots hug |z| = 1 under the peaks of W</text>
+  <text x="225" y="508" text-anchor="middle" font-size="12" fill="#374151">grey: allowed region</text>
+
+  <!-- right: confined -->
+  <text x="675" y="78" text-anchor="middle" font-size="14" font-weight="600" fill="#374151">With the confinement lemma (Lemma A)</text>
+  <text x="675" y="96" text-anchor="middle" font-size="12" fill="#6b7280">Schur-Cohn in Arb proves e^(-u2) &lt;= |a_i| &lt; e^(-u1) on a box</text>
+  <circle cx="675" cy="290" r="176" fill="#dbeafe" stroke="none"/>
+  <circle cx="675" cy="290" r="152.5" fill="#ffffff" stroke="none"/>
+  <circle cx="675" cy="290" r="180" fill="none" stroke="#374151" stroke-width="1.5"/>
+  <circle cx="675" cy="290" r="176" fill="none" stroke="#2563eb" stroke-width="1.2"/>
+  <circle cx="675" cy="290" r="152.5" fill="none" stroke="#2563eb" stroke-width="1.2"/>
+  <circle cx="675" cy="290" r="163.7" fill="none" stroke="#111827" stroke-width="1" stroke-dasharray="3 3"/>
+  <circle cx="838.7" cy="290" r="4.5" fill="#2563eb"/>
+  <circle cx="675" cy="126.3" r="4.5" fill="#2563eb"/>
+  <circle cx="511.3" cy="290" r="4.5" fill="#2563eb"/>
+  <circle cx="675" cy="453.7" r="4.5" fill="#2563eb"/>
+  <line x1="675" y1="290" x2="790" y2="210" stroke="#9ca3af" stroke-width="1"/>
+  <text x="682" y="275" font-size="11" fill="#2563eb">blue ring: u in [0.023, 0.166]</text>
+  <text x="682" y="290" font-size="11" fill="#2563eb">(sampled over the whole box, d = 41)</text>
+  <text x="682" y="312" font-size="11" fill="#111827">dashed: Boyd pull-back, u = x/4, about 0.095</text>
+  <text x="682" y="327" font-size="11" fill="#111827">dots: z^4 = e^(-x), Boyd's family</text>
+  <text x="675" y="492" text-anchor="middle" font-size="12" fill="#2563eb">roots kept off |z| = 1 by at least 0.023 in depth [P on boxes]</text>
+  <text x="675" y="508" text-anchor="middle" font-size="12" fill="#374151">a per-box ring is thinner; at g = 0 it shrinks to the dashed circle</text>
+</svg></div><div style="width:720px;height:416px;border:1px solid #e4e4e7;box-sizing:content-box"><svg width="720" height="416" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="900" height="520" fill="#ffffff"/>
+  <text x="450" y="28" text-anchor="middle" font-size="17" font-weight="600" fill="#111827">k = 4, top condition m = 4: ideal float value of sig S_4 / 4 bound vs degree d (need &lt; 1)</text>
+  <text x="450" y="46" text-anchor="middle" font-size="12" fill="#6b7280">max over sig and x in {1, 0.96, 0.92} x_top; ideal per-x LP, no rationalisation [N]; AI-only, unrefereed</text>
+  <!-- proved band -->
+  <rect x="504.6" y="60" width="148.1" height="380" fill="#dbeafe" opacity="0.6"/>
+  <text x="578.6" y="76" text-anchor="middle" font-size="11" fill="#2563eb">[P] 44..48 via confinement</text>
+  <rect x="652.7" y="60" width="207.3" height="380" fill="#f3f4f6"/>
+  <text x="756" y="76" text-anchor="middle" font-size="11" fill="#6b7280">[P] d &gt;= 49 (fork 7 and earlier)</text>
+  <!-- axes -->
+  <line x1="90" y1="440" x2="860" y2="440" stroke="#374151"/>
+  <line x1="90" y1="60" x2="90" y2="440" stroke="#374151"/>
+  <g font-size="11" fill="#374151" text-anchor="end">
+    <text x="84" y="444">0.975</text><text x="84" y="389.7">0.980</text><text x="84" y="335.4">0.985</text><text x="84" y="281.1">0.990</text>
+    <text x="84" y="226.9">0.995</text><text x="84" y="172.6">1.000</text><text x="84" y="118.3">1.005</text><text x="84" y="64">1.010</text>
+  </g>
+  <g stroke="#e5e7eb"><line x1="90" y1="385.7" x2="860" y2="385.7"/><line x1="90" y1="331.4" x2="860" y2="331.4"/><line x1="90" y1="277.1" x2="860" y2="277.1"/><line x1="90" y1="222.9" x2="860" y2="222.9"/><line x1="90" y1="114.3" x2="860" y2="114.3"/></g>
+  <g font-size="11" fill="#374151" text-anchor="middle">
+    <text x="90" y="458">30</text><text x="149.2" y="458">32</text><text x="267.7" y="458">36</text><text x="386.2" y="458">40</text>
+    <text x="504.6" y="458">44</text><text x="563.8" y="458">46</text><text x="623.1" y="458">48</text><text x="682.3" y="458">50</text><text x="741.5" y="458">52</text><text x="800.8" y="458">54</text>
+  </g>
+  <text x="475" y="478" text-anchor="middle" font-size="12" fill="#374151">degree d</text>
+  <!-- cut lines -->
+  <line x1="90" y1="168.6" x2="860" y2="168.6" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="96" y="162" font-size="11" fill="#dc2626">1 = the integer bound |S_4|/4 &gt;= 1 (must stay below)</text>
+  <line x1="90" y1="179.4" x2="860" y2="179.4" stroke="#dc2626" stroke-width="1" stroke-dasharray="5 4"/>
+  <text x="96" y="194" font-size="11" fill="#dc2626">0.999: empirical pass line (see md)</text>
+  <!-- base -->
+  <polyline fill="none" stroke="#6b7280" stroke-width="2" points="415.8,91.5 504.6,130.6 563.8,153.4 593.5,163.1 652.7,182.6 771.2,216.2"/>
+  <g fill="#6b7280"><circle cx="415.8" cy="91.5" r="3.5"/><circle cx="504.6" cy="130.6" r="3.5"/><circle cx="563.8" cy="153.4" r="3.5"/><circle cx="593.5" cy="163.1" r="3.5"/><circle cx="652.7" cy="182.6" r="3.5"/><circle cx="771.2" cy="216.2" r="3.5"/></g>
+  <text x="300" y="96" font-size="11" fill="#6b7280">standard lemma (base)</text>
+  <!-- confined -->
+  <polyline fill="none" stroke="#2563eb" stroke-width="2" points="415.8,194.4 504.6,227.2 563.8,247.8 593.5,257.6 652.7,275.0 771.2,314.1"/>
+  <g fill="#2563eb"><circle cx="415.8" cy="194.4" r="3.5"/><circle cx="504.6" cy="227.2" r="3.5"/><circle cx="563.8" cy="247.8" r="3.5"/><circle cx="593.5" cy="257.6" r="3.5"/><circle cx="652.7" cy="275.0" r="3.5"/><circle cx="771.2" cy="314.1" r="3.5"/></g>
+  <text x="240" y="222" font-size="11" fill="#2563eb">with one sampled annulus</text>
+  <text x="240" y="236" font-size="11" fill="#2563eb">(gain about 0.009-0.010)</text>
+  <!-- coupled -->
+  <polyline fill="none" stroke="#111827" stroke-width="1.5" stroke-dasharray="4 3" points="149.2,256.5 267.7,306.5 415.8,353.1"/>
+  <g fill="#111827"><circle cx="149.2" cy="256.5" r="3"/><circle cx="267.7" cy="306.5" r="3"/><circle cx="415.8" cy="353.1" r="3"/></g>
+  <rect x="411.8" y="327.4" width="8" height="8" fill="none" stroke="#111827" stroke-width="1.5"/>
+  <text x="160" y="380" font-size="11" fill="#111827">K4-OPUC coupled bound [N]: dots at g = 0 (d = 32, 36, 41),</text>
+  <text x="160" y="394" font-size="11" fill="#111827">square = finite cover of the whole g-cube at d = 41 (0.9850)</text>
+  <!-- untested -->
+  <text x="415.8" y="128" text-anchor="middle" font-size="11" fill="#dc2626">d = 41: probe killed,</text>
+  <text x="415.8" y="141" text-anchor="middle" font-size="11" fill="#dc2626">no verdict</text>
+</svg></div></div></section><section style="display:flex;flex-direction:column;gap:14px;border-top:1px solid #e4e4e7;padding-top:24px">
+<div style="display:flex;align-items:baseline;gap:16px"><h2 style="margin:0;font-size:26px;font-weight:700">k = 5: why it stops near 75</h2><span style="font-size:14px;color:#2563eb;font-weight:600">proved d ≥ 75</span><span style="font-size:13px;color:#71717a">explain/K5.md</span></div>
+<ul style="margin:0;padding-left:22px;font-size:16px;line-height:1.45;color:#27272a;max-width:1400px"><li style="margin:0 0 6px 0">d = 73 and 74 pass the rigorous check, but their certificates are not all verified yet (4 of 79 and 0 of 80 when stopped).</li><li style="margin:0 0 6px 0">Stopped mostly by cost (about 3 CPU h per degree, going down one degree at a time); the float margin also shrinks by about 0.0005 per degree.</li><li style="margin:0 0 6px 0">Method limits: current pipeline about 67; coupled method + confinement about 48 (then m = 4 binds); 32–47 needs an m &lt; k version or a new input.</li></ul>
+<div style="display:flex;gap:32px"><div style="width:720px;height:416px;border:1px solid #e4e4e7;box-sizing:content-box"><svg width="720" height="416" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="900" height="520" fill="#ffffff"/>
+  <!-- plot area: x from d=30 (px 90) to d=100 (px 850): 10.857 px per degree; y from 0.975 (px 440) to 1.040 (px 60): 5846 px per unit -->
+  <text x="450" y="28" text-anchor="middle" font-size="17" fill="#111">k = 5: worst condition value g_5 = (10 sinh x + rem + B_5)/5 against degree d</text>
+  <text x="450" y="48" text-anchor="middle" font-size="12" fill="#555">Boyd's bound holds at degree d if g_m &lt; 1 for every m &lt;= 5 (and every x). AI-only, unrefereed.</text>
+  <!-- grid -->
+  <g stroke="#e5e7eb" stroke-width="1">
+    <line x1="90" y1="440" x2="850" y2="440"/><line x1="90" y1="352" x2="850" y2="352"/>
+    <line x1="90" y1="264" x2="850" y2="264"/><line x1="90" y1="177" x2="850" y2="177"/>
+    <line x1="90" y1="89" x2="850" y2="89"/>
+  </g>
+  <!-- y axis labels: 0.975 440, 0.990 352, 1.005 264, 1.020 177, 1.035 89 -->
+  <g font-size="11" fill="#444" text-anchor="end">
+    <text x="84" y="444">0.975</text><text x="84" y="356">0.990</text><text x="84" y="268">1.005</text>
+    <text x="84" y="181">1.020</text><text x="84" y="93">1.035</text>
+  </g>
+  <!-- x axis: d = 30..100 every 10 -->
+  <line x1="90" y1="440" x2="850" y2="440" stroke="#111"/>
+  <line x1="90" y1="60" x2="90" y2="440" stroke="#111"/>
+  <g font-size="11" fill="#444" text-anchor="middle">
+    <text x="90" y="458">30</text><text x="199" y="458">40</text><text x="307" y="458">50</text>
+    <text x="416" y="458">60</text><text x="524" y="458">70</text><text x="633" y="458">80</text>
+    <text x="741" y="458">90</text><text x="850" y="458">100</text>
+  </g>
+  <text x="470" y="480" text-anchor="middle" font-size="12" fill="#111">degree d</text>
+  <text x="30" y="250" text-anchor="middle" font-size="12" fill="#111" transform="rotate(-90 30 250)">worst g_m over x</text>
+  <!-- cut line g = 1 : y = 440 - (1-0.975)*5846 = 293.9 -->
+  <line x1="90" y1="294" x2="850" y2="294" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="846" y="287" text-anchor="end" font-size="12" fill="#dc2626">cut: g = 1 (above: method fails)</text>
+  <!-- search wall: d <= 31 covered -->
+  <rect x="90" y="60" width="11" height="380" fill="#9ca3af" opacity="0.35"/>
+  <text x="104" y="74" font-size="11" fill="#374151">search covers d &lt;= 31</text>
+  <!-- proved band d >= 75 -->
+  <rect x="579" y="60" width="271" height="380" fill="#2563eb" opacity="0.07"/>
+  <text x="710" y="74" text-anchor="middle" font-size="12" fill="#2563eb">proved [P]: every d &gt;= 75 (Arb certificates)</text>
+  <!-- open gap -->
+  <text x="330" y="74" text-anchor="middle" font-size="12" fill="#dc2626">open: 32 &lt;= d &lt;= 74</text>
+  <!-- old float per-degree curve (sampled remainder, standard certs, explore.py) [N]:
+       d=41 1.0325 ; 50 1.0208 ; 60 1.0114 ; 70 1.0041 ; 80 0.9987 ; 90 0.9941
+       y = 440 - (v-0.975)*5846 -->
+  <polyline fill="none" stroke="#6b7280" stroke-width="2" points="210,104 307,173 416,228 524,270 633,302 741,329"/>
+  <g fill="#6b7280"><circle cx="210" cy="104" r="3"/><circle cx="307" cy="173" r="3"/><circle cx="416" cy="228" r="3"/><circle cx="524" cy="270" r="3"/><circle cx="633" cy="302" r="3"/><circle cx="741" cy="329" r="3"/></g>
+  <text x="214" y="98" font-size="11" fill="#4b5563">[N] standard certificates, 3-5 design points</text>
+  <!-- precision per-degree certificates, f3_where.py point maxima [N]:
+       72 0.9957 ; 73 0.9951 ; 74 0.9946 ; 75 0.9942 ; 77 0.9938 ; 80 0.9927 -->
+  <polyline fill="none" stroke="#2563eb" stroke-width="2" points="546,319 557,323 568,325 579,328 600,330 633,337"/>
+  <g fill="#2563eb"><circle cx="546" cy="319" r="3"/><circle cx="557" cy="323" r="3"/><circle cx="568" cy="325" r="3"/><circle cx="579" cy="328" r="3"/><circle cx="600" cy="330" r="3"/><circle cx="633" cy="337" r="3"/></g>
+  <text x="640" y="352" font-size="11" fill="#2563eb">[N] fine designs (5-8 points) used by fork 3</text>
+  <!-- ideal-LP law, GAP-PATTERN [N]: g5 = 1 at 66.9 ; g5(65) = 1.0012 ; g5(74) ~ 0.9958 (top) / 0.9971 (x/top .93) -->
+  <polyline fill="none" stroke="#111" stroke-width="1.5" stroke-dasharray="2 3" points="470,287 491,294 568,311"/>
+  <g fill="#111"><circle cx="470" cy="287" r="3"/><circle cx="491" cy="294" r="3.5"/></g>
+  <text x="640" y="250" font-size="11" fill="#111">[N] ideal per-x LP (GAP-PATTERN):</text>
+  <text x="640" y="264" font-size="11" fill="#111">method limit d* = 66.9 (about 67-69)</text>
+  <!-- m = 4 wall at d about 47.5 -->
+  <line x1="280" y1="60" x2="280" y2="440" stroke="#111" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="284" y="410" font-size="11" fill="#111">m = 4 wall, d about 47.5 [N]</text>
+  <text x="284" y="424" font-size="11" fill="#111">(g_4 = 1 there; top-only tools stop here)</text>
+  <!-- confinement point at d=60 (f9): 1.0046 base -> 0.9949 confined -->
+  <g><circle cx="416" cy="267" r="3.5" fill="#fff" stroke="#111"/><circle cx="416" cy="324" r="3.5" fill="#111"/>
+  <line x1="416" y1="271" x2="416" y2="320" stroke="#111" stroke-width="1"/>
+  <text x="410" y="318" text-anchor="end" font-size="11" fill="#111">d = 60: confinement 1.0046 to 0.9949 [N]</text></g>
+  <!-- probes status markers -->
+  <text x="640" y="366" font-size="10" fill="#2563eb">d = 73, 74: rigorous probes pass, certificates unverified</text>
+</svg></div></div></section><section style="display:flex;flex-direction:column;gap:14px;border-top:1px solid #e4e4e7;padding-top:24px">
+<div style="display:flex;align-items:baseline;gap:16px"><h2 style="margin:0;font-size:26px;font-weight:700">Exact search</h2><span style="font-size:14px;color:#2563eb;font-weight:600">proved d ≤ 32, all k (d = 32: 13 Dec 08:30) · d = 33 running, 34 queued</span><span style="font-size:13px;color:#71717a">explain/SEARCH.md</span></div>
+<ul style="margin:0;padding-left:22px;font-size:16px;line-height:1.45;color:#27272a;max-width:1400px"><li style="margin:0 0 6px 0">The search tree grows about 1.62× per degree. Nearly all the time goes into coefficient prefixes that pass every test but never complete; the real answers (cyclotomic products) grow only about 1.3× per degree.</li><li style="margin:0 0 6px 0">A k-restricted search was a dead end: a partial coefficient list cannot tell how many roots lie inside.</li><li style="margin:0 0 6px 0">A smarter search would enumerate only irreducible non-cyclotomic polynomials with arithmetic pruning (untried).</li></ul>
+<div style="display:flex;gap:32px"><div style="width:720px;height:432px;border:1px solid #e4e4e7;box-sizing:content-box"><svg width="720" height="432" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="12">
+  <rect width="900" height="540" fill="#ffffff"/>
+  <text x="80" y="28" font-size="16" font-weight="600" fill="#111827">Exhaustive search at Boyd's radius: cost per degree, and the gaps it would have to close</text>
+  <text x="80" y="46" fill="#6b7280">Nodes of the exact Toeplitz search tree (log scale). Measured [P runs] d = 28..31, partial d = 32; extrapolated [N] at the measured ratio of about 1.62 per degree. AI-only, unrefereed.</text>
+
+  <!-- proved-by-search zone -->
+  <rect x="80" y="60" width="79.5" height="380" fill="#f3f4f6"/>
+  <text x="84" y="76" fill="#374151">all d &lt;= 31</text>
+  <text x="84" y="90" fill="#374151">proved by search</text>
+
+  <!-- axes -->
+  <line x1="80" y1="440" x2="860" y2="440" stroke="#9ca3af"/>
+  <line x1="80" y1="60" x2="80" y2="440" stroke="#9ca3af"/>
+  <!-- y ticks: log10 nodes 8..20, y = 440 - (l-8)*31.67 -->
+  <g fill="#6b7280" text-anchor="end">
+    <text x="74" y="444">10^8</text>
+    <text x="74" y="380.7">10^10</text>
+    <text x="74" y="317.3">10^12</text>
+    <text x="74" y="254">10^14</text>
+    <text x="74" y="190.7">10^16</text>
+    <text x="74" y="127.3">10^18</text>
+    <text x="74" y="64">10^20</text>
+  </g>
+  <g stroke="#e5e7eb">
+    <line x1="80" y1="376.7" x2="860" y2="376.7"/>
+    <line x1="80" y1="313.3" x2="860" y2="313.3"/>
+    <line x1="80" y1="250" x2="860" y2="250"/>
+    <line x1="80" y1="186.7" x2="860" y2="186.7"/>
+    <line x1="80" y1="123.3" x2="860" y2="123.3"/>
+  </g>
+  <!-- x ticks: x = 80 + (d-26)*14.44 -->
+  <g fill="#6b7280" text-anchor="middle">
+    <text x="108.9" y="456">28</text>
+    <text x="166.7" y="456">32</text>
+    <text x="224.4" y="456">36</text>
+    <text x="282.2" y="456">40</text>
+    <text x="368.9" y="456">46</text>
+    <text x="455.5" y="456">52</text>
+    <text x="571" y="456">60</text>
+    <text x="715.4" y="456">70</text>
+    <text x="830.9" y="456">78</text>
+  </g>
+  <text x="470" y="472" fill="#374151" text-anchor="middle">degree d</text>
+  <text x="22" y="250" fill="#374151" transform="rotate(-90 22 250)" text-anchor="middle">search nodes</text>
+
+  <!-- budget lines (at about 1.5e5 nodes per core-second, measured) -->
+  <line x1="80" y1="346.3" x2="860" y2="346.3" stroke="#6b7280" stroke-dasharray="5 4"/>
+  <text x="856" y="341" fill="#6b7280" text-anchor="end">1 core-week</text>
+  <line x1="80" y1="292.1" x2="860" y2="292.1" stroke="#6b7280" stroke-dasharray="5 4"/>
+  <text x="856" y="287" fill="#6b7280" text-anchor="end">1 core-year</text>
+
+  <!-- extrapolation [N] -->
+  <polyline points="152.2,391.2 166.7,383.8 282.2,331.5 412.2,271.8 498.8,232 830.9,79.6" fill="none" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="520" y="215" fill="#2563eb">extrapolated x1.62 per degree [N]</text>
+  <!-- measured -->
+  <polyline points="108.9,411.1 123.3,404.4 137.8,397.8 152.2,391.2" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+  <g fill="#2563eb">
+    <circle cx="108.9" cy="411.1" r="4"/><circle cx="123.3" cy="404.4" r="4"/>
+    <circle cx="137.8" cy="397.8" r="4"/><circle cx="152.2" cy="391.2" r="4"/>
+  </g>
+  <circle cx="166.7" cy="384.9" r="4" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+  <text x="174" y="400" fill="#2563eb">d = 32 stopped at about 90%</text>
+  <g fill="#111827">
+    <text x="96" y="430">0.82e9</text>
+    <text x="150" y="380" text-anchor="end">3.47e9</text>
+  </g>
+  <!-- marks at gap ends -->
+  <circle cx="282.2" cy="331.5" r="3.5" fill="#dc2626"/>
+  <text x="288" y="326" fill="#dc2626">d = 40: about 3e11 nodes, weeks</text>
+  <circle cx="325.5" cy="311.6" r="3.5" fill="#dc2626"/>
+  <text x="331" y="306" fill="#dc2626">d = 43: about 1e12, months</text>
+  <circle cx="773.1" cy="106.1" r="3.5" fill="#dc2626"/>
+  <text x="767" y="101" fill="#dc2626" text-anchor="end">d = 74: about 3e18</text>
+
+  <!-- gap bars: search proves d <= 31; certificates [P, AI] prove k=3 d>=31, k=4 d>=44, k=5 d>=75 -->
+  <text x="80" y="492" fill="#374151">gaps left between the search and the certificates:</text>
+  <g font-size="11">
+    <text x="166.7" y="508" fill="#111827">k = 3: no gap (d &gt;= 31 proved by certificates)</text>
+    <rect x="166.7" y="512" width="173.3" height="9" fill="#dc2626" opacity="0.8"/>
+    <text x="344" y="520" fill="#111827">k = 4: 32..43</text>
+    <rect x="166.7" y="524" width="620.9" height="9" fill="#dc2626" opacity="0.6"/>
+    <text x="792" y="532" fill="#111827">k = 5: 32..74</text>
+  </g>
+</svg></div></div></section><section style="display:flex;flex-direction:column;gap:14px;border-top:1px solid #e4e4e7;padding-top:24px">
+<div style="display:flex;align-items:baseline;gap:16px"><h2 style="margin:0;font-size:26px;font-weight:700">Dead end: equidistribution</h2><span style="font-size:14px;color:#2563eb;font-weight:600">closed for 32 ≤ d ≤ 43</span><span style="font-size:13px;color:#71717a">explain/EQUI.md</span></div>
+<ul style="margin:0;padding-left:22px;font-size:16px;line-height:1.45;color:#27272a;max-width:1400px"><li style="margin:0 0 6px 0">Every explicit equidistribution theorem has error about √(log d / d) ≈ 0.30–0.33 here, larger than the 1/k = 1/4 scale the m = 4 term needs. They only cross near d ≈ 70.</li><li style="margin:0 0 6px 0">Best known bounds give 1.54 (Erdős–Turán), 1.36 (discriminant energy), 1.03 (Res(P, P*)) against 0.993 needed. Our LP is already an equidistribution bound about 2.7× sharper than the literature.</li></ul>
+<div style="display:flex;gap:32px"><div style="width:720px;height:400px;border:1px solid #e4e4e7;box-sizing:content-box"><svg width="720" height="400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="900" height="500" fill="#ffffff"/>
+  <text x="90" y="30" font-size="17" fill="#111">Scale to resolve (1/k) vs error floor of energy-based equidistribution (√(log d / d)), k = 4</text>
+  <text x="90" y="49" font-size="12" fill="#666">AI-only, unrefereed. Points [N] from INSIGHT-B §3 (d = 41, 100, 200, 400) and K4-EQUI §0–2; d = 32, 36, 1000 hand arithmetic.</text>
+  <!-- open range shading -->
+  <rect x="104" y="60" width="64" height="360" fill="#dc2626" fill-opacity="0.08"/>
+  <text x="108" y="76" font-size="11" fill="#dc2626">open</text>
+  <text x="108" y="89" font-size="11" fill="#dc2626">32–43</text>
+  <!-- grid -->
+  <g stroke="#e5e7eb" stroke-width="1">
+    <line x1="90" y1="60" x2="850" y2="60"/><line x1="90" y1="150" x2="850" y2="150"/>
+    <line x1="90" y1="240" x2="850" y2="240"/><line x1="90" y1="330" x2="850" y2="330"/>
+  </g>
+  <line x1="90" y1="420" x2="850" y2="420" stroke="#333"/><line x1="90" y1="60" x2="90" y2="420" stroke="#333"/>
+  <g font-size="12" fill="#444" text-anchor="end">
+    <text x="82" y="424">0</text><text x="82" y="334">0.1</text><text x="82" y="244">0.2</text><text x="82" y="154">0.3</text><text x="82" y="64">0.4</text>
+  </g>
+  <g font-size="12" fill="#444" text-anchor="middle">
+    <text x="90" y="440">30</text><text x="201" y="440">50</text><text x="351" y="440">100</text><text x="501" y="440">200</text><text x="700" y="440">500</text><text x="850" y="440">1000</text>
+    <text x="470" y="470">degree d (log scale)</text>
+  </g>
+  <text x="30" y="240" font-size="12" fill="#444" transform="rotate(-90 30 240)" text-anchor="middle">dimensionless scale / normalised Weyl sum</text>
+  <!-- 1/k line -->
+  <line x1="90" y1="195" x2="850" y2="195" stroke="#2563eb" stroke-width="2" stroke-dasharray="7 5"/>
+  <text x="845" y="187" font-size="12" fill="#2563eb" text-anchor="end">1/k = 1/4: angular scale to resolve (frequency k)</text>
+  <!-- sqrt(log d / d) curve -->
+  <polyline fill="none" stroke="#555" stroke-width="2" points="104,124 129,136 158,149 351,227 501,273 651,310 850,345"/>
+  <g fill="#555"><circle cx="104" cy="124" r="3.5"/><circle cx="129" cy="136" r="3.5"/><circle cx="158" cy="149" r="3.5"/><circle cx="351" cy="227" r="3.5"/><circle cx="501" cy="273" r="3.5"/><circle cx="651" cy="310" r="3.5"/><circle cx="850" cy="345" r="3.5"/></g>
+  <text x="520" y="262" font-size="12" fill="#555">√(log d / d): self-energy floor of any |disc| ≥ 1 argument [P]</text>
+  <!-- crossing -->
+  <line x1="274" y1="195" x2="274" y2="420" stroke="#999" stroke-dasharray="3 4"/>
+  <text x="280" y="410" font-size="11" fill="#777">crossing near d ≈ 70 (hand arithmetic)</text>
+  <!-- d = 41 points -->
+  <circle cx="158" cy="168" r="5" fill="#2563eb"/>
+  <line x1="163" y1="168" x2="374" y2="168" stroke="#2563eb" stroke-width="0.6"/><text x="380" y="172" font-size="11" fill="#2563eb">needed |S₄|/N ≤ 0.280 at d = 41 [N]</text>
+  <circle cx="158" cy="163.5" r="4" fill="none" stroke="#111" stroke-width="1.5"/>
+  <line x1="162" y1="160" x2="374" y2="154" stroke="#111" stroke-width="0.6"/><text x="380" y="158" font-size="11" fill="#111">cyclotomic LP proves ≈ 0.285 [N]</text>
+  <rect x="154" y="147" width="8" height="8" fill="#dc2626"/>
+  <line x1="162" y1="150" x2="374" y2="140" stroke="#dc2626" stroke-width="0.6"/><text x="380" y="144" font-size="11" fill="#dc2626">Res(P,P*) best case 0.299 (invalid allowance 0) [N]</text>
+  <path d="M158 112 L158 72" stroke="#dc2626" stroke-width="1.5" marker-end="url(#a)"/>
+  <defs><marker id="a" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#dc2626"/></marker></defs>
+  <text x="178" y="100" font-size="11" fill="#dc2626">discriminant / FRL mechanism: 0.761 (off scale) [N]</text>
+  <text x="178" y="86" font-size="11" fill="#dc2626">Erdős–Turán (4/√π, h = log M): trivial, ≥ 1 [N]</text>
+</svg></div><div style="width:720px;height:400px;border:1px solid #e4e4e7;box-sizing:content-box"><svg width="720" height="400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="900" height="500" fill="#ffffff"/>
+  <text x="30" y="30" font-size="17" fill="#111">m = 4 term T at d = 41, x = top, zero Schur remainder: equidistribution inputs vs what is needed</text>
+  <text x="30" y="49" font-size="12" fill="#666">T = 2 sinh(x_top) + 2 sinh(4τ)·|S₄|/4.  Numbers [N] from K4-EQUI.md §2 (float, AI-only, unrefereed). Axis starts at 0.75.</text>
+  <!-- grid -->
+  <g stroke="#e5e7eb"><line x1="294" y1="80" x2="294" y2="400"/><line x1="362" y1="80" x2="362" y2="400"/><line x1="499" y1="80" x2="499" y2="400"/><line x1="567" y1="80" x2="567" y2="400"/><line x1="635" y1="80" x2="635" y2="400"/><line x1="704" y1="80" x2="704" y2="400"/><line x1="772" y1="80" x2="772" y2="400"/><line x1="840" y1="80" x2="840" y2="400"/></g>
+  <line x1="260" y1="400" x2="840" y2="400" stroke="#333"/><line x1="260" y1="80" x2="260" y2="400" stroke="#333"/>
+  <g font-size="12" fill="#444" text-anchor="middle">
+    <text x="260" y="418">0.75</text><text x="294" y="418">0.8</text><text x="362" y="418">0.9</text><text x="431" y="418">1.0</text><text x="499" y="418">1.1</text><text x="567" y="418">1.2</text><text x="635" y="418">1.3</text><text x="704" y="418">1.4</text><text x="772" y="418">1.5</text><text x="840" y="418">1.6</text>
+    <text x="550" y="440">m = 4 term T (must be &lt; 0.993 at d = 41 to leave room for rounding; &lt; 1 is the cut)</text>
+  </g>
+  <!-- base segment -->
+  <g fill="#d1d5db">
+    <rect x="260" y="98" width="20" height="24"/><rect x="260" y="138" width="20" height="24"/><rect x="260" y="178" width="20" height="24"/><rect x="260" y="218" width="20" height="24"/><rect x="260" y="258" width="20" height="24"/><rect x="260" y="298" width="20" height="24"/>
+  </g>
+  <!-- bars -->
+  <rect x="280" y="98" width="148.5" height="24" fill="#2563eb"/>
+  <rect x="280" y="138" width="155.7" height="24" fill="#dc2626" fill-opacity="0.45"/>
+  <rect x="280" y="178" width="170.4" height="24" fill="#dc2626" fill-opacity="0.7"/>
+  <rect x="280" y="218" width="190.8" height="24" fill="#dc2626" fill-opacity="0.7"/>
+  <rect x="280" y="258" width="395.5" height="24" fill="#dc2626" fill-opacity="0.7"/>
+  <rect x="280" y="298" width="519" height="24" fill="#dc2626" fill-opacity="0.7"/>
+  <g font-size="12" fill="#111" text-anchor="end">
+    <text x="252" y="114">cyclotomic LP (current) [N]</text>
+    <text x="252" y="154">Res(P,P*), allowance 0 (INVALID) [N]</text>
+    <text x="252" y="194">Res(P,P*), Boyd's allowance 5.62 [N]</text>
+    <text x="252" y="234">Res(P,P*), fp allowance ≈ 14 [N]</text>
+    <text x="252" y="274">discriminant = FRL/Petsche/Bilu [N]</text>
+    <text x="252" y="314">Erdős–Turán 4/√π, h = log M [N]</text>
+  </g>
+  <g font-size="12" fill="#111">
+    <text x="434" y="114">0.997</text><text x="441" y="154">1.0075</text><text x="456" y="194">1.029</text><text x="477" y="234">1.059</text><text x="681" y="274">1.359</text><text x="805" y="314">1.54 (trivial)</text>
+  </g>
+  <!-- needed & cut -->
+  <line x1="425.8" y1="80" x2="425.8" y2="400" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <line x1="430.6" y1="80" x2="430.6" y2="400" stroke="#111" stroke-width="1.5"/>
+  <text x="420" y="350" font-size="11" fill="#2563eb" text-anchor="end">needed 0.993</text>
+  <text x="436" y="350" font-size="11" fill="#111">cut 1</text>
+  <text x="262" y="372" font-size="11" fill="#666">grey stub: 2 sinh(x_top) = 0.780 (inside roots); coloured: the outer frequency-4 term</text>
+  <text x="262" y="388" font-size="11" fill="#666">d = 36 / 32 rows behave the same: Res(P,P*) with Boyd's allowance 1.035 / 1.040, discriminant 1.375 / 1.388.</text>
+</svg></div></div></section><section style="display:flex;flex-direction:column;gap:14px;border-top:1px solid #e4e4e7;padding-top:24px">
+<div style="display:flex;align-items:baseline;gap:16px"><h2 style="margin:0;font-size:26px;font-weight:700">Dead end: arithmetic constraints on the root gas</h2><span style="font-size:14px;color:#2563eb;font-weight:600">at most ≈ 0.0025 of the ≈ 0.01 needed</span><span style="font-size:13px;color:#71717a">explain/GAS.md</span></div>
+<ul style="margin:0;padding-left:22px;font-size:16px;line-height:1.45;color:#27272a;max-width:1400px"><li style="margin:0 0 6px 0">The worst case sits on at most 30 points (an LP vertex), at positions fixed by where the best certificate touches its bound. It is a z⁴ pull-back, like Boyd&#x27;s own x¹² + x⁸ − 1.</li><li style="margin:0 0 6px 0">Resultants, p-adic and Hankel constraints add one quantity per root, so all roots can pile onto its maximum and clusters cost nothing.</li><li style="margin:0 0 6px 0">Needed: a global input that penalises near-symmetry of the whole root set under z → iz.</li></ul>
+<div style="display:flex;gap:32px"><div style="width:720px;height:416px;border:1px solid #e4e4e7;box-sizing:content-box"><svg width="720" height="416" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520">
+<rect width="100%" height="100%" fill="white"/>
+<defs><marker id="ar" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#111"/></marker></defs>
+<text x="450.0" y="28.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" fill="#111" text-anchor="middle" font-weight="600">Extremal dual measure, (n, k, d) = (4, 4, 41), x = top, sigma = -1  [N, AI-only, unrefereed]</text>
+<text x="230.0" y="67.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#111" text-anchor="middle" font-weight="600">Outer atoms on |z| = R1 (23 + conjugates)</text>
+<circle cx="230" cy="270" r="165" fill="none" stroke="#9ca3af" stroke-width="1.2"/>
+<line x1="50" y1="270" x2="410" y2="270" stroke="#e5e7eb"/>
+<line x1="230" y1="90" x2="230" y2="450" stroke="#e5e7eb"/>
+<line x1="389.0" y1="270.0" x2="401.0" y2="270.0" stroke="#6b7280" stroke-width="1"/>
+<line x1="71.0" y1="270.0" x2="59.0" y2="270.0" stroke="#6b7280" stroke-width="1"/>
+<line x1="150.5" y1="132.3" x2="144.5" y2="121.9" stroke="#6b7280" stroke-width="1"/>
+<line x1="150.5" y1="407.7" x2="144.5" y2="418.1" stroke="#6b7280" stroke-width="1"/>
+<line x1="230.0" y1="111.0" x2="230.0" y2="99.0" stroke="#6b7280" stroke-width="1"/>
+<line x1="230.0" y1="429.0" x2="230.0" y2="441.0" stroke="#6b7280" stroke-width="1"/>
+<line x1="279.1" y1="118.8" x2="282.8" y2="107.4" stroke="#6b7280" stroke-width="1"/>
+<line x1="101.4" y1="176.5" x2="91.7" y2="169.5" stroke="#6b7280" stroke-width="1"/>
+<line x1="101.4" y1="363.5" x2="91.7" y2="370.5" stroke="#6b7280" stroke-width="1"/>
+<line x1="279.1" y1="421.2" x2="282.8" y2="432.6" stroke="#6b7280" stroke-width="1"/>
+<line x1="309.5" y1="132.3" x2="315.5" y2="121.9" stroke="#6b7280" stroke-width="1"/>
+<line x1="309.5" y1="407.7" x2="315.5" y2="418.1" stroke="#6b7280" stroke-width="1"/>
+<line x1="329.1" y1="145.7" x2="336.6" y2="136.3" stroke="#6b7280" stroke-width="1"/>
+<line x1="194.6" y1="115.0" x2="191.9" y2="103.3" stroke="#6b7280" stroke-width="1"/>
+<line x1="86.7" y1="201.0" x2="75.9" y2="195.8" stroke="#6b7280" stroke-width="1"/>
+<line x1="86.7" y1="339.0" x2="75.9" y2="344.2" stroke="#6b7280" stroke-width="1"/>
+<line x1="194.6" y1="425.0" x2="191.9" y2="436.7" stroke="#6b7280" stroke-width="1"/>
+<line x1="329.1" y1="394.3" x2="336.6" y2="403.7" stroke="#6b7280" stroke-width="1"/>
+<line x1="342.4" y1="157.6" x2="350.9" y2="149.1" stroke="#6b7280" stroke-width="1"/>
+<line x1="117.6" y1="157.6" x2="109.1" y2="149.1" stroke="#6b7280" stroke-width="1"/>
+<line x1="117.6" y1="382.4" x2="109.1" y2="390.9" stroke="#6b7280" stroke-width="1"/>
+<line x1="342.4" y1="382.4" x2="350.9" y2="390.9" stroke="#6b7280" stroke-width="1"/>
+<circle cx="393.1" cy="244.8" r="5.7" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="393.1" cy="295.2" r="5.7" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="385.0" cy="213.5" r="2.4" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="385.0" cy="326.5" r="2.4" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="380.6" cy="202.7" r="7.5" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="380.6" cy="337.3" r="7.5" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="376.7" cy="194.5" r="5.3" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="376.7" cy="345.5" r="5.3" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="366.8" cy="177.8" r="5.4" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="366.8" cy="362.2" r="5.4" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="356.7" cy="164.3" r="8.8" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="356.7" cy="375.7" r="8.8" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="335.7" cy="143.3" r="7.2" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="335.7" cy="396.7" r="7.2" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="330.6" cy="139.2" r="5.0" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="330.6" cy="400.8" r="5.0" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="323.3" cy="133.9" r="6.6" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="323.3" cy="406.1" r="6.6" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="296.7" cy="119.1" r="8.0" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="296.7" cy="420.9" r="8.0" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="274.2" cy="111.0" r="6.0" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="274.2" cy="429.0" r="6.0" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="204.8" cy="106.9" r="6.0" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="204.8" cy="433.1" r="6.0" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="185.9" cy="111.0" r="4.2" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="185.9" cy="429.0" r="4.2" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="173.5" cy="115.0" r="3.8" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="173.5" cy="425.0" r="3.8" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="163.9" cy="118.8" r="8.4" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="163.9" cy="421.2" r="8.4" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="137.8" cy="133.2" r="6.4" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="137.8" cy="406.8" r="6.4" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="129.4" cy="139.2" r="8.0" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="129.4" cy="400.8" r="8.0" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="103.3" cy="164.3" r="3.6" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="103.3" cy="375.7" r="3.6" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="93.2" cy="177.7" r="9.1" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="93.2" cy="362.3" r="9.1" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="83.3" cy="194.5" r="5.8" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="83.3" cy="345.5" r="5.8" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="71.0" cy="225.8" r="6.3" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="71.0" cy="314.2" r="6.3" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="66.9" cy="244.8" r="7.8" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="66.9" cy="295.2" r="7.8" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="65.0" cy="269.3" r="2.9" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="65.0" cy="270.7" r="2.9" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<path d="M 348.6 251.7 A 120 120 0 0 0 211.7 151.4" fill="none" stroke="#9ca3af" stroke-width="0.8"/>
+<path d="M 342.7 228.9 A 120 120 0 0 0 197.9 154.4" fill="none" stroke="#9ca3af" stroke-width="0.8"/>
+<path d="M 342.7 228.9 A 120 120 0 0 0 188.9 157.2" fill="none" stroke="#9ca3af" stroke-width="0.8"/>
+<path d="M 342.7 228.9 A 120 120 0 0 0 181.9 160.0" fill="none" stroke="#9ca3af" stroke-width="0.8"/>
+<path d="M 339.6 221.0 A 120 120 0 0 0 188.9 157.2" fill="none" stroke="#9ca3af" stroke-width="0.8"/>
+<path d="M 339.6 221.0 A 120 120 0 0 0 181.9 160.0" fill="none" stroke="#9ca3af" stroke-width="0.8"/>
+<path d="M 336.7 215.1 A 120 120 0 0 0 181.9 160.0" fill="none" stroke="#9ca3af" stroke-width="0.8"/>
+<path d="M 329.5 202.9 A 120 120 0 0 0 163.0 170.5" fill="none" stroke="#9ca3af" stroke-width="0.8"/>
+<path d="M 329.5 202.9 A 120 120 0 0 0 156.8 174.9" fill="none" stroke="#9ca3af" stroke-width="0.8"/>
+<path d="M 322.1 193.1 A 120 120 0 0 0 156.8 174.9" fill="none" stroke="#9ca3af" stroke-width="0.8"/>
+<path d="M 306.9 177.9 A 120 120 0 0 0 137.8 193.2" fill="none" stroke="#9ca3af" stroke-width="0.8"/>
+<path d="M 303.2 174.9 A 120 120 0 0 0 137.8 193.2" fill="none" stroke="#9ca3af" stroke-width="0.8"/>
+<path d="M 303.2 174.9 A 120 120 0 0 0 130.5 202.9" fill="none" stroke="#9ca3af" stroke-width="0.8"/>
+<path d="M 297.8 171.0 A 120 120 0 0 0 137.8 193.2" fill="none" stroke="#9ca3af" stroke-width="0.8"/>
+<path d="M 297.8 171.0 A 120 120 0 0 0 130.5 202.9" fill="none" stroke="#9ca3af" stroke-width="0.8"/>
+<path d="M 278.5 160.2 A 120 120 0 0 0 123.3 215.1" fill="none" stroke="#9ca3af" stroke-width="0.8"/>
+<path d="M 262.1 154.4 A 120 120 0 0 0 114.4 237.9" fill="none" stroke="#9ca3af" stroke-width="0.8"/>
+<text x="230.0" y="470.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#4b5563" text-anchor="middle" font-weight="normal">grey ticks: roots of unity of order <= 8;  grey arcs: atom -> partner at +pi/2</text>
+<text x="230.0" y="487.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#4b5563" text-anchor="middle" font-weight="normal">marker area ~ mass (0.01 to 4.00 root units)</text>
+<text x="660.0" y="67.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#111" text-anchor="middle" font-weight="600">Image under z -> z^4 (angles 4 theta)</text>
+<circle cx="660" cy="270" r="165" fill="none" stroke="#9ca3af" stroke-width="1.2"/>
+<line x1="480" y1="270" x2="840" y2="270" stroke="#e5e7eb"/>
+<line x1="660" y1="90" x2="660" y2="450" stroke="#e5e7eb"/>
+<line x1="819.0" y1="270.0" x2="831.0" y2="270.0" stroke="#6b7280" stroke-width="1"/>
+<line x1="501.0" y1="270.0" x2="489.0" y2="270.0" stroke="#6b7280" stroke-width="1"/>
+<line x1="580.5" y1="132.3" x2="574.5" y2="121.9" stroke="#6b7280" stroke-width="1"/>
+<line x1="580.5" y1="407.7" x2="574.5" y2="418.1" stroke="#6b7280" stroke-width="1"/>
+<line x1="660.0" y1="111.0" x2="660.0" y2="99.0" stroke="#6b7280" stroke-width="1"/>
+<line x1="660.0" y1="429.0" x2="660.0" y2="441.0" stroke="#6b7280" stroke-width="1"/>
+<line x1="709.1" y1="118.8" x2="712.8" y2="107.4" stroke="#6b7280" stroke-width="1"/>
+<line x1="531.4" y1="176.5" x2="521.7" y2="169.5" stroke="#6b7280" stroke-width="1"/>
+<line x1="531.4" y1="363.5" x2="521.7" y2="370.5" stroke="#6b7280" stroke-width="1"/>
+<line x1="709.1" y1="421.2" x2="712.8" y2="432.6" stroke="#6b7280" stroke-width="1"/>
+<line x1="739.5" y1="132.3" x2="745.5" y2="121.9" stroke="#6b7280" stroke-width="1"/>
+<line x1="739.5" y1="407.7" x2="745.5" y2="418.1" stroke="#6b7280" stroke-width="1"/>
+<line x1="759.1" y1="145.7" x2="766.6" y2="136.3" stroke="#6b7280" stroke-width="1"/>
+<line x1="624.6" y1="115.0" x2="621.9" y2="103.3" stroke="#6b7280" stroke-width="1"/>
+<line x1="516.7" y1="201.0" x2="505.9" y2="195.8" stroke="#6b7280" stroke-width="1"/>
+<line x1="516.7" y1="339.0" x2="505.9" y2="344.2" stroke="#6b7280" stroke-width="1"/>
+<line x1="624.6" y1="425.0" x2="621.9" y2="436.7" stroke="#6b7280" stroke-width="1"/>
+<line x1="759.1" y1="394.3" x2="766.6" y2="403.7" stroke="#6b7280" stroke-width="1"/>
+<line x1="772.4" y1="157.6" x2="780.9" y2="149.1" stroke="#6b7280" stroke-width="1"/>
+<line x1="547.6" y1="157.6" x2="539.1" y2="149.1" stroke="#6b7280" stroke-width="1"/>
+<line x1="547.6" y1="382.4" x2="539.1" y2="390.9" stroke="#6b7280" stroke-width="1"/>
+<line x1="772.4" y1="382.4" x2="780.9" y2="390.9" stroke="#6b7280" stroke-width="1"/>
+<circle cx="495.0" cy="270.0" r="16" fill="none" stroke="#dc2626" stroke-dasharray="3,3"/>
+<text x="475.0" y="248.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#dc2626" text-anchor="middle" font-weight="normal">peak of t1 (cos = -1)</text>
+<circle cx="794.9" cy="175.0" r="5.7" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="794.9" cy="365.0" r="5.7" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="688.3" cy="107.4" r="2.4" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="688.3" cy="432.6" r="2.4" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="641.8" cy="106.0" r="7.5" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="641.8" cy="434.0" r="7.5" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="606.5" cy="113.9" r="5.3" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="606.5" cy="426.1" r="5.3" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="541.4" cy="155.2" r="5.4" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="541.4" cy="384.8" r="5.4" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="505.6" cy="211.8" r="8.8" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="505.6" cy="328.2" r="8.8" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="505.6" cy="328.2" r="7.2" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="505.6" cy="211.8" r="7.2" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="516.7" cy="351.8" r="5.0" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="516.7" cy="188.2" r="5.0" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="538.0" cy="381.1" r="6.6" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="538.0" cy="158.9" r="6.6" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="644.5" cy="434.3" r="8.0" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="644.5" cy="105.7" r="8.0" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="737.1" cy="415.9" r="6.0" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="737.1" cy="124.1" r="6.0" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="794.9" cy="175.0" r="6.0" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="794.9" cy="365.0" r="6.0" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="737.3" cy="124.2" r="4.2" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="737.3" cy="415.8" r="4.2" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="688.5" cy="107.5" r="3.8" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="688.5" cy="432.5" r="3.8" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="647.2" cy="105.5" r="8.4" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="647.2" cy="434.5" r="8.4" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="541.6" cy="155.1" r="6.4" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="541.6" cy="384.9" r="6.4" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="516.7" cy="188.2" r="8.0" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="516.7" cy="351.8" r="8.0" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="505.7" cy="328.4" r="3.6" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="505.7" cy="211.6" r="3.6" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="541.1" cy="384.5" r="9.1" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="541.1" cy="155.5" r="9.1" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="606.7" cy="426.1" r="5.8" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="606.7" cy="113.9" r="5.8" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="737.1" cy="415.9" r="6.3" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="737.1" cy="124.1" r="6.3" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="794.9" cy="365.0" r="7.8" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="794.9" cy="175.0" r="7.8" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="825.0" cy="272.7" r="2.9" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<circle cx="825.0" cy="267.3" r="2.9" fill="#2563eb" fill-opacity="0.75" stroke="white" stroke-width="0.6"/>
+<text x="660.0" y="470.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#4b5563" text-anchor="middle" font-weight="normal">atoms merge pairwise: 23 atoms -> about 12 image points</text>
+<text x="660.0" y="487.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#4b5563" text-anchor="middle" font-weight="normal">image avoids the low-order roots of unity and leans toward the t1 peak</text>
+<path d="M 420 270 L 470 270" stroke="#111" stroke-width="1.5" marker-end="url(#ar)"/>
+<text x="445.0" y="260.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#111" text-anchor="middle" font-weight="normal">z^4</text>
+</svg></div><div style="width:720px;height:400px;border:1px solid #e4e4e7;box-sizing:content-box"><svg width="720" height="400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500">
+<rect width="100%" height="100%" fill="white"/>
+<text x="450.0" y="30.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" fill="#111" text-anchor="middle" font-weight="600">Drop of the m = 4 term at d = 41 (zero remainder), per arithmetic constraint  [AI-only, unrefereed]</text>
+<line x1="330.0" y1="70" x2="330.0" y2="400" stroke="#e5e7eb"/>
+<text x="330.0" y="420.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#4b5563" text-anchor="middle" font-weight="normal">0</text>
+<line x1="396.2" y1="70" x2="396.2" y2="400" stroke="#e5e7eb"/>
+<text x="396.2" y="420.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#4b5563" text-anchor="middle" font-weight="normal">0.005</text>
+<line x1="462.5" y1="70" x2="462.5" y2="400" stroke="#e5e7eb"/>
+<text x="462.5" y="420.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#4b5563" text-anchor="middle" font-weight="normal">0.01</text>
+<line x1="595.0" y1="70" x2="595.0" y2="400" stroke="#e5e7eb"/>
+<text x="595.0" y="420.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#4b5563" text-anchor="middle" font-weight="normal">0.02</text>
+<line x1="727.5" y1="70" x2="727.5" y2="400" stroke="#e5e7eb"/>
+<text x="727.5" y="420.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#4b5563" text-anchor="middle" font-weight="normal">0.03</text>
+<line x1="860.0" y1="70" x2="860.0" y2="400" stroke="#e5e7eb"/>
+<text x="860.0" y="420.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#4b5563" text-anchor="middle" font-weight="normal">0.04</text>
+<text x="595.0" y="442.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#374151" text-anchor="middle" font-weight="normal">drop of (2 m sinh x + B_4)/m, i.e. Delta B_4 / 4</text>
+<line x1="379.0" y1="62" x2="379.0" y2="400" stroke="#dc2626" stroke-width="2" stroke-dasharray="6,4"/>
+<text x="385.0" y="64.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#dc2626" text-anchor="start" font-weight="normal">needed: 0.9967 -> 0.993  (0.0037)</text>
+<line x1="458.5" y1="62" x2="458.5" y2="400" stroke="#dc2626" stroke-width="1" stroke-dasharray="2,3"/>
+<text x="464.5" y="80.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#dc2626" text-anchor="start" font-weight="normal">+ rationalisation loss 0.006</text>
+<text x="320.0" y="104.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#111" text-anchor="end" font-weight="normal">Rotated self-resultants E_2, E_4 >= 0</text>
+<text x="320.0" y="119.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="10" fill="#6b7280" text-anchor="end" font-weight="normal">P lemma, N upper bound</text>
+<rect x="330.0" y="92" width="33.1" height="16" fill="#2563eb"/>
+<text x="368.1" y="105.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#111" text-anchor="start" font-weight="normal"><= 0.0025</text>
+<text x="320.0" y="154.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#111" text-anchor="end" font-weight="normal">Inner roots as points, |P(0)| = 1</text>
+<text x="320.0" y="169.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="10" fill="#6b7280" text-anchor="end" font-weight="normal">N; overlaps confinement</text>
+<rect x="330.0" y="142" width="18.6" height="16" fill="#2563eb"/>
+<text x="353.6" y="155.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#111" text-anchor="start" font-weight="normal">0.0014</text>
+<text x="320.0" y="204.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#111" text-anchor="end" font-weight="normal">Unit charges, certified by B&B (450 s)</text>
+<text x="320.0" y="219.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="10" fill="#6b7280" text-anchor="end" font-weight="normal">P invisible to 1-body certs</text>
+<rect x="330.0" y="192" width="450.5" height="16" fill="none" stroke="#9ca3af" stroke-dasharray="4,3"/>
+<text x="776.5" y="222.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="10" fill="#6b7280" text-anchor="end" font-weight="normal">open window, only by enumeration (LP 0.8667 vs best integer point 0.731)</text>
+<rect x="330.0" y="192" width="6.6" height="16" fill="#2563eb"/>
+<text x="341.6" y="205.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#111" text-anchor="start" font-weight="normal">0.0005</text>
+<text x="320.0" y="254.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#111" text-anchor="end" font-weight="normal">Adapted integer keys (LLL, deg <= 40)</text>
+<text x="320.0" y="269.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="10" fill="#6b7280" text-anchor="end" font-weight="normal">N: none violated</text>
+<rect x="330.0" y="242" width="1.5" height="16" fill="#9ca3af"/>
+<text x="336.5" y="255.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#111" text-anchor="start" font-weight="normal">0.0000</text>
+<text x="320.0" y="304.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#111" text-anchor="end" font-weight="normal">p-adic / congruences / Newton polygon</text>
+<text x="320.0" y="319.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="10" fill="#6b7280" text-anchor="end" font-weight="normal">P: binding pattern r_q = 1 passes</text>
+<rect x="330.0" y="292" width="1.5" height="16" fill="#9ca3af"/>
+<text x="336.5" y="305.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#111" text-anchor="start" font-weight="normal">0.0000</text>
+<text x="320.0" y="354.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#111" text-anchor="end" font-weight="normal">Power sums / Hankel / Toeplitz</text>
+<text x="320.0" y="369.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="10" fill="#6b7280" text-anchor="end" font-weight="normal">P sketch</text>
+<rect x="330.0" y="342" width="1.5" height="16" fill="#9ca3af"/>
+<text x="336.5" y="355.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#111" text-anchor="start" font-weight="normal">0.0000</text>
+<text x="450.0" y="480.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal">Even the sum of the three nonzero bars (<= 0.0044, overlaps not removed) does not clear the needed drop plus the 0.006 rounding loss.</text>
+</svg></div></div><div style="display:flex;gap:32px"><div style="width:720px;height:400px;border:1px solid #e4e4e7;box-sizing:content-box"><svg width="720" height="400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500">
+<rect width="100%" height="100%" fill="white"/>
+<defs><marker id="ar2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#111"/></marker></defs>
+<text x="450.0" y="30.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" fill="#111" text-anchor="middle" font-weight="600">Why linear (one-body) arithmetic cannot see the clusters, and what kind of input could  [P sketches, C]</text>
+<rect x="30" y="60" width="400" height="150" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="1.3"/>
+<text x="42.0" y="82.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#111" text-anchor="start" font-weight="600">One-body constraints  sum_roots f(alpha) >= 0</text>
+<text x="42.0" y="99.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#111" text-anchor="start" font-weight="normal">Res(P, Phi_q), Res(P, Q) for any integer Q,</text>
+<text x="42.0" y="116.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#111" text-anchor="start" font-weight="normal">p-adic / congruence refinements of these.</text>
+<text x="42.0" y="133.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#111" text-anchor="start" font-weight="normal">Certificate = sup of ONE root function, so all</text>
+<text x="42.0" y="150.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#111" text-anchor="start" font-weight="normal">roots may sit at its argmax: clusters are free.</text>
+<text x="42.0" y="167.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#111" text-anchor="start" font-weight="normal">Lagrangian dual of the unit-charge problem = LP  [P]</text>
+<rect x="470" y="60" width="400" height="150" rx="6" fill="#f9fafb" stroke="#9ca3af" stroke-width="1.3"/>
+<text x="482.0" y="82.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#111" text-anchor="start" font-weight="600">Two-body constraints  sum_{i,j} g(alpha_i, alpha_j) >= 0</text>
+<text x="482.0" y="99.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#111" text-anchor="start" font-weight="normal">disc P (q = 1): budget ~ d log d, clusters cost</text>
+<text x="482.0" y="116.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#111" text-anchor="start" font-weight="normal">  only ~ log(R - 1) each: dead [N, fp_IDEAS]</text>
+<text x="482.0" y="133.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#111" text-anchor="start" font-weight="normal">Res(P, P*): an optimal measure satisfies it [N]</text>
+<text x="482.0" y="150.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#111" text-anchor="start" font-weight="normal">Res(P(z), P(omega z)), q = 2, 4: binding on the</text>
+<text x="482.0" y="167.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#111" text-anchor="start" font-weight="normal">  face, but drop <= 0.01 in B_4 [N, FW bound]</text>
+<rect x="30" y="250" width="400" height="150" rx="6" fill="#f9fafb" stroke="#9ca3af" stroke-width="1.3"/>
+<text x="42.0" y="272.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#111" text-anchor="start" font-weight="600">Integrality of power sums / Hankel</text>
+<text x="42.0" y="289.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#111" text-anchor="start" font-weight="normal">S_j in Z: the 4 inner roots absorb 3 conditions;</text>
+<text x="42.0" y="306.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#111" text-anchor="start" font-weight="normal">swept-measure LP has 400 free masses: cost nil.</text>
+<text x="42.0" y="323.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#111" text-anchor="start" font-weight="normal">Hankel minors are integers but may be 0:</text>
+<text x="42.0" y="340.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#111" text-anchor="start" font-weight="normal">no lower bound below r = d (= disc).</text>
+<text x="42.0" y="357.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#111" text-anchor="start" font-weight="normal">Result: 0  [P sketch]</text>
+<rect x="470" y="250" width="400" height="150" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.3"/>
+<text x="482.0" y="272.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#111" text-anchor="start" font-weight="600">Needed: a MANY-body input at scale 1/k</text>
+<text x="482.0" y="289.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#111" text-anchor="start" font-weight="normal">it must penalise near z -> i z invariance of the</text>
+<text x="482.0" y="306.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#111" text-anchor="start" font-weight="normal">WHOLE root set while sparing exact pull-backs</text>
+<text x="482.0" y="323.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#111" text-anchor="start" font-weight="normal">(handled by k = 1, 2 results) [C].</text>
+<text x="482.0" y="340.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#111" text-anchor="start" font-weight="normal">Candidate: energy on multiples of 4 (disc + E_2 + E_4)</text>
+<text x="482.0" y="357.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#111" text-anchor="start" font-weight="normal">as an SOCP constraint; expected 0.005-0.01 in B_4 [H]</text>
+<path d="M 430 135 L 468 135" stroke="#111" stroke-width="1.3" marker-end="url(#ar2)"/>
+<path d="M 670 210 L 670 248" stroke="#111" stroke-width="1.3" marker-end="url(#ar2)"/>
+<text x="450.0" y="440.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#374151" text-anchor="middle" font-weight="normal">Red: blocked by a structural reason (proved).  Grey: tested, too weak.  Blue: next step, not tested.</text>
+<text x="450.0" y="462.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#374151" text-anchor="middle" font-weight="normal">The worst case is (up to the grid) a z^4 pull-back of a k = 1 configuration: the same mechanism as Boyd's x^12 + x^8 - 1.</text>
+</svg></div></div></section><section style="display:flex;flex-direction:column;gap:14px;border-top:1px solid #e4e4e7;padding-top:24px">
+<div style="display:flex;align-items:baseline;gap:16px"><h2 style="margin:0;font-size:26px;font-weight:700">Lean: what is formalised</h2><span style="font-size:14px;color:#2563eb;font-weight:600">BoydAssembly.lean builds · no sorry · standard axioms only</span><span style="font-size:13px;color:#71717a">explain/LEAN-ASSEMBLY.md</span></div>
+<ul style="margin:0;padding-left:22px;font-size:16px;line-height:1.45;color:#27272a;max-width:1400px"><li style="margin:0 0 6px 0">One top-level module states each proved row as: if these named hypotheses hold, then house^d ≥ θ^(3/2). Only the row |P(0)| ≥ 2 is fully proved in Lean.</li><li style="margin:0 0 6px 0">By steps: search row about 45 %; k = 3, 4 about 35 % wired (about 50 % counting proved pieces not yet wired in); k = 5 about 33 %; k = 2 about 30 %; k = 1, k ≥ d/3 and the reciprocal case 0 % (they rest on cited theorems).</li><li style="margin:0 0 6px 0">Remaining hypotheses: the Arb certificate and branch-and-bound outputs, the search program&#x27;s output, the Schur reduction data, the m = 5 recursion, and the cited theorems (Smyth, Dufresnoy–Pisot, Haliste).</li><li style="margin:0 0 6px 0">Cheapest next wins: &#x27;no root on the unit circle&#x27; (about 50 lines), and wiring the existing m ≤ 4 Schur formula into the reduction data.</li></ul>
+<div style="display:flex;gap:32px"><div style="width:720px;height:432px;border:1px solid #e4e4e7;box-sizing:content-box"><svg width="720" height="432" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" font-family="Helvetica, Arial, sans-serif">
+  <rect width="1000" height="600" fill="#ffffff"/>
+  <defs>
+    <marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L8,4 L0,8 z" fill="#9ca3af"/>
+    </marker>
+    <marker id="b" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L8,4 L0,8 z" fill="#2563eb"/>
+    </marker>
+  </defs>
+
+  <text x="30" y="36" font-size="18" fill="#111827" font-weight="bold">Boyd's guess in Lean: BoydAssembly.lean</text>
+  <text x="30" y="56" font-size="12" fill="#6b7280">house(P)^d ≥ θ^(3/2), per row. Blue: proved in Lean (no sorry, standard axioms). Dashed grey: named hypothesis.</text>
+
+  <!-- top theorem -->
+  <rect x="330" y="78" width="340" height="44" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="500" y="98" font-size="13" text-anchor="middle" fill="#1e3a8a" font-weight="bold">boyd_on_proved_rows</text>
+  <text x="500" y="114" font-size="11" text-anchor="middle" fill="#1e3a8a">case split + glue (proved)</text>
+
+  <!-- row level -->
+  <g font-size="12" text-anchor="middle">
+    <rect x="20" y="170" width="140" height="48" rx="6" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="5,4"/>
+    <text x="90" y="190" fill="#374151">reciprocal P</text>
+    <text x="90" y="206" fill="#6b7280" font-size="11">Theorem T (paper)</text>
+
+    <rect x="175" y="170" width="140" height="48" rx="6" fill="#2563eb" stroke="#2563eb"/>
+    <text x="245" y="190" fill="#ffffff">|P(0)| ≥ 2</text>
+    <text x="245" y="206" fill="#dbeafe" font-size="11">boyd_of_not_unit</text>
+
+    <rect x="330" y="170" width="140" height="48" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+    <text x="400" y="190" fill="#1e3a8a">d ≤ 31</text>
+    <text x="400" y="206" fill="#1e3a8a" font-size="11">boyd_of_search</text>
+
+    <rect x="485" y="170" width="140" height="48" rx="6" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="5,4"/>
+    <text x="555" y="190" fill="#374151">k ≥ d/3, k = 1</text>
+    <text x="555" y="206" fill="#6b7280" font-size="11">Thm A, Dufresnoy–Pisot</text>
+
+    <rect x="660" y="170" width="320" height="48" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+    <text x="820" y="190" fill="#1e3a8a">k = 2 (d ≥ 22), 3 (d ≥ 31), 4 (d ≥ 44), 5 (d ≥ 75)</text>
+    <text x="820" y="206" fill="#1e3a8a" font-size="11">boyd_of_FRow → boyd_of_stage</text>
+  </g>
+  <g stroke="#2563eb" stroke-width="1.5" fill="none" marker-end="url(#b)">
+    <path d="M245,170 L420,124"/>
+    <path d="M400,170 L470,124"/>
+    <path d="M820,170 L620,124"/>
+  </g>
+  <g stroke="#9ca3af" stroke-width="1.5" fill="none" stroke-dasharray="5,4" marker-end="url(#a)">
+    <path d="M90,170 L370,124"/>
+    <path d="M555,170 L540,124"/>
+  </g>
+
+  <!-- search inputs -->
+  <g font-size="11" text-anchor="middle">
+    <rect x="250" y="280" width="140" height="44" rx="6" fill="#2563eb"/>
+    <text x="320" y="298" fill="#ffffff">search_prune, rho_ok</text>
+    <text x="320" y="313" fill="#dbeafe">Toeplitz PSD + Cauchy–Schwarz</text>
+
+    <rect x="405" y="280" width="140" height="44" rx="6" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="5,4"/>
+    <text x="475" y="298" fill="#374151">SearchOutput</text>
+    <text x="475" y="313" fill="#6b7280">enumeration + survivors</text>
+  </g>
+  <path d="M320,280 L385,220" stroke="#2563eb" stroke-width="1.5" fill="none" marker-end="url(#b)"/>
+  <path d="M475,280 L415,220" stroke="#9ca3af" stroke-width="1.5" fill="none" stroke-dasharray="5,4" marker-end="url(#a)"/>
+
+  <!-- F row inputs: proved -->
+  <g font-size="11" text-anchor="middle">
+    <rect x="580" y="262" width="125" height="40" rx="6" fill="#2563eb"/>
+    <text x="642" y="279" fill="#ffffff">Chain.chain</text>
+    <text x="642" y="293" fill="#dbeafe">cells, modes, cover</text>
+
+    <rect x="715" y="262" width="125" height="40" rx="6" fill="#2563eb"/>
+    <text x="777" y="279" fill="#ffffff">house → L &lt; L0</text>
+    <text x="777" y="293" fill="#dbeafe">0 &lt; x ≤ L(1 − k/d)</text>
+
+    <rect x="850" y="262" width="130" height="40" rx="6" fill="#2563eb"/>
+    <text x="915" y="279" fill="#ffffff">|S_m| ≥ m, Lemma S0</text>
+    <text x="915" y="293" fill="#dbeafe">Logic, S0Index</text>
+  </g>
+  <g stroke="#2563eb" stroke-width="1.5" fill="none" marker-end="url(#b)">
+    <path d="M642,262 L760,220"/>
+    <path d="M777,262 L810,220"/>
+    <path d="M915,262 L870,220"/>
+  </g>
+
+  <!-- F row hypotheses -->
+  <g font-size="11" text-anchor="middle">
+    <rect x="580" y="372" width="95" height="44" rx="6" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="5,4"/>
+    <text x="627" y="390" fill="#374151">Reduction</text>
+    <text x="627" y="405" fill="#374151">Data</text>
+
+    <rect x="685" y="372" width="95" height="44" rx="6" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="5,4"/>
+    <text x="732" y="390" fill="#374151">NoUnimodular</text>
+    <text x="732" y="405" fill="#374151">Root</text>
+
+    <rect x="790" y="372" width="90" height="44" rx="6" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="5,4"/>
+    <text x="835" y="390" fill="#374151">Stage</text>
+    <text x="835" y="405" fill="#374151">Numerics</text>
+
+    <rect x="890" y="372" width="90" height="44" rx="6" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="5,4"/>
+    <text x="935" y="390" fill="#374151">CellsValid</text>
+    <text x="935" y="405" fill="#6b7280">(Arb, B&amp;B)</text>
+  </g>
+  <g stroke="#9ca3af" stroke-width="1.5" fill="none" stroke-dasharray="5,4" marker-end="url(#a)">
+    <path d="M627,372 L700,220"/>
+    <path d="M732,372 L760,220"/>
+    <path d="M835,372 L830,220"/>
+    <path d="M935,372 L940,220"/>
+  </g>
+
+  <!-- supporting lemmas, proved but not yet wired into hypotheses -->
+  <g font-size="11" text-anchor="middle">
+    <rect x="560" y="480" width="135" height="44" rx="6" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+    <text x="627" y="498" fill="#1e3a8a">schur_I_formula m ≤ 4</text>
+    <text x="627" y="513" fill="#1e3a8a">index_lemma (algebra)</text>
+
+    <rect x="705" y="480" width="135" height="44" rx="6" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+    <text x="772" y="498" fill="#1e3a8a">sinh_le_up, tanh ≤ y</text>
+    <text x="772" y="513" fill="#1e3a8a">round_up_gt, theta_lt</text>
+
+    <rect x="850" y="480" width="130" height="44" rx="6" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+    <text x="915" y="498" fill="#1e3a8a">outside/inside_max</text>
+    <text x="915" y="513" fill="#1e3a8a">engine_sound, MVT</text>
+  </g>
+  <g stroke="#2563eb" stroke-width="1" fill="none" stroke-dasharray="2,3" marker-end="url(#b)">
+    <path d="M627,480 L627,418"/>
+    <path d="M772,480 L830,418"/>
+    <path d="M915,480 L930,418"/>
+  </g>
+  <text x="770" y="548" font-size="11" text-anchor="middle" fill="#6b7280">proved pieces that shrink a hypothesis but are not yet wired into it (dotted)</text>
+
+  <!-- legend -->
+  <g font-size="11" fill="#374151">
+    <rect x="30" y="470" width="26" height="14" rx="3" fill="#2563eb"/>
+    <text x="64" y="481">fully proved in Lean</text>
+    <rect x="30" y="494" width="26" height="14" rx="3" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+    <text x="64" y="505">proved glue, uses hypotheses below it</text>
+    <rect x="30" y="518" width="26" height="14" rx="3" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="5,4"/>
+    <text x="64" y="529">named hypothesis (paper, citation, Arb or program output)</text>
+  </g>
+  <text x="30" y="580" font-size="10" fill="#9ca3af">AI-only, unrefereed, 12 Dec 2026. Axioms of every theorem: propext, Classical.choice, Quot.sound.</text>
+</svg></div></div></section>
+</div>
+</x-dc>
+</body>
+</html>

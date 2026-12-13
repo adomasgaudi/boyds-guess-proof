@@ -1,0 +1,8 @@
+C:\Users\fresh prince\Desktop\coding\godel-monodromy\boyd-cowork\explore\f345_code\k4OPUC_lp.py:17: RuntimeWarning: divide by zero encountered in log
+  for a in angles(n): out = out + 0.5*np.log(r*r - 2*r*np.cos(th - a) + 1)
+[    6s] d 41 sig -1 xf 1.0 x 0.38066 E0 relaxed inside, zero remainder: B/4 0.21663 g 0.99646
+[    8s] E1+E2 exact inside at gamma=0, O_1..O_3 = 0: g 0.98286   (sig I_4 = 3.11932 = 2m sinh x 3.11932)
+[    8s]    inside roots |a| = [0.9092 0.9092 0.9092 0.9092] arg/(pi/4) = [ 4.  2. -2.  0.]
+[   11s] E1 exact inside at gamma=0, low frequencies free: g 0.98286
+[   30s]    free S_n (n=5..8): [-0.211  0.278  0.222 -7.15 ] best integer S (0, 0, 0, -7) LPs 20
+[   30s] E3 gamma=0 + integrality S_n in Z for n=5..8: g 0.98146 (no integrality 0.98286)

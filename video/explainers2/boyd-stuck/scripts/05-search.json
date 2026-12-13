@@ -1,0 +1,65 @@
+{
+ "id": "05-search",
+ "title": "Exact search: proved to 31, then a wall",
+ "source": "boyd-cowork/explore/f345_code/explain/SEARCH.md",
+ "voice": {
+  "engine": "qwen",
+  "voice": "ryan",
+  "label": "Ryan (Qwen3-TTS 1.7B)"
+ },
+ "slides": [
+  {
+   "h": "Exact search: every d ≤ 31, all k",
+   "pts": [
+    "Degrees 1–31: proved for all k at once [P]",
+    "d = 32: about 90 % done, stopped",
+    "AI-only, unrefereed"
+   ],
+   "say": "The exact search proves Boyd's bound for every degree up to thirty-one, for every k at once. Degree thirty-two was about ninety percent done when it was stopped."
+  },
+  {
+   "h": "How it works",
+   "pts": [
+    "All monic integer P with roots in |z| ≤ R<sub>d</sub>, R<sub>d</sub><sup>d</sup> = θ<sup>3/2</sup>",
+    "Prune prefixes: Toeplitz positivity, in exact integers",
+    "Survivors: cyclotomic products or Boyd's family"
+   ],
+   "say": "It lists every monic integer polynomial whose roots all lie in the disc of Boyd's radius. Coefficients are chosen one at a time. A prefix is cut when a Toeplitz matrix of its power sums cannot be positive, checked in exact integers. Every survivor is factored, and must be a cyclotomic product or a member of Boyd's family."
+  },
+  {
+   "h": "Cost × 1.62 per degree",
+   "svg": "SEARCH-cost.svg",
+   "pts": [
+    "d = 31: 3.5 × 10⁹ nodes",
+    "d = 40 ≈ 3 weeks · 43 ≈ 3 months · 74 impossible [extrapolated]"
+   ],
+   "say": "The cost grows by about one point six two per degree: three and a half billion nodes at degree thirty-one. Extrapolated, degree forty takes about three weeks of core time, forty-three about three months, and seventy-four is impossible."
+  },
+  {
+   "h": "Why the cost grows",
+   "pts": [
+    "Answers grow only ≈ 1.3 per degree",
+    "Cost is prefixes that look feasible but have no completion",
+    "Contradiction appears only near full depth [C]"
+   ],
+   "say": "Why? The tree is not paying for the answers, which grow only about one point three per degree. It pays for prefixes that look feasible but have no completion. Boyd's disc is barely larger than the unit disc, so prefixes near cyclotomic products pass every test, and the contradiction appears only near full depth. This is an explanation, not a proof of the rate."
+  },
+  {
+   "h": "Dead end: search only k = 4 or 5",
+   "pts": [
+    "Pruning sees only moments of the roots",
+    "Moving a root across |z| = 1 changes no prefix test"
+   ],
+   "say": "Searching only for k equals four or five does not help. The pruning sees only moments, and moving a root across the unit circle changes no prefix test."
+  },
+  {
+   "h": "Plan",
+   "pts": [
+    "1. Arithmetic pruning (resultants, Smyth's window): × 1.62 → maybe × 1.3 [C]",
+    "2. Enumerate the asymmetric part of P instead [C]",
+    "3. Plain CPU: k = 4 ≈ 6 core-months; nothing for k = 5"
+   ],
+   "say": "The plan. First, prune with arithmetic: resultant conditions, and the measure window of Smyth, in the style of Rhin and Wu. That might lower the growth factor to about one point three, which is still exponential. Second, enumerate the asymmetric part of P instead of P itself. With plain CPU alone, k equals four would take about six core-months, and k equals five stays out of reach."
+  }
+ ]
+}

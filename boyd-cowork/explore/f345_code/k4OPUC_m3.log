@@ -1,0 +1,6 @@
+k 4 d 32 m 3 sig -1 xf 1.00: 2 sinh x + B_m/m = 0.98886
+k 4 d 32 m 3 sig +1 xf 1.00: 2 sinh x + B_m/m = 0.98886
+k 4 d 32 m 2 sig -1 xf 1.00: 2 sinh x + B_m/m = 0.97008
+k 4 d 32 m 2 sig +1 xf 1.00: 2 sinh x + B_m/m = 0.97004
+k 4 d 41 m 3 sig -1 xf 1.00: 2 sinh x + B_m/m = 0.98137
+k 4 d 41 m 3 sig +1 xf 1.00: 2 sinh x + B_m/m = 0.98137

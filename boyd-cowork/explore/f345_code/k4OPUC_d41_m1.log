@@ -1,0 +1,15 @@
+[    5s] d 41 sig -1 xf 1.0 x 0.38066 E0 relaxed inside, zero remainder: B/4 0.21663 g 0.99646
+[    8s] E1+E2 exact inside at gamma=0, O_1..O_3 = 0: g 0.98286   (sig I_4 = 3.11932 = 2m sinh x 3.11932)
+[    8s]    inside roots |a| = [0.9092 0.9092 0.9092 0.9092] arg/(pi/4) = [ 4.  2. -2.  0.]
+[   12s] E1 exact inside at gamma=0, low frequencies free: g 0.98286
+[   31s]    free S_n (n=5..8): [-0.211  0.278  0.222 -7.15 ] best integer S (0, 0, 0, -7) LPs 20
+[   31s] E3 gamma=0 + integrality S_n in Z for n=5..8: g 0.98146 (no integrality 0.98286)
+[   33s]    gamma [0.08, 0, 0] E2 g 0.95757
+[   34s]    gamma [-0.08, 0, 0] E2 g 0.95757
+[   36s]    gamma [0, 0.08, 0] E2 g 0.96553
+[   37s]    gamma [0, -0.08, 0] E2 g 0.96553
+[   37s]    gamma [0, 0, 0.08] E2 g 0.97746
+[   39s]    gamma [0, 0, -0.08] E2 g 0.97746
+[   47s] E2 sup over gamma (Nelder-Mead, 4 evals): g 0.98286 at gamma [0.     0.0002 0.    ]
+[   68s]    free S_n (n=5..8): [ 0.162  0.195 -0.267 -7.15 ] best integer S (0, 0, 0, -7) LPs 20
+[   68s] E3 at that gamma: g 0.98146 (no integrality 0.98286)

@@ -1,0 +1,4 @@
+C1 done: teams/T10-T10b-INTEGRATION.md, ASSEMBLY2-VERSIONS.md (v0-v25; T10 v0-v11 22:17-00:18, T10b v12-v25 00:29-10:01).
+Dead-ends: smyth v2 (T8/Row.lean build fail); ChainsInput Classical.choice v5 (B1); fc4448 plain conclusion v10; CellsE unrestricted B' v11 (C10); 960-cell single decide 11GB; T10 K2Bridge/Adaptive drafts duplicated T2; CellsEP.toE one decl heartbeat; K3Stage41.lean superseded v17.
+Contradictions: AUDIT numbers v8-v11 as v6-v9 (§18,23,27,28); kernel test killed 23:49 (transcript) vs 23:55 (T10.md); T10 header times ahead of clock; AUDIT §3 unsatisfiable claim withdrawn 23:32 (fields guarded by "not Boyd"); v0, v5 build outcomes not stated.
+Finding: obound is main remaining trust. B1 introduced by T10 v5 and fixed 20 min after audit.

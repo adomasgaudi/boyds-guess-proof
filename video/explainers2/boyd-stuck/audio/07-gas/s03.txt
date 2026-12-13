@@ -1,0 +1,1 @@
+The worst fake polynomial puts its outer mass on 23 points. Rotating by a quarter turn maps them almost onto each other. Under z to the fourth, they merge into about 12. So the worst case is a k equals 1 configuration, pulled back by z to the fourth, exactly like Boyd's own extremal polynomial.

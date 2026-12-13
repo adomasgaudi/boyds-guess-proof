@@ -1,0 +1,1 @@
+For each first index m up to 5, and every x up to the top, 2m cinch x plus the sure remainder, plus the certificate bound, all divided by m, must stay below 1. For k equals 5, m equals 5 always binds, a little below the top.

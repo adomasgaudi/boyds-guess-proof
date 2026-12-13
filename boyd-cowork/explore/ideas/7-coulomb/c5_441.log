@@ -1,0 +1,6 @@
+(n,k,d)=(4,4,41)  B_n <= 0.8494 (0.98 v*)  needs e_rel < -0.244 [FW lower -0.283]   ->  2sinh(x0)+B_n/n = 0.9922
+(n,k,d)=(4,4,41)  B_n <= 0.8234 (0.95 v*)  needs e_rel < -0.429 [FW lower -0.479]   ->  2sinh(x0)+B_n/n = 0.9857
+(n,k,d)=(4,4,41)  B_n <= 0.7800 (0.90 v*)  needs e_rel < -0.605 [FW lower -0.659]   ->  2sinh(x0)+B_n/n = 0.9748
+(n,k,d)=(4,4,41)  B_n <= 0.7367 (0.85 v*)  needs e_rel < -0.726 [FW lower -0.788]   ->  2sinh(x0)+B_n/n = 0.9640
+(n,k,d)=(4,4,41)  B_n <= 0.6934 (0.80 v*)  needs e_rel < -0.824 [FW lower -0.885]   ->  2sinh(x0)+B_n/n = 0.9532
+(n,k,d)=(4,4,41)  B_n <= 0.6067 (0.70 v*)  needs e_rel < -0.976 [FW lower -1.050]   ->  2sinh(x0)+B_n/n = 0.9315

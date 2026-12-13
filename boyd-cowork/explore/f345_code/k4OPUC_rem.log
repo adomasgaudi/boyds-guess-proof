@@ -1,0 +1,6 @@
+d 41 |gamma_j|<=0.03 top-remainder points: rem +0.0001 -> 0.98299; rem +0.0001 -> 0.98285; rem +0.0001 -> 0.98300; rem +0.0001 -> 0.98297; rem +0.0001 -> 0.98291
+d 41 |gamma_j|<=0.06 top-remainder points: rem +0.0007 -> infeas; rem +0.0007 -> infeas; rem +0.0006 -> 0.94019; rem +0.0006 -> infeas; rem +0.0006 -> infeas
+d 41 |gamma_j|<=0.10 top-remainder points: rem +0.0018 -> infeas; rem +0.0018 -> infeas; rem +0.0018 -> infeas; rem +0.0018 -> infeas; rem +0.0018 -> infeas
+d 32 |gamma_j|<=0.03 top-remainder points: rem +0.0001 -> 0.99184; rem +0.0001 -> 0.99168; rem +0.0001 -> 0.99192; rem +0.0001 -> 0.99180; rem +0.0001 -> 0.99174
+d 32 |gamma_j|<=0.06 top-remainder points: rem +0.0006 -> 0.94382; rem +0.0006 -> 0.95080; rem +0.0006 -> 0.96355; rem +0.0006 -> 0.96155; rem +0.0006 -> 0.96153
+d 32 |gamma_j|<=0.10 top-remainder points: rem +0.0017 -> infeas; rem +0.0017 -> infeas; rem +0.0017 -> infeas; rem +0.0016 -> infeas; rem +0.0016 -> infeas

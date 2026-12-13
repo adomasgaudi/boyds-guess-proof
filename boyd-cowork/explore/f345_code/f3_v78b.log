@@ -1,0 +1,4 @@
+47 n 5 sig -1 PROVED {'ncell': 70872, 'nroots': 290} 138s
+48 n 5 sig -1 PROVED {'ncell': 59320, 'nroots': 360} 149s
+49 n 5 sig -1 PROVED {'ncell': 65884, 'nroots': 380} 171s
+proved 50 failed 0 of 50

@@ -1,0 +1,6 @@
+file 'C:/Users/fresh prince/Desktop/coding/godel-monodromy/video/explainers2/boyd-stuck/build/video/02-opuc-pick-keys/s01.mp4'
+file 'C:/Users/fresh prince/Desktop/coding/godel-monodromy/video/explainers2/boyd-stuck/build/video/02-opuc-pick-keys/s02.mp4'
+file 'C:/Users/fresh prince/Desktop/coding/godel-monodromy/video/explainers2/boyd-stuck/build/video/02-opuc-pick-keys/s03.mp4'
+file 'C:/Users/fresh prince/Desktop/coding/godel-monodromy/video/explainers2/boyd-stuck/build/video/02-opuc-pick-keys/s04.mp4'
+file 'C:/Users/fresh prince/Desktop/coding/godel-monodromy/video/explainers2/boyd-stuck/build/video/02-opuc-pick-keys/s05.mp4'
+file 'C:/Users/fresh prince/Desktop/coding/godel-monodromy/video/explainers2/boyd-stuck/build/video/02-opuc-pick-keys/s06.mp4'

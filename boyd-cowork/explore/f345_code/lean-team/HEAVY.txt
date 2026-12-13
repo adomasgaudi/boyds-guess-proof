@@ -1,0 +1,1037 @@
+T10 23:50 kernel test k2 one row (160 cells)
+T10 done 23:57 (row test ended)
+T10 23:59 rebuild Mathlib Pi.olean
+T10 done 00:00
+T10 00:04 build T10.RowsP
+T10 done 00:07
+T10 00:08 build BoydAssembly2 v10
+T10 done (v10) / 00:16 build BoydAssembly2 v11
+T10 done 00:19
+T10b 00:28 build BoydAssembly2 v12 (T10b.AnnStageP, C10)
+T10b done 00:29
+T6 00:31 build S22.Cert1 (kernel checks, ~8 min)
+T10b 00:31 build BoydAssembly2 v13 (drop d<=31 stages from F2, F3)
+T10b done 00:32
+T6 done 00:33
+T6 done 00:33 (killed own build: memory)
+T6 00:34 build S22.Cert1 (small decls)
+T6 done 00:35
+T6 00:36 build S22.Cert1 (retry)
+T10b 00:36 build BoydAssembly2 v14 (T8 k1 row, dp removed)
+T10b done 00:39
+T6 done 00:40
+T6 done 00:41 (killed own build: memory)
+R2 00:42 build BoydClean Basic/Arith (small)
+T6 00:45 build S22.Chk1 (light kernel checks)
+T6 done 00:47
+T6 done 00:47 (killed own: memory; fix Elab.async false)
+T6 00:47 build S22.Chk1 (Elab.async false)
+T6 done 00:50
+T6 done 00:50 (killed own: one decl >7.5GB)
+T6 00:50 build S22.Chk1 (1-cell decls)
+T6 done 00:52
+T6 done 00:53 (killed own: single decl 10GB; diagnosing)
+T6 00:53 diag Chk1 (lake env lean, 9GB cap)
+T6 done 00:55
+T6 00:56 build GodelMonodromy.BoydTeam.T6.S22.Chk1
+T6 done 00:58
+T6 00:58 build GodelMonodromy.BoydTeam.T6.S22.Chk1
+R2 00:59 lake env lean CrossCheck/R2 (imports working T4/T10)
+T6 done 01:07
+T6 01:07 build GodelMonodromy.BoydTeam.T6.S22.Cert1
+T6 done 01:08
+T6 01:08 build GodelMonodromy.BoydTeam.T6.S22.Chk0
+T6 done 01:11
+T6 01:11 build GodelMonodromy.BoydTeam.T6.S22.Cert0
+T6 01:11 build GodelMonodromy.BoydTeam.T6.S22.Chk0 (try 1)
+T10b 01:14 build BoydAssembly2 v15 (search d<=8 proved)
+T10b done 01:15
+T6 done 01:21
+T6 01:21 build GodelMonodromy.BoydTeam.T6.S22.Cert0 (try 1)
+T6 done 01:22
+T6 01:22 build GodelMonodromy.BoydTeam.T6.S22.Chk2 (try 1)
+T10b 01:24 build BoydAssembly2 v16 (k3 41-44 kernel stage)
+T10b done 01:26
+T6 done 01:26
+T6 done 01:27 (stopped stage 22-24 job: retarget)
+T6 01:33 build GodelMonodromy.BoydTeam.T6.RootTabLit (try 1)
+T6 done 01:34
+T6 01:34 build GodelMonodromy.BoydTeam.T6.CellCheck (try 1)
+T6 done 01:35
+T6 01:35 build GodelMonodromy.BoydTeam.T6.RootTabOK (try 1)
+T6 done 01:36
+T6 01:36 build GodelMonodromy.BoydTeam.T6.RootTabLit (try 1)
+T6 done 01:36
+T6 01:36 build GodelMonodromy.BoydTeam.T6.CellCheck (try 1)
+T6 done 01:36
+T6 01:38 build GodelMonodromy.BoydTeam.T6.RootTabOK (try 1)
+T6 done 01:42
+T6 01:42 build GodelMonodromy.BoydTeam.T6.RootTabOK (try 1)
+R2/R4 01:43 build Rows/Search (Radii decide)
+T6 done 01:44
+T6 01:46 build GodelMonodromy.BoydTeam.T6.RootTabOK (try 2)
+R1 01:46 build BoydClean.Schur + Certificate (R3 start)
+T7 01:47 build GodelMonodromy.BoydTeam.T7.Inst4 (watchdog 6 GB)
+T6 done 01:48
+T6 01:48 build GodelMonodromy.BoydTeam.T6.CellSound (try 1)
+T6 done 01:49
+T6 01:49 build GodelMonodromy.BoydTeam.T6.Side (try 1)
+T7 01:50 build GodelMonodromy.BoydTeam.T7.Inst4 (watchdog 6 GB)
+T6 done 01:51
+T6 01:51 build GodelMonodromy.BoydTeam.T6.S22.Chk1 (try 1)
+R2/R4 01:53 build CrossCheck.R2 + R4 (imports working T4/T5/T8/T9/T10)
+T6 done 01:56
+T6 01:56 build GodelMonodromy.BoydTeam.T6.CellB (try 1)
+T6 done 01:57
+T6 01:57 build GodelMonodromy.BoydTeam.T6.S22.Cert1 (try 1)
+T6 done 01:57
+T6 01:58 build GodelMonodromy.BoydTeam.T6.S31.Chk0 (try 1)
+T7 done 02:00
+T7 02:00 build GodelMonodromy.BoydTeam.T7.K3S04.Part00 (watchdog 6 GB)
+T7 done 02:01
+T7 02:01 build GodelMonodromy.BoydTeam.T7.K3S04.Part01 (watchdog 6 GB)
+T7 done 02:02
+T7 02:02 build GodelMonodromy.BoydTeam.T7.K3S04.Part02 (watchdog 6 GB)
+T7 done 02:03 (stopped: k3 stage parts too large, regenerating per-task)
+T7 02:05 build GodelMonodromy.BoydTeam.T7.K3S04.Part00 (watchdog 6 GB)
+T7 done 02:07
+T7 02:07 build GodelMonodromy.BoydTeam.T7.K3S04.Part01 (watchdog 6 GB)
+T7 done 02:09 (stopped, fixing glue proof)
+T7 02:09 build GodelMonodromy.BoydTeam.T7.K3S04.Part00 (watchdog 6 GB)
+T6 done 02:10
+T6 02:10 build GodelMonodromy.BoydTeam.T6.S31.Cert0 (try 1)
+R1 02:10 done (Certificate chapter builds)
+T6 done 02:10
+T6 02:10 build GodelMonodromy.BoydTeam.T6.S31.Chk1 (try 1)
+T7 done 02:11
+T7 02:11 build GodelMonodromy.BoydTeam.T7.K3S04.Part01 (watchdog 6 GB)
+T7 done 02:13
+T7 02:13 build GodelMonodromy.BoydTeam.T7.K3S04.Part02 (watchdog 6 GB)
+T7 done 02:15
+T7 02:15 build GodelMonodromy.BoydTeam.T7.K3S04.Part03 (watchdog 6 GB)
+T7 done 02:17
+T7 02:17 build GodelMonodromy.BoydTeam.T7.K3S04.Part04 (watchdog 6 GB)
+T7 done 02:21
+T7 02:21 build GodelMonodromy.BoydTeam.T7.K3S04.Part05 (watchdog 6 GB)
+T6 done 02:23
+T6 02:23 build GodelMonodromy.BoydTeam.T6.S31.Cert1 (try 1)
+T6 done 02:23
+T6 02:23 build GodelMonodromy.BoydTeam.T6.S31.Chk2 (try 1)
+T7 done 02:25
+T7 02:25 build GodelMonodromy.BoydTeam.T7.K3S04.Part06 (watchdog 6 GB)
+T7 done 02:30
+T7 02:30 build GodelMonodromy.BoydTeam.T7.K3S04.Part07 (watchdog 6 GB)
+T7 done 02:33
+T7 02:33 build GodelMonodromy.BoydTeam.T7.K3S04.Part08 (watchdog 6 GB)
+T7 done 02:37
+T7 02:37 build GodelMonodromy.BoydTeam.T7.K3S04.Part09 (watchdog 6 GB)
+T6 done 02:37
+T6 02:37 build GodelMonodromy.BoydTeam.T6.S31.Cert2 (try 1)
+T6 done 02:38
+T6 02:38 build GodelMonodromy.BoydTeam.T6.S31.Chk3 (try 1)
+T7 done 02:39
+T7 02:39 build GodelMonodromy.BoydTeam.T7.K3S04.All (watchdog 6 GB)
+T7 done 02:40
+T7 02:40 build GodelMonodromy.BoydTeam.T7.K3S04.Acc (watchdog 6 GB)
+T7 done 02:41
+T7 02:41 build GodelMonodromy.BoydTeam.T7.K3S05.Part00 (watchdog 6 GB)
+T7 done 02:43
+T7 02:43 build GodelMonodromy.BoydTeam.T7.K3S05.Part01 (watchdog 6 GB)
+R4b 02:44 build GodelMonodromy.BoydClean.CrossCheck.R4 (+R1, R2 cross-checks; free 10.4 GB)
+T7 done 02:45
+T7 02:45 build GodelMonodromy.BoydTeam.T7.K3S05.Part02 (watchdog 6 GB)
+R4b done 02:47 (CrossCheck R1/R2/R4 built)
+R4b 02:47 final build BoydClean Reduction/Certificate/Explore + CrossCheck R1-R4 (free 11.7 GB)
+T7 done 02:47
+T7 02:47 build GodelMonodromy.BoydTeam.T7.K3S05.Part03 (watchdog 6 GB)
+T7 done 02:50
+T7 02:50 build GodelMonodromy.BoydTeam.T7.K3S05.Part04 (watchdog 6 GB)
+T6 done 02:50
+T6 02:50 build GodelMonodromy.BoydTeam.T6.S31.Cert3 (try 1)
+T6 done 02:51
+T6 02:51 build GodelMonodromy.BoydTeam.T6.S31.Chk4 (try 1)
+R3b 02:51 build BoydClean Certificate+CrossCheck R3/R3Cells/R3Confine/R1+Explore GroundState/Inertia+Schur
+R4b done 02:55 (final build; CrossCheck/R3 failed once on R3's in-progress SmallHouse, rebuilt OK)
+T7 done 02:53
+T7 02:53 build GodelMonodromy.BoydTeam.T7.K3S05.Part05 (watchdog 6 GB)
+R3b done 02:55
+T7 done 02:57
+T7 02:57 build GodelMonodromy.BoydTeam.T7.K3S05.Part06 (watchdog 6 GB)
+R5 03:00 build BoydClean Rows.Search.Row + Reciprocal.Row + AnnulusCert (light)
+R5 done 03:00
+T7 done 03:01
+T7 03:01 build GodelMonodromy.BoydTeam.T7.K3S05.Part07 (watchdog 6 GB)
+R5 done 03:01
+T6 done 03:02
+T6 03:02 build GodelMonodromy.BoydTeam.T6.S31.Cert4 (try 1)
+T6 done 03:03
+T6 03:03 build GodelMonodromy.BoydTeam.T6.S31.Chk5 (try 1)
+T10b 03:03 build BoydAssembly2 v17 (k3 stages 35, 41-44)
+R4b 03:08 build CrossCheck R2/R4 + Appendix.DufresnoyPisotTree (free 12.0 GB)
+T10b done 03:04
+T7 done 03:05
+T7 03:05 build GodelMonodromy.BoydTeam.T7.K3S05.Part08 (watchdog 6 GB)
+R4b done 03:12 (CrossCheck R2/R4 + Appendix)
+R4b 03:13 final round-5 build: umbrellas, Explore, Appendix, all CrossCheck (free ~12 GB)
+T7 done 03:08
+T7 03:08 build GodelMonodromy.BoydTeam.T7.K3S05.Part09 (watchdog 6 GB)
+T7 done 03:10
+T7 03:10 build GodelMonodromy.BoydTeam.T7.K3S05.All (watchdog 6 GB)
+T7 done 03:11
+T7 03:11 build GodelMonodromy.BoydTeam.T7.K3S05.Acc (watchdog 6 GB)
+R4b done 03:20 (round-5 build OK)
+T7 done 03:11
+T7 03:11 build GodelMonodromy.BoydTeam.T7.K3S06.Part00 (watchdog 6 GB)
+T7 done 03:13
+T7 03:13 build GodelMonodromy.BoydTeam.T7.K3S06.Part01 (watchdog 6 GB)
+R5 03:13 build BoydClean Appendix.ProgramRowInputs + DufresnoyPisotTree (light)
+T6 done 03:13
+T6 03:13 build GodelMonodromy.BoydTeam.T6.S31.Cert5 (try 1)
+R5 done 03:14
+T6 done 03:14
+T6 03:14 build GodelMonodromy.BoydTeam.T6.S31.Chk6 (try 1)
+T7 done 03:15
+T7 03:15 build GodelMonodromy.BoydTeam.T7.K3S06.Part02 (watchdog 6 GB)
+T7 done 03:17
+T7 03:17 build GodelMonodromy.BoydTeam.T7.K3S06.Part03 (watchdog 6 GB)
+T7 done 03:20
+T7 03:20 build GodelMonodromy.BoydTeam.T7.K3S06.Part04 (watchdog 6 GB)
+R5 03:20 build BoydClean MainTheorem, CertRow, Appendix (light)
+R5 done 03:22
+T7 done 03:23
+T7 03:23 build GodelMonodromy.BoydTeam.T7.K3S06.Part05 (watchdog 6 GB)
+T6 done 03:24
+T6 03:24 build GodelMonodromy.BoydTeam.T6.S31.Cert6 (try 1)
+T6 done 03:25
+T6 03:25 build GodelMonodromy.BoydTeam.T6.S31.Chk7 (try 1)
+T7 done 03:27
+T7 03:27 build GodelMonodromy.BoydTeam.T7.K3S06.Part06 (watchdog 6 GB)
+T7 done 03:30
+T7 03:30 build GodelMonodromy.BoydTeam.T7.K3S06.Part07 (watchdog 6 GB)
+T7 done 03:33
+T7 03:33 build GodelMonodromy.BoydTeam.T7.K3S06.Part08 (watchdog 6 GB)
+T7 done 03:35
+T7 03:35 build GodelMonodromy.BoydTeam.T7.K3S06.Part09 (watchdog 6 GB)
+T7 done 03:36
+T7 03:36 build GodelMonodromy.BoydTeam.T7.K3S06.All (watchdog 6 GB)
+T6 done 03:36
+T6 03:36 build GodelMonodromy.BoydTeam.T6.S31.Cert7 (try 1)
+R5 03:37 build CrossCheck R2/R4/R5 (light)
+T7 done 03:37
+T7 03:37 build GodelMonodromy.BoydTeam.T7.K3S06.Acc (watchdog 6 GB)
+T6 done 03:37
+T6 03:37 build GodelMonodromy.BoydTeam.T6.S31.Chk8 (try 1)
+T7 done 03:38
+T7 03:38 build GodelMonodromy.BoydTeam.T7.K3S07.Part00 (watchdog 6 GB)
+R5 done 03:38
+T7 done 03:40
+T7 03:40 build GodelMonodromy.BoydTeam.T7.K3S07.Part01 (watchdog 6 GB)
+T7 done 03:42
+T7 03:42 build GodelMonodromy.BoydTeam.T7.K3S07.Part02 (watchdog 6 GB)
+T7 done 03:44
+T7 03:44 build GodelMonodromy.BoydTeam.T7.K3S07.Part03 (watchdog 6 GB)
+T7 done 03:46
+T7 03:46 build GodelMonodromy.BoydTeam.T7.K3S07.Part04 (watchdog 6 GB)
+T7 done 03:49
+T7 03:49 build GodelMonodromy.BoydTeam.T7.K3S07.Part05 (watchdog 6 GB)
+T7 done 03:53
+T7 03:53 build GodelMonodromy.BoydTeam.T7.K3S07.Part06 (watchdog 6 GB)
+T6 done 03:53
+T6 03:53 build GodelMonodromy.BoydTeam.T6.S31.Cert8 (try 1)
+T6 done 03:54
+T6 03:54 build GodelMonodromy.BoydTeam.T6.S31.Chk9 (try 1)
+T7 done 03:56
+T7 03:56 build GodelMonodromy.BoydTeam.T7.K3S07.Part07 (watchdog 6 GB)
+T7 done 03:58
+T7 03:58 build GodelMonodromy.BoydTeam.T7.K3S07.Part08 (watchdog 6 GB)
+T10b 03:58 build BoydAssembly2 v18 (search d<=9, k3 stages 35-37, 41-44)
+T10b done 03:59
+R5b 04:00 build GodelMonodromy.BoydClean.MainTheorem + CrossCheck R5/R4/R2 (light, -LEAN_NUM_THREADS=1)
+T7 done 04:00
+T7 04:00 build GodelMonodromy.BoydTeam.T7.K3S07.Part09 (watchdog 6 GB)
+T7 done 04:02
+T7 04:02 build GodelMonodromy.BoydTeam.T7.K3S07.All (watchdog 6 GB)
+T7 done 04:02
+T7 04:02 build GodelMonodromy.BoydTeam.T7.K3S07.Acc (watchdog 6 GB)
+T7 done 04:03
+T7 04:03 build GodelMonodromy.BoydTeam.T7.K3S08.Part00 (watchdog 6 GB)
+T7 done 04:05
+T7 04:05 build GodelMonodromy.BoydTeam.T7.K3S08.Part01 (watchdog 6 GB)
+T7 done 04:07
+T7 04:07 build GodelMonodromy.BoydTeam.T7.K3S08.Part02 (watchdog 6 GB)
+ROUCHE 04:07 lake env lean Explore/RoucheJensen.lean (dev checks, single thread)
+T6 done 04:08
+T6 04:08 build GodelMonodromy.BoydTeam.T6.S31.Cert9 (try 1)
+T7 done 04:09
+T7 04:09 build GodelMonodromy.BoydTeam.T7.K3S08.Part03 (watchdog 6 GB)
+T6 done 04:09
+T6 04:09 build GodelMonodromy.BoydTeam.T6.S31.Chk10 (try 1)
+ROUCHE 04:10 lake build GodelMonodromy.BoydClean.Explore.RoucheJensen (-j1)
+ROUCHE done 04:10
+T7 done 04:11
+T7 04:11 build GodelMonodromy.BoydTeam.T7.K3S08.Part04 (watchdog 6 GB)
+ROUCHE 04:12 lake env lean Explore/AnnulusCount.lean (dev)
+ROUCHE 04:13 lake build Explore.AnnulusCount (-j1)
+ROUCHE done 04:13
+T7 done 04:14
+T7 04:14 build GodelMonodromy.BoydTeam.T7.K3S08.Part05 (watchdog 6 GB)
+R5b done 04:16
+T7 done 04:17
+T7 04:17 build GodelMonodromy.BoydTeam.T7.K3S08.Part06 (watchdog 6 GB)
+T7 done 04:19
+T7 04:19 build GodelMonodromy.BoydTeam.T7.K3S08.Part07 (watchdog 6 GB)
+T6 done 04:21
+T6 04:21 build GodelMonodromy.BoydTeam.T6.S31.Cert10 (try 1)
+T7 done 04:21
+T7 04:21 build GodelMonodromy.BoydTeam.T7.K3S08.Part08 (watchdog 6 GB)
+T6 done 04:22
+T6 04:22 build GodelMonodromy.BoydTeam.T6.S31.Chk11 (try 1)
+T7 done 04:23
+T7 04:23 build GodelMonodromy.BoydTeam.T7.K3S08.Part09 (watchdog 6 GB)
+T7 done 04:24
+T7 04:24 build GodelMonodromy.BoydTeam.T7.K3S08.All (watchdog 6 GB)
+T7 done 04:25
+T7 04:25 build GodelMonodromy.BoydTeam.T7.K3S08.Acc (watchdog 6 GB)
+T7 done 04:26
+T7 04:26 build GodelMonodromy.BoydTeam.T7.K3S09.Part00 (watchdog 6 GB)
+T7 done 04:28
+T7 04:28 build GodelMonodromy.BoydTeam.T7.K3S09.Part01 (watchdog 6 GB)
+T7 done 04:29
+T7 04:30 build GodelMonodromy.BoydTeam.T7.K3S09.Part02 (watchdog 6 GB)
+T7 done 04:31
+T7 04:31 build GodelMonodromy.BoydTeam.T7.K3S09.Part03 (watchdog 6 GB)
+ROUCHE 04:33 lake build Explore.AnnulusCount (rebuild Inertia chain after renames, -j1)
+ROUCHE done 04:33
+ROUCHE 04:33 lake env lean Explore/SplitConfinement.lean (dev)
+T7 done 04:34
+T7 04:34 build GodelMonodromy.BoydTeam.T7.K3S09.Part04 (watchdog 6 GB)
+ROUCHE 04:34 lake build Explore.SplitConfinement (-j1)
+ROUCHE done 04:34
+T6 done 04:35
+T6 04:35 build GodelMonodromy.BoydTeam.T6.S31.Cert11 (try 1)
+T6 done 04:36
+T6 04:36 build GodelMonodromy.BoydTeam.T6.S31.Chk12 (try 1)
+T7 done 04:37
+T7 04:37 build GodelMonodromy.BoydTeam.T7.K3S09.Part05 (watchdog 6 GB)
+R5b round 2 builds (MainTheorem, CrossCheck R2/R4/R5; light) done 04:38
+T7 done 04:39
+T7 04:39 build GodelMonodromy.BoydTeam.T7.K3S09.Part06 (watchdog 6 GB)
+T7 done 04:42
+T7 04:42 build GodelMonodromy.BoydTeam.T7.K3S09.Part07 (watchdog 6 GB)
+T7 done 04:44
+T7 04:44 build GodelMonodromy.BoydTeam.T7.K3S09.Part08 (watchdog 6 GB)
+T7 done 04:45
+T7 04:45 build GodelMonodromy.BoydTeam.T7.K3S09.Part09 (watchdog 6 GB)
+T7 done 04:46
+T7 04:46 build GodelMonodromy.BoydTeam.T7.K3S09.All (watchdog 6 GB)
+R5c 04:46 lake env lean Appendix/StageGrid (light)
+T7 done 04:46
+T7 04:46 build GodelMonodromy.BoydTeam.T7.K3S09.Acc (watchdog 6 GB)
+R5c 04:47 lake build BoydClean.MainTheorem (light, -j1)
+T7 done 04:47
+T7 04:47 build GodelMonodromy.BoydTeam.T7.K3S11.Part00 (watchdog 6 GB)
+T6 done 04:48
+T6 04:48 build GodelMonodromy.BoydTeam.T6.S31.Cert12 (try 1)
+T7 done 04:48
+T7 04:48 build GodelMonodromy.BoydTeam.T7.K3S11.Part01 (watchdog 6 GB)
+T6 done 04:49
+T6 04:49 build GodelMonodromy.BoydTeam.T6.S31.Chk13 (try 1)
+T7 done 04:50
+T7 04:50 build GodelMonodromy.BoydTeam.T7.K3S11.Part02 (watchdog 6 GB)
+T7 done 04:51
+T7 04:51 build GodelMonodromy.BoydTeam.T7.K3S11.Part03 (watchdog 6 GB)
+T7 done 04:53
+T7 04:53 build GodelMonodromy.BoydTeam.T7.K3S11.Part04 (watchdog 6 GB)
+T7 done 04:55
+T7 04:55 build GodelMonodromy.BoydTeam.T7.K3S11.Part05 (watchdog 6 GB)
+T10b 04:55 build BoydAssembly2 v19 (k3 stages 35-40, 41-44)
+T10b done 04:56
+R5c 04:57 lake build MainTheorem + CrossCheck R2/R3/R3Confine/R4/R5 + LayerBox (light)
+T7 done 04:57
+T7 04:57 build GodelMonodromy.BoydTeam.T7.K3S11.Part06 (watchdog 6 GB)
+T6 done 04:59
+T6 04:59 build GodelMonodromy.BoydTeam.T6.S31.Cert13 (try 1)
+T7 done 04:59
+T7 04:59 build GodelMonodromy.BoydTeam.T7.K3S11.Part07 (watchdog 6 GB)
+T6 done 05:00
+T6 05:00 build GodelMonodromy.BoydTeam.T6.S31.Chk14 (try 1)
+ROUCHE 05:01 lake env lean Explore/Ronkin.lean (dev)
+T7 done 05:02
+T7 05:02 build GodelMonodromy.BoydTeam.T7.K3S11.Part08 (watchdog 6 GB)
+ROUCHE 05:02 lake build Explore.Ronkin (-j1)
+ROUCHE done 05:02
+T7 done 05:04
+T7 05:04 build GodelMonodromy.BoydTeam.T7.K3S11.Part09 (watchdog 6 GB)
+R5c 05:05 final lake build MainTheorem + CrossCheck + Explore.CountedConfinement (light)
+T7 done 05:06
+T7 05:06 build GodelMonodromy.BoydTeam.T7.K3S11.Part10 (watchdog 6 GB)
+R5c 05:07 done
+T7 done 05:08
+T7 05:08 build GodelMonodromy.BoydTeam.T7.K3S11.Part11 (watchdog 6 GB)
+T7 done 05:09
+T7 05:09 build GodelMonodromy.BoydTeam.T7.K3S11.Part12 (watchdog 6 GB)
+T6 done 05:09
+T6 05:09 build GodelMonodromy.BoydTeam.T6.S31.Cert14 (try 1)
+T6 done 05:10
+T6 05:10 build GodelMonodromy.BoydTeam.T6.S31.Chk15 (try 1)
+T7 done 05:10
+T7 05:10 build GodelMonodromy.BoydTeam.T7.K3S11.Part13 (watchdog 6 GB)
+T7 done 05:12
+T7 05:12 build GodelMonodromy.BoydTeam.T7.K3S11.Part14 (watchdog 6 GB)
+T7 done 05:13
+T7 05:13 build GodelMonodromy.BoydTeam.T7.K3S11.Part15 (watchdog 6 GB)
+T7 done 05:15
+T7 05:15 build GodelMonodromy.BoydTeam.T7.K3S11.Part16 (watchdog 6 GB)
+T7 done 05:17
+T7 05:17 build GodelMonodromy.BoydTeam.T7.K3S11.Part17 (watchdog 6 GB)
+R5c 05:18 build MainTheorem + CrossCheck (annulus route, light)
+T7 done 05:19
+T7 05:19 build GodelMonodromy.BoydTeam.T7.K3S11.Part18 (watchdog 6 GB)
+T7 done 05:21
+T7 05:21 build GodelMonodromy.BoydTeam.T7.K3S11.Part19 (watchdog 6 GB)
+T6 done 05:23
+T6 05:23 build GodelMonodromy.BoydTeam.T6.S31.Cert15 (try 1)
+T6 done 05:23
+T6 05:23 build GodelMonodromy.BoydTeam.T6.Stage31 (try 1)
+R5c 05:23 build MainTheorem + CrossCheck (clean table bound, light)
+T7 done 05:23
+T7 05:23 build GodelMonodromy.BoydTeam.T7.K3S11.Part20 (watchdog 6 GB)
+T6 done 05:24
+T6 05:24 build GodelMonodromy.BoydTeam.T6.S41.Chk0 (try 1)
+T7 done 05:26
+T7 05:26 build GodelMonodromy.BoydTeam.T7.K3S11.Part21 (watchdog 6 GB)
+T7 done 05:28
+T7 05:28 build GodelMonodromy.BoydTeam.T7.K3S11.Part22 (watchdog 6 GB)
+T7 done 05:30
+T7 05:30 build GodelMonodromy.BoydTeam.T7.K3S11.Part23 (watchdog 6 GB)
+R5c 05:30 final build all targets (light)
+T7 done 05:31
+T7 05:31 build GodelMonodromy.BoydTeam.T7.K3S11.Part24 (watchdog 6 GB)
+R5c 05:32 round 2 done
+T7 done 05:32
+T7 05:32 build GodelMonodromy.BoydTeam.T7.K3S11.Part25 (watchdog 6 GB)
+ROUCHE 05:33 lake build Schur.RootCount (promotion, -j1)
+T7 done 05:34
+T7 05:34 build GodelMonodromy.BoydTeam.T7.K3S11.Part26 (watchdog 6 GB)
+R5c 05:34 build KernelCertificates (imports T6.Stage31, built)
+ROUCHE 05:34 lake build Schur.ContractiveStep (-j1)
+T2 05:34 check T2.K2Bridge (light)
+T2 done 05:34
+T6 done 05:35
+T6 05:35 build GodelMonodromy.BoydTeam.T6.S41.Cert0 (try 1)
+T2 05:35 check GodelMonodromy/BoydTeam/T2/K2A/Test.lean (cap 7 GB)
+R5c 05:35 build all targets (T6 converter)
+ROUCHE 05:35 lake build Schur.Inertia (-j1)
+T2 done 05:35 GodelMonodromy/BoydTeam/T2/K2A/Test.lean peak  GB
+T2 05:35 check GodelMonodromy/BoydTeam/T2/K2A/Test.lean (cap 7 GB)
+T6 done 05:35
+T6 05:35 build GodelMonodromy.BoydTeam.T6.S41.Chk1 (try 1)
+ROUCHE 05:36 lake build Schur.SchurCohnConverse (-j1)
+T7 done 05:36
+T7 05:36 build GodelMonodromy.BoydTeam.T7.K3S11.Part27 (watchdog 6 GB)
+T2 done 05:36 GodelMonodromy/BoydTeam/T2/K2A/Test.lean peak  GB
+ROUCHE 05:36 lake build Schur.CountedConfinement (-j1)
+T10b 05:37 build BoydAssembly2 v20 (k2 31-41 certificate bounds, light)
+T2 05:37 check GodelMonodromy/BoydTeam/T2/K2A/Test.lean (cap 7 GB)
+ROUCHE 05:37 lake build Basic.Ronkin (-j1)
+T10b done 05:38
+T7 done 05:38
+T7 05:38 build GodelMonodromy.BoydTeam.T7.K3S11.Part28 (watchdog 6 GB)
+T2 done 05:38 GodelMonodromy/BoydTeam/T2/K2A/Test.lean peak 5.95 GB EXIT 0
+ROUCHE 05:38 lake env lean Explore/Inertia.lean (dev)
+T2 05:39 check GodelMonodromy/BoydTeam/T2/K2A/S41Row5.lean (cap 7 GB)
+T2 done 05:39 GodelMonodromy/BoydTeam/T2/K2A/S41Row5.lean peak 4.46 GB EXIT 0
+T2 05:40 build GodelMonodromy/BoydTeam/T2/K2A/S31Row0.lean (cap 7 GB)
+T7 done 05:40
+T7 05:40 build GodelMonodromy.BoydTeam.T7.K3S11.Part29 (watchdog 6 GB)
+ROUCHE 05:40 lake build CrossCheck.Inertia + Explore (-j1)
+T2 done 05:41 GodelMonodromy/BoydTeam/T2/K2A/S31Row0.lean peak 3.61 GB EXIT 0
+T2 05:41 build GodelMonodromy/BoydTeam/T2/K2A/S31Row1.lean (cap 7 GB)
+T2 done 05:42 GodelMonodromy/BoydTeam/T2/K2A/S31Row1.lean peak 3.63 GB EXIT 0
+T2 05:42 build GodelMonodromy/BoydTeam/T2/K2A/S31Row2.lean (cap 7 GB)
+ROUCHE 05:42 lake build BoydClean.MainTheorem (after SchurCohnConverse change)
+ROUCHE done 05:42
+T7 done 05:42
+T7 05:42 build GodelMonodromy.BoydTeam.T7.K3S11.Part30 (watchdog 6 GB)
+ROUCHE 05:42 lake build all CrossCheck + Explore modules
+T2 done 05:43 GodelMonodromy/BoydTeam/T2/K2A/S31Row2.lean peak 3.58 GB EXIT 0
+T2 05:43 build GodelMonodromy/BoydTeam/T2/K2A/S41Row0.lean (cap 7 GB)
+R5c 05:43 round 3 done, handover
+ROUCHE done 05:44
+T2 done 05:44 GodelMonodromy/BoydTeam/T2/K2A/S41Row0.lean peak 4.5 GB EXIT 0
+T2 05:44 build GodelMonodromy/BoydTeam/T2/K2A/S41Row1.lean (cap 7 GB)
+ROUCHE 05:45 lake build MainTheorem + CrossCheck + Explore (elementary converse restored)
+T7 done 05:45
+T7 05:45 build GodelMonodromy.BoydTeam.T7.K3S11.Part31 (watchdog 6 GB)
+T2 done 05:45 GodelMonodromy/BoydTeam/T2/K2A/S41Row1.lean peak 4.53 GB EXIT 0
+T2 05:45 build GodelMonodromy/BoydTeam/T2/K2A/S41Row2.lean (cap 7 GB)
+T2 done 05:47 GodelMonodromy/BoydTeam/T2/K2A/S41Row2.lean peak 4.53 GB EXIT 0
+T2 05:47 build GodelMonodromy/BoydTeam/T2/K2A/S41Row3.lean (cap 7 GB)
+R5d 05:47 start (dev checks with lake env lean)
+T7 done 05:47
+T7 05:47 build GodelMonodromy.BoydTeam.T7.K3S11.Part32 (watchdog 6 GB)
+T2 done 05:48 GodelMonodromy/BoydTeam/T2/K2A/S41Row3.lean peak 4.53 GB EXIT 0
+T2 05:48 build GodelMonodromy/BoydTeam/T2/K2A/S41Row4.lean (cap 7 GB)
+T2 done 05:50 GodelMonodromy/BoydTeam/T2/K2A/S41Row4.lean peak 4.52 GB EXIT 0
+T2 05:50 build GodelMonodromy/BoydTeam/T2/K2A/S41Row5.lean (cap 7 GB)
+T7 done 05:50
+T7 05:50 build GodelMonodromy.BoydTeam.T7.K3S11.Part33 (watchdog 6 GB)
+T2 done 05:51 GodelMonodromy/BoydTeam/T2/K2A/S41Row5.lean peak 4.53 GB EXIT 0
+ROUCHE done 05:51
+T2 05:51 build T2.K2Accept (+K2Bridge, K2A.S31, S41; light)
+T6 done 05:51
+T6 05:51 build GodelMonodromy.BoydTeam.T6.S41.Cert1 (try 1)
+R5d 05:52 lake build Schur.LowOrderCentre (light)
+ROUCHE 05:52 lake build Schur.CountedConfinement (G1 r9 reorg)
+T6 done 05:52
+T6 05:52 build GodelMonodromy.BoydTeam.T6.S41.Chk2 (try 1)
+T7 done 05:52
+T7 05:52 build GodelMonodromy.BoydTeam.T7.K3S11.Part34 (watchdog 6 GB)
+T2 done 05:53
+ROUCHE 05:53 lake build MainTheorem + CrossCheck + Explore (G1 r9 reorg)
+T7 done 05:54
+T7 05:54 build GodelMonodromy.BoydTeam.T7.K3S11.Part35 (watchdog 6 GB)
+T10b 05:54 build BoydAssembly2 v21 (T2 k2 acceptance, light)
+T10b done 05:55
+R5d 05:56 lake build BoydClean.MainTheorem (after CentreTable rewrite)
+T7 done 05:56
+T7 05:56 build GodelMonodromy.BoydTeam.T7.K3S11.Part36 (watchdog 6 GB)
+T6 done 05:56
+T7 done 05:57
+T7 05:57 build GodelMonodromy.BoydTeam.T7.K3S11.All (watchdog 6 GB)
+T7 done 05:57
+T7 05:57 build GodelMonodromy.BoydTeam.T7.K3S11.Acc (watchdog 6 GB)
+T6 05:58 build GodelMonodromy.BoydTeam.T6.S41.Chk2 (try 2)
+T7 done 05:58
+T7 05:58 build GodelMonodromy.BoydTeam.T7.K3S12.Part00 (watchdog 6 GB)
+T7 done 06:00
+T7 06:00 build GodelMonodromy.BoydTeam.T7.K3S12.Part01 (watchdog 6 GB)
+ROUCHE done 06:02
+T7 done 06:02
+T7 06:02 build GodelMonodromy.BoydTeam.T7.K3S12.Part02 (watchdog 6 GB)
+R5d 06:03 lake build CoefficientLists FractionFreeSchur (light)
+T7 done 06:03
+T7 06:03 build GodelMonodromy.BoydTeam.T7.K3S12.Part03 (watchdog 6 GB)
+R5d 06:05 lake build MainTheorem + CrossCheck R2 R3 R3Cells R3Confine R4 R5 + LayerBox
+T7 done 06:05
+T7 06:05 build GodelMonodromy.BoydTeam.T7.K3S12.Part04 (watchdog 6 GB)
+T7 done 06:07
+T7 06:07 build GodelMonodromy.BoydTeam.T7.K3S12.Part05 (watchdog 6 GB)
+R5d 06:07 lake build MainTheorem + CrossCheck (k2 kernel-checked acceptance)
+T7 done 06:08
+T7 06:08 build GodelMonodromy.BoydTeam.T7.K3S12.Part06 (watchdog 6 GB)
+T7 done 06:10
+T7 06:10 build GodelMonodromy.BoydTeam.T7.K3S12.Part07 (watchdog 6 GB)
+T7 done 06:11
+T7 06:11 build GodelMonodromy.BoydTeam.T7.K3S12.Part08 (watchdog 6 GB)
+R5d 06:11 rebuild CrossCheck.R5 etc
+T7 done 06:12
+T7 06:12 build GodelMonodromy.BoydTeam.T7.K3S12.Part09 (watchdog 6 GB)
+R5d 06:12 build all BoydClean targets
+T7 done 06:13
+T7 06:13 build GodelMonodromy.BoydTeam.T7.K3S12.Part10 (watchdog 6 GB)
+R5d 06:14 done; handover in phase2/R5d.md
+T7 done 06:15
+T7 06:15 build GodelMonodromy.BoydTeam.T7.K3S12.Part11 (watchdog 6 GB)
+T7 done 06:16
+T7 06:16 build GodelMonodromy.BoydTeam.T7.K3S12.Part12 (watchdog 6 GB)
+T7 done 06:18
+T7 06:18 build GodelMonodromy.BoydTeam.T7.K3S12.Part13 (watchdog 6 GB)
+R5d 06:19 build all BoydClean targets (G2 r7 moves)
+T7 done 06:20
+T7 06:20 build GodelMonodromy.BoydTeam.T7.K3S12.Part14 (watchdog 6 GB)
+T7 done 06:21
+T7 06:21 build GodelMonodromy.BoydTeam.T7.K3S12.Part15 (watchdog 6 GB)
+T6 done 06:21
+T6 06:21 build GodelMonodromy.BoydTeam.T6.S41.Cert2 (try 1)
+T6 done 06:22
+T6 06:22 build GodelMonodromy.BoydTeam.T6.S41.Chk3 (try 1)
+T7 done 06:22
+T7 06:22 build GodelMonodromy.BoydTeam.T7.K3S12.Part16 (watchdog 6 GB)
+T7 done 06:24
+T7 06:24 build GodelMonodromy.BoydTeam.T7.K3S12.Part17 (watchdog 6 GB)
+T7 done 06:25
+T7 06:25 build GodelMonodromy.BoydTeam.T7.K3S12.Part18 (watchdog 6 GB)
+R5d 06:25 build all BoydClean targets (G2 r7 items 2,3,5)
+T7 done 06:26
+T7 06:26 build GodelMonodromy.BoydTeam.T7.K3S12.Part19 (watchdog 6 GB)
+T7 done 06:28
+T7 06:28 build GodelMonodromy.BoydTeam.T7.K3S12.Part20 (watchdog 6 GB)
+T7 done 06:29
+T7 06:29 build GodelMonodromy.BoydTeam.T7.K3S12.Part21 (watchdog 6 GB)
+R5d 06:29 G2 r7 fixes done, all targets built
+T7 done 06:31
+T7 06:31 build GodelMonodromy.BoydTeam.T7.K3S12.Part22 (watchdog 6 GB)
+T7 done 06:32
+T7 06:32 build GodelMonodromy.BoydTeam.T7.K3S12.Part23 (watchdog 6 GB)
+T7 done 06:34
+T7 06:34 build GodelMonodromy.BoydTeam.T7.K3S12.Part24 (watchdog 6 GB)
+T7 done 06:35
+T7 06:35 build GodelMonodromy.BoydTeam.T7.K3S12.Part25 (watchdog 6 GB)
+T7 done 06:36
+T7 06:36 build GodelMonodromy.BoydTeam.T7.K3S12.Part26 (watchdog 6 GB)
+T7 done 06:37
+T7 06:37 build GodelMonodromy.BoydTeam.T7.K3S12.All (watchdog 6 GB)
+T7 done 06:37
+T7 06:37 build GodelMonodromy.BoydTeam.T7.K3S12.Acc (watchdog 6 GB)
+T7 done 06:38
+T7 06:38 build GodelMonodromy.BoydTeam.T7.K3S13.Part00 (watchdog 6 GB)
+T7 done 06:40
+T7 06:40 build GodelMonodromy.BoydTeam.T7.K3S13.Part01 (watchdog 6 GB)
+T7 done 06:41
+T7 06:41 build GodelMonodromy.BoydTeam.T7.K3S13.Part02 (watchdog 6 GB)
+T7 done 06:42
+T7 06:42 build GodelMonodromy.BoydTeam.T7.K3S13.Part03 (watchdog 6 GB)
+T7 done 06:44
+T7 06:44 build GodelMonodromy.BoydTeam.T7.K3S13.Part04 (watchdog 6 GB)
+T7 done 06:45
+T7 06:45 build GodelMonodromy.BoydTeam.T7.K3S13.Part05 (watchdog 6 GB)
+T7 done 06:46
+T7 06:46 build GodelMonodromy.BoydTeam.T7.K3S13.Part06 (watchdog 6 GB)
+T10b 06:47 build BoydAssembly2 v22 (k3 stages 44-50, 50-60, light)
+T10b done 06:47
+T6 done 06:48
+T6 06:48 build GodelMonodromy.BoydTeam.T6.S41.Cert3 (try 1)
+T7 done 06:48
+T7 06:48 build GodelMonodromy.BoydTeam.T7.K3S13.Part07 (watchdog 6 GB)
+T6 done 06:48
+T6 06:48 build GodelMonodromy.BoydTeam.T6.S41.Chk4 (try 1)
+T7 done 06:49
+T7 06:49 build GodelMonodromy.BoydTeam.T7.K3S13.Part08 (watchdog 6 GB)
+T2 06:49 build T2.K3C.Consts + check K3C.Side (light)
+T7 done 06:50
+T7 06:50 build GodelMonodromy.BoydTeam.T7.K3S13.Part09 (watchdog 6 GB)
+T2 done 06:50
+T2 06:51 build GodelMonodromy/BoydTeam/T2/K3C/S35/Chk0.lean (cap 7 GB)
+T7 done 06:51
+T7 06:51 build GodelMonodromy.BoydTeam.T7.K3S13.Part10 (watchdog 6 GB)
+T7 done 06:52
+T7 06:52 build GodelMonodromy.BoydTeam.T7.K3S13.Part11 (watchdog 6 GB)
+T7 done 06:53
+T7 06:53 build GodelMonodromy.BoydTeam.T7.K3S13.Part12 (watchdog 6 GB)
+T7 done 06:55
+T7 06:55 build GodelMonodromy.BoydTeam.T7.K3S13.Part13 (watchdog 6 GB)
+T7 done 06:56
+T7 06:56 build GodelMonodromy.BoydTeam.T7.K3S13.Part14 (watchdog 6 GB)
+T7 done 06:58
+T7 06:58 build GodelMonodromy.BoydTeam.T7.K3S13.Part15 (watchdog 6 GB)
+T6 done 06:59
+T6 06:59 build GodelMonodromy.BoydTeam.T6.S41.Cert4 (try 1)
+T7 done 06:59
+T7 06:59 build GodelMonodromy.BoydTeam.T7.K3S13.Part16 (watchdog 6 GB)
+T6 done 06:59
+T6 06:59 build GodelMonodromy.BoydTeam.T6.S41.Chk5 (try 1)
+T7 done 07:00
+T7 07:00 build GodelMonodromy.BoydTeam.T7.K3S13.Part17 (watchdog 6 GB)
+T2 done 07:01 GodelMonodromy/BoydTeam/T2/K3C/S35/Chk0.lean peak 5.28 GB EXIT 0
+T2 07:01 build GodelMonodromy/BoydTeam/T2/K3C/Side.lean (cap 7 GB)
+T7 done 07:01
+T7 07:01 build GodelMonodromy.BoydTeam.T7.K3S13.Part18 (watchdog 6 GB)
+T2 done 07:02 GodelMonodromy/BoydTeam/T2/K3C/Side.lean peak 2.75 GB EXIT 0
+T2 07:02 build GodelMonodromy/BoydTeam/T2/K3C/S35/Cert0.lean (cap 7 GB)
+T2 done 07:02 GodelMonodromy/BoydTeam/T2/K3C/S35/Cert0.lean peak 2.77 GB EXIT 0
+T7 done 07:02
+T7 07:02 build GodelMonodromy.BoydTeam.T7.K3S13.Part19 (watchdog 6 GB)
+T2 07:02 build GodelMonodromy/BoydTeam/T2/K3C/S35/Chk1.lean (cap 7 GB)
+T7 done 07:03
+T7 07:03 build GodelMonodromy.BoydTeam.T7.K3S13.Part20 (watchdog 6 GB)
+T2 done 07:04 GodelMonodromy/BoydTeam/T2/K3C/S35/Chk1.lean peak 7.56 GB EXIT 1
+T2 07:04 build GodelMonodromy/BoydTeam/T2/K3C/S35/Chk1.lean (cap 7 GB)
+T7 done 07:05
+T7 07:05 build GodelMonodromy.BoydTeam.T7.K3S13.Part21 (watchdog 6 GB)
+T2 07:06 stopped own S35 run (Chk1 over 7 GB cap; regenerating with finer declarations)
+T7 done 07:06
+T7 07:06 build GodelMonodromy.BoydTeam.T7.K3S13.Part22 (watchdog 6 GB)
+T2 07:06 build GodelMonodromy/BoydTeam/T2/K3C/S35/Chk1.lean (cap 7 GB)
+T7 done 07:08
+T7 07:08 build GodelMonodromy.BoydTeam.T7.K3S13.Part23 (watchdog 6 GB)
+T7 done 07:09
+T7 07:09 build GodelMonodromy.BoydTeam.T7.K3S13.Part24 (watchdog 6 GB)
+T2 done 07:10 GodelMonodromy/BoydTeam/T2/K3C/S35/Chk1.lean peak 7.24 GB EXIT 1
+T2 07:10 build GodelMonodromy/BoydTeam/T2/K3C/S35/Chk1.lean (cap 7 GB)
+T7 done 07:11
+T7 07:11 build GodelMonodromy.BoydTeam.T7.K3S13.Part25 (watchdog 6 GB)
+T2 07:11 S35 restart, own cap raised to 9 GB (as T6), start only with >= 7 GB free
+T2 07:11 build GodelMonodromy/BoydTeam/T2/K3C/S35/Chk1.lean (cap 9 GB)
+T6 done 07:11
+T6 07:11 build GodelMonodromy.BoydTeam.T6.S41.Cert5 (try 1)
+T7 done 07:12
+T7 07:12 build GodelMonodromy.BoydTeam.T7.K3S13.Part26 (watchdog 6 GB)
+T6 done 07:12
+T6 07:12 build GodelMonodromy.BoydTeam.T6.S41.Chk6 (try 1)
+T7 done 07:13
+T7 07:13 build GodelMonodromy.BoydTeam.T7.K3S13.Part27 (watchdog 6 GB)
+T7 done 07:14
+T7 07:14 build GodelMonodromy.BoydTeam.T7.K3S13.Part28 (watchdog 6 GB)
+T7 done 07:14
+T7 07:14 build GodelMonodromy.BoydTeam.T7.K3S13.All (watchdog 6 GB)
+T2 done 07:15 GodelMonodromy/BoydTeam/T2/K3C/S35/Chk1.lean peak 9.03 GB EXIT 1
+T2 07:15 build GodelMonodromy/BoydTeam/T2/K3C/S35/Chk1.lean (cap 9 GB)
+T7 done 07:15
+T7 07:15 build GodelMonodromy.BoydTeam.T7.K3S13.Acc (watchdog 6 GB)
+T7 done 07:16
+T7 07:16 build GodelMonodromy.BoydTeam.T7.K3S14.Part00 (watchdog 6 GB)
+T7 done 07:17
+T7 07:17 build GodelMonodromy.BoydTeam.T7.K3S14.Part01 (watchdog 6 GB)
+T7 done 07:19
+T7 07:19 build GodelMonodromy.BoydTeam.T7.K3S14.Part02 (watchdog 6 GB)
+T7 done 07:20
+T7 07:20 build GodelMonodromy.BoydTeam.T7.K3S14.Part03 (watchdog 6 GB)
+T7 done 07:21
+T7 07:21 build GodelMonodromy.BoydTeam.T7.K3S14.Part04 (watchdog 6 GB)
+T7 done 07:22
+T7 07:22 build GodelMonodromy.BoydTeam.T7.K3S14.Part05 (watchdog 6 GB)
+T7 done 07:23
+T7 07:23 build GodelMonodromy.BoydTeam.T7.K3S14.Part06 (watchdog 6 GB)
+T7 done 07:25
+T7 07:25 build GodelMonodromy.BoydTeam.T7.K3S14.Part07 (watchdog 6 GB)
+T7 done 07:26
+T7 07:26 build GodelMonodromy.BoydTeam.T7.K3S14.Part08 (watchdog 6 GB)
+T7 done 07:27
+T7 07:27 build GodelMonodromy.BoydTeam.T7.K3S14.Part09 (watchdog 6 GB)
+T7 done 07:28
+T7 07:28 build GodelMonodromy.BoydTeam.T7.K3S14.Part10 (watchdog 6 GB)
+T7 done 07:30
+T7 07:30 build GodelMonodromy.BoydTeam.T7.K3S14.Part11 (watchdog 6 GB)
+T7 done 07:31
+T7 07:31 build GodelMonodromy.BoydTeam.T7.K3S14.Part12 (watchdog 6 GB)
+T6 done 07:31
+T6 07:31 build GodelMonodromy.BoydTeam.T6.S41.Cert6 (try 1)
+T7 done 07:32
+T7 07:32 build GodelMonodromy.BoydTeam.T7.K3S14.Part13 (watchdog 6 GB)
+T6 done 07:32
+T6 07:32 build GodelMonodromy.BoydTeam.T6.S41.Chk7 (try 1)
+T7 done 07:33
+T7 07:33 build GodelMonodromy.BoydTeam.T7.K3S14.Part14 (watchdog 6 GB)
+T7 done 07:34
+T7 07:34 build GodelMonodromy.BoydTeam.T7.K3S14.Part15 (watchdog 6 GB)
+T7 done 07:35
+T7 07:36 build GodelMonodromy.BoydTeam.T7.K3S14.Part16 (watchdog 6 GB)
+T2 07:37 #eval cost model k3_35 (light, ~2 GB)
+T7 done 07:37
+T7 07:37 build GodelMonodromy.BoydTeam.T7.K3S14.Part17 (watchdog 6 GB)
+T7 done 07:38
+T7 07:38 build GodelMonodromy.BoydTeam.T7.K3S14.Part18 (watchdog 6 GB)
+T7 done 07:39
+T7 07:39 build GodelMonodromy.BoydTeam.T7.K3S14.All (watchdog 6 GB)
+T7 done 07:39
+T7 07:39 build GodelMonodromy.BoydTeam.T7.K3S14.Acc (watchdog 6 GB)
+T2 07:40 build GodelMonodromy/BoydTeam/T2/K3C/S35/Chk2.lean (cap 9 GB)
+T7 done 07:40
+T7 07:40 build GodelMonodromy.BoydTeam.T7.K3S15.Part00 (watchdog 6 GB)
+T7 done 07:42
+T7 07:42 build GodelMonodromy.BoydTeam.T7.K3S15.Part01 (watchdog 6 GB)
+T7 done 07:43
+T7 07:43 build GodelMonodromy.BoydTeam.T7.K3S15.Part02 (watchdog 6 GB)
+T10b 07:43 build BoydAssembly2 v23 (k3 stages 60-80, 80-120, light)
+T10b done 07:44
+T7 done 07:44
+T7 07:44 build GodelMonodromy.BoydTeam.T7.K3S15.Part03 (watchdog 6 GB)
+T7 done 07:46
+T7 07:46 build GodelMonodromy.BoydTeam.T7.K3S15.Part04 (watchdog 6 GB)
+T7 done 07:47
+T7 07:47 build GodelMonodromy.BoydTeam.T7.K3S15.Part05 (watchdog 6 GB)
+T7 done 07:48
+T7 07:48 build GodelMonodromy.BoydTeam.T7.K3S15.Part06 (watchdog 6 GB)
+T7 done 07:49
+T7 07:49 build GodelMonodromy.BoydTeam.T7.K3S15.Part07 (watchdog 6 GB)
+T2 done 07:51 GodelMonodromy/BoydTeam/T2/K3C/S35/Chk2.lean peak 5.31 GB EXIT 0
+T2 07:51 build GodelMonodromy/BoydTeam/T2/K3C/S35/Cert2.lean (cap 9 GB)
+T7 done 07:51
+T7 07:51 build GodelMonodromy.BoydTeam.T7.K3S15.Part08 (watchdog 6 GB)
+TREES 07:51 python tree_region.py (C5 split-tree re-runs, k3 d32-34 f7, 1 core, light <1 GB)
+T2 done 07:51 GodelMonodromy/BoydTeam/T2/K3C/S35/Cert2.lean peak 2.78 GB EXIT 0
+T2 07:51 build GodelMonodromy/BoydTeam/T2/K3C/S35/Chk3.lean (cap 9 GB)
+TREES done 07:51
+TREES 07:52 python tree_region.py chain A (k4 49-53 spec, fc 46, fc 44; 1 core, <1 GB)
+TREES 07:52 python tree_region.py chain B (fc 48, 47, 45; 1 core, <1 GB)
+T7 done 07:52
+T7 07:52 build GodelMonodromy.BoydTeam.T7.K3S15.Part09 (watchdog 6 GB)
+K4T 07:53 float LP tests N3/split/duals/N5 (python, 1-2 cores, <1 GB)
+BEAUTY 07:53 lake env lean Basic/Roots (light)
+TREES 07:53 lake build T10b.Trees.K3D34/K3D33/K3D32 (light, 1 thread)
+T7 done 07:54
+T7 07:54 build GodelMonodromy.BoydTeam.T7.K3S15.Part10 (watchdog 6 GB)
+TREES done 07:54
+TREES 07:54 lake build T10b.Trees K3 (light, 1 thread)
+T7 done 07:55
+T7 07:55 build GodelMonodromy.BoydTeam.T7.K3S15.Part11 (watchdog 6 GB)
+TREES done 07:56
+TREES 07:57 lake build T10b.Trees K3 + All (light, 1 thread)
+T7 done 07:57
+T7 07:57 build GodelMonodromy.BoydTeam.T7.K3S15.Part12 (watchdog 6 GB)
+BEAUTY 07:57 lake build BoydClean umbrella + all CrossCheck + Explore (-j1)
+BEAUTY done 07:57
+BEAUTY 07:58 lake build BoydClean umbrella + all CrossCheck + Explore (retry)
+T7 done 07:59
+TREES done 07:59
+T7 07:59 build GodelMonodromy.BoydTeam.T7.K3S15.Part13 (watchdog 6 GB)
+TREES 07:59 lake build T10b.Trees.All (K3 + K4D49, light, 1 thread)
+SEARCH 07:59 exact search resume d = 32 (from checkpoints), then 33, 34; 3 node workers (~60 MB each), normal priority, detached drive6.sh / drive6n.sh
+TREES done 08:00
+T6 done 08:01
+T6 08:01 build GodelMonodromy.BoydTeam.T6.S41.Cert7 (try 1)
+T7 done 08:01
+T7 08:01 build GodelMonodromy.BoydTeam.T7.K3S15.Part14 (watchdog 6 GB)
+TREES 08:02 lake build T10b.Trees.All (light, 1 thread)
+OPUC 08:02 python pipe.py verify certs/k4OPUC_d41_std.json (Arb, m<=3 certs k=4 d=41; 2 cores, <1 GB)
+T6 done 08:02
+T6 08:02 build GodelMonodromy.BoydTeam.T6.S41.Chk8 (try 1)
+T7 done 08:03
+T7 08:03 build GodelMonodromy.BoydTeam.T7.K3S15.Part15 (watchdog 6 GB)
+BEAUTY done 08:04
+BEAUTY 08:05 lake build BoydClean umbrella + CrossCheck + Explore (round 2)
+TREES done 08:05
+T7 done 08:05
+T7 08:05 build GodelMonodromy.BoydTeam.T7.K3S15.Part16 (watchdog 6 GB)
+OPUC 08:06 python k4OPUC_reg.py design 41 (float LP design of coupled certs, 1 core, <1 GB)
+T7 done 08:07
+T7 08:07 build GodelMonodromy.BoydTeam.T7.K3S15.Part17 (watchdog 6 GB)
+T2 done 08:09 GodelMonodromy/BoydTeam/T2/K3C/S35/Chk3.lean peak 7.21 GB EXIT 0
+T2 08:09 build GodelMonodromy/BoydTeam/T2/K3C/S35/Cert3.lean (cap 9 GB)
+T7 done 08:09
+T7 08:09 build GodelMonodromy.BoydTeam.T7.K3S15.Part18 (watchdog 6 GB)
+BEAUTY done 08:10
+T2 done 08:10 GodelMonodromy/BoydTeam/T2/K3C/S35/Cert3.lean peak 2.77 GB EXIT 0
+T2 08:10 build GodelMonodromy/BoydTeam/T2/K3C/S35/Chk4.lean (cap 9 GB)
+T7 done 08:11
+T7 08:11 build GodelMonodromy.BoydTeam.T7.K3S15.Part19 (watchdog 6 GB)
+BEAUTY 08:12 lake build round 3
+T7 done 08:13
+T7 08:13 build GodelMonodromy.BoydTeam.T7.K3S15.Part20 (watchdog 6 GB)
+T7 done 08:16
+T7 08:16 build GodelMonodromy.BoydTeam.T7.K3S15.Part21 (watchdog 6 GB)
+OPUC 08:17 python k4OPUC_reg.py region 41 all 3 (probe, Arb B&B, 3 cores, <1.5 GB)
+T7 done 08:18
+T7 08:18 build GodelMonodromy.BoydTeam.T7.K3S15.Part22 (watchdog 6 GB)
+T7 done 08:19
+T7 08:19 build GodelMonodromy.BoydTeam.T7.K3S15.All (watchdog 6 GB)
+T6 done 08:19
+T6 08:19 build GodelMonodromy.BoydTeam.T6.S41.Cert8 (try 1)
+T7 done 08:20
+T7 08:20 build GodelMonodromy.BoydTeam.T7.K3S15.Acc (watchdog 6 GB)
+T6 done 08:20
+T6 08:20 build GodelMonodromy.BoydTeam.T6.S41.Chk9 (try 1)
+T7 done 08:23
+K4T done 08:25
+BEAUTY done 08:28
+BEAUTY 08:28 lake build round 4
+SEARCH 08:30 d = 32 PROVED; d = 33 running (3 workers)
+BEAUTY done 08:31
+T7 08:33 build GodelMonodromy.BoydTeam.T7.Inst4CF (closed-form m=4 cell; watchdog 6.5 GB)
+T7 done 08:34
+T6 done 08:34
+T6 08:34 build GodelMonodromy.BoydTeam.T6.S41.Cert9 (try 1)
+OPUC 08:35 python k4OPUC_reg.py verify 41 -1 2 (Arb circle sups of coupled certs, 2 cores, <1 GB)
+T2 done 08:35 GodelMonodromy/BoydTeam/T2/K3C/S35/Chk4.lean peak 5.74 GB EXIT 0
+T2 08:35 build GodelMonodromy/BoydTeam/T2/K3C/S35/Cert4.lean (cap 9 GB)
+T6 done 08:35
+T6 08:35 build GodelMonodromy.BoydTeam.T6.S41.Chk10 (try 1)
+T2 done 08:36 GodelMonodromy/BoydTeam/T2/K3C/S35/Cert4.lean peak 2.78 GB EXIT 0
+T2 08:36 build GodelMonodromy/BoydTeam/T2/K3C/S35/Chk5.lean (cap 9 GB)
+OPUC 08:37 python k4OPUC_reg.py region 41 all 1 (probe, 1 core) + verify 41 -1 (2 cores)
+BEAUTY 08:40 lake build round 5 (G1 R10 fixes)
+T10b 08:40 build BoydAssembly2 v24 (k3 stage 120-inf, light)
+T10b done 08:42
+THMT 08:42 build BoydClean.Rows.Reciprocal.RootOfUnity+Graeffe (light)
+THMT done 08:42
+THMT 08:51 build Rows.Reciprocal.{DimitrovIrrational,EvenReduction,CutSystems} (light)
+THMT done 08:52
+BEAUTY done 08:53
+BEAUTY 08:54 lake build round 6
+TREES done 08:56 chain A
+TREES 08:56 lake build T10b.Trees.All (light, 1 thread)
+BEAUTY done 08:58
+T7 08:58 build GodelMonodromy.BoydTeam.T7.K4Probe (5 m=4 tasks, timing probe)
+TREES done 08:59
+TREES 08:59 lake build T10b.Trees.All (light, 1 thread)
+T6 done 08:59
+T6 08:59 build GodelMonodromy.BoydTeam.T6.S41.Cert10 (try 1)
+K45 09:00 build GodelMonodromy.BoydTeam.K45.K4S44.Chk0 (cap 9 GB)
+BEAUTY 09:00 lake build round 7
+TREES done 09:00
+THMT 09:00 finished; no processes left running
+T7 done 09:00
+T6 done 09:01
+T6 09:01 build GodelMonodromy.BoydTeam.T6.S41.Chk11 (try 1)
+BEAUTY done 09:02
+BEAUTY 09:03 lake build round 8
+T2 done 09:05 GodelMonodromy/BoydTeam/T2/K3C/S35/Chk5.lean peak 7.02 GB EXIT 0
+T2 09:05 build GodelMonodromy/BoydTeam/T2/K3C/S35/Cert5.lean (cap 9 GB)
+T2 done 09:06 GodelMonodromy/BoydTeam/T2/K3C/S35/Cert5.lean peak 2.78 GB EXIT 0
+T2 09:06 build GodelMonodromy/BoydTeam/T2/K3C/S35/Chk6.lean (cap 9 GB)
+K45 done 09:10 GodelMonodromy.BoydTeam.K45.K4S44.Chk0 peak 1.64 GB EXIT 0 612 s
+OPUC 09:12 python k4OPUC_reg.py verify 41 1 2 (Arb, 2 cores)
+K45 09:12 build GodelMonodromy.BoydTeam.K45.K4Ann.Chk0 (cap 9 GB)
+K4T 09:15 Theorem R float test: certificate LPs n=1..8 + coupled sweep (python, 2 cores, <1 GB)
+T7 09:22 build GodelMonodromy.BoydTeam.T7.K4S06.P3_00
+T7 done 09:25
+T7 09:25 build GodelMonodromy.BoydTeam.T7.K4S06.P3_01
+BEAUTY done 09:25
+BEAUTY 09:25 lake build round 9
+K45 killed (own) 09:26 build GodelMonodromy.BoydTeam.K45.K4Ann.Chk0 (program change: permuted root tables)
+T2 done 09:28 GodelMonodromy/BoydTeam/T2/K3C/S35/Chk6.lean peak 4.56 GB EXIT 0
+T2 09:28 build GodelMonodromy/BoydTeam/T2/K3C/S35/Cert6.lean (cap 9 GB)
+T7 done 09:28
+T7 09:28 build GodelMonodromy.BoydTeam.T7.K4S06.P3_02
+T2 done 09:29 GodelMonodromy/BoydTeam/T2/K3C/S35/Cert6.lean peak 3.11 GB EXIT 0
+T2 09:29 build GodelMonodromy/BoydTeam/T2/K3C/S35/Chk7.lean (cap 9 GB)
+BEAUTY done 09:30
+BEAUTY 09:31 lake build round 10
+T7 done 09:31
+T7 09:31 build GodelMonodromy.BoydTeam.T7.K4S06.P3_03
+T2 done 09:33 GodelMonodromy/BoydTeam/T2/K3C/S35/Chk7.lean peak 6.32 GB EXIT 1
+T2 09:33 build GodelMonodromy/BoydTeam/T2/K3C/S35/Chk7.lean (cap 9 GB)
+K4T done 09:33
+T7 done 09:35
+T7 09:35 build GodelMonodromy.BoydTeam.T7.K4S06.P3_04
+T7 done 09:37
+T7 09:37 build GodelMonodromy.BoydTeam.T7.K4S06.P3_05
+T7 done 09:40
+T7 09:40 build GodelMonodromy.BoydTeam.T7.K4S06.P3_06
+K45 09:40 build GodelMonodromy.BoydTeam.K45.K4Ann.Chk0 (cap 9 GB)
+OPUC 09:41 python k4OPUC_reg.py region 41 2 (FINAL, Arb-proved certs only, 2 cores)
+OPUC 09:42 python pipe.py design 4 42 42 then 43 (float LP, 1 core)
+T7 done 09:42
+T7 09:42 build GodelMonodromy.BoydTeam.T7.K4S06.P3_07
+OPUC 09:43 sh k4OPUC_chain4243.sh (coupled designs d=42,43, 1 core)
+K4R 09:43 float design exploration k4R_explore1.py n=4,2,7 (python, 3 cores, <1 GB)
+K4R 09:44 certificate design k4R_design.py d0=33 n=1..8 (python, 3 cores, <1 GB)
+T7 done 09:45
+T7 09:45 build GodelMonodromy.BoydTeam.T7.K4S06.P3_08
+BEAUTY done 09:45
+T6 done 09:46
+T6 09:46 build GodelMonodromy.BoydTeam.T6.S41.Cert11 (try 1)
+T6 done 09:48
+T6 09:48 build GodelMonodromy.BoydTeam.T6.S41.Chk12 (try 1)
+T7 done 09:48
+T7 09:48 build GodelMonodromy.BoydTeam.T7.K4S06.P3_09
+T7 done 09:52
+T7 09:52 build GodelMonodromy.BoydTeam.T7.K4S06.P3_10
+TREES done 09:53 chain B
+TREES 09:53 lake build T10b.Trees.All final (light, 1 thread)
+TREES done 09:55
+T7 done 09:56
+T7 09:56 build GodelMonodromy.BoydTeam.T7.K4S06.P3_11
+K4R 09:56 k4R_reg float pre-check d=33,43 (python, 2 cores, <1 GB)
+T10b 09:58 build BoydAssembly2 v25 (split trees fixed, light)
+T7 done 09:59
+T7 09:59 build GodelMonodromy.BoydTeam.T7.K4S06.P3_12
+T10b done 10:01
+TREES 10:03 python tree_region.py chain2 spec (k4 d>=54, k5 unified stages; 1 core, <0.2 GB)
+T7 done 10:03
+TREES 10:03 python tree_region.py chain2 pipe (k5 75, 76-77, 101-120, 161-inf; 1 core, <0.2 GB)
+T7 10:03 build GodelMonodromy.BoydTeam.T7.K4S06.P3_13
+T7 done 10:05
+T7 10:05 build GodelMonodromy.BoydTeam.T7.K4S06.P3_14
+T2 done 10:06 GodelMonodromy/BoydTeam/T2/K3C/S35/Chk7.lean peak 6.6 GB EXIT 0
+T2 10:07 build GodelMonodromy/BoydTeam/T2/K3C/S35/Cert7.lean (cap 9 GB)
+T7 done 10:08
+T7 10:08 build GodelMonodromy.BoydTeam.T7.K4S06.P3_15
+T2 done 10:08 GodelMonodromy/BoydTeam/T2/K3C/S35/Cert7.lean peak 3.03 GB EXIT 0
+T2 10:08 build GodelMonodromy/BoydTeam/T2/K3C/S35/Chk8.lean (cap 9 GB)
+T7 done 10:11
+T7 10:11 build GodelMonodromy.BoydTeam.T7.K4S06.P3_16
+OPUC 10:11 sh k4OPUC_verA.sh (Arb verify std+coupled d=42, 1 core)
+T6 done 10:11
+T6 10:11 build GodelMonodromy.BoydTeam.T6.S41.Cert12 (try 1)
+K45 done 10:12 GodelMonodromy.BoydTeam.K45.K4Ann.Chk0 peak 1.68 GB EXIT 0 1946 s
+K45 10:12 build GodelMonodromy.BoydTeam.K45.K4Ann.Chk1 (cap 9 GB)
+T6 done 10:13
+T6 10:13 build GodelMonodromy.BoydTeam.T6.S41.Chk13 (try 1)
+K45 killed (own) 10:14 build GodelMonodromy.BoydTeam.K45.K4Ann.Chk1 (switching to 3 workers, coordinator-approved)
+T7 done 10:14
+T7 10:14 build GodelMonodromy.BoydTeam.T7.K4S06.P3_17
+K45 10:15 build GodelMonodromy.BoydTeam.K45.K4Ann.Chk1 (cap 9 GB)
+K45 10:16 build GodelMonodromy.BoydTeam.K45.K4Ann.Chk2 (cap 9 GB)
+T2 10:17 planner k3_35 #1 on K45 ProgP (light)
+T7 done 10:17
+T7 10:17 build GodelMonodromy.BoydTeam.T7.K4S06.P3_18
+K45 done 10:17 GodelMonodromy.BoydTeam.K45.K4Ann.Chk2 peak 1.61 GB EXIT 1 78 s
+K45 10:17 build GodelMonodromy.BoydTeam.K45.K4Ann.Chk3 (cap 9 GB)
+K45 10:17 build GodelMonodromy.BoydTeam.K45.K4Ann.Chk2 (cap 9 GB)
+OPUC 10:20 d=41 FINAL done (PROOF OK); sh k4OPUC_verB.sh (Arb verify coupled d=43, 2 cores)
+T7 done 10:21
+T7 10:21 build GodelMonodromy.BoydTeam.T7.K4S06.P3_19
+T7 done 10:24
+T7 10:24 build GodelMonodromy.BoydTeam.T7.K4S06.P3_20
+T2 done 10:27 GodelMonodromy/BoydTeam/T2/K3C/S35/Chk8.lean peak 7.21 GB EXIT 1
+K45 done 10:27 GodelMonodromy.BoydTeam.K45.K4Ann.Chk3 peak 1.63 GB EXIT 1 596 s
+T2 10:27 build GodelMonodromy/BoydTeam/T2/K3C/S35/Chk8.lean (cap 9 GB)
+K45 done 10:27 GodelMonodromy.BoydTeam.K45.K4Ann.Chk2 peak 1.63 GB EXIT 1 601 s
+K45 10:28 build GodelMonodromy.BoydTeam.K45.K4Ann.Chk3 (cap 9 GB)
+REF-K4OPUC 10:28 referee adversarial test ref_t2 (lemmaA, inside_sup), 1 core, light; scratchpad script
+K45 10:28 build GodelMonodromy.BoydTeam.K45.K4Ann.Chk4 (cap 9 GB)
+T7 done 10:28
+T7 10:28 build GodelMonodromy.BoydTeam.T7.K4S06.P3_21
+REF-K4OPUC 10:29 referee re-verify 3 d41 certs + mutations (ref_t3), 2 procs x 1 core
+T6 done 10:31
+T6 10:31 build GodelMonodromy.BoydTeam.T6.S41.Cert13 (try 1)
+T2 10:31 stopped own T6-program run for k3_35 #8-11 (memory); switching them to K45's program
+T2 done 10:31 GodelMonodromy/BoydTeam/T2/K3C/S35/Chk8.lean peak 7.19 GB EXIT 127
+T7 done 10:31
+T7 10:31 build GodelMonodromy.BoydTeam.T7.K4S06.P3_22
+T6 done 10:33
+T6 10:33 build GodelMonodromy.BoydTeam.T6.S41.Chk14 (try 1)
+T7 done 10:34
+T7 10:34 build GodelMonodromy.BoydTeam.T7.K4S06.P3_23
+REF-K4OPUC done 10:36 referee runs finished (own processes ended); report K4-OPUC-REFEREE.md
+T7 done 10:36
+T7 10:36 build GodelMonodromy.BoydTeam.T7.K4S06.P4_00
+OPUC 10:37 referee fixes F1-F7 applied; restart: sh k4OPUC_verA.sh (1 core), sh k4OPUC_verB.sh (2 cores), chainC after verA
+T2 10:37 build GodelMonodromy/BoydTeam/T2/K3P/S35/Chk1.lean (cap 9 GB)
+T7 done 10:38
+T7 10:39 build GodelMonodromy.BoydTeam.T7.K4S06.P4_01
+T7 done 10:41
+T7 10:41 build GodelMonodromy.BoydTeam.T7.K4S06.P4_02
+T7 done 10:44
+T7 10:44 build GodelMonodromy.BoydTeam.T7.K4S06.P4_03
+K4R 10:44 k4R_regS stage 33-43 float pre-check (python, 2 cores, <1 GB) + row design (1 core)
+T7 done 10:47
+T7 10:47 build GodelMonodromy.BoydTeam.T7.K4S06.P4_04
+K45 done 10:49 GodelMonodromy.BoydTeam.K45.K4Ann.Chk1 peak 1.64 GB EXIT 0 2055 s
+K45 10:49 build GodelMonodromy.BoydTeam.K45.K4Ann.Chk5 (cap 9 GB)
+T7 done 10:52
+T7 10:52 build GodelMonodromy.BoydTeam.T7.K4S06.P4_05
+K4R 10:53 Arb verification of 88 m=4 certificates (python, 1-2 cores, <1 GB)
+T7 done 10:56
+T7 10:56 build GodelMonodromy.BoydTeam.T7.K4S06.P4_06
+T2 done 10:58 GodelMonodromy/BoydTeam/T2/K3P/S35/Chk1.lean peak 1.69 GB EXIT 0
+T2 10:58 build GodelMonodromy/BoydTeam/T2/K3C/S35/Cert1.lean (cap 9 GB)
+T6 done 11:00 (stopped all T6 work: owner order)
+T10b 11:00 killed own watcher bbils1ghr (hourly check for T6 Stage41; sleep only, no Lean)
+2026-12-13 11:00 T9 (auditor): stopped own Monitor task bguuys8vm (file watcher on trees_region.log/BoydAssembly2.lean; no Lean or numeric process of T9 running)
+K45 killed (own) 11:00 4136 lean.exe \GodelMonodromy\BoydTeam\K45\K4Ann\Chk3.setup.json" "--json" (owner's STOP order)
+K45 killed (own) 11:00 22884 lean.exe \GodelMonodromy\BoydTeam\K45\K4Ann\Chk4.setup.json" "--json" (owner's STOP order)
+K45 killed (own) 11:00 33612 lean.exe \GodelMonodromy\BoydTeam\K45\K4Ann\Chk5.setup.json" "--json" (owner's STOP order)
+K45 killed (own) 11:00 9496 lean.exe ork/explore/f345_code/lean-team/K45_gen/plans/K4S56_18.lean" (owner's STOP order)
+K45 killed (own) 11:00 all K45 workers (run_k45w.sh x3), planners (plan_all.sh) and their capbuild/lake/lean children (owner's STOP order)
+TREES 11:00 STOP order: killed own chain2 spec (bash + python tree_region.py spec k5_d85_90_L3, PID 18020, unfinished)
+TREES 11:00 STOP order: killed own chain2 pipe (bash PIDs 32876, 3748 + python tree_region.py pipe k5_d101_120_M, PID 2964, unfinished)
+TREES done 11:00 (all TREES jobs stopped; no TREES process left)
+OPUC 11:00 STOP (owner): killed own PIDs 18960 22932 32852 28032 14024 33276 13092 32912 28628 33572 22692 35796 9932 (verA/verB/chainC chains, k4OPUC_reg verify workers, pipe verify); monitor stopped
+T7 11:00 KILLED own process 33656 (bash.exe) on owner's stop order
+T7 11:00 KILLED own process 31548 (bash.exe) on owner's stop order
+T7 11:00 KILLED own process 19992 (bash.exe) on owner's stop order
+T7 11:00 KILLED own process 32624 (bash.exe) on owner's stop order
+T7 11:00 KILLED own process 24648 (lake.exe) on owner's stop order
+T7 11:00 KILLED own process 23700 (lake.exe) on owner's stop order
+T7 11:00 KILLED own process 27588 (lean.exe) on owner's stop order
+T2 11:00 STOP (owner's order): killed own bash PID 193912
+T2 11:00 STOP (owner's order): killed own bash PID 177259
+T2 11:00 STOP (owner's order): killed own bash PID 196265
+T2 11:00 STOP (owner's order): killed own bash PID 176285
+T2 11:00 STOP (owner's order): killed own bash PID 181103
+T2 11:00 STOP (owner's order): killed own bash PID 195935
+OPUC 11:00 STOP: killed own leftover tail watchers 15184 28332 19248 35128 3336 29292 31940 22168 13116 15848 34304 27620 22532 26560 16576; nothing of OPUC running
+T2 11:00 STOP (owner's order): killed own lake.exe PID 29032
+T2 11:00 STOP (owner's order): killed own lake.exe PID 34292
+T2 11:00 STOP (owner's order): killed own lake.exe PID 35448
+T2 11:00 STOP (owner's order): killed own lake.exe PID 30696
+T2 11:00 STOP (owner's order): killed own lean.exe PID 35872
+SEARCH 11:00 STOP (owner's order): drivers drive6.sh / drive6n.sh and their node workers were already gone (no process found; last chunk logged 08:39); killed my watcher task bnedks3vy (session background shell). Stale lock dirs runs/lock6.33.* left in place (run_chunk6.sh removes them on start).
+SEARCH done
+K4R killed (own) 11:02 pid 182700: sh k4R_rows_design.sh 40 39 38 37 36 35
+K4R killed (own) 11:02 pid 197138: "C:\Users\fresh prince\AppData\Local\Programs\Python\Python312\python.exe" k4R_design.py 37 k4R/rows
+K4R killed (own) 11:02 pid 185895: "C:\Users\fresh prince\AppData\Local\Programs\Python\Python312\python.exe" k4R_regS.py 33-43 +1 k4R/
+K4R killed (own) 11:02 pid 193595: "C:\Users\fresh prince\AppData\Local\Programs\Python\Python312\python.exe" -u k4R_verify.py k4R/cert

@@ -1,0 +1,1 @@
+The fix is coupling. When m = k = 4, the inside Blaschka product is pinned down by three Verblonsky numbers, and the outside product shares them. So one linear program can know the exact inside roots and the shared low moments. On a finite cover of the g cube, with a tilt the value at degree 41 is 0.985. In floating point,

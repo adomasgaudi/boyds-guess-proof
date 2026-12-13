@@ -1,0 +1,49 @@
+{
+ "id": "01-gap-pattern",
+ "voice": {
+  "engine": "ming",
+  "voice": "designed-presenter",
+  "label": "Designed presenter (Ming-3.0-tts 0.5B)"
+ },
+ "tempo": 0.92,
+ "slides": [
+  {
+   "slide": 1,
+   "file": "s01.mp3",
+   "dur": 12.93,
+   "words": 38
+  },
+  {
+   "slide": 2,
+   "file": "s02.mp3",
+   "dur": 21.41,
+   "words": 64
+  },
+  {
+   "slide": 3,
+   "file": "s03.mp3",
+   "dur": 20.84,
+   "words": 60
+  },
+  {
+   "slide": 4,
+   "file": "s04.mp3",
+   "dur": 16.83,
+   "words": 55
+  },
+  {
+   "slide": 5,
+   "file": "s05.mp3",
+   "dur": 22.41,
+   "words": 75
+  },
+  {
+   "slide": 6,
+   "file": "s06.mp3",
+   "dur": 24.51,
+   "words": 67
+  }
+ ],
+ "speech_total": 118.9,
+ "wpm": 181
+}

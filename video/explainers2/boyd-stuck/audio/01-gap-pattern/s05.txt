@@ -1,0 +1,1 @@
+This is a limit of the tools, not of the problem. Boyd's problem is tight only at D over K equals three on his family, X to the 3K plus X to the 2K minus one. In small examples at D over K of six or more, there is at least 65% room, and K up to three has no gap only by luck. Its front, 31, coincides with the search wall.

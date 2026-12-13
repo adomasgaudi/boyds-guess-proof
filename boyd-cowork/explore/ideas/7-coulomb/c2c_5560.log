@@ -1,0 +1,11 @@
+(n,k,d)=(5,5,60) v*=0.99542  N=55  p_n at vertex -14.15  single-mode estimate p_n^2/(nN) = 0.729
+   vertex: e = 1.754
+   FW  0  e_face <= 0.077   e_face >= -4.528   value 0.99541   p_n -14.15  (1s)
+   FW  5  e_face <= -0.107   e_face >= -0.217   value 0.99541   p_n -14.15  (9s)
+   FW 10  e_face <= -0.110   e_face >= -0.141   value 0.99541   p_n -14.15  (16s)
+   FW 15  e_face <= -0.110   e_face >= -0.134   value 0.99541   p_n -14.15  (25s)
+   FW 20  e_face <= -0.110   e_face >= -0.128   value 0.99541   p_n -14.15  (32s)
+   FW 25  e_face <= -0.111   e_face >= -0.127   value 0.99541   p_n -14.15  (39s)
+   FW 30  e_face <= -0.111   e_face >= -0.124   value 0.99541   p_n -14.15  (45s)
+   FW 35  e_face <= -0.111   e_face >= -0.123   value 0.99541   p_n -14.15  (51s)
+   FW 39  e_face <= -0.111   e_face >= -0.122   value 0.99541   p_n -14.15  (55s)

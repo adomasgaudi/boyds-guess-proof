@@ -1,0 +1,21 @@
+(n,k,d)=(2,2,41): B_n 0.29158, N = 39 outer roots, tau = 0.0103, atoms (full circle) = 42, max density/uniform = 59.0
+   Fekete check e = -7.29e-16
+   delta = grid cell pi/nt    (5.24e-03): e_ang =  2.581  -> CUE (beta=2) log-prob vs Fekete =  -100.7 ; p_n measure -7.08 realised -6.75
+   delta = radial scale tau   (1.03e-02): e_ang =  2.201  -> CUE (beta=2) log-prob vs Fekete =   -85.9 ; p_n measure -7.08 realised -6.75
+   delta = tau/10             (1.03e-03): e_ang =  3.499  -> CUE (beta=2) log-prob vs Fekete =  -136.5 ; p_n measure -7.08 realised -6.75
+   delta = 1e-4               (1.00e-04): e_ang =  4.814  -> CUE (beta=2) log-prob vs Fekete =  -187.7 ; p_n measure -7.08 realised -6.75
+   |Disc|>=1 allows e_ang up to about log N + Ein/N = 3.74 ;  log N = 3.66
+(n,k,d)=(4,4,41): B_n 0.86843, N = 37 outer roots, tau = 0.0103, atoms (full circle) = 50, max density/uniform = 67.6
+   Fekete check e = 0.00e+00
+   delta = grid cell pi/nt    (5.24e-03): e_ang =  2.273  -> CUE (beta=2) log-prob vs Fekete =   -84.1 ; p_n measure -10.55 realised -11.17
+   delta = radial scale tau   (1.03e-02): e_ang =  1.982  -> CUE (beta=2) log-prob vs Fekete =   -73.3 ; p_n measure -10.55 realised -11.17
+   delta = tau/10             (1.03e-03): e_ang =  2.976  -> CUE (beta=2) log-prob vs Fekete =  -110.1 ; p_n measure -10.55 realised -11.17
+   delta = 1e-4               (1.00e-04): e_ang =  3.984  -> CUE (beta=2) log-prob vs Fekete =  -147.4 ; p_n measure -10.55 realised -11.17
+   |Disc|>=1 allows e_ang up to about log N + Ein/N = 3.92 ;  log N = 3.61
+(n,k,d)=(5,5,60): B_n 0.99901, N = 55 outer roots, tau = 0.0070, atoms (full circle) = 62, max density/uniform = 45.5
+   Fekete check e = 1.03e-15
+   delta = grid cell pi/nt    (5.24e-03): e_ang =  2.378  -> CUE (beta=2) log-prob vs Fekete =  -130.8 ; p_n measure -14.21 realised -14.40
+   delta = radial scale tau   (7.03e-03): e_ang =  2.218  -> CUE (beta=2) log-prob vs Fekete =  -122.0 ; p_n measure -14.21 realised -14.40
+   delta = tau/10             (7.03e-04): e_ang =  3.472  -> CUE (beta=2) log-prob vs Fekete =  -191.0 ; p_n measure -14.21 realised -14.40
+   delta = 1e-4               (1.00e-04): e_ang =  4.536  -> CUE (beta=2) log-prob vs Fekete =  -249.5 ; p_n measure -14.21 realised -14.40
+   |Disc|>=1 allows e_ang up to about log N + Ein/N = 4.33 ;  log N = 4.01

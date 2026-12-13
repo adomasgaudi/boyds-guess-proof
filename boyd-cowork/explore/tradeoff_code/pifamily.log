@@ -1,0 +1,74 @@
+36 distinct genuinely two-variable rows with G_inf < 3.20
+M_inf=1.38136 G_inf=2.0000 t=0.333 flat_inf=0.6991 [[-1, -1, 0], [0, 0, 0], [1, 0, 0]]
+   38 factors; least G 2.0088 at N=40 (d=80, k=27, M=1.38146); largest wedge flatness (M<B) 0.6899 at N=38 (d=76 k=25 M=1.38132 G=2.0092)
+M_inf=1.38136 G_inf=2.1673 t=0.400 flat_inf=0.6961 [[-1, 0], [0, -1], [0, 0], [0, 0], [0, 0], [1, 0]]
+   38 factors; least G 2.1724 at N=40 (d=200, k=81, M=1.38135); largest wedge flatness (M<B) 0.5386 at N=4 (d=20 k=5 M=1.38028 G=2.2207)
+M_inf=1.38136 G_inf=2.2207 t=0.417 flat_inf=0.6942 [[-1, 0], [0, -1], [0, 0], [0, 0], [1, 0]]
+   38 factors; least G 1.5247 at N=3 (d=12, k=4, M=1.32472); largest wedge flatness (M<B) -
+M_inf=1.38136 G_inf=2.3247 t=0.444 flat_inf=0.6888 [[-1, 0], [0, -1], [0, 0], [1, 0]]
+   38 factors; least G 2.0246 at N=11 (d=27, k=12, M=1.36785); largest wedge flatness (M<B) -
+M_inf=1.38136 G_inf=2.3247 t=0.445 flat_inf=0.6904 [[-1, 0, 0], [0, 0, -1], [0, 0, 0], [1, 0, 0]]
+   38 factors; least G 2.0246 at N=22 (d=54, k=24, M=1.36785); largest wedge flatness (M<B) -
+M_inf=1.38136 G_inf=2.4253 t=0.467 flat_inf=0.6837 [[-1, 0], [0, 0], [0, -1], [0, 0], [0, 0], [1, 0]]
+   38 factors; least G 2.4336 at N=40 (d=200, k=93, M=1.38135); largest wedge flatness (M<B) -
+M_inf=1.38136 G_inf=2.6180 t=0.500 flat_inf=0.6714 [[-1, 0, 0], [0, -1, 0], [1, 0, 0]]
+   38 factors; least G 1.7742 at N=3 (d=6, k=2, M=1.46557); largest wedge flatness (M<B) -
+M_inf=1.38136 G_inf=2.8906 t=0.533 flat_inf=0.6522 [[-1, 0], [0, 0], [0, 0], [0, -1], [0, 0], [1, 0]]
+   38 factors; least G 1.7742 at N=3 (d=15, k=5, M=1.46557); largest wedge flatness (M<B) -
+M_inf=1.38136 G_inf=3.1479 t=0.555 flat_inf=0.6327 [[-1, 0, 0], [0, 0, 0], [0, 0, -1], [1, 0, 0]]
+   38 factors; least G 1.5247 at N=5 (d=9, k=3, M=1.32472); largest wedge flatness (M<B) 0.5386 at N=8 (d=24 k=6 M=1.38028 G=2.2207)
+M_inf=1.38136 G_inf=3.1479 t=0.556 flat_inf=0.6345 [[-1, 0], [0, 0], [0, -1], [1, 0]]
+   38 factors; least G 2.1419 at N=3 (d=9, k=3, M=1.37955); largest wedge flatness (M<B) 0.5386 at N=4 (d=12 k=3 M=1.38028 G=2.2207)
+M_inf=1.45836 G_inf=2.6667 t=0.400 flat_inf=0.6416 [[1, -1, 0], [-1, 1, 0], [1, 0, 0]]
+   38 factors; least G 2.0109 at N=7 (d=10, k=4, M=1.41940); largest wedge flatness (M<B) -
+M_inf=1.45836 G_inf=2.7745 t=0.440 flat_inf=0.6604 [[-1, 0], [0, 1], [-1, 0], [0, 1], [0, 0], [0, 1]]
+   38 factors; least G 2.5968 at N=12 (d=57, k=25, M=1.45642); largest wedge flatness (M<B) -
+M_inf=1.45836 G_inf=2.9063 t=0.467 flat_inf=0.6630 [[-1, 0], [-1, 1], [0, 1], [0, 1]]
+   38 factors; least G 2.2963 at N=6 (d=15, k=7, M=1.43821); largest wedge flatness (M<B) -
+M_inf=1.45836 G_inf=3.1851 t=0.500 flat_inf=0.6514 [[-1, 0], [-1, 0], [0, 1], [0, 1], [0, 1]]
+   38 factors; least G 4.4319 at N=3 (d=13, k=6, M=1.44549); largest wedge flatness (M<B) -
+M_inf=1.47513 G_inf=2.1547 t=0.250 flat_inf=0.6752 [[-1, 0, 1], [0, -1, 0], [1, 0, 0]]
+   37 factors; least G 1.7917 at N=11 (d=16, k=4, M=1.44577); largest wedge flatness (M<B) 0.8428 at N=11 (d=16 k=4 M=1.44577 G=1.7917)
+M_inf=1.47513 G_inf=2.3400 t=0.300 flat_inf=0.6532 [[-1, 0], [0, 1], [0, 0], [0, -1], [0, 0], [0, 1]]
+   38 factors; least G 1.9679 at N=3 (d=14, k=6, M=1.46176); largest wedge flatness (M<B) 0.7383 at N=9 (d=40 k=12 M=1.46922 G=2.1052)
+M_inf=1.47513 G_inf=2.4437 t=0.375 flat_inf=0.6961 [[1, 0], [0, -1], [-1, 0], [0, 0], [1, 0]]
+   38 factors; least G 1.7919 at N=3 (d=10, k=4, M=1.34972); largest wedge flatness (M<B) -
+M_inf=1.47513 G_inf=2.5145 t=0.333 flat_inf=0.6324 [[-1, 0], [0, 1], [0, -1], [0, 1]]
+   38 factors; least G 2.3505 at N=4 (d=12, k=4, M=1.47960); largest wedge flatness (M<B) -
+M_inf=1.47513 G_inf=2.8399 t=0.375 flat_inf=0.5959 [[-1, 0], [0, 0], [0, 1], [0, -1], [0, 1]]
+   38 factors; least G 2.2306 at N=3 (d=10, k=4, M=1.45174); largest wedge flatness (M<B) -
+M_inf=1.47513 G_inf=3.0000 t=0.500 flat_inf=0.7077 [[-1, -1, -1], [0, 0, 0], [1, 0, 0]]
+   38 factors; least G 2.4468 at N=4 (d=7, k=3, M=1.47566); largest wedge flatness (M<B) -
+M_inf=1.47513 G_inf=3.1424 t=0.400 flat_inf=0.5659 [[-1, 0], [0, 0], [0, 0], [0, 1], [0, -1], [0, 1]]
+   38 factors; least G 2.9822 at N=3 (d=15, k=7, M=1.47750); largest wedge flatness (M<B) -
+M_inf=1.47516 G_inf=3.0000 t=0.500 flat_inf=0.7077 [[1, 0, 0, 0], [-1, 0, 0, -1], [1, 0, 0, 0]]
+   37 factors; least G 1.5247 at N=6 (d=9, k=3, M=1.32472); largest wedge flatness (M<B) -
+M_inf=1.49846 G_inf=2.4780 t=0.267 flat_inf=0.6080 [[-1, -1], [1, 0], [-1, 0], [1, 0]]
+   38 factors; least G 2.4890 at N=40 (d=120, k=33, M=1.49834); largest wedge flatness (M<B) 0.6386 at N=15 (d=45 k=14 M=1.49855 G=2.5079)
+M_inf=1.49846 G_inf=2.7748 t=0.333 flat_inf=0.5944 [[-1, 0], [0, -1], [0, 1], [0, -1], [0, 1]]
+   38 factors; least G 2.7819 at N=40 (d=161, k=52, M=1.49843); largest wedge flatness (M<B) 0.5907 at N=36 (d=145 k=48 M=1.49843 G=2.7827)
+M_inf=1.49846 G_inf=3.0499 t=0.373 flat_inf=0.5786 [[-1, 0], [0, 0], [0, -1], [0, 1], [0, -1], [0, 1]]
+   38 factors; least G 2.9004 at N=7 (d=34, k=13, M=1.49465); largest wedge flatness (M<B) -
+M_inf=1.49846 G_inf=3.1479 t=0.422 flat_inf=0.6105 [[-1, 0], [1, -1], [-1, 0], [1, 0]]
+   38 factors; least G 2.6333 at N=7 (d=17, k=8, M=1.45515); largest wedge flatness (M<B) -
+M_inf=1.50569 G_inf=2.8724 t=0.333 flat_inf=0.5818 [[-1, -1], [0, -1], [1, 0], [1, 0]]
+   38 factors; least G 2.8055 at N=5 (d=15, k=6, M=1.49239); largest wedge flatness (M<B) 0.5719 at N=38 (d=114 k=37 M=1.50594 G=2.8863)
+M_inf=1.50851 G_inf=3.1973 t=0.375 flat_inf=0.5659 [[1, -1], [-1, 1], [1, -1], [-1, 0], [1, 0]]
+   38 factors; least G 2.1303 at N=5 (d=13, k=5, M=1.43397); largest wedge flatness (M<B) -
+M_inf=1.50964 G_inf=2.7523 t=0.322 flat_inf=0.5997 [[1, -1], [-1, 1], [1, 0], [-1, 0], [1, 0]]
+   38 factors; least G 1.7118 at N=3 (d=6, k=2, M=1.35991); largest wedge flatness (M<B) 0.6478 at N=17 (d=62 k=20 M=1.50538 G=2.5398)
+M_inf=1.50964 G_inf=2.9562 t=0.362 flat_inf=0.5956 [[-1, 0], [-1, 1], [0, 1], [0, 1], [0, 1], [0, 1]]
+   38 factors; least G 2.3817 at N=8 (d=33, k=11, M=1.49617); largest wedge flatness (M<B) -
+M_inf=1.51117 G_inf=2.5044 t=0.250 flat_inf=0.5996 [[1, -1], [-1, 0], [1, 0], [-1, 0], [1, 0]]
+   38 factors; least G 2.0321 at N=5 (d=15, k=3, M=1.48178); largest wedge flatness (M<B) 0.6932 at N=5 (d=15 k=3 M=1.48178 G=2.0321)
+M_inf=1.51117 G_inf=2.7309 t=0.300 flat_inf=0.5871 [[-1, 0], [0, 1], [0, -1], [0, 1], [0, -1], [0, 1]]
+   38 factors; least G 2.2436 at N=3 (d=13, k=3, M=1.48997); largest wedge flatness (M<B) 0.6415 at N=3 (d=13 k=3 M=1.48997 G=2.2436)
+M_inf=1.51117 G_inf=2.9656 t=0.375 flat_inf=0.6077 [[1, 0], [-1, -1], [1, 0], [-1, 0], [1, 0]]
+   38 factors; least G 2.0246 at N=3 (d=9, k=4, M=1.36785); largest wedge flatness (M<B) -
+M_inf=1.51714 G_inf=2.6463 t=0.257 flat_inf=0.5767 [[-1, -1], [1, 0], [-1, 0], [1, 0], [-1, 0], [1, 0]]
+   38 factors; least G 2.6542 at N=40 (d=200, k=49, M=1.51711); largest wedge flatness (M<B) 0.6146 at N=9 (d=45 k=14 M=1.51848 G=2.6822)
+M_inf=1.51714 G_inf=3.0499 t=0.354 flat_inf=0.5785 [[-1, 0], [1, -1], [-1, 0], [1, 0], [-1, 0], [1, 0]]
+   38 factors; least G 2.0246 at N=3 (d=9, k=4, M=1.36785); largest wedge flatness (M<B) 0.5530 at N=20 (d=100 k=33 M=1.51645 G=3.0762)
+M_inf=1.52438 G_inf=3.0000 t=0.333 flat_inf=0.5756 [[1, -1, 1], [-1, 1, 0], [1, 0, 0]]
+   38 factors; least G 1.7118 at N=4 (d=6, k=2, M=1.35991); largest wedge flatness (M<B) -
+over all families: least G 1.5247 ([[-1, 0], [0, -1], [0, 0], [0, 0], [1, 0]], N=3); largest wedge flatness with M < B: 0.8428 ([[-1, 0, 1], [0, -1, 0], [1, 0, 0]], N=11)

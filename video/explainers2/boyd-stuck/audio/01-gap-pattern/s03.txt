@@ -1,0 +1,1 @@
+At the top condition, where m equals k, the certificate loss plus the shore remainder must stay below a fixed margin, mu, 1 minus theta to the minus one-half. The loss behaves like lambda k over the square root of d, the Erdos-Turan rate of cyclotomic certificates. So the front sits roughly at d equals lambda over mu squared.

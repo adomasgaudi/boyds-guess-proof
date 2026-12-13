@@ -1,0 +1,1 @@
+The known theorems of Beelu, of Favre and Rivera-Lettelier, and of Erdosch 2 Ron type have errors of size the square root of log D over D. At these degrees, that is about 0.3, larger than the scale we need to resolve, 1 over K, a quarter. The two curves cross only near degree 70.

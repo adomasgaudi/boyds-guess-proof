@@ -1,0 +1,9 @@
+k 5 d 60 n   1  B_n 0.1490  w 0.1927  0.6sqrt(n log(d/n)/d) 0.1567
+k 5 d 60 n   2  B_n 0.3299  w 0.2133  0.6sqrt(n log(d/n)/d) 0.2020
+k 5 d 60 n   5  B_n 0.9954  w 0.2574  0.6sqrt(n log(d/n)/d) 0.2730
+k 5 d 60 n  10  B_n 2.5511  w 0.3299  0.6sqrt(n log(d/n)/d) 0.3279
+k 5 d 60 n  20  B_n 7.0983  w 0.4590  0.6sqrt(n log(d/n)/d) 0.3631
+k 5 d 60 n  30  B_n 13.0208  w 0.5613  0.6sqrt(n log(d/n)/d) 0.3532
+k 5 d 60 n  45  B_n 25.3904  w 0.7296  0.6sqrt(n log(d/n)/d) 0.2787
+k 5 d 60 n  60  B_n 37.5606  w 0.8095  0.6sqrt(n log(d/n)/d) 0.0000
+k 5 d 60 rho 0.9723  Delta = 39.576  (of which n > 60: 12.976)

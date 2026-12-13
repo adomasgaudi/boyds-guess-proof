@@ -1,0 +1,43 @@
+{
+ "id": "04-k5",
+ "voice": {
+  "engine": "ming",
+  "voice": "uk_charlotte",
+  "label": "UK_Charlotte (Ming-3.0-tts 0.5B)"
+ },
+ "tempo": 1.06,
+ "slides": [
+  {
+   "slide": 1,
+   "file": "s01.mp3",
+   "dur": 15.33,
+   "words": 37
+  },
+  {
+   "slide": 2,
+   "file": "s02.mp3",
+   "dur": 16.55,
+   "words": 49
+  },
+  {
+   "slide": 3,
+   "file": "s03.mp3",
+   "dur": 20.63,
+   "words": 60
+  },
+  {
+   "slide": 4,
+   "file": "s04.mp3",
+   "dur": 21.02,
+   "words": 58
+  },
+  {
+   "slide": 5,
+   "file": "s05.mp3",
+   "dur": 23.9,
+   "words": 56
+  }
+ ],
+ "speech_total": 97.4,
+ "wpm": 160
+}

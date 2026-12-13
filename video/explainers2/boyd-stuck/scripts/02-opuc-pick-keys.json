@@ -1,0 +1,69 @@
+{
+ "id": "02-opuc-pick-keys",
+ "title": "OPUC + PICK + KEYS: coupling for k = 4",
+ "source": "boyd-cowork/explore/f345_code/explain/OPUC-PICK-KEYS.md",
+ "voice": {
+  "engine": "ming",
+  "voice": "us_emma",
+  "label": "US_Emma (Ming-3.0-tts 0.5B)"
+ },
+ "slides": [
+  {
+   "h": "k = 4, degrees 32–43: three lines, one story",
+   "pts": [
+    "Need g<sub>m</sub> &lt; 1 for every first index m ≤ 4",
+    "At d = 41, m = 4: about 1.007 [N]",
+    "Fails by less than 1 %"
+   ],
+   "say": "Boyd's bound for k equals four is open for degrees thirty-two to forty-three. At degree forty-one, the hardest condition, m equals four, comes out at about one point zero zero seven. It fails by less than one percent."
+  },
+  {
+   "h": "Why the current method fails",
+   "svg": "OPUC-PICK-KEYS-budget.svg",
+   "pts": [
+    "d = 41: 2 sinh x 0.780 + B<sub>4</sub>/4 0.217 + remainder 0.010 = 1.007 [N]",
+    "Worst inside roots, worst box corner, worst outer measure: all charged at once"
+   ],
+   "say": "At degree forty-one the budget is two sinh x, zero point seven eight, plus the cyclotomic certificate, zero point two one seven, plus the Schur remainder, about zero point zero one. The method charges the worst placement of the inside roots, the worst box corner, and the worst outer measure all at once, although no single polynomial realises all three."
+  },
+  {
+   "h": "Coupling",
+   "svg": "OPUC-PICK-KEYS-cover.svg",
+   "pts": [
+    "m = k: inside Blaschke product fixed by g = (g<sub>1</sub>, g<sub>2</sub>, g<sub>3</sub>)",
+    "Outside shares the same low moments",
+    "One LP + tilt per box of the g-cube: 0.985 at d = 41 [N]"
+   ],
+   "say": "The fix is coupling. When m equals k equals four, the inside Blaschke product is pinned down by three Verblunsky numbers, and the outside product shares them. So one linear program can know the exact inside roots and the shared low moments. On a finite cover of the g cube, with a tilt, the value at degree forty-one is zero point nine eight five, in floating point."
+  },
+  {
+   "h": "Plus better keys",
+   "pts": [
+    "Non-cyclotomic keys R(z⁴)",
+    "m = 4, coupling + keys, full box cover [N]:",
+    "d = 41: 0.976 · d = 36: 0.980 · d = 32: 0.983"
+   ],
+   "say": "Non-cyclotomic keys, of the form R of z to the fourth, add more. Together, on a full box cover, the m equals four value becomes zero point nine seven six at degree forty-one, zero point nine eight zero at thirty-six, and zero point nine eight three at thirty-two. All floating point, all below one."
+  },
+  {
+   "h": "Where it is stuck",
+   "svg": "OPUC-PICK-KEYS-staircase.svg",
+   "pts": [
+    "No proof: float sups, float annuli, key validity",
+    "Staircase: m = 3 ≈ 0.996 (d = 32), 0.993 (d = 36) [N]",
+    "m = 3 needs a two-annulus Lemma B; script never run"
+   ],
+   "say": "Two things block it. Nothing is proved: the sup over each box, the annuli and the key validity are all floats. And once m equals four is fixed, m equals three becomes binding: about zero point nine nine six at degree thirty-two, and zero point nine nine three at thirty-six. There, one inside root can approach the unit circle, so a two-annulus version is needed. Its script was never run."
+  },
+  {
+   "h": "Plan",
+   "pts": [
+    "1. Rigorous coupled + keys check: d = 41, then 40 … 37",
+    "about 1 agent day, then 3–5 CPU h per degree",
+    "2. Coupled m = 3 with two annuli",
+    "Forecast: 41–43 likely, 37–40 plausible, 32–36 open"
+   ],
+   "say": "The plan. First, make the coupled bound with keys rigorous at degree forty-one, then forty down to thirty-seven: about one agent day, then three to five CPU hours per degree. Second, the coupled m equals three bound with two annuli. The honest forecast: forty-one to forty-three likely, thirty-seven to forty plausible, thirty-two to thirty-six open."
+  }
+ ]
+}

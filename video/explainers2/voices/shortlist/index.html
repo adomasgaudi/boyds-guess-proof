@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Narration voice shortlist</title>
+<meta name="claude:search" content="A shortlist of eight open-source text-to-speech narrator voices, each a playable video card reading the same science-explainer lines. Each card shows the model, pace, word error and pitch variation, and the page lists where each model is installed. Like a voice casting sheet or audition reel.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:#0a2540;--ink:#fff;--sky:#8fd3ff;--pink:#ff5c8a;--card:#11335a;--dim:#b9cde3}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+main{max-width:1240px;margin:0 auto;padding:32px 20px 56px}
+h1{font-weight:300;font-size:clamp(32px,5vw,52px);line-height:1.05;margin:0 0 10px}
+h2{font-weight:600;font-size:22px;margin:48px 0 12px}
+p{max-width:70ch;color:var(--dim);margin:0 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px;margin-top:24px}
+.card{background:var(--card);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+video{width:100%;aspect-ratio:540/676;background:#000;display:block}
+.info{padding:12px 14px 14px}
+.name{font-size:20px;font-weight:600}
+.model{color:var(--sky);font-size:14px}
+.stats{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:14px;color:var(--dim);margin-top:6px}
+.stats b{color:var(--ink);font-weight:600}
+.note{font-size:14px;margin-top:6px;color:var(--dim)}
+.warn{color:var(--pink)}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid #24496f;vertical-align:top}
+th{color:var(--sky);font-weight:600}
+code{overflow-wrap:anywhere;font-size:13px}
+.scroll{overflow-x:auto}
+@media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--sky)}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<main>
+<h1>Narration voice shortlist</h1>
+<p>Your eight picks, each reading the same lines: the opening of the script plus "Derek Muller's experiment, the way Vsauce opens Banach–Tarski, and our own Lehmer rebuild." Target pace is 180–200 words a minute. All are open-weight models that run on this PC; no Kokoro.</p>
+<div class="grid" id="grid"></div>
+
+<h2>Where the models live</h2>
+<p>Copied out of the temporary scratchpads into a permanent folder, <code>%USERPROFILE%\.claude\voice-tools\tts</code>, each with its own Python environment and the model weights in <code>hf</code>. Generation scripts are in <code>scripts</code> there and in the repo at <code>video/explainers2/voices/new/scripts</code>.</p>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Model</th><th>Voices here</th><th>Environment</th><th>Weights</th><th>Licence</th><th>Runs on</th></tr></thead>
+<tbody id="models"></tbody>
+</table></div>
+<p style="margin-top:16px">Name spellings ("Lehmer", "Banach") will be fixed per model with spelling hints in the final render, and every voice can be brought to about 190 words a minute.</p>
+</main>
+<script>
+{
+const V=[
+ ["Teddy","Phonon 31M","phonon-teddy.mp4",188,"5.2%","3/4",5.2,"Liveliest Phonon voice"],
+ ["Delia","Phonon 31M","phonon-delia.mp4",187,"5.8%","2/4",4.2,"Female; misses Banach and Lehmer"],
+ ["US_Emma","Ming-3.0-tts 0.5B","ming-us_emma.mp4",183,"4.8%","2/4",4.4,"Female, American"],
+ ["UK_George","Ming-3.0-tts 0.5B","ming-uk_george.mp4",167,"7.6%","1/4",4.5,"Male, British; a bit slow"],
+ ["UK_Charlotte","Ming-3.0-tts 0.5B","ming-uk_charlotte.mp4",172,"7.6%","1/4",4.2,"Female, British; a bit slow"],
+ ["Designed presenter","Ming-3.0-tts 0.5B","ming-designed-presenter.mp4",219,"7.6%","1/4",7.7,"Voice from a text description; most expressive, too fast"],
+ ["Ryan","Qwen3-TTS 1.7B","qwen3-ryan.mp4",170,"5.8%","2/4",4.5,"Male; a bit slow"],
+ ["Aiden","Qwen3-TTS 1.7B","qwen3-aiden.mp4",157,"6.2%","2/4",5.0,"Male; slow"]];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+document.getElementById('grid').innerHTML=V.map(([n,m,f,w,e,k,p,t])=>`<div class="card"><video controls preload="metadata" src="v/${f}"></video><div class="info"><div class="name">${esc(n)}</div><div class="model">${esc(m)}</div><div class="stats"><span><b class="${w<180||w>200?'warn':''}">${w}</b> wpm</span><span><b>${e}</b> word error</span><span><b>${k}</b> names</span><span>pitch var <b>${p}</b></span></div><div class="note">${esc(t)}</div></div></div>`).join('');
+const M=[
+ ["Phonon 31M (ptts 0.8.5)","Teddy, Delia","tts\\phonon","gradium/phonon-31m-en + phonon-voices","Apache-2.0","CPU, ~3× real time"],
+ ["Ming-3.0-tts 0.5B","US_Emma, UK_George, UK_Charlotte, designed","tts\\ming + tts\\ming-src","inclusionAI/Ming-3.0-tts-0.5B","MIT","GPU (RTX 5060)"],
+ ["Qwen3-TTS 12Hz 1.7B (qwen-tts 0.1.1)","Ryan, Aiden","tts\\qwen","Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice (+ VoiceDesign)","Apache-2.0","GPU (RTX 5060)"]];
+document.getElementById('models').innerHTML=M.map(r=>`<tr>${r.map(c=>`<td>${esc(c)}</td>`).join('')}</tr>`).join('');
+}
+</script>
+</body>
+</html>

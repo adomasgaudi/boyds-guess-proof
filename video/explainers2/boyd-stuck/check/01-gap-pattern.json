@@ -1,0 +1,94 @@
+{
+ "id": "01-gap-pattern",
+ "voice": "Designed presenter (Ming-3.0-tts 0.5B)",
+ "wer": 0.037,
+ "missed": [
+  {
+   "slide": 3,
+   "term": "Schur",
+   "score": 0.8
+  }
+ ],
+ "slides": [
+  {
+   "slide": 1,
+   "wer": 0.048,
+   "terms": {},
+   "asr": "Why are the open gaps exactly k = 4, degrees 32 to 43, and k = 5, degrees 32 to 74? Because we have two tools, and the gaps are simply the stretch between where each one stops."
+  },
+  {
+   "slide": 2,
+   "wer": 0.0,
+   "terms": {},
+   "asr": "The exact search checks every candidate up to degree 31, for every k, but each extra degree costs about 1.6 times more CPU. The certificates prove all large degrees at once, one k at a time, but only once d the degree per inside root, is large enough, about 12 for k equals 4, and 13 to 14 for k equals 5."
+  },
+  {
+   "slide": 3,
+   "wer": 0.079,
+   "terms": {
+    "Schur": {
+     "ok": false,
+     "score": 0.8
+    },
+    "Erdős": {
+     "ok": true,
+     "score": 1.0
+    },
+    "Turán": {
+     "ok": true,
+     "score": 1.0
+    },
+    "theta": {
+     "ok": true,
+     "score": 1.0
+    },
+    "lambda": {
+     "ok": true,
+     "score": 1.0
+    },
+    "cyclotomic": {
+     "ok": true,
+     "score": 1.0
+    }
+   },
+   "asr": "At the top condition, where m equals k, the certificate loss plus the shore remainder must stay below a fixed margin, mu, 1 minus theta to the minus one-half. The loss behaves like lambda k over the square root of d, the Erdos-Turan rate of cyclotomic certificates. So the front sits roughly at d equals lambda over mu squared."
+  },
+  {
+   "slide": 4,
+   "wer": 0.017,
+   "terms": {
+    "lambda": {
+     "ok": true,
+     "score": 1.0
+    }
+   },
+   "asr": "In floating point, lambda grows from 0.38 at k equals 1 to 0.55 at k equals 7. The fronts come out at 31, 47, and half, and 67 for k equals 3, 4, and 5. A quadratic fit predicted k equals 6 and 7 before those runs finished."
+  },
+  {
+   "slide": 5,
+   "wer": 0.0,
+   "terms": {
+    "Boyd": {
+     "ok": true,
+     "score": 1.0
+    }
+   },
+   "asr": "This is a limit of the tools, not of the problem. Boyd's problem is tight only at D over K equals three on his family, X to the 3K plus X to the 2K minus one. In small examples at D over K of six or more, there is at least 65% room, and K up to three has no gap only by luck. Its front, 31, coincides with the search wall."
+  },
+  {
+   "slide": 6,
+   "wer": 0.086,
+   "terms": {
+    "Verblunsky": {
+     "ok": true,
+     "score": 1.0
+    },
+    "lambda": {
+     "ok": true,
+     "score": 1.0
+    }
+   },
+   "asr": "To the plan, all projections. First, make the coupled Verblonsky LP at M=K rigorous. It might bring K=4 down to about 32 to 36, and K=5 to about 48. Second A, similar bound for M below K for each step down the staircase. Third, lower Lambda 1 itself, which helps every K. More keys or more search CPU are not worth it."
+  }
+ ]
+}

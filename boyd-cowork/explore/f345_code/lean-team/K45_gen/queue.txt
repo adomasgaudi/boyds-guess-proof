@@ -1,0 +1,21 @@
+# K45 work queue (edit to reorder; one stage tag per line; '#' = comment).  Order: row k = 4 first (cheaper, completes
+# a whole row sooner), cheapest estimated kernel time first within a row.
+K4Ann
+K4S44
+K4S49
+K4S54
+K4S56
+K4S60
+K4S66
+K4S76
+K4S95
+K4S130
+K5S81
+K5S85
+K5S75
+K5S76
+K5S78
+K5S91
+K5S121
+K5S101
+K5S161

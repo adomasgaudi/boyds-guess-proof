@@ -1,4 +1,4 @@
-Status: FIFTH PASS DONE (12 Dec 2026) -- NEW in section 12: gap heads (a, a+1) excluded for every a by 11 explicit trace-cap certificates (floating point with Lipschitz bounds; exceptions P | Q(x^j) and exact arithmetic owed); split lemma moves the first-order cap to tau = 0.148; hybrid W + l^2 remainder checked; Dold window: s_j is fixed by the head up to two values. Open: non-empty heads, d/18 < j <= k < 0.289 d. Unrefereed. Boyd's guess is NOT proved. Earlier status: FOURTH PASS DONE (12 Dec 2026) -- NEW in section 11: Theorem H2 (the head acts at second order, absolute constant; proved on paper) gives Boyd's bound for first asymmetric index j <= d/21 (any k <= d/3), given WEDGE-LENSES Lemma T. A cap for the single trace Tr(alpha^j) by auxiliary functions [floating-point LP] closes all empty (gap) heads on the whole wedge and moves the border to d/18. Open: non-empty heads with d/18 < j < d/3. Unrefereed. Boyd's guess is NOT proved. Earlier status: THIRD PASS DONE (12 Dec 2026) -- NEW in section 10: Lemma C (cap lemma) and Theorem L: Boyd's bound for first asymmetric index j <= d/53 (so k <= d/53), a range LINEAR in d, proved on paper given WEDGE-LENSES Theorem H* and Lemma E here; unrefereed, floating-point checks only. The strip d/53 < k < d/3 is open. Boyd's guess is NOT proved. Earlier status: SECOND PASS DONE (12 Dec 2026, one AI session, Fable 5.2, unrefereed). Pass 1 (sections 1-8): the missing joint Schur bound is replaced by a proved Toeplitz chain; Theorem PS (integer power sums); Theorem R: Boyd's bound for every k with k + 1 <= 0.2169 sqrt(d), on paper. Pass 2 (section 9, attack on (H_s)): PROVED Theorem W: R^m |c_m| <= 2 sinh(L(1 + q/d)) + 2 sinh(L p/d) whenever the head of P agrees to order m with a quotient A/B of polynomials (degrees p, q) without zeros in the open unit disc; it is an EQUALITY at Boyd's family. With the Witt (necklace) factorisation of the head it gives: PROVED Corollary Q: if |s_n| <= 1 for n <= m then Boyd holds for every d >= 21 in the WHOLE wedge (|s_n| <= C: d >= 7.1 K(C), K(2) = 19, K(3) = 58); the missing lemma shrinks from (H_s) 'sum |s_n| < 0.1456 d' to (H_pi) 'sum over delta <= m of |pi_delta| < 0.14 d', pi_delta the primitive power sums, each a multiple of delta. Theorem W + Witt head alone certifies 109 of the 110 wedge polynomials of small_G.csv [N]. A LINEAR range is still NOT proved; the remaining statement is conjecture (E-quantum) in 9.6. Boyd's guess is NOT proved.
+Status: PAUSED after the ELEVENTH PASS (12 Dec 2026). Section 18: the head enters the depth-2 tree only through two coherences C_1 = [z^j] exp(-l), C_2 = [z^(2j)] exp(-l); to second order they are integer autoconvolutions of the head power sums, and with a weighted bound the regular branch is closed for tau <= 0.16 [floating point]. It does NOT close rigorously: the remainder needs a bound for the SUP of the head symbol (no inside root or cluster much deeper than 1/j), the same open statement as WEDGE-LENSES 9.3 / 15.5. Section 18.6 lists what is proved, what is numerical and what is open. Unrefereed. Boyd's guess is NOT proved. Earlier status: TENTH PASS DONE (12 Dec 2026) -- section 17 is NEGATIVE: no head-energy bound that improves with tau was found. The energy identity, flatness and the caps stop at Poisson size, while the thresholds of sections 15-16 need far less for tau > 0.1. The head of a counterexample is the angular Fourier transform of the depth-weighted inside roots; the open statement is their equidistribution up to frequency 2j (same as WEDGE-LENSES 10.4/15.5). Unrefereed. Boyd's guess is NOT proved. Earlier status: NINTH PASS DONE (12 Dec 2026) -- NEW in section 16: irregular branches (asymmetric coefficient at j + r) treated at the house radius by a 4 x 4 two-generator compression (Lemma P-irr, proved): they die unless the symmetric part has l^2 size above 0.15 to 0.2, for every r and tau <= 0.288 [floating-point grid]. Dold residue adds nothing to the perturbed trees. The strip is reduced to heads of l^2 size above 0.04 to 0.21 (depending on tau). Unrefereed. Boyd's guess is NOT proved. Earlier status: EIGHTH PASS DONE (12 Dec 2026) -- NEW in section 15: Lemma P2 (depth-2 perturbation, second-order errors, proved) and the perturbed empty-head tree for every j at once: if f has no asymmetry strictly between j and 2j, a counterexample needs an off-lattice symmetric part of l^2 size above lam_0(tau) (0.24 at tau = 1/18, 0.14 at 0.2, 0.04 at 0.288), and above 0.32 unless f starts with Boyd's series [floating-point grid]. Open: larger heads, irregular branches, exact arithmetic. Unrefereed. Boyd's guess is NOT proved. Earlier status: SEVENTH PASS DONE (12 Dec 2026) -- NEW in section 14: combined tree at the house radius (Schur parameters + single caps + joint cap at every node). On a floating-point grid, lattice nodes with n = 2, 3, 4, 5 (first asymmetric index j = n delta, coefficients on the lattice delta up to 2j) all die by depth 2n, for d/18 < j and tau <= 0.288. Not exact arithmetic; off-lattice coefficients, n >= 6 and non-lattice heads open. Unrefereed. Boyd's guess is NOT proved. Earlier status: SIXTH PASS DONE (12 Dec 2026) -- NEW in section 13: joint cap for lattice heads (linear programme in gamma = alpha^(j/n)); with the exact test it leaves 2 heads at n = 2 (tau in [0.156, 0.164]), 7 at n = 3, 17 at n = 4, all slivers [floating point]. Energy and harmonics add nothing to the cap. Open: those slivers, larger n, non-lattice heads; d/18 < j <= k < 0.289 d. Unrefereed. Boyd's guess is NOT proved. Earlier status: FIFTH PASS DONE (12 Dec 2026) -- NEW in section 12: gap heads (a, a+1) excluded for every a by 11 explicit trace-cap certificates (floating point with Lipschitz bounds; exceptions P | Q(x^j) and exact arithmetic owed); split lemma moves the first-order cap to tau = 0.148; hybrid W + l^2 remainder checked; Dold window: s_j is fixed by the head up to two values. Open: non-empty heads, d/18 < j <= k < 0.289 d. Unrefereed. Boyd's guess is NOT proved. Earlier status: FOURTH PASS DONE (12 Dec 2026) -- NEW in section 11: Theorem H2 (the head acts at second order, absolute constant; proved on paper) gives Boyd's bound for first asymmetric index j <= d/21 (any k <= d/3), given WEDGE-LENSES Lemma T. A cap for the single trace Tr(alpha^j) by auxiliary functions [floating-point LP] closes all empty (gap) heads on the whole wedge and moves the border to d/18. Open: non-empty heads with d/18 < j < d/3. Unrefereed. Boyd's guess is NOT proved. Earlier status: THIRD PASS DONE (12 Dec 2026) -- NEW in section 10: Lemma C (cap lemma) and Theorem L: Boyd's bound for first asymmetric index j <= d/53 (so k <= d/53), a range LINEAR in d, proved on paper given WEDGE-LENSES Theorem H* and Lemma E here; unrefereed, floating-point checks only. The strip d/53 < k < d/3 is open. Boyd's guess is NOT proved. Earlier status: SECOND PASS DONE (12 Dec 2026, one AI session, Fable 5.2, unrefereed). Pass 1 (sections 1-8): the missing joint Schur bound is replaced by a proved Toeplitz chain; Theorem PS (integer power sums); Theorem R: Boyd's bound for every k with k + 1 <= 0.2169 sqrt(d), on paper. Pass 2 (section 9, attack on (H_s)): PROVED Theorem W: R^m |c_m| <= 2 sinh(L(1 + q/d)) + 2 sinh(L p/d) whenever the head of P agrees to order m with a quotient A/B of polynomials (degrees p, q) without zeros in the open unit disc; it is an EQUALITY at Boyd's family. With the Witt (necklace) factorisation of the head it gives: PROVED Corollary Q: if |s_n| <= 1 for n <= m then Boyd holds for every d >= 21 in the WHOLE wedge (|s_n| <= C: d >= 7.1 K(C), K(2) = 19, K(3) = 58); the missing lemma shrinks from (H_s) 'sum |s_n| < 0.1456 d' to (H_pi) 'sum over delta <= m of |pi_delta| < 0.14 d', pi_delta the primitive power sums, each a multiple of delta. Theorem W + Witt head alone certifies 109 of the 110 wedge polynomials of small_G.csv [N]. A LINEAR range is still NOT proved; the remaining statement is conjecture (E-quantum) in 9.6. Boyd's guess is NOT proved.
 
 Labels: [P] proved on paper here (one AI session); [N] numerical (float, method stated); "sounds good" / "looks good (numbers)" / "proved" per idea; DEAD with reason.
 Code: explore/wedge_schur_code/ (lib.py, e1.py .. e5.py, e7.py). All runs < 3 min, 1 core.
@@ -381,3 +381,359 @@ D22. First-order cap alone for non-empty heads beyond tau = 0.148: lam > T there
 
 ### 12.7 Unexplained constants (new)
 0.148 (crossing of the split cap with T), the certified lam values, 2.2 per cent margin: numerical.
+
+---------------------------------------------------------------------------------------------------
+
+## 13. SIXTH PASS (12 Dec): the joint cap for lattice heads; harmonics and energy add nothing
+
+Asked: the two-variable cap in gamma = alpha^(j/n) for the lattice branch of 12.4, and joint bounds for s_j, s_2j. One AI session, unrefereed, floating point. Exact arithmetic deferred on instruction.
+
+### 13.1 Lattice heads are exact [P]
+Let j = n delta and suppose the head of P* is H(w^delta) mod w^j, H = 1 + a_1 v + ... + a_(n-1) v^(n-1), a_n := p_j. Then s_(i delta) = delta tt_i (i <= n), tt_i the Newton sums of H (integers), and with u = tau L, l_i = 2 sinh(i u/n) tt_i / i:
+  Psi_(i delta) = [y^i] exp(-sum_{m<n} l_m y^m) (i < n),   Psi_j = X + [y^n] exp(-sum_{m<n} l_m y^m),   X = c_j e^u - 2 sinh(u) tt_n/n.
+No remainder term: a lattice head is tested exactly by |Psi_(i delta)| <= G - 1/G, as the empty head was (n = 1). xi = c_j tt_n/n, so the residue of 12.4 is the residue of tt_n mod n.
+
+### 13.2 The joint cap [P for the method, N for the values]
+gamma = alpha^delta has all d conjugates in |g| <= e^(u/n). For real y_1..y_n and c_q >= 0 put h(g) = sum_i y_i Re g^i + sum_q c_q log|Q_q(g)|. h is subharmonic, so with the split lemma (12.1 b, w = 1 - tau):
+  sum_i y_i s_(i delta)/d <= (1 - w) max_{|g|=1} h + w max_{|g|=e^(u/n)} h,   provided P does not divide Q_q(x^delta).
+A head with v_i = tt_i tau/n is excluded at (tau, L) when some (y, c) makes the left side larger than the right. This is a linear programme in (y, c) (`e21.py`, 80 auxiliary polynomials, values re-evaluated on a fine grid). It is stronger than the caps of 11.3 for the single frequencies: Res(P, Q(x^delta)) carries more than Res(P, Q(x^j)), and the y_i couple the frequencies.
+
+### 13.3 Results [N] (`e20.py`, `e21.py`, `e22.py`)
+Search box: a_i in [-3, 3] (n <= 3) or [-2, 2] (n = 4), p_j in [-6, 6], c_j in {+-1, +-2}; tau from 0.056 to 0.289; G from B down.
+
+| n | heads passing the exact test and the single caps | alive after the joint cap | where |
+|---|---|---|---|
+| 1 | 0 | 0 | (gap heads, 12.2) |
+| 2 | 6 | 2 | tau in [0.156, 0.164], G within 2 per cent of B in the exponent |
+| 3 | 30 | 7 | slivers near tau = 0.136-0.144 and 0.184-0.208 (grid step 0.008) |
+| 4 | 54 | 17 | slivers, grid step 0.012, only G = B tried |
+
+n = 2 in full. The two survivors are p_(j/2) = +-1, p_j = 2, eps p_(d-j) = 1 (c_j = -1, xi = 3/2). For them Psi_j = 2 sinh(u) - 1 exactly, so the exact test needs tau >= 0.1554 at G = B; the joint cap removes tau > 0.164 and every G below B^0.98. The mirror heads with c_j = +1 and the heads with |p_(j/2)| = 2 are gone.
+So the lattice branch at n = 2 is a sliver of width 0.008 in tau. A stretch cannot sit in it (it would need degree 2/tau between 12.2 and 12.8).
+Not searched: larger coefficients (the caps bound them: |tt_i| <= n lam/tau), n >= 5, non-lattice remainders.
+
+### 13.4 Joint s_j, s_2j and the energy: negative [N]
+`e19.py`: the full convex relaxation at frequency j with all harmonics: a measure of the conjugates of beta in the disc (mass t inside, unit and Mahler constraints, 80 resultant constraints, M >= 1.349716 from WEDGE-TRADEOFF), plus the energy identity on the multiples of j (Lemma E for the whole sum, WEDGE-LENSES Lemma T for the partial sums). Maximising s_j/d:
+
+| tau | 0.07 | 0.10 | 0.13 | 0.15 | 0.175 |
+|---|---|---|---|---|---|
+| without energy | 0.1603 | 0.1855 | 0.2112 | 0.2276 | 0.2469 |
+| with energy and harmonics | 0.1602 | 0.1855 | 0.2112 | 0.2276 | 0.2469 |
+| needed T(tau) | 0.1910 | 0.2065 | 0.2222 | 0.2327 | 0.2461 |
+
+The energy constraint is not active: the extremal measures of the cap are smooth enough. So coupling s_j with s_2j, s_3j, ... through the energy gives nothing, and the crossing stays near tau = 0.17 in this (primal, discretised, hence optimistic) form, 0.148 in the dual form of 12.1. The harmonics matter only through integers: c_2j, p_2j at the next node of a tree.
+(Primal discretisation gives lower estimates of the relaxation; these numbers are for orientation only.)
+
+### 13.5 What this means for the strip
+- Lattice branch: with the joint cap as a pruning test, the heads of small n die except for slivers of tau, each attached to one integer head. A sliver is a node of the tree at the house radius (WEDGE-LENSES) with tau confined to an interval: the next integers (p at j + delta, ..., c at 2j) are again exact and again capped (same programme with n replaced by the depth).
+- The cap is a test on power sums only; the tree is a test on Schur parameters only. Neither sees what the other sees. Proposal: one tree, both tests at every node.
+- Non-lattice heads (noise off the lattice): the remainder enters through H2 (second order) and through W2 (12.3); not combined with the joint cap yet.
+
+### 13.6 Ideas, labels
+I30. Joint cap in gamma: **looks good (numbers)**; method proved.
+I31. Depth beyond j inside a sliver (indices j + delta .. 2j) with the same programme: **sounds good**, not run.
+I32. Schur parameters instead of |Psi_i| <= G - 1/G in the exact test of 13.1 (e.g. gamma_2 for n = 2): changes the n = 2 threshold only at relative order 1e-3. **weak.**
+I33. Dual (rigorous) form of the programme with energy: not worth building, by 13.4.
+
+### 13.7 Dead
+D23. Energy plus harmonics as extra constraints on the cap (13.4).
+D24. The disc-of-beta discriminant as a further convex constraint: on a ring of width tau L it gives only (s_j/d)^2 <= about tau L, weaker than the cap.
+
+### 13.8 Unexplained constants
+Sliver ends 0.1554 (root of 1 - 2 sinh(tau L_B) = theta^(-1/2), identified) and 0.164 (numerical, from the joint cap).
+
+---------------------------------------------------------------------------------------------------
+
+## 14. SEVENTH PASS (12 Dec): the combined tree at the house radius; lattice nodes with n <= 4 die by depth 2n [N]
+
+Asked: one tree with power-sum caps and Schur tests at every node, run on the slivers of 13.3 for indices j + delta .. 2j, then a wider box and larger n. One AI session, unrefereed, floating point on a grid of (tau, G); exact arithmetic deferred.
+
+### 14.1 The tree [P for the tests, N for the runs]
+Lattice delta, j = n delta, y = z^delta, u = tau L. A node of depth N is a pair of integer strings a_1..a_N (a_i = p_(i delta), top coefficients) and b_1..b_N (b_i = eps p_(d - i delta), bottom coefficients), with a_i = b_i for i < n and b_n != a_n. Then s_(i delta) = delta tt_i and s_(-i delta) = delta tb_i (Newton sums of 1 + sum a_i v^i and 1 + sum b_i v^i), and exactly
+  Psi(z) = exp( sum_{i<=N} (tt_i e^(-i u/n) - tb_i e^(i u/n)) y^i / i )  mod y^(N+1):
+the node depends on (tau, L, n) only, not on d or delta. Tests at a point (tau, L):
+ (S) the Schur parameters gamma_0 = 1/G, gamma_1, .., gamma_N of Psi/G are in [-1, 1] (|gamma| = 1 stops the algorithm: finite Blaschke product);
+ (C1) |tt_N| tau/n <= lam(e^(N u/n)) (certified single caps of 12.2; the trivial cap e^(N u/n) beyond the table). This makes the branching finite: without a cap a_N is unbounded;
+ (C2) from depth n on: the joint cap of 13.2 on (tt_1, .., tt_N) tau/n.
+Children: a_N in the cap range, b_N in the Schur window (at most a few values); for N < n, b_N = a_N. The box is therefore complete, not chosen by hand. Assumption carried by a node of depth N: the coefficients p_m and p_(d-m) with m <= N delta vanish off the lattice. Stretches satisfy it at every depth.
+Code `e23.py` (tests), `e25.py` (tree from the root; `python e25.py n depth tau_lo tau_hi step`).
+Sanity [N] `e24.py`: 305 polynomials of the search data (delta = 1, n = j, depth up to 6, their own tau and G) pass all three tests; Boyd's family and the trinomials sit at |gamma| = 1.
+
+### 14.2 Runs [N]
+Grid: tau from 0.056 (= 1/18) to 0.288, nine values of G from B down to B^0.74 (kept when G >= 1.349716^(1/(1-tau))).
+
+| n | tau step | nodes at depth n (first asymmetric index) | n+1 | n+2 | n+3 | 2n | linear programmes |
+|---|---|---|---|---|---|---|---|
+| 2 | 0.0005 | 2 | 0 | | | | 785 |
+| 3 | 0.001 | 6 | 4 | 2 | 0 | 0 | 1590 |
+| 4 | 0.004 | 20 | 11 | 2 | 2 | 0 | 882 |
+| 5 | 0.004 | 90 | 19 | 4 | 4 | 0 (3 at depth 9) | 4225 |
+
+So within the grid: **no lattice node with n <= 5 survives to depth 2n; the n = 2 slivers of 13.3 die at index j + delta, the n = 3 slivers by index 2j.** At depth n the survivors are the slivers of 13.3 (now in the complete box: 2, 6, 20, 90 heads).
+Without the joint cap (C2 off, single caps only): n = 2 dies only at depth 8; n = 3 is still alive at depth 9 with 16 nodes (10 at depth 6). The Schur tests kill most candidates, the joint cap removes the persistent ones; neither test alone closes n = 3 by 2n.
+
+### 14.3 What is and is not shown
+- Shown [N, grid]: for n <= 5 there is no pair of integer strings of length 2n passing (S), (C1), (C2) at any grid point. For a polynomial this means: j = n delta with n <= 5, d/18 < j, and coefficients on the lattice delta up to index 2j at both ends, contradicts house^d < theta^(3/2).
+- Not shown: thin regions between grid points (step 0.0005 to 0.004 in tau; nine values of G); the exceptions P | Q(x^delta); off-lattice coefficients between j and 2j (they open new branches: the lattice becomes finer and n larger); n >= 6; tau < 1/18 is covered on paper (Theorem L3).
+- The number of symmetric heads grows by a factor 6 to 7 per level (11, 113, 1547, 16465 at depth n - 1 for n = 2..5). The tree is a finite computation for each n but not a method for all n. For large n the head must be handled in bulk (H2: a head of small l^2 norm is a perturbation of the empty head; W2 for structured heads).
+
+### 14.4 Ideas, labels
+I34. Combined tree: **looks good (numbers)** for n <= 5.
+I35. Perturbed-empty-head tree: run the n = 1 tree (no head) with the Schur window widened by the H2 bound G E ||l||, uniformly in the head. If it still dies by depth 2 for heads below a threshold l^2 norm, all n are covered at once for small heads. **sounds good; the natural next step.**
+I36. Order of tests matters for cost only; (C2) is needed at depth n and n + 1, rarely later.
+
+### 14.5 Unexplained constants
+None new; grid choices listed above.
+
+---------------------------------------------------------------------------------------------------
+
+## 15. EIGHTH PASS (12 Dec): the perturbed empty-head tree, every j at once
+
+Asked: the empty-head tree with the Schur window widened by H2, to cover all heads of small l^2 norm for every n. One AI session, unrefereed, floating point on grids. Read: WEDGE-LENSES 14-15 (D0, D1; not used below, they concern branch (A)).
+
+### 15.1 What can be done uniformly in j, and what cannot [P]
+Index j alone is the Dold window of 12.4 (nothing new). Depth 2 needs the coefficients between j and 2j. Their symmetric part is small in l^2 like the head; their asymmetric part is not: for j < m < 2j the log-coefficient of Psi is c_m R^m - kap_m s_m with c_m = [z^m] f an integer, an effect of size 1. So the uniform statement has a hypothesis:
+  (L2j)  f = eps P/P* = 1 + c_1 z^j + c_2 z^(2j) mod z^(2j+1)   (no asymmetry strictly between j and 2j).
+Stretches, and every f that follows a series in z^j for two blocks (WEDGE-TRADEOFF: for k >= 0.1536 d the series is Boyd's for at least one block), satisfy it. An asymmetric coefficient at j + r, 0 < r < j, is a different branch and is not covered.
+
+### 15.2 Lemma P2 (depth-2 perturbation) [P]
+Assume (L2j). Let l_m = kap_m s_m for m < 2j, m != j (the symmetric part off the lattice: head and second block), lam^2 := sum l_m^2, lam_h^2 := sum_{m<j} l_m^2, and
+  X_1 = c_1 R^j - kap_j s_j,   X_2 = (c_2 - c_1^2/2) R^(2j) - kap_(2j) s_(2j).
+Then  Psi_j = X_1 - F_1,   Psi_(2j) = X_2 + X_1 Psi_j / 2 - F_2,   with   |F_1| <= G lam_h^2,   |F_2| <= G (1 + |X_1|) lam^2.
+Proof. Psi = exp(g), g_j = X_1, g_(2j) = X_2 ([z^(2j)] log f = c_2 - c_1^2/2 exactly, no cross terms), g_m = -l_m otherwise. Newton: N Psi_N = sum m g_m Psi_(N-m). With F := integral of l' Psi (l = sum l_m z^m), F_N = (1/N) sum m l_m Psi_(N-m), this gives the two formulas, and Psi_N = -F_N for off-lattice N < j, Psi_N = -(j/N) X_1 F_(N-j) - F_N for off-lattice j < N < 2j. Littlewood-Paley as in H2: ||F||_2 <= G lam (and <= G lam_h on the coefficients below j). In F_j and F_(2j) every Psi-factor is off the lattice, so Cauchy-Schwarz gives |F_j| <= lam_h * G lam_h and |F_(2j)| <= lam * G lam (1 + |X_1|). QED
+The errors are of SECOND order. (My first version used |F| <= G lam; the thresholds below were 3 times smaller.)
+Rotation average [P]: (1/j) sum over zeta^j = 1 of Psi(zeta z) = sum_i Psi_(ij) z^(ij) is bounded by G. So the Schur test applies to (1, Psi_j, Psi_(2j)) alone, whatever lies between.
+[N] `e30.py`: 347 data polynomials and 5274 random integer polynomials satisfying (L2j): both formulas, the bounds (largest ratios 0.28 and 0.11) and the Schur test hold.
+
+### 15.3 The perturbed tree at depth 2 [N]
+Unknowns: integers c_1, c_2; reals sg_1 = s_j/d, sg_2 = s_(2j)/d (not quantised: the head may shift them); F_1, F_2 in their box. Tests at (tau, G): Schur parameters of (1, Psi_j, Psi_(2j))/G; (sg_1, sg_2) in the joint-cap polygon of beta = alpha^j (40 directions, split lemma). `e26.py` (search), `e27b.py`, `e28b.py` (thresholds by bisection); tau from 0.056 to 0.288, G from B to B^0.8, c_1 in {+-1, +-2}, c_2 in [-8, 8].
+Result. With lam = 0 nothing survives at any tau, even though sg_1, sg_2 are real: **the depth-2 test with caps kills the empty head without using quantisation.** With a head:
+
+| tau | 0.056 | 0.085 | 0.115 | 0.145 | 0.175 | 0.205 | 0.235 | 0.25 | 0.265 | 0.288 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| lam_0: everything dead for lam <= | 0.237 | 0.225 | 0.212 | 0.187 | 0.169 | 0.144 | 0.119 | 0.106 | 0.081 | 0.037 |
+| lam_1: all but the Boyd branch dead for lam <= | 0.34 | 0.34 | 0.34 | 0.32 | 0.34 | 0.34 | 0.34 | | 0.34 | 0.34 |
+| largest lam the energy allows (Lemma T + Lemma C) | 0.27 | 0.38 | 0.50 | 0.63 | 0.76 | 0.91 | 1.06 | 1.14 | 1.23 | 1.36 |
+
+- The first branch to revive is always (c_1, c_2) = (-1, 0): Boyd's series 1 - y - y^4 ... (and its mirror). Every other branch needs lam > 0.32. The threshold of the Boyd branch tends to 0 as tau -> 1/3, as it must (Boyd's family is an equality case there).
+- In power sums: everything is dead when sum_{m<2j, m != j} s_m^2 <= (lam_0/K)^2 d^2, K = sinh(2 tau L)/tau: 0.079 d^2 at tau = 0.056, 0.049 d^2 at 0.145, 0.029 d^2 at 0.205, 0.016 d^2 at 0.25, 0.002 d^2 at 0.288. For bounded power sums (|s_m| <= C, m < 2j) this holds once d >= 2 tau C^2 (K/lam_0)^2, e.g. d >= 116 for C = 3, tau = 0.2.
+**So, on the grid: under (L2j), a counterexample with d/18 < j has an off-lattice symmetric part of size lam > lam_0(tau), for every j; and unless f starts with Boyd's series, lam > 0.32.** The energy does not exclude such heads (third row), except for non-Boyd branches below tau = 0.07.
+Tight at Boyd? The threshold vanishes at Boyd's family; no slack there.
+
+### 15.4 Depth 3 [N, coarse]
+`e29.py`, hypothesis (L3j), first-order error ball, cap polytope with 146 directions: on the Boyd branch (c_1, c_2, c_3) = (-1, 0, 0) the threshold is the same as at depth 2 within the grid (0.100, 0.075, 0.056, 0.044, 0.031, 0.019 at tau = 0.056 .. 0.235 against 0.089 .. 0.021 with the same first-order ball). Depth does not help on the Boyd branch. Not redone with the second-order box.
+
+### 15.5 What remains in the strip after this pass
+(1) Heads with lam > lam_0(tau) on the Boyd branch; lam > 0.32 on the others (hypothesis (L2j)).
+(2) Irregular branches: an asymmetric coefficient at j + r, 0 < r < j. WEDGE-TRADEOFF treats them in terms of M; the house-radius version needs the tree with a two-generator lattice (j, r).
+(3) Lattice trees with n >= 6 are now covered for small heads by (1) only under (L2j).
+(4) Exact arithmetic, grid gaps, the exceptions P | Q(x^j).
+
+### 15.6 Ideas, labels
+I37. Lemma P2 and the rotation average: **proved**.
+I38. Perturbed depth-2 tree: **looks good (numbers)**.
+I39. Sharpen P2 by the true constants: observed |F_1| <= 0.28 G lam_h^2, |F_2| <= 0.11 G (1+|X_1|) lam^2. With WEDGE-LENSES' conjectured constant (0.17 in place of G = 1.52) lam_0 would grow by a factor of about 3, to the size the energy allows for tau up to about 0.1. **sounds good.**
+I40. Use the Dold residue inside the perturbed tree (sg_1 is quantised up to the residue carried by the head, 12.4): not used here; it can only raise lam_0. **sounds good.**
+I41. Irregular branches by the same lemma with lattice generated by j and r. **sounds good, not started.**
+
+### 15.7 Dead
+D25. First-order error ball |F| <= G lam in the perturbed tree: three times weaker than the second-order box; superseded.
+D26. Depth 3 on the Boyd branch: no gain (15.4).
+D27. A uniform-in-j tree beyond index j without a hypothesis on the asymmetric coefficients between j and 2j: impossible, they act at order 1.
+
+### 15.8 Unexplained constants
+lam_0(tau), lam_1 = 0.34: numerical (bisection, grids of 241 x 15 points, 7 values of G). 0.28 and 0.11: observed.
+
+---------------------------------------------------------------------------------------------------
+
+## 16. NINTH PASS (12 Dec): irregular branches at the house radius; the Dold residue in the perturbed tree
+
+Asked: the irregular branches (an asymmetric coefficient at j + r, 0 < r < j), reusing WEDGE-TRADEOFF's two-generator strip relaxation (their 13-14), and the Dold residue in the perturbed tree of section 15. One AI session, unrefereed, floating point on grids.
+
+### 16.1 The two-generator compression at the house radius [P]
+WEDGE-TRADEOFF's strip relaxation compresses the Toeplitz contractions of h and f h to the lattice points q j + p r. The same compression applies to the single contraction T(Psi/G). With the four points (q, p) in {0,1}^2, i.e. the indices 0, r, j, j + r, the compressed matrix is
+
+  C = [ g 0 0 0 ; Phi_r g 0 0 ; Phi_j Phi_(j-r) g 0 ; Phi_(j+r) Phi_j Phi_r g ],   g = 1/G, Phi = Psi/G,   and ||C|| <= 1.
+
+For the sparse jet (Phi_r = Phi_(j-r) = 0) this is exact: ||C|| <= 1 iff |Psi_j| <= S and |Psi_(j+r)| <= S (1 - Psi_j^2/S^2), S = G - 1/G [N: bisection, four values of Psi_j]. The condition does not depend on r. (Derivation of the exact condition: one Schur step and division by z^(j-1) turn the jet into a two-term jet in z^r.)
+
+### 16.2 Lemma P-irr (irregular node with a small head) [P]
+Hypothesis (Ljr): f = 1 + c_1 z^j + e z^(j+r) mod z^(j+r+1), e != 0, 0 < r < j. Let l_m = kap_m s_m for m < j + r, m != j (symmetric part), lam^2 = sum l_m^2, y := l_r, y' := l_(j-r), X_1 = c_1 R^j - kap_j s_j, X_r = e R^(j+r) - kap_(j+r) s_(j+r) ([z^(j+r)] log f = e exactly). Then
+  |Psi_j - X_1| <= G lam^2,  |Psi_r + y| <= G lam^2,  |Psi_(j-r) + y'| <= G lam^2,  |Psi_(j+r) - (X_r - y X_1)| <= G (1 + 2|X_1|) lam^2 + G lam^3,
+and therefore sigma_max of C with the nominal entries (X_1, -y, -y', X_r - y X_1)/G is at most 1 + 3.54 lam^2 + lam^3.
+Proof. Newton's identity and F = integral of l' Psi as in Lemma P2. New: Psi_(j+r) contains the head at FIRST order, through the single coefficient y = l_r (the product g_j g_r): Psi_(j+r) = X_r + (j/(j+r)) X_1 Psi_r - F_(j+r), Psi_r = -y + O(lam^2), F_(j+r) = (r/(j+r)) y Psi_j + O(lam^2). The slack is the Frobenius norm of the entry errors. QED
+[N] `e32.py`: 16 data and 7942 random integer polynomials with (Ljr): the true 4 x 4 compression is a contraction (largest norm 1.0000000000000033), the four error bounds hold, the nominal matrix obeys the slack.
+
+### 16.3 Why irregular nodes are weak at the house radius [P for the mechanism]
+Psi_(j+r) is about X_r = e R^(j+r) - kap_(j+r) s_(j+r). To make it small one needs s_(j+r) of size d/(2L) > d, far above any cap; so |X_r| >= R^(j+r) - K cap, about 0.6 to 0.8. The Schur room S (1 - Psi_j^2/S^2) is that large only if |Psi_j| <= about 0.3 S, and that needs s_j far above its cap. Hence an irregular node dies at index j + r unless the head is large, for every r and every tau. (In terms of M the same nodes are the hardest ones of WEDGE-TRADEOFF: first node 1.3515. The two methods are complementary here.)
+
+### 16.4 Thresholds [N] (`e31.py`; caps extended to radius 1.30 by `e33.py`)
+Unknowns: c_1 = +-1, e in +-{1,2,3}, real s_j/d and s_(j+r)/d within the certified single caps, y, y' with y^2 + y'^2 <= lam^2. Grid: 101 x 7 x 3 points, G = B and B^0.94.
+
+| tau | 0.056 | 0.10 | 0.145 | 0.19 | 0.235 | 0.265 | 0.288 |
+|---|---|---|---|---|---|---|---|
+| irregular branch dead for lam <= (rho = 1/3) | 0.206 | 0.197 | 0.188 | 0.188 | 0.169 | 0.169 | 0.150 |
+| same, rho = 1/2 and 2/3 | 0.206 | 0.197 | 0.188 | 0.178 | 0.159 | 0.159 | 0.150 |
+| regular Boyd branch (section 15), for comparison | 0.237 | 0.219 | 0.187 | 0.156 | 0.119 | 0.081 | 0.037 |
+
+So under (Ljr): **an irregular branch needs an off-lattice symmetric part of size lam > 0.15 to 0.2, for every r and every tau up to 0.288.** For tau above 0.19 the irregular branches are harder to realise than the Boyd branch; they are not the bottleneck. The threshold is nearly independent of rho, as the exact condition is.
+Certified caps added (`e33_certs.json`): lam = 0.469, 0.512, 0.548, 0.604, 0.664, 0.727 at radius 1.17, 1.19, 1.21, 1.24, 1.27, 1.30. Without them (trivial cap beyond radius 1.151) the thresholds at tau >= 0.235 collapse: the cap on s_(j+r) is what kills.
+
+### 16.5 The Dold residue in the perturbed tree: no gain [N + P for the reason]
+Dold at j: s_j = -sum_{e | j, e < j} mu(j/e) s_e mod j, and all these e are in the head. With D = 2^omega(j) - 1 terms and |s_e| <= |l_e| d/(2L): s_j lies within sqrt(D) lam d/(2L) of a multiple of j. Likewise s_(2j) - s_j mod 2j and s_(j+r) mod (j + r) (their other divisors are below j).
+- Regular tree (`e27c.py`, omega = 1): thresholds unchanged (0.2375, 0.219, 0.1875, 0.156, 0.119, 0.081 at tau = 0.056 .. 0.265; 0.044 against 0.037 at 0.288, grid noise).
+- Reason: the surviving branch is Boyd's, where c_j s_j/j is near the integer 1 anyway; and the residue radius sqrt(D) lam/(2 L tau) exceeds 1/2 already at lam = 0.42 tau, below the thresholds for tau < 0.3.
+- Irregular tree with omega = 1: first row (tau = 0.056) unchanged at 0.206; the rest of the run was not finished when this was written (output in `e31b.txt`); it can only raise the thresholds of 16.4.
+So the residue matters only for very small heads (the gap heads of 12.2, the lattice trees of 14), not at the thresholds of the perturbed trees.
+
+### 16.6 Where the strip stands
+Under the hypotheses "first two asymmetric coefficients at j and 2j" (L2j) or "at j and j + r" (Ljr), which together cover every f whose second asymmetric coefficient is at an index <= 2j: a counterexample with d/18 < j needs lam > min(lam_0(tau), 0.15). Not covered: second asymmetric coefficient beyond 2j (then f = 1 + c_1 z^j mod z^(2j+1), which IS (L2j) with c_2 = 0: covered) - so the only hypothesis left is on the SIZE of the symmetric part. **The strip is reduced to heads (symmetric part below 2j) of l^2 size above 0.04 (tau = 0.288) to 0.21 (tau = 1/18)** [N, grids, float; irregular runs with c_1 = +-1, |e| <= 3 only].
+The energy still allows such heads (15.3). What would close it: the constant of H2 / P2 (observed 0.28 and 0.11 of the proved ones), or a bound for the head energy that improves with tau.
+
+### 16.7 Ideas, labels
+I42. Two-generator compression at the house radius: **proved**; exact for sparse jets.
+I43. Lemma P-irr: **proved**; thresholds **looks good (numbers)**.
+I44. Second level of an irregular branch (next coefficient on the lattice of j and r, larger strip as in `strip2d.py`): not needed at these thresholds. **sounds good, low priority.**
+I45. The first-order term y X_1 in Psi_(j+r) is the only place where a single head coefficient acts at first order. It is an integer multiple of kap_r: quantised. **sounds good, not used.**
+
+### 16.8 Dead
+D28. Dold residue in the perturbed trees (16.5).
+D29. Irregular nodes as an obstruction at the house radius: they are weaker than the Boyd branch for tau > 0.19.
+
+### 16.9 Unexplained constants
+3.54 = sqrt(2 + 2 + 1 + (1 + 2 * 0.87)^2) (Frobenius count of the entry errors, |X_1| <= 0.87). Thresholds: numerical.
+
+---------------------------------------------------------------------------------------------------
+
+## 17. TENTH PASS (12 Dec): a head-energy bound that improves with tau — NOT found; what the head is, and why the energy cannot do it
+
+Asked: bound the l^2 size lam of the symmetric part below 2j by something that improves with tau, so that it falls under the thresholds of 15.3 / 16.4 (0.24 at tau = 1/18 down to 0.04 at 0.288). Result: negative. The energy identity, flatness and the caps stop at Poisson size; the needed bound is far below it for tau > 0.1. Recorded: what the head is exactly, the accounting, two partial ideas, and the statement that remains. One AI session, unrefereed, floating point.
+
+### 17.1 What the head is [P]
+With lam_i = log(R/|a_i|) >= 0 (depth below the house, sum = L) and phi_i the angle (WEDGE-LENSES 9.2), for m < j:
+  l_m = kap_m s_m = (2/m) sum_i sinh(m lam_i) cos(m phi_i) = l_m^in + l_m^out.
+Outside roots have lam_a <= L/d and total depth eps := (1 - t) L - x. A counterexample has x >= log 1.349716 (WEDGE-TRADEOFF Theorem F), so eps <= (1 - t) L_B - 0.29995: 0.098 at t = 0.056, 0.037 at 0.2, 0.016 at 0.25, 0 at 0.289. The inside roots carry depth x + t L, about 0.4, on k atoms.
+So the outside part of the head improves with tau (flatness), and **the head of a counterexample is, up to eps, the angular Fourier transform of the depth-weighted inside roots.** In the flat limit Psi is G times a Blaschke product of degree k: all the data sit in the k inside roots. This is the statement of WEDGE-LENSES 10.4 and 15 again, reached from the energy side.
+[N] `e34.py`, the 77 wedge polynomials of the data with j >= 2: 68 have an empty head. The 9 others have lam between 0.09 and 0.27, up to 3.9 times the threshold lam_0(tau), with G about 2.0 to 2.08 and flatness 0.71 to 0.77 (a counterexample needs at least 0.95). So heads above the threshold exist for real polynomials; only G < B (through flatness) can exclude them. No bound in terms of d, j alone is true.
+
+### 17.2 The accounting, and the Poisson barrier [P for the identities, N for the numbers]
+Budget: sum_K sigma_K^2/K <= 2 d x <= 2 d (1 - t) L. Forced spending above the window (Lemma T of WEDGE-LENSES): D d. What the thresholds need for the off-lattice part of the window [1, 2j] (sigma part only, ignoring O): budget <= (lam_0/K_2)^2 d/(2 tau), K_2 = sinh(2 tau L)/tau.
+
+| tau | 0.056 | 0.10 | 0.145 | 0.19 | 0.235 | 0.265 | 0.288 |
+|---|---|---|---|---|---|---|---|
+| 2x at most | 0.796 | 0.759 | 0.721 | 0.683 | 0.645 | 0.620 | 0.601 |
+| D (Lemma T, N = 4d) | 0.303 | 0.274 | 0.251 | 0.235 | 0.225 | 0.223 | 0.224 |
+| needed budget (units of d) | 0.704 | 0.336 | 0.169 | 0.089 | 0.042 | 0.017 | 0.003 |
+
+Poisson-size fluctuations of the root angles (sigma_K^2 about d times a constant for K below d) cost about 2x - D = 0.4 to 0.5 in the window. The need drops below that at tau = 0.1 and is 100 times smaller at 0.288. **No argument that only bounds the energy can reach the thresholds for tau > 0.1**: one would need the roots to be far more regular than Poisson (sigma_K^2 <= eps d on K < 2j with eps = 0.09, 0.04, 0.003 at tau = 0.19, 0.235, 0.288).
+With the actual tools (Lemma T with its denominator 1 - 8 tau/N', Lemma C for O) the bound is lam <= 0.27 (tau = 0.056) .. 1.36 (0.288), as in 15.3.
+
+### 17.3 Partial idea 1: the forced lattice term [P for the term, N: no gain]
+A counterexample has c_j s_j >= d (T(tau) - G lam^2/K_1) (Lemma P2 and the Schur bound), and sigma_j = s_j - O_j with |O_j| <= j om_1 (Lemma C). So sigma_j^2/j, which is part of the window energy but not of the head, is at least d (T - G lam^2/K_1 - tau om_1)^2/tau: 0.35 d at tau = 0.056 for a small head. Subtracting it would give lam <= 0.11 at tau = 0.056 and 0.21 at 0.10 (below the thresholds) IF the head were already known to be small.
+[N] `e35.py`: solved self-consistently (the forced term depends on lam), the largest admissible lam is unchanged: 0.272, 0.440, 0.626, 0.832, 1.062, 1.362 at tau = 0.056 .. 0.288. A large head removes the requirement on s_j, hence the forced term. **Dead as a closing argument; alive as a dichotomy: either lam < about 0.11-0.2 or lam > about 0.27 at small tau** (two fixed points), which is not enough.
+
+### 17.4 Partial idea 2: universal optimality [S; the theorem is quoted from memory, not checked]
+For d points on one circle of radius e^(-L/d) the energy sum sigma_K^2/K is least for the regular d-gon (Cohn-Kumar universal optimality on the circle; the kernel -log|1 - rho^2 e^(i theta)| is completely monotone in the squared chord), with value -d log(1 - e^(-2L)), and the proof gives a deficit form: sum_K h_K |S_K|^2 <= E - E_min with h_K >= 0 the coefficients of the interpolating auxiliary function. At L = L_B: -log(1 - e^(-2 L_B)) = 2 log theta exactly (theta^(-2) = 1 - theta^(-3)), which is 2x for Boyd's family. So for equal radii the budget left for the low frequencies would be 2x - 2 log theta <= 2 L_B (1/3 - t): it vanishes linearly at t = 1/3.
+But the reflected inside roots are not on that circle. [N] Boyd's family: total energy 0.5328 d (not 0.5624 d), of which 0.108 d sits at K = k (the lattice term) and 0.425 d above 2k; nothing off the lattice. A two-radius version of the optimality statement is what would be needed; I do not have it. **sounds good, not proved, and even the optimistic budget 2 L_B (1/3 - t) = 0.07 at t = 0.25 is above the need 0.02.**
+
+### 17.5 Why the error terms are not really the energy [P]
+F_1 of Lemma P2 is, to second order, -(1/2) sum_{m<j} l_m l_(j-m) = -(1/2) [z^j] l(z)^2: a convolution, not a norm. It reaches lam^2/2 only for heads with l_(j-m) = +-l_m (coherent with frequency j: lattice heads). For an incoherent head it is of size lam^2/sqrt(j). Observed on 5621 polynomials: |F_1| <= 0.28 G lam_h^2, |F_2| <= 0.11 G (1 + |X_1|) lam^2 (15.2). So the right quantity is the j-coherence of the head, [z^j] l^2 and [z^(2j)] l^2, not its energy; the coherent part is a lattice head (handled exactly by the trees of 14), the rest contributes at a lower order. I have no proof that splits a head this way: the third-order terms are of size G lam^3 and are not small at lam = 0.3 to 0.5.
+
+### 17.6 The statement that remains, in one line
+For a non-reciprocal unit with G < theta^(3/2), first asymmetric index j > d/18 and k < 0.289 d inside roots:
+  sum over m < 2j, m != j, of ( (2/m) sum_{b inside} sinh(m lam_b) cos(m phi_b) )^2 < lam_0(tau)^2 - (outside part, at most about 4 L eps),
+i.e. the depth-weighted inside roots are equidistributed in angle up to frequency 2j, except at j. Equality-type case: Boyd's family (regular k-gon, zero). This is the same open statement as WEDGE-LENSES 10.4 / 14.4 / 15.5 and as the "flatness" of WEDGE-TRADEOFF 14.2: the three routes meet at the angular regularity of the k inside roots.
+
+### 17.7 Irregular tree with the Dold residue (16.5): finished rows
+omega = 1: 0.206, 0.197, 0.188 at tau = 0.056, 0.10, 0.145, identical to the run without the residue. I stopped the run there (about 5 minutes per tau). No gain expected or seen.
+
+### 17.8 Ideas, labels
+I46. Forced lattice term in the energy budget: **proved as an inequality, no gain** (17.3).
+I47. Two-radius universal optimality with deficit: **sounds good**, not proved, insufficient alone (17.4).
+I48. j-coherence instead of energy (17.5): **sounds good**; needs control of the third-order terms.
+I49. Use Theorem R (exact flatness is impossible in the wedge) quantitatively: the relation a conj(a) = R^2 holds only for roots of exactly maximal modulus and is not stable; a near-flat counterexample need not have many such roots. **dead as stated.**
+
+### 17.9 Dead
+D30. Head energy from the energy identity alone, for tau > 0.1 (Poisson barrier, 17.2).
+D31. Bounding the outside part of the head by flatness with a Bessel inequality: the cross term with the root-count fluctuations is again of Poisson size (about 0.57 sqrt(tau)); it helps only for t within 0.004 of 0.289.
+D32. Self-consistent use of the forced lattice term (17.3).
+
+### 17.10 Unexplained constants
+0.5328, 0.108, 0.425: energy of Boyd's family per degree (numerical, k = 4, 8, 16 give the same values; not identified in closed form). 3.9: largest observed ratio lam/lam_0 in the data.
+
+---------------------------------------------------------------------------------------------------
+
+## 18. ELEVENTH PASS (12 Dec): the coherence idea. Closes the regular branch at second order for tau <= 0.16; does NOT close: the remainder needs the sup of the head symbol. PAUSED here.
+
+Asked: treat the error terms of the perturbed tree as convolutions and bound them by the coherence of the head with frequency j instead of its energy; pause if it does not close. One AI session, unrefereed, floating point.
+
+### 18.1 Exact form: the head enters through two numbers [P]
+Under (L2j) of 15.1, with l(z) = sum_{m<2j, m != j} l_m z^m:
+  Psi_j = X_1 + C_1,   Psi_(2j) = X_2 + X_1^2/2 + X_1 C_1 + C_2,   C_1 := [z^j] exp(-l),   C_2 := [z^(2j)] exp(-l).
+(F_1 = -C_1 and F_2 = -C_2 - X_1 C_1/2 in Lemma P2.) So the perturbed tree is a statement about a region of the (C_1, C_2) plane.
+[N] `e37.py`: exact to 3e-13 on 42 data and 2447 random polynomials with (L2j) and a non-empty head.
+[N] `e36.py`, where the tree comes alive (least |C| on the axes; the branch is always Boyd's (c_1, c_2) = (-1, 0) or its mirror):
+
+| tau | 0.056 | 0.10 | 0.145 | 0.19 | 0.235 | 0.265 | 0.288 |
+|---|---|---|---|---|---|---|---|
+| C_1 >= (with c_1 = -1, C_2 = 0) | 0.123 | 0.104 | 0.078 | 0.055 | 0.031 | 0.016 | 0.004 |
+| C_1 <= - (with c_1 = +1, C_2 = 0) | 0.129 | 0.111 | 0.098 | 0.086 | 0.076 | 0.068 | 0.065 |
+| C_2 <= - (C_1 = 0) | none below 0.5 | none | none | 0.240 | 0.143 | 0.066 | 0.014 |
+
+A counterexample needs c_1 C_1 < 0: a SIGN condition on the head, besides a size. (This is why only the c_j = -1 lattice heads survived in 13.3.)
+
+### 18.2 Second order: integer autoconvolutions, and a sharper bound [P]
+C_1 = (1/2)(l*l)_j - (1/6)(l*l*l)_j + ..., and (l*l)_j = sum_{a+b=j} kap_a kap_b s_a s_b: to leading order (2L/d)^2 times the integer (s*s)_j = sum_{a+b=j} s_a s_b. Identity: (s*s)_j = [w^j](w^2 P*''/P*) + (j - 1) s_j (from (P'/P)^2 = P''/P - (P'/P)'); equivalently sum_i (2i - j)^2 p_i u_(j-i) = 4 (s*s)_j with 1/P* = sum u_n w^n.
+Weighted Cauchy-Schwarz with the weights of the energy identity (sqrt(a b) <= j/2):
+  |(s*s)_j| <= (j/2) sum_{m<j} s_m^2/m,   so   |(l*l)_j| <= kap_j^2 (j/2) sum_{m<j} s_m^2/m,   and the same at 2j.
+Against Lemma P2 (|C_1| <= G lam_h^2 <= G kap^2 j sum s_m^2/m) this is a factor 4G = 6 better: 1/2 from the exact coefficient, 1/2 from the weights, G from not using the sup of Psi. [N] sharp: ratio 1.000 on lattice heads.
+
+### 18.3 Result at second order [N] (`e38.py`)
+b_1, b_2 := the bounds of 18.2 for |C_1|, |C_2| with the energy from Lemma T and Lemma C (d -> infinity form, L = L_B, worst x and t). mu := largest factor such that the box |C_1| <= mu b_1, |C_2| <= mu b_2 is dead in the tree.
+
+| tau | 0.056 | 0.07 | 0.085 | 0.10 | 0.115 | 0.13 | 0.145 | 0.16 | 0.175 | 0.19 | 0.22 | 0.25 | 0.288 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| b_1 | 0.007 | 0.010 | 0.012 | 0.016 | 0.020 | 0.024 | 0.028 | 0.033 | 0.039 | 0.044 | 0.057 | 0.072 | 0.093 |
+| b_2 | 0.019 | 0.027 | 0.037 | 0.049 | 0.063 | 0.079 | 0.098 | 0.120 | 0.145 | 0.174 | 0.242 | 0.327 | 0.465 |
+| mu | 7.97 | 7.12 | 5.03 | 3.62 | 2.66 | 1.97 | 1.47 | 1.09 | 0.81 | 0.59 | 0.31 | 0.12 | 0.00 |
+
+**To second order in the head, the regular branch is closed for tau <= 0.16 (j <= d/6.25), with no hypothesis on the size of the head.** For comparison: sections 15-16 needed lam below 0.18 to 0.24 there, which the energy does not give.
+
+### 18.4 Why it does not close: the remainder [P for the lemma]
+Lemma (remainder). If |l(e^(i phi))| <= s on the circle, then |[z^n] l^q| <= ||l||_2^2 s^(q-2), hence
+  |C_1 - (1/2)(l*l)_j| <= lam_h^2 psi(s),   |C_2 - (1/2)(l*l)_(2j)| <= lam^2 psi(s),   psi(s) = (e^s - 1 - s - s^2/2)/s^2.
+Since lam_h^2 <= 4 b_1 and lam^2 <= 4 b_2 (same energy), the tree stays dead when psi(s) <= (mu - 1)/4:
+
+| tau | 0.056 | 0.10 | 0.13 | 0.145 | 0.16 |
+|---|---|---|---|---|---|
+| allowed sup of the head symbol, s | 3.4 | 2.1 | 1.07 | 0.60 | 0.12 |
+
+[N] `e37.py`: on the 2447 random cases the remainder is at most 0.41 of this bound; sup |l_h| has median 0.72 and maximum 3.06 (at large G).
+What is missing is therefore a bound for the SUP of the head symbol l = sum l_m z^m on the circle, i.e. of the order-j partial Fourier sum of the depth measure: no cluster of depth at scale 1/j, no inside root much deeper than 1/j. This is the "rho_max" of WEDGE-LENSES 9.3 and their depth statement 14.4 / 15.5 once more. The l^2 norm is under control (Lemma C); the sup is not: the energy allows sum_{m<j} |l_m| up to about 0.53 tau sqrt(d).
+Conditional statements obtained [N]:
+ (a) Under (L2j), if the head symbol is bounded by s(tau) (table), there is no counterexample with tau <= 0.16.
+ (b) Unconditional in the head for bounded degree, from sum |l_m| <= 0.53 tau sqrt(d): tau <= 0.056 and d <= 13000; tau <= 0.10 and d <= 1500; tau <= 0.13 and d <= 240; tau <= 0.145 and d <= 60. (Asymptotic constants used at finite d: indicative only.)
+At index j alone the exact version of this is WEDGE-LENSES' zero form: X_1 = -(2/j) sum_i sinh(j lam_i) e^(i j phi_i) depends on depths and angles only, and their Theorem D1 with my cap requirement |X_1| >= e^u - K cap says: for tau < 0.148 a counterexample has an inside root deeper than a threshold of order 1/j. Same wall, stated without the head.
+
+### 18.5 What the data say about coherence [N]
+`e37.py`: among the random (L2j) cases with j >= 8 the median of |(l*l)_j| / lam_h^2 is 0 and the 90th percentile is 1: a head is either incoherent with j or a lattice head. The 42 data cases are all fully coherent (stretch-like). So in practice the coherent part is a lattice head (trees of section 14) and the rest contributes nothing at second order; but I have no theorem that splits a head this way.
+
+### 18.6 State of the strip at the pause
+- Proved on paper (unrefereed): H2, P2, P-irr, Lemma C, split lemma, the exact (C_1, C_2) form, the weighted bound 18.2, the remainder lemma.
+- On floating-point grids: caps and certificates (12, 16.4), lattice trees n <= 5 (14), perturbed trees (15, 16), second-order closure up to tau = 0.16 (18.3).
+- Open, in one line: a bound for the sup of the order-2j partial Fourier sum of the depth measure (equivalently: no inside root, or cluster of inside roots, deeper than about 1/j), for tau <= 0.16; and for tau > 0.16 the second-order terms themselves, where even mu < 1.
+- Not done at all: exact arithmetic, grid gaps, the exceptions P | Q(x^j), finite-d forms of the asymptotic constants.
+
+### 18.7 Ideas, labels
+I50. (C_1, C_2) form and the sign condition c_1 C_1 < 0: **proved**.
+I51. Weighted autoconvolution bound: **proved**; second-order closure to tau = 0.16 **looks good (numbers)**.
+I52. Remainder through the sup of the head symbol: **proved as a conditional lemma**; the sup bound itself is the open statement.
+I53. Use the SIGN of (s*s)_j: a counterexample on the Boyd branch needs (s*s)_j > 0 of size 0.35 d^2 (tau = 0.056) to 0.01 d^2 (0.288) when C_2 = 0. A palindromic-type condition on the head power sums; not exploited. **sounds good.**
+I54. For tau > 0.16: the bound b_2 for C_2 is what fails first (it carries the window 2j). A cap-type bound for (s*s)_(2j) (it is a trace-like integer, see the identity in 18.2) instead of the energy. **sounds good, not tried.**
+
+### 18.8 Dead
+D33. Third-order terms from the l^2 norm alone: the worst case is lam^3 sqrt(j) (all coefficients coherent at one angle), unbounded in d.
+D34. L^4 (additive energy) in place of the sup: sum_n (l*l)_n^2 is of order d under the energy bound; no better.
+
+### 18.9 Unexplained constants
+mu(tau) and s(tau): numerical. 0.53 = K_1 sqrt(1.3 * 0.6)/sqrt 2 (hand estimate of sum |l_m| / (tau sqrt d)).

@@ -1,0 +1,1 @@
+Why are the open gaps exactly k = 4, degrees 32 to 43, and k = 5, degrees 32 to 74? Because we have two tools, and the gaps are simply the stretch between where each one stops.

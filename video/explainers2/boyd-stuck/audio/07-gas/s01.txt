@@ -1,0 +1,1 @@
+This line asked, does the worst case of the certificate LP break some arithmetic property of real integer polynomials? If so, imposing that property would lower the bound.

@@ -1,0 +1,12 @@
+n 5 k 5 d 60 xf 1.00 cyclotomic LP 0.99542 g 0.99179
+family sizes: {'R': 1276, 'B': 76, 'T': 1686, 'S': 10}
+  it 0 best R: reduced cost 0.14945  [2, 0, 0, 0, 0, 3, 0, 0, 0, 0, 2]
+  it 0 best B: reduced cost 0.04976  [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0]
+  it 0 best T: reduced cost 0.04976  [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0]
+  it 0 best S: reduced cost -0.06307  [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0]
+  LP 0.98455 (gain 1.092%) g 0.98962  #keys 2 active [((1, 0, 0, 0, 0, 1, 0, 0), np.float64(0.1953))]
+  it 1 best R: reduced cost 0.15193  [2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  it 1 best B: reduced cost 0.05525  [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0]
+  it 1 best T: reduced cost 0.03001  [1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  it 1 best S: reduced cost 0.10539  [1, 1, 0, -1, -1, -1, -1, -1, 0, 1, 1]
+  no family member has negative reduced cost

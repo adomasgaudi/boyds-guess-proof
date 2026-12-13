@@ -1,0 +1,1 @@
+The old certificate knew almost nothing about the four inside roots, only that their depths are positive and add up to x, the log of the Mahler measure. In the worst case, they sit right against the unit circle, under the peaks of the certificate's weight function.
