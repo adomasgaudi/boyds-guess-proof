@@ -1,6 +1,6 @@
 import Boyd.Reciprocal.Row
 import Boyd.LargeDegree.Row
-import Boyd.KFour.Compact.Row
+import Boyd.KFour.Regen.Row
 
 set_option autoImplicit false
 namespace BoydClean
@@ -25,8 +25,8 @@ theorem boydExtended {P : ℤ[X]} (hm : P.Monic) (hi : Irreducible P) (h0 : P.co
   · exact row_large_degree hp hr hd
   simp only [hr, hu, hs, hd, not_true_eq_false, false_or] at range
   rcases range with hk | ⟨hk, hd⟩
-  · exact Compact.boyd_index_le_four h ((index_bound h).1.trans hk)
-  · exact Fifteen.row hp hr (by omega) (by omega)
+  · exact Regen.boyd_index_le_four h ((index_bound h).1.trans hk)
+  · exact LowTrace.Regen.row hp hr (by omega) (by omega)
 
 end BoydClean
 

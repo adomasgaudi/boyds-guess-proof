@@ -4,13 +4,15 @@ Partial result. See the exact statement of [BoydClean.boydExtended](Boyd.lean).
 
 ## Verification level
 
-We checked the entry point and expanded statement in Lean with cached imports under the original module paths. Some cached proof objects predate removal of three unused declarations. Reversing the path and import changes restores the checked Lean sources byte for byte. We have not rebuilt the renamed project from source.
+We ran the local checks under the original module paths with cached imports. Some cached proof objects predate removal of three unused declarations. Reversing the path and import changes restores the checked sources byte for byte. We have not rebuilt the renamed project from source.
+
+Floating-point search suggests certificates that Lean’s kernel checks with exact integer arithmetic. Generation can fail on a different platform.
 
 | Check | Result |
 | --- | --- |
 | Q1 · Axioms | Lean reported only the three axioms below. |
-| Q2 · Definitions | The local check expanded the root count, reversal test and house. Independent review remains open. |
-| Q3 · Statement | Lean accepted the expanded statement and the [previous theorem’s exact type](https://github.com/adomasgaudi/boyds-guess-proof/blob/77d113bff581ad86c61fadaaff550e0101d62d30/Boyd.lean). No structural comparison was run for this version. |
+| Q2 · Definitions | The local comparison checked the definitions referenced by a separately written statement and 26 primitives. Independent review remains open. |
+| Q3 · Statement | A local adapter applied [the public theorem](Boyd.lean) to the frozen question. `Lake.Check.compareAt` matched the result. No sandboxed `lake comparator --paranoid` pass has been established. |
 | Q4 · Clean isolated build | Unverified |
 | Q5 · Independent kernel replay | Unverified |
 
