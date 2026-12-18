@@ -1,0 +1,57 @@
+=== RegionsAudit/Control/change.diff 1-10 ===
+--- Ready.lean (reciprocal excerpt)
++++ Restricted.lean (reciprocal excerpt)
+@@ -47,6 +47,7 @@
+     (hm : P.Monic) (hi : Irreducible P) (h0 : P.coeff 0 ≠ 0)
+     (hnc : ∀ z ∈ P.aroots ℂ, ∀ n : ℕ, 0 < n → z ^ n ≠ 1)
+     (hr : reciprocalUpToSign P)
++    (hd : 4 ≤ P.natDegree)
+     (θ : ℝ) (hθ : 1 < θ) (hc : θ ^ 3 = θ + 1) :
+     θ ^ (3 / 2 : ℝ) ≤ house P ^ P.natDegree := by
+   have hP := admissible hm hi h0 hnc
+
+=== RegionsAudit/Control/Restricted.lean 46-55 ===
+theorem reciprocal (P : Polynomial ℤ)
+    (hm : P.Monic) (hi : Irreducible P) (h0 : P.coeff 0 ≠ 0)
+    (hnc : ∀ z ∈ P.aroots ℂ, ∀ n : ℕ, 0 < n → z ^ n ≠ 1)
+    (hr : reciprocalUpToSign P)
+    (hd : 4 ≤ P.natDegree)
+    (θ : ℝ) (hθ : 1 < θ) (hc : θ ^ 3 = θ + 1) :
+    θ ^ (3 / 2 : ℝ) ≤ house P ^ P.natDegree := by
+  have hP := admissible hm hi h0 hnc
+  apply bound hP hc
+  exact BoydClean.Reciprocal.reciprocal P hP hr
+
+=== RegionsAudit/Control/proof.log 36-47 ===
+reciprocal : ∀ (P : Polynomial ℤ),
+  P.Monic →
+    Irreducible P →
+      P.coeff 0 ≠ 0 →
+        (∀ z ∈ P.aroots ℂ, ∀ (n : ℕ), 0 < n → z ^ n ≠ 1) →
+          reciprocalUpToSign P →
+            4 ≤ P.natDegree → ∀ (θ : ℝ), 1 < θ → θ ^ 3 = θ + 1 → θ ^ (3 / 2) ≤ house P ^ P.natDegree
+'BoydClean.Reciprocal.reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegionsAudit.reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-18T13:15:11.486288+00:00 exit 0
+4bd9f2b3f6ffca1c6c768f2fd855682823c626018f810cae26e1bb9920e81b6f  RegionsAudit\Control\lib\RegionsAudit\Control\Restricted.olean (54040 bytes)
+2026-12-18T13:15:11.488281+00:00 verified inputs
+
+=== RegionsAudit/Control/compare.log 8-14 ===
+5c067dd05f677ff75462dd72030c1db7fc53b11af2acb9eca0ea5fafb6425f6e  RegionsAudit\Run\Inspect.lean
+2e5cf0b5ff19282d1bc2026da4ed0e6695dbff64c4bed464b593e580c058a06e  RegionsAudit\Run\challenge.ndjson
+ec662c40c890b4885fd82b4066d1aa7885eb0af6ea15f132c14300fab74969f5  RegionsAudit\Control\restricted.ndjson
+49f8f87fe7b8e630625b7b4379ffc73e04c0726b3e10b80ea6322086a0eab0b1  RegionsAudit\Question\comparator.json
+ba1be58af2e9995b74e56f34de6cdcebd73fa96fccd93210816ac1d20d61d64a  RegionsAudit\Question\Challenge.lean
+bdc4bb46ed5af553e21cbfa7ba1365a7b5b3c550bbc63888d6c50cfd0e3ff260  RegionsAudit\Control\Restricted.lean
+91c134331454f7ccc2d2c797fa6fe996127c11b0312eae879bcc516c52cdc8a3  RegionsAudit\Ready.lean
+
+=== RegionsAudit/Control/compare.log 20-28 ===
+Challenge 19113 constants, solution 71480
+RegionsAudit.reciprocal directly uses BoydClean.Reciprocal.reciprocal
+Uses propext via eq_true
+Uses Quot.sound via funext
+Uses Classical.choice via Classical.indefiniteDescription
+checkAxioms accepted all bridges and direct theorems with #[propext, Classical.choice, Quot.sound]
+uncaught exception: Challenge and solution theorem statement do not match: 'RegionsAudit.reciprocal'
+2026-12-18T13:17:31.483588+00:00 exit 1
+2026-12-18T13:17:31.759114+00:00 verified inputs, expected rejection of restricted statement

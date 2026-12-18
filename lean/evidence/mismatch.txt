@@ -1,0 +1,44 @@
+=== RegionsAudit/Run/Ready-first.lean.txt 42-50 ===
+theorem reciprocal (P : Polynomial ℤ)
+    (hm : P.Monic) (hi : Irreducible P) (h0 : P.coeff 0 ≠ 0)
+    (hnc : ∀ z ∈ P.aroots ℂ, ∀ n : ℕ, 0 < n → z ^ n ≠ 1)
+    (hr : reciprocalUpToSign P)
+    (θ : ℝ) (hθ : 1 < θ) (hc : θ ^ 3 = θ + 1) :
+    θ ^ (3 / 2 : ℝ) ≤ house P ^ P.natDegree := by
+  have hP := admissible hm hi h0 hnc
+  apply bound hP hc
+  exact BoydClean.Reciprocal.reciprocal P hP hr
+
+=== RegionsAudit/Run/mismatch.log 8-11 ===
+5c067dd05f677ff75462dd72030c1db7fc53b11af2acb9eca0ea5fafb6425f6e  RegionsAudit\Run\Inspect.lean
+2e5cf0b5ff19282d1bc2026da4ed0e6695dbff64c4bed464b593e580c058a06e  RegionsAudit\Run\challenge.ndjson
+dd7e31139cca10c725a20fd516871a50aeda0680a2e3b02ef9bd3cfc6fa67f8e  RegionsAudit\Run\initial.ndjson
+49f8f87fe7b8e630625b7b4379ffc73e04c0726b3e10b80ea6322086a0eab0b1  RegionsAudit\Question\comparator.json
+
+=== RegionsAudit/Run/mismatch.log 17-31 ===
+Challenge 19113 constants, solution 76630
+RegionsAudit.reciprocal directly uses BoydClean.Reciprocal.reciprocal
+RegionsAudit.nonreciprocal_k1 directly uses BoydClean.boyd_k_one
+RegionsAudit.nonreciprocal_k2 directly uses BoydClean.boyd_k_two
+RegionsAudit.nonreciprocal_k4 directly uses BoydClean.row_large_degree
+RegionsAudit.nonreciprocal_k5 directly uses BoydClean.row_large_degree
+RegionsAudit.nonreciprocal_k6plus directly uses BoydClean.row_large_degree
+RegionsAudit.nonreciprocal_boundary directly uses BoydClean.smythRow
+RegionsAudit.nonreciprocal_dense directly uses BoydClean.smythRow
+Uses propext via eq_true
+Uses Quot.sound via funext
+Uses Classical.choice via Classical.indefiniteDescription
+checkAxioms accepted all bridges and direct theorems with #[propext, Classical.choice, Quot.sound]
+uncaught exception: Challenge and solution theorem statement do not match: 'RegionsAudit.reciprocal'
+2026-12-18T12:40:13.279217+00:00 exit 1
+
+=== RegionsAudit/Run/diff.log 1-4 ===
+2222121010100 instIsDomain['0'] ("IsDomain.of_isSimpleRing['0']", 'Complex[]')
+2222121010101 Complex[] Complex.commRing[]
+22221210101100 Field.toSemifield['0'] DivisionRing.isSimpleRing['0']
+2222121010111 Complex.instField[] (("Field.toDivisionRing['0']", 'Complex[]'), 'Complex.instField[]')
+
+=== RegionsAudit/PROOF-REVIEW.md 62-64 ===
+[First comparison 17–31](Run/mismatch.log#L17-L31) found all eight direct links and accepted the axiom lists. At 12:40:13.279 UTC, it exited 1 on a type mismatch for `RegionsAudit.reciprocal`. That adapter failed Q2 and Q3. The other seven received no structural verdict. This does not invalidate the proof of the local theorem. The [diagnostic](Run/diff.log) shows different implicit witnesses for `IsDomain ℂ` used in `aroots`, through the semifield and simple-ring instances. The archived mismatch log has SHA-256 `8f785f9bd86649cd4718f49a571d2a6bdca6e354e8f4c758ceae74e707a35e0e`.
+
+The revised [Ready.lean](Ready.lean) and [Solution.lean](Solution.lean) add only a four-line block including `attribute [local instance 2000] instIsDomain`. Removing that block from each byte stream in memory recovered the two original source hashes. The selection is local to the adapters and changes how the implicit instance is chosen. It introduces no theorem, assumption or replacement definition. Original line references after each namespace move forward four lines. The question, configuration and inspector hashes remain unchanged. I accept these source revisions subject to a fresh export comparison.

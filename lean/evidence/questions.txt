@@ -1,0 +1,130 @@
+=== RegionsAudit/Question/Challenge.lean 1-22 ===
+import Mathlib.Algebra.Polynomial.Reverse
+import Mathlib.Algebra.Polynomial.Roots
+import Mathlib.Analysis.Complex.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+
+namespace RegionsAudit
+
+noncomputable def interior (P : Polynomial ℤ) : ℕ :=
+  ((P.aroots ℂ).filter (fun z => ‖z‖ < 1)).card
+
+noncomputable def house (P : Polynomial ℤ) : ℝ :=
+  sSup {r : ℝ | ∃ z ∈ P.aroots ℂ, ‖z‖ = r}
+
+def reciprocalUpToSign (P : Polynomial ℤ) : Prop :=
+  P.reverse = P ∨ P.reverse = -P
+
+theorem reciprocal (P : Polynomial ℤ)
+    (hm : P.Monic) (hi : Irreducible P) (h0 : P.coeff 0 ≠ 0)
+    (hnc : ∀ z ∈ P.aroots ℂ, ∀ n : ℕ, 0 < n → z ^ n ≠ 1)
+    (hr : reciprocalUpToSign P)
+    (θ : ℝ) (hθ : 1 < θ) (hc : θ ^ 3 = θ + 1) :
+    θ ^ (3 / 2 : ℝ) ≤ house P ^ P.natDegree := by
+
+=== RegionsAudit/Question/Challenge.lean 25-31 ===
+theorem nonreciprocal_k1 (P : Polynomial ℤ)
+    (hm : P.Monic) (hi : Irreducible P) (h0 : P.coeff 0 ≠ 0)
+    (hnc : ∀ z ∈ P.aroots ℂ, ∀ n : ℕ, 0 < n → z ^ n ≠ 1)
+    (hr : ¬ reciprocalUpToSign P)
+    (hk : interior P = 1)
+    (θ : ℝ) (hθ : 1 < θ) (hc : θ ^ 3 = θ + 1) :
+    θ ^ (3 / 2 : ℝ) ≤ house P ^ P.natDegree := by
+
+=== RegionsAudit/Question/Challenge.lean 34-40 ===
+theorem nonreciprocal_k2 (P : Polynomial ℤ)
+    (hm : P.Monic) (hi : Irreducible P) (h0 : P.coeff 0 ≠ 0)
+    (hnc : ∀ z ∈ P.aroots ℂ, ∀ n : ℕ, 0 < n → z ^ n ≠ 1)
+    (hr : ¬ reciprocalUpToSign P)
+    (hk : interior P = 2)
+    (θ : ℝ) (hθ : 1 < θ) (hc : θ ^ 3 = θ + 1) :
+    θ ^ (3 / 2 : ℝ) ≤ house P ^ P.natDegree := by
+
+=== RegionsAudit/Question/Challenge.lean 43-49 ===
+theorem nonreciprocal_k3 (P : Polynomial ℤ)
+    (hm : P.Monic) (hi : Irreducible P) (h0 : P.coeff 0 ≠ 0)
+    (hnc : ∀ z ∈ P.aroots ℂ, ∀ n : ℕ, 0 < n → z ^ n ≠ 1)
+    (hr : ¬ reciprocalUpToSign P)
+    (hk : interior P = 3)
+    (θ : ℝ) (hθ : 1 < θ) (hc : θ ^ 3 = θ + 1) :
+    θ ^ (3 / 2 : ℝ) ≤ house P ^ P.natDegree := by
+
+=== RegionsAudit/Question/Challenge.lean 52-58 ===
+theorem nonreciprocal_k4 (P : Polynomial ℤ)
+    (hm : P.Monic) (hi : Irreducible P) (h0 : P.coeff 0 ≠ 0)
+    (hnc : ∀ z ∈ P.aroots ℂ, ∀ n : ℕ, 0 < n → z ^ n ≠ 1)
+    (hr : ¬ reciprocalUpToSign P)
+    (hk : interior P = 4) (hd : 124 ≤ P.natDegree)
+    (θ : ℝ) (hθ : 1 < θ) (hc : θ ^ 3 = θ + 1) :
+    θ ^ (3 / 2 : ℝ) ≤ house P ^ P.natDegree := by
+
+=== RegionsAudit/Question/Challenge.lean 61-67 ===
+theorem nonreciprocal_k5 (P : Polynomial ℤ)
+    (hm : P.Monic) (hi : Irreducible P) (h0 : P.coeff 0 ≠ 0)
+    (hnc : ∀ z ∈ P.aroots ℂ, ∀ n : ℕ, 0 < n → z ^ n ≠ 1)
+    (hr : ¬ reciprocalUpToSign P)
+    (hk : interior P = 5) (hd : 155 ≤ P.natDegree)
+    (θ : ℝ) (hθ : 1 < θ) (hc : θ ^ 3 = θ + 1) :
+    θ ^ (3 / 2 : ℝ) ≤ house P ^ P.natDegree := by
+
+=== RegionsAudit/Question/Challenge.lean 70-77 ===
+theorem nonreciprocal_k6plus (P : Polynomial ℤ)
+    (hm : P.Monic) (hi : Irreducible P) (h0 : P.coeff 0 ≠ 0)
+    (hnc : ∀ z ∈ P.aroots ℂ, ∀ n : ℕ, 0 < n → z ^ n ≠ 1)
+    (hr : ¬ reciprocalUpToSign P)
+    (hk : 6 ≤ interior P)
+    (hlt : 3 * interior P < P.natDegree) (hd : 31 * interior P ≤ P.natDegree)
+    (θ : ℝ) (hθ : 1 < θ) (hc : θ ^ 3 = θ + 1) :
+    θ ^ (3 / 2 : ℝ) ≤ house P ^ P.natDegree := by
+
+=== RegionsAudit/Question/Challenge.lean 80-86 ===
+theorem nonreciprocal_boundary (P : Polynomial ℤ)
+    (hm : P.Monic) (hi : Irreducible P) (h0 : P.coeff 0 ≠ 0)
+    (hnc : ∀ z ∈ P.aroots ℂ, ∀ n : ℕ, 0 < n → z ^ n ≠ 1)
+    (hr : ¬ reciprocalUpToSign P)
+    (heq : 3 * interior P = P.natDegree)
+    (θ : ℝ) (hθ : 1 < θ) (hc : θ ^ 3 = θ + 1) :
+    θ ^ (3 / 2 : ℝ) ≤ house P ^ P.natDegree := by
+
+=== RegionsAudit/Question/Challenge.lean 89-95 ===
+theorem nonreciprocal_dense (P : Polynomial ℤ)
+    (hm : P.Monic) (hi : Irreducible P) (h0 : P.coeff 0 ≠ 0)
+    (hnc : ∀ z ∈ P.aroots ℂ, ∀ n : ℕ, 0 < n → z ^ n ≠ 1)
+    (hr : ¬ reciprocalUpToSign P)
+    (hle : P.natDegree ≤ 3 * interior P)
+    (θ : ℝ) (hθ : 1 < θ) (hc : θ ^ 3 = θ + 1) :
+    θ ^ (3 / 2 : ℝ) ≤ house P ^ P.natDegree := by
+
+=== RegionsAudit/Question/Challenge.lean 98-104 ===
+theorem nonreciprocal_sparse_small (P : Polynomial ℤ)
+    (hm : P.Monic) (hi : Irreducible P) (h0 : P.coeff 0 ≠ 0)
+    (hnc : ∀ z ∈ P.aroots ℂ, ∀ n : ℕ, 0 < n → z ^ n ≠ 1)
+    (hr : ¬ reciprocalUpToSign P)
+    (hlt : 3 * interior P < P.natDegree) (hk : interior P ≤ 3)
+    (θ : ℝ) (hθ : 1 < θ) (hc : θ ^ 3 = θ + 1) :
+    θ ^ (3 / 2 : ℝ) ≤ house P ^ P.natDegree := by
+
+=== RegionsAudit/Question/Supplement.lean 1-23 ===
+import Mathlib.Algebra.Polynomial.Reverse
+import Mathlib.Algebra.Polynomial.Roots
+import Mathlib.Analysis.Complex.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+
+namespace RegionsAudit
+
+noncomputable def interior (P : Polynomial ℤ) : ℕ :=
+  ((P.aroots ℂ).filter (fun z => ‖z‖ < 1)).card
+
+noncomputable def house (P : Polynomial ℤ) : ℝ :=
+  sSup {r : ℝ | ∃ z ∈ P.aroots ℂ, ‖z‖ = r}
+
+def reciprocalUpToSign (P : Polynomial ℤ) : Prop :=
+  P.reverse = P ∨ P.reverse = -P
+
+theorem nonreciprocal_k4_13_31 (P : Polynomial ℤ)
+    (hm : P.Monic) (hi : Irreducible P) (h0 : P.coeff 0 ≠ 0)
+    (hnc : ∀ z ∈ P.aroots ℂ, ∀ n : ℕ, 0 < n → z ^ n ≠ 1)
+    (hr : ¬ reciprocalUpToSign P)
+    (hk : interior P = 4) (hlo : 13 ≤ P.natDegree) (hhi : P.natDegree ≤ 31)
+    (θ : ℝ) (hθ : 1 < θ) (hc : θ ^ 3 = θ + 1) :
+    θ ^ (3 / 2 : ℝ) ≤ house P ^ P.natDegree := by

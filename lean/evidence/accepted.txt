@@ -1,0 +1,56 @@
+=== RegionsAudit/Run/compare-full.log 8-11 ===
+5c067dd05f677ff75462dd72030c1db7fc53b11af2acb9eca0ea5fafb6425f6e  RegionsAudit\Run\Inspect.lean
+2e5cf0b5ff19282d1bc2026da4ed0e6695dbff64c4bed464b593e580c058a06e  RegionsAudit\Run\challenge.ndjson
+a3d50d080e6db9826e3b5572932ff46caab6050d710586b417182a6a3dad1794  RegionsAudit\Run\full.ndjson
+49f8f87fe7b8e630625b7b4379ffc73e04c0726b3e10b80ea6322086a0eab0b1  RegionsAudit\Question\comparator.json
+
+=== RegionsAudit/Run/compare-full.log 17-47 ===
+Challenge 19113 constants, solution 77038
+RegionsAudit.reciprocal directly uses BoydClean.Reciprocal.reciprocal
+RegionsAudit.nonreciprocal_k1 directly uses BoydClean.boyd_k_one
+RegionsAudit.nonreciprocal_k2 directly uses BoydClean.boyd_k_two
+RegionsAudit.nonreciprocal_k3 directly uses BoydClean.boyd_k_three
+RegionsAudit.nonreciprocal_k4 directly uses BoydClean.row_large_degree
+RegionsAudit.nonreciprocal_k5 directly uses BoydClean.row_large_degree
+RegionsAudit.nonreciprocal_k6plus directly uses BoydClean.row_large_degree
+RegionsAudit.nonreciprocal_boundary directly uses BoydClean.smythRow
+RegionsAudit.nonreciprocal_dense directly uses BoydClean.smythRow
+RegionsAudit.nonreciprocal_sparse_small directly uses BoydClean.row_large_degree
+RegionsAudit.nonreciprocal_sparse_small directly uses BoydClean.boyd_k_one
+RegionsAudit.nonreciprocal_sparse_small directly uses BoydClean.boyd_k_two
+RegionsAudit.nonreciprocal_sparse_small directly uses BoydClean.boyd_k_three
+Uses propext via eq_true
+Uses Quot.sound via funext
+Uses Classical.choice via Classical.indefiniteDescription
+checkAxioms accepted all bridges and direct theorems with #[propext, Classical.choice, Quot.sound]
+compareAt matched 10 theorems, referenced constants and 26 primitives
+PASS RegionsAudit.reciprocal
+PASS RegionsAudit.nonreciprocal_k1
+PASS RegionsAudit.nonreciprocal_k2
+PASS RegionsAudit.nonreciprocal_k3
+PASS RegionsAudit.nonreciprocal_k4
+PASS RegionsAudit.nonreciprocal_k5
+PASS RegionsAudit.nonreciprocal_k6plus
+PASS RegionsAudit.nonreciprocal_boundary
+PASS RegionsAudit.nonreciprocal_dense
+PASS RegionsAudit.nonreciprocal_sparse_small
+2026-12-18T13:04:01.708169+00:00 exit 0
+2026-12-18T13:04:01.995896+00:00 verified inputs
+
+=== RegionsAudit/Run/compare-small4.log 8-11 ===
+5c067dd05f677ff75462dd72030c1db7fc53b11af2acb9eca0ea5fafb6425f6e  RegionsAudit\Run\Inspect.lean
+a264ee862ed5f6aac7b8798cb0d2516ec14c98f0f2901080b8192910438a5f7a  RegionsAudit\Run\supplement-challenge.ndjson
+67586f0ccf4941107a54e56a7a2cc7a8a2b80608526b1592d087676fff93f9ce  RegionsAudit\Run\small4-proof.ndjson
+e7ab8fa2490cd344ecfd0d2a32327ca45eff521bcb9baf383f9ab9179e851cb9  RegionsAudit\Question\supplement.json
+
+=== RegionsAudit/Run/compare-small4.log 18-27 ===
+Challenge 19108 constants, solution 55665
+RegionsAudit.nonreciprocal_k4_13_31 directly uses BoydClean.boyd_k_four_small
+Uses propext via eq_true
+Uses Quot.sound via funext
+Uses Classical.choice via Classical.indefiniteDescription
+checkAxioms accepted all bridges and direct theorems with #[propext, Classical.choice, Quot.sound]
+compareAt matched 1 theorems, referenced constants and 26 primitives
+PASS RegionsAudit.nonreciprocal_k4_13_31
+2026-12-18T13:14:51.204542+00:00 exit 0
+2026-12-18T13:14:51.446737+00:00 verified inputs

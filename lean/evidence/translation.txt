@@ -1,0 +1,161 @@
+=== ReciprocalAudit/Target.lean 1-6 ===
+import GodelMonodromy.BoydClean.Statement
+
+open Polynomial
+
+def ReciprocalAudit.Target : Prop :=
+  ∀ P : ℤ[X], BoydClean.Admissible P → BoydClean.Reciprocal P → BoydClean.BoydIneq BoydClean.plastic P
+
+=== ReciprocalAudit/Translation.lean 1-119 ===
+import ReciprocalAudit.Target
+import GodelMonodromy.BoydClean.Basic.UnitCircle
+import GodelMonodromy.BoydClean.Rows.Reciprocal.RootOfUnity
+
+/-! Equivalence of formulations only. No theorem giving the reciprocal bound is used. -/
+namespace ReciprocalAudit
+
+open Polynomial
+
+/-- The maximum modulus over the complex zeros, expressed without multiplicities. -/
+noncomputable def rootHouse (P : ℤ[X]) : ℝ :=
+  sSup ((fun z : ℂ => ‖z‖) '' {z : ℂ | aeval z P = 0})
+
+/-- One inverse pair of conjugates suffices. No restriction on the number of small roots. -/
+def HouseQuestion : Prop :=
+  ∀ P : ℤ[X], P.Monic → Irreducible P → P.coeff 0 ≠ 0 →
+    (∀ z : ℂ, aeval z P = 0 → ∀ n : ℕ, 0 < n → z ^ n ≠ 1) →
+    (∃ z : ℂ, aeval z P = 0 ∧ aeval z⁻¹ P = 0) →
+    ∀ θ : ℝ, θ ^ 3 = θ + 1 → θ ^ ((3 : ℝ) / 2) ≤ rootHouse P ^ P.natDegree
+
+/-- The same question for an individual nonzero algebraic integer and its conjugates. -/
+def AlgebraicIntegerQuestion : Prop :=
+  ∀ α : ℂ, IsIntegral ℤ α → α ≠ 0 → (∀ n : ℕ, 0 < n → α ^ n ≠ 1) →
+    aeval α⁻¹ (minpoly ℤ α) = 0 →
+    ∀ θ : ℝ, θ ^ 3 = θ + 1 →
+      θ ^ ((3 : ℝ) / 2) ≤ rootHouse (minpoly ℤ α) ^ (minpoly ℤ α).natDegree
+
+open BoydClean
+
+variable {P : ℤ[X]} {z : ℂ}
+
+theorem rootHouse_eq (hm : P.Monic) : rootHouse P = house P := by
+  have he : {w : ℂ | aeval w P = 0} = {w : ℂ | w ∈ rts P} := by
+    ext w
+    exact (mem_rts_iff hm).symm
+  rw [rootHouse, he, house]
+
+theorem rootHouse_attained (ha : Admissible P) :
+    ∃ w : ℂ, aeval w P = 0 ∧ ‖w‖ = rootHouse P := by
+  obtain ⟨w, hw, he⟩ := exists_root_norm_eq_house ha
+  exact ⟨w, (mem_rts_iff ha.monic).mp hw, he.trans (rootHouse_eq ha.monic).symm⟩
+
+theorem bound_iff (ha : Admissible P) {θ : ℝ} (hθ : θ ^ 3 = θ + 1) :
+    BoydIneq plastic P ↔ θ ^ ((3 : ℝ) / 2) ≤ rootHouse P ^ P.natDegree := by
+  rw [eq_plastic hθ, rootHouse_eq ha.monic, boydIneq_iff_house ha]
+
+theorem reciprocal_iff_inverse (ha : Admissible P) (hz : aeval z P = 0) :
+    Reciprocal P ↔ aeval z⁻¹ P = 0 := by
+  have hz0 := root_ne_zero ha.coeff0 ((mem_rts_iff ha.monic).mpr hz)
+  have he := aeval_reverse_eq_pow_mul_aeval_inv P hz0
+  constructor
+  · intro hr
+    have hrz : aeval z P.reverse = 0 := by
+      rcases hr with h | h
+      · rw [h, hz]
+      · rw [h, map_neg, hz, neg_zero]
+    rw [he] at hrz
+    exact (mul_eq_zero.mp hrz).resolve_left (pow_ne_zero _ hz0)
+  · intro hinv
+    apply reciprocal_of_common_root ha hz
+    rw [he, hinv, mul_zero]
+
+theorem reciprocal_iff_pair (ha : Admissible P) :
+    Reciprocal P ↔ ∃ w : ℂ, aeval w P = 0 ∧ aeval w⁻¹ P = 0 := by
+  constructor
+  · intro hr
+    obtain ⟨w, hw, -⟩ := rootHouse_attained ha
+    exact ⟨w, hw, (reciprocal_iff_inverse ha hw).mp hr⟩
+  · rintro ⟨w, hw, hi⟩
+    exact (reciprocal_iff_inverse ha hw).mpr hi
+
+theorem noncyclotomic_of_root (hz : aeval z P = 0)
+    (hn : ∀ n : ℕ, 0 < n → z ^ n ≠ 1) : ∀ n : ℕ, P ≠ cyclotomic n ℤ := by
+  intro n h
+  rw [h] at hz
+  rcases Nat.eq_zero_or_pos n with rfl | hp
+  · simp at hz
+  · rw [aeval_def, eval₂_eq_eval_map, map_cyclotomic, ← IsRoot.def,
+      isRoot_cyclotomic_iff_charZero hp] at hz
+    exact hn n hp hz.pow_eq_one
+
+theorem target_iff_house : Target ↔ HouseQuestion := by
+  constructor
+  · intro ht P hm hi hc hn hp θ hθ
+    obtain ⟨z, hz, hinv⟩ := hp
+    have ha : Admissible P := ⟨hm, hi, hc, noncyclotomic_of_root hz (hn z hz)⟩
+    exact (bound_iff ha hθ).mp (ht P ha ((reciprocal_iff_inverse ha hz).mpr hinv))
+  · intro hh P ha hr
+    apply (bound_iff ha plastic_cube).mpr
+    exact hh P ha.monic ha.irred ha.coeff0 (fun _ hz _ hn => ha.root_pow_ne_one hz hn)
+      ((reciprocal_iff_pair ha).mp hr) plastic plastic_cube
+
+theorem minpoly_admissible (hi : IsIntegral ℤ z) (hz : z ≠ 0)
+    (hn : ∀ n : ℕ, 0 < n → z ^ n ≠ 1) : Admissible (minpoly ℤ z) := by
+  refine ⟨minpoly.monic hi, minpoly.irreducible hi, ?_,
+    noncyclotomic_of_root (minpoly.aeval ℤ z) hn⟩
+  intro hc
+  have hq : IsIntegral ℚ z := hi.tower_top
+  apply minpoly.coeff_zero_ne_zero hq hz
+  rw [minpoly.isIntegrallyClosed_eq_field_fractions' ℚ hi, coeff_map, hc, map_zero]
+
+theorem target_iff_algebraicInteger : Target ↔ AlgebraicIntegerQuestion := by
+  constructor
+  · intro ht α hi hz hn hinv θ hθ
+    have ha := minpoly_admissible hi hz hn
+    exact (bound_iff ha hθ).mp
+      (ht _ ha ((reciprocal_iff_inverse ha (minpoly.aeval ℤ α)).mpr hinv))
+  · intro h P ha hr
+    obtain ⟨α, hα, hinv⟩ := (reciprocal_iff_pair ha).mp hr
+    have hi : IsIntegral ℤ α := ⟨P, ha.monic, hα⟩
+    have he : P = minpoly ℤ α := by
+      apply map_injective (algebraMap ℤ ℚ) (algebraMap ℤ ℚ).injective_int
+      rw [ha.map_rat_eq_minpoly hα, minpoly.isIntegrallyClosed_eq_field_fractions' ℚ hi]
+    have hz := root_ne_zero ha.coeff0 ((mem_rts_iff ha.monic).mpr hα)
+    apply (bound_iff ha plastic_cube).mpr
+    rw [he] at hinv ⊢
+    exact h α hi hz (fun _ hn => ha.root_pow_ne_one hα hn) hinv plastic plastic_cube
+
+end ReciprocalAudit
+
+=== ReciprocalAudit/Translation-TranslationCheck-20261218-142746.log 39-69 ===
+ReciprocalAudit.target_iff_house : Target ↔ HouseQuestion
+ReciprocalAudit.target_iff_algebraicInteger : Target ↔ AlgebraicIntegerQuestion
+ReciprocalAudit.reciprocal_iff_inverse {P : ℤ[X]} {z : ℂ} (ha : BoydClean.Admissible P) (hz : (aeval z) P = 0) :
+  BoydClean.Reciprocal P ↔ (aeval z⁻¹) P = 0
+ReciprocalAudit.reciprocal_iff_pair {P : ℤ[X]} (ha : BoydClean.Admissible P) :
+  BoydClean.Reciprocal P ↔ ∃ w, (aeval w) P = 0 ∧ (aeval w⁻¹) P = 0
+ReciprocalAudit.rootHouse_attained {P : ℤ[X]} (ha : BoydClean.Admissible P) : ∃ w, (aeval w) P = 0 ∧ ‖w‖ = rootHouse P
+ReciprocalAudit.bound_iff {P : ℤ[X]} (ha : BoydClean.Admissible P) {θ : ℝ} (hθ : θ ^ 3 = θ + 1) :
+  BoydClean.BoydIneq BoydClean.plastic P ↔ θ ^ (3 / 2) ≤ rootHouse P ^ P.natDegree
+ReciprocalAudit.expanded_translation :
+  (∀ (P : ℤ[X]),
+      P.Monic →
+        Irreducible P →
+          P.coeff 0 ≠ 0 →
+            (∀ (n : ℕ), P ≠ cyclotomic n ℤ) →
+              P.reverse = P ∨ P.reverse = -P → ∃ z ∈ P.aroots ℂ, BoydClean.plastic ^ (3 / 2) ≤ ‖z‖ ^ P.natDegree) ↔
+    ∀ (P : ℤ[X]),
+      P.Monic →
+        Irreducible P →
+          P.coeff 0 ≠ 0 →
+            (∀ (z : ℂ), (aeval z) P = 0 → ∀ (n : ℕ), 0 < n → z ^ n ≠ 1) →
+              (∃ z, (aeval z) P = 0 ∧ (aeval z⁻¹) P = 0) →
+                ∀ (θ : ℝ), θ ^ 3 = θ + 1 → θ ^ (3 / 2) ≤ sSup ((fun z => ‖z‖) '' {z | (aeval z) P = 0}) ^ P.natDegree
+'ReciprocalAudit.expanded_translation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReciprocalAudit.target_iff_house' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReciprocalAudit.target_iff_algebraicInteger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReciprocalAudit.reciprocal_iff_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReciprocalAudit.reciprocal_iff_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReciprocalAudit.rootHouse_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReciprocalAudit.bound_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 2026-12-18T14:31:28.2841585+02:00

@@ -1,0 +1,49 @@
+=== RegionsAudit/Question/QUESTION.md 11-16 ===
+| 12:25:57 | [Challenge.lean](Challenge.lean) | `BA1BE58AF2E9995B74E56F34DE6CDCEBD73FA96FCCD93210816AC1D20D61D64A` |
+| 12:25:57 | [comparator.json](comparator.json) | `49F8F87FE7B8E630625B7B4379FFC73E04C0726B3E10B80EA6322086A0EAB0B1` |
+| 12:27:00 | [Supplement.lean](Supplement.lean) | `8825B166DC7B885C83C96F1FAF4FF6592F7518A330DE6BEB98DCF8E5B23459F0` |
+| 12:27:00 | [supplement.json](supplement.json) | `E7AB8FA2490CD344ECFD0D2A32327CA45EFF521BCB9BAF383F9AB9179E851CB9` |
+
+I wrote the questions from the supplied cases, mathlib and Lake sources and the opening of `boyds-guess-proof-slim/research/paper.typ` in the sibling workspace. The first 50 lines included the abstract and explanatory proof sketches as well as definitions. The coordinator supplied the proposed ranges and the runner described the bundle layout. I read Boyd directly after the primary freeze and before the supplement. I did not inspect any local Lean proof, prover statement, adapter, audit or solution source before either freeze or during this review. This establishes independence from the formal implementation within this session. It does not establish blind selection of the cases or independence from the project's mathematical exposition. I checked the names against the JSON lists and reviewed the hypotheses and conclusions from source. These times record the freezes and reviewer decision, not a proof replay.
+
+=== RegionsAudit/Question/QUESTION.md 38-41 ===
+* For d ≥ 1, Xᵈ − 2 is Eisenstein at 2 and all roots have modulus 2^(1/d). This gives k = 0 in `nonreciprocal_sparse_small`, including X − 2. There is no implicit positive lower bound on k.
+* For **every** 0 < k < d, take Xᵈ + 4Xᵏ + 2. Eisenstein at 2 gives irreducibility. On |z| = 1 the middle term has modulus 4 while |zᵈ + 2| ≤ 3. Rouché gives exactly k interior roots with multiplicity and strict dominance excludes boundary roots. In both families the absolute constant coefficient 2 rules out either reversal sign.
+* Even the unit case occurs at every sparse pair with k > 0. Take the minimal polynomial of a generator of the multiplicative group of the field with 2ᵈ elements over the binary field. Its degree is d because a proper subfield has smaller multiplicative group. Lift its coefficients to 0 and 1 and add 2(d+1)Xᵏ. Reduction modulo 2 still proves irreducibility, the constant is 1, and the kth term dominates the sum of all others on the circle. Since 2k ≠ d, the coefficient at d − k differs from that at k, excluding reciprocity.
+* X² − 3X + 1 gives a reciprocal example with discriminant 5 and roots on opposite sides of the circle. X⁴ − X³ − X² − X + 1 also tests boundary handling. Modulo 2 it is irreducible since its roots have order 5 and 2 has order 4 modulo 5. Dividing by X² gives y² − y − 3 for y = X + 1/X. One y lies in (−2,2), the other exceeds 2. Thus two roots are on the circle, one is inside and one is outside. Irreducibility and the exterior root preclude cyclotomicity.
+
+=== RegionsAudit/Question/QUESTION.md 43-56 ===
+All names below have prefix `RegionsAudit.`. Except for the first row they require nonreciprocity. Pairs are (k,d). The families above realize each listed pair.
+
+| Primary target | Domain | Examples |
+|---|---|---|
+| reciprocal | all admissible reciprocal P | (1,2), (1,4) |
+| nonreciprocal_k1 | k = 1, all degrees | (1,2), (1,3), (1,4) |
+| nonreciprocal_k2 | k = 2, all degrees | (2,5), (2,6), (2,7) |
+| nonreciprocal_k3 | k = 3, all degrees | (3,8), (3,9), (3,10) |
+| nonreciprocal_k4 | k = 4, d ≥ 124 | (4,124) |
+| nonreciprocal_k5 | k = 5, d ≥ 155 | (5,155) |
+| nonreciprocal_k6plus | k ≥ 6, 3k < d, d ≥ 31k | (6,186), (7,217) |
+| nonreciprocal_boundary | 3k = d | (1,3), (4,12) |
+| nonreciprocal_dense | 3k ≥ d | (1,3), (2,5) |
+| nonreciprocal_sparse_small | 3k < d, k ≤ 3 | (0,1), (3,10) |
+
+=== RegionsAudit/Question/QUESTION.md 58-60 ===
+| Supplementary target | Domain | Examples |
+|---|---|---|
+| nonreciprocal_k4_13_31 | k = 4, 13 ≤ d ≤ 31 | (4,13), (4,31) |
+
+=== RegionsAudit/PROOF-REVIEW.md 101-108 ===
+## All ten primary targets · 13:04:28.774 UTC
+
+I checked [the final comparison](Run/compare-full.log#L17-L47) against the reviewed inputs. It records all 13 direct proof links, accepts only the three permitted axioms and matches ten exported statements, referenced constants and 26 primitives. All ten named targets passed. The process exited 0 at 13:04:01.708 UTC and completed input verification at 13:04:01.995 UTC. The latter is the last required event for the two newly matched adapters.
+
+- [Solution 10–19](Solution.lean#L10-L19) uses `BoydClean.boyd_k_three` for k = 3. See comparison lines 21 and 39.
+- [Solution 21–35](Solution.lean#L21-L35) handles 3k < d and k ≤ 3. At k = 0 the bound d ≥ 31k is automatic. This branch uses `BoydClean.row_large_degree`. The remaining branches call the respective k = 1, 2 and 3 proofs. See comparison lines 27–30 and 45.
+
+The independent mathematical review and the proof-side review established what the two sides state. The exported comparison supplied the separate structural check. These local Q1–Q3 results cover only the ten listed statements. They confer no supplementary verdict, clean sandbox or second-kernel result.
+
+=== RegionsAudit/PROOF-REVIEW.md 132-134 ===
+## One supplementary target accepted · 13:15:05.323 UTC
+
+[Comparison 18–27](Run/compare-small4.log#L18-L27) links `RegionsAudit.nonreciprocal_k4_13_31` directly to `BoydClean.boyd_k_four_small`. The axiom check accepted the three permitted axioms. The structural check matched one statement, referenced constants and 26 primitives. The process exited 0 at 13:14:51.204 UTC and verified inputs at 13:14:51.446 UTC. This last event completes local Q2 and Q3 for k = 4, degrees 13 through 31 inclusive. It gives no verdict for the other four supplementary questions, the k = 4 parent, a clean sandbox or another kernel.

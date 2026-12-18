@@ -1,6 +1,10 @@
 # Boyd's guess: proved rows, checking code and certificates
 
-Boyd's guess (sharp Schinzel–Zassenhaus): for every monic irreducible non-cyclotomic P in Z[x] of degree d with house R, R^d ≥ θ^(3/2), where θ is the real root of x³ = x + 1. Equality: x^(3m) + x^(2m) − 1 and its images under x → −x.
+**[Current Lean theorem and proved ranges](lean/README.md) · [Verification evidence](lean/evidence/README.md)**
+
+The paper and search results below describe an earlier stage of the project. Some cases listed as open there have since been proved in Lean.
+
+Boyd's guess (sharp Schinzel–Zassenhaus): for every monic irreducible non-cyclotomic P in Z[x] of degree d with P(0) ≠ 0 and house R, R^d ≥ θ^(3/2), where θ is the real root of x³ = x + 1. Equality: x^(3m) + x^(2m) − 1 and its images under x → −x.
 
 **Boyd's guess is NOT proved.** This repository holds only the parts that are proved, the code that checks them and the certificates the code reads. Everything here was produced by AI sessions. No human mathematician has read it. "Refereed" means checked by a second, independent AI session.
 

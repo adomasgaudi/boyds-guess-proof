@@ -1,0 +1,109 @@
+=== RegionsAudit/Run/ready.log 8-8 ===
+91c134331454f7ccc2d2c797fa6fe996127c11b0312eae879bcc516c52cdc8a3  RegionsAudit\Ready.lean
+
+=== RegionsAudit/Run/ready.log 10-11 ===
+49f8f87fe7b8e630625b7b4379ffc73e04c0726b3e10b80ea6322086a0eab0b1  RegionsAudit\Question\comparator.json
+606bad59f6b1e11ef9fdc1aeb71f1d57645d6752b9234067e58ae915208925c8  GodelMonodromy\BoydClean\Reciprocal\Row.lean
+
+=== RegionsAudit/Run/ready.log 82-97 ===
+'BoydClean.Reciprocal.reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.boyd_k_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.boyd_k_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.row_large_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.smythRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegionsAudit.reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegionsAudit.nonreciprocal_k1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegionsAudit.nonreciprocal_k2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegionsAudit.nonreciprocal_k4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegionsAudit.nonreciprocal_k5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegionsAudit.nonreciprocal_k6plus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegionsAudit.nonreciprocal_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegionsAudit.nonreciprocal_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-18T12:43:54.586338+00:00 exit 0
+45aac6e5e69d63a13e36ed84fd8277fefddf1561f34a13f3f203790e31f909a3  RegionsAudit\Run\lib\RegionsAudit\Ready.olean (72968 bytes)
+2026-12-18T12:43:54.587250+00:00 verified inputs
+
+=== RegionsAudit/Run/solution.log 10-12 ===
+49f8f87fe7b8e630625b7b4379ffc73e04c0726b3e10b80ea6322086a0eab0b1  RegionsAudit\Question\comparator.json
+91c134331454f7ccc2d2c797fa6fe996127c11b0312eae879bcc516c52cdc8a3  RegionsAudit\Ready.lean
+45aac6e5e69d63a13e36ed84fd8277fefddf1561f34a13f3f203790e31f909a3  RegionsAudit\Run\lib\RegionsAudit\Ready.olean
+
+=== RegionsAudit/Run/solution.log 34-39 ===
+'BoydClean.boyd_k_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegionsAudit.nonreciprocal_k3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegionsAudit.nonreciprocal_sparse_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-18T12:56:43.946698+00:00 exit 0
+d4d9a0c9dfaf238322f46a31d98bd33b1098e24b5064fa2d155142b4d6a3db56  RegionsAudit\Run\lib\RegionsAudit\Solution.olean (94176 bytes)
+2026-12-18T12:56:43.946698+00:00 verified inputs
+
+=== RegionsAudit/Run/small4.log 10-12 ===
+e7ab8fa2490cd344ecfd0d2a32327ca45eff521bcb9baf383f9ab9179e851cb9  RegionsAudit\Question\supplement.json
+91c134331454f7ccc2d2c797fa6fe996127c11b0312eae879bcc516c52cdc8a3  RegionsAudit\Ready.lean
+45aac6e5e69d63a13e36ed84fd8277fefddf1561f34a13f3f203790e31f909a3  RegionsAudit\Run\lib\RegionsAudit\Ready.olean
+
+=== RegionsAudit/Run/small4.log 23-27 ===
+'BoydClean.boyd_k_four_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegionsAudit.nonreciprocal_k4_13_31' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-18T13:10:49.899910+00:00 exit 0
+dbf2ff725d29d6984388ec0b5965b48871517dc43c04b231dff2bc9f6e62a5a3  RegionsAudit\Run\lib\RegionsAudit\SupplementSolution.olean (25696 bytes)
+2026-12-18T13:10:49.908747+00:00 verified inputs
+
+=== RegionsAudit/Run/challenge.log 8-10 ===
+ba1be58af2e9995b74e56f34de6cdcebd73fa96fccd93210816ac1d20d61d64a  RegionsAudit\Question\Challenge.lean
+0439a1ac7468afdcddc94e90187d92043df407e4cfad7e84f4c133e1c3aecc79  RegionsAudit\Run\lib\RegionsAudit\Question\Challenge.olean
+49f8f87fe7b8e630625b7b4379ffc73e04c0726b3e10b80ea6322086a0eab0b1  RegionsAudit\Question\comparator.json
+
+=== RegionsAudit/Run/challenge.log 12-14 ===
+2026-12-18T12:32:15.320394+00:00 exit 0
+2e5cf0b5ff19282d1bc2026da4ed0e6695dbff64c4bed464b593e580c058a06e  RegionsAudit\Run\challenge.ndjson (82677584 bytes)
+2026-12-18T12:32:15.372731+00:00 verified inputs
+
+=== RegionsAudit/Run/full.log 8-10 ===
+43fec91417570def5940662cef6012bc09e5ec48124c2b9e92be3d0959065061  RegionsAudit\Solution.lean
+d4d9a0c9dfaf238322f46a31d98bd33b1098e24b5064fa2d155142b4d6a3db56  RegionsAudit\Run\lib\RegionsAudit\Solution.olean
+49f8f87fe7b8e630625b7b4379ffc73e04c0726b3e10b80ea6322086a0eab0b1  RegionsAudit\Question\comparator.json
+
+=== RegionsAudit/Run/full.log 12-14 ===
+2026-12-18T12:58:44.408661+00:00 exit 0
+a3d50d080e6db9826e3b5572932ff46caab6050d710586b417182a6a3dad1794  RegionsAudit\Run\full.ndjson (608946733 bytes)
+2026-12-18T12:58:45.159784+00:00 verified inputs
+
+=== RegionsAudit/Run/supplement-challenge.log 8-10 ===
+8825b166dc7b885c83c96f1faf4ff6592f7518a330de6beb98dcf8e5b23459f0  RegionsAudit\Question\Supplement.lean
+6e01f1ebcb8bf5ea2bc20ced7ff0502108424ee58a92d85ea24953d2935d71a8  RegionsAudit\Run\lib\RegionsAudit\Question\Supplement.olean
+e7ab8fa2490cd344ecfd0d2a32327ca45eff521bcb9baf383f9ab9179e851cb9  RegionsAudit\Question\supplement.json
+
+=== RegionsAudit/Run/supplement-challenge.log 12-14 ===
+2026-12-18T13:06:29.810506+00:00 exit 0
+a264ee862ed5f6aac7b8798cb0d2516ec14c98f0f2901080b8192910438a5f7a  RegionsAudit\Run\supplement-challenge.ndjson (82658334 bytes)
+2026-12-18T13:06:29.854192+00:00 verified inputs
+
+=== RegionsAudit/Run/small4-proof.log 8-10 ===
+58db31aa64cf0e5ae069671ecafafc309ad9e59806305b7e357b6d581956df75  RegionsAudit\SupplementSolution.lean
+dbf2ff725d29d6984388ec0b5965b48871517dc43c04b231dff2bc9f6e62a5a3  RegionsAudit\Run\lib\RegionsAudit\SupplementSolution.olean
+e7ab8fa2490cd344ecfd0d2a32327ca45eff521bcb9baf383f9ab9179e851cb9  RegionsAudit\Question\supplement.json
+
+=== RegionsAudit/Run/small4-proof.log 12-14 ===
+2026-12-18T13:13:10.219185+00:00 exit 0
+67586f0ccf4941107a54e56a7a2cc7a8a2b80608526b1592d087676fff93f9ce  RegionsAudit\Run\small4-proof.ndjson (400402827 bytes)
+2026-12-18T13:13:10.404694+00:00 verified inputs
+
+=== RegionsAudit/Run/initial-first.log 8-10 ===
+0889a1ac8413275a82ae2793ff058e7c391be88f3d0aa62a6808837c770401f9  RegionsAudit\Ready.lean
+f8bb494de9cf1d39ab541da0dcd7b6919f1e1ac5d35c03b173e519e890754dd7  RegionsAudit\Run\lib\RegionsAudit\Ready.olean
+49f8f87fe7b8e630625b7b4379ffc73e04c0726b3e10b80ea6322086a0eab0b1  RegionsAudit\Question\comparator.json
+
+=== RegionsAudit/Run/initial-first.log 12-14 ===
+2026-12-18T12:38:00.533098+00:00 exit 0
+dd7e31139cca10c725a20fd516871a50aeda0680a2e3b02ef9bd3cfc6fa67f8e  RegionsAudit\Run\initial.ndjson (592822193 bytes)
+2026-12-18T12:38:01.121685+00:00 verified inputs
+
+=== RegionsAudit/Control/restricted.log 8-10 ===
+bdc4bb46ed5af553e21cbfa7ba1365a7b5b3c550bbc63888d6c50cfd0e3ff260  RegionsAudit\Control\Restricted.lean
+4bd9f2b3f6ffca1c6c768f2fd855682823c626018f810cae26e1bb9920e81b6f  RegionsAudit\Control\lib\RegionsAudit\Control\Restricted.olean
+49f8f87fe7b8e630625b7b4379ffc73e04c0726b3e10b80ea6322086a0eab0b1  RegionsAudit\Question\comparator.json
+
+=== RegionsAudit/Control/restricted.log 12-14 ===
+2026-12-18T13:15:46.813131+00:00 exit 0
+ec662c40c890b4885fd82b4066d1aa7885eb0af6ea15f132c14300fab74969f5  RegionsAudit\Run\..\Control\restricted.ndjson (552718994 bytes)
+2026-12-18T13:15:47.084133+00:00 verified inputs

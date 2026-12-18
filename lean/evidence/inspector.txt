@@ -1,0 +1,83 @@
+=== RegionsAudit/Run/Inspect.lean 1-39 ===
+import Lake.Check.Axioms
+import Lake.Check.Compare
+import LeanExport.Parse
+
+open Lake.Check
+
+-- Each argument after the two exports is bridge:directTheorem[:directTheorem...].
+def main (args : List String) : IO Unit := do
+  let challengeFile :: proofFile :: specs := args | throw <| IO.userError "missing exports"
+  if specs.isEmpty then throw <| IO.userError "no targets"
+  let challenge ← LeanExport.parseStream <| .ofHandle (← IO.FS.Handle.mk challengeFile .read)
+  let solution ← LeanExport.parseStream <| .ofHandle (← IO.FS.Handle.mk proofFile .read)
+  IO.println s!"Challenge {challenge.constOrder.size} constants, solution {solution.constOrder.size}"
+  let legal := #[``propext, ``Classical.choice, ``Quot.sound]
+  let primitive := #[``Nat.add, ``Nat.sub, ``Nat.mul, ``Nat.pow, ``Nat.gcd, ``Nat.div,
+    ``Nat.mod, ``Nat.beq, ``Nat.ble, ``Nat.land, ``Nat.lor, ``Nat.xor, ``Nat.shiftLeft,
+    ``Nat.shiftRight, ``String.ofList, ``Char.ofNat, ``List, ``eagerReduce, ``Nat,
+    ``String, ``String.mk, ``Char, ``optParam, ``autoParam, ``semiOutParam, ``outParam]
+  let mut names := #[]
+  let mut proofs := #[]
+  for spec in specs do
+    let bridge :: deps := (spec.splitOn ":").map String.toName | throw <| IO.userError "empty spec"
+    if deps.isEmpty then throw <| IO.userError "no direct dependencies"
+    let some (.thmInfo th) := solution.constMap[bridge]? | throw <| IO.userError s!"missing {bridge}"
+    for dep in deps do
+      unless th.value.getUsedConstants.contains dep do
+        throw <| IO.userError s!"{bridge} does not reference {dep} directly"
+      IO.println s!"{bridge} directly uses {dep}"
+      proofs := proofs.push dep
+    names := names.push bridge
+  IO.ofExcept <| checkAxioms solution (names ++ proofs) #[] legal
+  for (ax, ref) in usedAxioms solution do
+    IO.println s!"Uses {ax} via {ref}"
+    unless legal.contains ax do throw <| IO.userError s!"unexpected axiom {ax}"
+  IO.println s!"checkAxioms accepted all bridges and direct theorems with {legal}"
+  -- No definition holes. The three question definitions are checked recursively.
+  IO.ofExcept <| compareAt challenge solution (names ++ legal) #[] primitive
+  IO.println s!"compareAt matched {names.size} theorems, referenced constants and {primitive.size} primitives"
+  for name in names do IO.println s!"PASS {name}"
+
+=== RegionsAudit/Question/comparator.json 1-22 ===
+{
+  "challenge_module": "RegionsAudit.Question.Challenge",
+  "solution_module": "RegionsAudit.Solution",
+  "theorem_names": [
+    "RegionsAudit.reciprocal",
+    "RegionsAudit.nonreciprocal_k1",
+    "RegionsAudit.nonreciprocal_k2",
+    "RegionsAudit.nonreciprocal_k3",
+    "RegionsAudit.nonreciprocal_k4",
+    "RegionsAudit.nonreciprocal_k5",
+    "RegionsAudit.nonreciprocal_k6plus",
+    "RegionsAudit.nonreciprocal_boundary",
+    "RegionsAudit.nonreciprocal_dense",
+    "RegionsAudit.nonreciprocal_sparse_small"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
+
+=== RegionsAudit/Question/supplement.json 1-17 ===
+{
+  "challenge_module": "RegionsAudit.Question.Supplement",
+  "solution_module": "RegionsAudit.SupplementSolution",
+  "theorem_names": [
+    "RegionsAudit.nonreciprocal_k4_13_31",
+    "RegionsAudit.nonreciprocal_k4_44_123",
+    "RegionsAudit.nonreciprocal_k5_16_31",
+    "RegionsAudit.nonreciprocal_k5_75_154",
+    "RegionsAudit.nonreciprocal_k6plus_to31"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

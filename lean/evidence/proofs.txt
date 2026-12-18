@@ -1,0 +1,224 @@
+=== RegionsAudit/Ready.lean 1-149 ===
+import Mathlib.Algebra.Polynomial.Reverse
+import Mathlib.Algebra.Polynomial.Roots
+import Mathlib.Analysis.Complex.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import GodelMonodromy.BoydClean.Reciprocal.Row
+import GodelMonodromy.BoydClean.KOne.Row
+import GodelMonodromy.BoydClean.KTwo.Row
+import GodelMonodromy.BoydClean.LargeDegree.Row
+import GodelMonodromy.BoydClean.SmythRow
+
+namespace RegionsAudit
+
+-- Match the question's Semifield route to IsDomain ℂ in Polynomial.aroots.
+-- The additional proof imports also make the simple-ring route available.
+attribute [local instance 2000] instIsDomain
+
+noncomputable def interior (P : Polynomial ℤ) : ℕ :=
+  ((P.aroots ℂ).filter (fun z => ‖z‖ < 1)).card
+
+noncomputable def house (P : Polynomial ℤ) : ℝ :=
+  sSup {r : ℝ | ∃ z ∈ P.aroots ℂ, ‖z‖ = r}
+
+def reciprocalUpToSign (P : Polynomial ℤ) : Prop :=
+  P.reverse = P ∨ P.reverse = -P
+
+theorem admissible {P : Polynomial ℤ}
+    (hm : P.Monic) (hi : Irreducible P) (h0 : P.coeff 0 ≠ 0)
+    (hnc : ∀ z ∈ P.aroots ℂ, ∀ n : ℕ, 0 < n → z ^ n ≠ 1) :
+    BoydClean.Admissible P := by
+  refine ⟨hm, hi, h0, ?_⟩
+  intro n he
+  rcases Nat.eq_zero_or_pos n with rfl | hn
+  · rw [Polynomial.cyclotomic_zero] at he
+    exact not_irreducible_one (he ▸ hi)
+  have hz := Complex.isPrimitiveRoot_exp n hn.ne'
+  refine hnc _ ?_ n hn hz.pow_eq_one
+  rw [he, Polynomial.aroots_def, Polynomial.map_cyclotomic]
+  exact (Polynomial.mem_roots (Polynomial.cyclotomic_ne_zero n ℂ)).mpr
+    (hz.isRoot_cyclotomic hn)
+
+theorem bound {P : Polynomial ℤ} {θ : ℝ} (hP : BoydClean.Admissible P)
+    (hc : θ ^ 3 = θ + 1) (proof : BoydClean.BoydIneq BoydClean.plastic P) :
+    θ ^ (3 / 2 : ℝ) ≤ house P ^ P.natDegree :=
+  (BoydClean.boydIneq_iff_house hP).mp ((BoydClean.boydIneq_iff_plastic hc P).mpr proof)
+
+theorem reciprocal (P : Polynomial ℤ)
+    (hm : P.Monic) (hi : Irreducible P) (h0 : P.coeff 0 ≠ 0)
+    (hnc : ∀ z ∈ P.aroots ℂ, ∀ n : ℕ, 0 < n → z ^ n ≠ 1)
+    (hr : reciprocalUpToSign P)
+    (θ : ℝ) (hθ : 1 < θ) (hc : θ ^ 3 = θ + 1) :
+    θ ^ (3 / 2 : ℝ) ≤ house P ^ P.natDegree := by
+  have hP := admissible hm hi h0 hnc
+  apply bound hP hc
+  exact BoydClean.Reciprocal.reciprocal P hP hr
+
+theorem nonreciprocal_k1 (P : Polynomial ℤ)
+    (hm : P.Monic) (hi : Irreducible P) (h0 : P.coeff 0 ≠ 0)
+    (hnc : ∀ z ∈ P.aroots ℂ, ∀ n : ℕ, 0 < n → z ^ n ≠ 1)
+    (hr : ¬ reciprocalUpToSign P)
+    (hk : interior P = 1)
+    (θ : ℝ) (hθ : 1 < θ) (hc : θ ^ 3 = θ + 1) :
+    θ ^ (3 / 2 : ℝ) ≤ house P ^ P.natDegree := by
+  have hP := admissible hm hi h0 hnc
+  apply bound hP hc
+  exact BoydClean.boyd_k_one hP hr hk
+
+theorem nonreciprocal_k2 (P : Polynomial ℤ)
+    (hm : P.Monic) (hi : Irreducible P) (h0 : P.coeff 0 ≠ 0)
+    (hnc : ∀ z ∈ P.aroots ℂ, ∀ n : ℕ, 0 < n → z ^ n ≠ 1)
+    (hr : ¬ reciprocalUpToSign P)
+    (hk : interior P = 2)
+    (θ : ℝ) (hθ : 1 < θ) (hc : θ ^ 3 = θ + 1) :
+    θ ^ (3 / 2 : ℝ) ≤ house P ^ P.natDegree := by
+  have hP := admissible hm hi h0 hnc
+  apply bound hP hc
+  exact BoydClean.boyd_k_two hP hr hk
+
+theorem nonreciprocal_k4 (P : Polynomial ℤ)
+    (hm : P.Monic) (hi : Irreducible P) (h0 : P.coeff 0 ≠ 0)
+    (hnc : ∀ z ∈ P.aroots ℂ, ∀ n : ℕ, 0 < n → z ^ n ≠ 1)
+    (hr : ¬ reciprocalUpToSign P)
+    (hk : interior P = 4) (hd : 124 ≤ P.natDegree)
+    (θ : ℝ) (hθ : 1 < θ) (hc : θ ^ 3 = θ + 1) :
+    θ ^ (3 / 2 : ℝ) ≤ house P ^ P.natDegree := by
+  have hP := admissible hm hi h0 hnc
+  apply bound hP hc
+  exact BoydClean.row_large_degree hP hr (by change 31 * interior P ≤ _; rw [hk]; exact hd)
+
+theorem nonreciprocal_k5 (P : Polynomial ℤ)
+    (hm : P.Monic) (hi : Irreducible P) (h0 : P.coeff 0 ≠ 0)
+    (hnc : ∀ z ∈ P.aroots ℂ, ∀ n : ℕ, 0 < n → z ^ n ≠ 1)
+    (hr : ¬ reciprocalUpToSign P)
+    (hk : interior P = 5) (hd : 155 ≤ P.natDegree)
+    (θ : ℝ) (hθ : 1 < θ) (hc : θ ^ 3 = θ + 1) :
+    θ ^ (3 / 2 : ℝ) ≤ house P ^ P.natDegree := by
+  have hP := admissible hm hi h0 hnc
+  apply bound hP hc
+  exact BoydClean.row_large_degree hP hr (by change 31 * interior P ≤ _; rw [hk]; exact hd)
+
+theorem nonreciprocal_k6plus (P : Polynomial ℤ)
+    (hm : P.Monic) (hi : Irreducible P) (h0 : P.coeff 0 ≠ 0)
+    (hnc : ∀ z ∈ P.aroots ℂ, ∀ n : ℕ, 0 < n → z ^ n ≠ 1)
+    (hr : ¬ reciprocalUpToSign P)
+    (hk : 6 ≤ interior P)
+    (hlt : 3 * interior P < P.natDegree) (hd : 31 * interior P ≤ P.natDegree)
+    (θ : ℝ) (hθ : 1 < θ) (hc : θ ^ 3 = θ + 1) :
+    θ ^ (3 / 2 : ℝ) ≤ house P ^ P.natDegree := by
+  have hP := admissible hm hi h0 hnc
+  apply bound hP hc
+  exact BoydClean.row_large_degree hP hr hd
+
+theorem nonreciprocal_boundary (P : Polynomial ℤ)
+    (hm : P.Monic) (hi : Irreducible P) (h0 : P.coeff 0 ≠ 0)
+    (hnc : ∀ z ∈ P.aroots ℂ, ∀ n : ℕ, 0 < n → z ^ n ≠ 1)
+    (hr : ¬ reciprocalUpToSign P)
+    (heq : 3 * interior P = P.natDegree)
+    (θ : ℝ) (hθ : 1 < θ) (hc : θ ^ 3 = θ + 1) :
+    θ ^ (3 / 2 : ℝ) ≤ house P ^ P.natDegree := by
+  have hP := admissible hm hi h0 hnc
+  apply bound hP hc
+  exact BoydClean.smythRow P hP hr heq.ge
+
+theorem nonreciprocal_dense (P : Polynomial ℤ)
+    (hm : P.Monic) (hi : Irreducible P) (h0 : P.coeff 0 ≠ 0)
+    (hnc : ∀ z ∈ P.aroots ℂ, ∀ n : ℕ, 0 < n → z ^ n ≠ 1)
+    (hr : ¬ reciprocalUpToSign P)
+    (hle : P.natDegree ≤ 3 * interior P)
+    (θ : ℝ) (hθ : 1 < θ) (hc : θ ^ 3 = θ + 1) :
+    θ ^ (3 / 2 : ℝ) ≤ house P ^ P.natDegree := by
+  have hP := admissible hm hi h0 hnc
+  apply bound hP hc
+  exact BoydClean.smythRow P hP hr hle
+
+#print axioms BoydClean.Reciprocal.reciprocal
+#print axioms BoydClean.boyd_k_one
+#print axioms BoydClean.boyd_k_two
+#print axioms BoydClean.row_large_degree
+#print axioms BoydClean.smythRow
+#print axioms reciprocal
+#print axioms nonreciprocal_k1
+#print axioms nonreciprocal_k2
+#print axioms nonreciprocal_k4
+#print axioms nonreciprocal_k5
+#print axioms nonreciprocal_k6plus
+#print axioms nonreciprocal_boundary
+#print axioms nonreciprocal_dense
+
+end RegionsAudit
+
+
+=== RegionsAudit/Solution.lean 1-42 ===
+import RegionsAudit.Ready
+import GodelMonodromy.BoydClean.KThree.Row
+
+namespace RegionsAudit
+
+-- Match the question's Semifield route to IsDomain ℂ in Polynomial.aroots.
+-- The additional proof imports also make the simple-ring route available.
+attribute [local instance 2000] instIsDomain
+
+theorem nonreciprocal_k3 (P : Polynomial ℤ)
+    (hm : P.Monic) (hi : Irreducible P) (h0 : P.coeff 0 ≠ 0)
+    (hnc : ∀ z ∈ P.aroots ℂ, ∀ n : ℕ, 0 < n → z ^ n ≠ 1)
+    (hr : ¬ reciprocalUpToSign P)
+    (hk : interior P = 3)
+    (θ : ℝ) (hθ : 1 < θ) (hc : θ ^ 3 = θ + 1) :
+    θ ^ (3 / 2 : ℝ) ≤ house P ^ P.natDegree := by
+  have hP := admissible hm hi h0 hnc
+  apply bound hP hc
+  exact BoydClean.boyd_k_three hP hr hk
+
+theorem nonreciprocal_sparse_small (P : Polynomial ℤ)
+    (hm : P.Monic) (hi : Irreducible P) (h0 : P.coeff 0 ≠ 0)
+    (hnc : ∀ z ∈ P.aroots ℂ, ∀ n : ℕ, 0 < n → z ^ n ≠ 1)
+    (hr : ¬ reciprocalUpToSign P)
+    (hlt : 3 * interior P < P.natDegree) (hk : interior P ≤ 3)
+    (θ : ℝ) (hθ : 1 < θ) (hc : θ ^ 3 = θ + 1) :
+    θ ^ (3 / 2 : ℝ) ≤ house P ^ P.natDegree := by
+  have hP := admissible hm hi h0 hnc
+  apply bound hP hc
+  have cases : interior P = 0 ∨ interior P = 1 ∨ interior P = 2 ∨ interior P = 3 := by omega
+  rcases cases with h | h | h | h
+  · exact BoydClean.row_large_degree hP hr (by change 31 * interior P ≤ _; rw [h]; simp)
+  · exact BoydClean.boyd_k_one hP hr h
+  · exact BoydClean.boyd_k_two hP hr h
+  · exact BoydClean.boyd_k_three hP hr h
+
+#print axioms BoydClean.boyd_k_three
+#print axioms nonreciprocal_k3
+#print axioms nonreciprocal_sparse_small
+
+end RegionsAudit
+
+
+=== RegionsAudit/SupplementSolution.lean 1-23 ===
+import RegionsAudit.Ready
+import GodelMonodromy.BoydClean.KFour.RowSmall
+
+namespace RegionsAudit
+
+attribute [local instance 2000] instIsDomain
+
+theorem nonreciprocal_k4_13_31 (P : Polynomial ℤ)
+    (hm : P.Monic) (hi : Irreducible P) (h0 : P.coeff 0 ≠ 0)
+    (hnc : ∀ z ∈ P.aroots ℂ, ∀ n : ℕ, 0 < n → z ^ n ≠ 1)
+    (hr : ¬ reciprocalUpToSign P)
+    (hk : interior P = 4) (hlo : 13 ≤ P.natDegree) (hhi : P.natDegree ≤ 31)
+    (θ : ℝ) (hθ : 1 < θ) (hc : θ ^ 3 = θ + 1) :
+    θ ^ (3 / 2 : ℝ) ≤ house P ^ P.natDegree := by
+  have hP := admissible hm hi h0 hnc
+  apply bound hP hc
+  exact BoydClean.boyd_k_four_small hP hr hk hlo hhi
+
+#print axioms BoydClean.boyd_k_four_small
+#print axioms nonreciprocal_k4_13_31
+
+end RegionsAudit
+
+
+=== GodelMonodromy/BoydClean/Reciprocal/Row.lean 26-28 ===
+/-- Boyd's reciprocal row, with the original quantifiers and plastic exponent. -/
+theorem reciprocal : ∀ P : ℤ[X], Admissible P → Reciprocal P → BoydIneq plastic P :=
+  reciprocal_of_boundary_data (@exists_boundary_data)
