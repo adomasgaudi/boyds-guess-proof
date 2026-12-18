@@ -5,7 +5,6 @@ import Boyd.Reciprocal.HalisteQuotient
 import Boyd.Reciprocal.GapsSymmetry
 import Boyd.Reciprocal.NeedleSystems
 import Boyd.Reciprocal.NeedleRadialOrder
-import Boyd.Reciprocal.AlternativePrimitive
 
 namespace BoydClean.Reciprocal
 open Polynomial Metric Real
@@ -50,23 +49,22 @@ private theorem chart_lower (m : PolarMap (slitDomain P) f)
   exact ⟨r, hr, hlo (mixed_transfer d hn hu m.diff m.bij m.fixed m.ne m.reflection hl
     (fun _ h => g.norm_eq_one h) hgi hr hcap), hc.le⟩
 
-theorem BoundaryData.contradiction (h : ReducedCase P) (m : PolarMap (slitDomain P) f)
-    (d : BoundaryData f h.admissible h.reciprocal) : False := by
-  have hP := h.admissible
-  have hr := h.reciprocal
+theorem BoundaryData.contradiction (hP : Admissible P) (hr : Reciprocal P)
+    (hne : P.comp (-X) ≠ P) (hsmall : (P.natDegree : ℝ) * log (house P) ≤ 0.423)
+    (m : PolarMap (slitDomain P) f) (d : BoundaryData f hP hr) : False := by
   obtain ⟨u, hu, hlu, heu⟩ := chart_lower m d.b.firstChart d.b.measures_nonneg.1
     (inner_compact hP) (inner_zero hP) (fun _ => BoydClean.Reciprocal.inner_inv hP) (inner_nonempty hP hr)
-    Set.subset_union_left (inner_inter_ball hP) (inner_lower hP hr h.not_even)
+    Set.subset_union_left (inner_inter_ball hP) (inner_lower hP hr hne)
     d.inner_inv d.inner
   have hd : (0 : ℝ) < P.natDegree := by exact_mod_cast hP.natDegree_pos
   have hc := mul_nonneg hd.le (Real.log_nonneg (one_le_house hP))
-  apply not_theoremTInequality (offCircleShare_pos hP).le (offCircleShare_le_one hP) hc h.small
+  apply not_theoremTInequality (offCircleShare_pos hP).le (offCircleShare_le_one hP) hc hsmall
   constructor
   · intro hs
     let a := d.b.secondChart hP hr hs
     obtain ⟨v, hv, hlv, hev⟩ := chart_lower m a d.b.measures_nonneg.2
       (outer_compact hP) (outer_zero hP) (fun _ => BoydClean.Reciprocal.outer_inv hP) (outer_nonempty hP hr)
-      Set.subset_union_left (outer_inter_ball hP) (outer_lower hP hr h.not_even)
+      Set.subset_union_left (outer_inter_ball hP) (outer_lower hP hr hne)
       (d.outer_inv hs) (d.outer hs)
     exact (d.b.toCutSystems hP hr d.b.firstChart.pos d.b.firstChart.count a.pos a.count
       hu hv d.mass (not_lt.mpr hlu) (not_lt.mpr hlv) heu hev).inequality hd id
@@ -79,15 +77,32 @@ theorem reciprocal_of_boundary_data
     (labels : ∀ {P : ℤ[X]} (hP : Admissible P) (hr : Reciprocal P)
       {f : ℂ → ℂ}, PolarMap (slitDomain P) f → Nonempty (BoundaryData f hP hr)) :
     ∀ P : ℤ[X], Admissible P → Reciprocal P → BoydIneq plastic P := by
-  intro P hP hr
-  by_contra hb
-  obtain ⟨Q, h, _⟩ := exists_reduced_counterexample hP hr hb
-  obtain ⟨f, hf, hbij, h0, hd, hp, hc⟩ := exists_slit_map Q
-  have m : PolarMap (slitDomain Q) f :=
-    ⟨isOpen_slitDomain Q, zero_mem_slitDomain Q, fun _ hz => hz.1,
-      slitDomain_star Q, fun _ hz => slitDomain_conj hz, hf, hbij, h0, hd, hp, hc⟩
-  obtain ⟨d⟩ := labels h.admissible h.reciprocal m
-  exact d.contradiction h m
+  suffices h : ∀ n : ℕ, ∀ P : ℤ[X], P.natDegree = n →
+      Admissible P → Reciprocal P → BoydIneq plastic P from fun P => h P.natDegree P rfl
+  intro n
+  induction n using Nat.strong_induction_on with
+  | ind n ih =>
+    intro P hdeg hP hr
+    by_cases he : P.comp (-X) = P
+    · obtain ⟨Q, hPQ⟩ := exists_expand_of_comp_neg_X_eq he
+      have hQ := hP.of_expand hPQ
+      have hlt : Q.natDegree < n := hdeg ▸ natDegree_lt_of_expand hP hPQ
+      have hB := ih Q.natDegree hlt Q rfl hQ (hr.of_expand hPQ)
+      have hd : P.natDegree = 2 * Q.natDegree := by rw [hPQ, natDegree_expand, Nat.mul_comm]
+      rw [boydIneq_iff_house hQ] at hB
+      rwa [boydIneq_iff_house hP, hd, pow_mul, house_sq_of_expand hP hPQ]
+    · by_contra hb
+      rw [boydIneq_iff_house hP, not_le] at hb
+      have hsmall : (P.natDegree : ℝ) * log (house P) ≤ 0.423 := by
+        have h := Real.log_lt_log (pow_pos (house_pos hP) _) hb
+        rw [Real.log_pow, Real.log_rpow plastic_pos] at h
+        linarith [log_plastic_lt]
+      obtain ⟨f, hf, hbij, h0, hd, hp, hc⟩ := exists_slit_map P
+      have m : PolarMap (slitDomain P) f :=
+        ⟨isOpen_slitDomain P, zero_mem_slitDomain P, fun _ hz => hz.1,
+          slitDomain_star P, fun _ hz => slitDomain_conj hz, hf, hbij, h0, hd, hp, hc⟩
+      obtain ⟨d⟩ := labels hP hr m
+      exact BoundaryData.contradiction hP hr he hsmall m d
 
 end
 end BoydClean.Reciprocal

@@ -1,54 +1,44 @@
-# Boyd’s house bound in Lean
+# Boyd’s house bound in the two strict ranges
 
-Partial result. See the exact statement of [BoydClean.boydExtended](Boyd.lean).
+`BoydClean.boydAngles` proves `θ ^ ((3 : ℝ) / 2) ≤ house P ^ P.natDegree` for every monic, irreducible polynomial `P : ℤ[X]` with `P.coeff 0 ≠ 0` and `P ≠ cyclotomic n ℤ` for every `n : ℕ`. Here `θ : ℝ` satisfies `θ ^ 3 = θ + 1`. Its unique real solution is the plastic constant. [Boyd.lean](Boyd.lean) · [Theta.lean](Boyd/Basic/Theta.lean)
 
-## Verification level
+Write `d = P.natDegree` and `k = kIn P`. Lean takes the complex root multiset `P.aroots ℂ`, counts its members of modulus strictly less than 1 with multiplicity for `k`, and defines `house P` as the supremum of all its root moduli. For admissible `P`, the house is attained by a root. [Statement.lean](Boyd/Statement.lean) · [Roots.lean](Boyd/Basic/Roots.lean)
 
-We recompiled the affected project modules under their original module paths and checked the theorem's type, expanded statement, earlier coverage cases, and axioms. The audit found the expected project modules and resolved all references in their declarations. Unchanged imports and imports whose source only lost diagnostics or whitespace reused cached proof objects. Some baseline cached objects predate removal of three unused declarations. Reversing the public path and import changes restores the checked source tree. A clean build under the public paths remains unverified.
+The theorem assumes `d < 3 * k ∨ 31 * k < d`. These strict inequalities specify the two open ranges and imply the corresponding weak inequalities used in the proof. The same range applies to reciprocal polynomials and to polynomials with nonunit constant term. Admissibility gives `d > 0`, so `k = 0` falls in the large-degree range.
 
-The Lean source closure contains 850,316 Unicode characters on 19,824 lines across 205 files. The preceding snapshot contained 889,972 characters.
+## Proof
 
-Floating-point search suggests certificates that Lean’s kernel checks with exact integer arithmetic. Generation can fail on a different platform.
+The entry proof substitutes the plastic constant for `θ` and uses `boydIneq_iff_house` to reduce the house bound to a bound witnessed by one root. A unit constant term is `1` or `-1`.
 
-The retained Dimitrov vendor files preserve their upstream attribution. [Vendor license](Vendor/MlgrahamDimitrov/LICENSE).
+- **Reciprocal** (`P.reverse = P` or `P.reverse = -P`). Reduce a counterexample, construct a normalized conformal map of the slit domain, and derive a contradiction from capacity bounds on its boundary charts. [Reciprocal/Row.lean](Boyd/Reciprocal/Row.lean) · [Boundary.lean](Boyd/Reciprocal/Boundary.lean)
+- **Nonunit constant term.** The product of root moduli is `|P.coeff 0|`, which is at least 2 and bounded above by `house P ^ d`. [NonUnit.lean](Boyd/Rows/NonUnit.lean)
+- **Nonreciprocal unit with `d < 3 * k`.** Combine Smyth’s Mahler measure bound with an upper bound on the measure by `house P ^ (d - k)`. [Smyth/Row.lean](Boyd/Rows/Smyth/Row.lean)
+- **Nonreciprocal unit with `31 * k < d`.** Compare Schur parameters to bound by `k` the first index where the polynomial differs from its signed reverse. A scaled Schur estimate and a weighted energy bound then rule out a house below the target. [LargeDegree/Row.lean](Boyd/LargeDegree/Row.lean)
 
-| Check | Result |
-| --- | --- |
-| Q1 · Axioms | Lean reported only the three axioms below. |
-| Q2 · Definitions | The local comparison on `a165d24f` checked the definitions referenced by a separately written statement and 26 primitives. Independent review remains open. |
-| Q3 · Statement | Lean checked the same theorem type and the expanded formulation. The local adapter on the original-path sources for `a165d24f` matched the frozen question with `Lake.Check.compareAt`. A sandboxed `lake comparator --paranoid` pass remains unverified. |
-| Q4 · Clean isolated build | Unverified |
-| Q5 · Independent kernel replay | Unverified |
+## Build
 
-## Run the check
-
-Install [elan](https://github.com/leanprover/elan) and Git. Run these commands from a directory where `boyd-lean-only` does not already exist. Elan selects Lean 4.36.0 from the project.
+Install Git and elan. The checkout selects Lean 4.36.0 and pins mathlib. [Elan installation](https://github.com/leanprover/elan) · [Lake configuration](lakefile.toml)
 
 ```sh
-git clone --single-branch --branch lean-only https://github.com/adomasgaudi/boyds-guess-proof.git boyd-lean-only
-cd boyd-lean-only
+git clone --single-branch --branch lean-angles https://github.com/adomasgaudi/boyds-guess-proof.git boyd-lean-angles
+cd boyd-lean-angles
 lake exe cache get
 lake build
 lake env lean Boyd.lean
 ```
 
-Every command must exit successfully. Look for this line in the final output.
+All commands should succeed. The last command prints the axiom dependencies of the entry theorem. The expected output is
 
 ```text
-'BoydClean.boydExtended' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.boydAngles' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
 
-If a command fails, the line is missing or another axiom appears, the check has not passed.
+## Verification
 
-These commands alone do not establish a Q4 or Q5 pass.
+In a private sandbox, Lean rebuilt the changed modules, their affected dependents, and the entry theorem under the original module names. The check reused hash-verified project proof objects and cached package artifacts. Some reused objects predate removal of diagnostics or unused declarations from the base sources.
 
-## Coverage
+Lean checked the exact and expanded theorem statements and reported the axioms above. The audit matched the project import graph and resolved every declaration reference. SHA-256 hashes tie the public source tree to the checked source mapping. A clean public-path build and independent kernel replay remain unverified.
 
-Here d is the degree and k counts roots strictly inside the unit circle with multiplicity. For a monic irreducible noncyclotomic integer polynomial with nonzero constant term, any one condition suffices.
+## Source
 
-- Reciprocal up to sign, or absolute constant term at least 2
-- d ≤ 3k or d ≥ 31k
-- k ≤ 4
-- k = 5 and d ≥ 75
-
-All remaining cases are outside this theorem.
+This branch extracts the proof from `lean-only` at `52f2b11` and includes the retained Boyd and Dimitrov source. The vendored files preserve their upstream attribution and Apache 2.0 license. [Base revision](https://github.com/adomasgaudi/boyds-guess-proof/tree/52f2b11a57232d12e8760e01295fc6edc44f7ac9) · [Vendor license](Vendor/MlgrahamDimitrov/LICENSE)

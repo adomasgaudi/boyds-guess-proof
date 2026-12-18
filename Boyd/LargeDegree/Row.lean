@@ -1,6 +1,7 @@
 import Boyd.LargeDegree.Bounds
 import Boyd.LargeDegree.Jet
 import Boyd.LargeDegree.Scaled
+import Boyd.Reduction.SchurParams
 import Boyd.Rows.NonUnit
 
 namespace BoydClean
@@ -63,11 +64,14 @@ theorem row_large_degree {P : ℤ[X]} (hP : Admissible P) (hn : ¬ Reciprocal P)
     (hd : 31 * kIn P ≤ P.natDegree) : BoydIneq plastic P := by
   by_cases hu : IsUnit (P.coeff 0)
   · have H : NonReciprocalUnit P := ⟨hP, hu, hn⟩
-    exact row_large_index H ((Nat.mul_le_mul_left 31 (index_bound H).1).trans hd)
+    have hC := H.toCircleFreeUnit
+    have hdeg := hP.natDegree_pos
+    have hj : firstIndex P ≤ kIn P := by
+      by_contra! h
+      have hout := abs_schurParamOut_lt hC (show kIn P < P.natDegree - kIn P by omega)
+      rw [← schurParams_shared hC h, abs_schurParamIn_depth hC] at hout
+      exact lt_irrefl _ hout
+    exact row_large_index H ((Nat.mul_le_mul_left 31 hj).trans hd)
   exact row_nonunit hP hu
-
-theorem row_orange {P : ℤ[X]} (hP : Admissible P) (hn : ¬ Reciprocal P)
-    (hd : 38 * kIn P ≤ P.natDegree) : BoydIneq plastic P :=
-  row_large_degree hP hn (by omega)
 
 end BoydClean

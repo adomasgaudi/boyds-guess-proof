@@ -1,5 +1,5 @@
 import Boyd.Arith.Splitting
-import Boyd.Reduction.IndexBound
+import Boyd.Basic.RealRootPoly
 
 namespace BoydClean.LargeDegree
 open scoped Polynomial

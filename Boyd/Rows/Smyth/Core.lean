@@ -57,7 +57,6 @@ theorem smyth_irregular (t : SchurTriple A g h c) (hc34 : 3 / 4 ≤ c) {k l : �
     (hkl : k < l) (hl : l < 2 * k) (hAk : coeff k A = 1) (hAl : coeff l A ≠ 0)
     (hgap : ∀ i, 0 < i → i < l → i ≠ k → coeff i A = 0) : c ^ 3 + c ^ 2 ≤ 1 := by
   have hlow : ∀ i, 0 < i → i < k → coeff i A = 0 := fun i h1 h2 => hgap i h1 (by omega) (by omega)
-  have hc2 := t.le_two_mul_one_sub_sq hk hAk hlow
   obtain ⟨m, rfl⟩ : ∃ m, l = m + k := ⟨l - k, by omega⟩
   have hm1 : 1 ≤ m := by omega
   have hmk : m < k := by omega
@@ -94,12 +93,12 @@ theorem smyth_irregular (t : SchurTriple A g h c) (hc34 : 3 / 4 ≤ c) {k l : �
         (coeff (m + k) g * 1 + coeff k g * γ + coeff m g * 1 + c * (-β)))]
   rcases (show coeff (m + k) A = 1 ∨ coeff (m + k) A = -1 by
       rcases abs_lt.mp hσ2 with ⟨h1, h2⟩; omega) with h1 | h1
-  · apply cubic_le_one_of_four_point_family hc34 hc2 hx
+  · apply cubic_le_one_of_four_point_family (x := coeff m g) (by linarith)
     intro γ β
     have := F γ β
     rw [h1, Int.cast_one] at this
     linarith
-  · apply cubic_le_one_of_four_point_family hc34 hc2 (x := -coeff m g) (by rwa [abs_neg])
+  · apply cubic_le_one_of_four_point_family (x := -coeff m g) (by linarith)
     intro γ β
     have := F (-γ) (-β)
     rw [h1, Int.cast_neg, Int.cast_one] at this
