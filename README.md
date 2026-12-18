@@ -8,7 +8,7 @@ Partial result. See the exact statement of [BoydClean.boydExtended](GodelMonodro
 | --- | --- |
 | Q1 · Axioms | Passed locally with cached imports. Lean reported only the three axioms below. |
 | Q2 · Definitions | The local check expanded the root count, reversal test and house. Independent review remains open. |
-| Q3 · Statement | Lean accepted the original type and expanded statement. The [historical comparisons](https://github.com/adomasgaudi/boyds-guess-proof/blob/9c3c6f18d77e6fc1217ca31cdb8dc58273d992e5/lean/evidence/README.md) apply to earlier proofs. No structural comparison was run for this branch. |
+| Q3 · Statement | Lean accepted the expanded statement and checked that it covers all [previous ranges](https://github.com/adomasgaudi/boyds-guess-proof/blob/f925237f85e98a1ce017a26e9dadb2e01e3b1257/GodelMonodromy/Boyd.lean). The [historical comparisons](https://github.com/adomasgaudi/boyds-guess-proof/blob/9c3c6f18d77e6fc1217ca31cdb8dc58273d992e5/lean/evidence/README.md) apply to earlier proofs. No structural comparison was run for this branch. |
 | Q4 · Clean isolated build | Unverified |
 | Q5 · Independent kernel replay | Unverified |
 
@@ -42,8 +42,7 @@ Here d is the degree and k counts roots strictly inside the unit circle with mul
 
 - Reciprocal up to sign, or absolute constant term at least 2
 - d ≤ 3k or d ≥ 31k
-- k ≤ 3
-- k = 4 and either d ≤ 31 or d ≥ 60
+- k ≤ 4
 - k = 5 and d ≥ 75
 
 All remaining cases are outside this theorem.
