@@ -4,13 +4,13 @@ Partial result. See the exact statement of [BoydClean.boydExtended](Boyd.lean).
 
 ## Verification level
 
-Lean checked the [previous source](https://github.com/adomasgaudi/boyds-guess-proof/commit/90bac58e1e6f3a464d01a22a76e45d1f03bbe908) under its original module paths with cached imports. Some cached proof objects predate removal of three unused declarations. Reversing the path and import changes restores every Lean file byte for byte. We have not rebuilt the renamed project from source.
+We checked the entry point and expanded statement in Lean with cached imports under the original module paths. Some cached proof objects predate removal of three unused declarations. Reversing the path and import changes restores the checked Lean sources byte for byte. We have not rebuilt the renamed project from source.
 
 | Check | Result |
 | --- | --- |
-| Q1 · Axioms | Lean reported only the three axioms below before the rename. |
-| Q2 · Definitions | The original check expanded the root count, reversal test and house. Independent review remains open. |
-| Q3 · Statement | Lean accepted the expanded statement and checked the previous ranges before the rename. No structural comparison was run for this version. |
+| Q1 · Axioms | Lean reported only the three axioms below. |
+| Q2 · Definitions | The local check expanded the root count, reversal test and house. Independent review remains open. |
+| Q3 · Statement | Lean accepted the expanded statement and the [previous theorem’s exact type](https://github.com/adomasgaudi/boyds-guess-proof/blob/77d113bff581ad86c61fadaaff550e0101d62d30/Boyd.lean). No structural comparison was run for this version. |
 | Q4 · Clean isolated build | Unverified |
 | Q5 · Independent kernel replay | Unverified |
 

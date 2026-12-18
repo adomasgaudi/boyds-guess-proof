@@ -1,9 +1,9 @@
 import Boyd.KFive.Unified.Rows
-import Boyd.KFour.Interval
-import Boyd.KFour.Middle.Result
+import Boyd.KFour.Compact.Interval
+import Boyd.KFour.Compact.Middle
 import Boyd.KFour.Twelve.Result
 
-namespace BoydClean
+namespace BoydClean.Compact
 open scoped Polynomial
 
 /-- At the fourth asymmetric index the finite certificates cover 13 through 47.
@@ -34,4 +34,4 @@ theorem boyd_k_four {P : ℤ[X]} (hP : Admissible P) (hn : ¬ Reciprocal P)
     exact boyd_index_le_four H ((index_bound H).1.trans_eq hk)
   exact row_nonunit hP hu
 
-end BoydClean
+end BoydClean.Compact
