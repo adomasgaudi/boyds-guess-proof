@@ -10,16 +10,6 @@ The slit starts at 2; the unslit circle projects onto [-2, 2]. -/
 def slitCoordinate (z : ℂ) (t : ℝ) : ℝ :=
   -2 + 2 * singleCapacity z * (1 + cos (π * t))
 
-theorem slitCoordinate_zero {z : ℂ} (hz : z ≠ 0) :
-    slitCoordinate z 0 = ‖z‖ + ‖z‖⁻¹ := by
-  rw [slitCoordinate, singleCapacity_eq hz, mul_zero, cos_zero]
-  have hp := norm_pos_iff.mpr hz
-  field_simp
-  ring
-
-theorem slitCoordinate_one (z : ℂ) : slitCoordinate z 1 = -2 := by
-  simp [slitCoordinate]
-
 theorem slitCoordinate_at_measure (z : ℂ) : slitCoordinate z (singleMeasure z) = 2 := by
   unfold slitCoordinate
   have he := cos_two_mul (π * singleMeasure z / 2)
@@ -114,5 +104,4 @@ theorem mass_le_of_coordinate
 end BoundaryPartition
 end
 end BoydClean.Reciprocal
-#print axioms BoydClean.Reciprocal.slitCoordinate_zero
 #print axioms BoydClean.Reciprocal.BoundaryPartition.mass_le_of_coordinate

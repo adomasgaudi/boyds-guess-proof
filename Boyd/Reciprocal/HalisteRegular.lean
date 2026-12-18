@@ -18,7 +18,8 @@ theorem boundary_value {P : ℤ[X]} {f : ℂ → ℂ} (m : PolarMap (slitDomain 
   have hx0 : x ≠ 0 := norm_ne_zero_iff.mp (by rw [hx]; norm_num)
   obtain ⟨r, hr, hU⟩ := regular_ray_ball ht
   have hlow : ∀ w ∈ slitDomain P, ‖w‖ ≤ ‖f w‖ :=
-    fun _ hz => disk_map_norm_ge m.isOpen m.bounded m.zero m.diff m.bij m.fixed m.ne hz
+    fun _ hz => disk_map_norm_ge m.isOpen m.bounded
+      (m.radial.isPathConnected m.zero).isConnected.isPreconnected m.zero m.diff m.bij m.fixed m.ne hz
   obtain ⟨g, hg, he, hg1⟩ := gap_extension m.diff m.bij.mapsTo hlow hx hr hU
   have hxr := mem_ball_self (x := x) (half_pos hr)
   have hgm := hg1 x hxr hx
@@ -71,6 +72,5 @@ theorem boundary_value {P : ℤ[X]} {f : ℂ → ℂ} (m : PolarMap (slitDomain 
   rw [hde, Complex.mul_im, hi, zero_mul, add_zero, mul_assoc] at hpos
   exact lt_of_le_of_ne (nonneg_of_mul_nonneg_left hpos (mul_self_pos.mpr hxi)) hdr.symm
 
-#print axioms boundary_value
 end
 end BoydClean.Reciprocal.PolarMap

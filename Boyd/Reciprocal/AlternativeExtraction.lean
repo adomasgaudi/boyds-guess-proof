@@ -1,60 +1,32 @@
 import Boyd.Reciprocal.AlternativeContour
 import Boyd.Reciprocal.AlternativeLinear
-import Vendor.MlgrahamDimitrov.AnalyticFormal
+import Mathlib.Algebra.BigOperators.NatAntidiagonal
+import Mathlib.Analysis.Calculus.Deriv.Polynomial
+import Mathlib.Analysis.Calculus.IteratedDeriv.Lemmas
+import Mathlib.RingTheory.PowerSeries.NoZeroDivisors
+import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.Analysis.Normed.Module.Connected
+import Mathlib.Topology.Algebra.Polynomial
 
 namespace BoydClean.Reciprocal
 
-open Complex Set Metric LeanEval.TaylorRemainder
-open scoped Real Topology
+open Complex Set Metric
+open scoped Real Topology NNReal
 
 noncomputable section
 
 def circleCoeff (H : ℂ → ℂ) (r : ℝ) (k : ℤ) : ℂ :=
   (∮ z in C(0, r), H z * z ^ k / z) / (2 * π * I)
 
-set_option maxHeartbeats 650000 in
-private theorem circleCoeff_neg {H : ℂ → ℂ} {r : ℝ} (hr : 0 < r)
-    (hH : DifferentiableOn ℂ H (closedBall 0 r)) (k : ℕ) :
-    circleCoeff H r (-(k : ℤ)) = coeff H k := by
-  induction k generalizing H with
-  | zero =>
-    have h := hH.circleIntegral_sub_inv_smul (mem_ball_self hr)
-    have hne : (2 * π * I : ℂ) ≠ 0 := by simp [Real.pi_ne_zero]
-    simp only [sub_zero, smul_eq_mul, ← div_eq_inv_mul] at h
-    simp only [circleCoeff, Nat.cast_zero, neg_zero, zpow_zero, mul_one, h]
-    rw [mul_div_cancel_left₀ _ hne]
-    rfl
-  | succ k ih =>
-    have hD := (Complex.differentiableOn_dslope (closedBall_mem_nhds (0 : ℂ) hr)).mpr hH
-    rw [coeff_succ, ← ih hD, circleCoeff, circleCoeff]
-    refine congrArg (fun x : ℂ => x / (2 * π * I)) ?_
-    have hc : ∀ z ∈ sphere (0 : ℂ) r, z ≠ 0 := by
-      rintro _ hz rfl
-      simp [hr.ne] at hz
-    have hi : CircleIntegrable (fun z => dslope H 0 z * z ^ (-(k : ℤ)) / z) 0 r :=
-      ContinuousOn.circleIntegrable hr.le
-        (((hD.continuousOn.mono sphere_subset_closedBall).mul
-          (continuousOn_id.zpow₀ _ (fun z hz => Or.inl (hc z hz)))).div continuousOn_id hc)
-    have hj : CircleIntegrable (fun z : ℂ => H 0 * (z - 0) ^ (-(k : ℤ) - 2)) 0 r := by
-      simp only [sub_zero]
-      exact ContinuousOn.circleIntegrable hr.le (continuousOn_const.mul
-        (continuousOn_id.zpow₀ _ (fun z hz => Or.inl (hc z hz))))
-    have hzero : (∮ z in C(0, r), H 0 * (z - 0) ^ (-(k : ℤ) - 2)) = 0 := by
-      rw [circleIntegral.integral_const_mul, circleIntegral.integral_sub_zpow_of_ne
-        (show -(k : ℤ) - 2 ≠ -1 by omega), mul_zero]
-    conv_rhs => rw [← add_zero (∮ z in C(0, r), dslope H 0 z * z ^ (-(k : ℤ)) / z)]
-    refine Eq.trans ?_ (congrArg (fun t : ℂ =>
-      (∮ z in C(0, r), dslope H 0 z * z ^ (-(k : ℤ)) / z) + t) hzero)
-    rw [← circleIntegral.integral_add hi hj]
-    apply circleIntegral.integral_congr hr.le
-    intro z hz
-    dsimp only
-    have hn := hc z hz
-    have he := sub_smul_dslope H 0 z
-    rw [sub_zero, smul_eq_mul] at he
-    rw [sub_zero, Nat.cast_succ, neg_add, zpow_add₀ hn, zpow_sub₀ hn, zpow_neg_one,
-      zpow_ofNat, show H z = z * dslope H 0 z + H 0 from (eq_sub_iff_add_eq.mp he).symm]
-    field_simp
+private theorem circleCoeff_cauchy (H : ℂ → ℂ) {r : ℝ} (hr : 0 ≤ r) (k : ℕ) :
+    circleCoeff H r (-(k : ℤ)) = (cauchyPowerSeries H 0 r).coeff k := by
+  change circleCoeff H r (-(k : ℤ)) = cauchyPowerSeries H 0 r k (fun _ => 1)
+  rw [cauchyPowerSeries_apply, circleCoeff, div_eq_inv_mul, smul_eq_mul]
+  refine congrArg ((2 * π * I : ℂ)⁻¹ * ·) ?_
+  apply circleIntegral.integral_congr hr
+  intro z _
+  simp [zpow_neg, smul_eq_mul, div_eq_mul_inv]
+  ring
 
 private theorem circleCoeff_pos {H : ℂ → ℂ} {r : ℝ} (hr : 0 < r)
     (hH : DifferentiableOn ℂ H (closedBall 0 r)) {k : ℤ} (hk : 0 < k) :
@@ -128,7 +100,7 @@ private theorem inversion_sign {D : ℤ[X]} {d : ℕ} {E : Set ℂ} {F : ℂ →
       unfold q
       rw [div_pow, mul_pow, hsq _ (hi hz), he, ← hsq _ (hs hz), div_self (pow_ne_zero _ (hN z hz))]
     exact sq_eq_one_iff.mp hq
-  have hp := isPreconnected_sphere (by simp) (0 : ℂ) r
+  have hp := isPreconnected_sphere (by rw [Complex.rank_real_complex]; norm_num) (0 : ℂ) r
   obtain ⟨y, hy, he⟩ := hp.eqOn_const_of_mapsTo
     (show T.Finite by simp [T]).isDiscrete hc ht ⟨1, by simp [T]⟩
   have hy' : ∃ e : ℤ, (e = 1 ∨ e = -1) ∧ y = (e : ℂ) := by
@@ -166,10 +138,53 @@ private theorem contour_radius {E : Set ℂ} {F : ℂ → ℂ}
     exact lt_of_not_ge fun hle => (h (show z⁻¹ ∈ closedBall (0 : ℂ) r by
       simpa [norm_inv] using hle)).2.1 (mem_image_of_mem _ hz)
 
+private theorem iteratedDeriv_eval (Q : ℂ[X]) (k : ℕ) :
+    iteratedDeriv k Q.eval = (derivative^[k] Q).eval := by
+  induction k generalizing Q with
+  | zero => simp
+  | succ k ih =>
+    rw [iteratedDeriv_succ', Function.iterate_succ_apply, show deriv Q.eval = Q.derivative.eval
+      from funext fun _ => Q.deriv, ih]
+
+/-- The Taylor series homomorphism sends the square of a holomorphic germ to its formal square. -/
+private theorem cauchy_square {S : ℂ → ℂ} {r : ℝ≥0} (hr : 0 < r)
+    (hS : DifferentiableOn ℂ S (closedBall 0 r))
+    {Q : ℂ[X]} (hQ : ∀ z ∈ closedBall 0 r, S z ^ 2 = Q.eval z) :
+    PowerSeries.mk (cauchyPowerSeries S 0 r).coeff ^ 2 = (Q : PowerSeries ℂ) := by
+  have hp := hS.hasFPowerSeriesOnBall hr
+  have he := hp.hasFPowerSeriesAt.eq_formalMultilinearSeries hp.analyticAt.hasFPowerSeriesAt
+  have hc (n : ℕ) : (cauchyPowerSeries S 0 r).coeff n = iteratedDeriv n S 0 / n.factorial := by
+    simpa only [FormalMultilinearSeries.coeff_ofScalars] using
+      congrArg (fun p : FormalMultilinearSeries ℂ ℂ ℂ => p.coeff n) he
+  ext n
+  have hEq : (S * S) =ᶠ[nhds 0] Q.eval := by
+    filter_upwards [closedBall_mem_nhds (0 : ℂ) hr] with z hz
+    simpa [sq] using hQ z hz
+  have h := hEq.iteratedDeriv_eq n
+  rw [iteratedDeriv_mul hp.analyticAt.contDiffAt hp.analyticAt.contDiffAt, iteratedDeriv_eval] at h
+  simp only [← coeff_zero_eq_eval_zero, coeff_iterate_derivative, zero_add,
+    Nat.descFactorial_self, nsmul_eq_mul] at h
+  rw [sq, PowerSeries.coeff_mul, Polynomial.coeff_coe, Finset.Nat.sum_antidiagonal_eq_sum_range_succ_mk]
+  apply mul_left_injective₀ (show (n.factorial : ℂ) ≠ 0 by exact_mod_cast n.factorial_ne_zero)
+  dsimp only
+  rw [Finset.sum_mul, mul_comm (Q.coeff n), ← h]
+  apply Finset.sum_congr rfl
+  intro i hi
+  simp only [PowerSeries.coeff_mk, hc]
+  have hi' : i ≤ n := Nat.le_of_lt_succ (Finset.mem_range.mp hi)
+  have hc' : (n.factorial : ℂ) =
+      (n.choose i : ℂ) * (i.factorial : ℂ) * ((n - i).factorial : ℂ) := by
+    exact_mod_cast (Nat.choose_mul_factorial_mul_factorial hi').symm
+  rw [hc']
+  have hi0 : (i.factorial : ℂ) ≠ 0 := by exact_mod_cast i.factorial_ne_zero
+  have hj0 : ((n - i).factorial : ℂ) ≠ 0 := by exact_mod_cast (n - i).factorial_ne_zero
+  field_simp
+  <;> ring
+
 private theorem integral_of_inner {D : ℤ[X]} {g : PowerSeries ℤ} {E : Set ℂ} {F : ℂ → ℂ}
     {r : ℝ} (hr : 0 < r) (hs : closedBall (0 : ℂ) r ⊆ Eᶜ)
     (hg : g ^ 2 = ↑D) (hg0 : PowerSeries.constantCoeff g = 1)
-    (hE : IsClosed E) (h0 : 0 ∉ E) (hF : DifferentiableOn ℂ F Eᶜ)
+    (hF : DifferentiableOn ℂ F Eᶜ)
     (hsq : ∀ z ∈ Eᶜ, F z ^ 2 = aeval z D)
     {b : ℤ} (hb : b = 1 ∨ b = -1) (he : F 0 = (b : ℂ)) (k : ℕ) :
     circleCoeff F r (-(k : ℤ)) = (b : ℂ) * ((PowerSeries.coeff k g : ℤ) : ℂ) := by
@@ -190,8 +205,25 @@ private theorem integral_of_inner {D : ℤ[X]} {g : PowerSeries ℤ} {E : Set �
   have ht : t ^ 2 = ((D.map (Int.castRingHom ℂ)) : PowerSeries ℂ) := by
     unfold t
     rw [← map_pow, hg, Polynomial.polynomial_map_coe]
-  have hc := LeanEval.AnalyticFormal.coeff_eq_of_sq hE.isOpen_compl h0 hSd hS0 hSsq ht0 ht k
-  rw [← circleCoeff_neg hr (hSd.mono hs), show t = PowerSeries.map (Int.castRingHom ℂ) g from rfl, PowerSeries.coeff_map] at hc
+  let a : PowerSeries ℂ := PowerSeries.mk (cauchyPowerSeries S 0 r).coeff
+  lift r to ℝ≥0 using hr.le
+  have hr' : 0 < r := hr
+  have ha := cauchy_square hr' (hSd.mono hs) (fun z hz => hSsq z (hs hz))
+  have ha0 : PowerSeries.constantCoeff a = 1 := by
+    rw [← PowerSeries.coeff_zero_eq_constantCoeff, show a = PowerSeries.mk _ from rfl,
+      PowerSeries.coeff_mk, FormalMultilinearSeries.coeff,
+      (hSd.mono hs).hasFPowerSeriesOnBall hr' |>.coeff_zero]
+    exact hS0
+  have hat : a = t := by
+    have hp : (a - t) * (a + t) = 0 := by
+      rw [mul_comm (a - t), ← sq_sub_sq, show a ^ 2 = t ^ 2 from ha.trans ht.symm, sub_self]
+    refine sub_eq_zero.mp ((mul_eq_zero.mp hp).resolve_right fun h => ?_)
+    have h' := congrArg PowerSeries.constantCoeff h
+    rw [map_add, ha0, ht0, map_zero] at h'
+    norm_num at h'
+  have hc := congrArg (PowerSeries.coeff k) hat
+  rw [show a = PowerSeries.mk _ from rfl, PowerSeries.coeff_mk, ← circleCoeff_cauchy S hr.le,
+    show t = PowerSeries.map (Int.castRingHom ℂ) g from rfl, PowerSeries.coeff_map] at hc
   change circleCoeff S r (-(k : ℤ)) = ((PowerSeries.coeff k g : ℤ) : ℂ) at hc
   rw [← hc]
   have hs' : ∀ z : ℂ, S z * z ^ (-(k : ℤ)) / z =
@@ -248,7 +280,7 @@ theorem exists_integral_moments {D : ℤ[X]} {d : ℕ} {g : PowerSeries ℤ} {E 
     unfold c
     split_ifs with hk
     · rw [circleCoeff_pos hr (hF.mono hs) hk, Int.cast_zero]
-    · have h := integral_of_inner hr hs hg hg0 hE.isClosed h0 hF hsq hb he (-k).toNat
+    · have h := integral_of_inner hr hs hg hg0 hF hsq hb he (-k).toNat
       rw [show -(((-k).toNat : ℕ) : ℤ) = k by omega] at h
       rw [h, Int.cast_mul]
   refine ⟨r, fun k => e * c (-(k+d)) - c k, e*b, hr, hr', hA, ?_, ?_, ?_⟩
@@ -263,8 +295,6 @@ theorem exists_integral_moments {D : ℤ[X]} {d : ℕ} {g : PowerSeries ℤ} {E 
       show ((k : ℤ) + d).toNat = k + d by omega, sub_zero, mul_assoc]
 
 open Filter
-
-
 
 private theorem contract_on_open {E : Set ℂ} {p : ℂ[X]}
     (hE : IsCompact E) (h0 : 0 ∉ E) (hn : 0 < p.natDegree)
@@ -329,6 +359,3 @@ theorem exists_contour_data {D : ℤ[X]} {d : ℕ} {g : PowerSeries ℤ} {E : Se
 end
 
 end BoydClean.Reciprocal
-
-#print axioms BoydClean.Reciprocal.exists_integral_moments
-#print axioms BoydClean.Reciprocal.exists_contour_data

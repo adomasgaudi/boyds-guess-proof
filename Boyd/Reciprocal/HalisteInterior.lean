@@ -90,7 +90,6 @@ theorem phase_strict {z : ℂ} (hz : ‖z‖ < 1) (t : ℝ) :
   exact neg_pos.mpr (Complex.arg_neg_iff.mpr (factor_im hz (sub_pos.mpr h)
     (by linarith [hu.2, hs.1]) _))
 
-
 theorem span_le {ι : Type*} (a b : ι → ℝ) (ha : ∀ i, 0 ≤ a i)
     (hp : ∀ i, a i < b i) (hd : ∀ i j, i ≠ j → b i < a j ∨ b j < a i)
     (s : Finset ι) (u : ℝ) (hu : 0 ≤ u) (hb : ∀ i ∈ s, b i ≤ u) :
@@ -153,7 +152,6 @@ theorem lift_arcs {n : ℕ} (hn : 1 ≤ n) (t l : Fin n → ℝ)
     exact Set.disjoint_left.mp (hd h) (hm i ⟨le_max_left _ _, hh⟩)
       (hm j ⟨le_max_right _ _, hh'⟩)
 
-
 theorem arg_prod_neg {ι : Type*} (f : ι → ℂ) (hf : ∀ i, f i ≠ 0)
     (hg : ∀ i, (f i).arg < 0) (s : Finset ι) (h : -π < ∑ i ∈ s, (f i).arg) :
     (∏ i ∈ s, f i).arg = ∑ i ∈ s, (f i).arg := by
@@ -209,6 +207,5 @@ theorem endpointRatio_interior {n : ℕ} (hn : 1 ≤ n) (t l : Fin n → ℝ)
   rw [he, ← Complex.arg_neg_iff, arg_prod_neg f (fun i => factor_ne hz _ _) hneg _ (by linarith)]
   exact Finset.sum_neg (fun i _ => hneg i) Finset.univ_nonempty
 
-#print axioms endpointRatio_interior
 end
 end BoydClean.Reciprocal

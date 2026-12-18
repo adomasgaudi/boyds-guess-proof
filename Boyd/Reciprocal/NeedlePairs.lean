@@ -132,10 +132,3 @@ theorem pairCut_radial {w : ℂ} (h : 1 < ‖w‖) : pairCut w (conj w)⁻¹ 1 =
 end
 
 end BoydClean.Reciprocal
-
-#print axioms BoydClean.Reciprocal.tips_split
-#print axioms BoydClean.Reciprocal.pairCut_radial
-#print axioms BoydClean.Reciprocal.radialCuts_inv
-#print axioms BoydClean.Reciprocal.radialCuts_conj
-#print axioms BoydClean.Reciprocal.radialCuts_compact
-#print axioms BoydClean.Reciprocal.radialCuts_zero

@@ -75,7 +75,6 @@ theorem recurrence_of_chebyshev {p : ℂ[X]} (hp : p.Monic) (hd : 0 < p.natDegre
     (mul_le_mul (hq i _ hvz (hb z hz)) (hq j _ hvz (hb z hz)) (norm_nonneg _) (by positivity))
     (by positivity) (abs_nonneg _)
 
-
 set_option maxHeartbeats 600000 in
 /-- Multiplication by J corresponds to adding the two neighbouring Laurent shifts.
 At zero this identity can fail, so use the support estimate to discard that point. -/
@@ -109,10 +108,5 @@ theorem integral_joukowski_moment {L : (ℂ → ℂ) →ₗ[ℂ] ℂ} {a : ℤ �
     rw [Int.cast_add, ← hb, ← hc]
     exact he
 
-#print axioms recurrence_of_chebyshev
-#print axioms integral_joukowski_moment
-
 end
 end BoydClean.Reciprocal
-
-

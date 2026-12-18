@@ -189,8 +189,5 @@ theorem square_of_moment_relation {L : (ℂ → ℂ) →ₗ[ℂ] ℂ} {D Q : ℤ
     push_cast
     ring
 
-#print axioms recurrence_annihilator
-#print axioms poly_shift_annihilator
-#print axioms square_of_moment_relation
 end
 end BoydClean.Reciprocal

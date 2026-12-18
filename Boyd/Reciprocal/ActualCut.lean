@@ -1,5 +1,7 @@
 import Boyd.Reciprocal.RobinsonMoments
 import Boyd.Reciprocal.GapsCompact
+import Boyd.Reciprocal.Capacity
+import Boyd.Reciprocal.Robinson
 
 namespace BoydClean.Reciprocal
 open Polynomial Metric Set
@@ -121,9 +123,5 @@ theorem outer_lower (hP : Admissible P) (hr : Reciprocal P)
   lower_of_pairs hP hr hne (ArcPair.outer_compact hP) (ArcPair.outer_zero hP)
     (ArcPair.outerPairs hP) hcap
 
-#print axioms inner_lower
-#print axioms outer_lower
-#print axioms inner_nonempty
-#print axioms outer_nonempty
 end
 end BoydClean.Reciprocal

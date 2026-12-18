@@ -46,7 +46,6 @@ theorem reverse_neg_arg {P : ℤ[X]} (hp : P.reverse = P) (hd : Even P.natDegree
         _ = _ := by rw [← mul_assoc, eq, one_mul]]
   · rw [coeff_eq_zero_of_natDegree_lt (lt_of_not_ge hn), mul_zero, mul_zero]
 
-
 private theorem integral_of_congr {Q R : ℤ[X]} (hq : Q.coeff 0 = 1) (hr : R.coeff 0 = 1)
     (hc : ∀ i, (4 : ℤ) ∣ R.coeff i - Q.coeff i) :
     ∃ g : PowerSeries ℤ, PowerSeries.constantCoeff g = 1 ∧ g ^ 2 = ↑(Q * R) := by
@@ -143,9 +142,5 @@ theorem exists_integral_graeffe {P : ℤ[X]} (hP : Admissible P) (h : Reciprocal
   exact integral_of_congr (by rw [← rq, coeff_zero_reverse, mq.leadingCoeff])
     (by rw [← rr, coeff_zero_reverse, mr.leadingCoeff]) hc
 
-#print axioms palindromic_even
-#print axioms exists_integral_graeffe
-
 end
 end BoydClean.Reciprocal
-

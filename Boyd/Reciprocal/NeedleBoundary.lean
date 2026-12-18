@@ -127,6 +127,3 @@ theorem boundary_mono (hs : Regular P s) (ht : Regular P t) (hst : s < t) :
 
 end
 end BoydClean.Reciprocal.PolarMap
-#print axioms BoydClean.Reciprocal.PolarMap.boundary_mono
-#print axioms BoydClean.Reciprocal.PolarMap.boundary_cont
-#print axioms BoydClean.Reciprocal.PolarMap.boundary_reflect

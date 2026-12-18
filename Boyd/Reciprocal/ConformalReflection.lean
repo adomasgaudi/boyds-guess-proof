@@ -97,5 +97,3 @@ theorem joukowski_reflection {U : Set ℂ} {f : ℂ → ℂ} (hf : Differentiabl
 
 end
 end BoydClean.Reciprocal
-
-#print axioms BoydClean.Reciprocal.joukowski_reflection

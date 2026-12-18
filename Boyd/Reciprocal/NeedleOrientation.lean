@@ -85,4 +85,3 @@ theorem dslope_slitPlane (hz : z ∈ U) : dslope f 0 z ∈ Complex.slitPlane := 
 
 end
 end BoydClean.Reciprocal.PolarMap
-#print axioms BoydClean.Reciprocal.PolarMap.dslope_slitPlane

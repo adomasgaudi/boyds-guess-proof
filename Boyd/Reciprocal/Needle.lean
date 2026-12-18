@@ -88,4 +88,3 @@ theorem total_tip_count (hP : Admissible P) (hr : Reciprocal P) :
 end
 
 end BoydClean.Reciprocal
-#print axioms BoydClean.Reciprocal.total_tip_count

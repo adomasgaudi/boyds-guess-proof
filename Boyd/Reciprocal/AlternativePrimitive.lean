@@ -120,8 +120,3 @@ theorem exists_reduced_counterexample {P : ℤ[X]} (hP : Admissible P) (hr : Rec
 
 end
 end BoydClean.Reciprocal
-
-#check BoydClean.Reciprocal.exists_reduced_counterexample
-#print axioms BoydClean.Reciprocal.power_primitive_reduction
-#print axioms BoydClean.Reciprocal.exists_reduced_counterexample
-#print axioms BoydClean.Reciprocal.ReducedCase.not_even

@@ -53,9 +53,6 @@ theorem diskKernel_psd {ι : Type*} [Fintype ι] (z : ι → ℂ) (c : ι → �
   congr 1
   ring
 
-#print axioms diskKernel_psd
-
-
 /-- Projection inequality. For each target point, subtract the fibre over
 zero from the fibre over that point. Their potential difference is the
 kernel evaluated on the image. Apply positivity to the original collection
@@ -113,10 +110,8 @@ theorem diskKernel_image_le {ι : Type*} [Fintype ι] {n : ℕ} (hn : 0 < n)
   rw [Finset.sum_sub_distrib, ← Finset.mul_sum] at hpos
   exact sub_nonneg.mp (nonneg_of_mul_nonneg_right hpos (by positivity : 0 < (n : ℝ)))
 
-#print axioms diskKernel_image_le
 end
 end BoydClean.Reciprocal
-
 
 namespace BoydClean.Reciprocal
 open Polynomial
@@ -184,7 +179,6 @@ theorem fiber {w : ℂ} (hw : ‖w‖ < 1) :
     exact hh'.ne (by rw [← norm_mul, ← he])
   exact ⟨a, hi, fun i => (div_eq_iff (Q.dne (hi i))).mpr (he i), ha⟩
 
-
 theorem reflected_fiber {w z : ℂ} {a : Fin n → ℂ}
     (he : ∀ x : ℂ, Q.N.eval x - w * Q.D.eval x = ∏ i, (x - a i)) (hz : z ≠ 0) :
     (∏ i, (1 - z * conj (a i))) = Q.D.eval z - conj w * Q.N.eval z := by
@@ -242,8 +236,6 @@ theorem energy_le {ι : Type*} [Fintype ι] (z : ι → ℂ) (hz : ∀ i, ‖z i
   rw [he, norm_mul, Real.log_mul (norm_ne_zero_iff.mpr (Q.dne hx)) (norm_ne_zero_iff.mpr hne)]
   unfold diskKernel
   ring
-
-#print axioms energy_le
 
 end DiskQuotient
 end

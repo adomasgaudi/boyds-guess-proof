@@ -63,7 +63,5 @@ theorem barriers_product {m : Multiset ℂ} {U : Set ℂ}
       rw [norm_mul]
       exact (mul_le_of_le_one_left (norm_nonneg _) (a.bound z (sw hz))).trans_lt hsmall
 
-#print axioms norm_le_of_boundary_eventually
-#print axioms barriers_product
 end
 end BoydClean.Reciprocal

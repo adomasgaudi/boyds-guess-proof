@@ -65,5 +65,3 @@ theorem mixed_collar {E V : Set ℂ} (hc : IsCompact E) (h0 : 0 ∉ E)
   exact hd (subset_closure (hb hzb)) hze
 
 end BoydClean.Reciprocal
-
-#print axioms BoydClean.Reciprocal.mixed_collar

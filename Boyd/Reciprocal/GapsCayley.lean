@@ -68,6 +68,3 @@ theorem mem_wrapping_arc_iff (hz : ‖z‖ = 1) (hz1 : z ≠ 1)
 
 end
 end BoydClean.Reciprocal
-
-#print axioms BoydClean.Reciprocal.mem_arc_iff
-#print axioms BoydClean.Reciprocal.mem_wrapping_arc_iff

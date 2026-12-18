@@ -121,5 +121,3 @@ theorem mixed_max {U : Set ℂ} (ho : IsOpen U) (hu : U ⊆ Metric.ball 0 1)
 
 end
 end BoydClean.Reciprocal
-
-#print axioms BoydClean.Reciprocal.mixed_max

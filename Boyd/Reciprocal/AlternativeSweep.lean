@@ -109,4 +109,3 @@ theorem sorted (s : Multiset ℂ) (hc : ∀ a b, precedes r a b ∨ precedes r b
 end GapEvent
 end
 end BoydClean.Reciprocal
-#print axioms BoydClean.Reciprocal.GapEvent.sweep

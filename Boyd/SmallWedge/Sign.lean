@@ -15,7 +15,6 @@ def PositiveWorld (c : Params) : Prop :=
       (∀ x : List ℤ, ss (c.a n * u n :: (st n).a) x ≤ ss (c.b n * v n :: (st n).b) x) ∧
       st (n+1) = advance c n (st n) (v n) (u n)
 
-
 namespace Sign
 
 private theorem prefix_lookup (v : ℕ → ℤ) (n j : ℕ) (hj : j < n) :
@@ -92,7 +91,6 @@ theorem assemble {c : Params} {u v s : ℕ → ℤ}
       simp only [history, Nat.add_sub_cancel, revPrefix, hico, hs]
       congr 1
       ring
-
 
 private theorem sq_sign (i : ℕ) : ((-1 : ℤ)^i)^2 = 1 := by
   rw [← pow_mul, Nat.mul_comm, pow_mul]

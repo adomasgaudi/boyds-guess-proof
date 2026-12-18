@@ -68,5 +68,3 @@ theorem reflected_disk_map (ho : IsOpen U) (hz : 0 ∈ U)
 
 end
 end BoydClean.Reciprocal
-#print axioms BoydClean.Reciprocal.rotate_disk_map
-#print axioms BoydClean.Reciprocal.reflected_disk_map

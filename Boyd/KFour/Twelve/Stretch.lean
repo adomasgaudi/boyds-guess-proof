@@ -201,4 +201,3 @@ theorem correction {P : ℤ[X]} (hP : NonReciprocalUnit P) {R : ℝ} (hR : 1 < R
   exact ⟨g,E,a,hg,he,hc',hl',weighted_log hP hR h hd' hm⟩
 
 end BoydClean.Twelve
-

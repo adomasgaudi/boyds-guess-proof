@@ -1,4 +1,4 @@
-import Mathlib.Analysis.Complex.OpenMapping
+import Vendor.MlgrahamDimitrov.HoloInverse
 import Mathlib.Analysis.Complex.CauchyIntegral
 
 namespace BoydClean.Reciprocal
@@ -6,27 +6,11 @@ open Filter Metric Set Function
 open scoped Topology
 noncomputable section
 
-/-- Continuity of the inverse on the target of an injective holomorphic map. -/
-theorem inverse_continuous {U V : Set ℂ} (ho : IsOpen U) {f : ℂ → ℂ}
-    (hf : DifferentiableOn ℂ f U) (hb : BijOn f U V) :
-    ContinuousOn (invFunOn f U) V := by
-  intro y hy
-  obtain ⟨x, hx, rfl⟩ := hb.surjOn hy
-  have ha := hf.analyticAt (ho.mem_nhds hx)
-  have he : 𝓝 (f x) ≤ Filter.map f (𝓝 x) := by
-    rcases ha.eventually_constant_or_nhds_le_map_nhds with h | h
-    · have hne : ∀ᶠ z in 𝓝[≠] x, z ≠ x := self_mem_nhdsWithin
-      have huu : ∀ᶠ z in 𝓝 x, z ∈ U := ho.mem_nhds hx
-      obtain ⟨z, hz, hzU, hz'⟩ := (hne.and ((huu.and h).filter_mono nhdsWithin_le_nhds)).exists
-      exact False.elim (hz (hb.injOn hzU hx hz'))
-    · exact h
-  apply ContinuousAt.continuousWithinAt
-  unfold ContinuousAt
-  rw [hb.injOn.leftInvOn_invFunOn hx]
-  apply Tendsto.mono_left _ he
-  rw [tendsto_map'_iff]
-  exact tendsto_id.congr' (eventually_of_mem (ho.mem_nhds hx)
-    (fun z hz => (hb.injOn.leftInvOn_invFunOn hz).symm))
+/-- Continuity of the inverse on the open unit disk. -/
+theorem inverse_continuous {U : Set ℂ} (ho : IsOpen U) {f : ℂ → ℂ}
+    (hf : DifferentiableOn ℂ f U) (hb : BijOn f U (ball 0 1)) :
+    ContinuousOn (invFunOn f U) (ball 0 1) :=
+  LeanEval.HoloInverse.continuousOn_invFunOn ho isOpen_ball hf hb
 
 /-- The inverse image of a smaller closed disk is compact. This gives
 the radial limit at all boundary points, even at a slit approached from
@@ -52,7 +36,5 @@ theorem disk_map_boundary {U : Set ℂ} (ho : IsOpen U) {f : ℂ → ℂ}
     filter_upwards [self_mem_nhdsWithin] with z hz
     exact (mem_ball_zero_iff.mp (hb.mapsTo hz)).trans hr
 
-#check disk_map_boundary
-#print axioms disk_map_boundary
 end
 end BoydClean.Reciprocal

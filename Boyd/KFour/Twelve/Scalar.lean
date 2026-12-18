@@ -98,4 +98,3 @@ theorem step {m n : ℕ} (hm : m = 4) (hn : 1 ≤ n) (hu : n < 2*m)
   nlinarith only [hs, hd, hsum]
 
 end BoydClean.Twelve
-

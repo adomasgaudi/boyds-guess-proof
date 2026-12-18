@@ -112,6 +112,5 @@ theorem complete_labels {P : ℤ[X]} (B : ℝ → ℝ)
     unfold R
     rw [heq t ht, heq _ (regular_neg ht), hr t ht, neg_neg]
 
-#print axioms complete_labels
 end
 end BoydClean.Reciprocal

@@ -133,7 +133,3 @@ theorem disjoint : Pairwise (fun i j => Disjoint (arc (g.t i) (g.len i)) (arc (g
 end GapChart
 end
 end BoydClean.Reciprocal
-
-#print axioms BoydClean.Reciprocal.GapChart.total
-#print axioms BoydClean.Reciprocal.GapChart.disjoint
-#print axioms BoydClean.Reciprocal.GapChart.count

@@ -32,7 +32,6 @@ theorem slit_cluster {P : ℤ[X]} {f : ℂ → ℂ} (hf : DifferentiableOn ℂ f
   have he : ‖f x‖ = 1 := tendsto_nhds_unique (hcont.norm.tendsto.comp htz) (ht.mono_left hle)
   exact (mem_ball_zero_iff.mp (hb.mapsTo hxu)).ne he
 
-
 theorem slit_cluster_eventually {P : ℤ[X]} {f : ℂ → ℂ}
     (hf : DifferentiableOn ℂ f (slitDomain P)) (hb : BijOn f (slitDomain P) (ball 0 1))
     {ι : Type} {l : Filter ι} {z : ι → ℂ} (hz : ∀ᶠ i in l, z i ∈ slitDomain P)
@@ -61,9 +60,6 @@ theorem slit_cluster_tendsto {P : ℤ[X]} {f : ℂ → ℂ}
   obtain ⟨W, hw, ho, hm⟩ := _root_.mem_nhds_iff.mp hV
   exact (slit_cluster_eventually hf hb hz ht ho (fun x hx L hL hn ht' =>
     (hall x hx L hL hn ht').symm ▸ hm)).mono fun _ h => hw h
-
-#print axioms slit_cluster_eventually
-#print axioms slit_cluster_tendsto
 
 end
 end BoydClean.Reciprocal

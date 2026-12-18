@@ -44,4 +44,3 @@ theorem inversion (hs : g.Symmetric) {z : ℂ} (hz : z ∈ g.image) : z⁻¹ ∈
 
 end
 end BoydClean.Reciprocal.GapChart
-#print axioms BoydClean.Reciprocal.GapChart.inversion

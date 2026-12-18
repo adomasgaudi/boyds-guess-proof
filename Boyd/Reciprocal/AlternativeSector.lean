@@ -112,7 +112,3 @@ theorem boyd_reciprocal_quadratic {P : ℤ[X]} (hP : Admissible P) (hr : Recipro
 end
 
 end BoydClean.Reciprocal
-
-#print axioms BoydClean.Reciprocal.boyd_of_power_sector
-#print axioms BoydClean.Reciprocal.boyd_of_real_powers
-#print axioms BoydClean.Reciprocal.boyd_reciprocal_quadratic

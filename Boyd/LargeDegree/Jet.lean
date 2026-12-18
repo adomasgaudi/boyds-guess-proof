@@ -35,7 +35,6 @@ theorem head_cost {g : ℝ⟦X⟧} (hg : IsSchur g) {j : ℕ} (hj : 1 ≤ j) :
   rw [abs_of_nonpos h]
   nlinarith only [H (-coeff 0 g), sq_nonneg (coeff j g - coeff 0 g * coeff 0 g + 1)]
 
-
 /-- The arithmetic contribution is supported on the last index. -/
 theorem jet_bound {g : ℝ⟦X⟧} (hg : IsSchur g) {j : ℕ} (hj : 1 ≤ j)
     (hc : coeff 0 g = 40/61) (u : ℕ → ℝ) (a : ℝ)

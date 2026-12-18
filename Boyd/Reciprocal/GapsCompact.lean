@@ -63,8 +63,3 @@ theorem outer_zero (hP : Admissible P) : 0 ∉ locus (outer (sortedTips P)) :=
 end ArcPair
 end
 end BoydClean.Reciprocal
-
-#print axioms BoydClean.Reciprocal.ArcPair.inner_compact
-#print axioms BoydClean.Reciprocal.ArcPair.outer_compact
-#print axioms BoydClean.Reciprocal.ArcPair.inner_zero
-#print axioms BoydClean.Reciprocal.ArcPair.outer_zero

@@ -200,5 +200,3 @@ theorem boyd_reciprocal_le_seven {P : ℤ[X]} (hP : Admissible P) (hr : Reciproc
 
 end
 end BoydClean.Reciprocal
-
-#print axioms BoydClean.Reciprocal.boyd_reciprocal_le_seven

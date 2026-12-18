@@ -127,5 +127,3 @@ theorem layout (hP : Admissible P) (hr : Reciprocal P) (hm : A.SlitBound) :
 
 end
 end BoydClean.Reciprocal.AngularLabels
-
-#print axioms BoydClean.Reciprocal.AngularLabels.layout

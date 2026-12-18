@@ -71,47 +71,6 @@ theorem phase_mem_slitPlane (h : a ≠ b) (hu : u ≠ 0) (hp : conj u * b = u * 
   rw [Complex.conj_eq_iff_im.mpr hi] at hp
   exact h (mul_left_cancel₀ hu hp.symm)
 
-theorem circleTip_phase (hP : Admissible P) (ha : a ∈ circleTips P) (hb : b ∈ circleTips P)
-    (h : a ≠ b) :
-    arcPhase a b ∈ Complex.slitPlane ∧ -arcPhase a b ∈ Complex.slitPlane := by
-  have ha1 : a ≠ 1 := by simpa using circleTip_pow_ne_one hP ha (k := 1) one_pos
-  have hb1 : b ≠ 1 := by simpa using circleTip_pow_ne_one hP hb (k := 1) one_pos
-  have hn : arcPhase a b ≠ 0 := div_ne_zero (sub_ne_zero.mpr hb1.symm) (sub_ne_zero.mpr ha1.symm)
-  have hp := arcPhase_relation (norm_circleTip ha) (norm_circleTip hb) ha1
-  exact ⟨phase_mem_slitPlane h hn hp,
-    phase_mem_slitPlane h (neg_ne_zero.mpr hn) (by rw [map_neg, neg_mul, neg_mul, hp])⟩
-
-theorem pairCut_union (ha : ‖a‖ = 1) (hb : ‖b‖ = 1)
-    (hu : u ∈ Complex.slitPlane) (hv : -u ∈ Complex.slitPlane)
-    (hp : conj u * b = u * a) :
-    pairCut a b u ∪ pairCut a b (-u) = {z | ‖z‖ = 1} := by
-  refine Set.Subset.antisymm (Set.union_subset (pairCut_circle hb hu hp)
-    (pairCut_circle hb hv (by rw [map_neg, neg_mul, neg_mul, hp]))) ?_
-  intro z hz
-  change ‖z‖ = 1 at hz
-  by_cases h : z = b
-  · exact .inl (.inl h)
-  let q := u * (z - a) / (z - b)
-  have he : conj q = q := by
-    have ha0 := unit_ne_zero ha
-    have hb0 := unit_ne_zero hb
-    have hz0 := unit_ne_zero hz
-    have hn := sub_ne_zero.mpr h
-    have hc : conj u = u * a / b := (eq_div_iff hb0).mpr hp
-    unfold q
-    rw [map_div₀, map_mul, map_sub, map_sub, hc, unit_conj hz, unit_conj ha, unit_conj hb,
-      show z⁻¹ - b⁻¹ = -(z - b) / (z * b) by field_simp; ring]
-    field_simp
-    <;> ring
-  have hi := Complex.conj_eq_iff_im.mp he
-  rcases le_total q.re 0 with hq | hq
-  · left; right
-    exact fun h' => (Complex.mem_slitPlane_iff.mp h').elim (not_lt.mpr hq) (fun hn => hn hi)
-  · right; right
-    rw [neg_mul, neg_div]
-    change -q ∉ Complex.slitPlane
-    simp [Complex.mem_slitPlane_iff, hi, hq]
-
 theorem pairCut_inter (hu : u ≠ 0) :
     pairCut a b u ∩ pairCut a b (-u) = {a, b} := by
   ext z
@@ -137,6 +96,4 @@ theorem pairCut_inter (hu : u ≠ 0) :
 end
 end BoydClean.Reciprocal
 #print axioms BoydClean.Reciprocal.circleTip_im_ne_zero
-#print axioms BoydClean.Reciprocal.circleTip_phase
-#print axioms BoydClean.Reciprocal.pairCut_union
 #print axioms BoydClean.Reciprocal.pairCut_inter

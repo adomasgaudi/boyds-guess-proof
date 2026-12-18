@@ -60,5 +60,3 @@ theorem Pairing.branch {D : ℤ[X]} {E : Set ℂ} (p : Pairing D E) :
 
 end
 end BoydClean.Reciprocal
-
-#print axioms BoydClean.Reciprocal.Pairing.branch

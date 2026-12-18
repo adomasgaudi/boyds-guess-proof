@@ -89,5 +89,3 @@ theorem endpointRatio_boundary {n : ℕ} (t l : Fin n → ℝ) (hl : ∀ i, 0 < 
 
 end
 end BoydClean.Reciprocal
-
-#print axioms BoydClean.Reciprocal.endpointRatio_boundary

@@ -106,5 +106,3 @@ theorem charts (hP : Admissible P) (hr : Reciprocal P) (hm : A.SlitBound) :
 
 end
 end BoydClean.Reciprocal.AngularLabels
-#check BoydClean.Reciprocal.AngularLabels.charts
-#print axioms BoydClean.Reciprocal.AngularLabels.charts

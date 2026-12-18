@@ -1,4 +1,3 @@
-import Boyd.Reciprocal.R4
 import Boyd.Reciprocal.AlternativeExtraction
 import Boyd.Reciprocal.RobinsonHankel
 import Boyd.Reciprocal.RobinsonAlgebra
@@ -40,15 +39,6 @@ theorem square_of_contour_data {D : ℤ[X]} {d : ℕ} {g : PowerSeries ℤ} {p :
   rw [← ht k hk]
   simpa only [zpow_natCast] using ha k
 
-theorem robinsonCriterion : RobinsonCriterion := by
-  intro D d g E F p hrev hdeg hg hg0 hE h0 _ _ hF hsq hp hn hsmall
-  obtain ⟨L, a, e, C, ρ, K, ha, he, ht, hC, hρ, hlt, hK, hz, hb, hL⟩ :=
-    exists_contour_data hrev hdeg hg hg0 hE h0 hF hsq hn hsmall
-  exact square_of_contour_data hg hp hn ha he ht hC hρ hlt hK hz hb hL
-
 #print axioms square_of_contour_data
-#print axioms robinsonCriterion
 end
 end BoydClean.Reciprocal
-
-

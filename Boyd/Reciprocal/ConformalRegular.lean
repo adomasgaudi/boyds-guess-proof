@@ -31,6 +31,3 @@ theorem regular_ray_mem (ht : ∀ w ∈ needleTips P, ¬ OnRay w t)
   ⟨by simpa [mem_ball, rayPoint_norm, abs_of_pos hr.1] using hr.2, regular_ray_not_cut ht hr.1⟩
 
 end BoydClean.Reciprocal
-
-#print axioms BoydClean.Reciprocal.regular_ray_mem
-#print axioms BoydClean.Reciprocal.regular_ray_ball

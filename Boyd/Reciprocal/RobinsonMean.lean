@@ -65,6 +65,5 @@ theorem disk_mean_arc_le {F : ℂ → ℂ} (hf : DifferentiableOn ℂ F (ball 0 
   rw [← re, ← mul_assoc, mul_inv_cancel₀ (by positivity), one_mul]
   exact hu
 
-#print axioms disk_mean_arc_le
 end
 end BoydClean.Reciprocal

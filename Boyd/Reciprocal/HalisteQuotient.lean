@@ -30,7 +30,7 @@ private theorem separate (t l : Fin n → ℝ) (hl : ∀ i, 0 < l i)
       (by rw [Complex.exp_ofReal_mul_I_im]; exact Real.sin_pos_of_pos_of_lt_pi (by linarith [hl i]) (by linarith))
     apply hn
     rw [sq, ← Complex.exp_add, ← add_mul, ← Complex.ofReal_add, add_halves, he']
-  · exact Set.disjoint_left.mp (hd h) 
+  · exact Set.disjoint_left.mp (hd h)
       (show z ∈ arc (t i) (l i) from ⟨t i, ⟨le_rfl, le_add_of_nonneg_right (hl i).le⟩, hi⟩)
       ⟨t j + l j, ⟨le_add_of_nonneg_right (hl j).le, le_rfl⟩, hj⟩
 
@@ -195,4 +195,3 @@ theorem haliste : HalisteStatement := by
 
 end
 end BoydClean.Reciprocal.Endpoint
-#print axioms BoydClean.Reciprocal.Endpoint.haliste

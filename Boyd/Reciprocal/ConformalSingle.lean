@@ -124,5 +124,3 @@ theorem singleBarrier_exists {w : ℂ} (hw : 1 < ‖w‖) : Nonempty (SingleBarr
 
 end
 end BoydClean.Reciprocal
-
-#print axioms BoydClean.Reciprocal.singleBarrier_exists

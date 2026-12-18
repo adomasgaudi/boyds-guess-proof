@@ -1,6 +1,6 @@
 import Boyd.Reciprocal.AlternativeVacant
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Cotangent
-import Boyd.Reciprocal.GapsIntersection
+import Boyd.Reciprocal.GapsCompact
 
 namespace BoydClean.Reciprocal.AngularLabels
 open Polynomial Set Real
@@ -156,8 +156,6 @@ theorem above_source (hP : Admissible P) (hz : ArcPair.Valid z)
 
 end
 end BoydClean.Reciprocal.AngularLabels
-#print axioms BoydClean.Reciprocal.AngularLabels.above_source
-
 
 namespace BoydClean.Reciprocal.AngularLabels
 open Polynomial Set Real
@@ -233,4 +231,3 @@ theorem missing_ray (hP : Admissible P) {w : ℂ} (hw : w ≠ 0) {t v : ℝ}
 
 end
 end BoydClean.Reciprocal.AngularLabels
-#print axioms BoydClean.Reciprocal.AngularLabels.missing_ray

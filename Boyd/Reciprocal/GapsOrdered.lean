@@ -141,7 +141,3 @@ def outerPairs (hP : Admissible P) : CirclePairs P (locus (outer (sortedTips P))
 end ArcPair
 end
 end BoydClean.Reciprocal
-
-#print axioms BoydClean.Reciprocal.sortedTips_ordered
-#print axioms BoydClean.Reciprocal.ArcPair.innerPairs
-#print axioms BoydClean.Reciprocal.ArcPair.outerPairs

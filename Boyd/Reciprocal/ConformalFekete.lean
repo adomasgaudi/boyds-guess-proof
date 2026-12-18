@@ -81,7 +81,6 @@ private theorem extremal {K : Set ℂ} (hc : IsCompact K) (hi : K.Infinite) (n :
   exact le_of_sq_le_sq (le_of_mul_le_mul_right hm hr)
     (prod_nonneg fun _ _ => norm_nonneg _)
 
-
 theorem fekete_bound {K : Set ℂ} (hc : IsCompact K) (hi : K.Infinite)
     {t : ℝ} (ht : 0 < t)
     (hbad : ∀ p : ℂ[X], p.Monic → 0 < p.natDegree →
@@ -127,5 +126,3 @@ theorem fekete_bound {K : Set ℂ} (hc : IsCompact K) (hi : K.Infinite)
 
 end
 end BoydClean.Reciprocal
-
-#print axioms BoydClean.Reciprocal.fekete_bound

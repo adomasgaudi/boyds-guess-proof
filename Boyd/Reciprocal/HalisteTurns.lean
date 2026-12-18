@@ -26,6 +26,5 @@ theorem slit_turn_bound {P : ℤ[X]} {f : ℂ → ℂ} (hf : DifferentiableOn �
       (div_lt_iff₀ hp).mpr (by rw [mul_comm]; exact ht.2)⟩
   simpa only [rayPoint, mul_div_cancel₀ _ hp.ne'] using h _ hmem V ho hv
 
-#print axioms slit_turn_bound
 end
 end BoydClean.Reciprocal

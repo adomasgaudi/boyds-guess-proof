@@ -4,15 +4,19 @@ Partial result. See the exact statement of [BoydClean.boydExtended](Boyd.lean).
 
 ## Verification level
 
-We ran the local checks under the original module paths with cached imports. Some cached proof objects predate removal of three unused declarations. Reversing the path and import changes restores the checked sources byte for byte. We have not rebuilt the renamed project from source.
+We recompiled the affected project modules under their original module paths and checked the theorem's type, expanded statement, earlier coverage cases, and axioms. The audit found the expected project modules and resolved all references in their declarations. Unchanged imports and imports whose source only lost diagnostics or whitespace reused cached proof objects. Some baseline cached objects predate removal of three unused declarations. Reversing the public path and import changes restores the checked source tree. A clean build under the public paths remains unverified.
+
+The Lean source closure contains 850,316 Unicode characters on 19,824 lines across 205 files. The preceding snapshot contained 889,972 characters.
 
 Floating-point search suggests certificates that Lean’s kernel checks with exact integer arithmetic. Generation can fail on a different platform.
+
+The retained Dimitrov vendor files preserve their upstream attribution. [Vendor license](Vendor/MlgrahamDimitrov/LICENSE).
 
 | Check | Result |
 | --- | --- |
 | Q1 · Axioms | Lean reported only the three axioms below. |
-| Q2 · Definitions | The local comparison checked the definitions referenced by a separately written statement and 26 primitives. Independent review remains open. |
-| Q3 · Statement | A local adapter applied [the public theorem](Boyd.lean) to the frozen question. `Lake.Check.compareAt` matched the result. No sandboxed `lake comparator --paranoid` pass has been established. |
+| Q2 · Definitions | The local comparison on `a165d24f` checked the definitions referenced by a separately written statement and 26 primitives. Independent review remains open. |
+| Q3 · Statement | Lean checked the same theorem type and the expanded formulation. The local adapter on the original-path sources for `a165d24f` matched the frozen question with `Lake.Check.compareAt`. A sandboxed `lake comparator --paranoid` pass remains unverified. |
 | Q4 · Clean isolated build | Unverified |
 | Q5 · Independent kernel replay | Unverified |
 

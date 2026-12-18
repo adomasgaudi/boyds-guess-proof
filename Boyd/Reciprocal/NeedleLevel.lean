@@ -133,6 +133,3 @@ theorem level_surj (hr : r ∈ Ioo (0 : ℝ) 1) : Surjective (level U f r) := by
 end PolarMap
 end
 end BoydClean.Reciprocal
-
-#print axioms BoydClean.Reciprocal.PolarMap.level_strict
-#print axioms BoydClean.Reciprocal.PolarMap.level_surj

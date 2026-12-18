@@ -104,9 +104,5 @@ theorem injOn_disk_limit (ho : IsOpen U) (hc : IsPreconnected U) (hz : 0 ∈ U)
     (dist_pos.mpr (sub_ne_zero.mp (hnz x (mem_closedBall_self hr.le)))) hx'))
     (by simpa only [one_div] using hmax)
 
-#print axioms disk_normal_limit
-#print axioms injOn_disk_limit
 end
 end BoydClean.Reciprocal
-
-

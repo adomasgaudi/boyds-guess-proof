@@ -52,7 +52,6 @@ private theorem trace_poly {n : ℕ} {p : ℂ[X]} (hp : p.Monic) (hd : p.natDegr
     simp only [f, eval_mul, eval_C, trace_power hz]
     ring
 
-
 /-- Weighted monic test on an inversion-stable set, with no topological
 assumptions. Raising p to arbitrarily high powers absorbs the trace loss. -/
 theorem capacityLE_of_weighted {E : Set ℂ} {B r : ℝ} {p : ℂ[X]}

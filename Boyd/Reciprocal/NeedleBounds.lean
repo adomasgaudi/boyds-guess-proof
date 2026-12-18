@@ -118,5 +118,3 @@ theorem needleHarmonicMeasure_bound (hP : Admissible P) (hr : Reciprocal P) :
 end
 
 end BoydClean.Reciprocal
-#print axioms BoydClean.Reciprocal.needleCapacity_bound
-#print axioms BoydClean.Reciprocal.needleHarmonicMeasure_bound

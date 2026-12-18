@@ -122,5 +122,3 @@ theorem analytic_labels :
 
 end
 end BoydClean.Reciprocal.PolarMap
-#check BoydClean.Reciprocal.PolarMap.analytic_labels
-#print axioms BoydClean.Reciprocal.PolarMap.analytic_labels

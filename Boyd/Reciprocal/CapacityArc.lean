@@ -35,7 +35,6 @@ private theorem double_step {K : Set ℂ} {r : ℝ} {p : ℂ[X]} {m : ℕ}
       rw [sq_abs] at hsq
       nlinarith
 
-
 theorem capacityLE_of_phase {K : Set ℂ} {r : ℝ} {p : ℂ[X]} {m : ℕ}
     (hr : 0 ≤ r) (hp : p.Monic) (hm : m < p.natDegree)
     (hu : ∀ z ∈ K, ‖z ^ m‖ ≤ 1)
@@ -65,7 +64,6 @@ theorem capacityLE_of_phase {K : Set ℂ} {r : ℝ} {p : ℂ[X]} {m : ℕ}
   obtain ⟨x, hx, hx'⟩ := he z hz
   rw [hx, norm_mul, Complex.norm_real, Real.norm_eq_abs]
   exact (mul_le_of_le_one_left (abs_nonneg _) (hv z hz)).trans_lt (hx'.trans_lt (by linarith))
-
 
 theorem capacityLE_real_segment {K : Set ℂ} {c r : ℝ} (hr : 0 ≤ r)
     (hK : ∀ z ∈ K, ∃ x : ℝ, z = x ∧ |x - c| ≤ 2 * r) : CapacityLE K r := by

@@ -118,7 +118,6 @@ theorem radial_pairSum {K : Set ℂ} (hb : ∀ x : K, ‖(x : ℂ)‖ = 1) {ρ :
       Nat.cast_succ]
     linarith [ih y hq]
 
-
 theorem kernel_energy_eq {k : ℕ} (x : Fin k → ℂ) :
     (∑ i, ∑ j, diskKernel (x i) (x j)) =
       2 * pairSum diskKernel x + ∑ i, diskKernel (x i) (x i) := by
@@ -251,7 +250,6 @@ theorem eventually_kernelProduct_lt {K L : Set ℂ} (hc : IsCompact K)
 
 end DiskQuotient
 
-
 theorem DiskQuotient.capacityLE {n : ℕ} (Q : DiskQuotient n)
     {K L : Set ℂ} (hc : IsCompact K) (hK : ∀ x : K, ‖(x : ℂ)‖ = 1)
     (hu : ∀ x : L, ‖(x : ℂ)‖ = 1)
@@ -301,10 +299,5 @@ theorem DiskQuotient.capacityLE {n : ℕ} (Q : DiskQuotient n)
     n * (-(m : ℝ) * (m - 1) * A + m * C) at hup
   linarith [mul_lt_mul_of_pos_left hlarge (mul_pos hnn hm')]
 
-#check DiskQuotient.capacityLE
-#print axioms DiskQuotient.capacityLE
-#print axioms lower_energy
-#print axioms DiskQuotient.eventually_kernelProduct_lt
-#print axioms sample_pairSum
 end
 end BoydClean.Reciprocal

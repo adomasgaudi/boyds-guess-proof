@@ -41,6 +41,5 @@ theorem tdCap_rotated_arc {u : ℂ} (hu : ‖u‖ = 1) {L : ℝ} (hl : 0 ≤ L) 
   exact tdN_lower (D := 2) (by norm_num) (fun x y : S =>
     (norm_sub_le _ _).trans (by rw [x.property.1, y.property.1]; norm_num)) hk _
 
-#print axioms tdCap_rotated_arc
 end
 end BoydClean.Reciprocal

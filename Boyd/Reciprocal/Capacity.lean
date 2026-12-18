@@ -31,12 +31,5 @@ theorem capacityLE_preimage_monic {K : Set ℂ} {r : ℝ} {q : ℂ[X]}
     rw [eval_comp, natDegree_comp, Nat.mul_comm, pow_mul]
     exact hK _ hz
 
-theorem capacityLE_preimage_pow {K : Set ℂ} {r : ℝ} {J : ℕ}
-    (h : CapacityLE K (r ^ J)) (hr : 0 ≤ r) (hJ : 0 < J) :
-    CapacityLE {z : ℂ | z ^ J ∈ K} r := by
-  simpa only [eval_pow, eval_X] using capacityLE_preimage_monic (q := (X : ℂ[X]) ^ J)
-    (by simpa only [natDegree_X_pow] using h) hr (monic_X.pow J)
-    (by simpa only [natDegree_X_pow] using hJ)
-
 end
 end BoydClean.Reciprocal

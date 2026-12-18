@@ -1,52 +1,65 @@
 import Boyd.Reciprocal.HalisteMaximum
 import Boyd.Reciprocal.HalisteLimit
 import Mathlib.Analysis.Complex.Schwarz
+import Vendor.MlgrahamDimitrov.HoloInverse
 
 namespace BoydClean.Reciprocal
 open Filter Metric Set
 open scoped Topology ComplexConjugate
 noncomputable section
 
-/-- Comparison with an arbitrary holomorphic map of the same domain into
-the disk. The quotient is regularized at zero by divided differences. -/
-theorem disk_map_compare {U : Set ℂ} (ho : IsOpen U) (hu : Bornology.IsBounded U)
-    (hz : 0 ∈ U) {f : ℂ → ℂ} (hf : DifferentiableOn ℂ f U)
-    (hb : BijOn f U (ball 0 1)) (h0 : f 0 = 0) (hd : deriv f 0 ≠ 0)
-    {g : ℂ → ℂ} (hg : DifferentiableOn ℂ g U) (hg0 : g 0 = 0)
-    (hgb : ∀ z ∈ U, ‖g z‖ ≤ 1) {z : ℂ} (h : z ∈ U) : ‖g z‖ ≤ ‖f z‖ := by
-  let q := dslope g 0 / dslope f 0
-  have he (x : ℂ) : x * dslope f 0 x = f x := by simpa [h0] using sub_smul_dslope f 0 x
-  have he' (x : ℂ) : x * dslope g 0 x = g x := by simpa [hg0] using sub_smul_dslope g 0 x
-  have hn : ∀ x ∈ U, dslope f 0 x ≠ 0 := by
-    intro x hx h'
-    have hfx : f x = f 0 := by rw [← he, h', mul_zero, h0]
-    obtain rfl := hb.injOn hx hz hfx
-    exact hd ((dslope_same _ _).symm.trans h')
-  have hq : DifferentiableOn ℂ q U :=
-    ((Complex.differentiableOn_dslope (ho.mem_nhds hz)).mpr hg).div
-      ((Complex.differentiableOn_dslope (ho.mem_nhds hz)).mpr hf) hn
-  have hmul (x : ℂ) (hx : x ∈ U) : ‖q x‖ * ‖f x‖ = ‖g x‖ := by
-    rw [← norm_mul, ← he, ← he', show q x = dslope g 0 x / dslope f 0 x from rfl,
-      mul_left_comm, div_mul_cancel₀ _ (hn x hx)]
-  have hq1 : ‖q z‖ ≤ 1 := by
-    refine norm_le_of_boundary_eventually ho hu hq ?_ h
-    intro x hx c hc
-    have hc0 := zero_lt_one.trans hc
-    have ht := (disk_map_boundary ho hf hb hx).eventually
-      (lt_mem_nhds ((div_lt_one hc0).mpr hc))
-    filter_upwards [self_mem_nhdsWithin, ht] with y hy hy'
-    have hpos := (div_pos one_pos hc0).trans hy'
-    apply lt_of_mul_lt_mul_right _ hpos.le
-    rw [hmul y hy]
-    exact (hgb y hy).trans_lt (((div_lt_iff₀ hc0).mp hy').trans_eq (mul_comm _ _))
-  rw [← hmul z h]
-  exact mul_le_of_le_one_left (norm_nonneg _) hq1
-
-theorem disk_map_norm_ge {U : Set ℂ} (ho : IsOpen U) (hu : U ⊆ ball 0 1) (hz : 0 ∈ U)
+/-- Transfer a map on the slit domain to the disk via the holomorphic inverse. -/
+theorem disk_reparametrize {U : Set ℂ} (ho : IsOpen U) (hc : IsPreconnected U) (hz : 0 ∈ U)
     {f : ℂ → ℂ} (hf : DifferentiableOn ℂ f U) (hb : BijOn f U (ball 0 1))
-    (h0 : f 0 = 0) (hd : deriv f 0 ≠ 0) {z : ℂ} (h : z ∈ U) : ‖z‖ ≤ ‖f z‖ :=
-  disk_map_compare ho (isBounded_ball.subset hu) hz hf hb h0 hd (g := id)
-    differentiableOn_id rfl (fun _ hw => (mem_ball_zero_iff.mp (hu hw)).le) h
+    (h0 : f 0 = 0) (hd : deriv f 0 ≠ 0) {g : ℂ → ℂ} (hg : DifferentiableOn ℂ g U)
+    (hg0 : g 0 = 0) (hgb : MapsTo g U (closedBall 0 1)) :
+    ∃ q : ℂ → ℂ, DifferentiableOn ℂ q (ball 0 1) ∧ MapsTo q (ball 0 1) (closedBall 0 1) ∧
+      q 0 = 0 ∧ EqOn (q ∘ f) g U ∧ deriv q 0 * deriv f 0 = deriv g 0 := by
+  let p := Function.invFunOn f U
+  have hp := LeanEval.HoloInverse.differentiableOn_invFunOn ho hc isOpen_ball hf hb hz hd
+  have hleft := hb.injOn.leftInvOn_invFunOn
+  have hm := hb.surjOn.mapsTo_invFunOn
+  have he : EqOn ((g ∘ p) ∘ f) g U := fun z hz => congrArg g (hleft hz)
+  have he0 : (g ∘ p) 0 = 0 := by simpa only [Function.comp_apply, h0] using (he hz).trans hg0
+  refine ⟨g ∘ p, hg.comp hp hm, hgb.comp hm, he0, he, ?_⟩
+  have hq := (hg.comp hp hm).differentiableAt
+    (ball_mem_nhds (0 : ℂ) (zero_lt_one : (0 : ℝ) < 1))
+  have hq' : HasDerivAt (g ∘ p) (deriv (g ∘ p) 0) (f 0) := by
+    rw [h0]
+    exact hq.hasDerivAt
+  have hd' := hq'.comp 0 (hf.differentiableAt (ho.mem_nhds hz)).hasDerivAt
+  refine (hd'.congr_of_eventuallyEq ?_).deriv.symm
+  filter_upwards [ho.mem_nhds hz] with w hw using (he hw).symm
+
+theorem disk_dslope_le {q : ℂ → ℂ} (hq : DifferentiableOn ℂ q (ball 0 1))
+    (hm : MapsTo q (ball 0 1) (closedBall 0 1)) (h0 : q 0 = 0) {z : ℂ}
+    (hz : z ∈ ball 0 1) : ‖dslope q 0 z‖ ≤ 1 := by
+  simpa [h0] using Complex.norm_dslope_le_div_of_mapsTo_ball hq (by simpa [h0] using hm) hz
+
+theorem disk_dslope_eq {q : ℂ → ℂ} (hq : DifferentiableOn ℂ q (ball 0 1))
+    (hm : MapsTo q (ball 0 1) (closedBall 0 1)) (h0 : q 0 = 0) {z : ℂ}
+    (hz : z ∈ ball 0 1) (he : ‖dslope q 0 z‖ = 1) :
+    EqOn (dslope q 0) (fun _ => deriv q 0) (ball 0 1) := by
+  have hmax : IsMaxOn (norm ∘ dslope q 0) (ball 0 1) z :=
+    fun w hw => (disk_dslope_le hq hm h0 hw).trans_eq he.symm
+  have hd := (Complex.differentiableOn_dslope
+    (ball_mem_nhds (0 : ℂ) (zero_lt_one : (0 : ℝ) < 1))).mpr hq
+  have heq := Complex.eqOn_of_isPreconnected_of_isMaxOn_norm
+    (convex_ball (0 : ℂ) (1 : ℝ)).isPreconnected isOpen_ball hd hz hmax
+  intro w hw
+  exact (heq hw).trans ((heq (mem_ball_self zero_lt_one)).symm.trans (dslope_same q 0))
+
+theorem disk_map_norm_ge {U : Set ℂ} (ho : IsOpen U) (hu : U ⊆ ball 0 1)
+    (hc : IsPreconnected U) (hz : 0 ∈ U) {f : ℂ → ℂ} (hf : DifferentiableOn ℂ f U)
+    (hb : BijOn f U (ball 0 1)) (h0 : f 0 = 0) (hd : deriv f 0 ≠ 0)
+    {z : ℂ} (h : z ∈ U) : ‖z‖ ≤ ‖f z‖ := by
+  obtain ⟨q, hq, hm, hq0, he, _⟩ :=
+    disk_reparametrize ho hc hz hf hb h0 hd (g := id) differentiableOn_id rfl
+      (fun _ hw => ball_subset_closedBall (hu hw))
+  calc
+    ‖z‖ = ‖q (f z)‖ := congrArg norm (he h).symm
+    _ ≤ ‖f z‖ := Complex.norm_le_norm_of_mapsTo_ball hq hm hq0
+      (mem_ball_zero_iff.mp (hb.mapsTo h))
 
 private theorem disk_quotient_lt {a b : ℂ} (ha : ‖a‖ < 1) (hb : ‖b‖ < 1) :
     ‖a - b‖ < ‖1 - conj b * a‖ := by
@@ -110,7 +123,5 @@ theorem disk_deriv_bound {U : Set ℂ} {f : ℂ → ℂ} (hf : DifferentiableOn 
   apply le_of_mul_le_mul_right _ hR
   nlinarith [pow_le_pow_left₀ (norm_nonneg z) (hlo z hzU) 2, sq_nonneg (1 - ‖z‖)]
 
-#print axioms disk_map_norm_ge
-#print axioms disk_deriv_bound
 end
 end BoydClean.Reciprocal

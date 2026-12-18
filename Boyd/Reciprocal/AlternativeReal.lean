@@ -143,5 +143,3 @@ theorem boyd_real_root_le_twelve {P : ℤ[X]} (hP : Admissible P) (hr : Reciproc
 end
 
 end BoydClean.Reciprocal
-
-#print axioms BoydClean.Reciprocal.boyd_real_root_le_twelve

@@ -86,7 +86,5 @@ theorem slit_interval_bound {P : ℤ[X]} {f : ℂ → ℂ} (hf : DifferentiableO
     Real.norm_eq_abs, abs_of_pos hr]
   exact hrr
 
-#check slit_interval_bound
-#print axioms slit_interval_bound
 end
 end BoydClean.Reciprocal

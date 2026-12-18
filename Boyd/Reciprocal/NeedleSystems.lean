@@ -73,6 +73,3 @@ def toCutSystem (hP : Admissible P) (hr : Reciprocal P) (hs : offCircleShare P =
 end
 
 end BoydClean.Reciprocal.BoundaryPartition
-
-#print axioms BoydClean.Reciprocal.BoundaryPartition.toCutSystems
-#print axioms BoydClean.Reciprocal.BoundaryPartition.toCutSystem

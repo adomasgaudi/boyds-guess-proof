@@ -83,8 +83,5 @@ theorem slit_deriv_bound {P : ℤ[X]} {f : ℂ → ℂ}
     ‖deriv f 0‖ ≤ ((needleTips P).map singleCapacity).prod :=
   slit_scale_le_deriv (fun _ hw => singleBarrier_exists (norm_needleTip hw)) hf hm h0
 
-#check slit_deriv_bound
-#print axioms slit_deriv_bound
-#print axioms slit_scale_le_deriv
 end
 end BoydClean.Reciprocal

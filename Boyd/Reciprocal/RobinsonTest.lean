@@ -33,8 +33,5 @@ theorem slitTest_div (h0 : f 0 = 0) {z : ℂ} (hz : z ≠ 0) :
   rw [slitTest, dslope_of_ne _ hz, slope_def_field, h0, sub_zero, sub_zero, inv_div,
     add_div, mul_div_cancel_left₀ _ hz, div_eq_mul_inv z, mul_div_cancel_left₀ _ hz]
 
-#print axioms slitTest_diff
-#print axioms slitTest_div
-
 end
 end BoydClean.Reciprocal

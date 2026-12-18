@@ -29,5 +29,3 @@ theorem reflected_gap {P : ℤ[X]} {f : ℂ → ℂ} (hf : DifferentiableOn ℂ 
   rw [hs', h' hu', map_add, map_inv₀, ← hc _ hmem, map_inv₀, conj_conj]
 
 end BoydClean.Reciprocal
-
-#print axioms BoydClean.Reciprocal.reflected_gap

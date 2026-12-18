@@ -135,4 +135,3 @@ theorem inputs {m : ℕ} (hm : m = 4) {E : ℝ⟦X⟧} {a : ℕ → ℝ}
   linarith only [hcost,hoff,hg,hsum]
 
 end BoydClean.Twelve
-

@@ -101,7 +101,5 @@ theorem square_on_radial {w z : ℂ} (hw : 1 < ‖w‖) (hz : z ∈ radial w) :
     field_simp
     nlinarith
 
-#print axioms square_slitPlane
-#print axioms square_on_radial
 end
 end BoydClean.Reciprocal.SlitAngle

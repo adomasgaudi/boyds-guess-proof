@@ -67,34 +67,7 @@ theorem pair_actual_tips {P Q R : ℤ[X]} {E : Set ℂ}
       Function.comp_apply]
     ring
 
-/-- It suffices to rule out non-even counterexamples in the small logarithmic
-range. No parity or degree assumption occurs in the conclusion. -/
-theorem descent
-    (H : ∀ P : ℤ[X], Admissible P → Reciprocal P → P.comp (-X) ≠ P →
-      (P.natDegree : ℝ) * Real.log (house P) ≤ 0.423 → False) :
-    ∀ P : ℤ[X], Admissible P → Reciprocal P → BoydIneq plastic P := by
-  suffices h : ∀ n : ℕ, ∀ P : ℤ[X], P.natDegree = n → Admissible P → Reciprocal P →
-      ¬ (P.natDegree : ℝ) * Real.log (house P) ≤ 0.423 by
-    intro P hP hr
-    rw [boydIneq_iff_house hP]
-    by_contra hb
-    have hp := one_le_house hP
-    have hl := Real.log_lt_log (pow_pos (by linarith : 0 < house P) _) (lt_of_not_ge hb)
-    rw [Real.log_pow, Real.log_rpow plastic_pos] at hl
-    exact h _ P rfl hP hr (by linarith [log_plastic_lt])
-  intro n
-  induction n using Nat.strong_induction_on with
-  | _ n ih =>
-    intro P hn hP hr hc
-    by_cases he : P.comp (-X) = P
-    · obtain ⟨R, hR⟩ := exists_expand_of_comp_neg_X_eq he
-      rw [natDegree_mul_log_house_of_expand hP hR] at hc
-      exact ih R.natDegree (hn ▸ natDegree_lt_of_expand hP hR) R rfl (hP.of_expand hR)
-        (hr.of_expand hR) hc
-    · exact H P hP hr he hc
-
 end
 end BoydClean.Reciprocal
 
 #print axioms BoydClean.Reciprocal.pair_actual_tips
-#print axioms BoydClean.Reciprocal.descent

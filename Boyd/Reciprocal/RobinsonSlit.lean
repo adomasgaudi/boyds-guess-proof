@@ -17,22 +17,13 @@ theorem exists_slit_map (P : ℤ[X]) :
   have ho := isOpen_slitDomain P
   have hc := slitDomain_simplyConnected P
   have hz := zero_mem_slitDomain P
-  have hu : slitDomain P ⊆ ball 0 1 := fun _ h => h.1
-  obtain ⟨f, hf, hb, h0, hd⟩ := exists_disk_map ho hc hz hu
-  exact normalize_disk_map ho hc.isPathConnected.isConnected.isPreconnected hz hu
+  obtain ⟨f, hf, hb, h0, hd⟩ := exists_disk_map ho hc hz (fun _ h => h.1)
+  exact normalize_disk_map ho hc.isPathConnected.isConnected.isPreconnected hz
     (fun _ h => slitDomain_conj h) hf hb h0 hd
 
 variable {P : ℤ[X]} {f : ℂ → ℂ}
 
-theorem slit_deriv_ne_zero (hf : DifferentiableOn ℂ f (slitDomain P))
-    (hb : BijOn f (slitDomain P) (ball 0 1)) (hd : deriv f 0 ≠ 0)
-    {z : ℂ} (hz : z ∈ slitDomain P) : deriv f z ≠ 0 :=
-  LeanEval.HoloInverse.deriv_ne_zero (isOpen_slitDomain P)
-    (slitDomain_simplyConnected P).isPathConnected.isConnected.isPreconnected
-    isOpen_ball hf hb (zero_mem_slitDomain P) hd hz
-
 #print axioms exists_slit_map
-#print axioms slit_deriv_ne_zero
 
 end
 end BoydClean.Reciprocal

@@ -50,9 +50,5 @@ theorem haliste_of_endpoints
   rw [← Real.rpow_mul_natCast ha, div_mul_cancel₀ _ hn', Real.rpow_one]
   exact tdCap_rotated_arc hu hL hs.le
 
-#check haliste_of_endpoints
-#print axioms haliste_of_endpoints
-#print axioms endpointRatio_interior
-#print axioms endpointRatio_boundary
 end
 end BoydClean.Reciprocal

@@ -48,7 +48,6 @@ theorem greedy_pairProduct {K : Set ℂ} (hK : K.Nonempty) {t : ℝ} (ht : 0 < t
       (n : ℝ) + n * (n - 1) / 2 by ring, Real.rpow_add ht, Real.rpow_natCast]
     exact mul_le_mul hx hz (by positivity) (le_trans (by positivity) hx)
 
-
 def tdN (K : Set ℂ) (n : ℕ) : ℝ :=
   ⨆ z : Fin n → K, pairProduct z ^ ((2 : ℝ) / ((n : ℝ) * (n - 1)))
 
@@ -89,7 +88,6 @@ theorem tdN_lower {K : Set ℂ} {D : ℝ} (hD : 1 ≤ D)
   · exact hb _ _
   · exact hD
 
-
 /-- The upper-bound direction of the Chebyshev–Fekete equivalence. -/
 theorem capacityLE_of_tdCap_le_bounded {K : Set ℂ} {r D : ℝ} (hr : 0 ≤ r)
     (hD : 1 ≤ D) (hb : ∀ x y : K, ‖(x : ℂ) - y‖ ≤ D) (h : tdCap K ≤ r) :
@@ -124,10 +122,6 @@ theorem capacityLE_of_tdCap_le {K : Set ℂ} {r : ℝ} (hr : 0 ≤ r)
   intro x y
   exact (norm_sub_le _ _).trans (by rw [hb x, hb y]; norm_num)
 
-#print axioms capacityLE_of_tdCap_le
-#print axioms tdN_lower
-
-
 def arc (t ℓ : ℝ) : Set ℂ :=
   {z | ∃ u ∈ Set.Icc t (t + ℓ), z = Complex.exp (u * Complex.I)}
 
@@ -160,6 +154,5 @@ theorem haliste_capacity (h : HalisteStatement) {J : ℕ} (hJ : 1 ≤ J) (t ℓ 
     obtain ⟨i, hi⟩ := Set.mem_iUnion.mp x.property
     exact arc_norm hi
 
-#print axioms haliste_capacity
 end
 end BoydClean.Reciprocal

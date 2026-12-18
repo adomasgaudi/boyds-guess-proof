@@ -188,6 +188,3 @@ def secondChart (hP : Admissible P) (hr : Reciprocal P) (hs : offCircleShare P <
 end BoundaryPartition
 end
 end BoydClean.Reciprocal
-
-#print axioms BoydClean.Reciprocal.BoundaryPartition.firstChart
-#print axioms BoydClean.Reciprocal.BoundaryPartition.secondChart

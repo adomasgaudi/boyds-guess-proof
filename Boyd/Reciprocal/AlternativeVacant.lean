@@ -134,6 +134,3 @@ theorem missing_iff {b : BoundaryPartition P}
 
 end
 end BoydClean.Reciprocal.AngularLabels
-#print axioms BoydClean.Reciprocal.AngularLabels.missing_iff
-
-#print axioms BoydClean.Reciprocal.AngularLabels.missing_inv

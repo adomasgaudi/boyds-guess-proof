@@ -91,6 +91,3 @@ theorem reciprocal_of_boundary_data
 
 end
 end BoydClean.Reciprocal
-#print axioms BoydClean.Reciprocal.BoundaryData.contradiction
-
-#print axioms BoydClean.Reciprocal.reciprocal_of_boundary_data

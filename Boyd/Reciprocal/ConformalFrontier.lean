@@ -80,6 +80,3 @@ theorem regular_dense (P : ℤ[X]) : Dense {t : ℝ | ∀ w ∈ needleTips P, ¬
 
 end
 end BoydClean.Reciprocal
-
-#print axioms BoydClean.Reciprocal.maximal_ray
-#print axioms BoydClean.Reciprocal.regular_dense

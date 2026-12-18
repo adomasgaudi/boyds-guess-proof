@@ -4,6 +4,7 @@ import Boyd.Reciprocal.ConformalGap
 import Boyd.Reciprocal.HalisteScale
 import Boyd.Reciprocal.HalisteSchwarz
 import Boyd.Reciprocal.RobinsonTest
+import Boyd.Reciprocal.SlitDomain
 
 namespace BoydClean.Reciprocal
 open Polynomial Filter Finset Metric Set
@@ -80,6 +81,7 @@ theorem mixed_transfer (d : MixedDomain E) (hn : radialCuts P ⊆ E)
     have hx0 : x ≠ 0 := norm_ne_zero_iff.mp (hx.trans_ne one_ne_zero)
     obtain ⟨H, hH, hgap⟩ := reflected_gap hf hb.mapsTo
       (fun _ hz => disk_map_norm_ge (isOpen_slitDomain P) (fun _ h => h.1)
+        ((slitDomain_star P).isPathConnected (zero_mem_slitDomain P)).isConnected.isPreconnected
         (zero_mem_slitDomain P) hf hb h0 hd hz) hc hx (fun h => hxe (hn h))
     refine ⟨fun z => p.eval (H z) / A 0, ?_, ?_⟩
     · exact ((p.differentiable.analyticAt _).comp hH).div analyticAt_const hne
@@ -89,4 +91,3 @@ theorem mixed_transfer (d : MixedDomain E) (hn : radialCuts P ⊆ E)
 
 end
 end BoydClean.Reciprocal
-#print axioms BoydClean.Reciprocal.mixed_transfer

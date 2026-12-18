@@ -35,7 +35,5 @@ theorem slit_turn_bound_of_level {P : ℤ[X]} {f : ℂ → ℂ} (m : PolarMap (s
   exact tendsto_nhds_unique_of_eventuallyEq htx ht'
     ((hr.filter_mono hl).mono fun r hr => m.point_ray hr t)
 
-#check slit_turn_bound_of_level
-#print axioms slit_turn_bound_of_level
 end
 end BoydClean.Reciprocal

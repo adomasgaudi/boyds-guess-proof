@@ -96,5 +96,3 @@ theorem haliste_of_positive (h : ∀ (n : ℕ), 1 ≤ n → ∀ t ℓ : Fin n �
 
 end
 end BoydClean.Reciprocal
-
-#print axioms BoydClean.Reciprocal.haliste_of_positive

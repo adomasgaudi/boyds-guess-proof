@@ -66,6 +66,5 @@ theorem forward_landing {P : ℤ[X]} {f : ℂ → ℂ}
     exact hh'.congr' ((hu.filter_mono hl).mono fun _ hz => Eq.symm hz)
   exact he.eventually (ho.mem_nhds hh)
 
-#print axioms forward_landing
 end
 end BoydClean.Reciprocal

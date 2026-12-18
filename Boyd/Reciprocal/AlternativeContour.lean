@@ -158,5 +158,3 @@ theorem contourMoment_bound {E U : Set ℂ} {F : ℂ → ℂ} {r R : ℝ} (hE : 
 end
 
 end BoydClean.Reciprocal
-
-#print axioms BoydClean.Reciprocal.contourMoment_bound

@@ -194,7 +194,3 @@ end BoundaryPartition
 end
 
 end BoydClean.Reciprocal
-#print axioms BoydClean.Reciprocal.BoundaryPartition.measure_sum
-#print axioms BoydClean.Reciprocal.BoundaryPartition.count
-#print axioms BoydClean.Reciprocal.BoundaryPartition.second_pos
-#print axioms BoydClean.Reciprocal.BoundaryPartition.single_count

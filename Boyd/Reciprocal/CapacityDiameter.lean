@@ -67,7 +67,6 @@ private theorem pair_bound {K : Set ℂ} {B t : ℝ} (hB : 0 < B) (ht : 0 < t)
         (mul_le_mul_of_nonneg_right (by exact_mod_cast Nat.factorial_le_pow n) (by positivity))
         (by positivity)
 
-
 theorem tdCap_le_of_capacityLE_bounded {K : Set ℂ} {r D : ℝ} (hr : 0 ≤ r)
     (hD : 0 < D) (hb : ∀ z ∈ K, ‖z‖ ≤ D) (h : CapacityLE K r) : tdCap K ≤ r := by
   by_contra! hbad
@@ -128,10 +127,3 @@ theorem tdCap_arc {a : ℝ} (ha : 0 ≤ a) (ha1 : a ≤ 1) :
 
 end
 end BoydClean.Reciprocal
-
-#print axioms BoydClean.Reciprocal.capacityLE_joukowski_pow
-#print axioms BoydClean.Reciprocal.capacityLE_joukowski_one
-#print axioms BoydClean.Reciprocal.capacityLE_of_weighted
-#print axioms BoydClean.Reciprocal.capacityLE_arc_iff
-#print axioms BoydClean.Reciprocal.tdCap_le_of_capacityLE_bounded
-#print axioms BoydClean.Reciprocal.tdCap_arc

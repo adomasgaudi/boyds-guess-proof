@@ -17,7 +17,6 @@ def revPrefix (f : ℕ → ℤ) : ℕ → List ℤ
   | 0 => []
   | n+1 => f n :: revPrefix f n
 
-
 private theorem dot_eq (a : ℕ → ℤ) (n : ℕ) (x : List ℤ) :
     dot (revPrefix a n) x =
       ∑ j ∈ range n, a (n - 1 - j) * x[j]?.getD 0 := by

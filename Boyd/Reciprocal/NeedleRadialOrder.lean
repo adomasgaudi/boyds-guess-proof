@@ -35,49 +35,31 @@ theorem nonzero (hz : z ∈ U) (hne : z ≠ 0) : f z ≠ 0 :=
 
 theorem radial_lt (hz : z ∈ U) (hne : z ≠ 0) {t : ℝ} (ht : 0 ≤ t) (ht' : t < 1) :
     ‖f ((t : ℂ) * z)‖ < ‖f z‖ := by
-  let g := fun w : ℂ => f ((t : ℂ) * w)
-  have hsub : MapsTo (fun w : ℂ => (t : ℂ) * w) U U :=
-    fun _ h => m.scale_mem h ⟨ht, ht'.le⟩
-  have hg : DifferentiableOn ℂ g U := m.diff.comp (by fun_prop) hsub
-  have hg0 : g 0 = 0 := by simp [g, m.fixed]
-  have hgd : deriv g 0 = deriv f 0 * (t : ℂ) := by
-    have hm : HasDerivAt (fun w : ℂ => (t : ℂ) * w) t 0 := by
-      simpa using (hasDerivAt_id' (0 : ℂ)).const_mul (t : ℂ)
-    have hdf : HasDerivAt f (deriv f 0) ((t : ℂ) * 0) := by
-      rw [mul_zero]
-      exact (m.diff.differentiableAt (m.isOpen.mem_nhds m.zero)).hasDerivAt
-    exact (hdf.comp 0 hm).deriv
-  let q := dslope g 0 / dslope f 0
-  have hn : ∀ x ∈ U, dslope f 0 x ≠ 0 := by
-    intro x hx
-    by_cases h : x = 0
-    · simpa [h] using m.ne
-    rw [dslope_of_ne _ h, slope_def_field, m.fixed, sub_zero, sub_zero]
-    exact div_ne_zero (m.nonzero hx h) h
-  have hq : DifferentiableOn ℂ q U :=
-    ((Complex.differentiableOn_dslope (m.isOpen.mem_nhds m.zero)).mpr hg).div
-      ((Complex.differentiableOn_dslope (m.isOpen.mem_nhds m.zero)).mpr m.diff) hn
-  have hq0 : ‖q 0‖ = t := by
-    simp [q, hgd, m.ne, abs_of_nonneg ht]
-  have hmul {x : ℂ} (h : x ≠ 0) : q x = g x / f x := by
-    simp only [q, Pi.div_apply, dslope_of_ne _ h, slope_def_field, m.fixed, hg0, sub_zero]
-    exact div_div_div_cancel_right₀ h _ _
-  have hle (x : ℂ) (hx : x ∈ U) : ‖q x‖ ≤ 1 := by
-    by_cases h : x = 0
-    · rw [h, hq0]; exact ht'.le
-    rw [hmul h, norm_div, div_le_one (norm_pos_iff.mpr (m.nonzero hx h))]
-    exact disk_map_compare m.isOpen (isBounded_ball.subset m.bounded) m.zero m.diff m.bij
-      m.fixed m.ne hg hg0 (fun _ hw => (mem_ball_zero_iff.mp (m.bij.mapsTo (hsub hw))).le) hx
-  have hlt : ‖q z‖ < 1 := by
-    by_contra! h
-    have hm : IsMaxOn (norm ∘ q) U z := fun x hx => (hle x hx).trans h
-    have he := Complex.eqOn_of_isPreconnected_of_isMaxOn_norm
-      (m.radial.isPathConnected m.zero).isConnected.isPreconnected m.isOpen hq hz hm
-    have he0 : q 0 = q z := he m.zero
-    rw [he0] at hq0
-    linarith
-  rw [hmul hne, norm_div, div_lt_one (norm_pos_iff.mpr (m.nonzero hz hne))] at hlt
-  exact hlt
+  let s (w : ℂ) := (t : ℂ) * w
+  have hs : MapsTo s U U := fun _ h => m.scale_mem h ⟨ht, ht'.le⟩
+  obtain ⟨q, hq, hm, hq0, he, hdq⟩ := disk_reparametrize m.isOpen
+    (m.radial.isPathConnected m.zero).isConnected.isPreconnected m.zero m.diff m.bij
+    m.fixed m.ne (m.diff.comp (by unfold s; fun_prop) hs)
+    (by simp [s, m.fixed]) (fun _ hw => ball_subset_closedBall (m.bij.mapsTo (hs hw)))
+  have hscale : deriv (f ∘ s) 0 = deriv f 0 * (t : ℂ) := by
+    have hds : HasDerivAt s t 0 := by
+      simpa [s] using (hasDerivAt_id' (0 : ℂ)).const_mul (t : ℂ)
+    have hdf : HasDerivAt f (deriv f 0) (s 0) := by
+      simpa [s] using (m.diff.differentiableAt (m.isOpen.mem_nhds m.zero)).hasDerivAt
+    exact (hdf.comp 0 hds).deriv
+  have hq' : deriv q 0 = t := (mul_left_inj' m.ne).mp (by rwa [hscale, mul_comm (deriv f 0)] at hdq)
+  have hw := m.bij.mapsTo hz
+  have hlt : ‖dslope q 0 (f z)‖ < 1 := by
+    apply lt_of_le_of_ne (disk_dslope_le hq hm hq0 hw)
+    intro heq
+    have hd := disk_dslope_eq hq hm hq0 hw heq hw
+    rw [hd, hq', Complex.norm_real, Real.norm_of_nonneg ht] at heq
+    exact ht'.ne heq
+  have hg : f z * dslope q 0 (f z) = f (s z) := by
+    simpa [hq0, show q (f z) = f (s z) from he hz] using sub_smul_dslope q 0 (f z)
+  change ‖f (s z)‖ < ‖f z‖
+  rw [← hg, norm_mul]
+  exact mul_lt_of_lt_one_right (norm_pos_iff.mpr (m.nonzero hz hne)) hlt
 
 theorem same_ray (hz : z ∈ U) (hw : w ∈ U) (he : ‖f z‖ = ‖f w‖)
     (ha : z.arg = w.arg) : z = w := by
@@ -100,4 +82,3 @@ theorem same_ray (hz : z ∈ U) (hw : w ∈ U) (he : ‖f z‖ = ‖f w‖)
 end PolarMap
 end
 end BoydClean.Reciprocal
-#print axioms BoydClean.Reciprocal.PolarMap.same_ray

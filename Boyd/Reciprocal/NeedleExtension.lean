@@ -55,4 +55,3 @@ theorem gap_extension {U : Set ℂ} {f : ℂ → ℂ} (hf : DifferentiableOn ℂ
 
 end
 end BoydClean.Reciprocal
-#print axioms BoydClean.Reciprocal.gap_extension

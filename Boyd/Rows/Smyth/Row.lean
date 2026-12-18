@@ -1,5 +1,5 @@
 import Boyd.Rows.Smyth.Core
-import Boyd.Reduction.LemmaS0
+import Boyd.Basic.UnitCircle
 import Boyd.Basic.Theta
 
 namespace BoydClean

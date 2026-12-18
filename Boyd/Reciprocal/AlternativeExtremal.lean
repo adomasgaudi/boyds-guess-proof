@@ -114,5 +114,3 @@ theorem improve_embedding {U : Set ℂ} (ho : IsOpen U) (hc : IsSimplyConnected 
 
 end
 end BoydClean.Reciprocal
-
-#print axioms BoydClean.Reciprocal.improve_embedding

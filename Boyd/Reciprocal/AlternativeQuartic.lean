@@ -173,7 +173,3 @@ theorem boyd_reciprocal_low_degree_expand {Q : ℤ[X]} (hQ : Admissible Q)
 end
 
 end BoydClean.Reciprocal
-
-#print axioms BoydClean.Reciprocal.boyd_reciprocal_quartic
-#print axioms BoydClean.Reciprocal.boyd_reciprocal_low_degree
-#print axioms BoydClean.Reciprocal.boyd_reciprocal_low_degree_expand

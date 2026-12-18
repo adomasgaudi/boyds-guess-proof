@@ -54,6 +54,5 @@ theorem exists_disk_map {U : Set ℂ} (ho : IsOpen U) (hc : IsSimplyConnected U)
   rw [heq] at hgt
   exact hgt.not_ge (le_csSup hb (show ‖deriv g 0‖ ∈ S from ⟨g, hg, hgi, hgm, hg0, rfl⟩))
 
-#print axioms exists_disk_map
 end
 end BoydClean.Reciprocal

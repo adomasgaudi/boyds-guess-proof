@@ -119,37 +119,6 @@ theorem outer_mem {x : ℂ} {xs : List ℂ} (hs : Ordered (x :: xs)) (hg : Good 
     inner_mem xs (List.pairwise_cons.mp hs).2 (fun w hw => hg w (by simp [hw]))]
   tauto
 
-theorem alternating_cover {x : ℂ} {t : ℝ} (xs : List ℂ) (hx : t ≤ cayley x) :
-    alternating (x :: xs) t ∨ alternating xs t := by
-  induction xs generalizing x with
-  | nil => exact .inl hx
-  | cons y ys ih =>
-    rw [alternating]
-    rcases le_total (cayley y) t with h | h
-    · exact .inl (.inl ⟨h, hx⟩)
-    rcases ih h with h | h
-    · exact .inr h
-    · exact .inl (.inr h)
-
-theorem union_locus {x : ℂ} {xs : List ℂ} (hs : Ordered (x :: xs)) (hg : Good (x :: xs)) :
-    locus (inner (x :: xs)) ∪ locus (outer (x :: xs)) = {w : ℂ | ‖w‖ = 1} := by
-  ext w
-  rw [Set.mem_union, inner_mem _ hs hg, outer_mem hs hg, Set.mem_ofPred_eq]
-  constructor
-  · rintro (⟨h, _⟩ | he | ⟨h, _⟩)
-    · exact h.1
-    · rw [he, norm_one]
-    · exact h.1
-  intro hw
-  by_cases h : w = 1
-  · exact .inr (.inl h)
-  have hv : Valid w := ⟨hw, h⟩
-  rcases le_total (cayley x) |cayley w| with ht | ht
-  · exact .inr (.inr ⟨hv, .inl ht⟩)
-  rcases alternating_cover xs ht with h' | h'
-  · exact .inl ⟨hv, h'⟩
-  · exact .inr (.inr ⟨hv, .inr h'⟩)
-
 theorem inner_symmetric (hP : Admissible P)
     (hz : z ∈ locus (inner (sortedTips P))) : conj z ∈ locus (inner (sortedTips P)) := by
   rw [inner_mem _ (sortedTips_ordered P) (sorted_good hP)] at hz ⊢
@@ -170,30 +139,8 @@ theorem outer_symmetric (hP : Admissible P)
     · exact .inl (by simp [he])
     · exact .inr ⟨hv.conjugate, ha⟩
 
-theorem union_sorted (hP : Admissible P) (hr : Reciprocal P) (hs : offCircleShare P < 1) :
-    locus (inner (sortedTips P)) ∪ locus (outer (sortedTips P)) = {w : ℂ | ‖w‖ = 1} := by
-  have ho : Ordered (sortedTips P) := sortedTips_ordered P
-  have hg := sorted_good hP
-  cases h : sortedTips P with
-  | nil =>
-    have he := sortedTips_split hP
-    rw [h] at he
-    have hc : 2 * (circleRoots P).card = 0 := by
-      rw [← card_tips, ← show circleTips P = tips (circleRoots P) from rfl, he]
-      simp
-    have hd : (0 : ℝ) < P.natDegree := by exact_mod_cast hP.natDegree_pos
-    have ht := mul_lt_mul_of_pos_right hs hd
-    rw [share_mul_degree hP hr, one_mul] at ht
-    have ht' : 2 * (outsideRoots P).card < P.natDegree := by exact_mod_cast ht
-    have := card_circle_add hP hr
-    omega
-  | cons x xs =>
-    rw [h] at ho hg
-    exact union_locus ho hg
-
 end
 end BoydClean.Reciprocal.ArcPair
 
-#print axioms BoydClean.Reciprocal.ArcPair.union_sorted
 #print axioms BoydClean.Reciprocal.ArcPair.inner_symmetric
 #print axioms BoydClean.Reciprocal.ArcPair.outer_symmetric

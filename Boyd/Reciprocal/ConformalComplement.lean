@@ -120,7 +120,6 @@ theorem notMem_iff {z : ℂ} (hz : ‖z‖ = 1) :
 
 end GapChart
 
-
 namespace BoundaryPartition
 
 variable {P : ℤ[X]} (b : BoundaryPartition P)
@@ -153,6 +152,3 @@ theorem notMem_secondChart (hP : Admissible P) (hr : Reciprocal P) (hs : offCirc
 end BoundaryPartition
 end
 end BoydClean.Reciprocal
-
-#print axioms BoydClean.Reciprocal.BoundaryPartition.notMem_firstChart
-#print axioms BoydClean.Reciprocal.BoundaryPartition.notMem_secondChart
