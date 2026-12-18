@@ -1,5 +1,5 @@
 name = "Boyd"
-defaultTargets = ["GodelMonodromy.Boyd"]
+defaultTargets = ["Boyd"]
 
 [[require]]
 name = "mathlib"
@@ -8,10 +8,7 @@ git = "https://github.com/leanprover-community/mathlib4"
 rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
 
 [[lean_lib]]
-name = "GodelMonodromy.Boyd"
-
-[[lean_lib]]
-name = "GodelMonodromy.BoydClean"
+name = "Boyd"
 
 [[lean_lib]]
 name = "Vendor.MlgrahamDimitrov"

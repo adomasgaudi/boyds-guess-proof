@@ -1,18 +1,18 @@
 # Boyd’s house bound in Lean
 
-Partial result. See the exact statement of [BoydClean.boydExtended](GodelMonodromy/Boyd.lean).
+Partial result. See the exact statement of [BoydClean.boydExtended](Boyd.lean).
 
 ## Verification level
 
-| Check | Result for this branch |
+Lean checked the [previous source](https://github.com/adomasgaudi/boyds-guess-proof/commit/90bac58e1e6f3a464d01a22a76e45d1f03bbe908) under its original module paths with cached imports. Some cached proof objects predate removal of three unused declarations. Reversing the path and import changes restores every Lean file byte for byte. We have not rebuilt the renamed project from source.
+
+| Check | Result |
 | --- | --- |
-| Q1 · Axioms | Passed locally with cached imports. Lean reported only the three axioms below. |
-| Q2 · Definitions | The local check expanded the root count, reversal test and house. Independent review remains open. |
-| Q3 · Statement | Lean accepted the expanded statement and checked that it covers all [previous ranges](https://github.com/adomasgaudi/boyds-guess-proof/blob/f925237f85e98a1ce017a26e9dadb2e01e3b1257/GodelMonodromy/Boyd.lean). The [historical comparisons](https://github.com/adomasgaudi/boyds-guess-proof/blob/9c3c6f18d77e6fc1217ca31cdb8dc58273d992e5/lean/evidence/README.md) apply to earlier proofs. No structural comparison was run for this branch. |
+| Q1 · Axioms | Lean reported only the three axioms below before the rename. |
+| Q2 · Definitions | The original check expanded the root count, reversal test and house. Independent review remains open. |
+| Q3 · Statement | Lean accepted the expanded statement and checked the previous ranges before the rename. No structural comparison was run for this version. |
 | Q4 · Clean isolated build | Unverified |
 | Q5 · Independent kernel replay | Unverified |
-
-We checked the statement module and public entry point locally. Cached proof objects predate the removal of three unused declarations. We did not rebuild the full project from source.
 
 ## Run the check
 
@@ -23,7 +23,7 @@ git clone --single-branch --branch lean-only https://github.com/adomasgaudi/boyd
 cd boyd-lean-only
 lake exe cache get
 lake build
-lake env lean GodelMonodromy/Boyd.lean
+lake env lean Boyd.lean
 ```
 
 Every command must exit successfully. Look for this line in the final output.
