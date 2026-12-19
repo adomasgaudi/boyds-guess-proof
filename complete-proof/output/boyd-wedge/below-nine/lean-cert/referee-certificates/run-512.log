@@ -1,0 +1,9 @@
+BelowNormal, affinity capped to 4 logical CPUs, FLINT threads=1
+Contender row 01 tail_slope [1.3618561251e-07, 1.99999702581e-07]
+Contender row 03 tail_slope [1.44283661456e-07, 1.99999954622e-07]
+Contender row 02 tail_slope [1.46366535166e-07, 1.99999710938e-07]
+Contender row 23 fourier_01 [1.4525331487e-06, 1.4525331487e-06]
+Contender row 13 fourier_00 [6.44214142083e-06, 6.44214142083e-06]
+Contender row 01 head [1.99736843742e-05, 1.99759175756e-05]
+Contender row 23 scalar_s=u [3.58184807895e-05, 3.58770992839e-05]
+512-bit audit completed for 7 contenders; strict top-five ordering {'all': True, 'proof_only': True}

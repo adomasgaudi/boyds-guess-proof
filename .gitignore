@@ -1,0 +1,31 @@
+# Lean and Lake build outputs
+.lake/
+build/
+*.olean
+*.ilean
+*.olean.tmp
+*.trace
+*.hash
+*.c
+*.c.build.json
+*.o
+*.obj
+*.dll
+*.so
+*.dylib
+*.pdb
+*.exe
+*.lib
+*.exp
+# Staging outputs of the review scripts
+objects*/
+native-code/
+**/objects/.locks/
+# Python
+__pycache__/
+*.pyc
+# Regenerated witness data (prepare.py)
+complete-proof/output/boyd-wedge/review/Below-certificates-29/generated/row*_scalar.json
+complete-proof/output/boyd-wedge/review/Below-certificates-29/generated/row*_taylor.json
+complete-proof/output/boyd-wedge/review/Below-certificates-29/generated/factors.json
+complete-proof/rows.csv

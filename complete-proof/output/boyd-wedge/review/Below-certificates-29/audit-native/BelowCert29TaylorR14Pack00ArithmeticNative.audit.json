@@ -1,0 +1,89 @@
+{
+  "module": "BelowCert29TaylorR14Pack00ArithmeticNative",
+  "source": {
+    "path": "C:\\Users\\fresh prince\\Desktop\\coding\\output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR14Pack00ArithmeticNative.lean",
+    "sha256": "27d419e889b6f32f778940106110163b2fad69136c09961c0cb0167f5a36be17"
+  },
+  "columns": {
+    "path": "C:\\Users\\fresh prince\\Desktop\\coding\\output\\boyd-wedge\\review\\Below-certificates-29\\columns-29.json",
+    "sha256": "5cdcbb583655c0248342787511ad9feec9c84a316206474863d61d2a43626168"
+  },
+  "toolchain": {
+    "path": "C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\lean\\lean-toolchain",
+    "sha256": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a"
+  },
+  "imports": {
+    "BelowCertTaylorFastCompute": {
+      "path": "C:\\Users\\fresh prince\\Desktop\\coding\\output\\boyd-wedge\\review\\Below-certificates\\objects\\BelowCertTaylorFastCompute.olean",
+      "sha256": "dd6ebf3456f91335eb9ebc8c43e31e697bbe0a29246ffc30548e119d8d927554"
+    },
+    "BelowCertTaylorDataCompute": {
+      "path": "C:\\Users\\fresh prince\\Desktop\\coding\\output\\boyd-wedge\\review\\Below-certificates\\objects\\BelowCertTaylorDataCompute.olean",
+      "sha256": "59ab8926877b5adc983fbc9db651d8b03822b97e12281431a0c25631c19fceec"
+    }
+  },
+  "libraries": [],
+  "expected": [
+    "r14c00Arithmetic",
+    "r14c00NativeHarm",
+    "r14c00NativeWeights",
+    "r14c01Arithmetic",
+    "r14c01NativeHarm",
+    "r14c01NativeWeights",
+    "r14c02Arithmetic",
+    "r14c02NativeHarm",
+    "r14c02NativeWeights",
+    "r14c03Arithmetic",
+    "r14c03NativeHarm",
+    "r14c03NativeWeights"
+  ],
+  "exit": 0,
+  "object_sha256": "ac7bd9a16c844c8b9f70ee5a228e4787d4cb565a9c0ce4dedb05b35be7db8243",
+  "axioms": {
+    "BoydClean.BelowCert.Taylor29R14C00Native.r14c00Arithmetic": [
+      "propext",
+      "Quot.sound",
+      "r14c00Arithmetic._native.native_decide.ax_1_1"
+    ],
+    "BoydClean.BelowCert.Taylor29R14C00Native.r14c00NativeHarm": [
+      "r14c00NativeHarm._native.native_decide.ax_1_1"
+    ],
+    "BoydClean.BelowCert.Taylor29R14C00Native.r14c00NativeWeights": [
+      "r14c00NativeWeights._native.native_decide.ax_1_1"
+    ],
+    "BoydClean.BelowCert.Taylor29R14C01Native.r14c01Arithmetic": [
+      "propext",
+      "Quot.sound",
+      "r14c01Arithmetic._native.native_decide.ax_1_1"
+    ],
+    "BoydClean.BelowCert.Taylor29R14C01Native.r14c01NativeHarm": [
+      "r14c01NativeHarm._native.native_decide.ax_1_1"
+    ],
+    "BoydClean.BelowCert.Taylor29R14C01Native.r14c01NativeWeights": [
+      "r14c01NativeWeights._native.native_decide.ax_1_1"
+    ],
+    "BoydClean.BelowCert.Taylor29R14C02Native.r14c02Arithmetic": [
+      "propext",
+      "Quot.sound",
+      "r14c02Arithmetic._native.native_decide.ax_1_1"
+    ],
+    "BoydClean.BelowCert.Taylor29R14C02Native.r14c02NativeHarm": [
+      "r14c02NativeHarm._native.native_decide.ax_1_1"
+    ],
+    "BoydClean.BelowCert.Taylor29R14C02Native.r14c02NativeWeights": [
+      "r14c02NativeWeights._native.native_decide.ax_1_1"
+    ],
+    "BoydClean.BelowCert.Taylor29R14C03Native.r14c03Arithmetic": [
+      "propext",
+      "Quot.sound",
+      "r14c03Arithmetic._native.native_decide.ax_1_1"
+    ],
+    "BoydClean.BelowCert.Taylor29R14C03Native.r14c03NativeHarm": [
+      "r14c03NativeHarm._native.native_decide.ax_1_1"
+    ],
+    "BoydClean.BelowCert.Taylor29R14C03Native.r14c03NativeWeights": [
+      "r14c03NativeWeights._native.native_decide.ax_1_1"
+    ]
+  },
+  "pass": "Native audit PASS BelowCert29TaylorR14Pack00ArithmeticNative sha256=ac7bd9a16c844c8b9f70ee5a228e4787d4cb565a9c0ce4dedb05b35be7db8243"
+}

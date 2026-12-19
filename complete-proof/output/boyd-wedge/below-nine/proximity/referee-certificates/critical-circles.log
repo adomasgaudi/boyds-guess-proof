@@ -1,0 +1,3 @@
+Exact interval coverage [1/9,1/3]; last row uses open applicability
+31 [99/400,249/1000] 64 circles, 9965 closed arcs (B 5794, F 1190), min floor [2.2508361122319525749700138055051397111729518113199383288595553615432811839517844240431616809114e-8 +/- 2.27e-103]
+All circles passed on 9965 closed arcs

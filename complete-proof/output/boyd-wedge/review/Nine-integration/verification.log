@@ -1,0 +1,18 @@
+Guarded Lean check of C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Nine-integration\NineFactors.lean
+'BoydClean.Nine.auxiliary_radius_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.Nine.exceptions_of_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.Nine.factors_of_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.Nine.high_factors_of_remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.Nine.row_nine_degree_of_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.Nine.house_pow_gt_of_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Command: python -B output/boyd-wedge/review/Nine-integration/stage.py NineUnconditional Verify
+BoydClean.Nine.house_pow_gt_of_nine_unconditional {P : Polynomial ℤ} (hP : BoydClean.NonReciprocalUnit P)
+  (hd : 9 * BoydClean.kIn P ≤ P.natDegree) : Real.exp (421807 / 1000000) < BoydClean.house P ^ P.natDegree
+BoydClean.row_nine {P : Polynomial ℤ} (hP : BoydClean.Admissible P) (hn : ¬BoydClean.Reciprocal P)
+  (hd : 9 * BoydClean.kIn P ≤ P.natDegree) : BoydClean.BoydIneq BoydClean.plastic P
+'BoydClean.Nine.logCircleCertificates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.Nine.remainingFactorCertificates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.Nine.house_pow_gt_of_nine_unconditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.row_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit 0

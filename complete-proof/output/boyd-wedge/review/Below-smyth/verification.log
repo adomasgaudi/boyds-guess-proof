@@ -1,0 +1,87 @@
+PASS: guarded proof build and exact interface check.
+14 declarations audited. Allowed axioms: propext, Classical.choice, Quot.sound.
+Earlier attempts: three queue timeouts and one request replaced to load the updated guard.
+The first admitted check failed at the positivity rewrite for M. The final build includes the fix.
+
+Command: python output/boyd-wedge/review/Below-smyth/stage.py --build
+Guarded Lean check of C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-smyth\Smyth.lean
+Toolchain pin leanprover/lean4:v4.36.0
+BelowSmyth.theta_unique : ∃! t, 1 < t ∧ t ^ 3 = t + 1
+BelowSmyth.mahler_eq_mathlib : ∀ (p : ℂ[X]), BelowSmyth.mahler p = p.mahlerMeasure
+@BelowSmyth.mahler_eq_exp_logMahler : ∀ {P : ℤ[X]},
+  P.Monic → BelowSmyth.mahler (map (algebraMap ℤ ℂ) P) = Real.exp (BoydClean.logMahler P)
+@BelowSmyth.integer_quotient : ∀ {P : ℤ[X]},
+  P.Monic →
+    IsUnit (P.coeff 0) →
+      ¬BoydClean.Reciprocal P →
+        ∃ F,
+          F * ↑P.reverse = PowerSeries.C (P.coeff 0) * ↑P ∧
+            (PowerSeries.coeff 0) F = 1 ∧
+              ∃ n, 1 ≤ n ∧ 1 ≤ |(PowerSeries.coeff n) F| ∧ ∀ (j : ℕ), 0 < j → j < n → (PowerSeries.coeff j) F = 0
+@BelowSmyth.blaschke_quotient : ∀ {P : ℤ[X]},
+  BoydClean.CircleFreeUnit P →
+    BoydClean.SchurTriple (BoydClean.recipRatio P) (BoydClean.blaschkeOut P) (BoydClean.blaschkeIn P)
+      (BelowSmyth.mahler (map (algebraMap ℤ ℂ) P))⁻¹
+@BoydClean.IsSchur.abs_coeff_le_one_sub_sq : ∀ {g : ℝ⟦X⟧},
+  BoydClean.IsSchur g → ∀ {n : ℕ}, 1 ≤ n → |(PowerSeries.coeff n) g| ≤ 1 - (PowerSeries.coeff 0) g ^ 2
+@BoydClean.SchurTriple.coeff_zero_h : ∀ {A : ℤ⟦X⟧} {g h : ℝ⟦X⟧} {c : ℝ},
+  BoydClean.SchurTriple A g h c → (PowerSeries.coeff 0) h = c
+@BoydClean.smyth_regular : ∀ {A : ℤ⟦X⟧} {g h : ℝ⟦X⟧} {c : ℝ},
+  BoydClean.SchurTriple A g h c →
+    3 / 4 ≤ c →
+      ∀ {k : ℕ},
+        1 ≤ k →
+          (PowerSeries.coeff k) A = 1 →
+            (∀ (i : ℕ), 0 < i → i < 2 * k → i ≠ k → (PowerSeries.coeff i) A = 0) → c ^ 3 + c ^ 2 ≤ 1
+@BoydClean.smyth_irregular : ∀ {A : ℤ⟦X⟧} {g h : ℝ⟦X⟧} {c : ℝ},
+  BoydClean.SchurTriple A g h c →
+    3 / 4 ≤ c →
+      ∀ {k l : ℕ},
+        1 ≤ k →
+          k < l →
+            l < 2 * k →
+              (PowerSeries.coeff k) A = 1 →
+                (PowerSeries.coeff l) A ≠ 0 →
+                  (∀ (i : ℕ), 0 < i → i < l → i ≠ k → (PowerSeries.coeff i) A = 0) → c ^ 3 + c ^ 2 ≤ 1
+@BelowSmyth.inverse_mahler_cubic : ∀ {P : ℤ[X]},
+  BoydClean.CircleFreeUnit P →
+    ¬BoydClean.Reciprocal P →
+      have c := (BelowSmyth.mahler (map (algebraMap ℤ ℂ) P))⁻¹;
+      c ^ 3 + c ^ 2 ≤ 1
+@BelowSmyth.smyth_mahler : ∀ {P : ℤ[X]},
+  P.Monic →
+    Irreducible P →
+      P.coeff 0 ≠ 0 → ¬BoydClean.Reciprocal P → BelowSmyth.theta ≤ BelowSmyth.mahler (map (algebraMap ℤ ℂ) P)
+@BelowSmyth.smyth_mahler_mathlib : ∀ {P : ℤ[X]},
+  P.Monic →
+    Irreducible P → P.coeff 0 ≠ 0 → ¬BoydClean.Reciprocal P → BelowSmyth.theta ≤ (map (algebraMap ℤ ℂ) P).mahlerMeasure
+@BelowSmyth.smythMahler : ∀ {P : ℤ[X]},
+  BoydClean.Admissible P → ¬BoydClean.Reciprocal P → BoydClean.plastic ≤ Real.exp (BoydClean.logMahler P)
+'BelowSmyth.theta_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BelowSmyth.mahler_eq_mathlib' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BelowSmyth.mahler_eq_exp_logMahler' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BelowSmyth.integer_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BelowSmyth.blaschke_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.IsSchur.abs_coeff_le_one_sub_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.smyth_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.smyth_irregular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.smyth_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BelowSmyth.inverse_mahler_cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BelowSmyth.smyth_mahler' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BelowSmyth.smyth_mahler_mathlib' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BelowSmyth.smythMahler' depends on axioms: [propext, Classical.choice, Quot.sound]
+Guarded Lean exit code 0
+
+Command: python output/boyd-wedge/review/Below-smyth/stage.py --interface
+Guarded Lean check of C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-smyth\Verify.lean
+Toolchain pin leanprover/lean4:v4.36.0
+@verifiedSmythMahler : BoydClean.Below.SmythMahler
+'verifiedSmythMahler' depends on axioms: [propext, Classical.choice, Quot.sound]
+Guarded Lean exit code 0
+
+SHA-256
+b8ef11acc833145d06b39c79ad3c76f692c7cbafe7868f077e1cfe9bafc21438  Below-smyth/Smyth.lean
+8008e9cf49d25d0b170f6d6b134304084cd69d37ffae56c98849ff9d7bdaa554  Below-smyth/Verify.lean
+42923b707ff5784f9e980e36e8d7bc6cf179bc3a453ce5f76d1b386ec8fffb0a  Below-smyth/objects/Smyth.olean
+bf73a27c5c402c9ff12853231f8f326313b180588dc71306e91a574335552352  Below-integration/INTERFACES.lean
+2f77aff4fa61491e8bd0c54e8cbcb4ab2a69c4803385e0abbf157aa9a6660c7b  Below-integration/objects/INTERFACES.olean

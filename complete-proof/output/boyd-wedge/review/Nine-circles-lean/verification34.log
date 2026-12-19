@@ -1,0 +1,183 @@
+﻿Pinned Lean toolchain: leanprover/lean4:v4.36.0
+Guarded stage34.py CircleCommon34: succeeded.
+Two launches of stage34.py CircleCheck34 timed out in the exclusive compiler queue while CircleRow1.lean held the guard.
+python generate34.py
+CirclePolynomials34.lean sha256 c579087cc90e34f711558483a0be9112871f72c88eed298325ad2bf415ac42d0
+row 3 F: 69 cells, depth 11, gap >= 36383/10^9, radius Box(lo=Fraction(1, 1), hi=Fraction(1, 1))
+row 3 B1: 243 cells, depth 13, gap >= 22195/10^9, radius Box(lo=Fraction(104308294681, 100000000000), hi=Fraction(1043082946811, 1000000000000))
+CircleRow3.lean sha256 2041e9a5439f2cc0739a0e68170ad6402dfc37be8da26ddf2b4501c58b6b19cb
+row 4 F: 63 cells, depth 11, gap >= 66711/10^9, radius Box(lo=Fraction(1, 1), hi=Fraction(1, 1))
+row 4 B1: 224 cells, depth 13, gap >= 9551/10^9, radius Box(lo=Fraction(523993506601, 500000000000), hi=Fraction(1047987013203, 1000000000000))
+CircleRow4.lean sha256 9609ccf9f0f2c37f8b825120fae36fc703ef16b35c8f65082e5c3705c160bd1c
+CircleAdapter34.lean sha256 362909957ad1ecbb49b07cd3d58245d246bbf7e493a719fd9981257bf20d89fd
+python stage34.py CircleCheck34 CirclePolynomials34 CircleAdapter34
+lean -j2 "--root=C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Nine-circles-lean" "C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Nine-circles-lean\CircleCheck34.lean" -o "C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Nine-circles-lean\objects34\CircleCheck34.olean"
+Lean not started: compiler queue timed out after 5 minutes. Retry the same command when ready.
+python generate34.py
+CirclePolynomials34.lean sha256 c579087cc90e34f711558483a0be9112871f72c88eed298325ad2bf415ac42d0
+row 3 F: 69 cells, depth 11, gap >= 36383/10^9, radius Box(lo=Fraction(1, 1), hi=Fraction(1, 1))
+row 3 B1: 243 cells, depth 13, gap >= 22195/10^9, radius Box(lo=Fraction(104308294681, 100000000000), hi=Fraction(1043082946811, 1000000000000))
+CircleRow3.lean sha256 f56ed34b6f24039b8e24ed3f004305983d598a6f0c8848e65f0781934e1f668f
+row 4 F: 63 cells, depth 11, gap >= 66711/10^9, radius Box(lo=Fraction(1, 1), hi=Fraction(1, 1))
+row 4 B1: 224 cells, depth 13, gap >= 9551/10^9, radius Box(lo=Fraction(523993506601, 500000000000), hi=Fraction(1047987013203, 1000000000000))
+CircleRow4.lean sha256 6fe95ca029fa7dd9ad479794502e91c6704c3e2ffcb976871abdae00990b889d
+CircleAdapter34.lean sha256 362909957ad1ecbb49b07cd3d58245d246bbf7e493a719fd9981257bf20d89fd
+python stage34.py CirclePolynomials34 CircleCheck34 CircleAdapter34 CircleRow3 CircleRow4
+Lean not started: compiler queue timed out after 5 minutes. Retry the same command when ready.
+stage34.py exit 75
+python stage34.py CirclePolynomials34 CircleCheck34 CircleAdapter34 CircleRow3 CircleRow4
+lean -j2 "--root=C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Nine-circles-lean" "C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Nine-circles-lean\CirclePolynomials34.lean" -o "C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Nine-circles-lean\objects34\CirclePolynomials34.olean"
+lean -j2 "--root=C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Nine-circles-lean" "C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Nine-circles-lean\CircleCheck34.lean" -o "C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Nine-circles-lean\objects34\CircleCheck34.olean"
+lean -j2 "--root=C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Nine-circles-lean" "C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Nine-circles-lean\CircleAdapter34.lean" -o "C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Nine-circles-lean\objects34\CircleAdapter34.olean"
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Nine-circles-lean\CircleAdapter34.lean:93:2: error: linarith failed to find a contradiction
+z : ℂ
+b : ℝ
+h :
+  2000000 * z.re +
+      (↑68436 * (↑2 * Real.log ‖NineTrace.evalAux (auxiliary 1) z‖) +
+        (↑485137 * (↑2 * Real.log ‖NineTrace.evalAux (auxiliary 2) z‖) +
+          (↑17220 * (↑2 * Real.log ‖NineTrace.evalAux (auxiliary 3) z‖) +
+            (↑8206 * (↑2 * Real.log ‖NineTrace.evalAux (auxiliary 4) z‖) +
+              (↑14582 * (↑2 * Real.log ‖NineTrace.evalAux (auxiliary 5) z‖) +
+                (↑8884 * (↑2 * Real.log ‖NineTrace.evalAux (auxiliary 7) z‖) +
+                  (↑5165 * (↑2 * Real.log ‖NineTrace.evalAux (auxiliary 8) z‖) +
+                    (↑20819 * (↑2 * Real.log ‖NineTrace.evalAux (auxiliary 9) z‖) +
+                      (↑3900 * (↑2 * Real.log ‖NineTrace.evalAux (auxiliary 10) z‖) +
+                        (↑948 * (↑2 * Real.log ‖NineTrace.evalAux (auxiliary 11) z‖) +
+                          (↑296629 * (↑2 * Real.log ‖NineTrace.evalAux (auxiliary 12) z‖) +
+                            (↑127908 * (↑2 * Real.log ‖NineTrace.evalAux (auxiliary 13) z‖) +
+                              (↑41664 * (↑2 * Real.log ‖NineTrace.evalAux (auxiliary 14) z‖) +
+                                (↑11050 * (↑2 * Real.log ‖NineTrace.evalAux (auxiliary 19) z‖) + 0)))))))))))))) ≤
+    2 * (1000000 * b)
+w1 : weight BoydNine.ScalarRow.three 1 = 68436
+w2 : weight BoydNine.ScalarRow.three 2 = 485137
+w3 : weight BoydNine.ScalarRow.three 3 = 17220
+w4 : weight BoydNine.ScalarRow.three 4 = 8206
+w5 : weight BoydNine.ScalarRow.three 5 = 14582
+w7 : weight BoydNine.ScalarRow.three 7 = 8884
+w8 : weight BoydNine.ScalarRow.three 8 = 5165
+w9 : weight BoydNine.ScalarRow.three 9 = 20819
+w10 : weight BoydNine.ScalarRow.three 10 = 3900
+w11 : weight BoydNine.ScalarRow.three 11 = 948
+w12 : weight BoydNine.ScalarRow.three 12 = 296629
+w13 : weight BoydNine.ScalarRow.three 13 = 127908
+w14 : weight BoydNine.ScalarRow.three 14 = 41664
+w19 : weight BoydNine.ScalarRow.three 19 = 11050
+a✝ :
+  1000000 * b <
+    1000000 * z.re +
+      (↑68436 * Real.log ‖NineTrace.evalAux (auxiliary 1) z‖ +
+        (↑485137 * Real.log ‖NineTrace.evalAux (auxiliary 2) z‖ +
+          (↑17220 * Real.log ‖NineTrace.evalAux (auxiliary 3) z‖ +
+            (↑8206 * Real.log ‖NineTrace.evalAux (auxiliary 4) z‖ +
+              (↑14582 * Real.log ‖NineTrace.evalAux (auxiliary 5) z‖ +
+                (↑8884 * Real.log ‖NineTrace.evalAux (auxiliary 7) z‖ +
+                  (↑5165 * Real.log ‖NineTrace.evalAux (auxiliary 8) z‖ +
+                    (↑20819 * Real.log ‖NineTrace.evalAux (auxiliary 9) z‖ +
+                      (↑3900 * Real.log ‖NineTrace.evalAux (auxiliary 10) z‖ +
+                        (↑948 * Real.log ‖NineTrace.evalAux (auxiliary 11) z‖ +
+                          (↑296629 * Real.log ‖NineTrace.evalAux (auxiliary 12) z‖ +
+                            (↑127908 * Real.log ‖NineTrace.evalAux (auxiliary 13) z‖ +
+                              (↑41664 * Real.log ‖NineTrace.evalAux (auxiliary 14) z‖ +
+                                (↑11050 * Real.log ‖NineTrace.evalAux (auxiliary 19) z‖ + 0))))))))))))))
+⊢ False
+failed
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Nine-circles-lean\CircleAdapter34.lean:216:2: error: linarith failed to find a contradiction
+z : ℂ
+b : ℝ
+h :
+  2000000 * z.re +
+      (↑62513 * (↑2 * Real.log ‖NineTrace.evalAux (auxiliary 1) z‖) +
+        (↑517718 * (↑2 * Real.log ‖NineTrace.evalAux (auxiliary 2) z‖) +
+          (↑4960 * (↑2 * Real.log ‖NineTrace.evalAux (auxiliary 4) z‖) +
+            (↑13337 * (↑2 * Real.log ‖NineTrace.evalAux (auxiliary 5) z‖) +
+              (↑197 * (↑2 * Real.log ‖NineTrace.evalAux (auxiliary 6) z‖) +
+                (↑9441 * (↑2 * Real.log ‖NineTrace.evalAux (auxiliary 7) z‖) +
+                  (↑6747 * (↑2 * Real.log ‖NineTrace.evalAux (auxiliary 8) z‖) +
+                    (↑20268 * (↑2 * Real.log ‖NineTrace.evalAux (auxiliary 9) z‖) +
+                      (↑3018 * (↑2 * Real.log ‖NineTrace.evalAux (auxiliary 10) z‖) +
+                        (↑149 * (↑2 * Real.log ‖NineTrace.evalAux (auxiliary 11) z‖) +
+                          (↑299421 * (↑2 * Real.log ‖NineTrace.evalAux (auxiliary 12) z‖) +
+                            (↑132454 * (↑2 * Real.log ‖NineTrace.evalAux (auxiliary 13) z‖) +
+                              (↑40348 * (↑2 * Real.log ‖NineTrace.evalAux (auxiliary 14) z‖) +
+                                (↑4366 * (↑2 * Real.log ‖NineTrace.evalAux (auxiliary 16) z‖) +
+                                  (↑14731 * (↑2 * Real.log ‖NineTrace.evalAux (auxiliary 18) z‖) +
+                                    (↑9240 * (↑2 * Real.log ‖NineTrace.evalAux (auxiliary 19) z‖) + 0)))))))))))))))) ≤
+    2 * (1000000 * b)
+w1 : weight BoydNine.ScalarRow.four 1 = 62513
+w2 : weight BoydNine.ScalarRow.four 2 = 517718
+w4 : weight BoydNine.ScalarRow.four 4 = 4960
+w5 : weight BoydNine.ScalarRow.four 5 = 13337
+w6 : weight BoydNine.ScalarRow.four 6 = 197
+w7 : weight BoydNine.ScalarRow.four 7 = 9441
+w8 : weight BoydNine.ScalarRow.four 8 = 6747
+w9 : weight BoydNine.ScalarRow.four 9 = 20268
+w10 : weight BoydNine.ScalarRow.four 10 = 3018
+w11 : weight BoydNine.ScalarRow.four 11 = 149
+w12 : weight BoydNine.ScalarRow.four 12 = 299421
+w13 : weight BoydNine.ScalarRow.four 13 = 132454
+w14 : weight BoydNine.ScalarRow.four 14 = 40348
+w16 : weight BoydNine.ScalarRow.four 16 = 4366
+w18 : weight BoydNine.ScalarRow.four 18 = 14731
+w19 : weight BoydNine.ScalarRow.four 19 = 9240
+a✝ :
+  1000000 * b <
+    1000000 * z.re +
+      (↑62513 * Real.log ‖NineTrace.evalAux (auxiliary 1) z‖ +
+        (↑517718 * Real.log ‖NineTrace.evalAux (auxiliary 2) z‖ +
+          (↑4960 * Real.log ‖NineTrace.evalAux (auxiliary 4) z‖ +
+            (↑13337 * Real.log ‖NineTrace.evalAux (auxiliary 5) z‖ +
+              (↑197 * Real.log ‖NineTrace.evalAux (auxiliary 6) z‖ +
+                (↑9441 * Real.log ‖NineTrace.evalAux (auxiliary 7) z‖ +
+                  (↑6747 * Real.log ‖NineTrace.evalAux (auxiliary 8) z‖ +
+                    (↑20268 * Real.log ‖NineTrace.evalAux (auxiliary 9) z‖ +
+                      (↑3018 * Real.log ‖NineTrace.evalAux (auxiliary 10) z‖ +
+                        (↑149 * Real.log ‖NineTrace.evalAux (auxiliary 11) z‖ +
+                          (↑299421 * Real.log ‖NineTrace.evalAux (auxiliary 12) z‖ +
+                            (↑132454 * Real.log ‖NineTrace.evalAux (auxiliary 13) z‖ +
+                              (↑40348 * Real.log ‖NineTrace.evalAux (auxiliary 14) z‖ +
+                                (↑4366 * Real.log ‖NineTrace.evalAux (auxiliary 16) z‖ +
+                                  (↑14731 * Real.log ‖NineTrace.evalAux (auxiliary 18) z‖ +
+                                    (↑9240 * Real.log ‖NineTrace.evalAux (auxiliary 19) z‖ + 0))))))))))))))))
+⊢ False
+failed
+stage34.py exit 1
+python generate34.py
+CirclePolynomials34.lean sha256 c579087cc90e34f711558483a0be9112871f72c88eed298325ad2bf415ac42d0
+row 3 F: 69 cells, depth 11, gap >= 36383/10^9, radius Box(lo=Fraction(1, 1), hi=Fraction(1, 1))
+row 3 B1: 243 cells, depth 13, gap >= 22195/10^9, radius Box(lo=Fraction(104308294681, 100000000000), hi=Fraction(1043082946811, 1000000000000))
+CircleRow3.lean sha256 f56ed34b6f24039b8e24ed3f004305983d598a6f0c8848e65f0781934e1f668f
+row 4 F: 63 cells, depth 11, gap >= 66711/10^9, radius Box(lo=Fraction(1, 1), hi=Fraction(1, 1))
+row 4 B1: 224 cells, depth 13, gap >= 9551/10^9, radius Box(lo=Fraction(523993506601, 500000000000), hi=Fraction(1047987013203, 1000000000000))
+CircleRow4.lean sha256 6fe95ca029fa7dd9ad479794502e91c6704c3e2ffcb976871abdae00990b889d
+CircleAdapter34.lean sha256 e99a017da189c961240539c9bf9a39b97690520c094d63d835b09c63fa01c683
+python stage34.py CircleAdapter34 CircleRow3 CircleRow4
+lean -j2 "--root=C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Nine-circles-lean" "C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Nine-circles-lean\CircleAdapter34.lean" -o "C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Nine-circles-lean\objects34\CircleAdapter34.olean"
+lean -j2 "--root=C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Nine-circles-lean" "C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Nine-circles-lean\CircleRow3.lean" -o "C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Nine-circles-lean\objects34\CircleRow3.olean"
+Stopped the initial rational row 3 check after 25 minutes without an endpoint result. Switching to certificates for the shared fixed-point checker.
+stage34.py exit -1
+python -B generate34.py
+Sources agree exactly on C, four columns, 27 polynomials and 59 positive weight entries.
+three unit: 184 cells, depth 13, minimum gap 25312384/10^12.
+three outer: 298 cells, depth 13, minimum gap 2576045/10^12.
+four unit: 169 cells, depth 13, minimum gap 31572987/10^12.
+four outer: 288 cells, depth 14, minimum gap 1228895/10^12.
+python stage34.py CircleRow3 CircleRow4
+Lean not started: compiler queue timed out after 5 minutes. Retry the same command when ready.
+stage34.py exit 75
+python stage34.py CircleRow3 CircleRow4
+lean -j2 "--root=C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Nine-circles-lean" "C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Nine-circles-lean\CircleRow3.lean" -o "C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Nine-circles-lean\objects34\CircleRow3.olean"
+'BoydClean.Nine.Circle34.row3_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.Nine.Circle34.row3_outer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.Nine.Circle34.row3_caps' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j2 "--root=C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Nine-circles-lean" "C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Nine-circles-lean\CircleRow4.lean" -o "C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Nine-circles-lean\objects34\CircleRow4.olean"
+'BoydClean.Nine.Circle34.row4_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.Nine.Circle34.row4_outer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.Nine.Circle34.row4_caps' depends on axioms: [propext, Classical.choice, Quot.sound]
+stage34.py exit 0
+
+CircleRow3.lean SHA-256 0fc0db66812fdde1bd3ba4bba9b4d555ddef2b7277338dac33d9de7708d3f480
+CircleRow3.olean: 26234840 bytes
+CircleRow4.lean SHA-256 d0bd60c206803fd37d0648c768dc4d4317dc205d84e3ebe709eea860a670cbe5
+CircleRow4.olean: 29237824 bytes
+Final check: four endpoint theorems and two pairing theorems audited successfully.

@@ -1,0 +1,425 @@
+01 [1/9, 27/200] certified scalar margin >= 146981983/200000000000 on 67 intervals
+01 Arb passed 6 caps with 228 arcs
+03 [19/125, 21/125] certified scalar margin >= 128699149/200000000000 on 67 intervals
+02 [27/200, 19/125] certified scalar margin >= 10141743/125000000000 on 192 intervals
+05 [23/125, 1919/10000] certified scalar margin >= 279019541/1000000000000 on 27 intervals
+04 [21/125, 23/125] certified scalar margin >= 59521309/1000000000000 on 43 intervals
+02 Arb passed 6 caps with 281 arcs
+03 Arb passed 6 caps with 280 arcs
+01 cap 00: 249 Cayley cells
+06 [1919/10000, 51/250] certified scalar margin >= 233901263/500000000000 on 32 intervals
+05 Arb passed 6 caps with 169 arcs
+05 cap 00: 0 Cayley cells
+01 cap 01: 218 Cayley cells
+01 cap 02: 54 Cayley cells
+01 cap 03: 39 Cayley cells
+01 cap 04: 27 Cayley cells
+01 cap 05: 4 Cayley cells
+01 hybrid Cayley cells 591 [249, 218, 54, 39, 27, 4], triangle caps []
+04 Arb passed 6 caps with 186 arcs
+04 cap 00: 0 Cayley cells
+02 cap 00: 348 Cayley cells
+07 [51/250, 27/125] certified scalar margin >= 382664501/1000000000000 on 64 intervals
+02 cap 01: 181 Cayley cells
+02 cap 02: 83 Cayley cells
+05 cap 01: 258 Cayley cells
+02 cap 03: 51 Cayley cells
+02 cap 04: 29 Cayley cells
+02 cap 05: 6 Cayley cells
+02 hybrid Cayley cells 698 [348, 181, 83, 51, 29, 6], triangle caps []
+08 [27/125, 2/9] certified scalar margin >= 203694909/250000000000 on 16 intervals
+06 Arb passed 14 caps with 358 arcs
+06 cap 00: 0 Cayley cells
+06 cap 01: 0 Cayley cells
+06 cap 02: 0 Cayley cells
+05 cap 02: 89 Cayley cells
+04 cap 01: 288 Cayley cells
+05 cap 03: 46 Cayley cells
+05 cap 04: 41 Cayley cells
+07 Arb passed 13 caps with 396 arcs
+07 cap 00: 0 Cayley cells
+07 cap 01: 0 Cayley cells
+05 cap 05: 17 Cayley cells
+05 hybrid Cayley cells 451 [0, 258, 89, 46, 41, 17], triangle caps []
+04 cap 02: 82 Cayley cells
+09 [2/9, 57/250] certified scalar margin >= 263991821/500000000000 on 32 intervals
+03 cap 00: 649 Cayley cells
+04 cap 03: 40 Cayley cells
+04 cap 04: 42 Cayley cells
+04 cap 05: 19 Cayley cells
+04 hybrid Cayley cells 471 [0, 288, 82, 40, 42, 19], triangle caps []
+10 [57/250, 29/125] certified scalar margin >= 74495771/125000000000 on 16 intervals
+08 Arb passed 13 caps with 400 arcs
+08 cap 00: 0 Cayley cells
+08 cap 01: 0 Cayley cells
+03 cap 01: 270 Cayley cells
+09 Arb passed 11 caps with 379 arcs
+09 cap 00: 0 Cayley cells
+09 cap 01: 0 Cayley cells
+03 cap 02: 84 Cayley cells
+03 cap 03: 37 Cayley cells
+03 cap 04: 32 Cayley cells
+10 Arb passed 12 caps with 398 arcs
+10 cap 00: 0 Cayley cells
+10 cap 01: 0 Cayley cells
+03 cap 05: 16 Cayley cells
+03 hybrid Cayley cells 1088 [649, 270, 84, 37, 32, 16], triangle caps []
+11 [29/125, 237/1000] certified scalar margin >= 506282181/1000000000000 on 32 intervals
+06 cap 03: 396 Cayley cells
+11 Arb passed 11 caps with 354 arcs
+11 cap 00: 0 Cayley cells
+11 cap 01: 0 Cayley cells
+07 cap 02: 541 Cayley cells
+06 cap 04: 283 Cayley cells
+08 cap 02: 526 Cayley cells
+09 cap 02: 603 Cayley cells
+07 cap 03: 270 Cayley cells
+06 cap 05: 200 Cayley cells
+10 cap 02: 611 Cayley cells
+08 cap 03: 270 Cayley cells
+07 cap 04: 221 Cayley cells
+06 cap 06: 184 Cayley cells
+11 cap 02: 615 Cayley cells
+07 cap 05: 146 Cayley cells
+09 cap 03: 378 Cayley cells
+06 cap 07: 139 Cayley cells
+08 cap 04: 206 Cayley cells
+07 cap 06: 125 Cayley cells
+06 cap 08: 135 Cayley cells
+10 cap 03: 379 Cayley cells
+08 cap 05: 135 Cayley cells
+07 cap 07: 97 Cayley cells
+09 cap 04: 248 Cayley cells
+06 cap 09: 111 Cayley cells
+07 cap 08: 82 Cayley cells
+08 cap 06: 113 Cayley cells
+06 cap 10: 92 Cayley cells
+07 cap 09: 89 Cayley cells
+06 cap 11: 43 Cayley cells
+08 cap 07: 97 Cayley cells
+11 cap 03: 392 Cayley cells
+06 cap 12: 25 Cayley cells
+07 cap 10: 65 Cayley cells
+06 cap 13: 4 Cayley cells
+06 hybrid Cayley cells 1612 [0, 0, 0, 396, 283, 200, 184, 139, 135, 111, 92, 43, 25, 4], triangle caps []
+10 cap 04: 261 Cayley cells
+12 [237/1000, 121/500] certified scalar margin >= 661512721/1000000000000 on 16 intervals
+07 cap 11: 42 Cayley cells
+07 cap 12: 4 Cayley cells
+07 hybrid Cayley cells 1682 [0, 0, 541, 270, 221, 146, 125, 97, 82, 89, 65, 42, 4], triangle caps []
+09 cap 05: 170 Cayley cells
+13 [121/500, 49/200] certified scalar margin >= 180498677/200000000000 on 8 intervals
+08 cap 08: 86 Cayley cells
+08 cap 09: 71 Cayley cells
+10 cap 05: 167 Cayley cells
+13 Arb passed 11 caps with 354 arcs
+13 cap 00: 0 Cayley cells
+13 cap 01: 0 Cayley cells
+09 cap 06: 148 Cayley cells
+08 cap 10: 59 Cayley cells
+12 Arb passed 14 caps with 412 arcs
+12 cap 00: 0 Cayley cells
+12 cap 01: 0 Cayley cells
+11 cap 04: 248 Cayley cells
+08 cap 11: 53 Cayley cells
+08 cap 12: 16 Cayley cells
+08 hybrid Cayley cells 1632 [0, 0, 526, 270, 206, 135, 113, 97, 86, 71, 59, 53, 16], triangle caps []
+09 cap 07: 99 Cayley cells
+14 [49/200, 99/400] certified scalar margin >= 500978933/1000000000000 on 8 intervals
+10 cap 06: 132 Cayley cells
+09 cap 08: 87 Cayley cells
+11 cap 05: 172 Cayley cells
+10 cap 07: 106 Cayley cells
+14 Arb passed 13 caps with 360 arcs
+14 cap 00: 0 Cayley cells
+14 cap 01: 0 Cayley cells
+09 cap 09: 62 Cayley cells
+09 cap 10: 18 Cayley cells
+09 hybrid Cayley cells 1813 [0, 0, 603, 378, 248, 170, 148, 99, 87, 62, 18], triangle caps []
+15 [99/400, 1/4] certified scalar margin >= 294507033/500000000000 on 16 intervals
+10 cap 08: 97 Cayley cells
+11 cap 06: 149 Cayley cells
+10 cap 09: 90 Cayley cells
+15 Arb passed 13 caps with 356 arcs
+15 cap 00: 0 Cayley cells
+15 cap 01: 0 Cayley cells
+11 cap 07: 90 Cayley cells
+10 cap 10: 62 Cayley cells
+10 cap 11: 18 Cayley cells
+10 hybrid Cayley cells 1923 [0, 0, 611, 379, 261, 167, 132, 106, 97, 90, 62, 18], triangle caps []
+11 cap 08: 62 Cayley cells
+13 cap 02: 585 Cayley cells
+16 [1/4, 253/1000] certified scalar margin >= 233208471/500000000000 on 9 intervals
+11 cap 09: 39 Cayley cells
+11 cap 10: 2 Cayley cells
+11 hybrid Cayley cells 1769 [0, 0, 615, 392, 248, 172, 149, 90, 62, 39, 2], triangle caps []
+12 cap 02: 598 Cayley cells
+17 [253/1000, 129/500] certified scalar margin >= 207386033/1000000000000 on 18 intervals
+16 Arb passed 12 caps with 400 arcs
+16 cap 00: 0 Cayley cells
+16 cap 01: 0 Cayley cells
+17 Arb passed 15 caps with 455 arcs
+17 cap 00: 0 Cayley cells
+17 cap 01: 0 Cayley cells
+14 cap 02: 598 Cayley cells
+13 cap 03: 362 Cayley cells
+12 cap 03: 387 Cayley cells
+15 cap 02: 603 Cayley cells
+13 cap 04: 237 Cayley cells
+14 cap 03: 387 Cayley cells
+13 cap 05: 151 Cayley cells
+13 cap 06: 85 Cayley cells
+16 cap 02: 612 Cayley cells
+12 cap 04: 285 Cayley cells
+14 cap 04: 200 Cayley cells
+13 cap 07: 91 Cayley cells
+17 cap 02: 638 Cayley cells
+13 cap 08: 63 Cayley cells
+15 cap 03: 385 Cayley cells
+14 cap 05: 97 Cayley cells
+13 cap 09: 38 Cayley cells
+13 cap 10: 2 Cayley cells
+13 hybrid Cayley cells 1614 [0, 0, 585, 362, 237, 151, 85, 91, 63, 38, 2], triangle caps []
+12 cap 05: 163 Cayley cells
+18 [129/500, 33/125] certified scalar margin >= 15762897/125000000000 on 128 intervals
+14 cap 06: 93 Cayley cells
+12 cap 06: 120 Cayley cells
+14 cap 07: 93 Cayley cells
+15 cap 04: 245 Cayley cells
+14 cap 08: 63 Cayley cells
+16 cap 03: 385 Cayley cells
+14 cap 09: 53 Cayley cells
+12 cap 07: 121 Cayley cells
+14 cap 10: 16 Cayley cells
+17 cap 03: 404 Cayley cells
+14 cap 11: 8 Cayley cells
+14 cap 12: 2 Cayley cells
+14 hybrid Cayley cells 1610 [0, 0, 598, 387, 200, 97, 93, 93, 63, 53, 16, 8, 2], triangle caps []
+18 Arb passed 12 caps with 366 arcs
+18 cap 00: 0 Cayley cells
+18 cap 01: 0 Cayley cells
+18 cap 02: 0 Cayley cells
+19 [33/125, 537/2000] certified scalar margin >= 138036241/1000000000000 on 64 intervals
+12 cap 08: 97 Cayley cells
+15 cap 05: 172 Cayley cells
+16 cap 04: 240 Cayley cells
+12 cap 09: 64 Cayley cells
+12 cap 10: 35 Cayley cells
+12 cap 11: 16 Cayley cells
+12 cap 12: 8 Cayley cells
+12 cap 13: 2 Cayley cells
+12 hybrid Cayley cells 1896 [0, 0, 598, 387, 285, 163, 120, 121, 97, 64, 35, 16, 8, 2], triangle caps []
+17 cap 04: 243 Cayley cells
+19 Arb passed 12 caps with 377 arcs
+19 cap 00: 0 Cayley cells
+19 cap 01: 0 Cayley cells
+19 cap 02: 0 Cayley cells
+15 cap 06: 138 Cayley cells
+20 [537/2000, 109/400] certified scalar margin >= 87749053/500000000000 on 17 intervals
+16 cap 05: 168 Cayley cells
+15 cap 07: 94 Cayley cells
+18 cap 03: 415 Cayley cells
+17 cap 05: 167 Cayley cells
+15 cap 08: 62 Cayley cells
+15 cap 09: 30 Cayley cells
+15 cap 10: 16 Cayley cells
+16 cap 06: 127 Cayley cells
+15 cap 11: 8 Cayley cells
+15 cap 12: 0 Cayley cells
+15 hybrid Cayley cells 1753 [0, 0, 603, 385, 245, 172, 138, 94, 62, 30, 16, 8, 0], triangle caps [12]
+20 Arb passed 13 caps with 398 arcs
+20 cap 00: 0 Cayley cells
+20 cap 01: 0 Cayley cells
+20 cap 02: 0 Cayley cells
+21 [109/400, 549/2000] certified scalar margin >= 78664931/200000000000 on 16 intervals
+17 cap 06: 124 Cayley cells
+16 cap 07: 94 Cayley cells
+17 cap 07: 98 Cayley cells
+18 cap 04: 260 Cayley cells
+19 cap 03: 464 Cayley cells
+21 Arb passed 12 caps with 351 arcs
+21 cap 00: 0 Cayley cells
+21 cap 01: 0 Cayley cells
+21 cap 02: 0 Cayley cells
+16 cap 08: 93 Cayley cells
+17 cap 08: 93 Cayley cells
+18 cap 05: 168 Cayley cells
+16 cap 09: 102 Cayley cells
+17 cap 09: 109 Cayley cells
+17 cap 10: 68 Cayley cells
+16 cap 10: 63 Cayley cells
+18 cap 06: 131 Cayley cells
+16 cap 11: 17 Cayley cells
+16 hybrid Cayley cells 1901 [0, 0, 612, 385, 240, 168, 127, 94, 93, 102, 63, 17], triangle caps []
+20 cap 03: 468 Cayley cells
+17 cap 11: 54 Cayley cells
+17 cap 12: 16 Cayley cells
+19 cap 04: 321 Cayley cells
+17 cap 13: 7 Cayley cells
+17 cap 14: 0 Cayley cells
+17 hybrid Cayley cells 2021 [0, 0, 638, 404, 243, 167, 124, 98, 93, 109, 68, 54, 16, 7, 0], triangle caps [14]
+22 [549/2000, 559/2000] certified scalar margin >= 25487/195312500 on 64 intervals
+18 cap 07: 131 Cayley cells
+21 cap 03: 457 Cayley cells
+18 cap 08: 113 Cayley cells
+19 cap 05: 214 Cayley cells
+23 [559/2000, 2/7] certified scalar margin >= 11662313/500000000000 on 460 intervals
+18 cap 09: 73 Cayley cells
+20 cap 04: 321 Cayley cells
+18 cap 10: 38 Cayley cells
+18 cap 11: 0 Cayley cells
+18 hybrid Cayley cells 1329 [0, 0, 0, 415, 260, 168, 131, 131, 113, 73, 38, 0], triangle caps [11]
+24 [2/7, 291/1000] certified scalar margin >= 272614951/1000000000000 on 32 intervals
+19 cap 06: 148 Cayley cells
+22 Arb passed 13 caps with 402 arcs
+22 cap 00: 0 Cayley cells
+22 cap 01: 0 Cayley cells
+22 cap 02: 0 Cayley cells
+21 cap 04: 306 Cayley cells
+19 cap 07: 98 Cayley cells
+20 cap 05: 212 Cayley cells
+21 cap 05: 187 Cayley cells
+19 cap 08: 125 Cayley cells
+20 cap 06: 132 Cayley cells
+23 Arb passed 13 caps with 395 arcs
+23 cap 00: 0 Cayley cells
+23 cap 01: 0 Cayley cells
+23 cap 02: 0 Cayley cells
+23 cap 03: 0 Cayley cells
+19 cap 09: 86 Cayley cells
+21 cap 06: 132 Cayley cells
+24 Arb passed 13 caps with 401 arcs
+24 cap 00: 0 Cayley cells
+24 cap 01: 0 Cayley cells
+24 cap 02: 0 Cayley cells
+24 cap 03: 0 Cayley cells
+19 cap 10: 52 Cayley cells
+19 cap 11: 0 Cayley cells
+19 hybrid Cayley cells 1508 [0, 0, 0, 464, 321, 214, 148, 98, 125, 86, 52, 0], triangle caps [11]
+25 [291/1000, 5/17] certified scalar margin >= 741579143/1000000000000 on 8 intervals
+20 cap 07: 131 Cayley cells
+21 cap 07: 114 Cayley cells
+21 cap 08: 90 Cayley cells
+20 cap 08: 99 Cayley cells
+25 Arb passed 15 caps with 333 arcs
+25 cap 00: 0 Cayley cells
+25 cap 01: 0 Cayley cells
+25 cap 02: 0 Cayley cells
+25 cap 03: 0 Cayley cells
+21 cap 09: 107 Cayley cells
+20 cap 09: 124 Cayley cells
+22 cap 03: 621 Cayley cells
+21 cap 10: 76 Cayley cells
+21 cap 11: 19 Cayley cells
+21 hybrid Cayley cells 1488 [0, 0, 0, 457, 306, 187, 132, 114, 90, 107, 76, 19], triangle caps []
+20 cap 10: 86 Cayley cells
+20 cap 11: 50 Cayley cells
+20 cap 12: 0 Cayley cells
+20 hybrid Cayley cells 1623 [0, 0, 0, 468, 321, 212, 132, 131, 99, 124, 86, 50, 0], triangle caps [12]
+27 [38/125, 157/500] certified scalar margin >= 370151193/1000000000000 on 64 intervals
+26 [5/17, 38/125] certified scalar margin >= 6560433/62500000000 on 168 intervals
+27 Arb passed 12 caps with 327 arcs
+27 cap 00: 0 Cayley cells
+27 cap 01: 0 Cayley cells
+27 cap 02: 0 Cayley cells
+27 cap 03: 0 Cayley cells
+23 cap 04: 604 Cayley cells
+26 Arb passed 11 caps with 252 arcs
+26 cap 00: 0 Cayley cells
+26 cap 01: 0 Cayley cells
+26 cap 02: 0 Cayley cells
+26 cap 03: 0 Cayley cells
+26 cap 04: 0 Cayley cells
+24 cap 04: 630 Cayley cells
+22 cap 04: 383 Cayley cells
+25 cap 04: 605 Cayley cells
+22 cap 05: 228 Cayley cells
+23 cap 05: 349 Cayley cells
+26 cap 05: 471 Cayley cells
+22 cap 06: 147 Cayley cells
+24 cap 05: 414 Cayley cells
+27 cap 04: 591 Cayley cells
+25 cap 05: 437 Cayley cells
+23 cap 06: 236 Cayley cells
+22 cap 07: 130 Cayley cells
+22 cap 08: 104 Cayley cells
+26 cap 06: 396 Cayley cells
+25 cap 06: 267 Cayley cells
+24 cap 06: 259 Cayley cells
+23 cap 07: 195 Cayley cells
+22 cap 09: 117 Cayley cells
+22 cap 10: 95 Cayley cells
+26 cap 07: 226 Cayley cells
+27 cap 05: 430 Cayley cells
+22 cap 11: 59 Cayley cells
+22 cap 12: 0 Cayley cells
+22 hybrid Cayley cells 1884 [0, 0, 0, 621, 383, 228, 147, 130, 104, 117, 95, 59, 0], triangle caps [12]
+25 cap 07: 248 Cayley cells
+28 [157/500, 81/250] certified scalar margin >= 567706379/1000000000000 on 32 intervals
+23 cap 08: 186 Cayley cells
+24 cap 07: 230 Cayley cells
+26 cap 08: 182 Cayley cells
+28 Arb passed 12 caps with 272 arcs
+28 cap 00: 0 Cayley cells
+28 cap 01: 0 Cayley cells
+28 cap 02: 0 Cayley cells
+28 cap 03: 0 Cayley cells
+26 cap 09: 83 Cayley cells
+25 cap 08: 186 Cayley cells
+26 cap 10: 23 Cayley cells
+26 hybrid Cayley cells 1381 [0, 0, 0, 0, 0, 471, 396, 226, 182, 83, 23], triangle caps []
+29 [81/250, 1/3] certified scalar margin >= 26449283/25000000000 on 32 intervals
+23 cap 09: 163 Cayley cells
+27 cap 06: 298 Cayley cells
+24 cap 08: 199 Cayley cells
+25 cap 09: 160 Cayley cells
+29 Arb passed 12 caps with 274 arcs
+29 cap 00: 0 Cayley cells
+29 cap 01: 0 Cayley cells
+29 cap 02: 0 Cayley cells
+29 cap 03: 0 Cayley cells
+23 cap 10: 114 Cayley cells
+25 cap 10: 104 Cayley cells
+23 cap 11: 57 Cayley cells
+23 cap 12: 0 Cayley cells
+23 hybrid Cayley cells 1904 [0, 0, 0, 0, 604, 349, 236, 195, 186, 163, 114, 57, 0], triangle caps [12]
+25 cap 11: 30 Cayley cells
+27 cap 07: 217 Cayley cells
+25 cap 12: 15 Cayley cells
+25 cap 13: 4 Cayley cells
+25 cap 14: 0 Cayley cells
+25 hybrid Cayley cells 2056 [0, 0, 0, 0, 605, 437, 267, 248, 186, 160, 104, 30, 15, 4, 0], triangle caps [14]
+24 cap 09: 172 Cayley cells
+28 cap 04: 577 Cayley cells
+24 cap 10: 127 Cayley cells
+27 cap 08: 205 Cayley cells
+24 cap 11: 55 Cayley cells
+24 cap 12: 0 Cayley cells
+24 hybrid Cayley cells 2086 [0, 0, 0, 0, 630, 414, 259, 230, 199, 172, 127, 55, 0], triangle caps [12]
+27 cap 09: 160 Cayley cells
+29 cap 04: 641 Cayley cells
+27 cap 10: 116 Cayley cells
+27 cap 11: 21 Cayley cells
+27 hybrid Cayley cells 2038 [0, 0, 0, 0, 591, 430, 298, 217, 205, 160, 116, 21], triangle caps []
+28 cap 05: 419 Cayley cells
+28 cap 06: 242 Cayley cells
+29 cap 05: 463 Cayley cells
+28 cap 07: 180 Cayley cells
+28 cap 08: 146 Cayley cells
+28 cap 09: 76 Cayley cells
+29 cap 06: 327 Cayley cells
+28 cap 10: 54 Cayley cells
+28 cap 11: 0 Cayley cells
+28 hybrid Cayley cells 1694 [0, 0, 0, 0, 577, 419, 242, 180, 146, 76, 54, 0], triangle caps [11]
+29 cap 07: 242 Cayley cells
+29 cap 08: 178 Cayley cells
+29 cap 09: 141 Cayley cells
+29 cap 10: 51 Cayley cells
+29 cap 11: 0 Cayley cells
+29 hybrid Cayley cells 2043 [0, 0, 0, 0, 641, 463, 327, 242, 178, 141, 51, 0], triangle caps [11]
+Verified 29 rows, 332 caps, minimum margin >= 0.000023324626.
+Hybrid totals: 45559 exact Cayley cells and 9914 Arb arcs.
+Historical footer retained for the referee's replay parser:
+Independent original Arb checker: 16566 arcs, all 332 caps passed.
+This footer records the candidate verifier with Fourier disabled. It used 16566 closed Arb arcs on 321 caps and the triangle bound on the other 11.
+The reference verifier passed all 332 caps by angular subdivision in 16588 closed Arb arcs. See referee-analysis/report.md.

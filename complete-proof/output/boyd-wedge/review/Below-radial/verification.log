@@ -1,0 +1,43 @@
+Below-nine radial module verification
+Lean toolchain: leanprover/lean4:v4.36.0
+Runner: GodelMonodromy/BoydClean/Reciprocal/check.py, as in Nine-integration/stage.py.
+Command per source: lean -j2 --root=<source directory> <source> -o objects/<module>.olean
+The final guarded checks succeeded. Earlier queue timeouts and diagnostics were superseded.
+
+Exclusion.lean: exit 0
+  SHA-256 70755ee421e58a45a21d319880d903eec2b0ffc4797b0c75bb1bfeb9aba5f42d
+  'BoydClean.BelowRadial.signed_power_sum_eq_nsmul' depends on axioms: [propext, Classical.choice, Quot.sound]
+  'BoydClean.BelowRadial.signed_powers_eq_nsmul' depends on axioms: [propext, Classical.choice, Quot.sound]
+  'BoydClean.BelowRadial.mismatch_eq_zero_of_equal_traces' depends on axioms: [propext, Classical.choice, Quot.sound]
+  'BoydClean.BelowRadial.signed_factor_coeff_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+  'BoydClean.BelowRadial.signed_eval_ne_zero_of_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+  'BoydClean.BelowRadial.monic_of_primitive_integral_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+  'BoydClean.BelowRadial.equal_traces_of_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Radial.lean: exit 0
+  SHA-256 25eb4fb62e2012df0d1f4c7f5da4dafae3ff39921d95e5311493e8d198155b8b
+  'BoydClean.BelowRadial.Auxiliary.insideCap_of_frozen_circles' depends on axioms: [propext, Classical.choice, Quot.sound]
+  'BoydClean.BelowRadial.Auxiliary.value_le_outer' depends on axioms: [propext, Classical.choice, Quot.sound]
+  'BoydClean.BelowRadial.inside_cost_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+  'BoydClean.BelowRadial.outside_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+  'BoydClean.BelowRadial.neg_deriv_J_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+  'BoydClean.BelowRadial.fOut_deriv_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+  'BoydClean.BelowRadial.fOut_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+  'BoydClean.BelowRadial.outside_tangent_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+  'BoydClean.BelowRadial.row_nonvanishing' depends on axioms: [propext, Classical.choice, Quot.sound]
+  'BoydClean.BelowRadial.row_inside_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+  'BoydClean.BelowRadial.row_outside_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+  'BoydClean.BelowRadial.row_log_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+  'BoydClean.BelowRadial.radialCaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Final.lean: exit 0
+  SHA-256 52a700a822e9d59d8f59ad356c5d9f45104c652416722994ffc841d4f8da98f1
+  'BoydClean.BelowRadial.index_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+  'BoydClean.BelowRadial.root_average_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+  'BoydClean.BelowRadial.margin_pos_between' depends on axioms: [propext, Classical.choice, Quot.sound]
+  'BoydClean.BelowRadial.house_pow_gt_of_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+  'BoydClean.BelowRadial.house_pow_gt_of_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Final.lean's collectAxioms allowlist check passed.
+The final result is conditional on the supplied Proximity, Energy, Coefficients,
+and RowCertificates or Certificates proofs.

@@ -1,0 +1,66 @@
+{
+  "module": "BelowCert29R03Native",
+  "source": {
+    "path": "C:\\Users\\fresh prince\\Desktop\\coding\\output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R03Native.lean",
+    "sha256": "c1455c08f8672535d0c60a03a295bdce619e56f93346243a360cff451b9f4953"
+  },
+  "columns": {
+    "path": "C:\\Users\\fresh prince\\Desktop\\coding\\output\\boyd-wedge\\review\\Below-certificates-29\\columns-29.json",
+    "sha256": "5cdcbb583655c0248342787511ad9feec9c84a316206474863d61d2a43626168"
+  },
+  "toolchain": {
+    "path": "C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\lean\\lean-toolchain",
+    "sha256": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a"
+  },
+  "imports": {
+    "BelowCert29R03CirclesNative": {
+      "path": "C:\\Users\\fresh prince\\Desktop\\coding\\output\\boyd-wedge\\review\\Below-certificates-29\\objects-native\\BelowCert29R03CirclesNative.olean",
+      "sha256": "2ce4cb20e5da1b5baaefb3212a0702ae7bdfdd632117ce7a660d8a7ab41cfc9c"
+    },
+    "BelowCert29R03Scalar": {
+      "path": "C:\\Users\\fresh prince\\Desktop\\coding\\output\\boyd-wedge\\review\\Below-certificates-29\\objects\\BelowCert29R03Scalar.olean",
+      "sha256": "30df702d08437854f3c70fdfe5ee86f9cbd6c5a3d42b8acbb3676663e52da21c"
+    },
+    "BelowCert29R03InwardNative": {
+      "path": "C:\\Users\\fresh prince\\Desktop\\coding\\output\\boyd-wedge\\review\\Below-certificates-29\\objects-native\\BelowCert29R03InwardNative.olean",
+      "sha256": "6bce1621d47ed18b07714955c507716746a7479938393ab003b8acd48796b2f8"
+    },
+    "BelowCert29R03Factors": {
+      "path": "C:\\Users\\fresh prince\\Desktop\\coding\\output\\boyd-wedge\\review\\Below-certificates-29\\objects\\BelowCert29R03Factors.olean",
+      "sha256": "2c0fbde02043e14630c630d174889d583e13607a15f3a44e23704db02691e6a6"
+    }
+  },
+  "libraries": [],
+  "expected": [
+    "BoydClean.BelowCert.row29_03_certificate_native"
+  ],
+  "exit": 0,
+  "object_sha256": "7826dfe79540a1d850f61e5e2f2a812cb0e0cb80296b189e434e429ff8e1e093",
+  "axioms": {
+    "BoydClean.BelowCert.row29_03_certificate_native": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "BoydClean.BelowCert.arithmetic._native.native_decide.ax_1_1✝",
+      "BoydClean.BelowCert.Taylor29R03C00Native.r03c00Arithmetic._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert.Taylor29R03C00Native.r03c00NativeHarm._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert.Taylor29R03C00Native.r03c00NativeWeights._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert.Taylor29R03C01Native.r03c01Arithmetic._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert.Taylor29R03C01Native.r03c01NativeHarm._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert.Taylor29R03C01Native.r03c01NativeWeights._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert.Taylor29R03C02Native.r03c02Arithmetic._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert.Taylor29R03C02Native.r03c02NativeHarm._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert.Taylor29R03C02Native.r03c02NativeWeights._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert.Taylor29R03C03Native.r03c03Arithmetic._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert.Taylor29R03C03Native.r03c03NativeHarm._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert.Taylor29R03C03Native.r03c03NativeWeights._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert.Taylor29R03C04Native.r03c04Arithmetic._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert.Taylor29R03C04Native.r03c04NativeHarm._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert.Taylor29R03C04Native.r03c04NativeWeights._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert.Taylor29R03C05Native.r03c05Arithmetic._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert.Taylor29R03C05Native.r03c05NativeHarm._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert.Taylor29R03C05Native.r03c05NativeWeights._native.native_decide.ax_1_1"
+    ]
+  },
+  "pass": "Native audit PASS BelowCert29R03Native sha256=7826dfe79540a1d850f61e5e2f2a812cb0e0cb80296b189e434e429ff8e1e093"
+}

@@ -1,0 +1,32 @@
+Boyd Lean circle certificates for rows 1 and 2
+Working directory C:\Users\fresh prince\Desktop\coding
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+
+Command: python -B output/boyd-wedge/review/Nine-circles-lean/generate_rows12.py --check
+Sources agree exactly on C, four columns, 27 polynomials and 59 positive weight entries.
+one unit: 956 cells, depth 19, minimum gap 2920566/10^12.
+one outer: 1597 cells, depth 16, minimum gap 1567161/10^12.
+two unit: 204 cells, depth 13, minimum gap 64831394/10^12.
+two outer: 361 cells, depth 14, minimum gap 1932361/10^12.
+Exit code: 0
+
+Command: python -B output/boyd-wedge/review/Nine-circles-lean/stage_rows12.py CircleRow1
+Guarded Lean check of C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Nine-circles-lean\CircleRow1.lean
+'BoydClean.Nine.row1_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.Nine.row1_outer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.Nine.row1_log_caps' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code: 0
+
+Command: python -B output/boyd-wedge/review/Nine-circles-lean/stage_rows12.py CircleCommon CircleExpanded
+Guarded Lean check of C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Nine-circles-lean\CircleCommon.lean
+Guarded Lean check of C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Nine-circles-lean\CircleExpanded.lean
+Exit code: 0
+
+Queue note: Row 2 hit the Windows guard's 5-minute queue timeout while CircleRow3.lean held the exclusive compiler slot. The guarded Row 2 command retried on exit code 75.
+
+Command: python -B output/boyd-wedge/review/Nine-circles-lean/stage_rows12.py CircleRow2
+Guarded Lean check of C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Nine-circles-lean\CircleRow2.lean
+'BoydClean.Nine.row2_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.Nine.row2_outer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.Nine.row2_log_caps' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code: 0

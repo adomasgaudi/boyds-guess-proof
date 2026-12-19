@@ -1,0 +1,39 @@
+Guarded priority check of BelowCert29Primitivity
+Lean compiler elapsed 10.47 s
+BelowCert29Primitivity: exit 0, elapsed 19.69 s
+Guarded priority check of BelowCert29ModP2Part1
+Lean compiler elapsed 16.31 s
+BelowCert29ModP2Part1: exit 0, elapsed 16.38 s
+Guarded priority check of BelowCert29ModP3Part1
+Lean compiler elapsed 16.78 s
+BelowCert29ModP3Part1: exit 0, elapsed 16.84 s
+Guarded priority check of BelowCert29ModP5Part1
+Lean compiler elapsed 29.30 s
+BelowCert29ModP5Part1: exit 0, elapsed 29.36 s
+Guarded priority check of BelowCert29FactorIrreducibility
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29\generated\BelowCert29FactorIrreducibility.lean:698:57: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29\generated\BelowCert29FactorIrreducibility.lean:698:57: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'BoydClean.BelowCert.aux114_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.BelowCert.aux115_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.BelowCert.aux116_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.BelowCert.aux117_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.BelowCert.aux118_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.BelowCert.aux119_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.BelowCert.aux120_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.BelowCert.aux121_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.BelowCert.aux122_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.BelowCert.aux123_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.BelowCert.aux124_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.BelowCert.aux125_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.BelowCert.aux126_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.BelowCert.aux127_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.BelowCert.aux128_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.BelowCert.aux129_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.BelowCert.aux130_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.BelowCert.aux131_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean compiler elapsed 12.56 s
+BelowCert29FactorIrreducibility: exit 0, elapsed 12.64 s

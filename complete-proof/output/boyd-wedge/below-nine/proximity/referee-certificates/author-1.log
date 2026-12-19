@@ -1,0 +1,21 @@
+> python -B output/boyd-wedge/trace.py frontier-1 frontier-2 frontier-3 frontier-4
+frontier-1, U=3/50: F < 0.14305 (131 intervals, maximum depth 13)
+frontier-1, U=3/50: B1 < 0.15594 (174 intervals, maximum depth 11)
+frontier-2, U=2/25: F < 0.15604 (121 intervals, maximum depth 13)
+frontier-2, U=2/25: B1 < 0.17330 (180 intervals, maximum depth 11)
+frontier-3, U=1/10: F < 0.16259 (125 intervals, maximum depth 13)
+frontier-3, U=1/10: B1 < 0.19250 (161 intervals, maximum depth 11)
+frontier-4, U=1389/12500: F < 0.16864 (122 intervals, maximum depth 13)
+frontier-4, U=1389/12500: B1 < 0.20368 (157 intervals, maximum depth 11)
+row 4: degree 10, 6 inside and 4 outside exp(C/9)
+row 4: degree 10, 6 inside and 4 outside 1.049
+row 6: degree 9, 4 inside and 5 outside exp(C/9)
+row 6: degree 9, 4 inside and 5 outside 1.049
+row 7: degree 9, 6 inside and 3 outside exp(C/9)
+row 7: degree 9, 6 inside and 3 outside 1.049
+row 10: degree 9, 5 inside and 4 outside exp(C/9)
+row 10: degree 9, 5 inside and 4 outside 1.049
+row 11: degree 9, 5 inside and 4 outside exp(C/9)
+row 11: degree 9, 5 inside and 4 outside 1.049
+row 15: degree 10, divides x^22 - 1 (all roots strictly inside both radii)
+exit 0

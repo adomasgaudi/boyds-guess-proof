@@ -1,0 +1,100 @@
+{
+  "module": "BelowCert29TaylorR23Pack00Part01Native",
+  "source": {
+    "path": "C:\\Users\\fresh prince\\Desktop\\coding\\output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR23Pack00Part01Native.lean",
+    "sha256": "01ec8e40927a0344750e26bb8848ccc4c53c0474d092bfe70b1bd2fc9121a21d"
+  },
+  "columns": {
+    "path": "C:\\Users\\fresh prince\\Desktop\\coding\\output\\boyd-wedge\\review\\Below-certificates-29\\columns-29.json",
+    "sha256": "5cdcbb583655c0248342787511ad9feec9c84a316206474863d61d2a43626168"
+  },
+  "toolchain": {
+    "path": "C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\lean\\lean-toolchain",
+    "sha256": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a"
+  },
+  "imports": {
+    "BelowCertTaylorCell": {
+      "path": "C:\\Users\\fresh prince\\Desktop\\coding\\output\\boyd-wedge\\review\\Below-certificates\\objects\\BelowCertTaylorCell.olean",
+      "sha256": "f9c5654c860048c2919deb5a41ed0b42eaf9a729cb68eace455c8f008b5ec4c2"
+    },
+    "BelowCert29TaylorR23Harmonic": {
+      "path": "C:\\Users\\fresh prince\\Desktop\\coding\\output\\boyd-wedge\\review\\Below-certificates-29\\objects\\BelowCert29TaylorR23Harmonic.olean",
+      "sha256": "0430ae73672391569e5100656d910c2cf7f4fd3afcc71a65ccdd9f43b0ef6944"
+    },
+    "BelowCert29TaylorR23Pack00ArithmeticNative": {
+      "path": "C:\\Users\\fresh prince\\Desktop\\coding\\output\\boyd-wedge\\review\\Below-certificates-29\\objects-native\\BelowCert29TaylorR23Pack00ArithmeticNative.olean",
+      "sha256": "ee2b0bc549ffe7568dca2306779413fd1317fd481ae96e5fb9fd776709accb04"
+    }
+  },
+  "libraries": [],
+  "expected": [
+    "BoydClean.BelowCert.row29_23_circle00_native",
+    "BoydClean.BelowCert.row29_23_circle01_native",
+    "BoydClean.BelowCert.row29_23_circle02_native",
+    "BoydClean.BelowCert.row29_23_circle03_native",
+    "BoydClean.BelowCert.row29_23_circle04_native",
+    "BoydClean.BelowCert.row29_23_circle05_native",
+    "BoydClean.BelowCert.row29_23_circle06_native"
+  ],
+  "exit": 0,
+  "object_sha256": "4099b10c0b78665a55e0472e30500b8f34ee459ab418d8fda2be8474c5a278a7",
+  "axioms": {
+    "BoydClean.BelowCert.row29_23_circle00_native": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "Taylor29R23C00Native.r23c00Arithmetic._native.native_decide.ax_1_1",
+      "Taylor29R23C00Native.r23c00NativeHarm._native.native_decide.ax_1_1",
+      "Taylor29R23C00Native.r23c00NativeWeights._native.native_decide.ax_1_1"
+    ],
+    "BoydClean.BelowCert.row29_23_circle01_native": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "Taylor29R23C01Native.r23c01Arithmetic._native.native_decide.ax_1_1",
+      "Taylor29R23C01Native.r23c01NativeHarm._native.native_decide.ax_1_1",
+      "Taylor29R23C01Native.r23c01NativeWeights._native.native_decide.ax_1_1"
+    ],
+    "BoydClean.BelowCert.row29_23_circle02_native": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "Taylor29R23C02Native.r23c02Arithmetic._native.native_decide.ax_1_1",
+      "Taylor29R23C02Native.r23c02NativeHarm._native.native_decide.ax_1_1",
+      "Taylor29R23C02Native.r23c02NativeWeights._native.native_decide.ax_1_1"
+    ],
+    "BoydClean.BelowCert.row29_23_circle03_native": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "Taylor29R23C03Native.r23c03Arithmetic._native.native_decide.ax_1_1",
+      "Taylor29R23C03Native.r23c03NativeHarm._native.native_decide.ax_1_1",
+      "Taylor29R23C03Native.r23c03NativeWeights._native.native_decide.ax_1_1"
+    ],
+    "BoydClean.BelowCert.row29_23_circle04_native": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "Taylor29R23C04Native.r23c04Arithmetic._native.native_decide.ax_1_1",
+      "Taylor29R23C04Native.r23c04NativeHarm._native.native_decide.ax_1_1",
+      "Taylor29R23C04Native.r23c04NativeWeights._native.native_decide.ax_1_1"
+    ],
+    "BoydClean.BelowCert.row29_23_circle05_native": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "Taylor29R23C05Native.r23c05Arithmetic._native.native_decide.ax_1_1",
+      "Taylor29R23C05Native.r23c05NativeHarm._native.native_decide.ax_1_1",
+      "Taylor29R23C05Native.r23c05NativeWeights._native.native_decide.ax_1_1"
+    ],
+    "BoydClean.BelowCert.row29_23_circle06_native": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "Taylor29R23C06Native.r23c06Arithmetic._native.native_decide.ax_1_1",
+      "Taylor29R23C06Native.r23c06NativeHarm._native.native_decide.ax_1_1",
+      "Taylor29R23C06Native.r23c06NativeWeights._native.native_decide.ax_1_1"
+    ]
+  },
+  "pass": "Native audit PASS BelowCert29TaylorR23Pack00Part01Native sha256=4099b10c0b78665a55e0472e30500b8f34ee459ab418d8fda2be8474c5a278a7"
+}

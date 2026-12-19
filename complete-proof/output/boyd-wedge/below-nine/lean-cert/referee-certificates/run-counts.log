@@ -1,0 +1,31 @@
+BelowNormal, affinity capped to 2 logical CPUs
+row 01 original arcs 228, hybrid arcs 228, Cayley cells 591
+row 02 original arcs 281, hybrid arcs 281, Cayley cells 698
+row 04 original arcs 385, hybrid arcs 186, Cayley cells 471
+row 03 original arcs 280, hybrid arcs 280, Cayley cells 1088
+row 05 original arcs 311, hybrid arcs 169, Cayley cells 451
+row 07 original arcs 637, hybrid arcs 396, Cayley cells 1682
+row 06 original arcs 628, hybrid arcs 358, Cayley cells 1612
+row 08 original arcs 615, hybrid arcs 400, Cayley cells 1632
+row 09 original arcs 579, hybrid arcs 379, Cayley cells 1813
+row 10 original arcs 587, hybrid arcs 398, Cayley cells 1923
+row 11 original arcs 557, hybrid arcs 354, Cayley cells 1769
+row 13 original arcs 558, hybrid arcs 354, Cayley cells 1614
+row 12 original arcs 636, hybrid arcs 412, Cayley cells 1896
+row 14 original arcs 545, hybrid arcs 360, Cayley cells 1610
+row 15 original arcs 541, hybrid arcs 356, Cayley cells 1753
+row 16 original arcs 591, hybrid arcs 400, Cayley cells 1901
+row 17 original arcs 676, hybrid arcs 455, Cayley cells 2021
+row 18 original arcs 722, hybrid arcs 366, Cayley cells 1329
+row 19 original arcs 668, hybrid arcs 377, Cayley cells 1508
+row 20 original arcs 670, hybrid arcs 398, Cayley cells 1623
+row 21 original arcs 596, hybrid arcs 351, Cayley cells 1488
+row 22 original arcs 714, hybrid arcs 402, Cayley cells 1884
+row 23 original arcs 794, hybrid arcs 395, Cayley cells 1904
+row 24 original arcs 765, hybrid arcs 401, Cayley cells 2086
+row 25 original arcs 642, hybrid arcs 333, Cayley cells 2056
+row 26 original arcs 659, hybrid arcs 252, Cayley cells 1381
+row 27 original arcs 638, hybrid arcs 327, Cayley cells 2038
+row 28 original arcs 558, hybrid arcs 272, Cayley cells 1694
+row 29 original arcs 527, hybrid arcs 274, Cayley cells 2043
+{'original_arcs': 16588, 'hybrid_arcs': 9914, 'cayley_cells': 45559, 'discrepancies': ['Original angular grand total: log 16566, replay 16588']}

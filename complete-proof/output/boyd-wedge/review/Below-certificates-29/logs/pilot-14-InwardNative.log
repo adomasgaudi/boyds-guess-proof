@@ -1,0 +1,26 @@
+Guarded priority check of BelowCert29R14Scalar
+Lean not started: available RAM 3.9 GiB, commit headroom 5.0 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 0.5 GiB, commit headroom 1.5 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29\generated\BelowCert29R14Scalar.lean:2183:56: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29\generated\BelowCert29R14Scalar.lean:2183:60: warning: Unused tactic linter: `decide` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29\generated\BelowCert29R14Scalar.lean:2183:60: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'BoydClean.BelowCert.row29_14_head' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.BelowCert.row29_14_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean compiler elapsed 75.67 s
+BelowCert29R14Scalar: exit 0, elapsed 187.05 s
+Guarded priority check of BelowCert29R14InwardNative
+'BoydClean.BelowCert.row29_14_inward_native' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert.arithmetic._native.native_decide.ax_1_1]
+Lean peak sampled working set 1829 MiB
+Lean peak sampled private commit 4287 MiB
+Lean compiler elapsed 33.64 s
+Native audit PASS BelowCert29R14InwardNative sha256=592f200fcb8fc55209e3d43aab9b4f99954c9d7ff2605339a3c2a307ceca2eaa
+BelowCert29R14InwardNative: exit 0, elapsed 33.75 s

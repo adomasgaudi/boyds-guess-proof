@@ -1,0 +1,7 @@
+Guarded priority check of BelowCert29R14Factors
+Lean not started: available RAM 3.9 GiB, commit headroom 5.0 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 0.5 GiB, commit headroom 1.5 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+'BoydClean.BelowCert.row29_14_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.BelowCert.row29_14_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean compiler elapsed 22.83 s
+BelowCert29R14Factors: exit 0, elapsed 135.23 s

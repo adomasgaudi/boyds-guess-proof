@@ -1,0 +1,87 @@
+{
+  "module": "BelowCert29R07Native",
+  "source": {
+    "path": "C:\\Users\\fresh prince\\Desktop\\coding\\output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R07Native.lean",
+    "sha256": "7916e28c1e995e54846c0a92207a036adf2eb2e2f799654a68ca1faee33d8beb"
+  },
+  "columns": {
+    "path": "C:\\Users\\fresh prince\\Desktop\\coding\\output\\boyd-wedge\\review\\Below-certificates-29\\columns-29.json",
+    "sha256": "5cdcbb583655c0248342787511ad9feec9c84a316206474863d61d2a43626168"
+  },
+  "toolchain": {
+    "path": "C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\lean\\lean-toolchain",
+    "sha256": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a"
+  },
+  "imports": {
+    "BelowCert29R07CirclesNative": {
+      "path": "C:\\Users\\fresh prince\\Desktop\\coding\\output\\boyd-wedge\\review\\Below-certificates-29\\objects-native\\BelowCert29R07CirclesNative.olean",
+      "sha256": "c17c920fbe9e9ad8fee4946f2a8b233fd77e3e91167ccf06d83e0e96727c14ce"
+    },
+    "BelowCert29R07Scalar": {
+      "path": "C:\\Users\\fresh prince\\Desktop\\coding\\output\\boyd-wedge\\review\\Below-certificates-29\\objects\\BelowCert29R07Scalar.olean",
+      "sha256": "a33fec84b9f5075ce940644f9d0d46afc3348006b7887b543cb207b5069f25fc"
+    },
+    "BelowCert29R07InwardNative": {
+      "path": "C:\\Users\\fresh prince\\Desktop\\coding\\output\\boyd-wedge\\review\\Below-certificates-29\\objects-native\\BelowCert29R07InwardNative.olean",
+      "sha256": "55b4303717cca5f8b4b957e45343469a8759327c0a1d375227e4382a08bb47e2"
+    },
+    "BelowCert29R07Factors": {
+      "path": "C:\\Users\\fresh prince\\Desktop\\coding\\output\\boyd-wedge\\review\\Below-certificates-29\\objects\\BelowCert29R07Factors.olean",
+      "sha256": "95e219c8c9d7be8e6b6c47fd8d8271f053022f773d8fd4451d24ecbf67a1a676"
+    }
+  },
+  "libraries": [],
+  "expected": [
+    "BoydClean.BelowCert.row29_07_certificate_native"
+  ],
+  "exit": 0,
+  "object_sha256": "6894357b8ee01ede4e3f05c47a052fe1ec0fb989dd1741d170331679a016a676",
+  "axioms": {
+    "BoydClean.BelowCert.row29_07_certificate_native": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "BoydClean.BelowCert.arithmetic._native.native_decide.ax_1_1✝",
+      "BoydClean.BelowCert.Taylor29R07C00Native.r07c00Arithmetic._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert.Taylor29R07C00Native.r07c00NativeHarm._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert.Taylor29R07C00Native.r07c00NativeWeights._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert.Taylor29R07C01Native.r07c01Arithmetic._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert.Taylor29R07C01Native.r07c01NativeHarm._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert.Taylor29R07C01Native.r07c01NativeWeights._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert.Taylor29R07C02Native.r07c02Arithmetic._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert.Taylor29R07C02Native.r07c02NativeHarm._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert.Taylor29R07C02Native.r07c02NativeWeights._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert.Taylor29R07C03Native.r07c03Arithmetic._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert.Taylor29R07C03Native.r07c03NativeHarm._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert.Taylor29R07C03Native.r07c03NativeWeights._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert.Taylor29R07C04Native.r07c04Arithmetic._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert.Taylor29R07C04Native.r07c04NativeHarm._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert.Taylor29R07C04Native.r07c04NativeWeights._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert.Taylor29R07C05Native.r07c05Arithmetic._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert.Taylor29R07C05Native.r07c05NativeHarm._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert.Taylor29R07C05Native.r07c05NativeWeights._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert.Taylor29R07C06Native.r07c06Arithmetic._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert.Taylor29R07C06Native.r07c06NativeHarm._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert.Taylor29R07C06Native.r07c06NativeWeights._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert.Taylor29R07C07Native.r07c07Arithmetic._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert.Taylor29R07C07Native.r07c07NativeHarm._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert.Taylor29R07C07Native.r07c07NativeWeights._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert.Taylor29R07C08Native.r07c08Arithmetic._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert.Taylor29R07C08Native.r07c08NativeHarm._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert.Taylor29R07C08Native.r07c08NativeWeights._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert.Taylor29R07C09Native.r07c09Arithmetic._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert.Taylor29R07C09Native.r07c09NativeHarm._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert.Taylor29R07C09Native.r07c09NativeWeights._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert.Taylor29R07C10Native.r07c10Arithmetic._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert.Taylor29R07C10Native.r07c10NativeHarm._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert.Taylor29R07C10Native.r07c10NativeWeights._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert.Taylor29R07C11Native.r07c11Arithmetic._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert.Taylor29R07C11Native.r07c11NativeHarm._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert.Taylor29R07C11Native.r07c11NativeWeights._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert.Taylor29R07C12Native.r07c12Arithmetic._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert.Taylor29R07C12Native.r07c12NativeHarm._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert.Taylor29R07C12Native.r07c12NativeWeights._native.native_decide.ax_1_1"
+    ]
+  },
+  "pass": "Native audit PASS BelowCert29R07Native sha256=6894357b8ee01ede4e3f05c47a052fe1ec0fb989dd1741d170331679a016a676"
+}

@@ -1,0 +1,25 @@
+Lean toolchain: leanprover/lean4:v4.36.0
+Guard: GodelMonodromy/BoydClean/Reciprocal/check.py, run from godel-monodromy/lean
+
+Initial guarded checks
+2026-12-19 13:57 EET: timeout in the Windows compiler queue after 5 minutes.
+2026-12-19 14:02 EET: timeout in the Windows compiler queue after 5 minutes.
+2026-12-19 14:07 EET: timeout in the Windows compiler queue after 5 minutes.
+2026-12-19 14:13 EET: replaced the pending check with one using the updated two-slot guard.
+2026-12-19 14:18 EET: timeout in the Windows compiler queue after 5 minutes.
+
+Final guarded check completed 2026-12-19 14:28 EET.
+Invocation: lean -j2 --root=<Below-proximity directory> <Below-proximity directory>/Proximity.lean
+Environment: the Windows guard and the LEAN_PATH described in README.md.
+Exit code: 0
+Proximity.lean SHA-256: e37cc29816c1bc138bf07bf72b37ba166f6e965c8c891f43a83ad6631b9d0137
+INTERFACES.lean SHA-256: bf73a27c5c402c9ff12853231f8f326313b180588dc71306e91a574335552352
+INTERFACES.olean SHA-256: 2f77aff4fa61491e8bd0c54e8cbcb4ab2a69c4803385e0abbf157aa9a6660c7b
+
+'Boyd.Proximity.pointwise_proximity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Boyd.Proximity.pointwise_proximity_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.Below.proximity_zero_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.Below.proximity_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.Below.proximity_root_products' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.Below.proximity_root_potential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.Below.proximity' depends on axioms: [propext, Classical.choice, Quot.sound]

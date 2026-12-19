@@ -1,0 +1,354 @@
+Guarded priority check of BelowCert29TaylorR08Harmonic
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29\generated\BelowCert29TaylorR08Harmonic.lean:12:24: warning: This simp argument is unused:
+  map_intCast
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [map_ofNat, map_neg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29\generated\BelowCert29TaylorR08Harmonic.lean:12:37: warning: This simp argument is unused:
+  map_neg
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [map_ofNat, map_intCast]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Lean compiler elapsed 16.95 s
+BelowCert29TaylorR08Harmonic: exit 0, elapsed 17.06 s
+Guarded priority check of BelowCert29TaylorR08Pack00ArithmeticNative
+time: 1ms
+'BoydClean.BelowCert.Taylor29R08C00Native.r08c00Arithmetic' depends on axioms: [propext,
+ Quot.sound,
+ r08c00Arithmetic._native.native_decide.ax_1_1]
+'BoydClean.BelowCert.Taylor29R08C00Native.r08c00NativeHarm' depends on axioms: [r08c00NativeHarm._native.native_decide.ax_1_1]
+'BoydClean.BelowCert.Taylor29R08C00Native.r08c00NativeWeights' depends on axioms: [r08c00NativeWeights._native.native_decide.ax_1_1]
+time: 1ms
+'BoydClean.BelowCert.Taylor29R08C01Native.r08c01Arithmetic' depends on axioms: [propext,
+ Quot.sound,
+ r08c01Arithmetic._native.native_decide.ax_1_1]
+'BoydClean.BelowCert.Taylor29R08C01Native.r08c01NativeHarm' depends on axioms: [r08c01NativeHarm._native.native_decide.ax_1_1]
+'BoydClean.BelowCert.Taylor29R08C01Native.r08c01NativeWeights' depends on axioms: [r08c01NativeWeights._native.native_decide.ax_1_1]
+time: 2ms
+'BoydClean.BelowCert.Taylor29R08C02Native.r08c02Arithmetic' depends on axioms: [propext,
+ Quot.sound,
+ r08c02Arithmetic._native.native_decide.ax_1_1]
+'BoydClean.BelowCert.Taylor29R08C02Native.r08c02NativeHarm' depends on axioms: [r08c02NativeHarm._native.native_decide.ax_1_1]
+'BoydClean.BelowCert.Taylor29R08C02Native.r08c02NativeWeights' depends on axioms: [r08c02NativeWeights._native.native_decide.ax_1_1]
+time: 2ms
+'BoydClean.BelowCert.Taylor29R08C03Native.r08c03Arithmetic' depends on axioms: [propext,
+ Quot.sound,
+ r08c03Arithmetic._native.native_decide.ax_1_1]
+'BoydClean.BelowCert.Taylor29R08C03Native.r08c03NativeHarm' depends on axioms: [r08c03NativeHarm._native.native_decide.ax_1_1]
+'BoydClean.BelowCert.Taylor29R08C03Native.r08c03NativeWeights' depends on axioms: [r08c03NativeWeights._native.native_decide.ax_1_1]
+time: 1ms
+'BoydClean.BelowCert.Taylor29R08C04Native.r08c04Arithmetic' depends on axioms: [propext,
+ Quot.sound,
+ r08c04Arithmetic._native.native_decide.ax_1_1]
+'BoydClean.BelowCert.Taylor29R08C04Native.r08c04NativeHarm' depends on axioms: [r08c04NativeHarm._native.native_decide.ax_1_1]
+'BoydClean.BelowCert.Taylor29R08C04Native.r08c04NativeWeights' depends on axioms: [r08c04NativeWeights._native.native_decide.ax_1_1]
+time: 0ms
+'BoydClean.BelowCert.Taylor29R08C05Native.r08c05Arithmetic' depends on axioms: [propext,
+ Quot.sound,
+ r08c05Arithmetic._native.native_decide.ax_1_1]
+'BoydClean.BelowCert.Taylor29R08C05Native.r08c05NativeHarm' depends on axioms: [r08c05NativeHarm._native.native_decide.ax_1_1]
+'BoydClean.BelowCert.Taylor29R08C05Native.r08c05NativeWeights' depends on axioms: [r08c05NativeWeights._native.native_decide.ax_1_1]
+time: 1ms
+'BoydClean.BelowCert.Taylor29R08C06Native.r08c06Arithmetic' depends on axioms: [propext,
+ Quot.sound,
+ r08c06Arithmetic._native.native_decide.ax_1_1]
+'BoydClean.BelowCert.Taylor29R08C06Native.r08c06NativeHarm' depends on axioms: [r08c06NativeHarm._native.native_decide.ax_1_1]
+'BoydClean.BelowCert.Taylor29R08C06Native.r08c06NativeWeights' depends on axioms: [r08c06NativeWeights._native.native_decide.ax_1_1]
+time: 1ms
+'BoydClean.BelowCert.Taylor29R08C07Native.r08c07Arithmetic' depends on axioms: [propext,
+ Quot.sound,
+ r08c07Arithmetic._native.native_decide.ax_1_1]
+'BoydClean.BelowCert.Taylor29R08C07Native.r08c07NativeHarm' depends on axioms: [r08c07NativeHarm._native.native_decide.ax_1_1]
+'BoydClean.BelowCert.Taylor29R08C07Native.r08c07NativeWeights' depends on axioms: [r08c07NativeWeights._native.native_decide.ax_1_1]
+time: 0ms
+'BoydClean.BelowCert.Taylor29R08C08Native.r08c08Arithmetic' depends on axioms: [propext,
+ Quot.sound,
+ r08c08Arithmetic._native.native_decide.ax_1_1]
+'BoydClean.BelowCert.Taylor29R08C08Native.r08c08NativeHarm' depends on axioms: [r08c08NativeHarm._native.native_decide.ax_1_1]
+'BoydClean.BelowCert.Taylor29R08C08Native.r08c08NativeWeights' depends on axioms: [r08c08NativeWeights._native.native_decide.ax_1_1]
+time: 1ms
+'BoydClean.BelowCert.Taylor29R08C09Native.r08c09Arithmetic' depends on axioms: [propext,
+ Quot.sound,
+ r08c09Arithmetic._native.native_decide.ax_1_1]
+'BoydClean.BelowCert.Taylor29R08C09Native.r08c09NativeHarm' depends on axioms: [r08c09NativeHarm._native.native_decide.ax_1_1]
+'BoydClean.BelowCert.Taylor29R08C09Native.r08c09NativeWeights' depends on axioms: [r08c09NativeWeights._native.native_decide.ax_1_1]
+time: 0ms
+'BoydClean.BelowCert.Taylor29R08C10Native.r08c10Arithmetic' depends on axioms: [propext,
+ Quot.sound,
+ r08c10Arithmetic._native.native_decide.ax_1_1]
+'BoydClean.BelowCert.Taylor29R08C10Native.r08c10NativeHarm' depends on axioms: [r08c10NativeHarm._native.native_decide.ax_1_1]
+'BoydClean.BelowCert.Taylor29R08C10Native.r08c10NativeWeights' depends on axioms: [r08c10NativeWeights._native.native_decide.ax_1_1]
+time: 1ms
+'BoydClean.BelowCert.Taylor29R08C11Native.r08c11Arithmetic' depends on axioms: [propext,
+ Quot.sound,
+ r08c11Arithmetic._native.native_decide.ax_1_1]
+'BoydClean.BelowCert.Taylor29R08C11Native.r08c11NativeHarm' depends on axioms: [r08c11NativeHarm._native.native_decide.ax_1_1]
+'BoydClean.BelowCert.Taylor29R08C11Native.r08c11NativeWeights' depends on axioms: [r08c11NativeWeights._native.native_decide.ax_1_1]
+time: 1ms
+'BoydClean.BelowCert.Taylor29R08C12Native.r08c12Arithmetic' depends on axioms: [propext,
+ Quot.sound,
+ r08c12Arithmetic._native.native_decide.ax_1_1]
+'BoydClean.BelowCert.Taylor29R08C12Native.r08c12NativeHarm' depends on axioms: [r08c12NativeHarm._native.native_decide.ax_1_1]
+'BoydClean.BelowCert.Taylor29R08C12Native.r08c12NativeWeights' depends on axioms: [r08c12NativeWeights._native.native_decide.ax_1_1]
+Lean peak sampled working set 1206 MiB
+Lean peak sampled private commit 2522 MiB
+Lean compiler elapsed 25.64 s
+Native audit PASS BelowCert29TaylorR08Pack00ArithmeticNative sha256=a8612f93583dc6eccb4b398c5a3c04cbe3f4d03aeca5dd90a6fee00e4d271fb4
+BelowCert29TaylorR08Pack00ArithmeticNative: exit 0, elapsed 44.12 s
+Guarded priority check of BelowCert29TaylorR08Pack00Part01Native
+Lean not started: available RAM 5.3 GiB, commit headroom 3.0 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+time: 1ms
+time: 0ms
+'BoydClean.BelowCert.row29_08_circle00_native' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Taylor29R08C00Native.r08c00Arithmetic._native.native_decide.ax_1_1,
+ Taylor29R08C00Native.r08c00NativeHarm._native.native_decide.ax_1_1,
+ Taylor29R08C00Native.r08c00NativeWeights._native.native_decide.ax_1_1]
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29\generated\BelowCert29TaylorR08Pack00Part01Native.lean:49:42: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29\generated\BelowCert29TaylorR08Pack00Part01Native.lean:49:46: warning: Unused tactic linter: `linarith only [h.1, h.2]` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29\generated\BelowCert29TaylorR08Pack00Part01Native.lean:49:46: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+time: 0ms
+time: 0ms
+'BoydClean.BelowCert.row29_08_circle01_native' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Taylor29R08C01Native.r08c01Arithmetic._native.native_decide.ax_1_1,
+ Taylor29R08C01Native.r08c01NativeHarm._native.native_decide.ax_1_1,
+ Taylor29R08C01Native.r08c01NativeWeights._native.native_decide.ax_1_1]
+time: 1ms
+time: 0ms
+'BoydClean.BelowCert.row29_08_circle02_native' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Taylor29R08C02Native.r08c02Arithmetic._native.native_decide.ax_1_1,
+ Taylor29R08C02Native.r08c02NativeHarm._native.native_decide.ax_1_1,
+ Taylor29R08C02Native.r08c02NativeWeights._native.native_decide.ax_1_1]
+time: 10ms
+time: 22ms
+'BoydClean.BelowCert.row29_08_circle03_native' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Taylor29R08C03Native.r08c03Arithmetic._native.native_decide.ax_1_1,
+ Taylor29R08C03Native.r08c03NativeHarm._native.native_decide.ax_1_1,
+ Taylor29R08C03Native.r08c03NativeWeights._native.native_decide.ax_1_1]
+time: 0ms
+time: 0ms
+'BoydClean.BelowCert.row29_08_circle04_native' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Taylor29R08C04Native.r08c04Arithmetic._native.native_decide.ax_1_1,
+ Taylor29R08C04Native.r08c04NativeHarm._native.native_decide.ax_1_1,
+ Taylor29R08C04Native.r08c04NativeWeights._native.native_decide.ax_1_1]
+time: 0ms
+time: 1ms
+'BoydClean.BelowCert.row29_08_circle05_native' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Taylor29R08C05Native.r08c05Arithmetic._native.native_decide.ax_1_1,
+ Taylor29R08C05Native.r08c05NativeHarm._native.native_decide.ax_1_1,
+ Taylor29R08C05Native.r08c05NativeWeights._native.native_decide.ax_1_1]
+time: 0ms
+time: 1ms
+'BoydClean.BelowCert.row29_08_circle06_native' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Taylor29R08C06Native.r08c06Arithmetic._native.native_decide.ax_1_1,
+ Taylor29R08C06Native.r08c06NativeHarm._native.native_decide.ax_1_1,
+ Taylor29R08C06Native.r08c06NativeWeights._native.native_decide.ax_1_1]
+Lean peak sampled working set 2032 MiB
+Lean peak sampled private commit 4874 MiB
+Lean compiler elapsed 22.99 s
+Native audit PASS BelowCert29TaylorR08Pack00Part01Native sha256=ece75f5e2866e6a3502358f03e19b340740e333e7508f021feb55f574d461349
+BelowCert29TaylorR08Pack00Part01Native: exit 0, elapsed 36.19 s
+Guarded priority check of BelowCert29TaylorR08Pack00Part02Native
+time: 1ms
+time: 1ms
+'BoydClean.BelowCert.row29_08_circle07_native' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Taylor29R08C07Native.r08c07Arithmetic._native.native_decide.ax_1_1,
+ Taylor29R08C07Native.r08c07NativeHarm._native.native_decide.ax_1_1,
+ Taylor29R08C07Native.r08c07NativeWeights._native.native_decide.ax_1_1]
+time: 1ms
+time: 0ms
+'BoydClean.BelowCert.row29_08_circle08_native' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Taylor29R08C08Native.r08c08Arithmetic._native.native_decide.ax_1_1,
+ Taylor29R08C08Native.r08c08NativeHarm._native.native_decide.ax_1_1,
+ Taylor29R08C08Native.r08c08NativeWeights._native.native_decide.ax_1_1]
+time: 0ms
+time: 1ms
+'BoydClean.BelowCert.row29_08_circle09_native' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Taylor29R08C09Native.r08c09Arithmetic._native.native_decide.ax_1_1,
+ Taylor29R08C09Native.r08c09NativeHarm._native.native_decide.ax_1_1,
+ Taylor29R08C09Native.r08c09NativeWeights._native.native_decide.ax_1_1]
+time: 1ms
+time: 0ms
+'BoydClean.BelowCert.row29_08_circle10_native' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Taylor29R08C10Native.r08c10Arithmetic._native.native_decide.ax_1_1,
+ Taylor29R08C10Native.r08c10NativeHarm._native.native_decide.ax_1_1,
+ Taylor29R08C10Native.r08c10NativeWeights._native.native_decide.ax_1_1]
+time: 1ms
+time: 1ms
+'BoydClean.BelowCert.row29_08_circle11_native' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Taylor29R08C11Native.r08c11Arithmetic._native.native_decide.ax_1_1,
+ Taylor29R08C11Native.r08c11NativeHarm._native.native_decide.ax_1_1,
+ Taylor29R08C11Native.r08c11NativeWeights._native.native_decide.ax_1_1]
+time: 0ms
+time: 1ms
+'BoydClean.BelowCert.row29_08_circle12_native' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Taylor29R08C12Native.r08c12Arithmetic._native.native_decide.ax_1_1,
+ Taylor29R08C12Native.r08c12NativeHarm._native.native_decide.ax_1_1,
+ Taylor29R08C12Native.r08c12NativeWeights._native.native_decide.ax_1_1]
+Lean peak sampled working set 2036 MiB
+Lean peak sampled private commit 4882 MiB
+Lean compiler elapsed 20.17 s
+Native audit PASS BelowCert29TaylorR08Pack00Part02Native sha256=45237c16b98486cb41ced6e57a8e12e50e707bc17781e083479f6b550a40bcee
+BelowCert29TaylorR08Pack00Part02Native: exit 0, elapsed 20.39 s
+Guarded priority check of BelowCert29R08CirclesNative
+'BoydClean.BelowCert.row29_08_circles_native' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert.Taylor29R08C00Native.r08c00Arithmetic._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C00Native.r08c00NativeHarm._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C00Native.r08c00NativeWeights._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C01Native.r08c01Arithmetic._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C01Native.r08c01NativeHarm._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C01Native.r08c01NativeWeights._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C02Native.r08c02Arithmetic._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C02Native.r08c02NativeHarm._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C02Native.r08c02NativeWeights._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C03Native.r08c03Arithmetic._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C03Native.r08c03NativeHarm._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C03Native.r08c03NativeWeights._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C04Native.r08c04Arithmetic._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C04Native.r08c04NativeHarm._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C04Native.r08c04NativeWeights._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C05Native.r08c05Arithmetic._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C05Native.r08c05NativeHarm._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C05Native.r08c05NativeWeights._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C06Native.r08c06Arithmetic._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C06Native.r08c06NativeHarm._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C06Native.r08c06NativeWeights._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C07Native.r08c07Arithmetic._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C07Native.r08c07NativeHarm._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C07Native.r08c07NativeWeights._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C08Native.r08c08Arithmetic._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C08Native.r08c08NativeHarm._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C08Native.r08c08NativeWeights._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C09Native.r08c09Arithmetic._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C09Native.r08c09NativeHarm._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C09Native.r08c09NativeWeights._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C10Native.r08c10Arithmetic._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C10Native.r08c10NativeHarm._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C10Native.r08c10NativeWeights._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C11Native.r08c11Arithmetic._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C11Native.r08c11NativeHarm._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C11Native.r08c11NativeWeights._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C12Native.r08c12Arithmetic._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C12Native.r08c12NativeHarm._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C12Native.r08c12NativeWeights._native.native_decide.ax_1_1]
+Lean peak sampled working set 2015 MiB
+Lean peak sampled private commit 4876 MiB
+Lean compiler elapsed 14.20 s
+Native audit PASS BelowCert29R08CirclesNative sha256=daf6c05a6a1a4ab79a2f6c73ef3ee34a24a44bbdf8165067ad6b32142312eaa4
+BelowCert29R08CirclesNative: exit 0, elapsed 14.31 s
+Guarded priority check of BelowCert29R08Scalar
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29\generated\BelowCert29R08Scalar.lean:2225:56: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29\generated\BelowCert29R08Scalar.lean:2225:60: warning: Unused tactic linter: `decide` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29\generated\BelowCert29R08Scalar.lean:2225:60: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'BoydClean.BelowCert.row29_08_head' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.BelowCert.row29_08_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean compiler elapsed 89.25 s
+BelowCert29R08Scalar: exit 0, elapsed 89.36 s
+Guarded priority check of BelowCert29R08InwardNative
+'BoydClean.BelowCert.row29_08_inward_native' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert.arithmetic._native.native_decide.ax_1_1]
+Lean peak sampled working set 1829 MiB
+Lean peak sampled private commit 4290 MiB
+Lean compiler elapsed 20.12 s
+Native audit PASS BelowCert29R08InwardNative sha256=12bf6a121f89fe1982e55c7e166a054405725e7dc8755bc1ac3a4c91b98a6d24
+BelowCert29R08InwardNative: exit 0, elapsed 20.25 s
+Guarded priority check of BelowCert29R08Factors
+'BoydClean.BelowCert.row29_08_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.BelowCert.row29_08_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean compiler elapsed 18.69 s
+BelowCert29R08Factors: exit 0, elapsed 18.81 s
+Guarded priority check of BelowCert29R08Native
+'BoydClean.BelowCert.row29_08_certificate_native' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert.arithmetic._native.native_decide.ax_1_1✝,
+ BoydClean.BelowCert.Taylor29R08C00Native.r08c00Arithmetic._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C00Native.r08c00NativeHarm._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C00Native.r08c00NativeWeights._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C01Native.r08c01Arithmetic._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C01Native.r08c01NativeHarm._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C01Native.r08c01NativeWeights._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C02Native.r08c02Arithmetic._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C02Native.r08c02NativeHarm._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C02Native.r08c02NativeWeights._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C03Native.r08c03Arithmetic._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C03Native.r08c03NativeHarm._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C03Native.r08c03NativeWeights._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C04Native.r08c04Arithmetic._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C04Native.r08c04NativeHarm._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C04Native.r08c04NativeWeights._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C05Native.r08c05Arithmetic._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C05Native.r08c05NativeHarm._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C05Native.r08c05NativeWeights._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C06Native.r08c06Arithmetic._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C06Native.r08c06NativeHarm._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C06Native.r08c06NativeWeights._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C07Native.r08c07Arithmetic._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C07Native.r08c07NativeHarm._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C07Native.r08c07NativeWeights._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C08Native.r08c08Arithmetic._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C08Native.r08c08NativeHarm._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C08Native.r08c08NativeWeights._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C09Native.r08c09Arithmetic._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C09Native.r08c09NativeHarm._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C09Native.r08c09NativeWeights._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C10Native.r08c10Arithmetic._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C10Native.r08c10NativeHarm._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C10Native.r08c10NativeWeights._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C11Native.r08c11Arithmetic._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C11Native.r08c11NativeHarm._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C11Native.r08c11NativeWeights._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C12Native.r08c12Arithmetic._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C12Native.r08c12NativeHarm._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.Taylor29R08C12Native.r08c12NativeWeights._native.native_decide.ax_1_1]
+Lean peak sampled working set 1998 MiB
+Lean peak sampled private commit 4881 MiB
+Lean compiler elapsed 22.92 s
+Native audit PASS BelowCert29R08Native sha256=ebba4d393a8fb329164f95ed7de0f4d822847426e28dff871fd8a553dd08caee
+BelowCert29R08Native: exit 0, elapsed 23.45 s
+native-row08: passed in 285.31 s

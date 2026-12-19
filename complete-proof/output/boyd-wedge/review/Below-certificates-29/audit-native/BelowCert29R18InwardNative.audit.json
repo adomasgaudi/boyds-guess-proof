@@ -1,0 +1,40 @@
+{
+  "module": "BelowCert29R18InwardNative",
+  "source": {
+    "path": "C:\\Users\\fresh prince\\Desktop\\coding\\output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R18InwardNative.lean",
+    "sha256": "e60da9a93f0bf5c8b2e2653fdfc5a3be043349a4df86ab016120f46d3e94d095"
+  },
+  "columns": {
+    "path": "C:\\Users\\fresh prince\\Desktop\\coding\\output\\boyd-wedge\\review\\Below-certificates-29\\columns-29.json",
+    "sha256": "5cdcbb583655c0248342787511ad9feec9c84a316206474863d61d2a43626168"
+  },
+  "toolchain": {
+    "path": "C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\lean\\lean-toolchain",
+    "sha256": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a"
+  },
+  "imports": {
+    "BelowCertInwardCheck": {
+      "path": "C:\\Users\\fresh prince\\Desktop\\coding\\output\\boyd-wedge\\review\\Below-certificates\\objects\\BelowCertInwardCheck.olean",
+      "sha256": "cc99c622127751890266da4bc595aa656da160cdfbbebf2769d5d0e970a23d45"
+    },
+    "BelowCert29R18Scalar": {
+      "path": "C:\\Users\\fresh prince\\Desktop\\coding\\output\\boyd-wedge\\review\\Below-certificates-29\\objects\\BelowCert29R18Scalar.olean",
+      "sha256": "311264fd58b3fa1e7ef31bb1ff8d8c3e9bb7430a7a32dcc72551822792a71a2b"
+    }
+  },
+  "libraries": [],
+  "expected": [
+    "BoydClean.BelowCert.row29_18_inward_native"
+  ],
+  "exit": 0,
+  "object_sha256": "a0e7b3cb77942fc6e60bf103074755455a4f09ff0a30cfdb52db95f52d62cb50",
+  "axioms": {
+    "BoydClean.BelowCert.row29_18_inward_native": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "BoydClean.BelowCert.arithmetic._native.native_decide.ax_1_1"
+    ]
+  },
+  "pass": "Native audit PASS BelowCert29R18InwardNative sha256=a0e7b3cb77942fc6e60bf103074755455a4f09ff0a30cfdb52db95f52d62cb50"
+}

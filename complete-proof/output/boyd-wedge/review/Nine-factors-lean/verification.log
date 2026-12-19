@@ -1,0 +1,8 @@
+﻿Guarded Lean check of C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Nine-factors-lean\NineSchur.lean
+Exit code: 0
+
+Guarded Lean check of C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Nine-factors-lean\NineRemainingFactors.lean
+'BoydClean.Nine.Schur.outside_of_rejects' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.Nine.remainingFactorCertificates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.Nine.house_pow_gt_of_nine_of_log_caps' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code: 0

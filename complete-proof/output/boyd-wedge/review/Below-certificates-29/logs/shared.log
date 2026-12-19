@@ -1,0 +1,33 @@
+Guarded priority check of BelowCert29Coverage
+Lean not started: available RAM 3.8 GiB, commit headroom 0.4 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+'BoydClean.BelowCert.rows_cover29' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean compiler elapsed 10.03 s
+BelowCert29Coverage: exit 0, elapsed 64.34 s
+Guarded priority check of RowRegistry29
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29\RowRegistry29.lean:11:4: error(lean.dependsOnNoncomputable): failed to compile definition, consider marking it as 'noncomputable' because it depends on 'BelowCert.rows29', which is 'noncomputable'
+'BoydClean.Below.frozenCertificates29' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean compiler elapsed 10.17 s
+RowRegistry29: exit 1, elapsed 23.44 s
+Guarded priority check of RowRegistry29
+Lean not started: available RAM 3.9 GiB, commit headroom 11.9 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+'BoydClean.Below.frozenCertificates29' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean compiler elapsed 11.91 s
+RowRegistry29: exit 0, elapsed 76.25 s
+Traceback (most recent call last):
+  File "C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29\stage.py", line 255, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29\stage.py", line 188, in main
+    return 0 if current(args.one) else guarded_compile(args.one, args.retry)
+                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29\stage.py", line 59, in guarded_compile
+    spec.loader.exec_module(shared)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates\stage.py", line 13, in <module>
+    from native_provenance import audited_native, file_ref, linked_inputs, pin_library, receipt_path, write_json
+ImportError: cannot import name 'linked_inputs' from 'native_provenance' (C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29\native_provenance.py)
+Guarded priority check of Integrated29
+'BoydClean.boyd_nonreciprocal_units_29' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean compiler elapsed 203.19 s
+Integrated29: exit 0, elapsed 206.33 s

@@ -1,0 +1,29 @@
+Guarded Lean checks using godel-monodromy/lean/GodelMonodromy/BoydClean/Reciprocal/check.py.
+Initial checks timed out in the compiler queue while the main nine-slope Lake build held the compiler slots.
+
+Guarded Lean check of Carlson.lean completed and emitted Carlson.olean.
+'BoydClean.Below.carlson_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.Below.carlson_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.Below.carlson_odd_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.Below.carlson_even_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Guarded Lean check of Head.lean completed and emitted Head.olean.
+'BoydClean.Below.quotient_logJet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.Below.quotient_contracts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.Below.exact_head' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.Below.head_recursion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.Below.mismatch_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.Below.interpolated_penalty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.Below.head_penalty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.Below.mismatch_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.Below.exact_mismatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.Below.abs_mismatch_ge_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Guarded Lean check of Coefficient.lean completed and emitted Coefficient.olean.
+'BoydClean.Below.weighted_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Coefficient.0.BoydClean.Below.tilt_conversion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.Below.conversion_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.Below.inequality_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.Below.coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Final status: all three staged modules passed against the amended INTERFACES.olean.

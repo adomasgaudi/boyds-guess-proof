@@ -1,0 +1,261 @@
+Below-nine L2 verification
+Lean 4.36.0
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+Proof modules checked independently with stage.py via the project Windows guard.
+Verify.lean rerun through the same guard after adding a Nat annotation to its counter. Exit code 0.
+The imported interface contains upstream skeleton declarations. The L2 axiom audit follows transitive dependencies and rejects sorryAx.
+
+Source SHA-256
+bf73a27c5c402c9ff12853231f8f326313b180588dc71306e91a574335552352  INTERFACES.lean
+dd88ae4d709265848362367aec76ebe7fab0d78bdd57b943710770a99825d8bf  CrossCosts.lean
+5974cbb63eca416c0252ba8f51956f888bd6669c9dba11b25c201e97d6a6e932  Energy.lean
+303bf6de7a3c8244dcc7ca87679cebc91c7671466732b3dd803e8b85aa6bd2f4  Fejer.lean
+aad864d5b948aee01b5c15cc417d3285e6a0e4bdccb9d19a72bb2c54223b8f4a  RadialCosts.lean
+88eeb44593bf229d23221ba0beb92ad8c4d39b087a8917e66af0e0f65ad0deee  Resultant.lean
+8cbb67fe80ff331bd28d17dad40a47a4cc11fdd6a47adf53f300c70df8ff1391  Verify.lean
+
+Guarded Lean check of C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-energy\Resultant.lean
+Guarded Lean check of C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-energy\Fejer.lean
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-energy\Fejer.lean:101:4: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-energy\Fejer.lean:101:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Guarded Lean check of C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-integration\INTERFACES.lean
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-integration\INTERFACES.lean:381:8: warning: declaration uses `sorry`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-integration\INTERFACES.lean:383:8: warning: declaration uses `sorry`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-integration\INTERFACES.lean:385:8: warning: declaration uses `sorry`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-integration\INTERFACES.lean:387:8: warning: declaration uses `sorry`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-integration\INTERFACES.lean:394:8: warning: declaration uses `sorry`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-integration\INTERFACES.lean:397:8: warning: declaration uses `sorry`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-integration\INTERFACES.lean:402:8: warning: declaration uses `sorry`
+Guarded Lean check of C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-energy\RadialCosts.lean
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-energy\RadialCosts.lean:29:18: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-energy\RadialCosts.lean:29:45: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-energy\RadialCosts.lean:163:6: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-energy\RadialCosts.lean:172:2: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-energy\RadialCosts.lean:163:6: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-energy\RadialCosts.lean:172:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-energy\RadialCosts.lean:212:6: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-energy\RadialCosts.lean:212:6: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-energy\RadialCosts.lean:259:47: warning: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [trapezoidal_integral, sub_zero, mul_one, add_zero, zero_add, hf0, hf1, zero_div, Nat.cast_zero,
+    pow_zero, Complex.one_re]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-energy\RadialCosts.lean:252:4: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-energy\RadialCosts.lean:252:8: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-energy\RadialCosts.lean:271:4: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-energy\RadialCosts.lean:252:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-energy\RadialCosts.lean:271:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Guarded Lean check of C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-energy\CrossCosts.lean
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-energy\CrossCosts.lean:97:6: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-energy\CrossCosts.lean:97:6: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-energy\CrossCosts.lean:144:15: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-energy\CrossCosts.lean:235:6: warning: Unused tactic linter: `push_cast` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-energy\CrossCosts.lean:245:4: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-energy\CrossCosts.lean:245:8: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-energy\CrossCosts.lean:271:4: warning: Unused tactic linter: `change Real.log (‖1 - b / a‖ / ‖1 - conj a * b‖) + _ = _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-energy\CrossCosts.lean:245:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-energy\CrossCosts.lean:318:6: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-energy\CrossCosts.lean:318:6: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-energy\CrossCosts.lean:354:6: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-energy\CrossCosts.lean:354:6: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-energy\CrossCosts.lean:374:15: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-energy\CrossCosts.lean:396:15: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-energy\CrossCosts.lean:396:34: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-energy\CrossCosts.lean:525:15: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-energy\CrossCosts.lean:629:13: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-energy\CrossCosts.lean:546:4: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-energy\CrossCosts.lean:582:80: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-energy\CrossCosts.lean:610:72: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-energy\CrossCosts.lean:546:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-energy\CrossCosts.lean:582:80: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-energy\CrossCosts.lean:610:72: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Guarded Lean check of C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-energy\Energy.lean
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-energy\Energy.lean:126:2: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-energy\Energy.lean:126:6: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-energy\Energy.lean:126:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-energy\Energy.lean:185:10: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-energy\Energy.lean:189:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-energy\Energy.lean:203:4: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-energy\Energy.lean:203:8: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-energy\Energy.lean:212:2: warning: Unused tactic linter: `change _ = _ - h / (2 * d P ^ 2) * (_ - d P ^ 2)` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-energy\Energy.lean:214:2: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-energy\Energy.lean:203:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-energy\Energy.lean:214:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-energy\Energy.lean:335:4: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-energy\Energy.lean:335:8: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-energy\Energy.lean:343:4: warning: Unused tactic linter: `push_cast` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-energy\Energy.lean:345:4: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-energy\Energy.lean:355:2: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-energy\Energy.lean:355:6: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-energy\Energy.lean:335:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-energy\Energy.lean:355:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-energy\Energy.lean:345:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-energy\Energy.lean:426:4: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-energy\Energy.lean:426:8: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-energy\Energy.lean:433:4: warning: Unused tactic linter: `change
+  _ = 2 * C + h / 2 - ((I.map x).sum + (O.map y).sum + 2 * (I.map z).sum) / d P` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-energy\Energy.lean:426:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'BoydClean.Below.resultant_energy_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.Below.finite_resultant_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.Below.fejer_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.Below.reflectedGreen_le_resultantKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.Below.energy_proof' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.Below.weighted_prefix_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Guarded Lean check of C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-energy\Verify.lean
+Axioms clean for 262 L2 declarations. Allowed: [propext, Classical.choice, Quot.sound]
