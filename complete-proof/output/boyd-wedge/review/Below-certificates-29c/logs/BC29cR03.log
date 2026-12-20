@@ -1,0 +1,61 @@
+Guarded check of BC29cR03Circles
+Lean not started: available RAM 4.4 GiB, commit headroom 2.9 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+'BoydClean.BelowCert29c.row03_circles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row03_circles._native.native_decide.ax_1_1]
+Lean peak sampled working set 2003 MiB
+Lean peak sampled private commit 4830 MiB
+Lean compiler elapsed 27.83 s
+Native audit PASS BC29cR03Circles sha256=685a9f4839ad8dee5e36c1063a164488a87831a389340d450e4b51655f531dbe
+BC29cR03Circles: exit 0, elapsed 89.17 s
+Guarded check of BC29cR03Circles
+'BoydClean.BelowCert29c.row03_circles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row03_circles._native.native_decide.ax_1_1]
+Lean peak sampled working set 1998 MiB
+Lean peak sampled private commit 4829 MiB
+Lean compiler elapsed 13.58 s
+Native audit PASS BC29cR03Circles sha256=878fd397cd5d2b3aa61171279dff2e7d7413105973752f6d0dffdf8218862ada
+BC29cR03Circles: exit 0, elapsed 14.69 s
+BC29cR03Circles: staged in 14.80 s
+Guarded check of BC29cR03Factors
+'BoydClean.BelowCert29c.row03_factors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row03_factors._native.native_decide.ax_1_1]
+Lean peak sampled working set 2000 MiB
+Lean peak sampled private commit 4834 MiB
+Lean compiler elapsed 11.64 s
+Native audit PASS BC29cR03Factors sha256=5f30428fe06c4321fe33fc3062379d0be5b6648fd784990ba771ffa4cd56708a
+BC29cR03Factors: exit 0, elapsed 11.75 s
+BC29cR03Factors: staged in 11.86 s
+Guarded check of BC29cR03
+'BoydClean.BelowCert29c.row03_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row03_circles._native.native_decide.ax_1_1,
+ BoydClean.BelowCert29c.row03_factors._native.native_decide.ax_1_1,
+ BoydClean.BelowCert29c.row03_inward._native.native_decide.ax_1_1,
+ BoydClean.BelowCert29c.row03_scalar._native.native_decide.ax_1_1]
+Lean peak sampled working set 1994 MiB
+Lean peak sampled private commit 4839 MiB
+Lean compiler elapsed 10.62 s
+Native audit PASS BC29cR03 sha256=91c24947421e4fffebc95558d009bea516529fa5697e7f1f8ab6589f9b939d65
+BC29cR03: exit 0, elapsed 20.89 s
+BC29cR03: staged in 20.98 s
+Guarded check of BC29cR03
+'BoydClean.BelowCert29c.row03_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row03_certificate._native.native_decide.ax_1_1,
+ BoydClean.BelowCert29c.row03_certificate._native.native_decide.ax_1_2,
+ BoydClean.BelowCert29c.row03_certificate._native.native_decide.ax_1_3,
+ BoydClean.BelowCert29c.row03_certificate._native.native_decide.ax_1_4]
+Lean peak sampled working set 2005 MiB
+Lean peak sampled private commit 4845 MiB
+Lean compiler elapsed 44.61 s
+Native audit PASS BC29cR03 sha256=36762ab82652c0934629e345074bc9be8cf1daddb80546ba503f243d4616bfbe
+BC29cR03: exit 0, elapsed 204.75 s
+BC29cR03: staged in 204.88 s

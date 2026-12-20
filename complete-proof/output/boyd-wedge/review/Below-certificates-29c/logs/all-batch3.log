@@ -1,0 +1,313 @@
+BC29cR01: passed
+BC29cR02: passed
+BC29cR03: passed
+BC29cR04: passed
+BC29cR05: passed
+BC29cR06: passed
+BC29cR07: passed
+BC29cR08: passed
+BC29cR09: passed
+BC29cR10: passed
+BC29cR11: passed
+BC29cR12: passed
+BC29cR13: passed
+BC29cR14: passed
+BC29cR15: passed
+BC29cR16: passed
+BC29cR17: passed
+BC29cR18: passed
+Guarded check of BC29cR19
+'BoydClean.BelowCert29c.row19_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row19_certificate._native.native_decide.ax_1_1,
+ BoydClean.BelowCert29c.row19_certificate._native.native_decide.ax_1_2,
+ BoydClean.BelowCert29c.row19_certificate._native.native_decide.ax_1_3,
+ BoydClean.BelowCert29c.row19_certificate._native.native_decide.ax_1_4]
+Lean peak sampled working set 2006 MiB
+Lean peak sampled private commit 4845 MiB
+Lean compiler elapsed 70.88 s
+Native audit PASS BC29cR19 sha256=e429e486068d7f62454f5442c20ec0db5bf361899dd59bb4bd5ab7fe3bc875a7
+BC29cR19: exit 0, elapsed 99.44 s
+BC29cR19: staged in 99.58 s
+BC29cR19: passed
+Guarded check of BC29cR20
+'BoydClean.BelowCert29c.row20_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row20_certificate._native.native_decide.ax_1_1,
+ BoydClean.BelowCert29c.row20_certificate._native.native_decide.ax_1_2,
+ BoydClean.BelowCert29c.row20_certificate._native.native_decide.ax_1_3,
+ BoydClean.BelowCert29c.row20_certificate._native.native_decide.ax_1_4]
+Lean peak sampled working set 2006 MiB
+Lean peak sampled private commit 4845 MiB
+Lean compiler elapsed 298.05 s
+Native audit PASS BC29cR20 sha256=7aa5f6933ab3d4b4ebd323d83331846c0f73c5dba0777f447c66362796f143e2
+BC29cR20: exit 0, elapsed 339.86 s
+BC29cR20: staged in 340.03 s
+BC29cR20: passed
+Guarded check of BC29cR21
+'BoydClean.BelowCert29c.row21_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row21_certificate._native.native_decide.ax_1_1,
+ BoydClean.BelowCert29c.row21_certificate._native.native_decide.ax_1_2,
+ BoydClean.BelowCert29c.row21_certificate._native.native_decide.ax_1_3,
+ BoydClean.BelowCert29c.row21_certificate._native.native_decide.ax_1_4]
+Lean peak sampled working set 2005 MiB
+Lean peak sampled private commit 4845 MiB
+Lean compiler elapsed 57.78 s
+Native audit PASS BC29cR21 sha256=6ae645077b40677e1430a2333a48254f55073074c4950d901ef1c3f65262401d
+BC29cR21: exit 0, elapsed 160.53 s
+BC29cR21: staged in 160.69 s
+BC29cR21: passed
+Guarded check of BC29cR22
+'BoydClean.BelowCert29c.row22_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row22_certificate._native.native_decide.ax_1_1,
+ BoydClean.BelowCert29c.row22_certificate._native.native_decide.ax_1_2,
+ BoydClean.BelowCert29c.row22_certificate._native.native_decide.ax_1_3,
+ BoydClean.BelowCert29c.row22_certificate._native.native_decide.ax_1_4]
+Lean peak sampled working set 2011 MiB
+Lean peak sampled private commit 4845 MiB
+Lean compiler elapsed 80.44 s
+Native audit PASS BC29cR22 sha256=42ee3c4f760267182aecbea05dbf07980a69b62179a79979b72e19cae9f6f228
+BC29cR22: exit 0, elapsed 211.58 s
+BC29cR22: staged in 211.72 s
+BC29cR22: passed
+Guarded check of BC29cR23
+'BoydClean.BelowCert29c.row23_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row23_certificate._native.native_decide.ax_1_1,
+ BoydClean.BelowCert29c.row23_certificate._native.native_decide.ax_1_2,
+ BoydClean.BelowCert29c.row23_certificate._native.native_decide.ax_1_3,
+ BoydClean.BelowCert29c.row23_certificate._native.native_decide.ax_1_4]
+Lean peak sampled working set 2016 MiB
+Lean peak sampled private commit 4855 MiB
+Lean compiler elapsed 99.86 s
+Native audit PASS BC29cR23 sha256=aec5eefe5ff8f46980c97c5085317574c8e40f5d5b272964611ad7a452f078bf
+BC29cR23: exit 0, elapsed 206.61 s
+BC29cR23: staged in 206.72 s
+BC29cR23: passed
+Guarded check of BC29cR24
+'BoydClean.BelowCert29c.row24_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row24_certificate._native.native_decide.ax_1_1,
+ BoydClean.BelowCert29c.row24_certificate._native.native_decide.ax_1_2,
+ BoydClean.BelowCert29c.row24_certificate._native.native_decide.ax_1_3,
+ BoydClean.BelowCert29c.row24_certificate._native.native_decide.ax_1_4]
+Lean peak sampled working set 2006 MiB
+Lean peak sampled private commit 4846 MiB
+Lean compiler elapsed 95.08 s
+Native audit PASS BC29cR24 sha256=62bb560bd552d52ab6e2e6656b3f2cfa6303648dca468e8cc2dffece9bf72840
+BC29cR24: exit 0, elapsed 167.44 s
+BC29cR24: staged in 167.55 s
+BC29cR24: passed
+Guarded check of BC29cR25
+'BoydClean.BelowCert29c.row25_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row25_certificate._native.native_decide.ax_1_1,
+ BoydClean.BelowCert29c.row25_certificate._native.native_decide.ax_1_2,
+ BoydClean.BelowCert29c.row25_certificate._native.native_decide.ax_1_3,
+ BoydClean.BelowCert29c.row25_certificate._native.native_decide.ax_1_4]
+Lean peak sampled working set 2005 MiB
+Lean peak sampled private commit 4845 MiB
+Lean compiler elapsed 128.28 s
+Native audit PASS BC29cR25 sha256=680057a6dafe33b576204d121ebc1d8bb42b971899a19ab44cf796ead27a3c80
+BC29cR25: exit 0, elapsed 297.08 s
+BC29cR25: staged in 297.23 s
+BC29cR25: passed
+Guarded check of BC29cR26
+'BoydClean.BelowCert29c.row26_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row26_certificate._native.native_decide.ax_1_1,
+ BoydClean.BelowCert29c.row26_certificate._native.native_decide.ax_1_2,
+ BoydClean.BelowCert29c.row26_certificate._native.native_decide.ax_1_3,
+ BoydClean.BelowCert29c.row26_certificate._native.native_decide.ax_1_4]
+Lean peak sampled working set 2005 MiB
+Lean peak sampled private commit 4845 MiB
+Lean compiler elapsed 81.83 s
+Native audit PASS BC29cR26 sha256=2e4b1a3850f8ced1e1df513c3f19966ef004d64312d27710fbb950de75784b30
+BC29cR26: exit 0, elapsed 142.97 s
+BC29cR26: staged in 143.16 s
+BC29cR26: passed
+Guarded check of BC29cR27
+'BoydClean.BelowCert29c.row27_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row27_certificate._native.native_decide.ax_1_1,
+ BoydClean.BelowCert29c.row27_certificate._native.native_decide.ax_1_2,
+ BoydClean.BelowCert29c.row27_certificate._native.native_decide.ax_1_3,
+ BoydClean.BelowCert29c.row27_certificate._native.native_decide.ax_1_4]
+Lean peak sampled working set 2005 MiB
+Lean peak sampled private commit 4844 MiB
+Lean compiler elapsed 77.84 s
+Native audit PASS BC29cR27 sha256=b059cd251481bdec88cbb90e7e5cee8d13981bf0256a8e84aebf90b283e7700f
+BC29cR27: exit 0, elapsed 370.25 s
+BC29cR27: staged in 370.42 s
+BC29cR27: passed
+Guarded check of BC29cR28
+Lean not started: compiler queue timed out after 5 minutes. Retry the same command when ready.
+Lean not started: compiler queue timed out after 5 minutes. Retry the same command when ready.
+Lean not started: available RAM 6.9 GiB, commit headroom 2.1 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+'BoydClean.BelowCert29c.row28_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row28_certificate._native.native_decide.ax_1_1,
+ BoydClean.BelowCert29c.row28_certificate._native.native_decide.ax_1_2,
+ BoydClean.BelowCert29c.row28_certificate._native.native_decide.ax_1_3,
+ BoydClean.BelowCert29c.row28_certificate._native.native_decide.ax_1_4]
+Lean peak sampled working set 2005 MiB
+Lean peak sampled private commit 4844 MiB
+Lean compiler elapsed 67.05 s
+Native audit PASS BC29cR28 sha256=5abe36000708c733ec123446b044f2ce6ef74488a2cba6980482439a16e65dfa
+BC29cR28: exit 0, elapsed 840.30 s
+BC29cR28: staged in 840.42 s
+BC29cR28: passed
+Guarded check of BC29cR29
+'BoydClean.BelowCert29c.row29_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row29_certificate._native.native_decide.ax_1_1,
+ BoydClean.BelowCert29c.row29_certificate._native.native_decide.ax_1_2,
+ BoydClean.BelowCert29c.row29_certificate._native.native_decide.ax_1_3,
+ BoydClean.BelowCert29c.row29_certificate._native.native_decide.ax_1_4]
+Lean peak sampled working set 2005 MiB
+Lean peak sampled private commit 4844 MiB
+Lean compiler elapsed 63.81 s
+Native audit PASS BC29cR29 sha256=9e733f9128d5bce1f42b5b6676e005639daabdf92ae0f1d5a0cbb2536225e1d7
+BC29cR29: exit 0, elapsed 144.17 s
+BC29cR29: staged in 144.31 s
+BC29cR29: passed
+Guarded check of BelowCertificates29c
+'BoydClean.boyd_nonreciprocal_units_29c_native' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row01_certificate._native.native_decide.ax_1_1,
+ BoydClean.BelowCert29c.row01_certificate._native.native_decide.ax_1_2,
+ BoydClean.BelowCert29c.row01_certificate._native.native_decide.ax_1_3,
+ BoydClean.BelowCert29c.row01_certificate._native.native_decide.ax_1_4,
+ BoydClean.BelowCert29c.row02_certificate._native.native_decide.ax_1_1,
+ BoydClean.BelowCert29c.row02_certificate._native.native_decide.ax_1_2,
+ BoydClean.BelowCert29c.row02_certificate._native.native_decide.ax_1_3,
+ BoydClean.BelowCert29c.row02_certificate._native.native_decide.ax_1_4,
+ BoydClean.BelowCert29c.row03_certificate._native.native_decide.ax_1_1,
+ BoydClean.BelowCert29c.row03_certificate._native.native_decide.ax_1_2,
+ BoydClean.BelowCert29c.row03_certificate._native.native_decide.ax_1_3,
+ BoydClean.BelowCert29c.row03_certificate._native.native_decide.ax_1_4,
+ BoydClean.BelowCert29c.row04_certificate._native.native_decide.ax_1_1,
+ BoydClean.BelowCert29c.row04_certificate._native.native_decide.ax_1_2,
+ BoydClean.BelowCert29c.row04_certificate._native.native_decide.ax_1_3,
+ BoydClean.BelowCert29c.row04_certificate._native.native_decide.ax_1_4,
+ BoydClean.BelowCert29c.row05_certificate._native.native_decide.ax_1_1,
+ BoydClean.BelowCert29c.row05_certificate._native.native_decide.ax_1_2,
+ BoydClean.BelowCert29c.row05_certificate._native.native_decide.ax_1_3,
+ BoydClean.BelowCert29c.row05_certificate._native.native_decide.ax_1_4,
+ BoydClean.BelowCert29c.row06_certificate._native.native_decide.ax_1_1,
+ BoydClean.BelowCert29c.row06_certificate._native.native_decide.ax_1_2,
+ BoydClean.BelowCert29c.row06_certificate._native.native_decide.ax_1_3,
+ BoydClean.BelowCert29c.row06_certificate._native.native_decide.ax_1_4,
+ BoydClean.BelowCert29c.row07_certificate._native.native_decide.ax_1_1,
+ BoydClean.BelowCert29c.row07_certificate._native.native_decide.ax_1_2,
+ BoydClean.BelowCert29c.row07_certificate._native.native_decide.ax_1_3,
+ BoydClean.BelowCert29c.row07_certificate._native.native_decide.ax_1_4,
+ BoydClean.BelowCert29c.row08_certificate._native.native_decide.ax_1_1,
+ BoydClean.BelowCert29c.row08_certificate._native.native_decide.ax_1_2,
+ BoydClean.BelowCert29c.row08_certificate._native.native_decide.ax_1_3,
+ BoydClean.BelowCert29c.row08_certificate._native.native_decide.ax_1_4,
+ BoydClean.BelowCert29c.row09_certificate._native.native_decide.ax_1_1,
+ BoydClean.BelowCert29c.row09_certificate._native.native_decide.ax_1_2,
+ BoydClean.BelowCert29c.row09_certificate._native.native_decide.ax_1_3,
+ BoydClean.BelowCert29c.row09_certificate._native.native_decide.ax_1_4,
+ BoydClean.BelowCert29c.row10_certificate._native.native_decide.ax_1_1,
+ BoydClean.BelowCert29c.row10_certificate._native.native_decide.ax_1_2,
+ BoydClean.BelowCert29c.row10_certificate._native.native_decide.ax_1_3,
+ BoydClean.BelowCert29c.row10_certificate._native.native_decide.ax_1_4,
+ BoydClean.BelowCert29c.row11_certificate._native.native_decide.ax_1_1,
+ BoydClean.BelowCert29c.row11_certificate._native.native_decide.ax_1_2,
+ BoydClean.BelowCert29c.row11_certificate._native.native_decide.ax_1_3,
+ BoydClean.BelowCert29c.row11_certificate._native.native_decide.ax_1_4,
+ BoydClean.BelowCert29c.row12_certificate._native.native_decide.ax_1_1,
+ BoydClean.BelowCert29c.row12_certificate._native.native_decide.ax_1_2,
+ BoydClean.BelowCert29c.row12_certificate._native.native_decide.ax_1_3,
+ BoydClean.BelowCert29c.row12_certificate._native.native_decide.ax_1_4,
+ BoydClean.BelowCert29c.row13_certificate._native.native_decide.ax_1_1,
+ BoydClean.BelowCert29c.row13_certificate._native.native_decide.ax_1_2,
+ BoydClean.BelowCert29c.row13_certificate._native.native_decide.ax_1_3,
+ BoydClean.BelowCert29c.row13_certificate._native.native_decide.ax_1_4,
+ BoydClean.BelowCert29c.row14_certificate._native.native_decide.ax_1_1,
+ BoydClean.BelowCert29c.row14_certificate._native.native_decide.ax_1_2,
+ BoydClean.BelowCert29c.row14_certificate._native.native_decide.ax_1_3,
+ BoydClean.BelowCert29c.row14_certificate._native.native_decide.ax_1_4,
+ BoydClean.BelowCert29c.row15_certificate._native.native_decide.ax_1_1,
+ BoydClean.BelowCert29c.row15_certificate._native.native_decide.ax_1_2,
+ BoydClean.BelowCert29c.row15_certificate._native.native_decide.ax_1_3,
+ BoydClean.BelowCert29c.row15_certificate._native.native_decide.ax_1_4,
+ BoydClean.BelowCert29c.row16_certificate._native.native_decide.ax_1_1,
+ BoydClean.BelowCert29c.row16_certificate._native.native_decide.ax_1_2,
+ BoydClean.BelowCert29c.row16_certificate._native.native_decide.ax_1_3,
+ BoydClean.BelowCert29c.row16_certificate._native.native_decide.ax_1_4,
+ BoydClean.BelowCert29c.row17_certificate._native.native_decide.ax_1_1,
+ BoydClean.BelowCert29c.row17_certificate._native.native_decide.ax_1_2,
+ BoydClean.BelowCert29c.row17_certificate._native.native_decide.ax_1_3,
+ BoydClean.BelowCert29c.row17_certificate._native.native_decide.ax_1_4,
+ BoydClean.BelowCert29c.row18_certificate._native.native_decide.ax_1_1,
+ BoydClean.BelowCert29c.row18_certificate._native.native_decide.ax_1_2,
+ BoydClean.BelowCert29c.row18_certificate._native.native_decide.ax_1_3,
+ BoydClean.BelowCert29c.row18_certificate._native.native_decide.ax_1_4,
+ BoydClean.BelowCert29c.row19_certificate._native.native_decide.ax_1_1,
+ BoydClean.BelowCert29c.row19_certificate._native.native_decide.ax_1_2,
+ BoydClean.BelowCert29c.row19_certificate._native.native_decide.ax_1_3,
+ BoydClean.BelowCert29c.row19_certificate._native.native_decide.ax_1_4,
+ BoydClean.BelowCert29c.row20_certificate._native.native_decide.ax_1_1,
+ BoydClean.BelowCert29c.row20_certificate._native.native_decide.ax_1_2,
+ BoydClean.BelowCert29c.row20_certificate._native.native_decide.ax_1_3,
+ BoydClean.BelowCert29c.row20_certificate._native.native_decide.ax_1_4,
+ BoydClean.BelowCert29c.row21_certificate._native.native_decide.ax_1_1,
+ BoydClean.BelowCert29c.row21_certificate._native.native_decide.ax_1_2,
+ BoydClean.BelowCert29c.row21_certificate._native.native_decide.ax_1_3,
+ BoydClean.BelowCert29c.row21_certificate._native.native_decide.ax_1_4,
+ BoydClean.BelowCert29c.row22_certificate._native.native_decide.ax_1_1,
+ BoydClean.BelowCert29c.row22_certificate._native.native_decide.ax_1_2,
+ BoydClean.BelowCert29c.row22_certificate._native.native_decide.ax_1_3,
+ BoydClean.BelowCert29c.row22_certificate._native.native_decide.ax_1_4,
+ BoydClean.BelowCert29c.row23_certificate._native.native_decide.ax_1_1,
+ BoydClean.BelowCert29c.row23_certificate._native.native_decide.ax_1_2,
+ BoydClean.BelowCert29c.row23_certificate._native.native_decide.ax_1_3,
+ BoydClean.BelowCert29c.row23_certificate._native.native_decide.ax_1_4,
+ BoydClean.BelowCert29c.row24_certificate._native.native_decide.ax_1_1,
+ BoydClean.BelowCert29c.row24_certificate._native.native_decide.ax_1_2,
+ BoydClean.BelowCert29c.row24_certificate._native.native_decide.ax_1_3,
+ BoydClean.BelowCert29c.row24_certificate._native.native_decide.ax_1_4,
+ BoydClean.BelowCert29c.row25_certificate._native.native_decide.ax_1_1,
+ BoydClean.BelowCert29c.row25_certificate._native.native_decide.ax_1_2,
+ BoydClean.BelowCert29c.row25_certificate._native.native_decide.ax_1_3,
+ BoydClean.BelowCert29c.row25_certificate._native.native_decide.ax_1_4,
+ BoydClean.BelowCert29c.row26_certificate._native.native_decide.ax_1_1,
+ BoydClean.BelowCert29c.row26_certificate._native.native_decide.ax_1_2,
+ BoydClean.BelowCert29c.row26_certificate._native.native_decide.ax_1_3,
+ BoydClean.BelowCert29c.row26_certificate._native.native_decide.ax_1_4,
+ BoydClean.BelowCert29c.row27_certificate._native.native_decide.ax_1_1,
+ BoydClean.BelowCert29c.row27_certificate._native.native_decide.ax_1_2,
+ BoydClean.BelowCert29c.row27_certificate._native.native_decide.ax_1_3,
+ BoydClean.BelowCert29c.row27_certificate._native.native_decide.ax_1_4,
+ BoydClean.BelowCert29c.row28_certificate._native.native_decide.ax_1_1,
+ BoydClean.BelowCert29c.row28_certificate._native.native_decide.ax_1_2,
+ BoydClean.BelowCert29c.row28_certificate._native.native_decide.ax_1_3,
+ BoydClean.BelowCert29c.row28_certificate._native.native_decide.ax_1_4,
+ BoydClean.BelowCert29c.row29_certificate._native.native_decide.ax_1_1,
+ BoydClean.BelowCert29c.row29_certificate._native.native_decide.ax_1_2,
+ BoydClean.BelowCert29c.row29_certificate._native.native_decide.ax_1_3,
+ BoydClean.BelowCert29c.row29_certificate._native.native_decide.ax_1_4]
+Lean peak sampled working set 3330 MiB
+Lean peak sampled private commit 8748 MiB
+Lean compiler elapsed 210.25 s
+Native audit PASS BelowCertificates29c sha256=f0336c4bfdd5ec6dc7ff2f0a46faefecf4865b6ec56ffe91e610f24fd9ecd68a
+BelowCertificates29c: exit 0, elapsed 243.94 s
+BelowCertificates29c: staged in 244.09 s
+EXIT 0

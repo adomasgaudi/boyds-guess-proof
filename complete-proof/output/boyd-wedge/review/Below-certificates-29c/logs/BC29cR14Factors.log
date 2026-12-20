@@ -1,0 +1,11 @@
+Guarded check of BC29cR14Factors
+'BoydClean.BelowCert29c.row14_factors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row14_factors._native.native_decide.ax_1_1]
+Lean peak sampled working set 2000 MiB
+Lean peak sampled private commit 4835 MiB
+Lean compiler elapsed 18.89 s
+Native audit PASS BC29cR14Factors sha256=99eb7b6b95c8cdcaeed95b3716d6b4a164bf944b4abefe7b8fec6944ef141c3f
+BC29cR14Factors: exit 0, elapsed 33.19 s
+BC29cR14Factors: staged in 33.31 s

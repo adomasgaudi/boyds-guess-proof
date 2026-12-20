@@ -1,0 +1,11 @@
+Guarded check of BC29cR04Circles
+'BoydClean.BelowCert29c.row04_circles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row04_circles._native.native_decide.ax_1_1]
+Lean peak sampled working set 2007 MiB
+Lean peak sampled private commit 4836 MiB
+Lean compiler elapsed 37.70 s
+Native audit PASS BC29cR04Circles sha256=7afc658d348adc16bf86ffd1be1a56427bda9ab28417c57046fe9ca028aa3b0c
+BC29cR04Circles: exit 0, elapsed 37.99 s
+BC29cR04Circles: staged in 38.14 s

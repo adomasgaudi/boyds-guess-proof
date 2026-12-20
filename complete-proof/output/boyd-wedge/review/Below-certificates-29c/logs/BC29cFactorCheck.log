@@ -1,0 +1,103 @@
+Guarded check of BC29cFactorCheck
+Lean not started: available RAM 5.0 GiB, commit headroom 2.9 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 5.0 GiB, commit headroom 3.0 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29c\BC29cFactorCheck.lean:23:15: warning: This simp argument is unused:
+  he
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29c\BC29cFactorCheck.lean:70:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ↑(Rat.num ?q) / ↑(Rat.den ?q)
+in the target expression
+  Real.exp (Below.C * ↑r.upper) ≤ ↑(radius r.upper).num / ↑↑(radius r.upper).den
+
+case inr
+r : Row
+p : List ℤ
+hR : 0 < radius r.upper
+hrej :
+  rejectsWith (scaleCoeffs (radius r.upper).num (↑(radius r.upper).den) p)
+      (autoSteps (scaleCoeffs (radius r.upper).num (↑(radius r.upper).den) p).length
+        (scaleCoeffs (radius r.upper).num (↑(radius r.upper).den) p)) =
+    true
+⊢ Real.exp (Below.C * ↑r.upper) ≤ ↑(radius r.upper).num / ↑↑(radius r.upper).den
+Lean compiler elapsed 12.61 s
+BC29cFactorCheck: exit 1, elapsed 245.41 s
+Guarded check of BC29cFactorCheck
+Lean not started: compiler queue timed out after 5 minutes. Retry the same command when ready.
+Lean not started: compiler queue timed out after 5 minutes. Retry the same command when ready.
+Lean not started: available RAM 3.9 GiB, commit headroom 5.4 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: compiler queue timed out after 5 minutes. Retry the same command when ready.
+Lean not started: available RAM 5.7 GiB, commit headroom 2.8 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 4.1 GiB, commit headroom 1.6 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 5.4 GiB, commit headroom 2.9 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 5.7 GiB, commit headroom 1.9 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 4.1 GiB, commit headroom 1.2 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 1.7 GiB, commit headroom 1.4 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 0.8 GiB, commit headroom 1.0 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 1.0 GiB, commit headroom 3.5 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 0.9 GiB, commit headroom 5.8 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 1.2 GiB, commit headroom 4.8 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 0.5 GiB, commit headroom 3.6 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Guarded check of BC29cFactorCheck
+Lean not started: available RAM 0.8 GiB, commit headroom 3.6 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 1.5 GiB, commit headroom 3.5 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 0.8 GiB, commit headroom 2.7 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 0.5 GiB, commit headroom 2.4 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 0.8 GiB, commit headroom 5.0 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 1.2 GiB, commit headroom 4.5 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 1.3 GiB, commit headroom 4.2 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 1.2 GiB, commit headroom 4.0 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 1.2 GiB, commit headroom 3.0 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 1.1 GiB, commit headroom 3.0 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Guarded check of BC29cFactorCheck
+Lean compiler elapsed 3.69 s
+BC29cFactorCheck: exit 4294967295, elapsed 11.86 s
+Guarded check of BC29cFactorCheck
+Lean not started: available RAM 9.7 GiB, commit headroom 2.1 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29c\BC29cFactorCheck.lean:22:12: error: `simp` made no progress
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29c\BC29cFactorCheck.lean:26:36: error: Ambiguous term
+  C
+Possible interpretations:
+  Polynomial.C : ?m.71 →+* ?m.71[X]
+  
+  Below.C : ℝ
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29c\BC29cFactorCheck.lean:26:45: error: unsolved goals
+U : ℚ
+h :
+  0 <
+    match Box.exp (qbox (c * U)) with
+    | some B => ↑⌈↑B.hi * 1000000 / ↑scale⌉ / 1000000
+    | none => 0
+B : Box
+he : Box.exp (qbox (c * U)) = some B
+hB : Real.exp ↑(c * U) ≤ point B.hi
+⊢ Below.C * ↑U = sorry * ↑U
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29c\BC29cFactorCheck.lean:24:15: warning: This simp argument is unused:
+  he
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Lean compiler elapsed 12.25 s
+BC29cFactorCheck: exit 1, elapsed 113.89 s
+Guarded check of BC29cFactorCheck
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29c\BC29cFactorCheck.lean:24:19: warning: This simp argument is unused:
+  he
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29c\BC29cFactorCheck.lean:22:13: warning: Unused tactic linter: `try` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29c\BC29cFactorCheck.lean:24:4: warning: Unused tactic linter: `try` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Lean compiler elapsed 11.72 s
+BC29cFactorCheck: exit 0, elapsed 31.08 s
+BC29cFactorCheck: staged in 31.22 s

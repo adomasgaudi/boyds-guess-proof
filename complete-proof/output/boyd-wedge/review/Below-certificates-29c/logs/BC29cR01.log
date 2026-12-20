@@ -1,0 +1,90 @@
+Guarded check of BC29cR01Circles
+Lean not started: available RAM 4.4 GiB, commit headroom 2.9 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+'BoydClean.BelowCert29c.row01_circles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row01_circles._native.native_decide.ax_1_1]
+Lean peak sampled working set 1998 MiB
+Lean peak sampled private commit 4830 MiB
+Lean compiler elapsed 15.70 s
+Native audit PASS BC29cR01Circles sha256=5bf91e6e64053a1aadebcf4b4451bae90eda96e204aae323f46a5567a4f254a1
+BC29cR01Circles: exit 0, elapsed 105.61 s
+BC29cR01Circles: staged in 105.75 s
+Guarded check of BC29cFactorCheck
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29c\BC29cFactorCheck.lean:21:12: error: `simp` made no progress
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29c\BC29cFactorCheck.lean:25:36: error: Ambiguous term
+  C
+Possible interpretations:
+  Polynomial.C : ?m.71 →+* ?m.71[X]
+  
+  Below.C : ℝ
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29c\BC29cFactorCheck.lean:25:45: error: unsolved goals
+U : ℚ
+h :
+  0 <
+    match Box.exp (qbox (c * U)) with
+    | some B => ↑⌈↑B.hi * 1000000 / ↑scale⌉ / 1000000
+    | none => 0
+B : Box
+he : Box.exp (qbox (c * U)) = some B
+hB : Real.exp ↑(c * U) ≤ point B.hi
+⊢ Below.C * ↑U = sorry * ↑U
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29c\BC29cFactorCheck.lean:23:15: warning: This simp argument is unused:
+  he
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Lean compiler elapsed 11.83 s
+BC29cFactorCheck: exit 1, elapsed 64.59 s
+Guarded check of BC29cR01Circles
+'BoydClean.BelowCert29c.row01_circles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row01_circles._native.native_decide.ax_1_1]
+Lean peak sampled working set 2010 MiB
+Lean peak sampled private commit 4839 MiB
+Lean compiler elapsed 11.20 s
+Native audit PASS BC29cR01Circles sha256=7acba891ceb2a2ac72a9273abb52616f724986d04b7da4fea399942ba0690594
+BC29cR01Circles: exit 0, elapsed 13.33 s
+BC29cR01Circles: staged in 13.44 s
+Guarded check of BC29cR01Factors
+'BoydClean.BelowCert29c.row01_factors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row01_factors._native.native_decide.ax_1_1]
+Lean peak sampled working set 2002 MiB
+Lean peak sampled private commit 4835 MiB
+Lean compiler elapsed 11.20 s
+Native audit PASS BC29cR01Factors sha256=30b9045f3f0a1fee435a48244298d6cc3ae53190a3844f575b1b73b2ff1c4b63
+BC29cR01Factors: exit 0, elapsed 11.30 s
+BC29cR01Factors: staged in 11.41 s
+Guarded check of BC29cR01
+'BoydClean.BelowCert29c.row01_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row01_circles._native.native_decide.ax_1_1,
+ BoydClean.BelowCert29c.row01_factors._native.native_decide.ax_1_1,
+ BoydClean.BelowCert29c.row01_inward._native.native_decide.ax_1_1,
+ BoydClean.BelowCert29c.row01_scalar._native.native_decide.ax_1_1]
+Lean peak sampled working set 1990 MiB
+Lean peak sampled private commit 4836 MiB
+Lean compiler elapsed 10.83 s
+Native audit PASS BC29cR01 sha256=70037b98ffe2c68de86f81e9fa372c4d6bec1b5daf0f7c7e472f525fbf47dd90
+BC29cR01: exit 0, elapsed 12.97 s
+BC29cR01: staged in 13.08 s
+Guarded check of BC29cR01
+'BoydClean.BelowCert29c.row01_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row01_certificate._native.native_decide.ax_1_1,
+ BoydClean.BelowCert29c.row01_certificate._native.native_decide.ax_1_2,
+ BoydClean.BelowCert29c.row01_certificate._native.native_decide.ax_1_3,
+ BoydClean.BelowCert29c.row01_certificate._native.native_decide.ax_1_4]
+Lean peak sampled working set 2005 MiB
+Lean peak sampled private commit 4844 MiB
+Lean compiler elapsed 42.17 s
+Native audit PASS BC29cR01 sha256=fe163a3e6ef1d5ff41ff40798c78ab2a9d077a7a8e900400e30444282fb9cb6a
+BC29cR01: exit 0, elapsed 195.17 s
+BC29cR01: staged in 195.30 s

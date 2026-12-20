@@ -1,0 +1,23 @@
+BC29cScalarCheck: staged in 423.94 s
+Guarded check of BC29cInwardCheck
+Lean not started: available RAM 5.4 GiB, commit headroom 2.9 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 5.3 GiB, commit headroom 3.0 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29c\BC29cInwardCheck.lean:46:4: error: Type mismatch
+  hp
+has type
+  (stripGapF r a b (if yL = 0 then some (yR / uL) else none) (decide (c < yL / uR)) yL).positive (qspan uL uR)
+      (qspan yL yR) =
+    true
+but is expected to have type
+  (stripGapF r a b (if decide (yL = 0) = true then some (yR / uL) else none) (decide (c < yL / uR)) yL).positive
+      (qspan uL uR) (qspan yL yR) =
+    true
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29c\BC29cInwardCheck.lean:99:6: warning: Unused tactic linter: `dsimp only at h` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Lean compiler elapsed 11.95 s
+BC29cInwardCheck: exit 1, elapsed 231.38 s
+Guarded check of BC29cInwardCheck
+Lean compiler elapsed 10.41 s
+BC29cInwardCheck: exit 0, elapsed 74.27 s
+BC29cInwardCheck: staged in 74.39 s

@@ -1,0 +1,175 @@
+{
+  "module": "BelowCertificates29Kernel",
+  "object": "objects/BelowCertificates29Kernel.olean",
+  "object_sha256": "51444562f2d7d1bac38807fa562da104b25701d5584ba4e7f4e8e1d4ee7cc791",
+  "theorem": "BoydClean.boyd_nonreciprocal_units_29_kernel",
+  "statement": "theorem boyd_nonreciprocal_units_29_kernel (P : \u2124[X]) (hP : NonReciprocalUnit P) : BoydIneq plastic P :=",
+  "axioms": {
+    "BoydClean.Below.verifiedRows29Kernel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BoydClean.boyd_nonreciprocal_units_29_kernel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BoydClean.BelowCert.row29_01_certificate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BoydClean.BelowCert.row29_02_certificate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BoydClean.BelowCert.row29_03_certificate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BoydClean.BelowCert.row29_04_certificate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BoydClean.BelowCert.row29_05_certificate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BoydClean.BelowCert.row29_06_certificate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BoydClean.BelowCert.row29_07_certificate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BoydClean.BelowCert.row29_08_certificate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BoydClean.BelowCert.row29_09_certificate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BoydClean.BelowCert.row29_10_certificate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BoydClean.BelowCert.row29_11_certificate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BoydClean.BelowCert.row29_12_certificate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BoydClean.BelowCert.row29_13_certificate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BoydClean.BelowCert.row29_14_certificate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BoydClean.BelowCert.row29_15_certificate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BoydClean.BelowCert.row29_16_certificate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BoydClean.BelowCert.row29_17_certificate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BoydClean.BelowCert.row29_18_certificate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BoydClean.BelowCert.row29_19_certificate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BoydClean.BelowCert.row29_20_certificate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BoydClean.BelowCert.row29_21_certificate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BoydClean.BelowCert.row29_22_certificate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BoydClean.BelowCert.row29_23_certificate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BoydClean.BelowCert.row29_24_certificate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BoydClean.BelowCert.row29_25_certificate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BoydClean.BelowCert.row29_26_certificate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BoydClean.BelowCert.row29_27_certificate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BoydClean.BelowCert.row29_28_certificate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BoydClean.BelowCert.row29_29_certificate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "allowed": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "native_decide_axioms": 0,
+  "compiler_s": 98.14,
+  "peak_private_mib": 9472,
+  "log": "logs/BelowCertificates29Kernel.out",
+  "kernel_modules_measured": 587,
+  "kernel_compiler_s_total": 64065.5
+}

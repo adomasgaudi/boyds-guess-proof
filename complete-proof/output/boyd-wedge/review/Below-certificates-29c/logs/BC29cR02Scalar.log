@@ -1,0 +1,20 @@
+Guarded check of BC29cR02Scalar
+Lean not started: compiler queue timed out after 5 minutes. Retry the same command when ready.
+Lean not started: available RAM 3.8 GiB, commit headroom 5.3 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: compiler queue timed out after 5 minutes. Retry the same command when ready.
+Lean not started: compiler queue timed out after 5 minutes. Retry the same command when ready.
+Lean not started: available RAM 5.7 GiB, commit headroom 2.8 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 4.1 GiB, commit headroom 1.6 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 5.4 GiB, commit headroom 2.9 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 5.6 GiB, commit headroom 1.8 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 3.9 GiB, commit headroom 0.9 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+'BoydClean.BelowCert29c.row02_scalar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row02_scalar._native.native_decide.ax_1_1]
+Lean peak sampled working set 2002 MiB
+Lean peak sampled private commit 4821 MiB
+Lean compiler elapsed 17.17 s
+Native audit PASS BC29cR02Scalar sha256=083745317179f40f27fd2e796b179c16e142e0c5735706dd2728b37d7e9c2f87
+BC29cR02Scalar: exit 0, elapsed 1567.42 s
+BC29cR02Scalar: staged in 1567.53 s

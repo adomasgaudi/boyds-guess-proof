@@ -1,0 +1,98 @@
+Guarded check of BC29cHarmonic
+Lean not started: compiler queue timed out after 5 minutes. Retry the same command when ready.
+Lean not started: available RAM 5.7 GiB, commit headroom 2.8 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 4.1 GiB, commit headroom 1.6 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 5.4 GiB, commit headroom 2.9 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 5.7 GiB, commit headroom 1.9 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 4.1 GiB, commit headroom 1.2 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 1.7 GiB, commit headroom 1.4 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 0.8 GiB, commit headroom 1.0 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 1.0 GiB, commit headroom 3.5 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 0.9 GiB, commit headroom 5.8 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 1.2 GiB, commit headroom 4.8 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 0.5 GiB, commit headroom 3.6 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 1.2 GiB, commit headroom 5.9 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 0.8 GiB, commit headroom 5.5 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 0.8 GiB, commit headroom 4.6 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 0.9 GiB, commit headroom 4.1 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 0.9 GiB, commit headroom 3.9 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 1.2 GiB, commit headroom 3.2 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 1.7 GiB, commit headroom 3.2 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 1.3 GiB, commit headroom 2.2 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 0.6 GiB, commit headroom 4.9 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 1.1 GiB, commit headroom 4.5 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 1.2 GiB, commit headroom 4.2 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 1.2 GiB, commit headroom 3.9 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 1.2 GiB, commit headroom 3.0 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 0.8 GiB, commit headroom 3.0 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29c\BC29cHarmonic.lean:25:49: error: Invalid projection: Projections extract constructor fields for one-constructor inductive types. The expression
+  h
+has type
+  (List.map (fun k => k) do
+      let a ← k :: ks
+      pure ↑a) =
+    200000000 * q :: List.map (fun q => 200000000 * q) hs
+which has no fields.
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29c\BC29cHarmonic.lean:23:30: error: unsolved goals
+k : ℤ
+ks : List ℤ
+q : ℚ
+hs : List ℚ
+z : ℂ
+h :
+  (List.map (fun k => k) do
+      let a ← k :: ks
+      pure ↑a) =
+    200000000 * q :: List.map (fun q => 200000000 * q) hs
+⊢ ↑k + z * (aeval z) (Schur.poly ks) = 200000000 * hornerC (q :: hs) z
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29c\BC29cHarmonic.lean:24:30: warning: This simp argument is unused:
+  List.cons.injEq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.map_cons] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29c\BC29cHarmonic.lean:35:21: error: unsolved goals
+q : ℚ
+hs : List ℚ
+k : ℕ
+z : ℂ
+ih :
+  ∑ i ∈ Finset.range hs.length, ↑(hs[i]?.getD 0) * z ^ (i + (k + 1)) =
+    z ^ (k + 1) *
+      List.foldr (fun h acc => h + z * acc) 0 do
+        let a ← hs
+        pure ↑a
+⊢ (z * z ^ k *
+        List.foldr (fun h acc => z * acc + h) 0 do
+          let a ← hs
+          pure ↑a) +
+      z ^ k * ↑q =
+    z ^ k *
+      List.foldr (fun h acc => z * acc + h) 0 do
+        let a ← q :: hs
+        pure ↑a
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29c\BC29cHarmonic.lean:39:24: warning: This simp argument is unused:
+  List.foldr_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hornerC] at ih ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29c\BC29cHarmonic.lean:53:4: error: `simp` made no progress
+'BoydClean.BelowCert29c.circles_of_row' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Lean compiler elapsed 10.28 s
+BC29cHarmonic: exit 1, elapsed 2289.84 s
+Guarded check of BC29cHarmonic
+Lean not started: available RAM 10.2 GiB, commit headroom 3.0 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 9.8 GiB, commit headroom 2.8 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+'BoydClean.BelowCert29c.circles_of_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean compiler elapsed 10.59 s
+BC29cHarmonic: exit 0, elapsed 160.05 s
+BC29cHarmonic: staged in 160.17 s

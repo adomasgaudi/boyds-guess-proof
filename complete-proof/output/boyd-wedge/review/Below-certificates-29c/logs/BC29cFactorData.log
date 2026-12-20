@@ -1,0 +1,25 @@
+Guarded check of BC29cFactorData
+Lean not started: available RAM 5.7 GiB, commit headroom 2.8 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 4.2 GiB, commit headroom 1.6 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 5.4 GiB, commit headroom 2.9 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 5.6 GiB, commit headroom 1.7 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 3.8 GiB, commit headroom 0.9 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Guarded check of BC29cFactorData
+Lean peak sampled working set 1164 MiB
+Lean peak sampled private commit 4189 MiB
+Lean compiler elapsed 3.31 s
+BC29cFactorData: exit 4294967295, elapsed 12.53 s
+Guarded check of BC29cFactorData
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29c\generated\BC29cFactorData.lean:86:57: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29c\generated\BC29cFactorData.lean:86:57: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'BoydClean.BelowCert29c.special_facts' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean peak sampled working set 1905 MiB
+Lean peak sampled private commit 4359 MiB
+Lean compiler elapsed 11.01 s
+Native audit PASS BC29cFactorData sha256=172cc5e7fe5e07a5b74ac791f369048672d3e5d5bbaa17d0e4d32a1d2ab032df
+BC29cFactorData: exit 0, elapsed 11.12 s
+BC29cFactorData: staged in 11.22 s

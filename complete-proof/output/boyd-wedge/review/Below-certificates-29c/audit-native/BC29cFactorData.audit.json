@@ -1,0 +1,47 @@
+{
+  "module": "BC29cFactorData",
+  "source": {
+    "path": "C:\\Users\\fresh prince\\Desktop\\coding\\output\\boyd-wedge\\review\\Below-certificates-29c\\generated\\BC29cFactorData.lean",
+    "sha256": "4501cea2d499c4fb800cdd4afbf2fbb2cabd620a3fbea135ba5b32658a57c623"
+  },
+  "columns": {
+    "path": "C:\\Users\\fresh prince\\Desktop\\coding\\output\\boyd-wedge\\review\\Below-certificates-29\\columns-29.json",
+    "sha256": "5cdcbb583655c0248342787511ad9feec9c84a316206474863d61d2a43626168"
+  },
+  "toolchain": {
+    "path": "C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\lean\\lean-toolchain",
+    "sha256": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a"
+  },
+  "imports": {
+    "BC29cIrreducibleCheck": {
+      "path": "C:\\Users\\fresh prince\\Desktop\\coding\\output\\boyd-wedge\\review\\Below-certificates-29c\\objects\\BC29cIrreducibleCheck.olean",
+      "sha256": "5e11ad90b91a80226bba59bc01df9b9a41ed0b21a7eaa76556bbd07e389ad48c"
+    },
+    "BelowCert29AuxData": {
+      "path": "C:\\Users\\fresh prince\\Desktop\\coding\\output\\boyd-wedge\\review\\Below-certificates-29\\objects\\BelowCert29AuxData.olean",
+      "sha256": "a68bb29e5c5bf4878065288c5583be2de2025cde0ceb94870cc1739307508121"
+    },
+    "BelowCertQuarticFactor": {
+      "path": "C:\\Users\\fresh prince\\Desktop\\coding\\output\\boyd-wedge\\review\\Below-certificates\\objects\\BelowCertQuarticFactor.olean",
+      "sha256": "d44138b31b81860cd9f32b572cc47a130cb9476063741a3e8120b9d0674a798b"
+    },
+    "Mathlib.RingTheory.Polynomial.Cyclotomic.Roots": {
+      "path": "C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\lean\\.lake\\packages\\mathlib\\.lake\\build\\lib\\lean\\Mathlib\\RingTheory\\Polynomial\\Cyclotomic\\Roots.olean",
+      "sha256": "4236e9e9bcfca25aca38568affd86ec82c3e9f9dde13a9c27d65c6bbe2fe0afc"
+    }
+  },
+  "libraries": [],
+  "expected": [
+    "BoydClean.BelowCert29c.special_facts"
+  ],
+  "exit": 0,
+  "object_sha256": "172cc5e7fe5e07a5b74ac791f369048672d3e5d5bbaa17d0e4d32a1d2ab032df",
+  "axioms": {
+    "BoydClean.BelowCert29c.special_facts": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "pass": "Native audit PASS BC29cFactorData sha256=172cc5e7fe5e07a5b74ac791f369048672d3e5d5bbaa17d0e4d32a1d2ab032df"
+}

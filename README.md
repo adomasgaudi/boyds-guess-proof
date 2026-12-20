@@ -1,8 +1,14 @@
 # Boyd’s house bound in Lean
 
-## Complete proof for nonreciprocal units, 19 Dec 2026
+## Kernel-only proof for nonreciprocal units, 20 Dec 2026
 
-This branch adds `BoydClean.boyd_nonreciprocal_units_29_native` under [complete-proof/](complete-proof/). It proves the bound for every monic irreducible nonreciprocal integer polynomial with constant term ±1. Lean's kernel checks the analysis. Lean's compiler evaluates the numerical certificates through 1,025 `native_decide` axioms. AI agents produced the work, and no human has reviewed it. Read [COMPLETE-PROOF.md](COMPLETE-PROOF.md) for the statement, trust base, open points and reproduction steps.
+The full theorem now has a kernel-only Lean proof: `BoydClean.boyd_nonreciprocal_units_29_kernel` under [complete-proof/](complete-proof/). It proves the bound for every monic irreducible nonreciprocal integer polynomial with constant term ±1. Its axioms are exactly `propext`, `Classical.choice` and `Quot.sound`. The numerical certificate is checked in Lean's kernel across 587 modules, in about 64,000 compiler-seconds.
+
+Two compiled-track theorems prove the same statement from the same certificate. `BoydClean.boyd_nonreciprocal_units_29_native` uses 1,025 `native_decide` axioms. The compact `BoydClean.boyd_nonreciprocal_units_29c_native` uses 116.
+
+To check the proofs, follow [COMPLETE-PROOF.md](COMPLETE-PROOF.md). It gives the statement, trust base, build commands and file map.
+
+Open points: AI agents produced the work, and no human has reviewed it. No one has run a clean rebuild from this branch.
 
 The rest of this README describes the earlier Lean-only theorem `BoydClean.boydExtended` in [Boyd/](Boyd/).
 

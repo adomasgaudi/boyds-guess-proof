@@ -1,0 +1,43 @@
+Guarded check of BC29cR06Circles
+Lean not started: available RAM 6.8 GiB, commit headroom 2.0 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+'BoydClean.BelowCert29c.row06_circles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row06_circles._native.native_decide.ax_1_1]
+Lean peak sampled working set 1998 MiB
+Lean peak sampled private commit 4829 MiB
+Lean compiler elapsed 30.94 s
+Native audit PASS BC29cR06Circles sha256=87c74fbd31c06d8a5a544a6239a1a2b7b67bb84baa102fda40ef1c3f39539adb
+BC29cR06Circles: exit 0, elapsed 84.30 s
+BC29cR06Circles: staged in 84.52 s
+Guarded check of BC29cR06Circles
+Lean not started: available RAM 3.6 GiB, commit headroom 3.4 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 0.3 GiB, commit headroom 0.3 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 0.4 GiB, commit headroom 0.3 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 0.7 GiB, commit headroom 6.1 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 0.6 GiB, commit headroom 4.5 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 1.2 GiB, commit headroom 3.9 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 0.5 GiB, commit headroom 6.0 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 1.2 GiB, commit headroom 5.3 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 1.8 GiB, commit headroom 5.1 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 1.7 GiB, commit headroom 4.3 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 1.2 GiB, commit headroom 3.7 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 0.7 GiB, commit headroom 3.5 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 1.0 GiB, commit headroom 3.1 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 1.1 GiB, commit headroom 2.6 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 1.0 GiB, commit headroom 4.9 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 0.7 GiB, commit headroom 4.6 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 0.6 GiB, commit headroom 4.2 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 0.7 GiB, commit headroom 3.9 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 0.5 GiB, commit headroom 3.0 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 1.3 GiB, commit headroom 3.0 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+'BoydClean.BelowCert29c.row06_circles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row06_circles._native.native_decide.ax_1_1]
+Lean peak sampled working set 1998 MiB
+Lean peak sampled private commit 4832 MiB
+Lean compiler elapsed 36.74 s
+Native audit PASS BC29cR06Circles sha256=19f1a4f36eaf99ad42b4ab243f8cce2fab1862fd89b40ae91329582b0240ceae
+BC29cR06Circles: exit 0, elapsed 1210.26 s
+BC29cR06Circles: staged in 1210.38 s

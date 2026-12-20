@@ -1,0 +1,83 @@
+{
+ "module": "GodelMonodromy.BoydAssembly",
+ "original": [
+  "Mathlib",
+  "GodelMonodromy.BoydF345Chain.Chain",
+  "GodelMonodromy.BoydF345.Logic",
+  "GodelMonodromy.BoydF345.SchurAlgebra3",
+  "GodelMonodromy.BoydF345.SchurAlgebra4",
+  "GodelMonodromy.BoydF345A.Elementary",
+  "GodelMonodromy.BoydF345A.S0Index",
+  "GodelMonodromy.BoydF345A.StripMax",
+  "GodelMonodromy.BoydF345A.CertOutside",
+  "GodelMonodromy.BoydF345A.CertInside",
+  "GodelMonodromy.BoydF345A.SchurAlgebra3",
+  "GodelMonodromy.BoydF345A.Sch5K5",
+  "GodelMonodromy.BoydF345A.Sch5Step4",
+  "GodelMonodromy.BoydEngine.Engine",
+  "GodelMonodromy.BoydEngine.MeanValue",
+  "GodelMonodromy.BoydEngine.Toeplitz"
+ ],
+ "suggested": [
+  "GodelMonodromy.BoydEngine.Toeplitz",
+  "GodelMonodromy.BoydF345Chain.Chain",
+  "Mathlib.RingTheory.Polynomial.Cyclotomic.Basic",
+  "GodelMonodromy.BoydF345A.S0Index",
+  "GodelMonodromy.BoydF345.Logic",
+  "Mathlib.Tactic.ReduceModChar",
+  "Mathlib.Tactic.Polynomial.Basic",
+  "Mathlib.Tactic.Basify",
+  "Mathlib.RingTheory.WittVector.IsPoly",
+  "Mathlib.RingTheory.SimpleRing.Principal",
+  "Mathlib.Combinatorics.SimpleGraph.Basic",
+  "Mathlib.Analysis.CStarAlgebra.Classes",
+  "Mathlib.Analysis.Complex.Polynomial.Basic",
+  "Mathlib.Tactic.Monotonicity.Lemmas",
+  "Mathlib.Tactic.ENatToNat",
+  "Mathlib.Topology.Sheaves.Presheaf"
+ ],
+ "attempts": [
+  {
+   "label": "pruned",
+   "imports": [
+    "GodelMonodromy.BoydF345Chain.Chain",
+    "GodelMonodromy.BoydF345.Logic",
+    "GodelMonodromy.BoydF345.SchurAlgebra3",
+    "GodelMonodromy.BoydF345.SchurAlgebra4",
+    "GodelMonodromy.BoydF345A.Elementary",
+    "GodelMonodromy.BoydF345A.S0Index",
+    "GodelMonodromy.BoydF345A.StripMax",
+    "GodelMonodromy.BoydF345A.CertOutside",
+    "GodelMonodromy.BoydF345A.CertInside",
+    "GodelMonodromy.BoydF345A.SchurAlgebra3",
+    "GodelMonodromy.BoydF345A.Sch5K5",
+    "GodelMonodromy.BoydF345A.Sch5Step4",
+    "GodelMonodromy.BoydEngine.Engine",
+    "GodelMonodromy.BoydEngine.MeanValue",
+    "GodelMonodromy.BoydEngine.Toeplitz",
+    "Mathlib.RingTheory.Polynomial.Cyclotomic.Basic",
+    "Mathlib.Analysis.Complex.Polynomial.Basic"
+   ],
+   "exit": 0
+  }
+ ],
+ "final": [
+  "GodelMonodromy.BoydF345Chain.Chain",
+  "GodelMonodromy.BoydF345.Logic",
+  "GodelMonodromy.BoydF345.SchurAlgebra3",
+  "GodelMonodromy.BoydF345.SchurAlgebra4",
+  "GodelMonodromy.BoydF345A.Elementary",
+  "GodelMonodromy.BoydF345A.S0Index",
+  "GodelMonodromy.BoydF345A.StripMax",
+  "GodelMonodromy.BoydF345A.CertOutside",
+  "GodelMonodromy.BoydF345A.CertInside",
+  "GodelMonodromy.BoydF345A.SchurAlgebra3",
+  "GodelMonodromy.BoydF345A.Sch5K5",
+  "GodelMonodromy.BoydF345A.Sch5Step4",
+  "GodelMonodromy.BoydEngine.Engine",
+  "GodelMonodromy.BoydEngine.MeanValue",
+  "GodelMonodromy.BoydEngine.Toeplitz",
+  "Mathlib.RingTheory.Polynomial.Cyclotomic.Basic",
+  "Mathlib.Analysis.Complex.Polynomial.Basic"
+ ]
+}

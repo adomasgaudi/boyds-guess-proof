@@ -1,0 +1,11 @@
+Guarded check of BC29cR28Inward
+'BoydClean.BelowCert29c.row28_inward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row28_inward._native.native_decide.ax_1_1]
+Lean peak sampled working set 1996 MiB
+Lean peak sampled private commit 4821 MiB
+Lean compiler elapsed 43.95 s
+Native audit PASS BC29cR28Inward sha256=bac89340a076a2c7203ab9be2158763bdeb524d4c7a512b004aa572dffb820e1
+BC29cR28Inward: exit 0, elapsed 55.20 s
+BC29cR28Inward: staged in 55.31 s

@@ -1,0 +1,1045 @@
+BC29cR01Circles: passed
+BC29cR02Circles: passed
+Guarded check of BC29cR01Scalar
+Guarded check of BC29cR01Inward
+Guarded check of BC29cR02Inward
+'BoydClean.BelowCert29c.row01_scalar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row01_scalar._native.native_decide.ax_1_1]
+Lean peak sampled working set 1996 MiB
+Lean peak sampled private commit 4820 MiB
+Lean compiler elapsed 12.41 s
+Native audit PASS BC29cR01Scalar sha256=ac769f0341da743845eaf49506fcf9e46a7f59a65e6231975e08ebd84b55603d
+BC29cR01Scalar: exit 0, elapsed 116.72 s
+BC29cR01Scalar: staged in 116.86 s
+BC29cR01Scalar: passed
+Guarded check of BC29cR02Scalar
+'BoydClean.BelowCert29c.row01_inward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row01_inward._native.native_decide.ax_1_1]
+Lean peak sampled working set 1995 MiB
+Lean peak sampled private commit 4820 MiB
+Lean compiler elapsed 33.81 s
+Native audit PASS BC29cR01Inward sha256=e2d3d1bd5fbde2b344abf22f96a733a97b8ad9a79603dccf1f57c88c1c87cdcf
+BC29cR01Inward: exit 0, elapsed 151.39 s
+BC29cR01Inward: staged in 151.53 s
+BC29cR01Inward: passed
+BC29cR03Circles: passed
+Guarded check of BC29cR03Inward
+'BoydClean.BelowCert29c.row02_inward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row02_inward._native.native_decide.ax_1_1]
+Lean peak sampled working set 1995 MiB
+Lean peak sampled private commit 4820 MiB
+Lean compiler elapsed 32.30 s
+Native audit PASS BC29cR02Inward sha256=d03a05c06f7738e99253b4bb1a11846667ad66e564aa799c8e00a92470478636
+BC29cR02Inward: exit 0, elapsed 184.23 s
+BC29cR02Inward: staged in 184.34 s
+BC29cR02Inward: passed
+Guarded check of BC29cR03Scalar
+Lean not started: compiler queue timed out after 5 minutes. Retry the same command when ready.
+Lean not started: compiler queue timed out after 5 minutes. Retry the same command when ready.
+Lean not started: compiler queue timed out after 5 minutes. Retry the same command when ready.
+Lean not started: available RAM 3.9 GiB, commit headroom 5.4 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 3.8 GiB, commit headroom 5.3 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 3.8 GiB, commit headroom 5.3 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: compiler queue timed out after 5 minutes. Retry the same command when ready.
+Lean not started: compiler queue timed out after 5 minutes. Retry the same command when ready.
+Lean not started: compiler queue timed out after 5 minutes. Retry the same command when ready.
+Lean not started: compiler queue timed out after 5 minutes. Retry the same command when ready.
+Lean not started: compiler queue timed out after 5 minutes. Retry the same command when ready.
+Lean not started: compiler queue timed out after 5 minutes. Retry the same command when ready.
+Lean not started: available RAM 5.8 GiB, commit headroom 2.9 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 5.7 GiB, commit headroom 2.8 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 5.7 GiB, commit headroom 2.8 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 4.2 GiB, commit headroom 1.6 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 4.1 GiB, commit headroom 1.6 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 4.1 GiB, commit headroom 1.6 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+'BoydClean.BelowCert29c.row03_scalar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row03_scalar._native.native_decide.ax_1_1]
+Lean peak sampled working set 2001 MiB
+Lean peak sampled private commit 4821 MiB
+Lean compiler elapsed 30.97 s
+Native audit PASS BC29cR03Scalar sha256=2bbbf1b88e46d109cda803683a5881e3c7ebb3602233e0071633ebc0e9245f5f
+BC29cR03Scalar: exit 0, elapsed 1321.61 s
+BC29cR03Scalar: staged in 1321.74 s
+BC29cR03Scalar: passed
+BC29cR04Circles: passed
+Guarded check of BC29cR04Inward
+Lean not started: available RAM 5.4 GiB, commit headroom 2.9 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 5.4 GiB, commit headroom 2.9 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+'BoydClean.BelowCert29c.row03_inward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row03_inward._native.native_decide.ax_1_1]
+Lean peak sampled working set 2000 MiB
+Lean peak sampled private commit 4820 MiB
+Lean compiler elapsed 32.53 s
+Native audit PASS BC29cR03Inward sha256=b82e185ce6a1ec25d0e8f9981f7248471c45a4aaea8aa03fb530fafdc9d2ecd8
+BC29cR03Inward: exit 0, elapsed 1407.91 s
+BC29cR03Inward: staged in 1408.03 s
+BC29cR03Inward: passed
+Guarded check of BC29cR04Scalar
+'BoydClean.BelowCert29c.row04_scalar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row04_scalar._native.native_decide.ax_1_1]
+Lean peak sampled working set 2000 MiB
+Lean peak sampled private commit 4820 MiB
+Lean compiler elapsed 12.64 s
+Native audit PASS BC29cR04Scalar sha256=8f30d707d7fd92a2e3c8280e0893a541e78b995a524be67925038cc7b9f1b9d5
+BC29cR04Scalar: exit 0, elapsed 12.73 s
+BC29cR04Scalar: staged in 12.86 s
+BC29cR04Scalar: passed
+BC29cR05Circles: passed
+Guarded check of BC29cR05Inward
+Lean not started: available RAM 5.6 GiB, commit headroom 1.8 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 5.6 GiB, commit headroom 1.7 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 3.9 GiB, commit headroom 0.9 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 3.8 GiB, commit headroom 0.9 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+'BoydClean.BelowCert29c.row05_inward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row05_inward._native.native_decide.ax_1_1]
+Lean peak sampled working set 2000 MiB
+Lean peak sampled private commit 4821 MiB
+Lean compiler elapsed 105.84 s
+Native audit PASS BC29cR05Inward sha256=1c99bd7b1a367088049dea03c53e5eb4a11618ec1387ba7ddc4dce87ed72de7c
+BC29cR05Inward: exit 0, elapsed 105.94 s
+BC29cR05Inward: staged in 106.03 s
+BC29cR05Inward: passed
+Guarded check of BC29cR05Scalar
+'BoydClean.BelowCert29c.row02_scalar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row02_scalar._native.native_decide.ax_1_1]
+Lean peak sampled working set 2002 MiB
+Lean peak sampled private commit 4821 MiB
+Lean compiler elapsed 17.17 s
+Native audit PASS BC29cR02Scalar sha256=083745317179f40f27fd2e796b179c16e142e0c5735706dd2728b37d7e9c2f87
+BC29cR02Scalar: exit 0, elapsed 1567.42 s
+BC29cR02Scalar: staged in 1567.53 s
+BC29cR02Scalar: passed
+Guarded check of BC29cR06Circles
+Lean not started: available RAM 3.6 GiB, commit headroom 3.4 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 3.6 GiB, commit headroom 3.3 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 0.3 GiB, commit headroom 0.3 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 0.2 GiB, commit headroom 1.2 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 0.4 GiB, commit headroom 0.3 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 0.4 GiB, commit headroom 0.3 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+'BoydClean.BelowCert29c.row04_inward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row04_inward._native.native_decide.ax_1_1]
+Lean peak sampled working set 1999 MiB
+Lean peak sampled private commit 4829 MiB
+Lean compiler elapsed 136.83 s
+Native audit PASS BC29cR04Inward sha256=b29bd0969012de44753c699d97723e47f44073c7d98b28654c0bbff1bcb4f582
+BC29cR04Inward: exit 0, elapsed 325.59 s
+BC29cR04Inward: staged in 325.75 s
+BC29cR04Inward: passed
+Guarded check of BC29cR06Inward
+Lean not started: available RAM 1.1 GiB, commit headroom 8.3 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 0.7 GiB, commit headroom 6.1 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 0.6 GiB, commit headroom 6.1 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 0.6 GiB, commit headroom 5.7 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 0.6 GiB, commit headroom 4.5 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 0.6 GiB, commit headroom 4.5 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 1.1 GiB, commit headroom 4.7 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 1.2 GiB, commit headroom 3.9 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 1.2 GiB, commit headroom 3.9 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 0.6 GiB, commit headroom 3.5 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 0.5 GiB, commit headroom 6.0 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 0.5 GiB, commit headroom 6.0 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 1.2 GiB, commit headroom 5.9 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 1.2 GiB, commit headroom 5.3 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 1.2 GiB, commit headroom 5.3 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 0.7 GiB, commit headroom 5.6 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 1.8 GiB, commit headroom 5.1 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 1.7 GiB, commit headroom 5.1 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 0.6 GiB, commit headroom 4.5 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 1.7 GiB, commit headroom 4.3 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 1.7 GiB, commit headroom 4.2 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 0.7 GiB, commit headroom 4.0 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 1.2 GiB, commit headroom 3.7 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 1.2 GiB, commit headroom 3.7 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 0.6 GiB, commit headroom 3.7 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 0.7 GiB, commit headroom 3.5 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 0.7 GiB, commit headroom 3.5 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 1.2 GiB, commit headroom 3.1 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 1.0 GiB, commit headroom 3.1 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 1.0 GiB, commit headroom 3.0 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 1.3 GiB, commit headroom 2.7 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 1.1 GiB, commit headroom 2.6 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 1.0 GiB, commit headroom 2.6 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 1.7 GiB, commit headroom 2.6 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 1.0 GiB, commit headroom 4.9 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 1.0 GiB, commit headroom 4.9 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 0.5 GiB, commit headroom 4.9 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 0.7 GiB, commit headroom 4.6 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 1.0 GiB, commit headroom 4.6 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 1.0 GiB, commit headroom 4.5 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 0.6 GiB, commit headroom 4.2 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 0.6 GiB, commit headroom 4.2 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 1.2 GiB, commit headroom 4.2 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 0.7 GiB, commit headroom 3.9 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 0.7 GiB, commit headroom 3.9 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 1.2 GiB, commit headroom 3.9 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 0.5 GiB, commit headroom 3.0 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 0.5 GiB, commit headroom 3.0 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 1.2 GiB, commit headroom 3.0 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 1.3 GiB, commit headroom 3.0 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 1.3 GiB, commit headroom 3.0 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 0.6 GiB, commit headroom 2.9 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+'BoydClean.BelowCert29c.row05_scalar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row05_scalar._native.native_decide.ax_1_1]
+Lean peak sampled working set 1996 MiB
+Lean peak sampled private commit 4820 MiB
+Lean compiler elapsed 27.30 s
+Native audit PASS BC29cR05Scalar sha256=faba3a7353fba89ab67c2db159140a67bd690f24b8d0436fa0ba0e89458a045a
+BC29cR05Scalar: exit 0, elapsed 1206.83 s
+BC29cR05Scalar: staged in 1206.94 s
+BC29cR05Scalar: passed
+Guarded check of BC29cR06Scalar
+'BoydClean.BelowCert29c.row06_circles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row06_circles._native.native_decide.ax_1_1]
+Lean peak sampled working set 1998 MiB
+Lean peak sampled private commit 4832 MiB
+Lean compiler elapsed 36.74 s
+Native audit PASS BC29cR06Circles sha256=19f1a4f36eaf99ad42b4ab243f8cce2fab1862fd89b40ae91329582b0240ceae
+BC29cR06Circles: exit 0, elapsed 1210.26 s
+BC29cR06Circles: staged in 1210.38 s
+BC29cR06Circles: passed
+Guarded check of BC29cR07Circles
+'BoydClean.BelowCert29c.row06_scalar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row06_scalar._native.native_decide.ax_1_1]
+Lean peak sampled working set 1995 MiB
+Lean peak sampled private commit 4820 MiB
+Lean compiler elapsed 11.59 s
+Native audit PASS BC29cR06Scalar sha256=28d462b8ac7c6eeb5050ac38c3670b7d28ee4d6b1cf1b75e19df6a2330c20ab0
+BC29cR06Scalar: exit 0, elapsed 21.81 s
+BC29cR06Scalar: staged in 21.91 s
+BC29cR06Scalar: passed
+Guarded check of BC29cR07Inward
+'BoydClean.BelowCert29c.row07_circles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row07_circles._native.native_decide.ax_1_1]
+Lean peak sampled working set 1998 MiB
+Lean peak sampled private commit 4831 MiB
+Lean compiler elapsed 21.61 s
+Native audit PASS BC29cR07Circles sha256=c6ef924acf07dfd977306c79e3011217fc5fddb791776569c9f8cd8a560a88e8
+BC29cR07Circles: exit 0, elapsed 27.80 s
+BC29cR07Circles: staged in 27.91 s
+BC29cR07Circles: passed
+Guarded check of BC29cR07Scalar
+'BoydClean.BelowCert29c.row07_scalar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row07_scalar._native.native_decide.ax_1_1]
+Lean peak sampled working set 1995 MiB
+Lean peak sampled private commit 4820 MiB
+Lean compiler elapsed 13.75 s
+Native audit PASS BC29cR07Scalar sha256=a14f2ae6293532aa4961dad42ceddee9bdf407497b62381ee9adfafdce5904f6
+BC29cR07Scalar: exit 0, elapsed 31.05 s
+BC29cR07Scalar: staged in 31.14 s
+BC29cR07Scalar: passed
+Guarded check of BC29cR08Circles
+'BoydClean.BelowCert29c.row07_inward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row07_inward._native.native_decide.ax_1_1]
+Lean peak sampled working set 1996 MiB
+Lean peak sampled private commit 4821 MiB
+Lean compiler elapsed 56.47 s
+Native audit PASS BC29cR07Inward sha256=df92815b91ea1ca1ab573246ef60482e465a35cefac94764fcc9e6005d3b0e74
+BC29cR07Inward: exit 0, elapsed 62.66 s
+BC29cR07Inward: staged in 62.77 s
+BC29cR07Inward: passed
+Guarded check of BC29cR08Inward
+'BoydClean.BelowCert29c.row08_circles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row08_circles._native.native_decide.ax_1_1]
+Lean peak sampled working set 1997 MiB
+Lean peak sampled private commit 4831 MiB
+Lean compiler elapsed 22.67 s
+Native audit PASS BC29cR08Circles sha256=cf827c7c86a9a4cf735f2ce126f1a1a01186d89b15cb7eacdc82ec648d27e0c4
+BC29cR08Circles: exit 0, elapsed 50.11 s
+BC29cR08Circles: staged in 50.22 s
+BC29cR08Circles: passed
+Guarded check of BC29cR08Scalar
+'BoydClean.BelowCert29c.row08_inward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row08_inward._native.native_decide.ax_1_1]
+Lean peak sampled working set 1996 MiB
+Lean peak sampled private commit 4822 MiB
+Lean compiler elapsed 31.67 s
+Native audit PASS BC29cR08Inward sha256=31bec53c4a8ed96048b40a0b9a0768f2d288c25eb55e7ee62d738f5337e13677
+BC29cR08Inward: exit 0, elapsed 66.20 s
+BC29cR08Inward: staged in 66.30 s
+BC29cR08Inward: passed
+Guarded check of BC29cR09Circles
+'BoydClean.BelowCert29c.row08_scalar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row08_scalar._native.native_decide.ax_1_1]
+Lean peak sampled working set 1995 MiB
+Lean peak sampled private commit 4821 MiB
+Lean compiler elapsed 12.58 s
+Native audit PASS BC29cR08Scalar sha256=ef9bc5857581e68b4c3cb886bee11eecc7236b8ca7aaf71873e4882ab7c8f3db
+BC29cR08Scalar: exit 0, elapsed 56.24 s
+BC29cR08Scalar: staged in 56.36 s
+BC29cR08Scalar: passed
+Guarded check of BC29cR09Inward
+Lean not started: available RAM 10.2 GiB, commit headroom 3.0 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+'BoydClean.BelowCert29c.row09_circles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row09_circles._native.native_decide.ax_1_1]
+Lean peak sampled working set 1998 MiB
+Lean peak sampled private commit 4831 MiB
+Lean compiler elapsed 24.42 s
+Native audit PASS BC29cR09Circles sha256=b7eb31bea78845ce82bf12c307dd8f761b78753c37a5cf92bd1ea0f45f51b995
+BC29cR09Circles: exit 0, elapsed 48.84 s
+BC29cR09Circles: staged in 48.95 s
+BC29cR09Circles: passed
+Guarded check of BC29cR09Scalar
+'BoydClean.BelowCert29c.row09_scalar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row09_scalar._native.native_decide.ax_1_1]
+Lean peak sampled working set 1996 MiB
+Lean peak sampled private commit 4821 MiB
+Lean compiler elapsed 12.00 s
+Native audit PASS BC29cR09Scalar sha256=21ca973ff909dffe156558c1b2408f4b4eb07c8b36899836823b38181d89d496
+BC29cR09Scalar: exit 0, elapsed 24.28 s
+BC29cR09Scalar: staged in 24.39 s
+BC29cR09Scalar: passed
+Guarded check of BC29cR10Circles
+Lean not started: available RAM 10.5 GiB, commit headroom 2.7 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+'BoydClean.BelowCert29c.row09_inward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row09_inward._native.native_decide.ax_1_1]
+Lean peak sampled working set 1996 MiB
+Lean peak sampled private commit 4821 MiB
+Lean compiler elapsed 33.20 s
+Native audit PASS BC29cR09Inward sha256=ce008217f5e766b7d828b993995b437c6835c4659f5d8f94e4dfdb2a4d3454f0
+BC29cR09Inward: exit 0, elapsed 56.41 s
+BC29cR09Inward: staged in 56.52 s
+BC29cR09Inward: passed
+Guarded check of BC29cR10Inward
+'BoydClean.BelowCert29c.row10_inward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row10_inward._native.native_decide.ax_1_1]
+Lean peak sampled working set 2006 MiB
+Lean peak sampled private commit 4829 MiB
+Lean compiler elapsed 40.41 s
+Native audit PASS BC29cR10Inward sha256=296bec39336866989b6d05bf9dfb7d1d6ac38c4eddd5d0988c723a7ae5efb432
+BC29cR10Inward: exit 0, elapsed 40.51 s
+BC29cR10Inward: staged in 40.62 s
+BC29cR10Inward: passed
+Guarded check of BC29cR10Scalar
+Lean not started: available RAM 10.4 GiB, commit headroom 2.8 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 9.5 GiB, commit headroom 2.6 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+'BoydClean.BelowCert29c.row10_scalar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row10_scalar._native.native_decide.ax_1_1]
+Lean peak sampled working set 1996 MiB
+Lean peak sampled private commit 4821 MiB
+Lean compiler elapsed 12.20 s
+Native audit PASS BC29cR10Scalar sha256=05ac6f97a626994ac991d6fc73cac2ffe6715244124cc3d7473474acc671e2ae
+BC29cR10Scalar: exit 0, elapsed 32.38 s
+BC29cR10Scalar: staged in 32.48 s
+BC29cR10Scalar: passed
+Guarded check of BC29cR11Circles
+'BoydClean.BelowCert29c.row11_circles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row11_circles._native.native_decide.ax_1_1]
+Lean peak sampled working set 1999 MiB
+Lean peak sampled private commit 4830 MiB
+Lean compiler elapsed 24.33 s
+Native audit PASS BC29cR11Circles sha256=fdd0b405c0f8e25935a9b49db7138d85a3137e927a87e4b01a600dffc9109b24
+BC29cR11Circles: exit 0, elapsed 31.52 s
+BC29cR11Circles: staged in 31.62 s
+BC29cR11Circles: passed
+Guarded check of BC29cR11Inward
+'BoydClean.BelowCert29c.row06_inward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row06_inward._native.native_decide.ax_1_1]
+Lean peak sampled working set 1995 MiB
+Lean peak sampled private commit 4820 MiB
+Lean compiler elapsed 342.12 s
+Native audit PASS BC29cR06Inward sha256=faef137592d7e18653de5e661f1486df7855ab3cbf7fff9443f96252be24baa9
+BC29cR06Inward: exit 0, elapsed 1395.55 s
+BC29cR06Inward: staged in 1395.75 s
+BC29cR06Inward: passed
+Guarded check of BC29cR11Scalar
+'BoydClean.BelowCert29c.row10_circles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row10_circles._native.native_decide.ax_1_1]
+Lean peak sampled working set 1998 MiB
+Lean peak sampled private commit 4831 MiB
+Lean compiler elapsed 24.42 s
+Native audit PASS BC29cR10Circles sha256=9195c4b7e6bc1a94bb8e2cc9f95b0349280cf5e6e042864c5835bb97d2d49039
+BC29cR10Circles: exit 0, elapsed 131.17 s
+BC29cR10Circles: staged in 131.26 s
+BC29cR10Circles: passed
+Guarded check of BC29cR12Circles
+'BoydClean.BelowCert29c.row11_scalar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row11_scalar._native.native_decide.ax_1_1]
+Lean peak sampled working set 1996 MiB
+Lean peak sampled private commit 4821 MiB
+Lean compiler elapsed 13.39 s
+Native audit PASS BC29cR11Scalar sha256=1b0c6e110b2bba13f97c9253f336894998e151634832e1ce4b6fa9b580ce1721
+BC29cR11Scalar: exit 0, elapsed 18.56 s
+BC29cR11Scalar: staged in 18.69 s
+BC29cR11Scalar: passed
+Guarded check of BC29cR12Inward
+'BoydClean.BelowCert29c.row11_inward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row11_inward._native.native_decide.ax_1_1]
+Lean peak sampled working set 1996 MiB
+Lean peak sampled private commit 4821 MiB
+Lean compiler elapsed 33.50 s
+Native audit PASS BC29cR11Inward sha256=99ea7e8fe0097936bf683a23b212bac002fc47abab7879cf42d78a42cb8a0da3
+BC29cR11Inward: exit 0, elapsed 33.59 s
+BC29cR11Inward: staged in 33.70 s
+BC29cR11Inward: passed
+Guarded check of BC29cR12Scalar
+'BoydClean.BelowCert29c.row12_scalar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row12_scalar._native.native_decide.ax_1_1]
+Lean peak sampled working set 1996 MiB
+Lean peak sampled private commit 4820 MiB
+Lean compiler elapsed 13.00 s
+Native audit PASS BC29cR12Scalar sha256=a9939bc6c7306e35dfc3aa13de3781a666da667f3d6f9a56494b6b8e62d92830
+BC29cR12Scalar: exit 0, elapsed 16.14 s
+BC29cR12Scalar: staged in 16.26 s
+BC29cR12Scalar: passed
+Guarded check of BC29cR13Circles
+'BoydClean.BelowCert29c.row12_circles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row12_circles._native.native_decide.ax_1_1]
+Lean peak sampled working set 1998 MiB
+Lean peak sampled private commit 4832 MiB
+Lean compiler elapsed 23.69 s
+Native audit PASS BC29cR12Circles sha256=9e8ea35f6ec9c8da608ac1d893164423dfef0508a04bc2dde4d0f1415041a155
+BC29cR12Circles: exit 0, elapsed 38.02 s
+BC29cR12Circles: staged in 38.14 s
+BC29cR12Circles: passed
+Guarded check of BC29cR13Inward
+'BoydClean.BelowCert29c.row13_circles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row13_circles._native.native_decide.ax_1_1]
+Lean peak sampled working set 1998 MiB
+Lean peak sampled private commit 4831 MiB
+Lean compiler elapsed 21.41 s
+Native audit PASS BC29cR13Circles sha256=7e716a9818c82959ed88c7e5465fb8572c6989bba9c717bc27c79ce1d4b91da8
+BC29cR13Circles: exit 0, elapsed 24.56 s
+BC29cR13Circles: staged in 24.69 s
+BC29cR13Circles: passed
+Guarded check of BC29cR13Scalar
+'BoydClean.BelowCert29c.row13_inward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row13_inward._native.native_decide.ax_1_1]
+Lean peak sampled working set 1996 MiB
+Lean peak sampled private commit 4821 MiB
+Lean compiler elapsed 31.44 s
+Native audit PASS BC29cR13Inward sha256=06efd522c1b685231270baf28c9f2fab097781ad5ac798ff44f8aaef282afe8e
+BC29cR13Inward: exit 0, elapsed 39.66 s
+BC29cR13Inward: staged in 39.80 s
+BC29cR13Inward: passed
+BC29cR14Circles: passed
+Guarded check of BC29cR14Inward
+Lean not started: available RAM 10.3 GiB, commit headroom 2.9 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 10.2 GiB, commit headroom 2.2 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+'BoydClean.BelowCert29c.row12_inward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row12_inward._native.native_decide.ax_1_1]
+Lean peak sampled working set 1996 MiB
+Lean peak sampled private commit 4821 MiB
+Lean compiler elapsed 83.27 s
+Native audit PASS BC29cR12Inward sha256=2efd549de248e0a1b5b03b04e3dd6e20bd0af99576bba853b1f922d891a7ac33
+BC29cR12Inward: exit 0, elapsed 92.51 s
+BC29cR12Inward: staged in 92.62 s
+BC29cR12Inward: passed
+Guarded check of BC29cR14Scalar
+Lean not started: available RAM 10.2 GiB, commit headroom 1.7 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+'BoydClean.BelowCert29c.row13_scalar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row13_scalar._native.native_decide.ax_1_1]
+Lean peak sampled working set 1996 MiB
+Lean peak sampled private commit 4821 MiB
+Lean compiler elapsed 13.08 s
+Native audit PASS BC29cR13Scalar sha256=62e11e878adb018767f0225b8b2d78a99842412a10324a3eec53126222415e99
+BC29cR13Scalar: exit 0, elapsed 56.56 s
+BC29cR13Scalar: staged in 56.69 s
+BC29cR13Scalar: passed
+Guarded check of BC29cR15Circles
+'BoydClean.BelowCert29c.row15_circles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row15_circles._native.native_decide.ax_1_1]
+Lean peak sampled working set 1998 MiB
+Lean peak sampled private commit 4831 MiB
+Lean compiler elapsed 23.17 s
+Native audit PASS BC29cR15Circles sha256=c0b5f143149db9d478ffd589f90d920f1c48e6e5259532d11b9472486026ed77
+BC29cR15Circles: exit 0, elapsed 23.28 s
+BC29cR15Circles: staged in 23.41 s
+BC29cR15Circles: passed
+Guarded check of BC29cR15Inward
+'BoydClean.BelowCert29c.row14_scalar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row14_scalar._native.native_decide.ax_1_1]
+Lean peak sampled working set 1996 MiB
+Lean peak sampled private commit 4821 MiB
+Lean compiler elapsed 12.42 s
+Native audit PASS BC29cR14Scalar sha256=5fec4991442be506975d51d572c6b7502460ef7aeaccad75667bd75a4c8ccf66
+BC29cR14Scalar: exit 0, elapsed 64.86 s
+BC29cR14Scalar: staged in 64.97 s
+BC29cR14Scalar: passed
+Guarded check of BC29cR15Scalar
+'BoydClean.BelowCert29c.row14_inward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row14_inward._native.native_decide.ax_1_1]
+Lean peak sampled working set 1996 MiB
+Lean peak sampled private commit 4821 MiB
+Lean compiler elapsed 69.28 s
+Native audit PASS BC29cR14Inward sha256=4a80959f9075515e211b6d33aadab15abc5c17c2aee89234301caa6d956a9b9a
+BC29cR14Inward: exit 0, elapsed 105.48 s
+BC29cR14Inward: staged in 105.61 s
+BC29cR14Inward: passed
+Guarded check of BC29cR16Circles
+Lean not started: available RAM 9.8 GiB, commit headroom 2.5 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 9.7 GiB, commit headroom 2.1 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+'BoydClean.BelowCert29c.row15_inward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row15_inward._native.native_decide.ax_1_1]
+Lean peak sampled working set 1996 MiB
+Lean peak sampled private commit 4821 MiB
+Lean compiler elapsed 76.58 s
+Native audit PASS BC29cR15Inward sha256=4691ff661186c3c4783764addcd894157fa2ce1c7354df5f23eb4a9908742dbb
+BC29cR15Inward: exit 0, elapsed 76.67 s
+BC29cR15Inward: staged in 76.80 s
+BC29cR15Inward: passed
+Guarded check of BC29cR16Inward
+'BoydClean.BelowCert29c.row15_scalar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row15_scalar._native.native_decide.ax_1_1]
+Lean peak sampled working set 1996 MiB
+Lean peak sampled private commit 4821 MiB
+Lean compiler elapsed 12.61 s
+Native audit PASS BC29cR15Scalar sha256=fef9575474485ed9b4d088048fb2ac4c09e8934d66b1519d0c3953b234d967f3
+BC29cR15Scalar: exit 0, elapsed 79.20 s
+BC29cR15Scalar: staged in 79.33 s
+BC29cR15Scalar: passed
+Guarded check of BC29cR16Scalar
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29c\generated\BC29cR16Circles.lean:5:36: error(lean.unknownIdentifier): Unknown constant `row29_16`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29c\generated\BC29cR16Circles.lean:5:46: error(lean.unknownIdentifier): Unknown identifier `row29_16Harmonics`
+'BoydClean.BelowCert29c.row16_circles' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Lean peak sampled working set 1991 MiB
+Lean peak sampled private commit 4820 MiB
+Lean compiler elapsed 10.70 s
+BC29cR16Circles: exit 1, elapsed 70.19 s
+BC29cR16Circles: failed (1)
+Guarded check of BC29cR17Circles
+'BoydClean.BelowCert29c.row16_scalar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row16_scalar._native.native_decide.ax_1_1]
+Lean peak sampled working set 1997 MiB
+Lean peak sampled private commit 4821 MiB
+Lean compiler elapsed 12.41 s
+Native audit PASS BC29cR16Scalar sha256=d09f351acae459e731c8b473e92f1f849b0f2d4dd4cf1123705b6396a68abd83
+BC29cR16Scalar: exit 0, elapsed 30.77 s
+BC29cR16Scalar: staged in 30.88 s
+BC29cR16Scalar: passed
+Guarded check of BC29cR17Inward
+Lean not started: available RAM 9.3 GiB, commit headroom 3.0 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 9.1 GiB, commit headroom 1.6 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29c\generated\BC29cR17Circles.lean:5:36: error(lean.unknownIdentifier): Unknown constant `row29_17`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29c\generated\BC29cR17Circles.lean:5:46: error(lean.unknownIdentifier): Unknown identifier `row29_17Harmonics`
+'BoydClean.BelowCert29c.row17_circles' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Lean peak sampled working set 1992 MiB
+Lean peak sampled private commit 4821 MiB
+Lean compiler elapsed 10.86 s
+BC29cR17Circles: exit 1, elapsed 55.34 s
+BC29cR17Circles: failed (1)
+Guarded check of BC29cR17Scalar
+'BoydClean.BelowCert29c.row17_scalar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row17_scalar._native.native_decide.ax_1_1]
+Lean peak sampled working set 1996 MiB
+Lean peak sampled private commit 4821 MiB
+Lean compiler elapsed 13.02 s
+Native audit PASS BC29cR17Scalar sha256=009b258307b559da54ac3f26866a2ea9bf46f484c42ff8f04a7a21e3775b87de
+BC29cR17Scalar: exit 0, elapsed 50.59 s
+BC29cR17Scalar: staged in 50.72 s
+BC29cR17Scalar: passed
+Guarded check of BC29cR18Circles
+'BoydClean.BelowCert29c.row16_inward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row16_inward._native.native_decide.ax_1_1]
+Lean peak sampled working set 1996 MiB
+Lean peak sampled private commit 4821 MiB
+Lean compiler elapsed 182.95 s
+Native audit PASS BC29cR16Inward sha256=e90f0b59e51de1f097e8b551537478ec98cf654e1776b189e7a1dd9ee19ccffa
+BC29cR16Inward: exit 0, elapsed 183.06 s
+BC29cR16Inward: staged in 183.17 s
+BC29cR16Inward: passed
+Guarded check of BC29cR18Inward
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29c\generated\BC29cR18Circles.lean:5:36: error(lean.unknownIdentifier): Unknown constant `row29_18`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29c\generated\BC29cR18Circles.lean:5:46: error(lean.unknownIdentifier): Unknown identifier `row29_18Harmonics`
+'BoydClean.BelowCert29c.row18_circles' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Lean peak sampled working set 1985 MiB
+Lean peak sampled private commit 4818 MiB
+Lean compiler elapsed 10.94 s
+BC29cR18Circles: exit 1, elapsed 46.53 s
+BC29cR18Circles: failed (1)
+Guarded check of BC29cR18Scalar
+'BoydClean.BelowCert29c.row18_inward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row18_inward._native.native_decide.ax_1_1]
+Lean peak sampled working set 2006 MiB
+Lean peak sampled private commit 4829 MiB
+Lean compiler elapsed 32.22 s
+Native audit PASS BC29cR18Inward sha256=a4b1c378b93226994b4cdcb46b2754e880c3acb131b4ff8518fed30f8270e058
+BC29cR18Inward: exit 0, elapsed 44.48 s
+BC29cR18Inward: staged in 44.61 s
+BC29cR18Inward: passed
+Guarded check of BC29cR19Circles
+'BoydClean.BelowCert29c.row18_scalar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row18_scalar._native.native_decide.ax_1_1]
+Lean peak sampled working set 1997 MiB
+Lean peak sampled private commit 4821 MiB
+Lean compiler elapsed 14.44 s
+Native audit PASS BC29cR18Scalar sha256=e3c6ede9e221d3e29ea376b9449aeede7d1ffb7d7e8d13cdde6ae1a7c38ab5d5
+BC29cR18Scalar: exit 0, elapsed 41.91 s
+BC29cR18Scalar: staged in 42.03 s
+BC29cR18Scalar: passed
+Guarded check of BC29cR19Inward
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29c\generated\BC29cR19Circles.lean:5:36: error(lean.unknownIdentifier): Unknown constant `row29_19`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29c\generated\BC29cR19Circles.lean:5:46: error(lean.unknownIdentifier): Unknown identifier `row29_19Harmonics`
+'BoydClean.BelowCert29c.row19_circles' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Lean peak sampled working set 1985 MiB
+Lean peak sampled private commit 4817 MiB
+Lean compiler elapsed 10.81 s
+BC29cR19Circles: exit 1, elapsed 26.11 s
+BC29cR19Circles: failed (1)
+Guarded check of BC29cR19Scalar
+'BoydClean.BelowCert29c.row19_inward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row19_inward._native.native_decide.ax_1_1]
+Lean peak sampled working set 1996 MiB
+Lean peak sampled private commit 4821 MiB
+Lean compiler elapsed 37.83 s
+Native audit PASS BC29cR19Inward sha256=e5db536164c05ecbd2c4793f66312550a4884a3479becfca9658df8c82fa95c5
+BC29cR19Inward: exit 0, elapsed 54.19 s
+BC29cR19Inward: staged in 54.30 s
+BC29cR19Inward: passed
+Guarded check of BC29cR20Circles
+'BoydClean.BelowCert29c.row19_scalar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row19_scalar._native.native_decide.ax_1_1]
+Lean peak sampled working set 1996 MiB
+Lean peak sampled private commit 4820 MiB
+Lean compiler elapsed 15.16 s
+Native audit PASS BC29cR19Scalar sha256=d6278c20b5c66dfd938f681580d6d36441aeed90028a8c9e7b3bbde21bc44e02
+BC29cR19Scalar: exit 0, elapsed 52.74 s
+BC29cR19Scalar: staged in 52.88 s
+BC29cR19Scalar: passed
+Guarded check of BC29cR20Inward
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29c\generated\BC29cR20Circles.lean:5:36: error(lean.unknownIdentifier): Unknown constant `row29_20`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29c\generated\BC29cR20Circles.lean:5:46: error(lean.unknownIdentifier): Unknown identifier `row29_20Harmonics`
+'BoydClean.BelowCert29c.row20_circles' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Lean peak sampled working set 1990 MiB
+Lean peak sampled private commit 4820 MiB
+Lean compiler elapsed 11.12 s
+BC29cR20Circles: exit 1, elapsed 34.53 s
+BC29cR20Circles: failed (1)
+Guarded check of BC29cR20Scalar
+'BoydClean.BelowCert29c.row20_scalar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row20_scalar._native.native_decide.ax_1_1]
+Lean peak sampled working set 1997 MiB
+Lean peak sampled private commit 4821 MiB
+Lean compiler elapsed 12.84 s
+Native audit PASS BC29cR20Scalar sha256=c7011a00c583dcff92f4aff38354d6706ca78a4b219dee7ae32c981568a10efb
+BC29cR20Scalar: exit 0, elapsed 42.36 s
+BC29cR20Scalar: staged in 42.48 s
+BC29cR20Scalar: passed
+Guarded check of BC29cR21Circles
+'BoydClean.BelowCert29c.row17_inward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row17_inward._native.native_decide.ax_1_1]
+Lean peak sampled working set 1996 MiB
+Lean peak sampled private commit 4821 MiB
+Lean compiler elapsed 290.89 s
+Native audit PASS BC29cR17Inward sha256=8c346b4e6708b12329b96ef400199064c38b613dbf7183a5f003bcc8b1893060
+BC29cR17Inward: exit 0, elapsed 327.28 s
+BC29cR17Inward: staged in 327.41 s
+BC29cR17Inward: passed
+Guarded check of BC29cR21Inward
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29c\generated\BC29cR21Circles.lean:5:36: error(lean.unknownIdentifier): Unknown constant `row29_21`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29c\generated\BC29cR21Circles.lean:5:46: error(lean.unknownIdentifier): Unknown identifier `row29_21Harmonics`
+'BoydClean.BelowCert29c.row21_circles' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Lean peak sampled working set 1985 MiB
+Lean peak sampled private commit 4818 MiB
+Lean compiler elapsed 10.74 s
+BC29cR21Circles: exit 1, elapsed 31.11 s
+BC29cR21Circles: failed (1)
+Guarded check of BC29cR21Scalar
+'BoydClean.BelowCert29c.row21_scalar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row21_scalar._native.native_decide.ax_1_1]
+Lean peak sampled working set 1996 MiB
+Lean peak sampled private commit 4821 MiB
+Lean compiler elapsed 12.47 s
+Native audit PASS BC29cR21Scalar sha256=83ca714d6265fc247900dee2f8aa389425ac270c7188d78f4b7896e5be0b50aa
+BC29cR21Scalar: exit 0, elapsed 26.80 s
+BC29cR21Scalar: staged in 26.91 s
+BC29cR21Scalar: passed
+Guarded check of BC29cR22Circles
+'BoydClean.BelowCert29c.row21_inward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row21_inward._native.native_decide.ax_1_1]
+Lean peak sampled working set 1996 MiB
+Lean peak sampled private commit 4821 MiB
+Lean compiler elapsed 28.74 s
+Native audit PASS BC29cR21Inward sha256=b8845d700bf014eebe706ecf50fbd6dbaf62da6a9bb3f4a55f14ec414c1b9410
+BC29cR21Inward: exit 0, elapsed 40.98 s
+BC29cR21Inward: staged in 41.11 s
+BC29cR21Inward: passed
+Guarded check of BC29cR22Inward
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29c\generated\BC29cR22Circles.lean:5:36: error(lean.unknownIdentifier): Unknown constant `row29_22`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29c\generated\BC29cR22Circles.lean:5:46: error(lean.unknownIdentifier): Unknown identifier `row29_22Harmonics`
+'BoydClean.BelowCert29c.row22_circles' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Lean peak sampled working set 1985 MiB
+Lean peak sampled private commit 4818 MiB
+Lean compiler elapsed 10.95 s
+BC29cR22Circles: exit 1, elapsed 27.27 s
+BC29cR22Circles: failed (1)
+Guarded check of BC29cR22Scalar
+Lean not started: available RAM 9.5 GiB, commit headroom 3.0 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+'BoydClean.BelowCert29c.row22_inward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row22_inward._native.native_decide.ax_1_1]
+Lean peak sampled working set 1997 MiB
+Lean peak sampled private commit 4821 MiB
+Lean compiler elapsed 46.38 s
+Native audit PASS BC29cR22Inward sha256=88fb9d3306fe4e8d1f4cce82ea0755c2d0ed847fecce5d55444c81a814e52d3c
+BC29cR22Inward: exit 0, elapsed 70.84 s
+BC29cR22Inward: staged in 70.95 s
+BC29cR22Inward: passed
+Guarded check of BC29cR23Circles
+'BoydClean.BelowCert29c.row22_scalar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row22_scalar._native.native_decide.ax_1_1]
+Lean peak sampled working set 1998 MiB
+Lean peak sampled private commit 4820 MiB
+Lean compiler elapsed 14.36 s
+Native audit PASS BC29cR22Scalar sha256=89107857a75c67685829ca9656e1c81c71e39b9eee08d52eed1ba7439d9252a7
+BC29cR22Scalar: exit 0, elapsed 54.81 s
+BC29cR22Scalar: staged in 54.94 s
+BC29cR22Scalar: passed
+Guarded check of BC29cR23Inward
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29c\generated\BC29cR23Circles.lean:5:36: error(lean.unknownIdentifier): Unknown constant `row29_23`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29c\generated\BC29cR23Circles.lean:5:46: error(lean.unknownIdentifier): Unknown identifier `row29_23Harmonics`
+'BoydClean.BelowCert29c.row23_circles' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Lean peak sampled working set 1986 MiB
+Lean peak sampled private commit 4819 MiB
+Lean compiler elapsed 10.92 s
+BC29cR23Circles: exit 1, elapsed 26.25 s
+BC29cR23Circles: failed (1)
+Guarded check of BC29cR23Scalar
+'BoydClean.BelowCert29c.row20_inward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row20_inward._native.native_decide.ax_1_1]
+Lean peak sampled working set 1996 MiB
+Lean peak sampled private commit 4822 MiB
+Lean compiler elapsed 215.31 s
+Native audit PASS BC29cR20Inward sha256=3346a672185667d03b5a8a2ff049460aa9fa101cc2d8e5bd8701f6c0b8be9a5c
+BC29cR20Inward: exit 0, elapsed 238.75 s
+BC29cR20Inward: staged in 238.88 s
+BC29cR20Inward: passed
+Guarded check of BC29cR24Circles
+'BoydClean.BelowCert29c.row23_inward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row23_inward._native.native_decide.ax_1_1]
+Lean peak sampled working set 1997 MiB
+Lean peak sampled private commit 4821 MiB
+Lean compiler elapsed 46.09 s
+Native audit PASS BC29cR23Inward sha256=53e981830345c9d7c789d6362af99d9987b06eab4fba1a0bd072aab9673ad660
+BC29cR23Inward: exit 0, elapsed 54.30 s
+BC29cR23Inward: staged in 54.41 s
+BC29cR23Inward: passed
+Guarded check of BC29cR24Inward
+'BoydClean.BelowCert29c.row23_scalar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row23_scalar._native.native_decide.ax_1_1]
+Lean peak sampled working set 1996 MiB
+Lean peak sampled private commit 4821 MiB
+Lean compiler elapsed 22.70 s
+Native audit PASS BC29cR23Scalar sha256=a904e9ecf1874d60d9e3e37b2abb36f3fd6bdce35b7d34b735e0169f4824e1b0
+BC29cR23Scalar: exit 0, elapsed 42.06 s
+BC29cR23Scalar: staged in 42.17 s
+BC29cR23Scalar: passed
+Guarded check of BC29cR24Scalar
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29c\generated\BC29cR24Circles.lean:5:36: error(lean.unknownIdentifier): Unknown constant `row29_24`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29c\generated\BC29cR24Circles.lean:5:46: error(lean.unknownIdentifier): Unknown identifier `row29_24Harmonics`
+'BoydClean.BelowCert29c.row24_circles' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Lean peak sampled working set 1988 MiB
+Lean peak sampled private commit 4818 MiB
+Lean compiler elapsed 10.78 s
+BC29cR24Circles: exit 1, elapsed 28.11 s
+BC29cR24Circles: failed (1)
+Guarded check of BC29cR25Circles
+'BoydClean.BelowCert29c.row24_scalar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row24_scalar._native.native_decide.ax_1_1]
+Lean peak sampled working set 1995 MiB
+Lean peak sampled private commit 4820 MiB
+Lean compiler elapsed 13.20 s
+Native audit PASS BC29cR24Scalar sha256=55b742f6e37ad389622842b71d1cdf418eed671c75e7f8dda6047b00d68b0ae8
+BC29cR24Scalar: exit 0, elapsed 21.41 s
+BC29cR24Scalar: staged in 21.55 s
+BC29cR24Scalar: passed
+Guarded check of BC29cR25Inward
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29c\generated\BC29cR25Circles.lean:5:36: error(lean.unknownIdentifier): Unknown constant `row29_25`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29c\generated\BC29cR25Circles.lean:5:46: error(lean.unknownIdentifier): Unknown identifier `row29_25Harmonics`
+'BoydClean.BelowCert29c.row25_circles' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Lean peak sampled working set 1985 MiB
+Lean peak sampled private commit 4818 MiB
+Lean compiler elapsed 10.62 s
+BC29cR25Circles: exit 1, elapsed 23.91 s
+BC29cR25Circles: failed (1)
+Guarded check of BC29cR25Scalar
+'BoydClean.BelowCert29c.row24_inward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row24_inward._native.native_decide.ax_1_1]
+Lean peak sampled working set 1996 MiB
+Lean peak sampled private commit 4821 MiB
+Lean compiler elapsed 42.64 s
+Native audit PASS BC29cR24Inward sha256=ef9c16e8ee17bfcb11811fa89ba3b516f54326e21e7b0a407daad3e669fce32b
+BC29cR24Inward: exit 0, elapsed 53.89 s
+BC29cR24Inward: staged in 54.00 s
+BC29cR24Inward: passed
+Guarded check of BC29cR26Circles
+'BoydClean.BelowCert29c.row25_scalar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row25_scalar._native.native_decide.ax_1_1]
+Lean peak sampled working set 1997 MiB
+Lean peak sampled private commit 4821 MiB
+Lean compiler elapsed 12.64 s
+Native audit PASS BC29cR25Scalar sha256=139c1a15b7bb0666c1294ce7a225deca46f99ef9329f1789c85ad5109f9777e8
+BC29cR25Scalar: exit 0, elapsed 20.84 s
+BC29cR25Scalar: staged in 20.95 s
+BC29cR25Scalar: passed
+Guarded check of BC29cR26Inward
+'BoydClean.BelowCert29c.row26_circles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row26_circles._native.native_decide.ax_1_1]
+Lean peak sampled working set 2009 MiB
+Lean peak sampled private commit 4839 MiB
+Lean compiler elapsed 20.11 s
+Native audit PASS BC29cR26Circles sha256=92708c844ca2e7b421becac6018fec4fec85fbe99372ca3399dfe33c3b3a6b01
+BC29cR26Circles: exit 0, elapsed 34.42 s
+BC29cR26Circles: staged in 34.53 s
+BC29cR26Circles: passed
+Guarded check of BC29cR26Scalar
+Lean not started: available RAM 9.2 GiB, commit headroom 3.0 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+'BoydClean.BelowCert29c.row26_inward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row26_inward._native.native_decide.ax_1_1]
+Lean peak sampled working set 1995 MiB
+Lean peak sampled private commit 4821 MiB
+Lean compiler elapsed 41.89 s
+Native audit PASS BC29cR26Inward sha256=c8f64ee937e1f8ace9e33fdc9da3c3c767279af48f52b941d0c1a694acdeecda
+BC29cR26Inward: exit 0, elapsed 57.20 s
+BC29cR26Inward: staged in 57.33 s
+BC29cR26Inward: passed
+Guarded check of BC29cR27Circles
+'BoydClean.BelowCert29c.row25_inward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row25_inward._native.native_decide.ax_1_1]
+Lean peak sampled working set 1996 MiB
+Lean peak sampled private commit 4821 MiB
+Lean compiler elapsed 85.39 s
+Native audit PASS BC29cR25Inward sha256=49e09821027aaf83aa572e27d6aca77df08682ed358dfe9cb1e83c48787b04ad
+BC29cR25Inward: exit 0, elapsed 99.69 s
+BC29cR25Inward: staged in 99.80 s
+BC29cR25Inward: passed
+Guarded check of BC29cR27Inward
+'BoydClean.BelowCert29c.row27_circles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row27_circles._native.native_decide.ax_1_1]
+Lean peak sampled working set 2000 MiB
+Lean peak sampled private commit 4830 MiB
+Lean compiler elapsed 20.91 s
+Native audit PASS BC29cR27Circles sha256=87f55e8f505ec75f7c449b08e5bcf8b33a4ae4db052e49caba2ab9fe5c5c9110
+BC29cR27Circles: exit 0, elapsed 21.02 s
+BC29cR27Circles: staged in 21.12 s
+BC29cR27Circles: passed
+Guarded check of BC29cR27Scalar
+'BoydClean.BelowCert29c.row27_scalar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row27_scalar._native.native_decide.ax_1_1]
+Lean peak sampled working set 2006 MiB
+Lean peak sampled private commit 4829 MiB
+Lean compiler elapsed 15.14 s
+Native audit PASS BC29cR27Scalar sha256=3d38733eee2e9cd8e6041fad2341973c8c6940568109e97e504279f7e3cd246a
+BC29cR27Scalar: exit 0, elapsed 19.33 s
+BC29cR27Scalar: staged in 19.44 s
+BC29cR27Scalar: passed
+Guarded check of BC29cR28Circles
+'BoydClean.BelowCert29c.row27_inward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row27_inward._native.native_decide.ax_1_1]
+Lean peak sampled working set 1996 MiB
+Lean peak sampled private commit 4821 MiB
+Lean compiler elapsed 38.06 s
+Native audit PASS BC29cR27Inward sha256=f748767e5b7df7f56a378336e667ecf12701c60ea9b7054252058af96d7245c3
+BC29cR27Inward: exit 0, elapsed 38.17 s
+BC29cR27Inward: staged in 38.27 s
+BC29cR27Inward: passed
+Guarded check of BC29cR28Inward
+'BoydClean.BelowCert29c.row26_scalar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row26_scalar._native.native_decide.ax_1_1]
+Lean peak sampled working set 1997 MiB
+Lean peak sampled private commit 4820 MiB
+Lean compiler elapsed 15.80 s
+Native audit PASS BC29cR26Scalar sha256=5283b75b3fe0b5389adf3b3fe0ae6f7cfe2f89f39592624a0264549b9b89fbb4
+BC29cR26Scalar: exit 0, elapsed 81.41 s
+BC29cR26Scalar: staged in 81.53 s
+BC29cR26Scalar: passed
+Guarded check of BC29cR28Scalar
+'BoydClean.BelowCert29c.row28_circles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row28_circles._native.native_decide.ax_1_1]
+Lean peak sampled working set 1999 MiB
+Lean peak sampled private commit 4831 MiB
+Lean compiler elapsed 18.41 s
+Native audit PASS BC29cR28Circles sha256=9c3f4821153b12733bddc4a7cccfb4ddeabb400c8c636a2485780afd7c0bf8e8
+BC29cR28Circles: exit 0, elapsed 30.70 s
+BC29cR28Circles: staged in 30.81 s
+BC29cR28Circles: passed
+Guarded check of BC29cR29Circles
+Lean not started: available RAM 9.1 GiB, commit headroom 3.0 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+'BoydClean.BelowCert29c.row28_scalar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row28_scalar._native.native_decide.ax_1_1]
+Lean peak sampled working set 1996 MiB
+Lean peak sampled private commit 4821 MiB
+Lean compiler elapsed 13.44 s
+Native audit PASS BC29cR28Scalar sha256=98fab8d15f7b3e58e0bac3d712be6fa6aabfe97003b759c58d0cd24567910688
+BC29cR28Scalar: exit 0, elapsed 28.75 s
+BC29cR28Scalar: staged in 28.88 s
+BC29cR28Scalar: passed
+Guarded check of BC29cR29Inward
+'BoydClean.BelowCert29c.row28_inward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row28_inward._native.native_decide.ax_1_1]
+Lean peak sampled working set 1996 MiB
+Lean peak sampled private commit 4821 MiB
+Lean compiler elapsed 43.95 s
+Native audit PASS BC29cR28Inward sha256=bac89340a076a2c7203ab9be2158763bdeb524d4c7a512b004aa572dffb820e1
+BC29cR28Inward: exit 0, elapsed 55.20 s
+BC29cR28Inward: staged in 55.31 s
+BC29cR28Inward: passed
+Guarded check of BC29cR29Scalar
+'BoydClean.BelowCert29c.row29_inward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row29_inward._native.native_decide.ax_1_1]
+Lean peak sampled working set 1996 MiB
+Lean peak sampled private commit 4821 MiB
+Lean compiler elapsed 33.70 s
+Native audit PASS BC29cR29Inward sha256=4d88cbdccd39dd3dff6899193223f4712838e19a91eaef848184c8f3fc1ae567
+BC29cR29Inward: exit 0, elapsed 33.81 s
+BC29cR29Inward: staged in 33.92 s
+BC29cR29Inward: passed
+'BoydClean.BelowCert29c.row29_circles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row29_circles._native.native_decide.ax_1_1]
+Lean peak sampled working set 1999 MiB
+Lean peak sampled private commit 4830 MiB
+Lean compiler elapsed 18.47 s
+Native audit PASS BC29cR29Circles sha256=c1b17c6b524aec940529bb656a76d43fc83aa50ad3ac92babbed311f35557400
+BC29cR29Circles: exit 0, elapsed 53.86 s
+BC29cR29Circles: staged in 53.98 s
+BC29cR29Circles: passed
+'BoydClean.BelowCert29c.row29_scalar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row29_scalar._native.native_decide.ax_1_1]
+Lean peak sampled working set 1996 MiB
+Lean peak sampled private commit 4821 MiB
+Lean compiler elapsed 12.59 s
+Native audit PASS BC29cR29Scalar sha256=ba4a259361d509280d0bae1a5a8ce97d45d8ad3807c737addbacbf975e85c48f
+BC29cR29Scalar: exit 0, elapsed 19.80 s
+BC29cR29Scalar: staged in 19.92 s
+BC29cR29Scalar: passed
+EXIT 1

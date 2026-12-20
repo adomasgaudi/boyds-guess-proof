@@ -41,6 +41,43 @@ def cost(module):
     return 30
 
 
+def row_of(module):
+    m = re.match(r"BelowCert29(?:KR|TKR|R)(\d{2})", module)
+    return int(m[1]) if m else 0
+
+
+def adopt(module):
+    """Wait for a Lean process left running by an earlier batch, then report its result."""
+    import psutil
+    while True:
+        alive = False
+        for p in psutil.process_iter(["name", "cmdline"]):
+            try:
+                if (p.info["name"] or "").lower().startswith("lean") and any(
+                        (a or "").endswith(module + ".lean") for a in p.info["cmdline"] or ()):
+                    alive = True
+            except psutil.Error:
+                pass
+        if not alive:
+            return 0 if current(module) else 1
+        time.sleep(10)
+
+
+def in_flight(nodes):
+    import psutil
+    names = set()
+    for p in psutil.process_iter(["name", "cmdline"]):
+        try:
+            if (p.info["name"] or "").lower().startswith("lean"):
+                for a in p.info["cmdline"] or ():
+                    stem = re.sub(r"\.lean$", "", (a or "").replace("\\", "/").split("/")[-1])
+                    if (a or "").endswith(".lean") and stem in nodes:
+                        names.add(stem)
+        except psutil.Error:
+            pass
+    return names
+
+
 def graph(targets):
     nodes, todo = {}, list(targets)
     while todo:
@@ -61,9 +98,12 @@ def main():
     parser.add_argument("--floor", type=float, default=6.0, help="commit headroom GiB to start")
     parser.add_argument("--stagger", type=float, default=20.0, help="seconds between starts")
     parser.add_argument("--final", action="store_true", help="also stage BelowCertificates29Kernel")
+    parser.add_argument("--target", action="append", default=[], help="extra target module")
+    parser.add_argument("--jobs-file", default="kernel-jobs")
     args = parser.parse_args()
     rows = args.rows or list(range(1, COUNT + 1))
-    targets = [f"BelowCert29R{i:02}" for i in rows]
+    targets = [f"BelowCert29R{i:02}" for i in rows] if not args.target or args.rows else []
+    targets += args.target
     if args.final:
         targets.append("BelowCertificates29Kernel")
     nodes = graph(targets)
@@ -80,15 +120,37 @@ def main():
         return any(d in failed or d in blocked_set for d in nodes[m])
 
     blocked_set = set()
-    with ThreadPoolExecutor(max_workers=args.jobs) as pool:
+    jobs_file = HERE / "logs" / args.jobs_file
+    attempts = {}
+
+    def limit():
+        try:
+            return max(0, min(5, int(jobs_file.read_text().strip())))
+        except (OSError, ValueError):
+            return args.jobs
+
+    # Rows with the least remaining work close first; larger modules first within a row.
+    row_cost = {}
+    for m in pending:
+        row_cost[row_of(m)] = row_cost.get(row_of(m), 0) + cost(m)
+    row_cost[0] = -1
+
+    def priority(m):
+        return (row_cost.get(row_of(m), 0), -cost(m))
+
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        for m in in_flight(nodes) & pending:
+            pending.discard(m)
+            running[pool.submit(adopt, m)] = m
+            report(f"adopted running check {m}")
         while pending or running:
             for m in sorted(pending):
                 if blocked(m):
                     blocked_set.add(m)
                     pending.discard(m)
             ready = sorted((m for m in pending if all(d in done for d in nodes[m])),
-                           key=cost, reverse=True)
-            while ready and len(running) < args.jobs:
+                           key=priority)
+            while ready and len(running) < limit():
                 if time.monotonic() - last_start < args.stagger or headroom() < args.floor * 2**30:
                     break
                 m = ready.pop(0)
@@ -104,6 +166,12 @@ def main():
             for future in finished:
                 m = running.pop(future)
                 code = future.result()
+                # 75: guard deferral; 0xC000013A: console control exit. Neither is a check result.
+                if code in (75, 3221225786) and attempts.get(m, 0) < 3:
+                    attempts[m] = attempts.get(m, 0) + 1
+                    pending.add(m)
+                    report(f"requeued {m} after interrupted run (exit {code})")
+                    continue
                 if code:
                     failed.add(m)
                     report(f"FAILED {m} (exit {code})")

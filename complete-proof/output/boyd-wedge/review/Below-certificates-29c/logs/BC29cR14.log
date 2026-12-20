@@ -1,0 +1,70 @@
+Guarded check of BC29cR14
+'BoydClean.BelowCert29c.row14_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row14_circles._native.native_decide.ax_1_1,
+ BoydClean.BelowCert.arithmetic._native.native_decide.ax_1_1✝]
+Lean peak sampled working set 2000 MiB
+Lean peak sampled private commit 4858 MiB
+Lean compiler elapsed 28.52 s
+Native audit PASS BC29cR14 sha256=a3ac11de805f7f2e0cb98446cae86df6ec3a1a3c3b153f6c8821ca38d67f2655
+BC29cR14: exit 0, elapsed 28.98 s
+BC29cR14: staged in 29.11 s
+Guarded check of BC29cR14Circles
+'BoydClean.BelowCert29c.row14_circles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row14_circles._native.native_decide.ax_1_1]
+Lean peak sampled working set 1999 MiB
+Lean peak sampled private commit 4831 MiB
+Lean compiler elapsed 20.42 s
+Native audit PASS BC29cR14Circles sha256=88499cf80a92beb8bb70bdb6aea56052ea76bf9547540a47cdc5811423c93f12
+BC29cR14Circles: exit 0, elapsed 37.83 s
+BC29cR14Circles: staged in 37.95 s
+Guarded check of BC29cR14
+'BoydClean.BelowCert29c.row14_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row14_circles._native.native_decide.ax_1_1,
+ BoydClean.BelowCert29c.row14_factors._native.native_decide.ax_1_1,
+ BoydClean.BelowCert29c.row14_inward._native.native_decide.ax_1_1,
+ BoydClean.BelowCert29c.row14_scalar._native.native_decide.ax_1_1]
+Lean peak sampled working set 1994 MiB
+Lean peak sampled private commit 4839 MiB
+Lean compiler elapsed 10.39 s
+Native audit PASS BC29cR14 sha256=ea0df33778598b02e0f12ec779a027dd90db9805e92d98b3d88febece6fb819c
+BC29cR14: exit 0, elapsed 24.72 s
+BC29cR14: staged in 24.81 s
+Guarded check of BC29cRow
+Lean compiler elapsed 11.00 s
+BC29cRow: exit 0, elapsed 295.56 s
+BC29cRow: staged in 295.67 s
+Guarded check of BC29cR14
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29c\generated\BC29cR14.lean:2:0: error: (deterministic) timeout at `«synthesize pending MVars»`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+'BoydClean.BelowCert29c.row14_certificate' does not depend on any axioms
+Lean peak sampled working set 2004 MiB
+Lean peak sampled private commit 4844 MiB
+Lean compiler elapsed 87.94 s
+BC29cR14: exit 1, elapsed 200.58 s
+Guarded check of BC29cRow
+Lean compiler elapsed 10.81 s
+BC29cRow: exit 0, elapsed 67.59 s
+BC29cRow: staged in 67.72 s
+Guarded check of BC29cR14
+'BoydClean.BelowCert29c.row14_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row14_certificate._native.native_decide.ax_1_1,
+ BoydClean.BelowCert29c.row14_certificate._native.native_decide.ax_1_2,
+ BoydClean.BelowCert29c.row14_certificate._native.native_decide.ax_1_3,
+ BoydClean.BelowCert29c.row14_certificate._native.native_decide.ax_1_4]
+Lean peak sampled working set 2005 MiB
+Lean peak sampled private commit 4845 MiB
+Lean compiler elapsed 86.84 s
+Native audit PASS BC29cR14 sha256=64a3b7e0254676308bf3699886123a5ec8171d6403943aacf79f81d2bfe18be7
+BC29cR14: exit 0, elapsed 149.77 s
+BC29cR14: staged in 149.89 s

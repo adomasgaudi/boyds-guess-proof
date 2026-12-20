@@ -1,0 +1,31 @@
+Guarded check of BC29cR05Scalar
+Lean not started: available RAM 3.6 GiB, commit headroom 3.3 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 0.2 GiB, commit headroom 1.2 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 0.4 GiB, commit headroom 0.3 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 0.6 GiB, commit headroom 6.1 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 0.6 GiB, commit headroom 4.5 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 1.2 GiB, commit headroom 3.9 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 0.5 GiB, commit headroom 6.0 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 1.2 GiB, commit headroom 5.3 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 1.7 GiB, commit headroom 5.1 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 1.7 GiB, commit headroom 4.2 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 1.2 GiB, commit headroom 3.7 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 0.7 GiB, commit headroom 3.5 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 1.0 GiB, commit headroom 3.0 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 1.0 GiB, commit headroom 2.6 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 1.0 GiB, commit headroom 4.9 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 1.0 GiB, commit headroom 4.6 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 0.6 GiB, commit headroom 4.2 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 0.7 GiB, commit headroom 3.9 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 0.5 GiB, commit headroom 3.0 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 1.3 GiB, commit headroom 3.0 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+'BoydClean.BelowCert29c.row05_scalar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row05_scalar._native.native_decide.ax_1_1]
+Lean peak sampled working set 1996 MiB
+Lean peak sampled private commit 4820 MiB
+Lean compiler elapsed 27.30 s
+Native audit PASS BC29cR05Scalar sha256=faba3a7353fba89ab67c2db159140a67bd690f24b8d0436fa0ba0e89458a045a
+BC29cR05Scalar: exit 0, elapsed 1206.83 s
+BC29cR05Scalar: staged in 1206.94 s

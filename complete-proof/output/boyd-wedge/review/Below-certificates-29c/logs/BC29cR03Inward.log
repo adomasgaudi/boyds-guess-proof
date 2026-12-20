@@ -1,0 +1,17 @@
+Guarded check of BC29cR03Inward
+Lean not started: compiler queue timed out after 5 minutes. Retry the same command when ready.
+Lean not started: available RAM 3.8 GiB, commit headroom 5.3 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: compiler queue timed out after 5 minutes. Retry the same command when ready.
+Lean not started: compiler queue timed out after 5 minutes. Retry the same command when ready.
+Lean not started: available RAM 5.7 GiB, commit headroom 2.8 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 4.1 GiB, commit headroom 1.6 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+'BoydClean.BelowCert29c.row03_inward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row03_inward._native.native_decide.ax_1_1]
+Lean peak sampled working set 2000 MiB
+Lean peak sampled private commit 4820 MiB
+Lean compiler elapsed 32.53 s
+Native audit PASS BC29cR03Inward sha256=b82e185ce6a1ec25d0e8f9981f7248471c45a4aaea8aa03fb530fafdc9d2ecd8
+BC29cR03Inward: exit 0, elapsed 1407.91 s
+BC29cR03Inward: staged in 1408.03 s

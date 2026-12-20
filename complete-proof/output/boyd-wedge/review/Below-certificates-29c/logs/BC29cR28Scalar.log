@@ -1,0 +1,11 @@
+Guarded check of BC29cR28Scalar
+'BoydClean.BelowCert29c.row28_scalar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row28_scalar._native.native_decide.ax_1_1]
+Lean peak sampled working set 1996 MiB
+Lean peak sampled private commit 4821 MiB
+Lean compiler elapsed 13.44 s
+Native audit PASS BC29cR28Scalar sha256=98fab8d15f7b3e58e0bac3d712be6fa6aabfe97003b759c58d0cd24567910688
+BC29cR28Scalar: exit 0, elapsed 28.75 s
+BC29cR28Scalar: staged in 28.88 s

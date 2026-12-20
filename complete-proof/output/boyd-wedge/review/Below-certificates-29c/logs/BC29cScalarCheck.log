@@ -1,0 +1,46 @@
+Guarded check of BC29cScalarCheck
+Lean not started: available RAM 6.4 GiB, commit headroom 3.0 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 7.3 GiB, commit headroom 2.9 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29c\BC29cScalarCheck.lean:62:61: error: mod_cast has type
+  r.tilt < 4 / ↑r.width
+but is expected to have type
+  ↑r.tilt < 4 / ↑r.width
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29c\BC29cScalarCheck.lean:80:8: error: mod_cast has type
+  r.upper < ↑r.width / 2
+but is expected to have type
+  ↑{ left := r.left, upper := r.upper, openUpper := r.openUpper, width := r.width, tilt := r.tilt, head := r.head,
+          carlson := r.carlson, anchor := r.anchor, a := r.a, aSlope := r.aSlope, b := r.b, F := r.F, B := r.B,
+          inwardCaps := r.inwardCaps, harmonics := r.harmonics, auxiliary := [] }.upper <
+    ↑{ left := r.left, upper := r.upper, openUpper := r.openUpper, width := r.width, tilt := r.tilt, head := r.head,
+            carlson := r.carlson, anchor := r.anchor, a := r.a, aSlope := r.aSlope, b := r.b, F := r.F, B := r.B,
+            inwardCaps := r.inwardCaps, harmonics := r.harmonics, auxiliary := [] }.width /
+      2
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29c\BC29cScalarCheck.lean:80:31: error: mod_cast has type
+  (1 : ℚ) / 8 < r.head
+but is expected to have type
+  (1 : ℝ) / 8 <
+    ↑{ left := r.left, upper := r.upper, openUpper := r.openUpper, width := r.width, tilt := r.tilt, head := r.head,
+          carlson := r.carlson, anchor := r.anchor, a := r.a, aSlope := r.aSlope, b := r.b, F := r.F, B := r.B,
+          inwardCaps := r.inwardCaps, harmonics := r.harmonics, auxiliary := [] }.head
+Lean compiler elapsed 26.84 s
+BC29cScalarCheck: exit 1, elapsed 148.84 s
+Guarded check of BC29cScalarCheck
+Lean not started: available RAM 6.6 GiB, commit headroom 1.5 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 6.2 GiB, commit headroom 1.0 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 4.7 GiB, commit headroom 2.7 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29c\BC29cScalarCheck.lean:79:2: error: `dsimp` made no progress
+Lean compiler elapsed 12.45 s
+BC29cScalarCheck: exit 1, elapsed 203.81 s
+Guarded check of BC29cScalarCheck
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29c\BC29cScalarCheck.lean:79:6: warning: Unused tactic linter: `dsimp only at h` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Lean compiler elapsed 14.67 s
+BC29cScalarCheck: exit 0, elapsed 22.91 s
+BC29cScalarCheck: staged in 23.02 s
+Guarded check of BC29cScalarCheck
+Lean not started: available RAM 5.0 GiB, commit headroom 2.8 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean not started: available RAM 4.0 GiB, commit headroom 2.5 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+Lean compiler elapsed 10.81 s
+BC29cScalarCheck: exit 0, elapsed 423.45 s
+BC29cScalarCheck: staged in 423.58 s

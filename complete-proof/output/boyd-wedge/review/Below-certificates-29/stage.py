@@ -5,6 +5,7 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from contextlib import contextmanager
 from datetime import datetime
 from functools import cache
+import json
 import importlib.util
 import os
 import re
@@ -59,7 +60,39 @@ def current(module):
                for dep in dependencies(module) if source(dep))
 
 
-def guarded_compile(module, retry):
+def expected_peak_mib(module):
+    """Largest peak private commit measured for this module's family (digits ignored), plus 5%."""
+    family = re.sub(r"\d+", "N", module)
+    default = 3300 if module.endswith("Arithmetic") else 5700
+    peaks = []
+    try:
+        with (HERE / "logs" / "kernel-measure.jsonl").open(encoding="utf-8") as log:
+            for line in log:
+                try:
+                    record = json.loads(line)
+                except ValueError:
+                    continue
+                if (re.sub(r"\d+", "N", record.get("module", "")) == family and record.get("exit") == 0
+                        and record.get("peak_private_mib")):
+                    peaks.append(record["peak_private_mib"])
+    except OSError:
+        pass
+    # kstage kills a check above 6 GiB, so no admitted check needs more.
+    return min(6144, round(max(peaks) * 1.05) + 64) if len(peaks) >= 3 else default
+
+
+# Import savings of the light environment (light_env.py): `import Lean` costs this much commit.
+LIGHT_SAVING_MIB = 1700
+
+
+@cache
+def light_eligible(module):
+    """True when the module's imports reach outside this pipeline only through BelowCertTKCompute."""
+    return all(dep == "BelowCertTKCompute" or (source(dep) is not None and light_eligible(dep))
+               for dep in dependencies(module))
+
+
+def guarded_compile(module, retry, light=None):
     spec = importlib.util.spec_from_file_location("boyd_shared_stage", SHARED / "stage.py")
     shared = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(shared)
@@ -78,6 +111,21 @@ def guarded_compile(module, retry):
 
     guard = check.run
 
+    # Memory-aware queueing in the shared guard (see blockers/scheduler.md): declare this
+    # module's expected peak and wait in the queue while memory is short.
+    if light is None:
+        import light_env
+        # Switched on by creating objects-light/enabled after a probe passes.
+        light = (light_eligible(module) and (HERE / "objects-light" / "enabled").is_file()
+                 and light_env.valid())
+    peak = expected_peak_mib(module)
+    if light:
+        # Same declarations, no `import Lean`: see light_env.py and blockers/scheduler.md.
+        print(f"Light environment for {module} (objects-light, receipt verified)", flush=True)
+        peak = max(900, peak - LIGHT_SAVING_MIB)
+    os.environ.setdefault("BOYD_LEAN_PEAK_MIB", str(peak))
+    os.environ.setdefault("BOYD_LEAN_WAIT", "7200")
+
     def run(command, **options):
         inherited = os.environ.get("PYTHONPATH", "")
         os.environ["PYTHONPATH"] = os.pathsep.join(filter(None, (str(SHARED), inherited)))
@@ -86,6 +134,8 @@ def guarded_compile(module, retry):
         libraries = original.split(os.pathsep)
         first_shared = libraries.index(str(REVIEW / "Below-integration" / "objects"))
         libraries[first_shared:first_shared] = map(str, SHARED_OBJECTS)
+        if light:
+            libraries.insert(0, str(HERE / "objects-light"))
         os.environ["LEAN_PATH"] = os.pathsep.join(dict.fromkeys(libraries))
         try:
             return guard(command, **options)

@@ -1,0 +1,42 @@
+Guarded check of BC29cR28Factors
+'BoydClean.BelowCert29c.row28_factors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row28_factors._native.native_decide.ax_1_1]
+Lean peak sampled working set 2001 MiB
+Lean peak sampled private commit 4835 MiB
+Lean compiler elapsed 11.38 s
+Native audit PASS BC29cR28Factors sha256=048925df0bc18f961630cbda01cef3dd06aa5b591db84f1aa465d51011037e3a
+BC29cR28Factors: exit 0, elapsed 37.88 s
+BC29cR28Factors: staged in 37.99 s
+Guarded check of BC29cR28
+'BoydClean.BelowCert29c.row28_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row28_circles._native.native_decide.ax_1_1,
+ BoydClean.BelowCert29c.row28_factors._native.native_decide.ax_1_1,
+ BoydClean.BelowCert29c.row28_inward._native.native_decide.ax_1_1,
+ BoydClean.BelowCert29c.row28_scalar._native.native_decide.ax_1_1]
+Lean peak sampled working set 1996 MiB
+Lean peak sampled private commit 4843 MiB
+Lean compiler elapsed 10.95 s
+Native audit PASS BC29cR28 sha256=5b43870fd87c1f3aba983ea240cbb59dd078a74b7dd1993cb22b247837afbb14
+BC29cR28: exit 0, elapsed 47.55 s
+BC29cR28: staged in 47.66 s
+Guarded check of BC29cR28
+Lean not started: compiler queue timed out after 5 minutes. Retry the same command when ready.
+Lean not started: compiler queue timed out after 5 minutes. Retry the same command when ready.
+Lean not started: available RAM 6.9 GiB, commit headroom 2.1 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+'BoydClean.BelowCert29c.row28_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row28_certificate._native.native_decide.ax_1_1,
+ BoydClean.BelowCert29c.row28_certificate._native.native_decide.ax_1_2,
+ BoydClean.BelowCert29c.row28_certificate._native.native_decide.ax_1_3,
+ BoydClean.BelowCert29c.row28_certificate._native.native_decide.ax_1_4]
+Lean peak sampled working set 2005 MiB
+Lean peak sampled private commit 4844 MiB
+Lean compiler elapsed 67.05 s
+Native audit PASS BC29cR28 sha256=5abe36000708c733ec123446b044f2ce6ef74488a2cba6980482439a16e65dfa
+BC29cR28: exit 0, elapsed 840.30 s
+BC29cR28: staged in 840.42 s

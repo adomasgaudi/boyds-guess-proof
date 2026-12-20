@@ -1,0 +1,23 @@
+Guarded check of BC29cR29Circles
+'BoydClean.BelowCert29c.row29_circles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row29_circles._native.native_decide.ax_1_1]
+Lean peak sampled working set 1997 MiB
+Lean peak sampled private commit 4829 MiB
+Lean compiler elapsed 21.05 s
+Native audit PASS BC29cR29Circles sha256=d221399d3c90e31f7e7398eb0fa9ac660f78356bd918e9dcbfe559dc82890075
+BC29cR29Circles: exit 0, elapsed 31.33 s
+BC29cR29Circles: staged in 31.48 s
+Guarded check of BC29cR29Circles
+Lean not started: available RAM 9.1 GiB, commit headroom 3.0 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+'BoydClean.BelowCert29c.row29_circles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row29_circles._native.native_decide.ax_1_1]
+Lean peak sampled working set 1999 MiB
+Lean peak sampled private commit 4830 MiB
+Lean compiler elapsed 18.47 s
+Native audit PASS BC29cR29Circles sha256=c1b17c6b524aec940529bb656a76d43fc83aa50ad3ac92babbed311f35557400
+BC29cR29Circles: exit 0, elapsed 53.86 s
+BC29cR29Circles: staged in 53.98 s

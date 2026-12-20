@@ -1,0 +1,20 @@
+Guarded check of BC29cR16Circles
+'BoydClean.BelowCert29c.row16_circles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row16_circles._native.native_decide.ax_1_1]
+Lean peak sampled working set 1997 MiB
+Lean peak sampled private commit 4828 MiB
+Lean compiler elapsed 27.30 s
+Native audit PASS BC29cR16Circles sha256=5209f05d82de4a20c9e83e3a62602489ddc8736e0bd3d7e6553f6b50fb542252
+BC29cR16Circles: exit 0, elapsed 27.41 s
+BC29cR16Circles: staged in 27.56 s
+Guarded check of BC29cR16Circles
+Lean not started: available RAM 9.7 GiB, commit headroom 2.1 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29c\generated\BC29cR16Circles.lean:5:36: error(lean.unknownIdentifier): Unknown constant `row29_16`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29c\generated\BC29cR16Circles.lean:5:46: error(lean.unknownIdentifier): Unknown identifier `row29_16Harmonics`
+'BoydClean.BelowCert29c.row16_circles' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Lean peak sampled working set 1991 MiB
+Lean peak sampled private commit 4820 MiB
+Lean compiler elapsed 10.70 s
+BC29cR16Circles: exit 1, elapsed 70.19 s

@@ -1,0 +1,5972 @@
+{
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCertificates29Native.lean": {
+  "projectFiles": 410,
+  "ext": [],
+  "mathlib": {
+   "modules": 9117,
+   "chars": 98444568,
+   "lines": 2434353
+  },
+  "core": {
+   "modules": 2425,
+   "chars": 27950115,
+   "lines": 704879
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\Integrated29.lean": {
+  "projectFiles": 105,
+  "ext": [],
+  "mathlib": {
+   "modules": 9117,
+   "chars": 98444568,
+   "lines": 2434353
+  },
+  "core": {
+   "modules": 1894,
+   "chars": 24423773,
+   "lines": 618624
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R01Native.lean": {
+  "projectFiles": 111,
+  "ext": [],
+  "mathlib": {
+   "modules": 3432,
+   "chars": 43849332,
+   "lines": 1103737
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R02Native.lean": {
+  "projectFiles": 111,
+  "ext": [],
+  "mathlib": {
+   "modules": 3432,
+   "chars": 43849332,
+   "lines": 1103737
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R03Native.lean": {
+  "projectFiles": 111,
+  "ext": [],
+  "mathlib": {
+   "modules": 3432,
+   "chars": 43849332,
+   "lines": 1103737
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R04Native.lean": {
+  "projectFiles": 111,
+  "ext": [],
+  "mathlib": {
+   "modules": 3432,
+   "chars": 43849332,
+   "lines": 1103737
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R05Native.lean": {
+  "projectFiles": 111,
+  "ext": [],
+  "mathlib": {
+   "modules": 3432,
+   "chars": 43849332,
+   "lines": 1103737
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R06Native.lean": {
+  "projectFiles": 111,
+  "ext": [],
+  "mathlib": {
+   "modules": 3432,
+   "chars": 43849332,
+   "lines": 1103737
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R07Native.lean": {
+  "projectFiles": 111,
+  "ext": [],
+  "mathlib": {
+   "modules": 3432,
+   "chars": 43849332,
+   "lines": 1103737
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R08Native.lean": {
+  "projectFiles": 111,
+  "ext": [],
+  "mathlib": {
+   "modules": 3432,
+   "chars": 43849332,
+   "lines": 1103737
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R09Native.lean": {
+  "projectFiles": 111,
+  "ext": [],
+  "mathlib": {
+   "modules": 3432,
+   "chars": 43849332,
+   "lines": 1103737
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R10Native.lean": {
+  "projectFiles": 111,
+  "ext": [],
+  "mathlib": {
+   "modules": 3432,
+   "chars": 43849332,
+   "lines": 1103737
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R11Native.lean": {
+  "projectFiles": 111,
+  "ext": [],
+  "mathlib": {
+   "modules": 3432,
+   "chars": 43849332,
+   "lines": 1103737
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R12Native.lean": {
+  "projectFiles": 111,
+  "ext": [],
+  "mathlib": {
+   "modules": 3432,
+   "chars": 43849332,
+   "lines": 1103737
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R13Native.lean": {
+  "projectFiles": 111,
+  "ext": [],
+  "mathlib": {
+   "modules": 3432,
+   "chars": 43849332,
+   "lines": 1103737
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R14Native.lean": {
+  "projectFiles": 112,
+  "ext": [],
+  "mathlib": {
+   "modules": 3432,
+   "chars": 43849332,
+   "lines": 1103737
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R15Native.lean": {
+  "projectFiles": 111,
+  "ext": [],
+  "mathlib": {
+   "modules": 3432,
+   "chars": 43849332,
+   "lines": 1103737
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R16Native.lean": {
+  "projectFiles": 111,
+  "ext": [],
+  "mathlib": {
+   "modules": 3432,
+   "chars": 43849332,
+   "lines": 1103737
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R17Native.lean": {
+  "projectFiles": 111,
+  "ext": [],
+  "mathlib": {
+   "modules": 3432,
+   "chars": 43849332,
+   "lines": 1103737
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R18Native.lean": {
+  "projectFiles": 111,
+  "ext": [],
+  "mathlib": {
+   "modules": 3432,
+   "chars": 43849332,
+   "lines": 1103737
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R19Native.lean": {
+  "projectFiles": 111,
+  "ext": [],
+  "mathlib": {
+   "modules": 3432,
+   "chars": 43849332,
+   "lines": 1103737
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R20Native.lean": {
+  "projectFiles": 111,
+  "ext": [],
+  "mathlib": {
+   "modules": 3432,
+   "chars": 43849332,
+   "lines": 1103737
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R21Native.lean": {
+  "projectFiles": 111,
+  "ext": [],
+  "mathlib": {
+   "modules": 3432,
+   "chars": 43849332,
+   "lines": 1103737
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R22Native.lean": {
+  "projectFiles": 111,
+  "ext": [],
+  "mathlib": {
+   "modules": 3432,
+   "chars": 43849332,
+   "lines": 1103737
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R23Native.lean": {
+  "projectFiles": 111,
+  "ext": [],
+  "mathlib": {
+   "modules": 3432,
+   "chars": 43849332,
+   "lines": 1103737
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R24Native.lean": {
+  "projectFiles": 111,
+  "ext": [],
+  "mathlib": {
+   "modules": 3432,
+   "chars": 43849332,
+   "lines": 1103737
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R25Native.lean": {
+  "projectFiles": 111,
+  "ext": [],
+  "mathlib": {
+   "modules": 3432,
+   "chars": 43849332,
+   "lines": 1103737
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R26Native.lean": {
+  "projectFiles": 111,
+  "ext": [],
+  "mathlib": {
+   "modules": 3432,
+   "chars": 43849332,
+   "lines": 1103737
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R27Native.lean": {
+  "projectFiles": 111,
+  "ext": [],
+  "mathlib": {
+   "modules": 3432,
+   "chars": 43849332,
+   "lines": 1103737
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R28Native.lean": {
+  "projectFiles": 111,
+  "ext": [],
+  "mathlib": {
+   "modules": 3432,
+   "chars": 43849332,
+   "lines": 1103737
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R29Native.lean": {
+  "projectFiles": 111,
+  "ext": [],
+  "mathlib": {
+   "modules": 3432,
+   "chars": 43849332,
+   "lines": 1103737
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-integration\\ProofChain.lean": {
+  "projectFiles": 96,
+  "ext": [],
+  "mathlib": {
+   "modules": 9117,
+   "chars": 98444568,
+   "lines": 2434353
+  },
+  "core": {
+   "modules": 1894,
+   "chars": 24423773,
+   "lines": 618624
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\RowRegistry29.lean": {
+  "projectFiles": 62,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R01CirclesNative.lean": {
+  "projectFiles": 74,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R01Scalar.lean": {
+  "projectFiles": 63,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R01InwardNative.lean": {
+  "projectFiles": 66,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R01Factors.lean": {
+  "projectFiles": 90,
+  "ext": [],
+  "mathlib": {
+   "modules": 3432,
+   "chars": 43849332,
+   "lines": 1103737
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R02CirclesNative.lean": {
+  "projectFiles": 74,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R02Scalar.lean": {
+  "projectFiles": 63,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R02InwardNative.lean": {
+  "projectFiles": 66,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R02Factors.lean": {
+  "projectFiles": 90,
+  "ext": [],
+  "mathlib": {
+   "modules": 3432,
+   "chars": 43849332,
+   "lines": 1103737
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R03CirclesNative.lean": {
+  "projectFiles": 74,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R03Scalar.lean": {
+  "projectFiles": 63,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R03InwardNative.lean": {
+  "projectFiles": 66,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R03Factors.lean": {
+  "projectFiles": 90,
+  "ext": [],
+  "mathlib": {
+   "modules": 3432,
+   "chars": 43849332,
+   "lines": 1103737
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R04CirclesNative.lean": {
+  "projectFiles": 74,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R04Scalar.lean": {
+  "projectFiles": 63,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R04InwardNative.lean": {
+  "projectFiles": 66,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R04Factors.lean": {
+  "projectFiles": 90,
+  "ext": [],
+  "mathlib": {
+   "modules": 3432,
+   "chars": 43849332,
+   "lines": 1103737
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R05CirclesNative.lean": {
+  "projectFiles": 74,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R05Scalar.lean": {
+  "projectFiles": 63,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R05InwardNative.lean": {
+  "projectFiles": 66,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R05Factors.lean": {
+  "projectFiles": 90,
+  "ext": [],
+  "mathlib": {
+   "modules": 3432,
+   "chars": 43849332,
+   "lines": 1103737
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R06CirclesNative.lean": {
+  "projectFiles": 74,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R06Scalar.lean": {
+  "projectFiles": 63,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R06InwardNative.lean": {
+  "projectFiles": 66,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R06Factors.lean": {
+  "projectFiles": 90,
+  "ext": [],
+  "mathlib": {
+   "modules": 3432,
+   "chars": 43849332,
+   "lines": 1103737
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R07CirclesNative.lean": {
+  "projectFiles": 74,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R07Scalar.lean": {
+  "projectFiles": 63,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R07InwardNative.lean": {
+  "projectFiles": 66,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R07Factors.lean": {
+  "projectFiles": 90,
+  "ext": [],
+  "mathlib": {
+   "modules": 3432,
+   "chars": 43849332,
+   "lines": 1103737
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R08CirclesNative.lean": {
+  "projectFiles": 74,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R08Scalar.lean": {
+  "projectFiles": 63,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R08InwardNative.lean": {
+  "projectFiles": 66,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R08Factors.lean": {
+  "projectFiles": 90,
+  "ext": [],
+  "mathlib": {
+   "modules": 3432,
+   "chars": 43849332,
+   "lines": 1103737
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R09CirclesNative.lean": {
+  "projectFiles": 74,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R09Scalar.lean": {
+  "projectFiles": 63,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R09InwardNative.lean": {
+  "projectFiles": 66,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R09Factors.lean": {
+  "projectFiles": 90,
+  "ext": [],
+  "mathlib": {
+   "modules": 3432,
+   "chars": 43849332,
+   "lines": 1103737
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R10CirclesNative.lean": {
+  "projectFiles": 74,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R10Scalar.lean": {
+  "projectFiles": 63,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R10InwardNative.lean": {
+  "projectFiles": 66,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R10Factors.lean": {
+  "projectFiles": 90,
+  "ext": [],
+  "mathlib": {
+   "modules": 3432,
+   "chars": 43849332,
+   "lines": 1103737
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R11CirclesNative.lean": {
+  "projectFiles": 74,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R11Scalar.lean": {
+  "projectFiles": 63,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R11InwardNative.lean": {
+  "projectFiles": 66,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R11Factors.lean": {
+  "projectFiles": 90,
+  "ext": [],
+  "mathlib": {
+   "modules": 3432,
+   "chars": 43849332,
+   "lines": 1103737
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R12CirclesNative.lean": {
+  "projectFiles": 74,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R12Scalar.lean": {
+  "projectFiles": 63,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R12InwardNative.lean": {
+  "projectFiles": 66,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R12Factors.lean": {
+  "projectFiles": 90,
+  "ext": [],
+  "mathlib": {
+   "modules": 3432,
+   "chars": 43849332,
+   "lines": 1103737
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R13CirclesNative.lean": {
+  "projectFiles": 74,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R13Scalar.lean": {
+  "projectFiles": 63,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R13InwardNative.lean": {
+  "projectFiles": 66,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R13Factors.lean": {
+  "projectFiles": 90,
+  "ext": [],
+  "mathlib": {
+   "modules": 3432,
+   "chars": 43849332,
+   "lines": 1103737
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R14CirclesNative.lean": {
+  "projectFiles": 75,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R14Scalar.lean": {
+  "projectFiles": 63,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R14InwardNative.lean": {
+  "projectFiles": 66,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R14Factors.lean": {
+  "projectFiles": 90,
+  "ext": [],
+  "mathlib": {
+   "modules": 3432,
+   "chars": 43849332,
+   "lines": 1103737
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R15CirclesNative.lean": {
+  "projectFiles": 74,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R15Scalar.lean": {
+  "projectFiles": 63,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R15InwardNative.lean": {
+  "projectFiles": 66,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R15Factors.lean": {
+  "projectFiles": 90,
+  "ext": [],
+  "mathlib": {
+   "modules": 3432,
+   "chars": 43849332,
+   "lines": 1103737
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R16CirclesNative.lean": {
+  "projectFiles": 74,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R16Scalar.lean": {
+  "projectFiles": 63,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R16InwardNative.lean": {
+  "projectFiles": 66,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R16Factors.lean": {
+  "projectFiles": 90,
+  "ext": [],
+  "mathlib": {
+   "modules": 3432,
+   "chars": 43849332,
+   "lines": 1103737
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R17CirclesNative.lean": {
+  "projectFiles": 74,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R17Scalar.lean": {
+  "projectFiles": 63,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R17InwardNative.lean": {
+  "projectFiles": 66,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R17Factors.lean": {
+  "projectFiles": 90,
+  "ext": [],
+  "mathlib": {
+   "modules": 3432,
+   "chars": 43849332,
+   "lines": 1103737
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R18CirclesNative.lean": {
+  "projectFiles": 74,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R18Scalar.lean": {
+  "projectFiles": 63,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R18InwardNative.lean": {
+  "projectFiles": 66,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R18Factors.lean": {
+  "projectFiles": 90,
+  "ext": [],
+  "mathlib": {
+   "modules": 3432,
+   "chars": 43849332,
+   "lines": 1103737
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R19CirclesNative.lean": {
+  "projectFiles": 74,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R19Scalar.lean": {
+  "projectFiles": 63,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R19InwardNative.lean": {
+  "projectFiles": 66,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R19Factors.lean": {
+  "projectFiles": 90,
+  "ext": [],
+  "mathlib": {
+   "modules": 3432,
+   "chars": 43849332,
+   "lines": 1103737
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R20CirclesNative.lean": {
+  "projectFiles": 74,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R20Scalar.lean": {
+  "projectFiles": 63,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R20InwardNative.lean": {
+  "projectFiles": 66,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R20Factors.lean": {
+  "projectFiles": 90,
+  "ext": [],
+  "mathlib": {
+   "modules": 3432,
+   "chars": 43849332,
+   "lines": 1103737
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R21CirclesNative.lean": {
+  "projectFiles": 74,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R21Scalar.lean": {
+  "projectFiles": 63,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R21InwardNative.lean": {
+  "projectFiles": 66,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R21Factors.lean": {
+  "projectFiles": 90,
+  "ext": [],
+  "mathlib": {
+   "modules": 3432,
+   "chars": 43849332,
+   "lines": 1103737
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R22CirclesNative.lean": {
+  "projectFiles": 74,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R22Scalar.lean": {
+  "projectFiles": 63,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R22InwardNative.lean": {
+  "projectFiles": 66,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R22Factors.lean": {
+  "projectFiles": 90,
+  "ext": [],
+  "mathlib": {
+   "modules": 3432,
+   "chars": 43849332,
+   "lines": 1103737
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R23CirclesNative.lean": {
+  "projectFiles": 74,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R23Scalar.lean": {
+  "projectFiles": 63,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R23InwardNative.lean": {
+  "projectFiles": 66,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R23Factors.lean": {
+  "projectFiles": 90,
+  "ext": [],
+  "mathlib": {
+   "modules": 3432,
+   "chars": 43849332,
+   "lines": 1103737
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R24CirclesNative.lean": {
+  "projectFiles": 74,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R24Scalar.lean": {
+  "projectFiles": 63,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R24InwardNative.lean": {
+  "projectFiles": 66,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R24Factors.lean": {
+  "projectFiles": 90,
+  "ext": [],
+  "mathlib": {
+   "modules": 3432,
+   "chars": 43849332,
+   "lines": 1103737
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R25CirclesNative.lean": {
+  "projectFiles": 74,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R25Scalar.lean": {
+  "projectFiles": 63,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R25InwardNative.lean": {
+  "projectFiles": 66,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R25Factors.lean": {
+  "projectFiles": 90,
+  "ext": [],
+  "mathlib": {
+   "modules": 3432,
+   "chars": 43849332,
+   "lines": 1103737
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R26CirclesNative.lean": {
+  "projectFiles": 74,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R26Scalar.lean": {
+  "projectFiles": 63,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R26InwardNative.lean": {
+  "projectFiles": 66,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R26Factors.lean": {
+  "projectFiles": 90,
+  "ext": [],
+  "mathlib": {
+   "modules": 3432,
+   "chars": 43849332,
+   "lines": 1103737
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R27CirclesNative.lean": {
+  "projectFiles": 74,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R27Scalar.lean": {
+  "projectFiles": 63,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R27InwardNative.lean": {
+  "projectFiles": 66,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R27Factors.lean": {
+  "projectFiles": 90,
+  "ext": [],
+  "mathlib": {
+   "modules": 3432,
+   "chars": 43849332,
+   "lines": 1103737
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R28CirclesNative.lean": {
+  "projectFiles": 74,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R28Scalar.lean": {
+  "projectFiles": 63,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R28InwardNative.lean": {
+  "projectFiles": 66,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R28Factors.lean": {
+  "projectFiles": 90,
+  "ext": [],
+  "mathlib": {
+   "modules": 3432,
+   "chars": 43849332,
+   "lines": 1103737
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R29CirclesNative.lean": {
+  "projectFiles": 74,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R29Scalar.lean": {
+  "projectFiles": 63,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R29InwardNative.lean": {
+  "projectFiles": 66,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29R29Factors.lean": {
+  "projectFiles": 90,
+  "ext": [],
+  "mathlib": {
+   "modules": 3432,
+   "chars": 43849332,
+   "lines": 1103737
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-integration\\Assembly.lean": {
+  "projectFiles": 62,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-proximity\\Proximity.lean": {
+  "projectFiles": 53,
+  "ext": [
+   "Mathlib.Analysis.Complex.Schwarz",
+   "Mathlib.Analysis.Complex.Trigonometric",
+   "Mathlib.Analysis.Calculus.DSlope",
+   "Mathlib.Analysis.SpecialFunctions.Log.Basic",
+   "Mathlib.Tactic.FieldSimp",
+   "Mathlib.Tactic.Linarith",
+   "Mathlib.Tactic.Positivity"
+  ],
+  "mathlib": {
+   "modules": 3424,
+   "chars": 43764432,
+   "lines": 1101528
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-energy\\Energy.lean": {
+  "projectFiles": 57,
+  "ext": [],
+  "mathlib": {
+   "modules": 3418,
+   "chars": 43722367,
+   "lines": 1100545
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-coefficients\\Coefficient.lean": {
+  "projectFiles": 55,
+  "ext": [],
+  "mathlib": {
+   "modules": 3417,
+   "chars": 43708088,
+   "lines": 1100281
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-radial\\Final.lean": {
+  "projectFiles": 57,
+  "ext": [],
+  "mathlib": {
+   "modules": 3595,
+   "chars": 46020209,
+   "lines": 1154483
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-smyth\\Smyth.lean": {
+  "projectFiles": 45,
+  "ext": [
+   "Mathlib.Analysis.Polynomial.MahlerMeasure"
+  ],
+  "mathlib": {
+   "modules": 9117,
+   "chars": 98444568,
+   "lines": 2434353
+  },
+  "core": {
+   "modules": 1894,
+   "chars": 24423773,
+   "lines": 618624
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29Coverage.lean": {
+  "projectFiles": 61,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR01Pack00Part01Native.lean": {
+  "projectFiles": 72,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR01Pack00Part02Native.lean": {
+  "projectFiles": 72,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29Rows.lean": {
+  "projectFiles": 60,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates\\BelowCertScalar.lean": {
+  "projectFiles": 57,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates\\BelowCertInwardCheck.lean": {
+  "projectFiles": 59,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates\\BelowCertExclusions.lean": {
+  "projectFiles": 60,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates\\generated\\BelowCertPrimitivity.lean": {
+  "projectFiles": 60,
+  "ext": [],
+  "mathlib": {
+   "modules": 3427,
+   "chars": 43808446,
+   "lines": 1102774
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29FactorIrreducibility.lean": {
+  "projectFiles": 86,
+  "ext": [
+   "Mathlib.RingTheory.Polynomial.Cyclotomic.Roots"
+  ],
+  "mathlib": {
+   "modules": 3432,
+   "chars": 43849332,
+   "lines": 1103737
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR02Pack00Part01Native.lean": {
+  "projectFiles": 72,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR02Pack00Part02Native.lean": {
+  "projectFiles": 72,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR03Pack00Part01Native.lean": {
+  "projectFiles": 72,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR03Pack00Part02Native.lean": {
+  "projectFiles": 72,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR04Pack00Part01Native.lean": {
+  "projectFiles": 72,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR04Pack00Part02Native.lean": {
+  "projectFiles": 72,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR05Pack00Part01Native.lean": {
+  "projectFiles": 72,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR05Pack00Part02Native.lean": {
+  "projectFiles": 72,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR06Pack00Part01Native.lean": {
+  "projectFiles": 72,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR06Pack00Part02Native.lean": {
+  "projectFiles": 72,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR07Pack00Part01Native.lean": {
+  "projectFiles": 72,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR07Pack00Part02Native.lean": {
+  "projectFiles": 72,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR08Pack00Part01Native.lean": {
+  "projectFiles": 72,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR08Pack00Part02Native.lean": {
+  "projectFiles": 72,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR09Pack00Part01Native.lean": {
+  "projectFiles": 72,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR09Pack00Part02Native.lean": {
+  "projectFiles": 72,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR10Pack00Part01Native.lean": {
+  "projectFiles": 72,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR10Pack00Part02Native.lean": {
+  "projectFiles": 72,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR11Pack00Part01Native.lean": {
+  "projectFiles": 72,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR11Pack00Part02Native.lean": {
+  "projectFiles": 72,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR12Pack00Part01Native.lean": {
+  "projectFiles": 72,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR12Pack00Part02Native.lean": {
+  "projectFiles": 72,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR13Pack00Part01Native.lean": {
+  "projectFiles": 72,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR13Pack00Part02Native.lean": {
+  "projectFiles": 72,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR14Pack00Native.lean": {
+  "projectFiles": 72,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR14Pack04Native.lean": {
+  "projectFiles": 72,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR15Pack00Part01Native.lean": {
+  "projectFiles": 72,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR15Pack00Part02Native.lean": {
+  "projectFiles": 72,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR16Pack00Part01Native.lean": {
+  "projectFiles": 72,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR16Pack00Part02Native.lean": {
+  "projectFiles": 72,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR17Pack00Part01Native.lean": {
+  "projectFiles": 72,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR17Pack00Part02Native.lean": {
+  "projectFiles": 72,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR18Pack00Part01Native.lean": {
+  "projectFiles": 72,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR18Pack00Part02Native.lean": {
+  "projectFiles": 72,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR19Pack00Part01Native.lean": {
+  "projectFiles": 72,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR19Pack00Part02Native.lean": {
+  "projectFiles": 72,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR20Pack00Part01Native.lean": {
+  "projectFiles": 72,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR20Pack00Part02Native.lean": {
+  "projectFiles": 72,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR21Pack00Part01Native.lean": {
+  "projectFiles": 72,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR21Pack00Part02Native.lean": {
+  "projectFiles": 72,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR22Pack00Part01Native.lean": {
+  "projectFiles": 72,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR22Pack00Part02Native.lean": {
+  "projectFiles": 72,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR23Pack00Part01Native.lean": {
+  "projectFiles": 72,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR23Pack00Part02Native.lean": {
+  "projectFiles": 72,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR24Pack00Part01Native.lean": {
+  "projectFiles": 72,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR24Pack00Part02Native.lean": {
+  "projectFiles": 72,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR25Pack00Part01Native.lean": {
+  "projectFiles": 72,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR25Pack00Part02Native.lean": {
+  "projectFiles": 72,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR26Pack00Part01Native.lean": {
+  "projectFiles": 72,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR26Pack00Part02Native.lean": {
+  "projectFiles": 72,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR27Pack00Part01Native.lean": {
+  "projectFiles": 72,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR27Pack00Part02Native.lean": {
+  "projectFiles": 72,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR28Pack00Part01Native.lean": {
+  "projectFiles": 72,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR28Pack00Part02Native.lean": {
+  "projectFiles": 72,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR29Pack00Part01Native.lean": {
+  "projectFiles": 72,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR29Pack00Part02Native.lean": {
+  "projectFiles": 72,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-integration\\INTERFACES.lean": {
+  "projectFiles": 52,
+  "ext": [],
+  "mathlib": {
+   "modules": 3417,
+   "chars": 43708088,
+   "lines": 1100281
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Nine-integration\\NineUnconditional.lean": {
+  "projectFiles": 51,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "godel-monodromy\\lean\\GodelMonodromy\\BoydClean\\Basic\\UnitCircle.lean": {
+  "projectFiles": 6,
+  "ext": [
+   "Mathlib.RingTheory.Polynomial.GaussLemma"
+  ],
+  "mathlib": {
+   "modules": 3371,
+   "chars": 43054864,
+   "lines": 1084591
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "godel-monodromy\\lean\\GodelMonodromy\\BoydClean\\Reduction\\SchurParams.lean": {
+  "projectFiles": 23,
+  "ext": [],
+  "mathlib": {
+   "modules": 3386,
+   "chars": 43266301,
+   "lines": 1090339
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-energy\\CrossCosts.lean": {
+  "projectFiles": 56,
+  "ext": [
+   "Mathlib.Analysis.SpecialFunctions.Log.Deriv"
+  ],
+  "mathlib": {
+   "modules": 3418,
+   "chars": 43722367,
+   "lines": 1100545
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-coefficients\\Head.lean": {
+  "projectFiles": 54,
+  "ext": [],
+  "mathlib": {
+   "modules": 3417,
+   "chars": 43708088,
+   "lines": 1100281
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-radial\\Exclusion.lean": {
+  "projectFiles": 24,
+  "ext": [
+   "Mathlib.RingTheory.Trace.Basic",
+   "Mathlib.RingTheory.Polynomial.GaussLemma"
+  ],
+  "mathlib": {
+   "modules": 3592,
+   "chars": 45996284,
+   "lines": 1153883
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-radial\\Radial.lean": {
+  "projectFiles": 56,
+  "ext": [
+   "Mathlib.Analysis.Convex.Deriv",
+   "Mathlib.Analysis.SpecialFunctions.Log.Deriv"
+  ],
+  "mathlib": {
+   "modules": 3595,
+   "chars": 46020209,
+   "lines": 1154483
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "godel-monodromy\\lean\\GodelMonodromy\\BoydClean\\Rows\\Smyth\\Core.lean": {
+  "projectFiles": 25,
+  "ext": [
+   "Mathlib.Tactic.LinearCombination"
+  ],
+  "mathlib": {
+   "modules": 3386,
+   "chars": 43266301,
+   "lines": 1090339
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "godel-monodromy\\lean\\GodelMonodromy\\BoydClean\\Rows\\NonUnit.lean": {
+  "projectFiles": 4,
+  "ext": [],
+  "mathlib": {
+   "modules": 3371,
+   "chars": 43054864,
+   "lines": 1084591
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "godel-monodromy\\lean\\GodelMonodromy\\BoydClean\\Basic\\ComplexEval.lean": {
+  "projectFiles": 2,
+  "ext": [
+   "Mathlib.Analysis.Complex.Polynomial.Basic"
+  ],
+  "mathlib": {
+   "modules": 3051,
+   "chars": 38654075,
+   "lines": 973102
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "godel-monodromy\\lean\\GodelMonodromy\\BoydTeam\\T1\\NoUnimodular.lean": {
+  "projectFiles": 18,
+  "ext": [
+   "Mathlib"
+  ],
+  "mathlib": {
+   "modules": 9117,
+   "chars": 98444568,
+   "lines": 2434353
+  },
+  "core": {
+   "modules": 1894,
+   "chars": 24423773,
+   "lines": 618624
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates\\BelowCertTaylorCell.lean": {
+  "projectFiles": 65,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR01Harmonic.lean": {
+  "projectFiles": 61,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR01Pack00ArithmeticNative.lean": {
+  "projectFiles": 4,
+  "ext": [],
+  "mathlib": {
+   "modules": 0,
+   "chars": 0,
+   "lines": 0
+  },
+  "core": {
+   "modules": 2419,
+   "chars": 27908463,
+   "lines": 703598
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates\\BelowCertBridge.lean": {
+  "projectFiles": 57,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29AuxData.lean": {
+  "projectFiles": 59,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates\\BelowCertFormula.lean": {
+  "projectFiles": 38,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates\\BelowCertInward.lean": {
+  "projectFiles": 58,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates\\generated\\BelowCertAuxData.lean": {
+  "projectFiles": 58,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates\\BelowCertSchur.lean": {
+  "projectFiles": 34,
+  "ext": [],
+  "mathlib": {
+   "modules": 3403,
+   "chars": 43510540,
+   "lines": 1095689
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates\\BelowCertModular.lean": {
+  "projectFiles": 2,
+  "ext": [
+   "Mathlib.FieldTheory.Finite.Extension",
+   "Mathlib.RingTheory.Polynomial.GaussLemma"
+  ],
+  "mathlib": {
+   "modules": 3069,
+   "chars": 38841529,
+   "lines": 977600
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates\\factors\\BelowCertFactorIrreducibility.lean": {
+  "projectFiles": 80,
+  "ext": [],
+  "mathlib": {
+   "modules": 3427,
+   "chars": 43808446,
+   "lines": 1102774
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29Primitivity.lean": {
+  "projectFiles": 62,
+  "ext": [],
+  "mathlib": {
+   "modules": 3427,
+   "chars": 43808446,
+   "lines": 1102774
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29ModP2Part1.lean": {
+  "projectFiles": 4,
+  "ext": [],
+  "mathlib": {
+   "modules": 3069,
+   "chars": 38841529,
+   "lines": 977600
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29ModP3Part1.lean": {
+  "projectFiles": 4,
+  "ext": [],
+  "mathlib": {
+   "modules": 3069,
+   "chars": 38841529,
+   "lines": 977600
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29ModP5Part1.lean": {
+  "projectFiles": 4,
+  "ext": [],
+  "mathlib": {
+   "modules": 3069,
+   "chars": 38841529,
+   "lines": 977600
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR02Harmonic.lean": {
+  "projectFiles": 61,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR02Pack00ArithmeticNative.lean": {
+  "projectFiles": 4,
+  "ext": [],
+  "mathlib": {
+   "modules": 0,
+   "chars": 0,
+   "lines": 0
+  },
+  "core": {
+   "modules": 2419,
+   "chars": 27908463,
+   "lines": 703598
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR03Harmonic.lean": {
+  "projectFiles": 61,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR03Pack00ArithmeticNative.lean": {
+  "projectFiles": 4,
+  "ext": [],
+  "mathlib": {
+   "modules": 0,
+   "chars": 0,
+   "lines": 0
+  },
+  "core": {
+   "modules": 2419,
+   "chars": 27908463,
+   "lines": 703598
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR04Harmonic.lean": {
+  "projectFiles": 61,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR04Pack00ArithmeticNative.lean": {
+  "projectFiles": 4,
+  "ext": [],
+  "mathlib": {
+   "modules": 0,
+   "chars": 0,
+   "lines": 0
+  },
+  "core": {
+   "modules": 2419,
+   "chars": 27908463,
+   "lines": 703598
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR05Harmonic.lean": {
+  "projectFiles": 61,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR05Pack00ArithmeticNative.lean": {
+  "projectFiles": 4,
+  "ext": [],
+  "mathlib": {
+   "modules": 0,
+   "chars": 0,
+   "lines": 0
+  },
+  "core": {
+   "modules": 2419,
+   "chars": 27908463,
+   "lines": 703598
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR06Harmonic.lean": {
+  "projectFiles": 61,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR06Pack00ArithmeticNative.lean": {
+  "projectFiles": 4,
+  "ext": [],
+  "mathlib": {
+   "modules": 0,
+   "chars": 0,
+   "lines": 0
+  },
+  "core": {
+   "modules": 2419,
+   "chars": 27908463,
+   "lines": 703598
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR07Harmonic.lean": {
+  "projectFiles": 61,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR07Pack00ArithmeticNative.lean": {
+  "projectFiles": 4,
+  "ext": [],
+  "mathlib": {
+   "modules": 0,
+   "chars": 0,
+   "lines": 0
+  },
+  "core": {
+   "modules": 2419,
+   "chars": 27908463,
+   "lines": 703598
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR08Harmonic.lean": {
+  "projectFiles": 61,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR08Pack00ArithmeticNative.lean": {
+  "projectFiles": 4,
+  "ext": [],
+  "mathlib": {
+   "modules": 0,
+   "chars": 0,
+   "lines": 0
+  },
+  "core": {
+   "modules": 2419,
+   "chars": 27908463,
+   "lines": 703598
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR09Harmonic.lean": {
+  "projectFiles": 61,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR09Pack00ArithmeticNative.lean": {
+  "projectFiles": 4,
+  "ext": [],
+  "mathlib": {
+   "modules": 0,
+   "chars": 0,
+   "lines": 0
+  },
+  "core": {
+   "modules": 2419,
+   "chars": 27908463,
+   "lines": 703598
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR10Harmonic.lean": {
+  "projectFiles": 61,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR10Pack00ArithmeticNative.lean": {
+  "projectFiles": 4,
+  "ext": [],
+  "mathlib": {
+   "modules": 0,
+   "chars": 0,
+   "lines": 0
+  },
+  "core": {
+   "modules": 2419,
+   "chars": 27908463,
+   "lines": 703598
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR11Harmonic.lean": {
+  "projectFiles": 61,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR11Pack00ArithmeticNative.lean": {
+  "projectFiles": 4,
+  "ext": [],
+  "mathlib": {
+   "modules": 0,
+   "chars": 0,
+   "lines": 0
+  },
+  "core": {
+   "modules": 2419,
+   "chars": 27908463,
+   "lines": 703598
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR12Harmonic.lean": {
+  "projectFiles": 61,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR12Pack00ArithmeticNative.lean": {
+  "projectFiles": 4,
+  "ext": [],
+  "mathlib": {
+   "modules": 0,
+   "chars": 0,
+   "lines": 0
+  },
+  "core": {
+   "modules": 2419,
+   "chars": 27908463,
+   "lines": 703598
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR13Harmonic.lean": {
+  "projectFiles": 61,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR13Pack00ArithmeticNative.lean": {
+  "projectFiles": 4,
+  "ext": [],
+  "mathlib": {
+   "modules": 0,
+   "chars": 0,
+   "lines": 0
+  },
+  "core": {
+   "modules": 2419,
+   "chars": 27908463,
+   "lines": 703598
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR14Harmonic.lean": {
+  "projectFiles": 61,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR14Pack00ArithmeticNative.lean": {
+  "projectFiles": 4,
+  "ext": [],
+  "mathlib": {
+   "modules": 0,
+   "chars": 0,
+   "lines": 0
+  },
+  "core": {
+   "modules": 2419,
+   "chars": 27908463,
+   "lines": 703598
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR14Pack04ArithmeticNative.lean": {
+  "projectFiles": 4,
+  "ext": [],
+  "mathlib": {
+   "modules": 0,
+   "chars": 0,
+   "lines": 0
+  },
+  "core": {
+   "modules": 2419,
+   "chars": 27908463,
+   "lines": 703598
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR15Harmonic.lean": {
+  "projectFiles": 61,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR15Pack00ArithmeticNative.lean": {
+  "projectFiles": 4,
+  "ext": [],
+  "mathlib": {
+   "modules": 0,
+   "chars": 0,
+   "lines": 0
+  },
+  "core": {
+   "modules": 2419,
+   "chars": 27908463,
+   "lines": 703598
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR16Harmonic.lean": {
+  "projectFiles": 61,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR16Pack00ArithmeticNative.lean": {
+  "projectFiles": 4,
+  "ext": [],
+  "mathlib": {
+   "modules": 0,
+   "chars": 0,
+   "lines": 0
+  },
+  "core": {
+   "modules": 2419,
+   "chars": 27908463,
+   "lines": 703598
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR17Harmonic.lean": {
+  "projectFiles": 61,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR17Pack00ArithmeticNative.lean": {
+  "projectFiles": 4,
+  "ext": [],
+  "mathlib": {
+   "modules": 0,
+   "chars": 0,
+   "lines": 0
+  },
+  "core": {
+   "modules": 2419,
+   "chars": 27908463,
+   "lines": 703598
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR18Harmonic.lean": {
+  "projectFiles": 61,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR18Pack00ArithmeticNative.lean": {
+  "projectFiles": 4,
+  "ext": [],
+  "mathlib": {
+   "modules": 0,
+   "chars": 0,
+   "lines": 0
+  },
+  "core": {
+   "modules": 2419,
+   "chars": 27908463,
+   "lines": 703598
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR19Harmonic.lean": {
+  "projectFiles": 61,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR19Pack00ArithmeticNative.lean": {
+  "projectFiles": 4,
+  "ext": [],
+  "mathlib": {
+   "modules": 0,
+   "chars": 0,
+   "lines": 0
+  },
+  "core": {
+   "modules": 2419,
+   "chars": 27908463,
+   "lines": 703598
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR20Harmonic.lean": {
+  "projectFiles": 61,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR20Pack00ArithmeticNative.lean": {
+  "projectFiles": 4,
+  "ext": [],
+  "mathlib": {
+   "modules": 0,
+   "chars": 0,
+   "lines": 0
+  },
+  "core": {
+   "modules": 2419,
+   "chars": 27908463,
+   "lines": 703598
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR21Harmonic.lean": {
+  "projectFiles": 61,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR21Pack00ArithmeticNative.lean": {
+  "projectFiles": 4,
+  "ext": [],
+  "mathlib": {
+   "modules": 0,
+   "chars": 0,
+   "lines": 0
+  },
+  "core": {
+   "modules": 2419,
+   "chars": 27908463,
+   "lines": 703598
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR22Harmonic.lean": {
+  "projectFiles": 61,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR22Pack00ArithmeticNative.lean": {
+  "projectFiles": 4,
+  "ext": [],
+  "mathlib": {
+   "modules": 0,
+   "chars": 0,
+   "lines": 0
+  },
+  "core": {
+   "modules": 2419,
+   "chars": 27908463,
+   "lines": 703598
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR23Harmonic.lean": {
+  "projectFiles": 61,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR23Pack00ArithmeticNative.lean": {
+  "projectFiles": 4,
+  "ext": [],
+  "mathlib": {
+   "modules": 0,
+   "chars": 0,
+   "lines": 0
+  },
+  "core": {
+   "modules": 2419,
+   "chars": 27908463,
+   "lines": 703598
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR24Harmonic.lean": {
+  "projectFiles": 61,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR24Pack00ArithmeticNative.lean": {
+  "projectFiles": 4,
+  "ext": [],
+  "mathlib": {
+   "modules": 0,
+   "chars": 0,
+   "lines": 0
+  },
+  "core": {
+   "modules": 2419,
+   "chars": 27908463,
+   "lines": 703598
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR25Harmonic.lean": {
+  "projectFiles": 61,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR25Pack00ArithmeticNative.lean": {
+  "projectFiles": 4,
+  "ext": [],
+  "mathlib": {
+   "modules": 0,
+   "chars": 0,
+   "lines": 0
+  },
+  "core": {
+   "modules": 2419,
+   "chars": 27908463,
+   "lines": 703598
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR26Harmonic.lean": {
+  "projectFiles": 61,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR26Pack00ArithmeticNative.lean": {
+  "projectFiles": 4,
+  "ext": [],
+  "mathlib": {
+   "modules": 0,
+   "chars": 0,
+   "lines": 0
+  },
+  "core": {
+   "modules": 2419,
+   "chars": 27908463,
+   "lines": 703598
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR27Harmonic.lean": {
+  "projectFiles": 61,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR27Pack00ArithmeticNative.lean": {
+  "projectFiles": 4,
+  "ext": [],
+  "mathlib": {
+   "modules": 0,
+   "chars": 0,
+   "lines": 0
+  },
+  "core": {
+   "modules": 2419,
+   "chars": 27908463,
+   "lines": 703598
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR28Harmonic.lean": {
+  "projectFiles": 61,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR28Pack00ArithmeticNative.lean": {
+  "projectFiles": 4,
+  "ext": [],
+  "mathlib": {
+   "modules": 0,
+   "chars": 0,
+   "lines": 0
+  },
+  "core": {
+   "modules": 2419,
+   "chars": 27908463,
+   "lines": 703598
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR29Harmonic.lean": {
+  "projectFiles": 61,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates-29\\generated\\BelowCert29TaylorR29Pack00ArithmeticNative.lean": {
+  "projectFiles": 4,
+  "ext": [],
+  "mathlib": {
+   "modules": 0,
+   "chars": 0,
+   "lines": 0
+  },
+  "core": {
+   "modules": 2419,
+   "chars": 27908463,
+   "lines": 703598
+  }
+ },
+ "output\\boyd-wedge\\review\\Nine-integration\\NineFactors.lean": {
+  "projectFiles": 42,
+  "ext": [
+   "Mathlib.RingTheory.Polynomial.GaussLemma"
+  ],
+  "mathlib": {
+   "modules": 3417,
+   "chars": 43708088,
+   "lines": 1100281
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "godel-monodromy\\lean\\GodelMonodromy\\BoydClean\\Schur\\Complex\\BlaschkeFactor.lean": {
+  "projectFiles": 2,
+  "ext": [
+   "Mathlib.Analysis.Complex.Basic"
+  ],
+  "mathlib": {
+   "modules": 2159,
+   "chars": 24325924,
+   "lines": 635943
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "godel-monodromy\\lean\\GodelMonodromy\\BoydClean\\SmythRow.lean": {
+  "projectFiles": 35,
+  "ext": [],
+  "mathlib": {
+   "modules": 3389,
+   "chars": 43303358,
+   "lines": 1091344
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Nine-factors-lean\\NineRemainingFactors.lean": {
+  "projectFiles": 44,
+  "ext": [],
+  "mathlib": {
+   "modules": 3418,
+   "chars": 43711990,
+   "lines": 1100412
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Nine-circles-lean\\CircleRow1.lean": {
+  "projectFiles": 32,
+  "ext": [],
+  "mathlib": {
+   "modules": 3402,
+   "chars": 43506638,
+   "lines": 1095558
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Nine-circles-lean\\CircleRow2.lean": {
+  "projectFiles": 33,
+  "ext": [],
+  "mathlib": {
+   "modules": 3402,
+   "chars": 43506638,
+   "lines": 1095558
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Nine-circles-lean\\CircleRow3.lean": {
+  "projectFiles": 33,
+  "ext": [],
+  "mathlib": {
+   "modules": 3402,
+   "chars": 43506638,
+   "lines": 1095558
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Nine-circles-lean\\CircleRow4.lean": {
+  "projectFiles": 33,
+  "ext": [],
+  "mathlib": {
+   "modules": 3402,
+   "chars": 43506638,
+   "lines": 1095558
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "godel-monodromy\\lean\\GodelMonodromy\\BoydClean\\Basic\\Roots.lean": {
+  "projectFiles": 3,
+  "ext": [
+   "Mathlib.Analysis.SpecialFunctions.Log.Basic",
+   "Mathlib.Analysis.SpecialFunctions.Exp"
+  ],
+  "mathlib": {
+   "modules": 3371,
+   "chars": 43054864,
+   "lines": 1084591
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "godel-monodromy\\lean\\GodelMonodromy\\BoydClean\\Reduction\\InsideOutside.lean": {
+  "projectFiles": 21,
+  "ext": [],
+  "mathlib": {
+   "modules": 3386,
+   "chars": 43266301,
+   "lines": 1090339
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "godel-monodromy\\lean\\GodelMonodromy\\BoydClean\\Schur\\Locality.lean": {
+  "projectFiles": 5,
+  "ext": [],
+  "mathlib": {
+   "modules": 1834,
+   "chars": 19366080,
+   "lines": 515205
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-energy\\RadialCosts.lean": {
+  "projectFiles": 55,
+  "ext": [
+   "Mathlib.MeasureTheory.Integral.IntervalIntegral.TrapezoidalRule"
+  ],
+  "mathlib": {
+   "modules": 3418,
+   "chars": 43722367,
+   "lines": 1100545
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-coefficients\\Carlson.lean": {
+  "projectFiles": 3,
+  "ext": [
+   "Mathlib.Analysis.RCLike.Basic"
+  ],
+  "mathlib": {
+   "modules": 2159,
+   "chars": 24325924,
+   "lines": 635943
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Nine-trace\\NineTrace.lean": {
+  "projectFiles": 5,
+  "ext": [
+   "Mathlib.Analysis.Complex.Hadamard",
+   "Mathlib.Analysis.Calculus.Deriv.Polynomial",
+   "Mathlib.Analysis.SpecialFunctions.Complex.Log",
+   "Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp"
+  ],
+  "mathlib": {
+   "modules": 3386,
+   "chars": 43290157,
+   "lines": 1089678
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Nine-trace\\NineTraceExclusion.lean": {
+  "projectFiles": 4,
+  "ext": [
+   "Mathlib.FieldTheory.Extension"
+  ],
+  "mathlib": {
+   "modules": 3371,
+   "chars": 43054864,
+   "lines": 1084591
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "godel-monodromy\\lean\\GodelMonodromy\\BoydClean\\Arith\\Splitting.lean": {
+  "projectFiles": 17,
+  "ext": [],
+  "mathlib": {
+   "modules": 3385,
+   "chars": 43262765,
+   "lines": 1090226
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "godel-monodromy\\lean\\GodelMonodromy\\BoydClean\\Schur\\RootCount.lean": {
+  "projectFiles": 8,
+  "ext": [],
+  "mathlib": {
+   "modules": 3568,
+   "chars": 45656629,
+   "lines": 1145933
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "godel-monodromy\\lean\\GodelMonodromy\\BoydClean\\Reduction\\SchurTriple.lean": {
+  "projectFiles": 22,
+  "ext": [],
+  "mathlib": {
+   "modules": 3386,
+   "chars": 43266301,
+   "lines": 1090339
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "godel-monodromy\\lean\\GodelMonodromy\\BoydClean\\Rows\\Smyth\\Bounds.lean": {
+  "projectFiles": 2,
+  "ext": [],
+  "mathlib": {
+   "modules": 1833,
+   "chars": 19358058,
+   "lines": 514950
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "godel-monodromy\\lean\\GodelMonodromy\\BoydClean\\Rows\\Smyth\\Inequalities.lean": {
+  "projectFiles": 1,
+  "ext": [
+   "Mathlib.Basic.Real.Basic",
+   "Mathlib.Tactic.Linarith",
+   "Mathlib.Tactic.FieldSimp",
+   "Mathlib.Tactic.Positivity",
+   "Mathlib.Tactic.NormNum",
+   "Mathlib.Tactic.Ring"
+  ],
+  "mathlib": {
+   "modules": 1013,
+   "chars": 9026980,
+   "lines": 238647
+  },
+  "core": {
+   "modules": 1496,
+   "chars": 20950188,
+   "lines": 524258
+  }
+ },
+ "godel-monodromy\\lean\\GodelMonodromy\\BoydClean\\Basic\\Theta.lean": {
+  "projectFiles": 1,
+  "ext": [
+   "Mathlib.Analysis.SpecialFunctions.Pow.Real",
+   "Mathlib.Topology.Algebra.Polynomial",
+   "Mathlib.Tactic.Linarith",
+   "Mathlib.Tactic.NormNum",
+   "Mathlib.Tactic.LinearCombination"
+  ],
+  "mathlib": {
+   "modules": 2159,
+   "chars": 24673059,
+   "lines": 642981
+  },
+  "core": {
+   "modules": 1504,
+   "chars": 21042668,
+   "lines": 526552
+  }
+ },
+ "godel-monodromy\\lean\\GodelMonodromy\\BoydClean\\Basic\\Reverse.lean": {
+  "projectFiles": 1,
+  "ext": [
+   "Mathlib.Algebra.Polynomial.Reverse",
+   "Mathlib.Algebra.Polynomial.Expand",
+   "Mathlib.RingTheory.Polynomial.Content"
+  ],
+  "mathlib": {
+   "modules": 1666,
+   "chars": 17417713,
+   "lines": 462834
+  },
+  "core": {
+   "modules": 1504,
+   "chars": 21042668,
+   "lines": 526552
+  }
+ },
+ "godel-monodromy\\lean\\GodelMonodromy\\BoydAssembly.lean": {
+  "projectFiles": 17,
+  "ext": [
+   "Mathlib"
+  ],
+  "mathlib": {
+   "modules": 9117,
+   "chars": 98444568,
+   "lines": 2434353
+  },
+  "core": {
+   "modules": 1894,
+   "chars": 24423773,
+   "lines": 618624
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates\\BelowCertTaylorData.lean": {
+  "projectFiles": 64,
+  "ext": [
+   "Mathlib.Data.List.Forall2"
+  ],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates\\BelowCertTaylorFastCompute.lean": {
+  "projectFiles": 2,
+  "ext": [],
+  "mathlib": {
+   "modules": 0,
+   "chars": 0,
+   "lines": 0
+  },
+  "core": {
+   "modules": 2419,
+   "chars": 27908463,
+   "lines": 703598
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates\\BelowCertTaylorDataCompute.lean": {
+  "projectFiles": 2,
+  "ext": [],
+  "mathlib": {
+   "modules": 0,
+   "chars": 0,
+   "lines": 0
+  },
+  "core": {
+   "modules": 2419,
+   "chars": 27908463,
+   "lines": 703598
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates\\BelowCertCircle.lean": {
+  "projectFiles": 34,
+  "ext": [],
+  "mathlib": {
+   "modules": 3403,
+   "chars": 43510540,
+   "lines": 1095689
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates\\BelowCertArithmetic.lean": {
+  "projectFiles": 33,
+  "ext": [],
+  "mathlib": {
+   "modules": 3403,
+   "chars": 43510540,
+   "lines": 1095689
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Nine-energy\\NineEnergy.lean": {
+  "projectFiles": 31,
+  "ext": [
+   "Mathlib.Analysis.Convex.Deriv",
+   "Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp"
+  ],
+  "mathlib": {
+   "modules": 3407,
+   "chars": 43568582,
+   "lines": 1097424
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Nine-factors-lean\\NineSchur.lean": {
+  "projectFiles": 1,
+  "ext": [
+   "Mathlib.Algebra.Polynomial.Reverse",
+   "Mathlib.Analysis.Complex.Polynomial.Basic",
+   "Mathlib.Data.List.GetD",
+   "Mathlib.Data.List.OfFn"
+  ],
+  "mathlib": {
+   "modules": 3052,
+   "chars": 38657977,
+   "lines": 973233
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates\\factors\\BelowCertIntegerFactors1.lean": {
+  "projectFiles": 73,
+  "ext": [],
+  "mathlib": {
+   "modules": 3427,
+   "chars": 43808446,
+   "lines": 1102774
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates\\factors\\BelowCertIntegerFactors2.lean": {
+  "projectFiles": 74,
+  "ext": [],
+  "mathlib": {
+   "modules": 3427,
+   "chars": 43808446,
+   "lines": 1102774
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates\\factors\\BelowCertIntegerFactors3.lean": {
+  "projectFiles": 73,
+  "ext": [],
+  "mathlib": {
+   "modules": 3427,
+   "chars": 43808446,
+   "lines": 1102774
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates\\factors\\BelowCertIntegerFactors4.lean": {
+  "projectFiles": 73,
+  "ext": [],
+  "mathlib": {
+   "modules": 3427,
+   "chars": 43808446,
+   "lines": 1102774
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates\\factors\\BelowCertIntegerFactors5.lean": {
+  "projectFiles": 73,
+  "ext": [],
+  "mathlib": {
+   "modules": 3427,
+   "chars": 43808446,
+   "lines": 1102774
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates\\factors\\BelowCertIntegerFactors6.lean": {
+  "projectFiles": 73,
+  "ext": [],
+  "mathlib": {
+   "modules": 3427,
+   "chars": 43808446,
+   "lines": 1102774
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates\\factors\\BelowCertFiniteFactors.lean": {
+  "projectFiles": 3,
+  "ext": [
+   "Mathlib.Data.ZMod.Basic"
+  ],
+  "mathlib": {
+   "modules": 3069,
+   "chars": 38841529,
+   "lines": 977600
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Nine-integration\\NineRow.lean": {
+  "projectFiles": 40,
+  "ext": [],
+  "mathlib": {
+   "modules": 3417,
+   "chars": 43708088,
+   "lines": 1100281
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "godel-monodromy\\lean\\GodelMonodromy\\BoydClean\\Schur\\Contraction.lean": {
+  "projectFiles": 1,
+  "ext": [
+   "Mathlib.RingTheory.PowerSeries.Inverse",
+   "Mathlib.Algebra.BigOperators.Intervals",
+   "Mathlib.Basic.Real.Basic",
+   "Mathlib.Tactic.Linarith",
+   "Mathlib.Tactic.Ring",
+   "Mathlib.Tactic.Positivity"
+  ],
+  "mathlib": {
+   "modules": 1833,
+   "chars": 19358058,
+   "lines": 514950
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "godel-monodromy\\lean\\GodelMonodromy\\BoydClean\\Rows\\Smyth\\Row.lean": {
+  "projectFiles": 33,
+  "ext": [],
+  "mathlib": {
+   "modules": 3389,
+   "chars": 43303358,
+   "lines": 1091344
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Nine-circles-lean\\CircleCommon.lean": {
+  "projectFiles": 31,
+  "ext": [
+   "Mathlib.Analysis.SpecialFunctions.Log.Deriv",
+   "Mathlib.Analysis.Complex.ExponentialBounds"
+  ],
+  "mathlib": {
+   "modules": 3402,
+   "chars": 43506638,
+   "lines": 1095558
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Nine-circles-lean\\CircleExpanded.lean": {
+  "projectFiles": 32,
+  "ext": [],
+  "mathlib": {
+   "modules": 3402,
+   "chars": 43506638,
+   "lines": 1095558
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "godel-monodromy\\lean\\GodelMonodromy\\BoydClean\\Statement.lean": {
+  "projectFiles": 2,
+  "ext": [
+   "Mathlib.RingTheory.Polynomial.Cyclotomic.Basic",
+   "Mathlib.Analysis.Complex.Polynomial.Basic",
+   "Mathlib.Analysis.SpecialFunctions.Pow.Real"
+  ],
+  "mathlib": {
+   "modules": 3371,
+   "chars": 43054864,
+   "lines": 1084591
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "godel-monodromy\\lean\\GodelMonodromy\\BoydClean\\Reduction\\RootPolys.lean": {
+  "projectFiles": 19,
+  "ext": [],
+  "mathlib": {
+   "modules": 3385,
+   "chars": 43262765,
+   "lines": 1090226
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "godel-monodromy\\lean\\GodelMonodromy\\BoydClean\\Reduction\\SignedBlaschke.lean": {
+  "projectFiles": 18,
+  "ext": [
+   "Mathlib.Basic.Real.Sign"
+  ],
+  "mathlib": {
+   "modules": 3386,
+   "chars": 43266301,
+   "lines": 1090339
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "godel-monodromy\\lean\\GodelMonodromy\\BoydClean\\Schur\\LogDerivCoeff.lean": {
+  "projectFiles": 2,
+  "ext": [
+   "Mathlib.RingTheory.PowerSeries.Inverse",
+   "Mathlib.Algebra.BigOperators.Intervals",
+   "Mathlib.Basic.Real.Basic",
+   "Mathlib.Tactic.Ring",
+   "Mathlib.Tactic.LinearCombination",
+   "Mathlib.Tactic.FieldSimp",
+   "Mathlib.Tactic.Positivity"
+  ],
+  "mathlib": {
+   "modules": 1833,
+   "chars": 19358058,
+   "lines": 514950
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "godel-monodromy\\lean\\GodelMonodromy\\BoydClean\\Schur\\Algorithm.lean": {
+  "projectFiles": 4,
+  "ext": [],
+  "mathlib": {
+   "modules": 1834,
+   "chars": 19366080,
+   "lines": 515205
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-energy\\Fejer.lean": {
+  "projectFiles": 33,
+  "ext": [],
+  "mathlib": {
+   "modules": 3407,
+   "chars": 43568582,
+   "lines": 1097424
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "godel-monodromy\\lean\\GodelMonodromy\\BoydClean\\Arith\\ResultantLog.lean": {
+  "projectFiles": 3,
+  "ext": [
+   "Mathlib.RingTheory.Polynomial.Resultant.Basic",
+   "Mathlib.Analysis.SpecialFunctions.Log.Basic"
+  ],
+  "mathlib": {
+   "modules": 3373,
+   "chars": 43113594,
+   "lines": 1085816
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "godel-monodromy\\lean\\GodelMonodromy\\BoydClean\\Arith\\LogSeries.lean": {
+  "projectFiles": 5,
+  "ext": [
+   "Mathlib.RingTheory.PowerSeries.Order"
+  ],
+  "mathlib": {
+   "modules": 3384,
+   "chars": 43254743,
+   "lines": 1089971
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "godel-monodromy\\lean\\GodelMonodromy\\BoydClean\\Arith\\RootSums.lean": {
+  "projectFiles": 12,
+  "ext": [],
+  "mathlib": {
+   "modules": 3083,
+   "chars": 39074223,
+   "lines": 984464
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "godel-monodromy\\lean\\GodelMonodromy\\BoydClean\\Basic\\MahlerRadius.lean": {
+  "projectFiles": 1,
+  "ext": [
+   "Mathlib.Analysis.Polynomial.MahlerMeasure"
+  ],
+  "mathlib": {
+   "modules": 3254,
+   "chars": 41319026,
+   "lines": 1035975
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "godel-monodromy\\lean\\GodelMonodromy\\BoydClean\\Schur\\SchurCohn.lean": {
+  "projectFiles": 3,
+  "ext": [
+   "Mathlib.LinearAlgebra.Complex.Module"
+  ],
+  "mathlib": {
+   "modules": 3051,
+   "chars": 38654075,
+   "lines": 973102
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "godel-monodromy\\lean\\GodelMonodromy\\BoydF345Chain\\Chain.lean": {
+  "projectFiles": 1,
+  "ext": [
+   "Mathlib"
+  ],
+  "mathlib": {
+   "modules": 9117,
+   "chars": 98444568,
+   "lines": 2434353
+  },
+  "core": {
+   "modules": 1894,
+   "chars": 24423773,
+   "lines": 618624
+  }
+ },
+ "godel-monodromy\\lean\\GodelMonodromy\\BoydF345\\Logic.lean": {
+  "projectFiles": 1,
+  "ext": [
+   "Mathlib.Algebra.BigOperators.Intervals",
+   "Mathlib.Order.Interval.Finset.Nat",
+   "Mathlib.Algebra.Order.Interval.Finset.SuccPred",
+   "Mathlib.Tactic.Positivity",
+   "Mathlib.Tactic.Linarith",
+   "Mathlib.Tactic.LinearCombination",
+   "Mathlib.Tactic.FieldSimp",
+   "Mathlib.Analysis.Complex.Trigonometric"
+  ],
+  "mathlib": {
+   "modules": 1587,
+   "chars": 16507962,
+   "lines": 431471
+  },
+  "core": {
+   "modules": 1503,
+   "chars": 21035473,
+   "lines": 526384
+  }
+ },
+ "godel-monodromy\\lean\\GodelMonodromy\\BoydF345\\SchurAlgebra3.lean": {
+  "projectFiles": 1,
+  "ext": [
+   "Mathlib.Tactic.LinearCombination",
+   "Mathlib.Tactic.FieldSimp",
+   "Mathlib.Tactic.Ring",
+   "Mathlib.Data.Real.Basic"
+  ],
+  "mathlib": {
+   "modules": 867,
+   "chars": 7442935,
+   "lines": 195778
+  },
+  "core": {
+   "modules": 1496,
+   "chars": 20950188,
+   "lines": 524258
+  }
+ },
+ "godel-monodromy\\lean\\GodelMonodromy\\BoydF345\\SchurAlgebra4.lean": {
+  "projectFiles": 1,
+  "ext": [
+   "Mathlib.Tactic.LinearCombination",
+   "Mathlib.Tactic.FieldSimp",
+   "Mathlib.Tactic.Ring",
+   "Mathlib.Data.Real.Basic"
+  ],
+  "mathlib": {
+   "modules": 867,
+   "chars": 7442935,
+   "lines": 195778
+  },
+  "core": {
+   "modules": 1496,
+   "chars": 20950188,
+   "lines": 524258
+  }
+ },
+ "godel-monodromy\\lean\\GodelMonodromy\\BoydF345A\\Elementary.lean": {
+  "projectFiles": 1,
+  "ext": [
+   "Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp",
+   "Mathlib.Analysis.Calculus.MeanValue",
+   "Mathlib.Analysis.Complex.Exponential"
+  ],
+  "mathlib": {
+   "modules": 2215,
+   "chars": 26067202,
+   "lines": 672639
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "godel-monodromy\\lean\\GodelMonodromy\\BoydF345A\\S0Index.lean": {
+  "projectFiles": 1,
+  "ext": [
+   "Mathlib.Algebra.Polynomial.Roots",
+   "Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp",
+   "Mathlib.Tactic.Linarith",
+   "Mathlib.Tactic.Positivity"
+  ],
+  "mathlib": {
+   "modules": 2267,
+   "chars": 26827766,
+   "lines": 692021
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "godel-monodromy\\lean\\GodelMonodromy\\BoydF345A\\StripMax.lean": {
+  "projectFiles": 1,
+  "ext": [
+   "Mathlib.Analysis.Complex.PhragmenLindelof",
+   "Mathlib.Analysis.Complex.ReImTopology"
+  ],
+  "mathlib": {
+   "modules": 2903,
+   "chars": 36645991,
+   "lines": 924935
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "godel-monodromy\\lean\\GodelMonodromy\\BoydF345A\\CertOutside.lean": {
+  "projectFiles": 2,
+  "ext": [
+   "Mathlib.Analysis.SpecialFunctions.Complex.Log"
+  ],
+  "mathlib": {
+   "modules": 2903,
+   "chars": 36645991,
+   "lines": 924935
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "godel-monodromy\\lean\\GodelMonodromy\\BoydF345A\\CertInside.lean": {
+  "projectFiles": 2,
+  "ext": [
+   "Mathlib.Analysis.SpecialFunctions.Complex.Log",
+   "Mathlib.Algebra.BigOperators.Group.Finset.Basic"
+  ],
+  "mathlib": {
+   "modules": 2903,
+   "chars": 36645991,
+   "lines": 924935
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "godel-monodromy\\lean\\GodelMonodromy\\BoydF345A\\SchurAlgebra3.lean": {
+  "projectFiles": 1,
+  "ext": [
+   "Mathlib.Tactic.LinearCombination",
+   "Mathlib.Tactic.FieldSimp",
+   "Mathlib.Tactic.Ring",
+   "Mathlib.Data.Real.Basic"
+  ],
+  "mathlib": {
+   "modules": 867,
+   "chars": 7442935,
+   "lines": 195778
+  },
+  "core": {
+   "modules": 1496,
+   "chars": 20950188,
+   "lines": 524258
+  }
+ },
+ "godel-monodromy\\lean\\GodelMonodromy\\BoydF345A\\Sch5K5.lean": {
+  "projectFiles": 2,
+  "ext": [
+   "Mathlib.Tactic.LinearCombination",
+   "Mathlib.Tactic.FieldSimp",
+   "Mathlib.Tactic.Ring",
+   "Mathlib.Data.Real.Basic"
+  ],
+  "mathlib": {
+   "modules": 867,
+   "chars": 7442935,
+   "lines": 195778
+  },
+  "core": {
+   "modules": 1496,
+   "chars": 20950188,
+   "lines": 524258
+  }
+ },
+ "godel-monodromy\\lean\\GodelMonodromy\\BoydF345A\\Sch5Step4.lean": {
+  "projectFiles": 1,
+  "ext": [
+   "Mathlib.Tactic.LinearCombination",
+   "Mathlib.Tactic.Ring",
+   "Mathlib.Data.Real.Basic"
+  ],
+  "mathlib": {
+   "modules": 850,
+   "chars": 7230582,
+   "lines": 190165
+  },
+  "core": {
+   "modules": 1496,
+   "chars": 20950188,
+   "lines": 524258
+  }
+ },
+ "godel-monodromy\\lean\\GodelMonodromy\\BoydEngine\\Engine.lean": {
+  "projectFiles": 1,
+  "ext": [
+   "Mathlib.Order.Basic",
+   "Mathlib.Data.List.Basic",
+   "Mathlib.Data.Rat.Defs",
+   "Mathlib.Order.Interval.Set.Basic",
+   "Mathlib.Tactic.Linarith",
+   "Mathlib.Basic.Real.Basic",
+   "Mathlib.Algebra.Order.Archimedean.Real.Basic",
+   "Mathlib.Algebra.Order.Floor.Semiring",
+   "Mathlib.Tactic.FieldSimp",
+   "Mathlib.Tactic.Positivity",
+   "Mathlib.Tactic.Push"
+  ],
+  "mathlib": {
+   "modules": 1033,
+   "chars": 9284572,
+   "lines": 245711
+  },
+  "core": {
+   "modules": 1496,
+   "chars": 20950188,
+   "lines": 524258
+  }
+ },
+ "godel-monodromy\\lean\\GodelMonodromy\\BoydEngine\\MeanValue.lean": {
+  "projectFiles": 1,
+  "ext": [
+   "Mathlib.Analysis.Calculus.MeanValue",
+   "Mathlib.Analysis.Calculus.FDeriv.Comp",
+   "Mathlib.Analysis.Calculus.FDeriv.Add",
+   "Mathlib.Analysis.Calculus.FDeriv.Mul",
+   "Mathlib.Tactic.Linarith",
+   "Mathlib.Tactic.Positivity"
+  ],
+  "mathlib": {
+   "modules": 2110,
+   "chars": 24506305,
+   "lines": 632383
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "godel-monodromy\\lean\\GodelMonodromy\\BoydEngine\\Toeplitz.lean": {
+  "projectFiles": 1,
+  "ext": [
+   "Mathlib.Analysis.Complex.Basic",
+   "Mathlib.Algebra.BigOperators.Fin",
+   "Mathlib.Tactic.Linarith",
+   "Mathlib.Tactic.Ring",
+   "Mathlib.Tactic.Positivity",
+   "Mathlib.Tactic.FieldSimp",
+   "Mathlib.Tactic.NormNum"
+  ],
+  "mathlib": {
+   "modules": 1918,
+   "chars": 21312885,
+   "lines": 557222
+  },
+  "core": {
+   "modules": 1504,
+   "chars": 21042668,
+   "lines": 526552
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates\\BelowCertTaylorCap.lean": {
+  "projectFiles": 62,
+  "ext": [],
+  "mathlib": {
+   "modules": 3419,
+   "chars": 43717034,
+   "lines": 1100544
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates\\BelowCertTaylorCompute.lean": {
+  "projectFiles": 1,
+  "ext": [
+   "Lean"
+  ],
+  "mathlib": {
+   "modules": 0,
+   "chars": 0,
+   "lines": 0
+  },
+  "core": {
+   "modules": 2419,
+   "chars": 27908463,
+   "lines": 703598
+  }
+ },
+ "godel-monodromy\\lean\\GodelMonodromy\\BoydClean\\LargeDegree\\Jet.lean": {
+  "projectFiles": 4,
+  "ext": [],
+  "mathlib": {
+   "modules": 1833,
+   "chars": 19358058,
+   "lines": 514950
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "godel-monodromy\\lean\\GodelMonodromy\\BoydClean\\LargeDegree\\Scaled.lean": {
+  "projectFiles": 27,
+  "ext": [],
+  "mathlib": {
+   "modules": 3386,
+   "chars": 43266301,
+   "lines": 1090339
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "godel-monodromy\\lean\\GodelMonodromy\\BoydClean\\ScaledEnergy.lean": {
+  "projectFiles": 9,
+  "ext": [
+   "Mathlib.Analysis.SpecialFunctions.Complex.LogBounds"
+  ],
+  "mathlib": {
+   "modules": 3389,
+   "chars": 43320088,
+   "lines": 1090671
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates\\factors\\BelowCertModP2Part1.lean": {
+  "projectFiles": 4,
+  "ext": [],
+  "mathlib": {
+   "modules": 3069,
+   "chars": 38841529,
+   "lines": 977600
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates\\factors\\BelowCertModP2Part2.lean": {
+  "projectFiles": 4,
+  "ext": [],
+  "mathlib": {
+   "modules": 3069,
+   "chars": 38841529,
+   "lines": 977600
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates\\factors\\BelowCertModP2Part3.lean": {
+  "projectFiles": 4,
+  "ext": [],
+  "mathlib": {
+   "modules": 3069,
+   "chars": 38841529,
+   "lines": 977600
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates\\factors\\BelowCertModP2Part4.lean": {
+  "projectFiles": 4,
+  "ext": [],
+  "mathlib": {
+   "modules": 3069,
+   "chars": 38841529,
+   "lines": 977600
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates\\factors\\BelowCertModP3Part1.lean": {
+  "projectFiles": 4,
+  "ext": [],
+  "mathlib": {
+   "modules": 3069,
+   "chars": 38841529,
+   "lines": 977600
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates\\factors\\BelowCertModP3Part2.lean": {
+  "projectFiles": 4,
+  "ext": [],
+  "mathlib": {
+   "modules": 3069,
+   "chars": 38841529,
+   "lines": 977600
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates\\factors\\BelowCertModP3Part3.lean": {
+  "projectFiles": 4,
+  "ext": [],
+  "mathlib": {
+   "modules": 3069,
+   "chars": 38841529,
+   "lines": 977600
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates\\factors\\BelowCertModP5Part1.lean": {
+  "projectFiles": 4,
+  "ext": [],
+  "mathlib": {
+   "modules": 3069,
+   "chars": 38841529,
+   "lines": 977600
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates\\factors\\BelowCertModP5Part2.lean": {
+  "projectFiles": 4,
+  "ext": [],
+  "mathlib": {
+   "modules": 3069,
+   "chars": 38841529,
+   "lines": 977600
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates\\factors\\BelowCertModP7Part1.lean": {
+  "projectFiles": 4,
+  "ext": [],
+  "mathlib": {
+   "modules": 3069,
+   "chars": 38841529,
+   "lines": 977600
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates\\factors\\BelowCertModP11Part1.lean": {
+  "projectFiles": 4,
+  "ext": [],
+  "mathlib": {
+   "modules": 3069,
+   "chars": 38841529,
+   "lines": 977600
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates\\factors\\BelowCertQuarticFactor.lean": {
+  "projectFiles": 61,
+  "ext": [],
+  "mathlib": {
+   "modules": 3427,
+   "chars": 43808446,
+   "lines": 1102774
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "godel-monodromy\\lean\\GodelMonodromy\\BoydClean\\LargeDegree\\Row.lean": {
+  "projectFiles": 33,
+  "ext": [],
+  "mathlib": {
+   "modules": 3404,
+   "chars": 43531525,
+   "lines": 1096419
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Nine-quartic\\NineQuartic.lean": {
+  "projectFiles": 1,
+  "ext": [
+   "Mathlib.Basic.Real.Basic",
+   "Mathlib.Tactic.FieldSimp",
+   "Mathlib.Tactic.FinCases",
+   "Mathlib.Tactic.Linarith",
+   "Mathlib.Tactic.NormNum",
+   "Mathlib.Tactic.Positivity",
+   "Mathlib.Tactic.Ring"
+  ],
+  "mathlib": {
+   "modules": 1014,
+   "chars": 9031805,
+   "lines": 238787
+  },
+  "core": {
+   "modules": 1496,
+   "chars": 20950188,
+   "lines": 524258
+  }
+ },
+ "output\\boyd-wedge\\review\\Nine-weighted\\NineWeighted.lean": {
+  "projectFiles": 4,
+  "ext": [
+   "Mathlib.Algebra.BigOperators.Module"
+  ],
+  "mathlib": {
+   "modules": 1834,
+   "chars": 19361187,
+   "lines": 515036
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Nine-integration\\NineData.lean": {
+  "projectFiles": 30,
+  "ext": [],
+  "mathlib": {
+   "modules": 3401,
+   "chars": 43501594,
+   "lines": 1095426
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "godel-monodromy\\lean\\GodelMonodromy\\BoydClean\\Reduction\\LemmaS0.lean": {
+  "projectFiles": 28,
+  "ext": [],
+  "mathlib": {
+   "modules": 3389,
+   "chars": 43303358,
+   "lines": 1091344
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "godel-monodromy\\lean\\GodelMonodromy\\BoydClean\\Basic\\RealRootPoly.lean": {
+  "projectFiles": 1,
+  "ext": [
+   "Mathlib.Analysis.Complex.Polynomial.Basic"
+  ],
+  "mathlib": {
+   "modules": 3051,
+   "chars": 38654075,
+   "lines": 973102
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "godel-monodromy\\lean\\GodelMonodromy\\BoydClean\\Basic\\EulerDeriv.lean": {
+  "projectFiles": 1,
+  "ext": [
+   "Mathlib.RingTheory.PowerSeries.Basic",
+   "Mathlib.Algebra.BigOperators.Intervals",
+   "Mathlib.Tactic.Ring"
+  ],
+  "mathlib": {
+   "modules": 1437,
+   "chars": 14194462,
+   "lines": 380566
+  },
+  "core": {
+   "modules": 1496,
+   "chars": 20950188,
+   "lines": 524258
+  }
+ },
+ "godel-monodromy\\lean\\GodelMonodromy\\BoydClean\\Schur\\Mobius.lean": {
+  "projectFiles": 2,
+  "ext": [
+   "Mathlib.Tactic.LinearCombination"
+  ],
+  "mathlib": {
+   "modules": 1833,
+   "chars": 19358058,
+   "lines": 514950
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "godel-monodromy\\lean\\GodelMonodromy\\BoydClean\\Schur\\Shift.lean": {
+  "projectFiles": 2,
+  "ext": [
+   "Mathlib.RingTheory.PowerSeries.Trunc"
+  ],
+  "mathlib": {
+   "modules": 1834,
+   "chars": 19366080,
+   "lines": 515205
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-energy\\Resultant.lean": {
+  "projectFiles": 32,
+  "ext": [],
+  "mathlib": {
+   "modules": 3407,
+   "chars": 43568582,
+   "lines": 1097424
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "godel-monodromy\\lean\\GodelMonodromy\\BoydClean\\Schur\\Blaschke.lean": {
+  "projectFiles": 8,
+  "ext": [],
+  "mathlib": {
+   "modules": 3083,
+   "chars": 39074223,
+   "lines": 984464
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "godel-monodromy\\lean\\GodelMonodromy\\BoydClean\\Arith\\EulerDerivFactors.lean": {
+  "projectFiles": 2,
+  "ext": [
+   "Mathlib.Analysis.Complex.Basic"
+  ],
+  "mathlib": {
+   "modules": 1972,
+   "chars": 22055992,
+   "lines": 577332
+  },
+  "core": {
+   "modules": 1504,
+   "chars": 21042668,
+   "lines": 526552
+  }
+ },
+ "godel-monodromy\\lean\\GodelMonodromy\\BoydF345A\\Sch5Defs.lean": {
+  "projectFiles": 1,
+  "ext": [
+   "Mathlib.Tactic.LinearCombination",
+   "Mathlib.Tactic.FieldSimp",
+   "Mathlib.Tactic.Ring",
+   "Mathlib.Data.Real.Basic"
+  ],
+  "mathlib": {
+   "modules": 867,
+   "chars": 7442935,
+   "lines": 195778
+  },
+  "core": {
+   "modules": 1496,
+   "chars": 20950188,
+   "lines": 524258
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates\\BelowCertTaylorLog.lean": {
+  "projectFiles": 38,
+  "ext": [],
+  "mathlib": {
+   "modules": 3403,
+   "chars": 43510540,
+   "lines": 1095689
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "godel-monodromy\\lean\\GodelMonodromy\\BoydClean\\Reduction\\IndexBound.lean": {
+  "projectFiles": 26,
+  "ext": [],
+  "mathlib": {
+   "modules": 3386,
+   "chars": 43266301,
+   "lines": 1090339
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "godel-monodromy\\lean\\GodelMonodromy\\BoydClean\\LargeDegree\\Bounds.lean": {
+  "projectFiles": 10,
+  "ext": [],
+  "mathlib": {
+   "modules": 3389,
+   "chars": 43320088,
+   "lines": 1090671
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Nine-scalar\\Scalar.lean": {
+  "projectFiles": 1,
+  "ext": [
+   "Mathlib.Analysis.Complex.Trigonometric",
+   "Mathlib.Tactic.Linarith",
+   "Mathlib.Tactic.Positivity"
+  ],
+  "mathlib": {
+   "modules": 1584,
+   "chars": 16470889,
+   "lines": 430620
+  },
+  "core": {
+   "modules": 1503,
+   "chars": 21035473,
+   "lines": 526384
+  }
+ },
+ "godel-monodromy\\lean\\GodelMonodromy\\BoydClean\\Basic\\Hyperbolic.lean": {
+  "projectFiles": 1,
+  "ext": [
+   "Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp",
+   "Mathlib.Analysis.Calculus.MeanValue"
+  ],
+  "mathlib": {
+   "modules": 2215,
+   "chars": 26067202,
+   "lines": 672639
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates\\BelowCertTaylor.lean": {
+  "projectFiles": 37,
+  "ext": [],
+  "mathlib": {
+   "modules": 3403,
+   "chars": 43510540,
+   "lines": 1095689
+  },
+  "core": {
+   "modules": 2424,
+   "chars": 27949245,
+   "lines": 704851
+  }
+ },
+ "godel-monodromy\\lean\\GodelMonodromy\\BoydClean\\Schur\\Rigidity.lean": {
+  "projectFiles": 5,
+  "ext": [],
+  "mathlib": {
+   "modules": 1834,
+   "chars": 19366080,
+   "lines": 515205
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ },
+ "output\\boyd-wedge\\review\\Below-certificates\\BelowCertFastLog.lean": {
+  "projectFiles": 35,
+  "ext": [],
+  "mathlib": {
+   "modules": 3403,
+   "chars": 43510540,
+   "lines": 1095689
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  }
+ }
+}

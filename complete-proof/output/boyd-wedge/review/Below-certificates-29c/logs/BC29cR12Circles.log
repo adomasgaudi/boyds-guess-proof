@@ -1,0 +1,22 @@
+Guarded check of BC29cR12Circles
+'BoydClean.BelowCert29c.row12_circles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row12_circles._native.native_decide.ax_1_1]
+Lean peak sampled working set 1999 MiB
+Lean peak sampled private commit 4828 MiB
+Lean compiler elapsed 29.23 s
+Native audit PASS BC29cR12Circles sha256=1101c4b0a97e582e39ba4b2bbf7e68c2bf7ab8d09d76c6be1625010da4f220a5
+BC29cR12Circles: exit 0, elapsed 29.38 s
+BC29cR12Circles: staged in 29.50 s
+Guarded check of BC29cR12Circles
+'BoydClean.BelowCert29c.row12_circles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row12_circles._native.native_decide.ax_1_1]
+Lean peak sampled working set 1998 MiB
+Lean peak sampled private commit 4832 MiB
+Lean compiler elapsed 23.69 s
+Native audit PASS BC29cR12Circles sha256=9e8ea35f6ec9c8da608ac1d893164423dfef0508a04bc2dde4d0f1415041a155
+BC29cR12Circles: exit 0, elapsed 38.02 s
+BC29cR12Circles: staged in 38.14 s

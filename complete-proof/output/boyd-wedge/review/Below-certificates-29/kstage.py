@@ -61,8 +61,11 @@ def run_one(module, log, floor):
     start = time.monotonic()
     args = [sys.executable, "-B", str(HERE / "stage.py"), "--one", module, "--retry"]
     compiler = None
+    # No console window for the stage process or anything it inherits a console to.
+    flags = getattr(subprocess, "CREATE_NO_WINDOW", 0)
     with subprocess.Popen(args, cwd=HERE, stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
-                          text=True, encoding="utf-8", errors="replace") as child:
+                          text=True, encoding="utf-8", errors="replace",
+                          creationflags=flags) as child:
         for line in child.stdout:
             print(line, end="", flush=True)
             log.write(line)
@@ -88,7 +91,10 @@ def main():
     parser.add_argument("modules", nargs="+")
     parser.add_argument("--log", default="kernel-stage")
     parser.add_argument("--floor", type=float, default=8.0, help="commit headroom GiB before start")
+    parser.add_argument("--limit", type=float, default=6.0, help="kill a Lean process above this private commit (GiB)")
     args = parser.parse_args()
+    global LIMIT
+    LIMIT = int(args.limit * 2**30)
     modules = []
     seen = set()
     for m in args.modules:

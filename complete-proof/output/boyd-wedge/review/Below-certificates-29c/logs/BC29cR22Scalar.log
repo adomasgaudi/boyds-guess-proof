@@ -1,0 +1,12 @@
+Guarded check of BC29cR22Scalar
+Lean not started: available RAM 9.5 GiB, commit headroom 3.0 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+'BoydClean.BelowCert29c.row22_scalar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row22_scalar._native.native_decide.ax_1_1]
+Lean peak sampled working set 1998 MiB
+Lean peak sampled private commit 4820 MiB
+Lean compiler elapsed 14.36 s
+Native audit PASS BC29cR22Scalar sha256=89107857a75c67685829ca9656e1c81c71e39b9eee08d52eed1ba7439d9252a7
+BC29cR22Scalar: exit 0, elapsed 54.81 s
+BC29cR22Scalar: staged in 54.94 s

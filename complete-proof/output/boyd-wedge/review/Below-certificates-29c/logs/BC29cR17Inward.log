@@ -1,0 +1,12 @@
+Guarded check of BC29cR17Inward
+Lean not started: available RAM 9.1 GiB, commit headroom 1.6 GiB (need 4 and 3 GiB respectively). Retry the same command when ready.
+'BoydClean.BelowCert29c.row17_inward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row17_inward._native.native_decide.ax_1_1]
+Lean peak sampled working set 1996 MiB
+Lean peak sampled private commit 4821 MiB
+Lean compiler elapsed 290.89 s
+Native audit PASS BC29cR17Inward sha256=8c346b4e6708b12329b96ef400199064c38b613dbf7183a5f003bcc8b1893060
+BC29cR17Inward: exit 0, elapsed 327.28 s
+BC29cR17Inward: staged in 327.41 s

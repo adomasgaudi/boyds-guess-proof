@@ -1,0 +1,267 @@
+{
+  "module": "BelowCertificates29c",
+  "source": {
+    "path": "C:\\Users\\fresh prince\\Desktop\\coding\\output\\boyd-wedge\\review\\Below-certificates-29c\\generated\\BelowCertificates29c.lean",
+    "sha256": "fdaa1e024cc47094346c15b34922e7e84159f580dd959849e1ace211a755a560"
+  },
+  "columns": {
+    "path": "C:\\Users\\fresh prince\\Desktop\\coding\\output\\boyd-wedge\\review\\Below-certificates-29\\columns-29.json",
+    "sha256": "5cdcbb583655c0248342787511ad9feec9c84a316206474863d61d2a43626168"
+  },
+  "toolchain": {
+    "path": "C:\\Users\\fresh prince\\Desktop\\coding\\godel-monodromy\\lean\\lean-toolchain",
+    "sha256": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a"
+  },
+  "imports": {
+    "Integrated29": {
+      "path": "C:\\Users\\fresh prince\\Desktop\\coding\\output\\boyd-wedge\\review\\Below-certificates-29\\objects\\Integrated29.olean",
+      "sha256": "446fc73fa97ce0e17eef2e810a5fd0eed638eecdeb22ba15db8fd1f77e6c0098"
+    },
+    "BC29cR01": {
+      "path": "C:\\Users\\fresh prince\\Desktop\\coding\\output\\boyd-wedge\\review\\Below-certificates-29c\\objects-native\\BC29cR01.olean",
+      "sha256": "fe163a3e6ef1d5ff41ff40798c78ab2a9d077a7a8e900400e30444282fb9cb6a"
+    },
+    "BC29cR02": {
+      "path": "C:\\Users\\fresh prince\\Desktop\\coding\\output\\boyd-wedge\\review\\Below-certificates-29c\\objects-native\\BC29cR02.olean",
+      "sha256": "317bd634eb523503e3234cc44c0bcf62cecca1df9fa643400507446bbc7012df"
+    },
+    "BC29cR03": {
+      "path": "C:\\Users\\fresh prince\\Desktop\\coding\\output\\boyd-wedge\\review\\Below-certificates-29c\\objects-native\\BC29cR03.olean",
+      "sha256": "36762ab82652c0934629e345074bc9be8cf1daddb80546ba503f243d4616bfbe"
+    },
+    "BC29cR04": {
+      "path": "C:\\Users\\fresh prince\\Desktop\\coding\\output\\boyd-wedge\\review\\Below-certificates-29c\\objects-native\\BC29cR04.olean",
+      "sha256": "7051acc7ec547e7c22f34caeedd04338338340d169b389c4b99fad67d50a991b"
+    },
+    "BC29cR05": {
+      "path": "C:\\Users\\fresh prince\\Desktop\\coding\\output\\boyd-wedge\\review\\Below-certificates-29c\\objects-native\\BC29cR05.olean",
+      "sha256": "4767773217c59970649d66fca9207cb6f4bf065de9252dc682281012d2badc6d"
+    },
+    "BC29cR06": {
+      "path": "C:\\Users\\fresh prince\\Desktop\\coding\\output\\boyd-wedge\\review\\Below-certificates-29c\\objects-native\\BC29cR06.olean",
+      "sha256": "71f1a8fcda28702799b8fa9f4cde17d644c3596b5123dcc6a75cc38403f6114d"
+    },
+    "BC29cR07": {
+      "path": "C:\\Users\\fresh prince\\Desktop\\coding\\output\\boyd-wedge\\review\\Below-certificates-29c\\objects-native\\BC29cR07.olean",
+      "sha256": "84b8f9d900a7dc0658bfe3bd87f2c2b5cf8aa5098afccab649b816dda31b99b3"
+    },
+    "BC29cR08": {
+      "path": "C:\\Users\\fresh prince\\Desktop\\coding\\output\\boyd-wedge\\review\\Below-certificates-29c\\objects-native\\BC29cR08.olean",
+      "sha256": "27d5a91ff4b1057a4736ab27f001e2078e59fd153a18e538c3ebac881f72768d"
+    },
+    "BC29cR09": {
+      "path": "C:\\Users\\fresh prince\\Desktop\\coding\\output\\boyd-wedge\\review\\Below-certificates-29c\\objects-native\\BC29cR09.olean",
+      "sha256": "0c7a473535cc9d6789d5ba83fcb78c73132af2b04b19c9171aaa5b879e7bcd96"
+    },
+    "BC29cR10": {
+      "path": "C:\\Users\\fresh prince\\Desktop\\coding\\output\\boyd-wedge\\review\\Below-certificates-29c\\objects-native\\BC29cR10.olean",
+      "sha256": "15d68d3810ef9711c78dbb902f1ed7a5c63d0934721df58881bd87543edc7aca"
+    },
+    "BC29cR11": {
+      "path": "C:\\Users\\fresh prince\\Desktop\\coding\\output\\boyd-wedge\\review\\Below-certificates-29c\\objects-native\\BC29cR11.olean",
+      "sha256": "33d6a31320d8b13f53878d3e7e6191aa89002eae1d7cd474cba3c80020c873db"
+    },
+    "BC29cR12": {
+      "path": "C:\\Users\\fresh prince\\Desktop\\coding\\output\\boyd-wedge\\review\\Below-certificates-29c\\objects-native\\BC29cR12.olean",
+      "sha256": "5ee958331762495dedd84857aca3baec92d25d51baa9e431ae4143436faee898"
+    },
+    "BC29cR13": {
+      "path": "C:\\Users\\fresh prince\\Desktop\\coding\\output\\boyd-wedge\\review\\Below-certificates-29c\\objects-native\\BC29cR13.olean",
+      "sha256": "aa80e72ed2023ac0288fb415919bc1c3af3df8a1438a693fdead45f884487bdb"
+    },
+    "BC29cR14": {
+      "path": "C:\\Users\\fresh prince\\Desktop\\coding\\output\\boyd-wedge\\review\\Below-certificates-29c\\objects-native\\BC29cR14.olean",
+      "sha256": "64a3b7e0254676308bf3699886123a5ec8171d6403943aacf79f81d2bfe18be7"
+    },
+    "BC29cR15": {
+      "path": "C:\\Users\\fresh prince\\Desktop\\coding\\output\\boyd-wedge\\review\\Below-certificates-29c\\objects-native\\BC29cR15.olean",
+      "sha256": "e501b1fe74fdd53d283c0eb1138d505e3e5c1e485de2216c43285e38980ff5a6"
+    },
+    "BC29cR16": {
+      "path": "C:\\Users\\fresh prince\\Desktop\\coding\\output\\boyd-wedge\\review\\Below-certificates-29c\\objects-native\\BC29cR16.olean",
+      "sha256": "624350762a94da071c26badcef7d7db14c13f6fed8416f639a4ae83c2c4dc942"
+    },
+    "BC29cR17": {
+      "path": "C:\\Users\\fresh prince\\Desktop\\coding\\output\\boyd-wedge\\review\\Below-certificates-29c\\objects-native\\BC29cR17.olean",
+      "sha256": "d6cbc940f947536fe939c24d88a235c45c485832c97333774c012ce3f6f9544f"
+    },
+    "BC29cR18": {
+      "path": "C:\\Users\\fresh prince\\Desktop\\coding\\output\\boyd-wedge\\review\\Below-certificates-29c\\objects-native\\BC29cR18.olean",
+      "sha256": "7801085adb65c17c334c283437e8b103141f324cdec4ab3a1b81a27e2c78a301"
+    },
+    "BC29cR19": {
+      "path": "C:\\Users\\fresh prince\\Desktop\\coding\\output\\boyd-wedge\\review\\Below-certificates-29c\\objects-native\\BC29cR19.olean",
+      "sha256": "e429e486068d7f62454f5442c20ec0db5bf361899dd59bb4bd5ab7fe3bc875a7"
+    },
+    "BC29cR20": {
+      "path": "C:\\Users\\fresh prince\\Desktop\\coding\\output\\boyd-wedge\\review\\Below-certificates-29c\\objects-native\\BC29cR20.olean",
+      "sha256": "7aa5f6933ab3d4b4ebd323d83331846c0f73c5dba0777f447c66362796f143e2"
+    },
+    "BC29cR21": {
+      "path": "C:\\Users\\fresh prince\\Desktop\\coding\\output\\boyd-wedge\\review\\Below-certificates-29c\\objects-native\\BC29cR21.olean",
+      "sha256": "6ae645077b40677e1430a2333a48254f55073074c4950d901ef1c3f65262401d"
+    },
+    "BC29cR22": {
+      "path": "C:\\Users\\fresh prince\\Desktop\\coding\\output\\boyd-wedge\\review\\Below-certificates-29c\\objects-native\\BC29cR22.olean",
+      "sha256": "42ee3c4f760267182aecbea05dbf07980a69b62179a79979b72e19cae9f6f228"
+    },
+    "BC29cR23": {
+      "path": "C:\\Users\\fresh prince\\Desktop\\coding\\output\\boyd-wedge\\review\\Below-certificates-29c\\objects-native\\BC29cR23.olean",
+      "sha256": "aec5eefe5ff8f46980c97c5085317574c8e40f5d5b272964611ad7a452f078bf"
+    },
+    "BC29cR24": {
+      "path": "C:\\Users\\fresh prince\\Desktop\\coding\\output\\boyd-wedge\\review\\Below-certificates-29c\\objects-native\\BC29cR24.olean",
+      "sha256": "62bb560bd552d52ab6e2e6656b3f2cfa6303648dca468e8cc2dffece9bf72840"
+    },
+    "BC29cR25": {
+      "path": "C:\\Users\\fresh prince\\Desktop\\coding\\output\\boyd-wedge\\review\\Below-certificates-29c\\objects-native\\BC29cR25.olean",
+      "sha256": "680057a6dafe33b576204d121ebc1d8bb42b971899a19ab44cf796ead27a3c80"
+    },
+    "BC29cR26": {
+      "path": "C:\\Users\\fresh prince\\Desktop\\coding\\output\\boyd-wedge\\review\\Below-certificates-29c\\objects-native\\BC29cR26.olean",
+      "sha256": "2e4b1a3850f8ced1e1df513c3f19966ef004d64312d27710fbb950de75784b30"
+    },
+    "BC29cR27": {
+      "path": "C:\\Users\\fresh prince\\Desktop\\coding\\output\\boyd-wedge\\review\\Below-certificates-29c\\objects-native\\BC29cR27.olean",
+      "sha256": "b059cd251481bdec88cbb90e7e5cee8d13981bf0256a8e84aebf90b283e7700f"
+    },
+    "BC29cR28": {
+      "path": "C:\\Users\\fresh prince\\Desktop\\coding\\output\\boyd-wedge\\review\\Below-certificates-29c\\objects-native\\BC29cR28.olean",
+      "sha256": "5abe36000708c733ec123446b044f2ce6ef74488a2cba6980482439a16e65dfa"
+    },
+    "BC29cR29": {
+      "path": "C:\\Users\\fresh prince\\Desktop\\coding\\output\\boyd-wedge\\review\\Below-certificates-29c\\objects-native\\BC29cR29.olean",
+      "sha256": "9e733f9128d5bce1f42b5b6676e005639daabdf92ae0f1d5a0cbb2536225e1d7"
+    }
+  },
+  "libraries": [],
+  "expected": [
+    "BoydClean.boyd_nonreciprocal_units_29c_native"
+  ],
+  "exit": 0,
+  "object_sha256": "f0336c4bfdd5ec6dc7ff2f0a46faefecf4865b6ec56ffe91e610f24fd9ecd68a",
+  "axioms": {
+    "BoydClean.boyd_nonreciprocal_units_29c_native": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "BoydClean.BelowCert29c.row01_certificate._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert29c.row01_certificate._native.native_decide.ax_1_2",
+      "BoydClean.BelowCert29c.row01_certificate._native.native_decide.ax_1_3",
+      "BoydClean.BelowCert29c.row01_certificate._native.native_decide.ax_1_4",
+      "BoydClean.BelowCert29c.row02_certificate._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert29c.row02_certificate._native.native_decide.ax_1_2",
+      "BoydClean.BelowCert29c.row02_certificate._native.native_decide.ax_1_3",
+      "BoydClean.BelowCert29c.row02_certificate._native.native_decide.ax_1_4",
+      "BoydClean.BelowCert29c.row03_certificate._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert29c.row03_certificate._native.native_decide.ax_1_2",
+      "BoydClean.BelowCert29c.row03_certificate._native.native_decide.ax_1_3",
+      "BoydClean.BelowCert29c.row03_certificate._native.native_decide.ax_1_4",
+      "BoydClean.BelowCert29c.row04_certificate._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert29c.row04_certificate._native.native_decide.ax_1_2",
+      "BoydClean.BelowCert29c.row04_certificate._native.native_decide.ax_1_3",
+      "BoydClean.BelowCert29c.row04_certificate._native.native_decide.ax_1_4",
+      "BoydClean.BelowCert29c.row05_certificate._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert29c.row05_certificate._native.native_decide.ax_1_2",
+      "BoydClean.BelowCert29c.row05_certificate._native.native_decide.ax_1_3",
+      "BoydClean.BelowCert29c.row05_certificate._native.native_decide.ax_1_4",
+      "BoydClean.BelowCert29c.row06_certificate._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert29c.row06_certificate._native.native_decide.ax_1_2",
+      "BoydClean.BelowCert29c.row06_certificate._native.native_decide.ax_1_3",
+      "BoydClean.BelowCert29c.row06_certificate._native.native_decide.ax_1_4",
+      "BoydClean.BelowCert29c.row07_certificate._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert29c.row07_certificate._native.native_decide.ax_1_2",
+      "BoydClean.BelowCert29c.row07_certificate._native.native_decide.ax_1_3",
+      "BoydClean.BelowCert29c.row07_certificate._native.native_decide.ax_1_4",
+      "BoydClean.BelowCert29c.row08_certificate._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert29c.row08_certificate._native.native_decide.ax_1_2",
+      "BoydClean.BelowCert29c.row08_certificate._native.native_decide.ax_1_3",
+      "BoydClean.BelowCert29c.row08_certificate._native.native_decide.ax_1_4",
+      "BoydClean.BelowCert29c.row09_certificate._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert29c.row09_certificate._native.native_decide.ax_1_2",
+      "BoydClean.BelowCert29c.row09_certificate._native.native_decide.ax_1_3",
+      "BoydClean.BelowCert29c.row09_certificate._native.native_decide.ax_1_4",
+      "BoydClean.BelowCert29c.row10_certificate._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert29c.row10_certificate._native.native_decide.ax_1_2",
+      "BoydClean.BelowCert29c.row10_certificate._native.native_decide.ax_1_3",
+      "BoydClean.BelowCert29c.row10_certificate._native.native_decide.ax_1_4",
+      "BoydClean.BelowCert29c.row11_certificate._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert29c.row11_certificate._native.native_decide.ax_1_2",
+      "BoydClean.BelowCert29c.row11_certificate._native.native_decide.ax_1_3",
+      "BoydClean.BelowCert29c.row11_certificate._native.native_decide.ax_1_4",
+      "BoydClean.BelowCert29c.row12_certificate._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert29c.row12_certificate._native.native_decide.ax_1_2",
+      "BoydClean.BelowCert29c.row12_certificate._native.native_decide.ax_1_3",
+      "BoydClean.BelowCert29c.row12_certificate._native.native_decide.ax_1_4",
+      "BoydClean.BelowCert29c.row13_certificate._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert29c.row13_certificate._native.native_decide.ax_1_2",
+      "BoydClean.BelowCert29c.row13_certificate._native.native_decide.ax_1_3",
+      "BoydClean.BelowCert29c.row13_certificate._native.native_decide.ax_1_4",
+      "BoydClean.BelowCert29c.row14_certificate._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert29c.row14_certificate._native.native_decide.ax_1_2",
+      "BoydClean.BelowCert29c.row14_certificate._native.native_decide.ax_1_3",
+      "BoydClean.BelowCert29c.row14_certificate._native.native_decide.ax_1_4",
+      "BoydClean.BelowCert29c.row15_certificate._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert29c.row15_certificate._native.native_decide.ax_1_2",
+      "BoydClean.BelowCert29c.row15_certificate._native.native_decide.ax_1_3",
+      "BoydClean.BelowCert29c.row15_certificate._native.native_decide.ax_1_4",
+      "BoydClean.BelowCert29c.row16_certificate._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert29c.row16_certificate._native.native_decide.ax_1_2",
+      "BoydClean.BelowCert29c.row16_certificate._native.native_decide.ax_1_3",
+      "BoydClean.BelowCert29c.row16_certificate._native.native_decide.ax_1_4",
+      "BoydClean.BelowCert29c.row17_certificate._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert29c.row17_certificate._native.native_decide.ax_1_2",
+      "BoydClean.BelowCert29c.row17_certificate._native.native_decide.ax_1_3",
+      "BoydClean.BelowCert29c.row17_certificate._native.native_decide.ax_1_4",
+      "BoydClean.BelowCert29c.row18_certificate._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert29c.row18_certificate._native.native_decide.ax_1_2",
+      "BoydClean.BelowCert29c.row18_certificate._native.native_decide.ax_1_3",
+      "BoydClean.BelowCert29c.row18_certificate._native.native_decide.ax_1_4",
+      "BoydClean.BelowCert29c.row19_certificate._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert29c.row19_certificate._native.native_decide.ax_1_2",
+      "BoydClean.BelowCert29c.row19_certificate._native.native_decide.ax_1_3",
+      "BoydClean.BelowCert29c.row19_certificate._native.native_decide.ax_1_4",
+      "BoydClean.BelowCert29c.row20_certificate._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert29c.row20_certificate._native.native_decide.ax_1_2",
+      "BoydClean.BelowCert29c.row20_certificate._native.native_decide.ax_1_3",
+      "BoydClean.BelowCert29c.row20_certificate._native.native_decide.ax_1_4",
+      "BoydClean.BelowCert29c.row21_certificate._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert29c.row21_certificate._native.native_decide.ax_1_2",
+      "BoydClean.BelowCert29c.row21_certificate._native.native_decide.ax_1_3",
+      "BoydClean.BelowCert29c.row21_certificate._native.native_decide.ax_1_4",
+      "BoydClean.BelowCert29c.row22_certificate._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert29c.row22_certificate._native.native_decide.ax_1_2",
+      "BoydClean.BelowCert29c.row22_certificate._native.native_decide.ax_1_3",
+      "BoydClean.BelowCert29c.row22_certificate._native.native_decide.ax_1_4",
+      "BoydClean.BelowCert29c.row23_certificate._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert29c.row23_certificate._native.native_decide.ax_1_2",
+      "BoydClean.BelowCert29c.row23_certificate._native.native_decide.ax_1_3",
+      "BoydClean.BelowCert29c.row23_certificate._native.native_decide.ax_1_4",
+      "BoydClean.BelowCert29c.row24_certificate._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert29c.row24_certificate._native.native_decide.ax_1_2",
+      "BoydClean.BelowCert29c.row24_certificate._native.native_decide.ax_1_3",
+      "BoydClean.BelowCert29c.row24_certificate._native.native_decide.ax_1_4",
+      "BoydClean.BelowCert29c.row25_certificate._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert29c.row25_certificate._native.native_decide.ax_1_2",
+      "BoydClean.BelowCert29c.row25_certificate._native.native_decide.ax_1_3",
+      "BoydClean.BelowCert29c.row25_certificate._native.native_decide.ax_1_4",
+      "BoydClean.BelowCert29c.row26_certificate._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert29c.row26_certificate._native.native_decide.ax_1_2",
+      "BoydClean.BelowCert29c.row26_certificate._native.native_decide.ax_1_3",
+      "BoydClean.BelowCert29c.row26_certificate._native.native_decide.ax_1_4",
+      "BoydClean.BelowCert29c.row27_certificate._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert29c.row27_certificate._native.native_decide.ax_1_2",
+      "BoydClean.BelowCert29c.row27_certificate._native.native_decide.ax_1_3",
+      "BoydClean.BelowCert29c.row27_certificate._native.native_decide.ax_1_4",
+      "BoydClean.BelowCert29c.row28_certificate._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert29c.row28_certificate._native.native_decide.ax_1_2",
+      "BoydClean.BelowCert29c.row28_certificate._native.native_decide.ax_1_3",
+      "BoydClean.BelowCert29c.row28_certificate._native.native_decide.ax_1_4",
+      "BoydClean.BelowCert29c.row29_certificate._native.native_decide.ax_1_1",
+      "BoydClean.BelowCert29c.row29_certificate._native.native_decide.ax_1_2",
+      "BoydClean.BelowCert29c.row29_certificate._native.native_decide.ax_1_3",
+      "BoydClean.BelowCert29c.row29_certificate._native.native_decide.ax_1_4"
+    ]
+  },
+  "pass": "Native audit PASS BelowCertificates29c sha256=f0336c4bfdd5ec6dc7ff2f0a46faefecf4865b6ec56ffe91e610f24fd9ecd68a"
+}

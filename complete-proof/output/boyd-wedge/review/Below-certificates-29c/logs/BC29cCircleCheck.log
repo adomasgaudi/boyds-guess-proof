@@ -1,0 +1,28 @@
+Guarded check of BC29cCircleCheck
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29c\BC29cCircleCheck.lean:103:32: error: unsolved goals
+x : ℚ
+h : |x / ↑(expN x)| ≤ 1
+hp : (boxPow (expSmall (x / ↑(expN x))) (expN x)).Holds (Real.exp (↑(expN x) * ↑(x / ↑(expN x))))
+⊢ ¬↑(x.num.natAbs / x.den) + 1 = 0
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29c\BC29cCircleCheck.lean:100:87: error: unsolved goals
+case e'_1
+x : ℚ
+h : |x / ↑(expN x)| ≤ 1
+hp : (boxPow (expSmall (x / ↑(expN x))) (expN x)).Holds (Real.exp (↑(expN x) * ↑(x / ↑(expN x))))
+hn : ↑(expN x) ≠ 0
+⊢ expBox x = boxPow (expSmall (x / ↑(expN x))) (expN x)
+
+case e'_2
+x : ℚ
+h : |x / ↑(expN x)| ≤ 1
+hp : (boxPow (expSmall (x / ↑(expN x))) (expN x)).Holds (Real.exp (↑(expN x) * ↑(x / ↑(expN x))))
+hn : ↑(expN x) ≠ 0
+⊢ ↑x = ↑(expN x) * ↑(x / ↑(expN x))
+'BoydClean.BelowCert29c.circles_of_check' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Lean compiler elapsed 36.09 s
+BC29cCircleCheck: exit 1, elapsed 36.47 s
+Guarded check of BC29cCircleCheck
+'BoydClean.BelowCert29c.circles_of_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean compiler elapsed 21.47 s
+BC29cCircleCheck: exit 0, elapsed 21.78 s
+BC29cCircleCheck: staged in 21.91 s

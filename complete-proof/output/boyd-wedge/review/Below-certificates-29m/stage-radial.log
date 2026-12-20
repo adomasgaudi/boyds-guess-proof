@@ -1,0 +1,7 @@
+Guarded check of BelowCertRadialInterp
+'BoydClean.BelowCert.RadialInterp.cap_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.BelowCert.RadialInterp.cap_of_interp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.BelowCert.RadialInterp.cap_of_outer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoydClean.BelowCert.RadialInterp.cap_of_depths' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean compiler elapsed 16.73 s
+BelowCertRadialInterp: exit 0, elapsed 16.92 s

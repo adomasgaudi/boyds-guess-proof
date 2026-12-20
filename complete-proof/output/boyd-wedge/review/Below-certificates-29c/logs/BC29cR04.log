@@ -1,0 +1,89 @@
+Guarded check of BC29cR04Circles
+'BoydClean.BelowCert29c.row04_circles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row04_circles._native.native_decide.ax_1_1]
+Lean peak sampled working set 1999 MiB
+Lean peak sampled private commit 4831 MiB
+Lean compiler elapsed 14.38 s
+Native audit PASS BC29cR04Circles sha256=6645b56ceb5452fb1e30d28cdcd48d0e14ec5eea435d3de2d00e9dfb28faf364
+BC29cR04Circles: exit 0, elapsed 52.95 s
+BC29cR04Circles: staged in 53.05 s
+Guarded check of BC29cFactorCheck
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29c\BC29cFactorCheck.lean:21:12: error: `simp` made no progress
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29c\BC29cFactorCheck.lean:25:36: error: Ambiguous term
+  C
+Possible interpretations:
+  Polynomial.C : ?m.71 →+* ?m.71[X]
+  
+  Below.C : ℝ
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29c\BC29cFactorCheck.lean:25:45: error: unsolved goals
+U : ℚ
+h :
+  0 <
+    match Box.exp (qbox (c * U)) with
+    | some B => ↑⌈↑B.hi * 1000000 / ↑scale⌉ / 1000000
+    | none => 0
+B : Box
+he : Box.exp (qbox (c * U)) = some B
+hB : Real.exp ↑(c * U) ≤ point B.hi
+⊢ Below.C * ↑U = sorry * ↑U
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29c\BC29cFactorCheck.lean:23:15: warning: This simp argument is unused:
+  he
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Lean compiler elapsed 11.49 s
+BC29cFactorCheck: exit 1, elapsed 51.05 s
+Guarded check of BC29cR04Circles
+'BoydClean.BelowCert29c.row04_circles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row04_circles._native.native_decide.ax_1_1]
+Lean peak sampled working set 1999 MiB
+Lean peak sampled private commit 4830 MiB
+Lean compiler elapsed 16.14 s
+Native audit PASS BC29cR04Circles sha256=a283088b10fd21cba56c19b6ba01123b1df6d80d02bbb1541ab325406cc4cc80
+BC29cR04Circles: exit 0, elapsed 18.26 s
+BC29cR04Circles: staged in 18.38 s
+Guarded check of BC29cR04Factors
+'BoydClean.BelowCert29c.row04_factors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row04_factors._native.native_decide.ax_1_1]
+Lean peak sampled working set 2000 MiB
+Lean peak sampled private commit 4835 MiB
+Lean compiler elapsed 11.83 s
+Native audit PASS BC29cR04Factors sha256=1607aa892164b3d02c6e6fd67dcf7df5c17af40ed42ae96e0229c282ea0032db
+BC29cR04Factors: exit 0, elapsed 16.00 s
+BC29cR04Factors: staged in 16.12 s
+Guarded check of BC29cR04
+'BoydClean.BelowCert29c.row04_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row04_circles._native.native_decide.ax_1_1,
+ BoydClean.BelowCert29c.row04_factors._native.native_decide.ax_1_1,
+ BoydClean.BelowCert29c.row04_inward._native.native_decide.ax_1_1,
+ BoydClean.BelowCert29c.row04_scalar._native.native_decide.ax_1_1]
+Lean peak sampled working set 1990 MiB
+Lean peak sampled private commit 4837 MiB
+Lean compiler elapsed 11.08 s
+Native audit PASS BC29cR04 sha256=bba7eba86ff1ff0d0940266d62d427b048f651919f4626373ebdfef72ff068ba
+BC29cR04: exit 0, elapsed 19.28 s
+BC29cR04: staged in 19.41 s
+Guarded check of BC29cR04
+'BoydClean.BelowCert29c.row04_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row04_certificate._native.native_decide.ax_1_1,
+ BoydClean.BelowCert29c.row04_certificate._native.native_decide.ax_1_2,
+ BoydClean.BelowCert29c.row04_certificate._native.native_decide.ax_1_3,
+ BoydClean.BelowCert29c.row04_certificate._native.native_decide.ax_1_4]
+Lean peak sampled working set 2005 MiB
+Lean peak sampled private commit 4844 MiB
+Lean compiler elapsed 149.99 s
+Native audit PASS BC29cR04 sha256=7051acc7ec547e7c22f34caeedd04338338340d169b389c4b99fad67d50a991b
+BC29cR04: exit 0, elapsed 321.45 s
+BC29cR04: staged in 321.59 s

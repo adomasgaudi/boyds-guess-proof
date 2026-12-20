@@ -1,0 +1,355 @@
+{
+ "root": "BelowCertificates29c",
+ "generated": {
+  "files": 35,
+  "characters": 76060,
+  "lines": 1169
+ },
+ "hand": {
+  "files": 33,
+  "characters": 232533,
+  "lines": 5507
+ },
+ "files": {
+  "Assembly": {
+   "kind": "hand",
+   "path": "Below-integration\\Assembly.lean",
+   "characters": 19258
+  },
+  "BC29cCircleCheck": {
+   "kind": "hand",
+   "path": "Below-certificates-29c\\BC29cCircleCheck.lean",
+   "characters": 6471
+  },
+  "BC29cFactorCheck": {
+   "kind": "hand",
+   "path": "Below-certificates-29c\\BC29cFactorCheck.lean",
+   "characters": 4613
+  },
+  "BC29cFactorData": {
+   "kind": "generated",
+   "path": "Below-certificates-29c\\generated\\BC29cFactorData.lean",
+   "characters": 6607
+  },
+  "BC29cHarmonic": {
+   "kind": "hand",
+   "path": "Below-certificates-29c\\BC29cHarmonic.lean",
+   "characters": 3645
+  },
+  "BC29cInwardCheck": {
+   "kind": "hand",
+   "path": "Below-certificates-29c\\BC29cInwardCheck.lean",
+   "characters": 4908
+  },
+  "BC29cIrreducibleCheck": {
+   "kind": "hand",
+   "path": "Below-certificates-29c\\BC29cIrreducibleCheck.lean",
+   "characters": 5783
+  },
+  "BC29cR01": {
+   "kind": "generated",
+   "path": "Below-certificates-29c\\generated\\BC29cR01.lean",
+   "characters": 83
+  },
+  "BC29cR02": {
+   "kind": "generated",
+   "path": "Below-certificates-29c\\generated\\BC29cR02.lean",
+   "characters": 83
+  },
+  "BC29cR03": {
+   "kind": "generated",
+   "path": "Below-certificates-29c\\generated\\BC29cR03.lean",
+   "characters": 83
+  },
+  "BC29cR04": {
+   "kind": "generated",
+   "path": "Below-certificates-29c\\generated\\BC29cR04.lean",
+   "characters": 83
+  },
+  "BC29cR05": {
+   "kind": "generated",
+   "path": "Below-certificates-29c\\generated\\BC29cR05.lean",
+   "characters": 83
+  },
+  "BC29cR06": {
+   "kind": "generated",
+   "path": "Below-certificates-29c\\generated\\BC29cR06.lean",
+   "characters": 83
+  },
+  "BC29cR07": {
+   "kind": "generated",
+   "path": "Below-certificates-29c\\generated\\BC29cR07.lean",
+   "characters": 83
+  },
+  "BC29cR08": {
+   "kind": "generated",
+   "path": "Below-certificates-29c\\generated\\BC29cR08.lean",
+   "characters": 83
+  },
+  "BC29cR09": {
+   "kind": "generated",
+   "path": "Below-certificates-29c\\generated\\BC29cR09.lean",
+   "characters": 83
+  },
+  "BC29cR10": {
+   "kind": "generated",
+   "path": "Below-certificates-29c\\generated\\BC29cR10.lean",
+   "characters": 83
+  },
+  "BC29cR11": {
+   "kind": "generated",
+   "path": "Below-certificates-29c\\generated\\BC29cR11.lean",
+   "characters": 83
+  },
+  "BC29cR12": {
+   "kind": "generated",
+   "path": "Below-certificates-29c\\generated\\BC29cR12.lean",
+   "characters": 83
+  },
+  "BC29cR13": {
+   "kind": "generated",
+   "path": "Below-certificates-29c\\generated\\BC29cR13.lean",
+   "characters": 83
+  },
+  "BC29cR14": {
+   "kind": "generated",
+   "path": "Below-certificates-29c\\generated\\BC29cR14.lean",
+   "characters": 83
+  },
+  "BC29cR15": {
+   "kind": "generated",
+   "path": "Below-certificates-29c\\generated\\BC29cR15.lean",
+   "characters": 83
+  },
+  "BC29cR16": {
+   "kind": "generated",
+   "path": "Below-certificates-29c\\generated\\BC29cR16.lean",
+   "characters": 83
+  },
+  "BC29cR17": {
+   "kind": "generated",
+   "path": "Below-certificates-29c\\generated\\BC29cR17.lean",
+   "characters": 83
+  },
+  "BC29cR18": {
+   "kind": "generated",
+   "path": "Below-certificates-29c\\generated\\BC29cR18.lean",
+   "characters": 83
+  },
+  "BC29cR19": {
+   "kind": "generated",
+   "path": "Below-certificates-29c\\generated\\BC29cR19.lean",
+   "characters": 83
+  },
+  "BC29cR20": {
+   "kind": "generated",
+   "path": "Below-certificates-29c\\generated\\BC29cR20.lean",
+   "characters": 83
+  },
+  "BC29cR21": {
+   "kind": "generated",
+   "path": "Below-certificates-29c\\generated\\BC29cR21.lean",
+   "characters": 83
+  },
+  "BC29cR22": {
+   "kind": "generated",
+   "path": "Below-certificates-29c\\generated\\BC29cR22.lean",
+   "characters": 83
+  },
+  "BC29cR23": {
+   "kind": "generated",
+   "path": "Below-certificates-29c\\generated\\BC29cR23.lean",
+   "characters": 83
+  },
+  "BC29cR24": {
+   "kind": "generated",
+   "path": "Below-certificates-29c\\generated\\BC29cR24.lean",
+   "characters": 83
+  },
+  "BC29cR25": {
+   "kind": "generated",
+   "path": "Below-certificates-29c\\generated\\BC29cR25.lean",
+   "characters": 83
+  },
+  "BC29cR26": {
+   "kind": "generated",
+   "path": "Below-certificates-29c\\generated\\BC29cR26.lean",
+   "characters": 83
+  },
+  "BC29cR27": {
+   "kind": "generated",
+   "path": "Below-certificates-29c\\generated\\BC29cR27.lean",
+   "characters": 83
+  },
+  "BC29cR28": {
+   "kind": "generated",
+   "path": "Below-certificates-29c\\generated\\BC29cR28.lean",
+   "characters": 83
+  },
+  "BC29cR29": {
+   "kind": "generated",
+   "path": "Below-certificates-29c\\generated\\BC29cR29.lean",
+   "characters": 83
+  },
+  "BC29cRow": {
+   "kind": "hand",
+   "path": "Below-certificates-29c\\BC29cRow.lean",
+   "characters": 1272
+  },
+  "BC29cScalarCheck": {
+   "kind": "hand",
+   "path": "Below-certificates-29c\\BC29cScalarCheck.lean",
+   "characters": 4584
+  },
+  "BelowCert29AuxData": {
+   "kind": "generated",
+   "path": "Below-certificates-29\\generated\\BelowCert29AuxData.lean",
+   "characters": 1491
+  },
+  "BelowCert29Coverage": {
+   "kind": "generated",
+   "path": "Below-certificates-29\\generated\\BelowCert29Coverage.lean",
+   "characters": 6373
+  },
+  "BelowCert29Rows": {
+   "kind": "generated",
+   "path": "Below-certificates-29\\generated\\BelowCert29Rows.lean",
+   "characters": 47823
+  },
+  "BelowCertArithmetic": {
+   "kind": "hand",
+   "path": "Below-certificates\\BelowCertArithmetic.lean",
+   "characters": 2125
+  },
+  "BelowCertAuxData": {
+   "kind": "generated",
+   "path": "Below-certificates\\generated\\BelowCertAuxData.lean",
+   "characters": 9242
+  },
+  "BelowCertBridge": {
+   "kind": "hand",
+   "path": "Below-certificates\\BelowCertBridge.lean",
+   "characters": 2227
+  },
+  "BelowCertCircle": {
+   "kind": "hand",
+   "path": "Below-certificates\\BelowCertCircle.lean",
+   "characters": 16183
+  },
+  "BelowCertExclusions": {
+   "kind": "hand",
+   "path": "Below-certificates\\BelowCertExclusions.lean",
+   "characters": 2542
+  },
+  "BelowCertFastLog": {
+   "kind": "hand",
+   "path": "Below-certificates\\BelowCertFastLog.lean",
+   "characters": 7127
+  },
+  "BelowCertFiniteFactors": {
+   "kind": "hand",
+   "path": "Below-certificates\\factors\\BelowCertFiniteFactors.lean",
+   "characters": 7918
+  },
+  "BelowCertFormula": {
+   "kind": "hand",
+   "path": "Below-certificates\\BelowCertFormula.lean",
+   "characters": 9826
+  },
+  "BelowCertInward": {
+   "kind": "hand",
+   "path": "Below-certificates\\BelowCertInward.lean",
+   "characters": 10339
+  },
+  "BelowCertModular": {
+   "kind": "hand",
+   "path": "Below-certificates\\BelowCertModular.lean",
+   "characters": 4746
+  },
+  "BelowCertQuarticFactor": {
+   "kind": "hand",
+   "path": "Below-certificates\\factors\\BelowCertQuarticFactor.lean",
+   "characters": 3844
+  },
+  "BelowCertScalar": {
+   "kind": "hand",
+   "path": "Below-certificates\\BelowCertScalar.lean",
+   "characters": 11820
+  },
+  "BelowCertSchur": {
+   "kind": "hand",
+   "path": "Below-certificates\\BelowCertSchur.lean",
+   "characters": 5946
+  },
+  "BelowCertTaylor": {
+   "kind": "hand",
+   "path": "Below-certificates\\BelowCertTaylor.lean",
+   "characters": 12442
+  },
+  "BelowCertTaylorCap": {
+   "kind": "hand",
+   "path": "Below-certificates\\BelowCertTaylorCap.lean",
+   "characters": 5246
+  },
+  "BelowCertTaylorCell": {
+   "kind": "hand",
+   "path": "Below-certificates\\BelowCertTaylorCell.lean",
+   "characters": 1641
+  },
+  "BelowCertTaylorCompute": {
+   "kind": "hand",
+   "path": "Below-certificates\\BelowCertTaylorCompute.lean",
+   "characters": 4139
+  },
+  "BelowCertTaylorData": {
+   "kind": "hand",
+   "path": "Below-certificates\\BelowCertTaylorData.lean",
+   "characters": 14889
+  },
+  "BelowCertTaylorDataCompute": {
+   "kind": "hand",
+   "path": "Below-certificates\\BelowCertTaylorDataCompute.lean",
+   "characters": 1827
+  },
+  "BelowCertTaylorFastCompute": {
+   "kind": "hand",
+   "path": "Below-certificates\\BelowCertTaylorFastCompute.lean",
+   "characters": 3414
+  },
+  "BelowCertTaylorLog": {
+   "kind": "hand",
+   "path": "Below-certificates\\BelowCertTaylorLog.lean",
+   "characters": 9704
+  },
+  "BelowCertificates29c": {
+   "kind": "generated",
+   "path": "Below-certificates-29c\\generated\\BelowCertificates29c.lean",
+   "characters": 2117
+  },
+  "CircleCommon": {
+   "kind": "hand",
+   "path": "Nine-circles-lean\\CircleCommon.lean",
+   "characters": 22428
+  },
+  "INTERFACES": {
+   "kind": "hand",
+   "path": "Below-integration\\INTERFACES.lean",
+   "characters": 17638
+  },
+  "Integrated29": {
+   "kind": "hand",
+   "path": "Below-certificates-29\\Integrated29.lean",
+   "characters": 443
+  },
+  "ProofChain": {
+   "kind": "hand",
+   "path": "Below-integration\\ProofChain.lean",
+   "characters": 2569
+  },
+  "RowRegistry29": {
+   "kind": "hand",
+   "path": "Below-certificates-29\\RowRegistry29.lean",
+   "characters": 976
+  }
+ }
+}

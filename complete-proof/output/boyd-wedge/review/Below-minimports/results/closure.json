@@ -1,0 +1,7004 @@
+{
+ "measuredAt": "2026-12-19T22:43:29+00:00",
+ "before": {
+  "files": 410,
+  "mathlib": {
+   "modules": 9117,
+   "chars": 98444568,
+   "lines": 2434353
+  },
+  "core": {
+   "modules": 2425,
+   "chars": 27950115,
+   "lines": 704879
+  },
+  "total": {
+   "modules": 11542,
+   "chars": 126394683,
+   "lines": 3139232
+  }
+ },
+ "after": {
+  "files": 410,
+  "mathlib": {
+   "modules": 3615,
+   "chars": 46204215,
+   "lines": 1158779
+  },
+  "core": {
+   "modules": 1560,
+   "chars": 21702174,
+   "lines": 541352
+  },
+  "total": {
+   "modules": 5175,
+   "chars": 67906389,
+   "lines": 1700131
+  }
+ },
+ "perModule": {
+  "BelowCertificates29Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 9117,
+    "mathlibChars": 98444568,
+    "coreModules": 2425,
+    "coreChars": 27950115
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3615,
+    "mathlibChars": 46204215,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "Integrated29": {
+   "before": {
+    "external": [],
+    "mathlibModules": 9117,
+    "mathlibChars": 98444568,
+    "coreModules": 1894,
+    "coreChars": 24423773
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3602,
+    "mathlibChars": 46071917,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R01Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R02Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R03Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R04Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R05Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R06Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R07Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R08Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R09Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R10Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R11Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R12Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R13Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R14Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R15Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R16Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R17Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R18Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R19Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R20Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R21Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R22Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R23Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R24Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R25Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R26Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R27Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R28Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R29Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "ProofChain": {
+   "before": {
+    "external": [],
+    "mathlibModules": 9117,
+    "mathlibChars": 98444568,
+    "coreModules": 1894,
+    "coreChars": 24423773
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3602,
+    "mathlibChars": 46071917,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "RowRegistry29": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R01CirclesNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R01Scalar": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R01InwardNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R01Factors": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R02CirclesNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R02Scalar": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R02InwardNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R02Factors": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R03CirclesNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R03Scalar": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R03InwardNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R03Factors": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R04CirclesNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R04Scalar": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R04InwardNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R04Factors": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R05CirclesNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R05Scalar": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R05InwardNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R05Factors": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R06CirclesNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R06Scalar": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R06InwardNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R06Factors": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R07CirclesNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R07Scalar": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R07InwardNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R07Factors": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R08CirclesNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R08Scalar": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R08InwardNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R08Factors": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R09CirclesNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R09Scalar": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R09InwardNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R09Factors": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R10CirclesNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R10Scalar": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R10InwardNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R10Factors": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R11CirclesNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R11Scalar": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R11InwardNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R11Factors": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R12CirclesNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R12Scalar": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R12InwardNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R12Factors": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R13CirclesNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R13Scalar": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R13InwardNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R13Factors": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R14CirclesNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R14Scalar": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R14InwardNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R14Factors": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R15CirclesNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R15Scalar": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R15InwardNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R15Factors": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R16CirclesNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R16Scalar": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R16InwardNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R16Factors": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R17CirclesNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R17Scalar": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R17InwardNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R17Factors": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R18CirclesNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R18Scalar": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R18InwardNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R18Factors": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R19CirclesNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R19Scalar": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R19InwardNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R19Factors": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R20CirclesNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R20Scalar": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R20InwardNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R20Factors": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R21CirclesNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R21Scalar": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R21InwardNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R21Factors": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R22CirclesNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R22Scalar": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R22InwardNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R22Factors": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R23CirclesNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R23Scalar": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R23InwardNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R23Factors": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R24CirclesNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R24Scalar": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R24InwardNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R24Factors": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R25CirclesNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R25Scalar": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R25InwardNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R25Factors": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R26CirclesNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R26Scalar": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R26InwardNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R26Factors": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R27CirclesNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R27Scalar": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R27InwardNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R27Factors": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R28CirclesNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R28Scalar": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R28InwardNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R28Factors": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R29CirclesNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R29Scalar": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R29InwardNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29R29Factors": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "Assembly": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "Proximity": {
+   "before": {
+    "external": [
+     "Mathlib.Analysis.Complex.Schwarz",
+     "Mathlib.Analysis.Complex.Trigonometric",
+     "Mathlib.Analysis.Calculus.DSlope",
+     "Mathlib.Analysis.SpecialFunctions.Log.Basic",
+     "Mathlib.Tactic.FieldSimp",
+     "Mathlib.Tactic.Linarith",
+     "Mathlib.Tactic.Positivity"
+    ],
+    "mathlibModules": 3424,
+    "mathlibChars": 43764432,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [
+     "Mathlib.Analysis.Complex.Schwarz",
+     "Mathlib.Analysis.Complex.Trigonometric",
+     "Mathlib.Analysis.Calculus.DSlope",
+     "Mathlib.Analysis.SpecialFunctions.Log.Basic",
+     "Mathlib.Tactic.FieldSimp",
+     "Mathlib.Tactic.Linarith",
+     "Mathlib.Tactic.Positivity"
+    ],
+    "mathlibModules": 3424,
+    "mathlibChars": 43764432,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "Energy": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3418,
+    "mathlibChars": 43722367,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3418,
+    "mathlibChars": 43722367,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "Coefficient": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3417,
+    "mathlibChars": 43708088,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3417,
+    "mathlibChars": 43708088,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "Final": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3595,
+    "mathlibChars": 46020209,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3595,
+    "mathlibChars": 46020209,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "Smyth": {
+   "before": {
+    "external": [
+     "Mathlib.Analysis.Polynomial.MahlerMeasure"
+    ],
+    "mathlibModules": 9117,
+    "mathlibChars": 98444568,
+    "coreModules": 1894,
+    "coreChars": 24423773
+   },
+   "after": {
+    "external": [
+     "Mathlib.Analysis.Polynomial.MahlerMeasure"
+    ],
+    "mathlibModules": 3592,
+    "mathlibChars": 45913997,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29Coverage": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR01Pack00Part01Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR01Pack00Part02Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29Rows": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCertScalar": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCertInwardCheck": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCertExclusions": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCertPrimitivity": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3427,
+    "mathlibChars": 43808446,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3427,
+    "mathlibChars": 43808446,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29FactorIrreducibility": {
+   "before": {
+    "external": [
+     "Mathlib.RingTheory.Polynomial.Cyclotomic.Roots"
+    ],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [
+     "Mathlib.RingTheory.Polynomial.Cyclotomic.Roots"
+    ],
+    "mathlibModules": 3432,
+    "mathlibChars": 43849332,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR02Pack00Part01Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR02Pack00Part02Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR03Pack00Part01Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR03Pack00Part02Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR04Pack00Part01Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR04Pack00Part02Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR05Pack00Part01Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR05Pack00Part02Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR06Pack00Part01Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR06Pack00Part02Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR07Pack00Part01Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR07Pack00Part02Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR08Pack00Part01Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR08Pack00Part02Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR09Pack00Part01Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR09Pack00Part02Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR10Pack00Part01Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR10Pack00Part02Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR11Pack00Part01Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR11Pack00Part02Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR12Pack00Part01Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR12Pack00Part02Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR13Pack00Part01Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR13Pack00Part02Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR14Pack00Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR14Pack04Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR15Pack00Part01Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR15Pack00Part02Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR16Pack00Part01Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR16Pack00Part02Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR17Pack00Part01Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR17Pack00Part02Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR18Pack00Part01Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR18Pack00Part02Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR19Pack00Part01Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR19Pack00Part02Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR20Pack00Part01Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR20Pack00Part02Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR21Pack00Part01Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR21Pack00Part02Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR22Pack00Part01Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR22Pack00Part02Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR23Pack00Part01Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR23Pack00Part02Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR24Pack00Part01Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR24Pack00Part02Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR25Pack00Part01Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR25Pack00Part02Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR26Pack00Part01Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR26Pack00Part02Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR27Pack00Part01Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR27Pack00Part02Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR28Pack00Part01Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR28Pack00Part02Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR29Pack00Part01Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR29Pack00Part02Native": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "INTERFACES": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3417,
+    "mathlibChars": 43708088,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3417,
+    "mathlibChars": 43708088,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "NineUnconditional": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "UnitCircle": {
+   "before": {
+    "external": [
+     "Mathlib.RingTheory.Polynomial.GaussLemma"
+    ],
+    "mathlibModules": 3371,
+    "mathlibChars": 43054864,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [
+     "Mathlib.RingTheory.Polynomial.GaussLemma"
+    ],
+    "mathlibModules": 3371,
+    "mathlibChars": 43054864,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "SchurParams": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3386,
+    "mathlibChars": 43266301,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3386,
+    "mathlibChars": 43266301,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "CrossCosts": {
+   "before": {
+    "external": [
+     "Mathlib.Analysis.SpecialFunctions.Log.Deriv"
+    ],
+    "mathlibModules": 3418,
+    "mathlibChars": 43722367,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [
+     "Mathlib.Analysis.SpecialFunctions.Log.Deriv"
+    ],
+    "mathlibModules": 3418,
+    "mathlibChars": 43722367,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "Head": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3417,
+    "mathlibChars": 43708088,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3417,
+    "mathlibChars": 43708088,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "Exclusion": {
+   "before": {
+    "external": [
+     "Mathlib.RingTheory.Trace.Basic",
+     "Mathlib.RingTheory.Polynomial.GaussLemma"
+    ],
+    "mathlibModules": 3592,
+    "mathlibChars": 45996284,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [
+     "Mathlib.RingTheory.Trace.Basic",
+     "Mathlib.RingTheory.Polynomial.GaussLemma"
+    ],
+    "mathlibModules": 3592,
+    "mathlibChars": 45996284,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "Radial": {
+   "before": {
+    "external": [
+     "Mathlib.Analysis.Convex.Deriv",
+     "Mathlib.Analysis.SpecialFunctions.Log.Deriv"
+    ],
+    "mathlibModules": 3595,
+    "mathlibChars": 46020209,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [
+     "Mathlib.Analysis.Convex.Deriv",
+     "Mathlib.Analysis.SpecialFunctions.Log.Deriv"
+    ],
+    "mathlibModules": 3595,
+    "mathlibChars": 46020209,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "Core": {
+   "before": {
+    "external": [
+     "Mathlib.Tactic.LinearCombination"
+    ],
+    "mathlibModules": 3386,
+    "mathlibChars": 43266301,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [
+     "Mathlib.Tactic.LinearCombination"
+    ],
+    "mathlibModules": 3386,
+    "mathlibChars": 43266301,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "NonUnit": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3371,
+    "mathlibChars": 43054864,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3371,
+    "mathlibChars": 43054864,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "ComplexEval": {
+   "before": {
+    "external": [
+     "Mathlib.Analysis.Complex.Polynomial.Basic"
+    ],
+    "mathlibModules": 3051,
+    "mathlibChars": 38654075,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [
+     "Mathlib.Analysis.Complex.Polynomial.Basic"
+    ],
+    "mathlibModules": 3051,
+    "mathlibChars": 38654075,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "NoUnimodular": {
+   "before": {
+    "external": [
+     "Mathlib"
+    ],
+    "mathlibModules": 9117,
+    "mathlibChars": 98444568,
+    "coreModules": 1894,
+    "coreChars": 24423773
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3387,
+    "mathlibChars": 43206781,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCertTaylorCell": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR01Harmonic": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR01Pack00ArithmeticNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 0,
+    "mathlibChars": 0,
+    "coreModules": 2419,
+    "coreChars": 27908463
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 0,
+    "mathlibChars": 0,
+    "coreModules": 0,
+    "coreChars": 0
+   }
+  },
+  "BelowCertBridge": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29AuxData": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCertFormula": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCertInward": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCertAuxData": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCertSchur": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3403,
+    "mathlibChars": 43510540,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3403,
+    "mathlibChars": 43510540,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCertModular": {
+   "before": {
+    "external": [
+     "Mathlib.FieldTheory.Finite.Extension",
+     "Mathlib.RingTheory.Polynomial.GaussLemma"
+    ],
+    "mathlibModules": 3069,
+    "mathlibChars": 38841529,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [
+     "Mathlib.FieldTheory.Finite.Extension",
+     "Mathlib.RingTheory.Polynomial.GaussLemma"
+    ],
+    "mathlibModules": 3069,
+    "mathlibChars": 38841529,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCertFactorIrreducibility": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3427,
+    "mathlibChars": 43808446,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3427,
+    "mathlibChars": 43808446,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29Primitivity": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3427,
+    "mathlibChars": 43808446,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3427,
+    "mathlibChars": 43808446,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29ModP2Part1": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3069,
+    "mathlibChars": 38841529,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3069,
+    "mathlibChars": 38841529,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29ModP3Part1": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3069,
+    "mathlibChars": 38841529,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3069,
+    "mathlibChars": 38841529,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29ModP5Part1": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3069,
+    "mathlibChars": 38841529,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3069,
+    "mathlibChars": 38841529,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR02Harmonic": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR02Pack00ArithmeticNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 0,
+    "mathlibChars": 0,
+    "coreModules": 2419,
+    "coreChars": 27908463
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 0,
+    "mathlibChars": 0,
+    "coreModules": 0,
+    "coreChars": 0
+   }
+  },
+  "BelowCert29TaylorR03Harmonic": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR03Pack00ArithmeticNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 0,
+    "mathlibChars": 0,
+    "coreModules": 2419,
+    "coreChars": 27908463
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 0,
+    "mathlibChars": 0,
+    "coreModules": 0,
+    "coreChars": 0
+   }
+  },
+  "BelowCert29TaylorR04Harmonic": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR04Pack00ArithmeticNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 0,
+    "mathlibChars": 0,
+    "coreModules": 2419,
+    "coreChars": 27908463
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 0,
+    "mathlibChars": 0,
+    "coreModules": 0,
+    "coreChars": 0
+   }
+  },
+  "BelowCert29TaylorR05Harmonic": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR05Pack00ArithmeticNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 0,
+    "mathlibChars": 0,
+    "coreModules": 2419,
+    "coreChars": 27908463
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 0,
+    "mathlibChars": 0,
+    "coreModules": 0,
+    "coreChars": 0
+   }
+  },
+  "BelowCert29TaylorR06Harmonic": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR06Pack00ArithmeticNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 0,
+    "mathlibChars": 0,
+    "coreModules": 2419,
+    "coreChars": 27908463
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 0,
+    "mathlibChars": 0,
+    "coreModules": 0,
+    "coreChars": 0
+   }
+  },
+  "BelowCert29TaylorR07Harmonic": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR07Pack00ArithmeticNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 0,
+    "mathlibChars": 0,
+    "coreModules": 2419,
+    "coreChars": 27908463
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 0,
+    "mathlibChars": 0,
+    "coreModules": 0,
+    "coreChars": 0
+   }
+  },
+  "BelowCert29TaylorR08Harmonic": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR08Pack00ArithmeticNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 0,
+    "mathlibChars": 0,
+    "coreModules": 2419,
+    "coreChars": 27908463
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 0,
+    "mathlibChars": 0,
+    "coreModules": 0,
+    "coreChars": 0
+   }
+  },
+  "BelowCert29TaylorR09Harmonic": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR09Pack00ArithmeticNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 0,
+    "mathlibChars": 0,
+    "coreModules": 2419,
+    "coreChars": 27908463
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 0,
+    "mathlibChars": 0,
+    "coreModules": 0,
+    "coreChars": 0
+   }
+  },
+  "BelowCert29TaylorR10Harmonic": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR10Pack00ArithmeticNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 0,
+    "mathlibChars": 0,
+    "coreModules": 2419,
+    "coreChars": 27908463
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 0,
+    "mathlibChars": 0,
+    "coreModules": 0,
+    "coreChars": 0
+   }
+  },
+  "BelowCert29TaylorR11Harmonic": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR11Pack00ArithmeticNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 0,
+    "mathlibChars": 0,
+    "coreModules": 2419,
+    "coreChars": 27908463
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 0,
+    "mathlibChars": 0,
+    "coreModules": 0,
+    "coreChars": 0
+   }
+  },
+  "BelowCert29TaylorR12Harmonic": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR12Pack00ArithmeticNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 0,
+    "mathlibChars": 0,
+    "coreModules": 2419,
+    "coreChars": 27908463
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 0,
+    "mathlibChars": 0,
+    "coreModules": 0,
+    "coreChars": 0
+   }
+  },
+  "BelowCert29TaylorR13Harmonic": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR13Pack00ArithmeticNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 0,
+    "mathlibChars": 0,
+    "coreModules": 2419,
+    "coreChars": 27908463
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 0,
+    "mathlibChars": 0,
+    "coreModules": 0,
+    "coreChars": 0
+   }
+  },
+  "BelowCert29TaylorR14Harmonic": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR14Pack00ArithmeticNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 0,
+    "mathlibChars": 0,
+    "coreModules": 2419,
+    "coreChars": 27908463
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 0,
+    "mathlibChars": 0,
+    "coreModules": 0,
+    "coreChars": 0
+   }
+  },
+  "BelowCert29TaylorR14Pack04ArithmeticNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 0,
+    "mathlibChars": 0,
+    "coreModules": 2419,
+    "coreChars": 27908463
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 0,
+    "mathlibChars": 0,
+    "coreModules": 0,
+    "coreChars": 0
+   }
+  },
+  "BelowCert29TaylorR15Harmonic": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR15Pack00ArithmeticNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 0,
+    "mathlibChars": 0,
+    "coreModules": 2419,
+    "coreChars": 27908463
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 0,
+    "mathlibChars": 0,
+    "coreModules": 0,
+    "coreChars": 0
+   }
+  },
+  "BelowCert29TaylorR16Harmonic": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR16Pack00ArithmeticNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 0,
+    "mathlibChars": 0,
+    "coreModules": 2419,
+    "coreChars": 27908463
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 0,
+    "mathlibChars": 0,
+    "coreModules": 0,
+    "coreChars": 0
+   }
+  },
+  "BelowCert29TaylorR17Harmonic": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR17Pack00ArithmeticNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 0,
+    "mathlibChars": 0,
+    "coreModules": 2419,
+    "coreChars": 27908463
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 0,
+    "mathlibChars": 0,
+    "coreModules": 0,
+    "coreChars": 0
+   }
+  },
+  "BelowCert29TaylorR18Harmonic": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR18Pack00ArithmeticNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 0,
+    "mathlibChars": 0,
+    "coreModules": 2419,
+    "coreChars": 27908463
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 0,
+    "mathlibChars": 0,
+    "coreModules": 0,
+    "coreChars": 0
+   }
+  },
+  "BelowCert29TaylorR19Harmonic": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR19Pack00ArithmeticNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 0,
+    "mathlibChars": 0,
+    "coreModules": 2419,
+    "coreChars": 27908463
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 0,
+    "mathlibChars": 0,
+    "coreModules": 0,
+    "coreChars": 0
+   }
+  },
+  "BelowCert29TaylorR20Harmonic": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR20Pack00ArithmeticNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 0,
+    "mathlibChars": 0,
+    "coreModules": 2419,
+    "coreChars": 27908463
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 0,
+    "mathlibChars": 0,
+    "coreModules": 0,
+    "coreChars": 0
+   }
+  },
+  "BelowCert29TaylorR21Harmonic": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR21Pack00ArithmeticNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 0,
+    "mathlibChars": 0,
+    "coreModules": 2419,
+    "coreChars": 27908463
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 0,
+    "mathlibChars": 0,
+    "coreModules": 0,
+    "coreChars": 0
+   }
+  },
+  "BelowCert29TaylorR22Harmonic": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR22Pack00ArithmeticNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 0,
+    "mathlibChars": 0,
+    "coreModules": 2419,
+    "coreChars": 27908463
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 0,
+    "mathlibChars": 0,
+    "coreModules": 0,
+    "coreChars": 0
+   }
+  },
+  "BelowCert29TaylorR23Harmonic": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR23Pack00ArithmeticNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 0,
+    "mathlibChars": 0,
+    "coreModules": 2419,
+    "coreChars": 27908463
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 0,
+    "mathlibChars": 0,
+    "coreModules": 0,
+    "coreChars": 0
+   }
+  },
+  "BelowCert29TaylorR24Harmonic": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR24Pack00ArithmeticNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 0,
+    "mathlibChars": 0,
+    "coreModules": 2419,
+    "coreChars": 27908463
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 0,
+    "mathlibChars": 0,
+    "coreModules": 0,
+    "coreChars": 0
+   }
+  },
+  "BelowCert29TaylorR25Harmonic": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR25Pack00ArithmeticNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 0,
+    "mathlibChars": 0,
+    "coreModules": 2419,
+    "coreChars": 27908463
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 0,
+    "mathlibChars": 0,
+    "coreModules": 0,
+    "coreChars": 0
+   }
+  },
+  "BelowCert29TaylorR26Harmonic": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR26Pack00ArithmeticNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 0,
+    "mathlibChars": 0,
+    "coreModules": 2419,
+    "coreChars": 27908463
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 0,
+    "mathlibChars": 0,
+    "coreModules": 0,
+    "coreChars": 0
+   }
+  },
+  "BelowCert29TaylorR27Harmonic": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR27Pack00ArithmeticNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 0,
+    "mathlibChars": 0,
+    "coreModules": 2419,
+    "coreChars": 27908463
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 0,
+    "mathlibChars": 0,
+    "coreModules": 0,
+    "coreChars": 0
+   }
+  },
+  "BelowCert29TaylorR28Harmonic": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR28Pack00ArithmeticNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 0,
+    "mathlibChars": 0,
+    "coreModules": 2419,
+    "coreChars": 27908463
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 0,
+    "mathlibChars": 0,
+    "coreModules": 0,
+    "coreChars": 0
+   }
+  },
+  "BelowCert29TaylorR29Harmonic": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCert29TaylorR29Pack00ArithmeticNative": {
+   "before": {
+    "external": [],
+    "mathlibModules": 0,
+    "mathlibChars": 0,
+    "coreModules": 2419,
+    "coreChars": 27908463
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 0,
+    "mathlibChars": 0,
+    "coreModules": 0,
+    "coreChars": 0
+   }
+  },
+  "NineFactors": {
+   "before": {
+    "external": [
+     "Mathlib.RingTheory.Polynomial.GaussLemma"
+    ],
+    "mathlibModules": 3417,
+    "mathlibChars": 43708088,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [
+     "Mathlib.RingTheory.Polynomial.GaussLemma"
+    ],
+    "mathlibModules": 3417,
+    "mathlibChars": 43708088,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BlaschkeFactor": {
+   "before": {
+    "external": [
+     "Mathlib.Analysis.Complex.Basic"
+    ],
+    "mathlibModules": 2159,
+    "mathlibChars": 24325924,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [
+     "Mathlib.Analysis.Complex.Basic"
+    ],
+    "mathlibModules": 2159,
+    "mathlibChars": 24325924,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "SmythRow": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3389,
+    "mathlibChars": 43303358,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3389,
+    "mathlibChars": 43303358,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "NineRemainingFactors": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3418,
+    "mathlibChars": 43711990,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3418,
+    "mathlibChars": 43711990,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "CircleRow1": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3402,
+    "mathlibChars": 43506638,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3402,
+    "mathlibChars": 43506638,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "CircleRow2": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3402,
+    "mathlibChars": 43506638,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3402,
+    "mathlibChars": 43506638,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "CircleRow3": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3402,
+    "mathlibChars": 43506638,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3402,
+    "mathlibChars": 43506638,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "CircleRow4": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3402,
+    "mathlibChars": 43506638,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3402,
+    "mathlibChars": 43506638,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "Roots": {
+   "before": {
+    "external": [
+     "Mathlib.Analysis.SpecialFunctions.Log.Basic",
+     "Mathlib.Analysis.SpecialFunctions.Exp"
+    ],
+    "mathlibModules": 3371,
+    "mathlibChars": 43054864,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [
+     "Mathlib.Analysis.SpecialFunctions.Log.Basic",
+     "Mathlib.Analysis.SpecialFunctions.Exp"
+    ],
+    "mathlibModules": 3371,
+    "mathlibChars": 43054864,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "InsideOutside": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3386,
+    "mathlibChars": 43266301,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3386,
+    "mathlibChars": 43266301,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "Locality": {
+   "before": {
+    "external": [],
+    "mathlibModules": 1834,
+    "mathlibChars": 19366080,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 1834,
+    "mathlibChars": 19366080,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "RadialCosts": {
+   "before": {
+    "external": [
+     "Mathlib.MeasureTheory.Integral.IntervalIntegral.TrapezoidalRule"
+    ],
+    "mathlibModules": 3418,
+    "mathlibChars": 43722367,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [
+     "Mathlib.MeasureTheory.Integral.IntervalIntegral.TrapezoidalRule"
+    ],
+    "mathlibModules": 3418,
+    "mathlibChars": 43722367,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "Carlson": {
+   "before": {
+    "external": [
+     "Mathlib.Analysis.RCLike.Basic"
+    ],
+    "mathlibModules": 2159,
+    "mathlibChars": 24325924,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [
+     "Mathlib.Analysis.RCLike.Basic"
+    ],
+    "mathlibModules": 2159,
+    "mathlibChars": 24325924,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "NineTrace": {
+   "before": {
+    "external": [
+     "Mathlib.Analysis.Complex.Hadamard",
+     "Mathlib.Analysis.Calculus.Deriv.Polynomial",
+     "Mathlib.Analysis.SpecialFunctions.Complex.Log",
+     "Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp"
+    ],
+    "mathlibModules": 3386,
+    "mathlibChars": 43290157,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [
+     "Mathlib.Analysis.Complex.Hadamard",
+     "Mathlib.Analysis.Calculus.Deriv.Polynomial",
+     "Mathlib.Analysis.SpecialFunctions.Complex.Log",
+     "Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp"
+    ],
+    "mathlibModules": 3386,
+    "mathlibChars": 43290157,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "NineTraceExclusion": {
+   "before": {
+    "external": [
+     "Mathlib.FieldTheory.Extension"
+    ],
+    "mathlibModules": 3371,
+    "mathlibChars": 43054864,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [
+     "Mathlib.FieldTheory.Extension"
+    ],
+    "mathlibModules": 3371,
+    "mathlibChars": 43054864,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "Splitting": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3385,
+    "mathlibChars": 43262765,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3385,
+    "mathlibChars": 43262765,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "RootCount": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3568,
+    "mathlibChars": 45656629,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3568,
+    "mathlibChars": 45656629,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "SchurTriple": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3386,
+    "mathlibChars": 43266301,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3386,
+    "mathlibChars": 43266301,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "Bounds": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3389,
+    "mathlibChars": 43320088,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3389,
+    "mathlibChars": 43320088,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "Inequalities": {
+   "before": {
+    "external": [
+     "Mathlib.Basic.Real.Basic",
+     "Mathlib.Tactic.Linarith",
+     "Mathlib.Tactic.FieldSimp",
+     "Mathlib.Tactic.Positivity",
+     "Mathlib.Tactic.NormNum",
+     "Mathlib.Tactic.Ring"
+    ],
+    "mathlibModules": 1013,
+    "mathlibChars": 9026980,
+    "coreModules": 1496,
+    "coreChars": 20950188
+   },
+   "after": {
+    "external": [
+     "Mathlib.Basic.Real.Basic",
+     "Mathlib.Tactic.Linarith",
+     "Mathlib.Tactic.FieldSimp",
+     "Mathlib.Tactic.Positivity",
+     "Mathlib.Tactic.NormNum",
+     "Mathlib.Tactic.Ring"
+    ],
+    "mathlibModules": 1013,
+    "mathlibChars": 9026980,
+    "coreModules": 1496,
+    "coreChars": 20950188
+   }
+  },
+  "Theta": {
+   "before": {
+    "external": [
+     "Mathlib.Analysis.SpecialFunctions.Pow.Real",
+     "Mathlib.Topology.Algebra.Polynomial",
+     "Mathlib.Tactic.Linarith",
+     "Mathlib.Tactic.NormNum",
+     "Mathlib.Tactic.LinearCombination"
+    ],
+    "mathlibModules": 2159,
+    "mathlibChars": 24673059,
+    "coreModules": 1504,
+    "coreChars": 21042668
+   },
+   "after": {
+    "external": [
+     "Mathlib.Analysis.SpecialFunctions.Pow.Real",
+     "Mathlib.Topology.Algebra.Polynomial",
+     "Mathlib.Tactic.Linarith",
+     "Mathlib.Tactic.NormNum",
+     "Mathlib.Tactic.LinearCombination"
+    ],
+    "mathlibModules": 2159,
+    "mathlibChars": 24673059,
+    "coreModules": 1504,
+    "coreChars": 21042668
+   }
+  },
+  "Reverse": {
+   "before": {
+    "external": [
+     "Mathlib.Algebra.Polynomial.Reverse",
+     "Mathlib.Algebra.Polynomial.Expand",
+     "Mathlib.RingTheory.Polynomial.Content"
+    ],
+    "mathlibModules": 1666,
+    "mathlibChars": 17417713,
+    "coreModules": 1504,
+    "coreChars": 21042668
+   },
+   "after": {
+    "external": [
+     "Mathlib.Algebra.Polynomial.Reverse",
+     "Mathlib.Algebra.Polynomial.Expand",
+     "Mathlib.RingTheory.Polynomial.Content"
+    ],
+    "mathlibModules": 1666,
+    "mathlibChars": 17417713,
+    "coreModules": 1504,
+    "coreChars": 21042668
+   }
+  },
+  "BoydAssembly": {
+   "before": {
+    "external": [
+     "Mathlib"
+    ],
+    "mathlibModules": 9117,
+    "mathlibChars": 98444568,
+    "coreModules": 1894,
+    "coreChars": 24423773
+   },
+   "after": {
+    "external": [
+     "Mathlib.RingTheory.Polynomial.Cyclotomic.Basic",
+     "Mathlib.Analysis.Complex.Polynomial.Basic"
+    ],
+    "mathlibModules": 3387,
+    "mathlibChars": 43206781,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCertTaylorData": {
+   "before": {
+    "external": [
+     "Mathlib.Data.List.Forall2"
+    ],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [
+     "Mathlib.Data.List.Forall2"
+    ],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCertTaylorFastCompute": {
+   "before": {
+    "external": [],
+    "mathlibModules": 0,
+    "mathlibChars": 0,
+    "coreModules": 2419,
+    "coreChars": 27908463
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 0,
+    "mathlibChars": 0,
+    "coreModules": 0,
+    "coreChars": 0
+   }
+  },
+  "BelowCertTaylorDataCompute": {
+   "before": {
+    "external": [],
+    "mathlibModules": 0,
+    "mathlibChars": 0,
+    "coreModules": 2419,
+    "coreChars": 27908463
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 0,
+    "mathlibChars": 0,
+    "coreModules": 0,
+    "coreChars": 0
+   }
+  },
+  "BelowCertCircle": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3403,
+    "mathlibChars": 43510540,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3403,
+    "mathlibChars": 43510540,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCertArithmetic": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3403,
+    "mathlibChars": 43510540,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3403,
+    "mathlibChars": 43510540,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "NineEnergy": {
+   "before": {
+    "external": [
+     "Mathlib.Analysis.Convex.Deriv",
+     "Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp"
+    ],
+    "mathlibModules": 3407,
+    "mathlibChars": 43568582,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [
+     "Mathlib.Analysis.Convex.Deriv",
+     "Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp"
+    ],
+    "mathlibModules": 3407,
+    "mathlibChars": 43568582,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "NineSchur": {
+   "before": {
+    "external": [
+     "Mathlib.Algebra.Polynomial.Reverse",
+     "Mathlib.Analysis.Complex.Polynomial.Basic",
+     "Mathlib.Data.List.GetD",
+     "Mathlib.Data.List.OfFn"
+    ],
+    "mathlibModules": 3052,
+    "mathlibChars": 38657977,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [
+     "Mathlib.Algebra.Polynomial.Reverse",
+     "Mathlib.Analysis.Complex.Polynomial.Basic",
+     "Mathlib.Data.List.GetD",
+     "Mathlib.Data.List.OfFn"
+    ],
+    "mathlibModules": 3052,
+    "mathlibChars": 38657977,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCertIntegerFactors1": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3427,
+    "mathlibChars": 43808446,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3427,
+    "mathlibChars": 43808446,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCertIntegerFactors2": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3427,
+    "mathlibChars": 43808446,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3427,
+    "mathlibChars": 43808446,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCertIntegerFactors3": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3427,
+    "mathlibChars": 43808446,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3427,
+    "mathlibChars": 43808446,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCertIntegerFactors4": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3427,
+    "mathlibChars": 43808446,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3427,
+    "mathlibChars": 43808446,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCertIntegerFactors5": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3427,
+    "mathlibChars": 43808446,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3427,
+    "mathlibChars": 43808446,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCertIntegerFactors6": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3427,
+    "mathlibChars": 43808446,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3427,
+    "mathlibChars": 43808446,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCertFiniteFactors": {
+   "before": {
+    "external": [
+     "Mathlib.Data.ZMod.Basic"
+    ],
+    "mathlibModules": 3069,
+    "mathlibChars": 38841529,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [
+     "Mathlib.Data.ZMod.Basic"
+    ],
+    "mathlibModules": 3069,
+    "mathlibChars": 38841529,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "NineRow": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3417,
+    "mathlibChars": 43708088,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3417,
+    "mathlibChars": 43708088,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "Contraction": {
+   "before": {
+    "external": [
+     "Mathlib.RingTheory.PowerSeries.Inverse",
+     "Mathlib.Algebra.BigOperators.Intervals",
+     "Mathlib.Basic.Real.Basic",
+     "Mathlib.Tactic.Linarith",
+     "Mathlib.Tactic.Ring",
+     "Mathlib.Tactic.Positivity"
+    ],
+    "mathlibModules": 1833,
+    "mathlibChars": 19358058,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [
+     "Mathlib.RingTheory.PowerSeries.Inverse",
+     "Mathlib.Algebra.BigOperators.Intervals",
+     "Mathlib.Basic.Real.Basic",
+     "Mathlib.Tactic.Linarith",
+     "Mathlib.Tactic.Ring",
+     "Mathlib.Tactic.Positivity"
+    ],
+    "mathlibModules": 1833,
+    "mathlibChars": 19358058,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "Row": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3404,
+    "mathlibChars": 43531525,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3404,
+    "mathlibChars": 43531525,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "CircleCommon": {
+   "before": {
+    "external": [
+     "Mathlib.Analysis.SpecialFunctions.Log.Deriv",
+     "Mathlib.Analysis.Complex.ExponentialBounds"
+    ],
+    "mathlibModules": 3402,
+    "mathlibChars": 43506638,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [
+     "Mathlib.Analysis.SpecialFunctions.Log.Deriv",
+     "Mathlib.Analysis.Complex.ExponentialBounds"
+    ],
+    "mathlibModules": 3402,
+    "mathlibChars": 43506638,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "CircleExpanded": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3402,
+    "mathlibChars": 43506638,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3402,
+    "mathlibChars": 43506638,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "Statement": {
+   "before": {
+    "external": [
+     "Mathlib.RingTheory.Polynomial.Cyclotomic.Basic",
+     "Mathlib.Analysis.Complex.Polynomial.Basic",
+     "Mathlib.Analysis.SpecialFunctions.Pow.Real"
+    ],
+    "mathlibModules": 3371,
+    "mathlibChars": 43054864,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [
+     "Mathlib.RingTheory.Polynomial.Cyclotomic.Basic",
+     "Mathlib.Analysis.Complex.Polynomial.Basic",
+     "Mathlib.Analysis.SpecialFunctions.Pow.Real"
+    ],
+    "mathlibModules": 3371,
+    "mathlibChars": 43054864,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "RootPolys": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3385,
+    "mathlibChars": 43262765,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3385,
+    "mathlibChars": 43262765,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "SignedBlaschke": {
+   "before": {
+    "external": [
+     "Mathlib.Basic.Real.Sign"
+    ],
+    "mathlibModules": 3386,
+    "mathlibChars": 43266301,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [
+     "Mathlib.Basic.Real.Sign"
+    ],
+    "mathlibModules": 3386,
+    "mathlibChars": 43266301,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "LogDerivCoeff": {
+   "before": {
+    "external": [
+     "Mathlib.RingTheory.PowerSeries.Inverse",
+     "Mathlib.Algebra.BigOperators.Intervals",
+     "Mathlib.Basic.Real.Basic",
+     "Mathlib.Tactic.Ring",
+     "Mathlib.Tactic.LinearCombination",
+     "Mathlib.Tactic.FieldSimp",
+     "Mathlib.Tactic.Positivity"
+    ],
+    "mathlibModules": 1833,
+    "mathlibChars": 19358058,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [
+     "Mathlib.RingTheory.PowerSeries.Inverse",
+     "Mathlib.Algebra.BigOperators.Intervals",
+     "Mathlib.Basic.Real.Basic",
+     "Mathlib.Tactic.Ring",
+     "Mathlib.Tactic.LinearCombination",
+     "Mathlib.Tactic.FieldSimp",
+     "Mathlib.Tactic.Positivity"
+    ],
+    "mathlibModules": 1833,
+    "mathlibChars": 19358058,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "Algorithm": {
+   "before": {
+    "external": [],
+    "mathlibModules": 1834,
+    "mathlibChars": 19366080,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 1834,
+    "mathlibChars": 19366080,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "Fejer": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3407,
+    "mathlibChars": 43568582,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3407,
+    "mathlibChars": 43568582,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "ResultantLog": {
+   "before": {
+    "external": [
+     "Mathlib.RingTheory.Polynomial.Resultant.Basic",
+     "Mathlib.Analysis.SpecialFunctions.Log.Basic"
+    ],
+    "mathlibModules": 3373,
+    "mathlibChars": 43113594,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [
+     "Mathlib.RingTheory.Polynomial.Resultant.Basic",
+     "Mathlib.Analysis.SpecialFunctions.Log.Basic"
+    ],
+    "mathlibModules": 3373,
+    "mathlibChars": 43113594,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "LogSeries": {
+   "before": {
+    "external": [
+     "Mathlib.RingTheory.PowerSeries.Order"
+    ],
+    "mathlibModules": 3384,
+    "mathlibChars": 43254743,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [
+     "Mathlib.RingTheory.PowerSeries.Order"
+    ],
+    "mathlibModules": 3384,
+    "mathlibChars": 43254743,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "RootSums": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3083,
+    "mathlibChars": 39074223,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3083,
+    "mathlibChars": 39074223,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "MahlerRadius": {
+   "before": {
+    "external": [
+     "Mathlib.Analysis.Polynomial.MahlerMeasure"
+    ],
+    "mathlibModules": 3254,
+    "mathlibChars": 41319026,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [
+     "Mathlib.Analysis.Polynomial.MahlerMeasure"
+    ],
+    "mathlibModules": 3254,
+    "mathlibChars": 41319026,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "SchurCohn": {
+   "before": {
+    "external": [
+     "Mathlib.LinearAlgebra.Complex.Module"
+    ],
+    "mathlibModules": 3051,
+    "mathlibChars": 38654075,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [
+     "Mathlib.LinearAlgebra.Complex.Module"
+    ],
+    "mathlibModules": 3051,
+    "mathlibChars": 38654075,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "Chain": {
+   "before": {
+    "external": [
+     "Mathlib"
+    ],
+    "mathlibModules": 9117,
+    "mathlibChars": 98444568,
+    "coreModules": 1894,
+    "coreChars": 24423773
+   },
+   "after": {
+    "external": [
+     "Mathlib.Analysis.SpecialFunctions.Pow.Real",
+     "Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp",
+     "Mathlib.Algebra.Order.Star.Real",
+     "Mathlib.Algebra.Order.Star.Rat",
+     "Mathlib.Algebra.Order.Ring.Star"
+    ],
+    "mathlibModules": 2283,
+    "mathlibChars": 26827107,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "Logic": {
+   "before": {
+    "external": [
+     "Mathlib.Algebra.BigOperators.Intervals",
+     "Mathlib.Order.Interval.Finset.Nat",
+     "Mathlib.Algebra.Order.Interval.Finset.SuccPred",
+     "Mathlib.Tactic.Positivity",
+     "Mathlib.Tactic.Linarith",
+     "Mathlib.Tactic.LinearCombination",
+     "Mathlib.Tactic.FieldSimp",
+     "Mathlib.Analysis.Complex.Trigonometric"
+    ],
+    "mathlibModules": 1587,
+    "mathlibChars": 16507962,
+    "coreModules": 1503,
+    "coreChars": 21035473
+   },
+   "after": {
+    "external": [
+     "Mathlib.Algebra.BigOperators.Intervals",
+     "Mathlib.Order.Interval.Finset.Nat",
+     "Mathlib.Algebra.Order.Interval.Finset.SuccPred",
+     "Mathlib.Tactic.Positivity",
+     "Mathlib.Tactic.Linarith",
+     "Mathlib.Tactic.LinearCombination",
+     "Mathlib.Tactic.FieldSimp",
+     "Mathlib.Analysis.Complex.Trigonometric"
+    ],
+    "mathlibModules": 1587,
+    "mathlibChars": 16507962,
+    "coreModules": 1503,
+    "coreChars": 21035473
+   }
+  },
+  "SchurAlgebra3": {
+   "before": {
+    "external": [
+     "Mathlib.Tactic.LinearCombination",
+     "Mathlib.Tactic.FieldSimp",
+     "Mathlib.Tactic.Ring",
+     "Mathlib.Data.Real.Basic"
+    ],
+    "mathlibModules": 867,
+    "mathlibChars": 7442935,
+    "coreModules": 1496,
+    "coreChars": 20950188
+   },
+   "after": {
+    "external": [
+     "Mathlib.Tactic.LinearCombination",
+     "Mathlib.Tactic.FieldSimp",
+     "Mathlib.Tactic.Ring",
+     "Mathlib.Data.Real.Basic"
+    ],
+    "mathlibModules": 867,
+    "mathlibChars": 7442935,
+    "coreModules": 1496,
+    "coreChars": 20950188
+   }
+  },
+  "SchurAlgebra4": {
+   "before": {
+    "external": [
+     "Mathlib.Tactic.LinearCombination",
+     "Mathlib.Tactic.FieldSimp",
+     "Mathlib.Tactic.Ring",
+     "Mathlib.Data.Real.Basic"
+    ],
+    "mathlibModules": 867,
+    "mathlibChars": 7442935,
+    "coreModules": 1496,
+    "coreChars": 20950188
+   },
+   "after": {
+    "external": [
+     "Mathlib.Tactic.LinearCombination",
+     "Mathlib.Tactic.FieldSimp",
+     "Mathlib.Tactic.Ring",
+     "Mathlib.Data.Real.Basic"
+    ],
+    "mathlibModules": 867,
+    "mathlibChars": 7442935,
+    "coreModules": 1496,
+    "coreChars": 20950188
+   }
+  },
+  "Elementary": {
+   "before": {
+    "external": [
+     "Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp",
+     "Mathlib.Analysis.Calculus.MeanValue",
+     "Mathlib.Analysis.Complex.Exponential"
+    ],
+    "mathlibModules": 2215,
+    "mathlibChars": 26067202,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [
+     "Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp",
+     "Mathlib.Analysis.Calculus.MeanValue",
+     "Mathlib.Analysis.Complex.Exponential"
+    ],
+    "mathlibModules": 2215,
+    "mathlibChars": 26067202,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "S0Index": {
+   "before": {
+    "external": [
+     "Mathlib.Algebra.Polynomial.Roots",
+     "Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp",
+     "Mathlib.Tactic.Linarith",
+     "Mathlib.Tactic.Positivity"
+    ],
+    "mathlibModules": 2267,
+    "mathlibChars": 26827766,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [
+     "Mathlib.Algebra.Polynomial.Roots",
+     "Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp",
+     "Mathlib.Tactic.Linarith",
+     "Mathlib.Tactic.Positivity"
+    ],
+    "mathlibModules": 2267,
+    "mathlibChars": 26827766,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "StripMax": {
+   "before": {
+    "external": [
+     "Mathlib.Analysis.Complex.PhragmenLindelof",
+     "Mathlib.Analysis.Complex.ReImTopology"
+    ],
+    "mathlibModules": 2903,
+    "mathlibChars": 36645991,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [
+     "Mathlib.Analysis.Complex.PhragmenLindelof",
+     "Mathlib.Analysis.Complex.ReImTopology"
+    ],
+    "mathlibModules": 2903,
+    "mathlibChars": 36645991,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "CertOutside": {
+   "before": {
+    "external": [
+     "Mathlib.Analysis.SpecialFunctions.Complex.Log"
+    ],
+    "mathlibModules": 2903,
+    "mathlibChars": 36645991,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [
+     "Mathlib.Analysis.SpecialFunctions.Complex.Log"
+    ],
+    "mathlibModules": 2903,
+    "mathlibChars": 36645991,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "CertInside": {
+   "before": {
+    "external": [
+     "Mathlib.Analysis.SpecialFunctions.Complex.Log",
+     "Mathlib.Algebra.BigOperators.Group.Finset.Basic"
+    ],
+    "mathlibModules": 2903,
+    "mathlibChars": 36645991,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [
+     "Mathlib.Analysis.SpecialFunctions.Complex.Log",
+     "Mathlib.Algebra.BigOperators.Group.Finset.Basic"
+    ],
+    "mathlibModules": 2903,
+    "mathlibChars": 36645991,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "Sch5K5": {
+   "before": {
+    "external": [
+     "Mathlib.Tactic.LinearCombination",
+     "Mathlib.Tactic.FieldSimp",
+     "Mathlib.Tactic.Ring",
+     "Mathlib.Data.Real.Basic"
+    ],
+    "mathlibModules": 867,
+    "mathlibChars": 7442935,
+    "coreModules": 1496,
+    "coreChars": 20950188
+   },
+   "after": {
+    "external": [
+     "Mathlib.Tactic.LinearCombination",
+     "Mathlib.Tactic.FieldSimp",
+     "Mathlib.Tactic.Ring",
+     "Mathlib.Data.Real.Basic"
+    ],
+    "mathlibModules": 867,
+    "mathlibChars": 7442935,
+    "coreModules": 1496,
+    "coreChars": 20950188
+   }
+  },
+  "Sch5Step4": {
+   "before": {
+    "external": [
+     "Mathlib.Tactic.LinearCombination",
+     "Mathlib.Tactic.Ring",
+     "Mathlib.Data.Real.Basic"
+    ],
+    "mathlibModules": 850,
+    "mathlibChars": 7230582,
+    "coreModules": 1496,
+    "coreChars": 20950188
+   },
+   "after": {
+    "external": [
+     "Mathlib.Tactic.LinearCombination",
+     "Mathlib.Tactic.Ring",
+     "Mathlib.Data.Real.Basic"
+    ],
+    "mathlibModules": 850,
+    "mathlibChars": 7230582,
+    "coreModules": 1496,
+    "coreChars": 20950188
+   }
+  },
+  "Engine": {
+   "before": {
+    "external": [
+     "Mathlib.Order.Basic",
+     "Mathlib.Data.List.Basic",
+     "Mathlib.Data.Rat.Defs",
+     "Mathlib.Order.Interval.Set.Basic",
+     "Mathlib.Tactic.Linarith",
+     "Mathlib.Basic.Real.Basic",
+     "Mathlib.Algebra.Order.Archimedean.Real.Basic",
+     "Mathlib.Algebra.Order.Floor.Semiring",
+     "Mathlib.Tactic.FieldSimp",
+     "Mathlib.Tactic.Positivity",
+     "Mathlib.Tactic.Push"
+    ],
+    "mathlibModules": 1033,
+    "mathlibChars": 9284572,
+    "coreModules": 1496,
+    "coreChars": 20950188
+   },
+   "after": {
+    "external": [
+     "Mathlib.Order.Basic",
+     "Mathlib.Data.List.Basic",
+     "Mathlib.Data.Rat.Defs",
+     "Mathlib.Order.Interval.Set.Basic",
+     "Mathlib.Tactic.Linarith",
+     "Mathlib.Basic.Real.Basic",
+     "Mathlib.Algebra.Order.Archimedean.Real.Basic",
+     "Mathlib.Algebra.Order.Floor.Semiring",
+     "Mathlib.Tactic.FieldSimp",
+     "Mathlib.Tactic.Positivity",
+     "Mathlib.Tactic.Push"
+    ],
+    "mathlibModules": 1033,
+    "mathlibChars": 9284572,
+    "coreModules": 1496,
+    "coreChars": 20950188
+   }
+  },
+  "MeanValue": {
+   "before": {
+    "external": [
+     "Mathlib.Analysis.Calculus.MeanValue",
+     "Mathlib.Analysis.Calculus.FDeriv.Comp",
+     "Mathlib.Analysis.Calculus.FDeriv.Add",
+     "Mathlib.Analysis.Calculus.FDeriv.Mul",
+     "Mathlib.Tactic.Linarith",
+     "Mathlib.Tactic.Positivity"
+    ],
+    "mathlibModules": 2110,
+    "mathlibChars": 24506305,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [
+     "Mathlib.Analysis.Calculus.MeanValue",
+     "Mathlib.Analysis.Calculus.FDeriv.Comp",
+     "Mathlib.Analysis.Calculus.FDeriv.Add",
+     "Mathlib.Analysis.Calculus.FDeriv.Mul",
+     "Mathlib.Tactic.Linarith",
+     "Mathlib.Tactic.Positivity"
+    ],
+    "mathlibModules": 2110,
+    "mathlibChars": 24506305,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "Toeplitz": {
+   "before": {
+    "external": [
+     "Mathlib.Analysis.Complex.Basic",
+     "Mathlib.Algebra.BigOperators.Fin",
+     "Mathlib.Tactic.Linarith",
+     "Mathlib.Tactic.Ring",
+     "Mathlib.Tactic.Positivity",
+     "Mathlib.Tactic.FieldSimp",
+     "Mathlib.Tactic.NormNum"
+    ],
+    "mathlibModules": 1918,
+    "mathlibChars": 21312885,
+    "coreModules": 1504,
+    "coreChars": 21042668
+   },
+   "after": {
+    "external": [
+     "Mathlib.Analysis.Complex.Basic",
+     "Mathlib.Algebra.BigOperators.Fin",
+     "Mathlib.Tactic.Linarith",
+     "Mathlib.Tactic.Ring",
+     "Mathlib.Tactic.Positivity",
+     "Mathlib.Tactic.FieldSimp",
+     "Mathlib.Tactic.NormNum"
+    ],
+    "mathlibModules": 1918,
+    "mathlibChars": 21312885,
+    "coreModules": 1504,
+    "coreChars": 21042668
+   }
+  },
+  "BelowCertTaylorCap": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3419,
+    "mathlibChars": 43717034,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCertTaylorCompute": {
+   "before": {
+    "external": [
+     "Lean"
+    ],
+    "mathlibModules": 0,
+    "mathlibChars": 0,
+    "coreModules": 2419,
+    "coreChars": 27908463
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 0,
+    "mathlibChars": 0,
+    "coreModules": 0,
+    "coreChars": 0
+   }
+  },
+  "Jet": {
+   "before": {
+    "external": [],
+    "mathlibModules": 1833,
+    "mathlibChars": 19358058,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 1833,
+    "mathlibChars": 19358058,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "Scaled": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3386,
+    "mathlibChars": 43266301,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3386,
+    "mathlibChars": 43266301,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "ScaledEnergy": {
+   "before": {
+    "external": [
+     "Mathlib.Analysis.SpecialFunctions.Complex.LogBounds"
+    ],
+    "mathlibModules": 3389,
+    "mathlibChars": 43320088,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [
+     "Mathlib.Analysis.SpecialFunctions.Complex.LogBounds"
+    ],
+    "mathlibModules": 3389,
+    "mathlibChars": 43320088,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCertModP2Part1": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3069,
+    "mathlibChars": 38841529,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3069,
+    "mathlibChars": 38841529,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCertModP2Part2": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3069,
+    "mathlibChars": 38841529,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3069,
+    "mathlibChars": 38841529,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCertModP2Part3": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3069,
+    "mathlibChars": 38841529,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3069,
+    "mathlibChars": 38841529,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCertModP2Part4": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3069,
+    "mathlibChars": 38841529,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3069,
+    "mathlibChars": 38841529,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCertModP3Part1": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3069,
+    "mathlibChars": 38841529,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3069,
+    "mathlibChars": 38841529,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCertModP3Part2": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3069,
+    "mathlibChars": 38841529,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3069,
+    "mathlibChars": 38841529,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCertModP3Part3": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3069,
+    "mathlibChars": 38841529,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3069,
+    "mathlibChars": 38841529,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCertModP5Part1": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3069,
+    "mathlibChars": 38841529,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3069,
+    "mathlibChars": 38841529,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCertModP5Part2": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3069,
+    "mathlibChars": 38841529,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3069,
+    "mathlibChars": 38841529,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCertModP7Part1": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3069,
+    "mathlibChars": 38841529,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3069,
+    "mathlibChars": 38841529,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCertModP11Part1": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3069,
+    "mathlibChars": 38841529,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3069,
+    "mathlibChars": 38841529,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCertQuarticFactor": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3427,
+    "mathlibChars": 43808446,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3427,
+    "mathlibChars": 43808446,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "NineQuartic": {
+   "before": {
+    "external": [
+     "Mathlib.Basic.Real.Basic",
+     "Mathlib.Tactic.FieldSimp",
+     "Mathlib.Tactic.FinCases",
+     "Mathlib.Tactic.Linarith",
+     "Mathlib.Tactic.NormNum",
+     "Mathlib.Tactic.Positivity",
+     "Mathlib.Tactic.Ring"
+    ],
+    "mathlibModules": 1014,
+    "mathlibChars": 9031805,
+    "coreModules": 1496,
+    "coreChars": 20950188
+   },
+   "after": {
+    "external": [
+     "Mathlib.Basic.Real.Basic",
+     "Mathlib.Tactic.FieldSimp",
+     "Mathlib.Tactic.FinCases",
+     "Mathlib.Tactic.Linarith",
+     "Mathlib.Tactic.NormNum",
+     "Mathlib.Tactic.Positivity",
+     "Mathlib.Tactic.Ring"
+    ],
+    "mathlibModules": 1014,
+    "mathlibChars": 9031805,
+    "coreModules": 1496,
+    "coreChars": 20950188
+   }
+  },
+  "NineWeighted": {
+   "before": {
+    "external": [
+     "Mathlib.Algebra.BigOperators.Module"
+    ],
+    "mathlibModules": 1834,
+    "mathlibChars": 19361187,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [
+     "Mathlib.Algebra.BigOperators.Module"
+    ],
+    "mathlibModules": 1834,
+    "mathlibChars": 19361187,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "NineData": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3401,
+    "mathlibChars": 43501594,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3401,
+    "mathlibChars": 43501594,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "LemmaS0": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3389,
+    "mathlibChars": 43303358,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3389,
+    "mathlibChars": 43303358,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "RealRootPoly": {
+   "before": {
+    "external": [
+     "Mathlib.Analysis.Complex.Polynomial.Basic"
+    ],
+    "mathlibModules": 3051,
+    "mathlibChars": 38654075,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [
+     "Mathlib.Analysis.Complex.Polynomial.Basic"
+    ],
+    "mathlibModules": 3051,
+    "mathlibChars": 38654075,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "EulerDeriv": {
+   "before": {
+    "external": [
+     "Mathlib.RingTheory.PowerSeries.Basic",
+     "Mathlib.Algebra.BigOperators.Intervals",
+     "Mathlib.Tactic.Ring"
+    ],
+    "mathlibModules": 1437,
+    "mathlibChars": 14194462,
+    "coreModules": 1496,
+    "coreChars": 20950188
+   },
+   "after": {
+    "external": [
+     "Mathlib.RingTheory.PowerSeries.Basic",
+     "Mathlib.Algebra.BigOperators.Intervals",
+     "Mathlib.Tactic.Ring"
+    ],
+    "mathlibModules": 1437,
+    "mathlibChars": 14194462,
+    "coreModules": 1496,
+    "coreChars": 20950188
+   }
+  },
+  "Mobius": {
+   "before": {
+    "external": [
+     "Mathlib.Tactic.LinearCombination"
+    ],
+    "mathlibModules": 1833,
+    "mathlibChars": 19358058,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [
+     "Mathlib.Tactic.LinearCombination"
+    ],
+    "mathlibModules": 1833,
+    "mathlibChars": 19358058,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "Shift": {
+   "before": {
+    "external": [
+     "Mathlib.RingTheory.PowerSeries.Trunc"
+    ],
+    "mathlibModules": 1834,
+    "mathlibChars": 19366080,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [
+     "Mathlib.RingTheory.PowerSeries.Trunc"
+    ],
+    "mathlibModules": 1834,
+    "mathlibChars": 19366080,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "Resultant": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3407,
+    "mathlibChars": 43568582,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3407,
+    "mathlibChars": 43568582,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "Blaschke": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3083,
+    "mathlibChars": 39074223,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3083,
+    "mathlibChars": 39074223,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "EulerDerivFactors": {
+   "before": {
+    "external": [
+     "Mathlib.Analysis.Complex.Basic"
+    ],
+    "mathlibModules": 1972,
+    "mathlibChars": 22055992,
+    "coreModules": 1504,
+    "coreChars": 21042668
+   },
+   "after": {
+    "external": [
+     "Mathlib.Analysis.Complex.Basic"
+    ],
+    "mathlibModules": 1972,
+    "mathlibChars": 22055992,
+    "coreModules": 1504,
+    "coreChars": 21042668
+   }
+  },
+  "Sch5Defs": {
+   "before": {
+    "external": [
+     "Mathlib.Tactic.LinearCombination",
+     "Mathlib.Tactic.FieldSimp",
+     "Mathlib.Tactic.Ring",
+     "Mathlib.Data.Real.Basic"
+    ],
+    "mathlibModules": 867,
+    "mathlibChars": 7442935,
+    "coreModules": 1496,
+    "coreChars": 20950188
+   },
+   "after": {
+    "external": [
+     "Mathlib.Tactic.LinearCombination",
+     "Mathlib.Tactic.FieldSimp",
+     "Mathlib.Tactic.Ring",
+     "Mathlib.Data.Real.Basic"
+    ],
+    "mathlibModules": 867,
+    "mathlibChars": 7442935,
+    "coreModules": 1496,
+    "coreChars": 20950188
+   }
+  },
+  "BelowCertTaylorLog": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3403,
+    "mathlibChars": 43510540,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3403,
+    "mathlibChars": 43510540,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "IndexBound": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3386,
+    "mathlibChars": 43266301,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3386,
+    "mathlibChars": 43266301,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "Scalar": {
+   "before": {
+    "external": [
+     "Mathlib.Analysis.Complex.Trigonometric",
+     "Mathlib.Tactic.Linarith",
+     "Mathlib.Tactic.Positivity"
+    ],
+    "mathlibModules": 1584,
+    "mathlibChars": 16470889,
+    "coreModules": 1503,
+    "coreChars": 21035473
+   },
+   "after": {
+    "external": [
+     "Mathlib.Analysis.Complex.Trigonometric",
+     "Mathlib.Tactic.Linarith",
+     "Mathlib.Tactic.Positivity"
+    ],
+    "mathlibModules": 1584,
+    "mathlibChars": 16470889,
+    "coreModules": 1503,
+    "coreChars": 21035473
+   }
+  },
+  "Hyperbolic": {
+   "before": {
+    "external": [
+     "Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp",
+     "Mathlib.Analysis.Calculus.MeanValue"
+    ],
+    "mathlibModules": 2215,
+    "mathlibChars": 26067202,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [
+     "Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp",
+     "Mathlib.Analysis.Calculus.MeanValue"
+    ],
+    "mathlibModules": 2215,
+    "mathlibChars": 26067202,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCertTaylor": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3403,
+    "mathlibChars": 43510540,
+    "coreModules": 2424,
+    "coreChars": 27949245
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3403,
+    "mathlibChars": 43510540,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "Rigidity": {
+   "before": {
+    "external": [],
+    "mathlibModules": 1834,
+    "mathlibChars": 19366080,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 1834,
+    "mathlibChars": 19366080,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  },
+  "BelowCertFastLog": {
+   "before": {
+    "external": [],
+    "mathlibModules": 3403,
+    "mathlibChars": 43510540,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   },
+   "after": {
+    "external": [],
+    "mathlibModules": 3403,
+    "mathlibChars": 43510540,
+    "coreModules": 1560,
+    "coreChars": 21702174
+   }
+  }
+ }
+}

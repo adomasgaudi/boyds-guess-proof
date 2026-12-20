@@ -1,0 +1,19 @@
+Guarded check of BC29cR21Circles
+'BoydClean.BelowCert29c.row21_circles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row21_circles._native.native_decide.ax_1_1]
+Lean peak sampled working set 1997 MiB
+Lean peak sampled private commit 4828 MiB
+Lean compiler elapsed 26.16 s
+Native audit PASS BC29cR21Circles sha256=12e91daa3ec30901269ee9b3d5d75d2e883f1578fc73cdd36aa05fffdf3ebf20
+BC29cR21Circles: exit 0, elapsed 26.31 s
+BC29cR21Circles: staged in 26.44 s
+Guarded check of BC29cR21Circles
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29c\generated\BC29cR21Circles.lean:5:36: error(lean.unknownIdentifier): Unknown constant `row29_21`
+C:\Users\fresh prince\Desktop\coding\output\boyd-wedge\review\Below-certificates-29c\generated\BC29cR21Circles.lean:5:46: error(lean.unknownIdentifier): Unknown identifier `row29_21Harmonics`
+'BoydClean.BelowCert29c.row21_circles' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Lean peak sampled working set 1985 MiB
+Lean peak sampled private commit 4818 MiB
+Lean compiler elapsed 10.74 s
+BC29cR21Circles: exit 1, elapsed 31.11 s

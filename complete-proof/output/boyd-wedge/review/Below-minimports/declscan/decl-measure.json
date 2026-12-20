@@ -1,0 +1,1765 @@
+{
+ "root": "BoydClean.boyd_nonreciprocal_units_29_native",
+ "declLevel": {
+  "chars": 8327556,
+  "lines": 165615,
+  "decls": 59823,
+  "sourceRanges": 38467,
+  "pages": 2775.9,
+  "modules": 1963,
+  "withoutRange": 1912,
+  "auxWithoutReachedOwner": 18
+ },
+ "ourDeclLevel": {
+  "chars": 19734922,
+  "lines": 134123,
+  "decls": 65449,
+  "modules": 385
+ },
+ "byPackage": [
+  {
+   "area": "Mathlib",
+   "chars": 7148929,
+   "lines": 139703,
+   "ranges": 33034
+  },
+  {
+   "area": "Init",
+   "chars": 1155877,
+   "lines": 25450,
+   "ranges": 5323
+  },
+  {
+   "area": "Batteries",
+   "chars": 22665,
+   "lines": 460,
+   "ranges": 109
+  },
+  {
+   "area": "Aesop",
+   "chars": 85,
+   "lines": 2,
+   "ranges": 1
+  }
+ ],
+ "byArea": [
+  {
+   "area": "Mathlib.MeasureTheory.Integral",
+   "chars": 288858,
+   "lines": 5034,
+   "ranges": 545
+  },
+  {
+   "area": "Mathlib.Analysis.Calculus",
+   "chars": 257175,
+   "lines": 4586,
+   "ranges": 799
+  },
+  {
+   "area": "Mathlib.Algebra.Group",
+   "chars": 247223,
+   "lines": 5713,
+   "ranges": 2158
+  },
+  {
+   "area": "Init",
+   "chars": 244883,
+   "lines": 5565,
+   "ranges": 1159
+  },
+  {
+   "area": "Mathlib.Algebra.Order",
+   "chars": 240842,
+   "lines": 5004,
+   "ranges": 1714
+  },
+  {
+   "area": "Mathlib.Analysis.Normed",
+   "chars": 227059,
+   "lines": 4278,
+   "ranges": 1024
+  },
+  {
+   "area": "Mathlib.MeasureTheory.Measure",
+   "chars": 218053,
+   "lines": 3971,
+   "ranges": 749
+  },
+  {
+   "area": "Mathlib.MeasureTheory.Function",
+   "chars": 197183,
+   "lines": 3682,
+   "ranges": 727
+  },
+  {
+   "area": "Mathlib.Order.Filter",
+   "chars": 197149,
+   "lines": 3659,
+   "ranges": 977
+  },
+  {
+   "area": "Mathlib.Topology.Algebra",
+   "chars": 193685,
+   "lines": 3752,
+   "ranges": 1064
+  },
+  {
+   "area": "Mathlib.Algebra.Polynomial",
+   "chars": 192883,
+   "lines": 3979,
+   "ranges": 852
+  },
+  {
+   "area": "Mathlib.Order",
+   "chars": 166394,
+   "lines": 3569,
+   "ranges": 1012
+  },
+  {
+   "area": "Mathlib.Analysis.BoxIntegral",
+   "chars": 162019,
+   "lines": 2846,
+   "ranges": 413
+  },
+  {
+   "area": "Mathlib.Topology",
+   "chars": 143241,
+   "lines": 2589,
+   "ranges": 707
+  },
+  {
+   "area": "Mathlib.Data.Set",
+   "chars": 141001,
+   "lines": 2761,
+   "ranges": 958
+  },
+  {
+   "area": "Init.Data.List",
+   "chars": 140613,
+   "lines": 3165,
+   "ranges": 606
+  },
+  {
+   "area": "Init.Data.Nat",
+   "chars": 140281,
+   "lines": 3009,
+   "ranges": 720
+  },
+  {
+   "area": "Mathlib.Topology.UniformSpace",
+   "chars": 136887,
+   "lines": 2429,
+   "ranges": 455
+  },
+  {
+   "area": "Mathlib.Analysis.Complex",
+   "chars": 134334,
+   "lines": 2402,
+   "ranges": 338
+  },
+  {
+   "area": "Mathlib.Analysis.SpecialFunctions",
+   "chars": 130091,
+   "lines": 2476,
+   "ranges": 475
+  },
+  {
+   "area": "Init.Data.Int",
+   "chars": 121492,
+   "lines": 2633,
+   "ranges": 612
+  },
+  {
+   "area": "Mathlib.Algebra.Module",
+   "chars": 112282,
+   "lines": 2301,
+   "ranges": 509
+  },
+  {
+   "area": "Mathlib.Algebra.Ring",
+   "chars": 104455,
+   "lines": 2023,
+   "ranges": 581
+  },
+  {
+   "area": "Mathlib.Analysis.Analytic",
+   "chars": 103823,
+   "lines": 1875,
+   "ranges": 229
+  },
+  {
+   "area": "Mathlib.Topology.MetricSpace",
+   "chars": 99476,
+   "lines": 1751,
+   "ranges": 418
+  },
+  {
+   "area": "Mathlib.Topology.Order",
+   "chars": 97322,
+   "lines": 1769,
+   "ranges": 376
+  },
+  {
+   "area": "Mathlib.LinearAlgebra.Matrix",
+   "chars": 94435,
+   "lines": 1889,
+   "ranges": 278
+  },
+  {
+   "area": "Init.Grind.Ring",
+   "chars": 88706,
+   "lines": 2073,
+   "ranges": 363
+  },
+  {
+   "area": "Mathlib.Data.Finset",
+   "chars": 88208,
+   "lines": 1860,
+   "ranges": 556
+  },
+  {
+   "area": "Mathlib.Analysis.Convex",
+   "chars": 84571,
+   "lines": 1561,
+   "ranges": 214
+  },
+  {
+   "area": "Mathlib.Algebra.GroupWithZero",
+   "chars": 83144,
+   "lines": 1623,
+   "ranges": 462
+  },
+  {
+   "area": "Mathlib.RingTheory.Polynomial",
+   "chars": 82003,
+   "lines": 1535,
+   "ranges": 161
+  },
+  {
+   "area": "Mathlib.Data.Multiset",
+   "chars": 79974,
+   "lines": 1606,
+   "ranges": 459
+  },
+  {
+   "area": "Mathlib.LinearAlgebra",
+   "chars": 77689,
+   "lines": 1504,
+   "ranges": 254
+  },
+  {
+   "area": "Mathlib.SetTheory.Cardinal",
+   "chars": 74756,
+   "lines": 1549,
+   "ranges": 377
+  },
+  {
+   "area": "Mathlib.Algebra.Algebra",
+   "chars": 65318,
+   "lines": 1339,
+   "ranges": 315
+  },
+  {
+   "area": "Mathlib.RingTheory",
+   "chars": 63653,
+   "lines": 1284,
+   "ranges": 218
+  },
+  {
+   "area": "Init.Data.String",
+   "chars": 62266,
+   "lines": 1115,
+   "ranges": 143
+  },
+  {
+   "area": "Mathlib.Analysis.InnerProductSpace",
+   "chars": 62063,
+   "lines": 1217,
+   "ranges": 166
+  },
+  {
+   "area": "Mathlib.MeasureTheory.Constructions",
+   "chars": 61396,
+   "lines": 1154,
+   "ranges": 201
+  },
+  {
+   "area": "Mathlib.Data.Nat",
+   "chars": 59606,
+   "lines": 1238,
+   "ranges": 275
+  },
+  {
+   "area": "Mathlib.MeasureTheory.MeasurableSpace",
+   "chars": 54870,
+   "lines": 1021,
+   "ranges": 255
+  },
+  {
+   "area": "Mathlib.Logic.Equiv",
+   "chars": 54255,
+   "lines": 1114,
+   "ranges": 276
+  },
+  {
+   "area": "Mathlib.Algebra.BigOperators",
+   "chars": 53214,
+   "lines": 1155,
+   "ranges": 383
+  },
+  {
+   "area": "Mathlib.Analysis.Asymptotics",
+   "chars": 51883,
+   "lines": 973,
+   "ranges": 226
+  },
+  {
+   "area": "Mathlib.Order.Interval",
+   "chars": 49922,
+   "lines": 1049,
+   "ranges": 371
+  },
+  {
+   "area": "Mathlib.Basic.ENNReal",
+   "chars": 49386,
+   "lines": 926,
+   "ranges": 328
+  },
+  {
+   "area": "Init.Data.Order",
+   "chars": 49149,
+   "lines": 1105,
+   "ranges": 200
+  },
+  {
+   "area": "Mathlib.Topology.Separation",
+   "chars": 45629,
+   "lines": 794,
+   "ranges": 178
+  },
+  {
+   "area": "Mathlib.Data.Finsupp",
+   "chars": 45607,
+   "lines": 987,
+   "ranges": 213
+  },
+  {
+   "area": "Mathlib.Analysis.LocallyConvex",
+   "chars": 42275,
+   "lines": 760,
+   "ranges": 128
+  },
+  {
+   "area": "Init.Data.Rat",
+   "chars": 41541,
+   "lines": 795,
+   "ranges": 182
+  },
+  {
+   "area": "Mathlib.SetTheory.Ordinal",
+   "chars": 39891,
+   "lines": 842,
+   "ranges": 184
+  },
+  {
+   "area": "Mathlib.Data.Fintype",
+   "chars": 39147,
+   "lines": 773,
+   "ranges": 188
+  },
+  {
+   "area": "Mathlib.Data.List",
+   "chars": 37934,
+   "lines": 791,
+   "ranges": 180
+  },
+  {
+   "area": "Mathlib.Algebra.GCDMonoid",
+   "chars": 36497,
+   "lines": 744,
+   "ranges": 128
+  },
+  {
+   "area": "Mathlib.MeasureTheory.OuterMeasure",
+   "chars": 34864,
+   "lines": 697,
+   "ranges": 147
+  },
+  {
+   "area": "Init.Grind",
+   "chars": 34248,
+   "lines": 597,
+   "ranges": 189
+  },
+  {
+   "area": "Init.Omega",
+   "chars": 33536,
+   "lines": 761,
+   "ranges": 194
+  },
+  {
+   "area": "Mathlib.Topology.Compactness",
+   "chars": 31808,
+   "lines": 550,
+   "ranges": 105
+  },
+  {
+   "area": "Init.Data.BitVec",
+   "chars": 30402,
+   "lines": 693,
+   "ranges": 135
+  },
+  {
+   "area": "Mathlib.Algebra.Field",
+   "chars": 30097,
+   "lines": 570,
+   "ranges": 131
+  },
+  {
+   "area": "Mathlib.LinearAlgebra.Multilinear",
+   "chars": 29685,
+   "lines": 601,
+   "ranges": 73
+  },
+  {
+   "area": "Mathlib.Order.Defs",
+   "chars": 28950,
+   "lines": 635,
+   "ranges": 272
+  },
+  {
+   "area": "Mathlib.Order.CompleteLattice",
+   "chars": 28614,
+   "lines": 694,
+   "ranges": 227
+  },
+  {
+   "area": "Init.Data.Fin",
+   "chars": 28490,
+   "lines": 626,
+   "ranges": 159
+  },
+  {
+   "area": "Mathlib.LinearAlgebra.Dimension",
+   "chars": 28422,
+   "lines": 515,
+   "ranges": 83
+  },
+  {
+   "area": "Init.Data",
+   "chars": 28248,
+   "lines": 702,
+   "ranges": 169
+  },
+  {
+   "area": "Mathlib.Tactic.NormNum",
+   "chars": 28179,
+   "lines": 495,
+   "ranges": 112
+  },
+  {
+   "area": "Mathlib.Order.ConditionallyCompleteLattice",
+   "chars": 27645,
+   "lines": 584,
+   "ranges": 124
+  },
+  {
+   "area": "Mathlib.Logic.Function",
+   "chars": 27633,
+   "lines": 534,
+   "ranges": 163
+  },
+  {
+   "area": "Mathlib.RingTheory.Ideal",
+   "chars": 27556,
+   "lines": 559,
+   "ranges": 137
+  },
+  {
+   "area": "Mathlib.Analysis.SpecificLimits",
+   "chars": 26915,
+   "lines": 476,
+   "ranges": 61
+  },
+  {
+   "area": "Init.Grind.Ordered",
+   "chars": 26913,
+   "lines": 615,
+   "ranges": 124
+  },
+  {
+   "area": "Mathlib.Topology.Metrizable",
+   "chars": 26427,
+   "lines": 450,
+   "ranges": 58
+  },
+  {
+   "area": "Mathlib.LinearAlgebra.LinearIndependent",
+   "chars": 26421,
+   "lines": 464,
+   "ranges": 78
+  },
+  {
+   "area": "Mathlib.GroupTheory.Perm",
+   "chars": 25618,
+   "lines": 513,
+   "ranges": 73
+  },
+  {
+   "area": "Mathlib.FieldTheory.IntermediateField",
+   "chars": 25594,
+   "lines": 489,
+   "ranges": 113
+  },
+  {
+   "area": "Mathlib.GroupTheory.MonoidLocalization",
+   "chars": 25522,
+   "lines": 462,
+   "ranges": 83
+  },
+  {
+   "area": "Mathlib.RingTheory.RootsOfUnity",
+   "chars": 25362,
+   "lines": 494,
+   "ranges": 64
+  },
+  {
+   "area": "Mathlib.FieldTheory",
+   "chars": 24224,
+   "lines": 463,
+   "ranges": 70
+  },
+  {
+   "area": "Mathlib.LinearAlgebra.Basis",
+   "chars": 24058,
+   "lines": 483,
+   "ranges": 83
+  },
+  {
+   "area": "Mathlib.RingTheory.Localization",
+   "chars": 23454,
+   "lines": 416,
+   "ranges": 87
+  },
+  {
+   "area": "Mathlib.Data.Matrix",
+   "chars": 23266,
+   "lines": 527,
+   "ranges": 119
+  },
+  {
+   "area": "Mathlib.Analysis.RCLike",
+   "chars": 22742,
+   "lines": 502,
+   "ranges": 121
+  },
+  {
+   "area": "Mathlib.LinearAlgebra.TensorProduct",
+   "chars": 22132,
+   "lines": 424,
+   "ranges": 88
+  },
+  {
+   "area": "Mathlib.Topology.Instances",
+   "chars": 21841,
+   "lines": 375,
+   "ranges": 94
+  },
+  {
+   "area": "Mathlib.LinearAlgebra.Finsupp",
+   "chars": 21701,
+   "lines": 427,
+   "ranges": 74
+  },
+  {
+   "area": "Mathlib.Analysis",
+   "chars": 21687,
+   "lines": 379,
+   "ranges": 33
+  },
+  {
+   "area": "Mathlib.Topology.EMetricSpace",
+   "chars": 21192,
+   "lines": 374,
+   "ranges": 94
+  },
+  {
+   "area": "Mathlib.Basic.Real",
+   "chars": 20769,
+   "lines": 492,
+   "ranges": 171
+  },
+  {
+   "area": "Mathlib.Combinatorics.Enumerative",
+   "chars": 20632,
+   "lines": 454,
+   "ranges": 82
+  },
+  {
+   "area": "Mathlib.Order.BooleanAlgebra",
+   "chars": 20414,
+   "lines": 453,
+   "ranges": 144
+  },
+  {
+   "area": "Mathlib.Data.Fin",
+   "chars": 20348,
+   "lines": 419,
+   "ranges": 111
+  },
+  {
+   "area": "Mathlib.RingTheory.UniqueFactorizationDomain",
+   "chars": 19576,
+   "lines": 393,
+   "ranges": 59
+  },
+  {
+   "area": "Mathlib.Order.Bounds",
+   "chars": 19257,
+   "lines": 445,
+   "ranges": 156
+  },
+  {
+   "area": "Mathlib.Topology.Maps",
+   "chars": 19075,
+   "lines": 328,
+   "ranges": 89
+  },
+  {
+   "area": "Mathlib.GroupTheory.OreLocalization",
+   "chars": 19065,
+   "lines": 374,
+   "ranges": 62
+  },
+  {
+   "area": "Mathlib.RingTheory.MvPowerSeries",
+   "chars": 19053,
+   "lines": 439,
+   "ranges": 74
+  },
+  {
+   "area": "Init.Data.Array",
+   "chars": 17911,
+   "lines": 393,
+   "ranges": 55
+  },
+  {
+   "area": "Mathlib.RingTheory.PowerSeries",
+   "chars": 17631,
+   "lines": 437,
+   "ranges": 101
+  },
+  {
+   "area": "Mathlib.Topology.Defs",
+   "chars": 17630,
+   "lines": 370,
+   "ranges": 104
+  },
+  {
+   "area": "Batteries.Data.List",
+   "chars": 17291,
+   "lines": 359,
+   "ranges": 68
+  },
+  {
+   "area": "Mathlib.Topology.Semicontinuity",
+   "chars": 17092,
+   "lines": 295,
+   "ranges": 48
+  },
+  {
+   "area": "Mathlib.Data.DFinsupp",
+   "chars": 16763,
+   "lines": 342,
+   "ranges": 60
+  },
+  {
+   "area": "Mathlib.Order.Monotone",
+   "chars": 15999,
+   "lines": 298,
+   "ranges": 88
+  },
+  {
+   "area": "Mathlib.Topology.Connected",
+   "chars": 15859,
+   "lines": 301,
+   "ranges": 65
+  },
+  {
+   "area": "Mathlib.LinearAlgebra.Span",
+   "chars": 15839,
+   "lines": 307,
+   "ranges": 71
+  },
+  {
+   "area": "Mathlib.Order.Hom",
+   "chars": 15580,
+   "lines": 347,
+   "ranges": 101
+  },
+  {
+   "area": "Mathlib.Order.SuccPred",
+   "chars": 15503,
+   "lines": 372,
+   "ranges": 96
+  },
+  {
+   "area": "Mathlib.Data.ZMod",
+   "chars": 15343,
+   "lines": 327,
+   "ranges": 51
+  },
+  {
+   "area": "Mathlib.Data.Int",
+   "chars": 15201,
+   "lines": 321,
+   "ranges": 86
+  },
+  {
+   "area": "Mathlib.Basic.NNReal",
+   "chars": 15108,
+   "lines": 297,
+   "ranges": 109
+  },
+  {
+   "area": "Mathlib.RingTheory.IntegralClosure",
+   "chars": 14945,
+   "lines": 270,
+   "ranges": 59
+  },
+  {
+   "area": "Mathlib.GroupTheory.GroupAction",
+   "chars": 14625,
+   "lines": 316,
+   "ranges": 89
+  },
+  {
+   "area": "Mathlib.Basic.Complex",
+   "chars": 14583,
+   "lines": 366,
+   "ranges": 128
+  },
+  {
+   "area": "Mathlib.Order.RelIso",
+   "chars": 14502,
+   "lines": 291,
+   "ranges": 84
+  },
+  {
+   "area": "Mathlib.RingTheory.OreLocalization",
+   "chars": 14093,
+   "lines": 317,
+   "ranges": 55
+  },
+  {
+   "area": "Mathlib.Data.Rat",
+   "chars": 13949,
+   "lines": 291,
+   "ranges": 88
+  },
+  {
+   "area": "Mathlib.RingTheory.TensorProduct",
+   "chars": 13811,
+   "lines": 273,
+   "ranges": 46
+  },
+  {
+   "area": "Mathlib.Basic",
+   "chars": 13533,
+   "lines": 254,
+   "ranges": 95
+  },
+  {
+   "area": "Mathlib.GroupTheory.Congruence",
+   "chars": 13299,
+   "lines": 272,
+   "ranges": 90
+  },
+  {
+   "area": "Mathlib.Order.GaloisConnection",
+   "chars": 13226,
+   "lines": 283,
+   "ranges": 83
+  },
+  {
+   "area": "Mathlib.FieldTheory.Minpoly",
+   "chars": 13001,
+   "lines": 242,
+   "ranges": 31
+  },
+  {
+   "area": "Mathlib.Tactic",
+   "chars": 12654,
+   "lines": 213,
+   "ranges": 69
+  },
+  {
+   "area": "Mathlib.Algebra.CharP",
+   "chars": 12559,
+   "lines": 246,
+   "ranges": 54
+  },
+  {
+   "area": "Mathlib.MeasureTheory.Group",
+   "chars": 12421,
+   "lines": 288,
+   "ranges": 141
+  },
+  {
+   "area": "Mathlib.Topology.Constructions",
+   "chars": 12406,
+   "lines": 214,
+   "ranges": 54
+  },
+  {
+   "area": "Mathlib.FieldTheory.Finite",
+   "chars": 12177,
+   "lines": 244,
+   "ranges": 34
+  },
+  {
+   "area": "Mathlib.Data",
+   "chars": 12099,
+   "lines": 248,
+   "ranges": 74
+  },
+  {
+   "area": "Mathlib.RingTheory.Finiteness",
+   "chars": 12069,
+   "lines": 250,
+   "ranges": 39
+  },
+  {
+   "area": "Mathlib.FieldTheory.SplittingField",
+   "chars": 11992,
+   "lines": 222,
+   "ranges": 47
+  },
+  {
+   "area": "Mathlib.Algebra.EuclideanDomain",
+   "chars": 11869,
+   "lines": 273,
+   "ranges": 54
+  },
+  {
+   "area": "Mathlib.Algebra.MvPolynomial",
+   "chars": 11750,
+   "lines": 248,
+   "ranges": 53
+  },
+  {
+   "area": "Mathlib.Analysis.Real",
+   "chars": 11484,
+   "lines": 261,
+   "ranges": 62
+  },
+  {
+   "area": "Mathlib.Tactic.FieldSimp",
+   "chars": 10807,
+   "lines": 241,
+   "ranges": 55
+  },
+  {
+   "area": "Mathlib.Order.Heyting",
+   "chars": 10620,
+   "lines": 255,
+   "ranges": 101
+  },
+  {
+   "area": "Mathlib.Basic.Logic",
+   "chars": 10534,
+   "lines": 183,
+   "ranges": 91
+  },
+  {
+   "area": "Mathlib.GroupTheory",
+   "chars": 10500,
+   "lines": 223,
+   "ranges": 77
+  },
+  {
+   "area": "Mathlib.MeasureTheory",
+   "chars": 9995,
+   "lines": 192,
+   "ranges": 33
+  },
+  {
+   "area": "Init.Control.Lawful",
+   "chars": 9576,
+   "lines": 211,
+   "ranges": 16
+  },
+  {
+   "area": "Mathlib.Order.CompactlyGenerated",
+   "chars": 9528,
+   "lines": 198,
+   "ranges": 19
+  },
+  {
+   "area": "Mathlib.Topology.Bornology",
+   "chars": 8870,
+   "lines": 174,
+   "ranges": 60
+  },
+  {
+   "area": "Mathlib.Data.EReal",
+   "chars": 8836,
+   "lines": 222,
+   "ranges": 68
+  },
+  {
+   "area": "Mathlib.Logic.Encodable",
+   "chars": 8814,
+   "lines": 173,
+   "ranges": 49
+  },
+  {
+   "area": "Init.Grind.Module",
+   "chars": 8721,
+   "lines": 194,
+   "ranges": 54
+  },
+  {
+   "area": "Init.Data.Option",
+   "chars": 8605,
+   "lines": 197,
+   "ranges": 43
+  },
+  {
+   "area": "Mathlib.Topology.Homeomorph",
+   "chars": 8505,
+   "lines": 171,
+   "ranges": 49
+  },
+  {
+   "area": "Mathlib.LinearAlgebra.Alternating",
+   "chars": 8500,
+   "lines": 170,
+   "ranges": 44
+  },
+  {
+   "area": "Init.Data.Ord",
+   "chars": 8435,
+   "lines": 245,
+   "ranges": 40
+  },
+  {
+   "area": "Mathlib.Algebra.Star",
+   "chars": 8372,
+   "lines": 180,
+   "ranges": 49
+  },
+  {
+   "area": "Mathlib.RingTheory.Noetherian",
+   "chars": 8290,
+   "lines": 133,
+   "ranges": 32
+  },
+  {
+   "area": "Init.Data.ByteArray",
+   "chars": 8269,
+   "lines": 196,
+   "ranges": 42
+  },
+  {
+   "area": "Mathlib.LinearAlgebra.AffineSpace",
+   "chars": 8077,
+   "lines": 173,
+   "ranges": 47
+  },
+  {
+   "area": "Mathlib.Algebra.Divisibility",
+   "chars": 7786,
+   "lines": 159,
+   "ranges": 61
+  },
+  {
+   "area": "Mathlib.RingTheory.Adjoin",
+   "chars": 7519,
+   "lines": 125,
+   "ranges": 20
+  },
+  {
+   "area": "Init.Data.UInt",
+   "chars": 7514,
+   "lines": 170,
+   "ranges": 46
+  },
+  {
+   "area": "Mathlib.LinearAlgebra.Quotient",
+   "chars": 7348,
+   "lines": 136,
+   "ranges": 40
+  },
+  {
+   "area": "Mathlib.LinearAlgebra.FiniteDimensional",
+   "chars": 6873,
+   "lines": 120,
+   "ranges": 22
+  },
+  {
+   "area": "Mathlib.Tactic.Ring",
+   "chars": 6844,
+   "lines": 123,
+   "ranges": 58
+  },
+  {
+   "area": "Mathlib.Data.Prod",
+   "chars": 6842,
+   "lines": 144,
+   "ranges": 33
+  },
+  {
+   "area": "Mathlib.Order.ConditionallyCompletePartialOrder",
+   "chars": 6763,
+   "lines": 143,
+   "ranges": 38
+  },
+  {
+   "area": "Mathlib.Algebra",
+   "chars": 6592,
+   "lines": 143,
+   "ranges": 75
+  },
+  {
+   "area": "Mathlib.Topology.Sets",
+   "chars": 6349,
+   "lines": 151,
+   "ranges": 48
+  },
+  {
+   "area": "Mathlib.RingTheory.TwoSidedIdeal",
+   "chars": 6263,
+   "lines": 134,
+   "ranges": 30
+  },
+  {
+   "area": "Mathlib.Dynamics.PeriodicPts",
+   "chars": 6252,
+   "lines": 115,
+   "ranges": 34
+  },
+  {
+   "area": "Mathlib.RingTheory.Congruence",
+   "chars": 6161,
+   "lines": 122,
+   "ranges": 42
+  },
+  {
+   "area": "Mathlib.Logic.Embedding",
+   "chars": 6160,
+   "lines": 137,
+   "ranges": 39
+  },
+  {
+   "area": "Mathlib.Basic.Finite",
+   "chars": 6083,
+   "lines": 126,
+   "ranges": 35
+  },
+  {
+   "area": "Mathlib.NumberTheory",
+   "chars": 5925,
+   "lines": 123,
+   "ranges": 25
+  },
+  {
+   "area": "Init.GrindInstances.Ring",
+   "chars": 5803,
+   "lines": 156,
+   "ranges": 21
+  },
+  {
+   "area": "Mathlib.RingTheory.Coprime",
+   "chars": 5797,
+   "lines": 120,
+   "ranges": 30
+  },
+  {
+   "area": "Mathlib.Basic.FunLike",
+   "chars": 5766,
+   "lines": 128,
+   "ranges": 38
+  },
+  {
+   "area": "Mathlib.Order.BoundedOrder",
+   "chars": 5226,
+   "lines": 156,
+   "ranges": 81
+  },
+  {
+   "area": "Mathlib.Algebra.FreeMonoid",
+   "chars": 4965,
+   "lines": 106,
+   "ranges": 26
+  },
+  {
+   "area": "Mathlib.Algebra.MonoidAlgebra",
+   "chars": 4911,
+   "lines": 175,
+   "ranges": 125
+  },
+  {
+   "area": "Mathlib.Order.Preorder",
+   "chars": 4754,
+   "lines": 90,
+   "ranges": 22
+  },
+  {
+   "area": "Mathlib.Algebra.Regular",
+   "chars": 4720,
+   "lines": 87,
+   "ranges": 24
+  },
+  {
+   "area": "Mathlib.GroupTheory.Coset",
+   "chars": 4592,
+   "lines": 105,
+   "ranges": 35
+  },
+  {
+   "area": "Mathlib.GroupTheory.SpecificGroups",
+   "chars": 4540,
+   "lines": 98,
+   "ranges": 8
+  },
+  {
+   "area": "Mathlib.Topology.ContinuousMap",
+   "chars": 4530,
+   "lines": 92,
+   "ranges": 23
+  },
+  {
+   "area": "Mathlib.Basic.SetLike",
+   "chars": 4473,
+   "lines": 104,
+   "ranges": 31
+  },
+  {
+   "area": "Mathlib.RingTheory.Algebraic",
+   "chars": 4441,
+   "lines": 77,
+   "ranges": 20
+  },
+  {
+   "area": "Mathlib.LinearAlgebra.FreeModule",
+   "chars": 3968,
+   "lines": 71,
+   "ranges": 16
+  },
+  {
+   "area": "Mathlib.Basic.Countable",
+   "chars": 3925,
+   "lines": 74,
+   "ranges": 28
+  },
+  {
+   "area": "Mathlib.Algebra.Prime",
+   "chars": 3890,
+   "lines": 77,
+   "ranges": 18
+  },
+  {
+   "area": "Mathlib.Logic",
+   "chars": 3763,
+   "lines": 65,
+   "ranges": 25
+  },
+  {
+   "area": "Mathlib.Basic.Nontrivial",
+   "chars": 3723,
+   "lines": 81,
+   "ranges": 23
+  },
+  {
+   "area": "Init.Data.Sum",
+   "chars": 3686,
+   "lines": 77,
+   "ranges": 22
+  },
+  {
+   "area": "Mathlib.RingTheory.SimpleRing",
+   "chars": 3679,
+   "lines": 68,
+   "ranges": 13
+  },
+  {
+   "area": "Mathlib.Order.Fin",
+   "chars": 3624,
+   "lines": 65,
+   "ranges": 23
+  },
+  {
+   "area": "Mathlib.LinearAlgebra.Complex",
+   "chars": 3464,
+   "lines": 71,
+   "ranges": 16
+  },
+  {
+   "area": "Mathlib.Algebra.Notation",
+   "chars": 3219,
+   "lines": 137,
+   "ranges": 101
+  },
+  {
+   "area": "Mathlib.Order.Setoid",
+   "chars": 3146,
+   "lines": 65,
+   "ranges": 15
+  },
+  {
+   "area": "Mathlib.Data.ENat",
+   "chars": 3082,
+   "lines": 75,
+   "ranges": 33
+  },
+  {
+   "area": "Mathlib.Logic.Small",
+   "chars": 3059,
+   "lines": 61,
+   "ranges": 18
+  },
+  {
+   "area": "Init.Control",
+   "chars": 2847,
+   "lines": 72,
+   "ranges": 6
+  },
+  {
+   "area": "Batteries.Classes",
+   "chars": 2554,
+   "lines": 50,
+   "ranges": 19
+  },
+  {
+   "area": "Mathlib.Data.Vector",
+   "chars": 2537,
+   "lines": 58,
+   "ranges": 13
+  },
+  {
+   "area": "Mathlib.Basic.IsEmpty",
+   "chars": 2474,
+   "lines": 62,
+   "ranges": 25
+  },
+  {
+   "area": "Mathlib.Order.Prod",
+   "chars": 2458,
+   "lines": 45,
+   "ranges": 12
+  },
+  {
+   "area": "Mathlib.Data.Option",
+   "chars": 2348,
+   "lines": 44,
+   "ranges": 15
+  },
+  {
+   "area": "Mathlib.Algebra.CharZero",
+   "chars": 2316,
+   "lines": 52,
+   "ranges": 15
+  },
+  {
+   "area": "Mathlib.Tactic.Linarith",
+   "chars": 2315,
+   "lines": 47,
+   "ranges": 20
+  },
+  {
+   "area": "Mathlib.Order.Lattice",
+   "chars": 2164,
+   "lines": 46,
+   "ranges": 11
+  },
+  {
+   "area": "Mathlib.FieldTheory.IsAlgClosed",
+   "chars": 2144,
+   "lines": 45,
+   "ranges": 8
+  },
+  {
+   "area": "Mathlib.RingTheory.SimpleModule",
+   "chars": 2143,
+   "lines": 40,
+   "ranges": 16
+  },
+  {
+   "area": "Mathlib.Analysis.CStarAlgebra",
+   "chars": 2030,
+   "lines": 33,
+   "ranges": 17
+  },
+  {
+   "area": "Mathlib.RingTheory.NonUnitalSubsemiring",
+   "chars": 2021,
+   "lines": 40,
+   "ranges": 12
+  },
+  {
+   "area": "Mathlib.RingTheory.DedekindDomain",
+   "chars": 1921,
+   "lines": 43,
+   "ranges": 10
+  },
+  {
+   "area": "Mathlib.Order.Int",
+   "chars": 1848,
+   "lines": 34,
+   "ranges": 3
+  },
+  {
+   "area": "Mathlib.Data.Sigma",
+   "chars": 1718,
+   "lines": 33,
+   "ranges": 11
+  },
+  {
+   "area": "Mathlib.Data.NNRat",
+   "chars": 1710,
+   "lines": 36,
+   "ranges": 18
+  },
+  {
+   "area": "Mathlib.Data.Sum",
+   "chars": 1695,
+   "lines": 30,
+   "ranges": 7
+  },
+  {
+   "area": "Mathlib.Tactic.CancelDenoms",
+   "chars": 1674,
+   "lines": 25,
+   "ranges": 8
+  },
+  {
+   "area": "Mathlib.RingTheory.NonUnitalSubring",
+   "chars": 1662,
+   "lines": 25,
+   "ranges": 7
+  },
+  {
+   "area": "Batteries",
+   "chars": 1609,
+   "lines": 31,
+   "ranges": 15
+  },
+  {
+   "area": "Mathlib.Topology.GDelta",
+   "chars": 1592,
+   "lines": 28,
+   "ranges": 7
+  },
+  {
+   "area": "Mathlib.Dynamics.Ergodic",
+   "chars": 1578,
+   "lines": 30,
+   "ranges": 11
+  },
+  {
+   "area": "Mathlib.Algebra.NoZeroSMulDivisors",
+   "chars": 1507,
+   "lines": 26,
+   "ranges": 6
+  },
+  {
+   "area": "Mathlib.Topology.OpenPartialHomeomorph",
+   "chars": 1419,
+   "lines": 30,
+   "ranges": 10
+  },
+  {
+   "area": "Mathlib.Tactic.LinearCombination",
+   "chars": 1381,
+   "lines": 29,
+   "ranges": 10
+  },
+  {
+   "area": "Mathlib.RingTheory.LocalRing",
+   "chars": 1317,
+   "lines": 21,
+   "ranges": 5
+  },
+  {
+   "area": "Mathlib.Algebra.Torsor",
+   "chars": 1280,
+   "lines": 41,
+   "ranges": 24
+  },
+  {
+   "area": "Mathlib.Tactic.Positivity",
+   "chars": 1061,
+   "lines": 21,
+   "ranges": 6
+  },
+  {
+   "area": "Mathlib.Data.Bool",
+   "chars": 1054,
+   "lines": 23,
+   "ranges": 8
+  },
+  {
+   "area": "Init.Data.ToString",
+   "chars": 988,
+   "lines": 24,
+   "ranges": 8
+  },
+  {
+   "area": "Mathlib.Algebra.Squarefree",
+   "chars": 969,
+   "lines": 18,
+   "ranges": 4
+  },
+  {
+   "area": "Init.Data.OfScientific",
+   "chars": 924,
+   "lines": 21,
+   "ranges": 3
+  },
+  {
+   "area": "Mathlib.GroupTheory.QuotientGroup",
+   "chars": 921,
+   "lines": 38,
+   "ranges": 26
+  },
+  {
+   "area": "Init.Data.Subtype",
+   "chars": 826,
+   "lines": 15,
+   "ranges": 6
+  },
+  {
+   "area": "Mathlib.Topology.PartialHomeomorph",
+   "chars": 809,
+   "lines": 18,
+   "ranges": 6
+  },
+  {
+   "area": "Mathlib.GroupTheory.Subsemigroup",
+   "chars": 753,
+   "lines": 15,
+   "ranges": 3
+  },
+  {
+   "area": "Mathlib.Topology.FiberBundle",
+   "chars": 685,
+   "lines": 12,
+   "ranges": 3
+  },
+  {
+   "area": "Mathlib.Geometry.Convex",
+   "chars": 673,
+   "lines": 11,
+   "ranges": 3
+  },
+  {
+   "area": "Mathlib.Topology.Hom",
+   "chars": 669,
+   "lines": 12,
+   "ranges": 5
+  },
+  {
+   "area": "Batteries.Data.Nat",
+   "chars": 652,
+   "lines": 12,
+   "ranges": 3
+  },
+  {
+   "area": "Init.Data.Char",
+   "chars": 607,
+   "lines": 18,
+   "ranges": 3
+  },
+  {
+   "area": "Mathlib.Lean.Meta",
+   "chars": 560,
+   "lines": 12,
+   "ranges": 6
+  },
+  {
+   "area": "Mathlib.MeasureTheory.Order",
+   "chars": 492,
+   "lines": 9,
+   "ranges": 4
+  },
+  {
+   "area": "Mathlib.Dynamics.FixedPoints",
+   "chars": 469,
+   "lines": 10,
+   "ranges": 2
+  },
+  {
+   "area": "Mathlib.Order.Sum",
+   "chars": 467,
+   "lines": 8,
+   "ranges": 3
+  },
+  {
+   "area": "Batteries.Control",
+   "chars": 412,
+   "lines": 6,
+   "ranges": 3
+  },
+  {
+   "area": "Mathlib.RingTheory.Nilpotent",
+   "chars": 401,
+   "lines": 7,
+   "ranges": 2
+  },
+  {
+   "area": "Init.Grind.Homo",
+   "chars": 313,
+   "lines": 5,
+   "ranges": 2
+  },
+  {
+   "area": "Mathlib.Data.PNat",
+   "chars": 302,
+   "lines": 7,
+   "ranges": 2
+  },
+  {
+   "area": "Mathlib.Data.Ordering",
+   "chars": 250,
+   "lines": 6,
+   "ranges": 1
+  },
+  {
+   "area": "Mathlib.GroupTheory.Submonoid",
+   "chars": 247,
+   "lines": 4,
+   "ranges": 1
+  },
+  {
+   "area": "Mathlib.LinearAlgebra.Dual",
+   "chars": 188,
+   "lines": 4,
+   "ranges": 1
+  },
+  {
+   "area": "Mathlib.Tactic.Nontriviality",
+   "chars": 170,
+   "lines": 3,
+   "ranges": 1
+  },
+  {
+   "area": "Batteries.Tactic",
+   "chars": 147,
+   "lines": 2,
+   "ranges": 1
+  },
+  {
+   "area": "Mathlib.Tactic.GCongr",
+   "chars": 107,
+   "lines": 2,
+   "ranges": 1
+  },
+  {
+   "area": "Aesop",
+   "chars": 85,
+   "lines": 2,
+   "ranges": 1
+  },
+  {
+   "area": "Init.GrindInstances",
+   "chars": 84,
+   "lines": 2,
+   "ranges": 1
+  },
+  {
+   "area": "Mathlib.Algebra.FiniteSupport",
+   "chars": 11,
+   "lines": 1,
+   "ranges": 1
+  }
+ ],
+ "byArea2": [
+  {
+   "area": "Mathlib.Analysis",
+   "chars": 1340151,
+   "lines": 24625,
+   "ranges": 4306
+  },
+  {
+   "area": "Mathlib.Algebra",
+   "chars": 1252671,
+   "lines": 26420,
+   "ranges": 7923
+  },
+  {
+   "area": "Mathlib.Topology",
+   "chars": 932998,
+   "lines": 17029,
+   "ranges": 4120
+  },
+  {
+   "area": "Mathlib.MeasureTheory",
+   "chars": 878132,
+   "lines": 16048,
+   "ranges": 2802
+  },
+  {
+   "area": "Init.Data",
+   "chars": 700247,
+   "lines": 15199,
+   "ranges": 3194
+  },
+  {
+   "area": "Mathlib.Order",
+   "chars": 663753,
+   "lines": 13784,
+   "ranges": 4063
+  },
+  {
+   "area": "Mathlib.Data",
+   "chars": 638820,
+   "lines": 13169,
+   "ranges": 3627
+  },
+  {
+   "area": "Mathlib.RingTheory",
+   "chars": 384821,
+   "lines": 7622,
+   "ranges": 1339
+  },
+  {
+   "area": "Mathlib.LinearAlgebra",
+   "chars": 378800,
+   "lines": 7359,
+   "ranges": 1268
+  },
+  {
+   "area": "Init",
+   "chars": 244883,
+   "lines": 5565,
+   "ranges": 1159
+  },
+  {
+   "area": "Init.Grind",
+   "chars": 158901,
+   "lines": 3484,
+   "ranges": 732
+  },
+  {
+   "area": "Mathlib.Basic",
+   "chars": 150357,
+   "lines": 3093,
+   "ranges": 1102
+  },
+  {
+   "area": "Mathlib.GroupTheory",
+   "chars": 119682,
+   "lines": 2420,
+   "ranges": 547
+  },
+  {
+   "area": "Mathlib.SetTheory",
+   "chars": 114647,
+   "lines": 2391,
+   "ranges": 561
+  },
+  {
+   "area": "Mathlib.Logic",
+   "chars": 103684,
+   "lines": 2084,
+   "ranges": 570
+  },
+  {
+   "area": "Mathlib.FieldTheory",
+   "chars": 89132,
+   "lines": 1705,
+   "ranges": 303
+  },
+  {
+   "area": "Mathlib.Tactic",
+   "chars": 65192,
+   "lines": 1199,
+   "ranges": 340
+  },
+  {
+   "area": "Init.Omega",
+   "chars": 33536,
+   "lines": 761,
+   "ranges": 194
+  },
+  {
+   "area": "Mathlib.Combinatorics",
+   "chars": 20632,
+   "lines": 454,
+   "ranges": 82
+  },
+  {
+   "area": "Batteries.Data",
+   "chars": 17943,
+   "lines": 371,
+   "ranges": 71
+  },
+  {
+   "area": "Init.Control",
+   "chars": 12423,
+   "lines": 283,
+   "ranges": 22
+  },
+  {
+   "area": "Mathlib.Dynamics",
+   "chars": 8299,
+   "lines": 155,
+   "ranges": 47
+  },
+  {
+   "area": "Mathlib.NumberTheory",
+   "chars": 5925,
+   "lines": 123,
+   "ranges": 25
+  },
+  {
+   "area": "Init.GrindInstances",
+   "chars": 5887,
+   "lines": 158,
+   "ranges": 22
+  },
+  {
+   "area": "Batteries.Classes",
+   "chars": 2554,
+   "lines": 50,
+   "ranges": 19
+  },
+  {
+   "area": "Batteries",
+   "chars": 1609,
+   "lines": 31,
+   "ranges": 15
+  },
+  {
+   "area": "Mathlib.Geometry",
+   "chars": 673,
+   "lines": 11,
+   "ranges": 3
+  },
+  {
+   "area": "Mathlib.Lean",
+   "chars": 560,
+   "lines": 12,
+   "ranges": 6
+  },
+  {
+   "area": "Batteries.Control",
+   "chars": 412,
+   "lines": 6,
+   "ranges": 3
+  },
+  {
+   "area": "Batteries.Tactic",
+   "chars": 147,
+   "lines": 2,
+   "ranges": 1
+  },
+  {
+   "area": "Aesop",
+   "chars": 85,
+   "lines": 2,
+   "ranges": 1
+  }
+ ]
+}

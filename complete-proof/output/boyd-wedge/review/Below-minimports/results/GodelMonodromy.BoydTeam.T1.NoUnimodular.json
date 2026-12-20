@@ -1,0 +1,29 @@
+{
+ "module": "GodelMonodromy.BoydTeam.T1.NoUnimodular",
+ "original": [
+  "Mathlib",
+  "GodelMonodromy.BoydAssembly"
+ ],
+ "suggested": [
+  "GodelMonodromy.BoydAssembly",
+  "Mathlib.Tactic.ReduceModChar",
+  "Mathlib.Tactic.Polynomial.Basic",
+  "Mathlib.RingTheory.WittVector.IsPoly",
+  "Mathlib.RingTheory.SimpleRing.Principal",
+  "Mathlib.Analysis.CStarAlgebra.Classes",
+  "Mathlib.Tactic.Monotonicity.Lemmas",
+  "Mathlib.Topology.Sheaves.Presheaf"
+ ],
+ "attempts": [
+  {
+   "label": "pruned",
+   "imports": [
+    "GodelMonodromy.BoydAssembly"
+   ],
+   "exit": 0
+  }
+ ],
+ "final": [
+  "GodelMonodromy.BoydAssembly"
+ ]
+}

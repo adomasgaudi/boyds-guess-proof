@@ -1,0 +1,50 @@
+Guarded check of BC29cR10Circles
+'BoydClean.BelowCert29c.row10_circles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row10_circles._native.native_decide.ax_1_1]
+Lean peak sampled working set 1999 MiB
+Lean peak sampled private commit 4831 MiB
+Lean compiler elapsed 23.83 s
+Native audit PASS BC29cR10Circles sha256=73cc9804fd4c01e967f96ad154d4379682c556d7e808ad350068bd117abd0767
+BC29cR10Circles: exit 0, elapsed 38.14 s
+BC29cR10Circles: staged in 38.25 s
+Guarded check of BC29cR10Factors
+'BoydClean.BelowCert29c.row10_factors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row10_factors._native.native_decide.ax_1_1]
+Lean peak sampled working set 2000 MiB
+Lean peak sampled private commit 4835 MiB
+Lean compiler elapsed 18.61 s
+Native audit PASS BC29cR10Factors sha256=eede600c182bdffce3a19c3e71dfef06558cb38b8a5ede3dff317d6c74bbf498
+BC29cR10Factors: exit 0, elapsed 31.91 s
+BC29cR10Factors: staged in 32.01 s
+Guarded check of BC29cR10
+'BoydClean.BelowCert29c.row10_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row10_circles._native.native_decide.ax_1_1,
+ BoydClean.BelowCert29c.row10_factors._native.native_decide.ax_1_1,
+ BoydClean.BelowCert29c.row10_inward._native.native_decide.ax_1_1,
+ BoydClean.BelowCert29c.row10_scalar._native.native_decide.ax_1_1]
+Lean peak sampled working set 1994 MiB
+Lean peak sampled private commit 4839 MiB
+Lean compiler elapsed 11.74 s
+Native audit PASS BC29cR10 sha256=25363dcff62d35a16cad43b21bce2b95b6a8c22af1342b6ea81c260fd90ff3ff
+BC29cR10: exit 0, elapsed 20.95 s
+BC29cR10: staged in 21.08 s
+Guarded check of BC29cR10
+'BoydClean.BelowCert29c.row10_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoydClean.BelowCert29c.row10_certificate._native.native_decide.ax_1_1,
+ BoydClean.BelowCert29c.row10_certificate._native.native_decide.ax_1_2,
+ BoydClean.BelowCert29c.row10_certificate._native.native_decide.ax_1_3,
+ BoydClean.BelowCert29c.row10_certificate._native.native_decide.ax_1_4]
+Lean peak sampled working set 2006 MiB
+Lean peak sampled private commit 4845 MiB
+Lean compiler elapsed 80.39 s
+Native audit PASS BC29cR10 sha256=15d68d3810ef9711c78dbb902f1ed7a5c63d0934721df58881bd87543edc7aca
+BC29cR10: exit 0, elapsed 273.52 s
+BC29cR10: staged in 273.66 s
