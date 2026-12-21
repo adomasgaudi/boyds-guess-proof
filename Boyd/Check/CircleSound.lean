@@ -1,5 +1,8 @@
-import Boyd.Check.CosineData
-import Boyd.Check.LogModel
+import Boyd.Check.Bridge
+import AnalyticTools.CertifiedArithmetic.CosineData
+import AnalyticTools.CertifiedArithmetic.LogModel
+
+open CertCheck
 
 namespace BoydClean.BelowCert
 
@@ -18,7 +21,7 @@ private theorem polyValue_of_auxNonzero {r : Row} {ws : Weights} (he : r.auxilia
 
 private theorem weightedLogs_scaled (ws : Weights) (z : ℂ) :
     weightedLogs ws z = (200000000 : ℝ) *
-      ((auxData ws).map (fun q => (q.weight : ℝ) * Real.log ‖NineTrace.evalAux q.polynomial z‖)).sum := by
+      ((auxData ws).map (fun q => (q.weight : ℝ) * Real.log ‖AnalyticTools.Trace.evalAux q.polynomial z‖)).sum := by
   induction ws with
   | nil => simp [weightedLogs, auxData]
   | cons p ps ih =>
@@ -37,6 +40,7 @@ private theorem potential_scaled (r : Row) (gs : List ℤ) (ws : Weights) (ha : 
 
 namespace TK
 
+open CertCheck.TK
 open Taylor (horner FixedPoly.Rep LogData logTerms)
 
 variable {x : ℝ}
@@ -60,7 +64,7 @@ theorem translated_holds (hx : |x| ≤ 1) {p : FixedPoly} {vs : List ℝ} (hp : 
       simpa [Model.Holds, ev, Coeffs.constant, zero] using Taylor.ball_iff.1 hv
     simpa using add_holds (linear_holds hx hm c h) hcoeff
 
-theorem estimate_ge (hx : |x| ≤ 1) {g : FixedPoly} {gs : List ℝ} {ws : Weights}
+theorem estimate_ge (hx : |x| ≤ 1) {g : FixedPoly} {gs : List ℝ} {ws : TK.Weights}
     {qs : List (List ℝ × ℕ)} (hg : FixedPoly.Rep g.val gs) (hw : LogData (weightsVal ws) qs)
     {c h : Signed} (hn : ∀ q ∈ qs, 0 < horner q.1 ((c.val + h.val * x) / U)) :
     horner gs ((c.val + h.val * x) / U) + logTerms qs ((c.val + h.val * x) / U) ≤
@@ -94,7 +98,7 @@ private theorem covered {t : ℝ} (hu : t * U ≤ U) : ∀ {l : ℤ} {cs : List 
     · obtain ⟨p, hp, h'⟩ := covered hu hc.2.2 (by linarith) (by intro e; linarith)
       exact ⟨p, List.mem_cons_of_mem _ hp, h'⟩
 
-private theorem cells_sound {g : FixedPoly} {ws : Weights} {b : Signed} {cs : List Cell}
+private theorem cells_sound {g : FixedPoly} {ws : TK.Weights} {b : Signed} {cs : List Cell}
     (hc : Taylor.covers (-Taylor.unit) (cellsVal cs) = true) (hd : cellsOK g ws b cs = true)
     {t : ℝ} (ht : |t| ≤ 1) : ∃ c h : Signed, ∃ x : ℝ, |x| ≤ 1 ∧ t = (c.val + h.val * x) / U ∧
       (estimate g ws c h).val ≤ b.val := by
@@ -116,8 +120,8 @@ private theorem cells_sound {g : FixedPoly} {ws : Weights} {b : Signed} {cs : Li
     refine ⟨(t * U - c) / (u.val + -c), ?_, by field_simp [U_pos.ne']; ring, hcell.2⟩
     rw [abs_le, le_div_iff₀ hh', div_le_iff₀ hh']; constructor <;> linarith
 
-theorem cap_of_ball (r : Row) {gs : List Int} {ws : BelowCert.Weights} {R : Taylor.Ball}
-    {radius bound : ℝ} {g : FixedPoly} {ws' : Weights} {b : Signed} {cs : List Cell}
+theorem cap_of_ball (r : Row) {gs : List Int} {ws : CertCheck.Weights} {R : Taylor.Ball}
+    {radius bound : ℝ} {g : FixedPoly} {ws' : TK.Weights} {b : Signed} {cs : List Cell}
     (ha : r.auxiliary = auxData ws)
     (hg : ∀ z : ℂ, polyValue gs z = (200000000 : ℂ) *
       (z + ∑ j ∈ Finset.Icc 2 r.N, (r.gamma j : ℂ) * z ^ j))

@@ -3,6 +3,8 @@ import Boyd.Wedge.InequalityFour
 import Boyd.Wedge.Nonvanishing
 import Boyd.Wedge.RadialCaps
 
+open AnalyticTools CertCheck
+
 namespace BoydClean.Below
 
 open Finset

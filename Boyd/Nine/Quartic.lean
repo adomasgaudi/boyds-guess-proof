@@ -1,8 +1,10 @@
-import Boyd.Nine.Weighted
+import AnalyticTools.SchurFunctions.Weighted
+
+open AnalyticTools
 
 namespace NineQuartic
 
-open Finset NineWeighted
+open Finset AnalyticTools.Weighted
 
 noncomputable section
 

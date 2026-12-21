@@ -1,11 +1,17 @@
-import Boyd.Nine.Factors
-import Boyd.Schur.Complex.BlaschkeFactor
-import Boyd.Smyth.Core
-import Boyd.Reduction.IndexBound
+import Boyd.Wedge.ScaledJet
+import AnalyticTools.RealAnalysis.Fejer
+import AnalyticTools.MahlerMeasure.Trace
+import AnalyticTools.MahlerMeasure.TraceExclusion
+import AnalyticTools.CertifiedArithmetic.SchurCohnTest
+import AnalyticTools.SchurFunctions.BlaschkeFactor
+import AnalyticTools.Smyth.Core
+import AnalyticTools.MahlerMeasure.IndexBound
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 import Mathlib.Analysis.Calculus.MeanValue
-import Boyd.Basic.Theta
-import Boyd.NonUnit
+import AnalyticTools.MahlerMeasure.Plastic
+import AnalyticTools.MahlerMeasure.NonUnit
+
+open AnalyticTools CertCheck
 
 namespace BoydClean.Below
 
@@ -54,16 +60,9 @@ def pairSum (a b : Multiset ℂ) (f : ℂ → ℂ → ℝ) : ℝ :=
 def resultantKernel (r : ℝ) (z : ℂ) : ℝ :=
   Real.log (r ^ 2 * ‖1 - z / (r : ℂ) ^ 4‖ / ‖1 - z‖)
 
-def fejer (N : ℕ) (z : ℂ) : ℝ :=
-  1 + 2 * ∑ n ∈ Ico 1 N, (1 - (n : ℝ) / N) * (z ^ n).re
-
 def pairCost (P : ℤ[X]) (L : ℕ) (h : ℝ) (a b : ℂ) : ℝ :=
   let z := a * (starRingEnd ℂ) b
   resultantKernel (rho P) z + h / (2 * d P) * fejer (L * P.natDegree) (z / (rho P : ℂ) ^ 4)
-
-def J (L : ℕ) (X : ℝ) : ℝ :=
-  let t := 2 * (L : ℝ) * X
-  2 * (L : ℝ) * (t - 1 + Real.exp (-t)) / t ^ 2
 
 def fejerFactor (L : ℕ) (X : ℝ) : ℝ :=
   1 - (1 + Real.exp (-(L : ℝ) * X)) / ((L : ℝ) * X)
@@ -159,7 +158,7 @@ def Row.margin (r : Row) (u s : ℝ) : ℝ :=
 
 def Row.headTilt (r : Row) : ℝ :=
   (r.left : ℝ) * (4 * C + (r.tilt : ℝ) * (1 - 2 * (r.upper : ℝ) / r.width)) +
-    (C * r.left) ^ 2 / (3 * Nine.sinhc (C * r.upper))
+    (C * r.left) ^ 2 / (3 * AnalyticTools.sinhc (C * r.upper))
 def Row.penalty (r : Row) (t : ℝ) : ℝ :=
   if t < 1 / 2 then 1 + (r.carlson : ℝ) else if 1 / 2 < t then 1 - (r.carlson : ℝ) else
     1 + (r.carlson : ℝ) * (2 / (1 + c) - 1)
@@ -178,11 +177,11 @@ structure HeadCertificate (r : Row) : Prop where
     r.headMultiplier t ≤ (r.head : ℝ) * Real.exp (r.headTilt * (1 - t))
 
 def Row.AuxNonzero (r : Row) (z : ℂ) : Prop :=
-  ∀ q ∈ r.auxiliary, NineTrace.evalAux q.polynomial z ≠ 0
+  ∀ q ∈ r.auxiliary, AnalyticTools.Trace.evalAux q.polynomial z ≠ 0
 
 def Row.V (r : Row) (z : ℂ) : ℝ :=
   (z + ∑ j ∈ Icc 2 r.N, (r.gamma j : ℂ) * z ^ j).re +
-    (r.auxiliary.map (fun q => (q.weight : ℝ) * Real.log ‖NineTrace.evalAux q.polynomial z‖)).sum
+    (r.auxiliary.map (fun q => (q.weight : ℝ) * Real.log ‖AnalyticTools.Trace.evalAux q.polynomial z‖)).sum
 
 def LogCircleCap (r : Row) (radius cap : ℝ) : Prop :=
   ∀ z : ℂ, ‖z‖ = radius → r.AuxNonzero z → r.V z ≤ cap
@@ -196,13 +195,13 @@ def FactorExclusion (r : Row) (f : ℤ[X]) : Prop :=
     (r.openUpper = true ∧ (f.natDegree : ℚ) * r.upper ≤ 1)) ∨
     (¬ f.Monic ∨ ¬ IsUnit (f.coeff 0)) ∨
     f.coeff (f.natDegree - 1) * f.coeff 0 = f.coeff 1 ∨
-    (∃ z : ℂ, NineTrace.evalAux f z = 0 ∧ Real.exp (C * r.upper) < ‖z‖) ∨
-    (∃ z : ℂ, NineTrace.evalAux f z = 0 ∧ ‖z‖ = 1)
+    (∃ z : ℂ, AnalyticTools.Trace.evalAux f z = 0 ∧ Real.exp (C * r.upper) < ‖z‖) ∨
+    (∃ z : ℂ, AnalyticTools.Trace.evalAux f z = 0 ∧ ‖z‖ = 1)
 
 structure FactorCertificates (r : Row) : Prop where
-  cover : ∀ q ∈ r.auxiliary, ∀ z : ℂ, NineTrace.evalAux q.polynomial z = 0 →
+  cover : ∀ q ∈ r.auxiliary, ∀ z : ℂ, AnalyticTools.Trace.evalAux q.polynomial z = 0 →
     ∃ f : ℤ[X], f.IsPrimitive ∧ 0 < f.leadingCoeff ∧ Irreducible (f.map (algebraMap ℤ ℚ)) ∧
-      NineTrace.evalAux f z = 0 ∧ FactorExclusion r f
+      AnalyticTools.Trace.evalAux f z = 0 ∧ FactorExclusion r f
 
 def linearBetween (a b A B t : ℝ) : ℝ := A + (B - A) * (t - a) / (b - a)
 

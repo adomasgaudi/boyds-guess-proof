@@ -2,7 +2,9 @@ import Boyd.Cert.Nine.CircleRow1
 import Boyd.Cert.Nine.CircleRow2
 import Boyd.Cert.Nine.CircleRow3
 import Boyd.Cert.Nine.CircleRow4
-import Boyd.Nine.Data
+import Boyd.Nine.Factors
+
+open AnalyticTools CertCheck
 
 namespace BoydClean.Nine
 

@@ -1,7 +1,7 @@
 import Mathlib.Analysis.Real.Pi.Bounds
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
-namespace BoydClean
+namespace BoydClean.Reciprocal
 
 open Real
 
@@ -85,4 +85,4 @@ theorem not_theoremTInequality {s c : ℝ} (hs0 : 0 ≤ s) (hs1 : s ≤ 1) (hc0 
 
 end
 
-end BoydClean
+end BoydClean.Reciprocal

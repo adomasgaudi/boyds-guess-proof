@@ -1,8 +1,11 @@
-import Boyd.ScaledEnergy
-import Boyd.NonUnit
-import Boyd.Nine.Energy
+import AnalyticTools.SchurFunctions.CarlsonPenalty
+import AnalyticTools.MahlerMeasure.ScaledEnergy
+import AnalyticTools.MahlerMeasure.NonUnit
+import Boyd.Wedge.ScaledJet
 import Boyd.Nine.Quartic
 import Boyd.Nine.Scalar
+
+open AnalyticTools
 
 namespace BoydClean.Nine
 
@@ -20,7 +23,7 @@ private theorem two_sinh (v : ℝ) : Real.exp v - (Real.exp v)⁻¹ = 2 * Real.s
 
 theorem scaled_prefix_energy {P : ℤ[X]} (hP : NonReciprocalUnit P) {C : ℝ} (hC : 0 < C) {m : ℕ}
     (hm : 0 < m) (hroot : ∀ a ∈ rts P, ‖a‖ < Real.exp (C / P.natDegree)) :
-    ∑ i ∈ Icc 1 m, h P (Real.exp (C / P.natDegree)) m i ^ 2 / NineWeighted.x m i ^ 3 ≤
+    ∑ i ∈ Icc 1 m, h P (Real.exp (C / P.natDegree)) m i ^ 2 / AnalyticTools.Weighted.x m i ^ 3 ≤
       energySq C ((m : ℝ) / P.natDegree) := by
   set d : ℝ := (P.natDegree : ℝ)
   have hd : 0 < d := Nat.cast_pos.mpr hP.admissible.natDegree_pos
@@ -35,9 +38,9 @@ theorem scaled_prefix_energy {P : ℤ[X]} (hP : NonReciprocalUnit P) {C : ℝ} (
           obtain ⟨h1, h2⟩ := mem_Icc.mp hi
           have hi : (0 : ℝ) < i := by exact_mod_cast h1
           have hia : 0 < (i : ℝ) * a := mul_pos hi ha
-          have e : h P (Real.exp a) m i ^ 2 / NineWeighted.x m i ^ 3 =
+          have e : h P (Real.exp a) m i ^ 2 / AnalyticTools.Weighted.x m i ^ 3 =
               M (i * a) * ((trace P i / (Real.exp a ^ i) ^ 2) ^ 2 / i) := by
-            simp only [h, NineWeighted.x, M, sinhc, ite_eq_right hia.ne', ← Real.exp_nat_mul, two_sinh,
+            simp only [h, AnalyticTools.Weighted.x, M, sinhc, ite_eq_right hia.ne', ← Real.exp_nat_mul, two_sinh,
               show Real.exp (4 * (i * a)) = Real.exp (i * a) ^ 4 by rw [← Real.exp_nat_mul]; ring_nf]
             field_simp
             rw [← Real.exp_nat_mul]
@@ -54,7 +57,7 @@ theorem scaled_prefix_energy {P : ℤ[X]} (hP : NonReciprocalUnit P) {C : ℝ} (
 
 theorem scaled_prefix_energy_closed {P : ℤ[X]} (hP : NonReciprocalUnit P) {C : ℝ} (hC : 0 < C) {m : ℕ}
     (hm : 0 < m) (hroot : ∀ a ∈ rts P, ‖a‖ ≤ Real.exp (C / P.natDegree)) :
-    ∑ i ∈ Icc 1 m, h P (Real.exp (C / P.natDegree)) m i ^ 2 / NineWeighted.x m i ^ 3 ≤
+    ∑ i ∈ Icc 1 m, h P (Real.exp (C / P.natDegree)) m i ^ 2 / AnalyticTools.Weighted.x m i ^ 3 ≤
       energySq C ((m : ℝ) / P.natDegree) := by
   set d : ℝ := (P.natDegree : ℝ)
   have hd : 0 < d := Nat.cast_pos.mpr hP.admissible.natDegree_pos
@@ -65,7 +68,7 @@ theorem scaled_prefix_energy_closed {P : ℤ[X]} (hP : NonReciprocalUnit P) {C :
     simp [G, energySq, sinhc, (mul_pos hc hu).ne']
   rw [← hG C hC]
   have hF : Continuous fun c : ℝ =>
-      ∑ i ∈ Icc 1 m, h P (Real.exp (c / d)) m i ^ 2 / NineWeighted.x m i ^ 3 := by
+      ∑ i ∈ Icc 1 m, h P (Real.exp (c / d)) m i ^ 2 / AnalyticTools.Weighted.x m i ^ 3 := by
     unfold h; fun_prop (disch := exact fun c => (pow_pos (Real.exp_pos _) _).ne')
   have hGc : ContinuousAt G C := by unfold G; fun_prop (disch := positivity)
   refine le_of_tendsto_of_tendsto (hF.continuousAt.continuousWithinAt (s := Set.Ioi C))
@@ -114,12 +117,12 @@ theorem scaled_mismatch_bound {P : ℤ[X]} (hP : NonReciprocalUnit P)
   have hlog' (i : ℕ) (hi : 1 ≤ i) : logDerivCoeff g i = r ^ i * skewTrace P i - m * H i := by
     rw [hlog i hi, hHi]; rfl
 
-  have hprefix := NineWeighted.prefix_contraction_of_logDeriv (h := H) hg
+  have hprefix := AnalyticTools.Weighted.prefix_contraction_of_logDeriv (h := H) hg
     (by rwa [← coeff_zero_eq_constantCoeff_apply]) fun j hj => by
       rw [hlog' j (mem_Ico.mp hj).1, skewTrace_of_lt hP.one_le_firstIndex (mem_Ico.mp hj).2]; ring
   have hw := NineQuartic.weighted_error_cap (b := fun j => coeff j g) hprefix
   have he := scaled_prefix_energy_closed hP C_pos hm hroot
-  rw [← insert_right_Ico hm, sum_insert (by simp), NineWeighted.x, div_self hm'.ne', one_pow,
+  rw [← insert_right_Ico hm, sum_insert (by simp), AnalyticTools.Weighted.x, div_self hm'.ne', one_pow,
     div_one] at he
 
   have hZ : (m : ℝ) ≤ |skewTrace P m| := firstIndex_le_abs_skewTrace hP.monic hP.unit hP.notReciprocal

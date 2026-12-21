@@ -1,8 +1,11 @@
-import Boyd.Check.Formula
+import Boyd.Check.Bridge
+import AnalyticTools.CertifiedArithmetic.Formula
+
+open AnalyticTools CertCheck CertCheck.CircleGrid
 
 namespace BoydClean.BelowCert
 
-open BoydClean.Below BoydClean.Nine Nine.CircleGrid
+open BoydClean.Below BoydClean.Nine AnalyticTools CertCheck.CircleGrid
 
 open Formula
 
@@ -18,7 +21,7 @@ theorem kF_value {u : ℝ} (hu : 0 < u) (y : ℝ) : kF.value u y = K u := by
   have hc : 0 < C := by norm_num [BoydNine.C]
   have hC : cF.value u y = C := by norm_num [cF, Formula.value, BoydNine.C]
   simp only [kF, vF, uF, Formula.value_mul, Formula.value_nat, Formula.value, hC, K, v,
-    Nine.sinhc, if_neg (mul_pos hc hu).ne']
+    AnalyticTools.sinhc, if_neg (mul_pos hc hu).ne']
   field_simp [hc.ne', hu.ne'] <;> ring
 
 def weightF (L : ℕ) (h : ℚ) (t : Formula) : Formula :=

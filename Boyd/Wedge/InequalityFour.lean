@@ -2,6 +2,8 @@ import Boyd.Wedge.Energy
 import Boyd.Wedge.Interfaces
 import Boyd.Wedge.Quotient
 
+open AnalyticTools CertCheck
+
 namespace BoydClean.Below
 
 open Finset PowerSeries
@@ -16,8 +18,8 @@ private theorem sum_reflect (m : ℕ) (f : ℕ → ℝ) :
     (∑ i ∈ Ico 1 m, f (m - i)) = ∑ i ∈ Ico 1 m, f i := by
   simpa using Finset.sum_Ico_reflect f 1 (show m ≤ m + 1 by omega)
 
-private theorem sinhc_pos {y : ℝ} (hy : 0 < y) : 0 < Nine.sinhc y := by
-  simp only [Nine.sinhc, ite_eq_right hy.ne']
+private theorem sinhc_pos {y : ℝ} (hy : 0 < y) : 0 < AnalyticTools.sinhc y := by
+  simp only [AnalyticTools.sinhc, ite_eq_right hy.ne']
   exact div_pos (Real.sinh_pos_iff.mpr hy) hy
 
 private theorem headTilt_nonneg {r : Row} (hr : HeadCertificate r)
@@ -29,11 +31,11 @@ private theorem headTilt_nonneg {r : Row} (hr : HeadCertificate r)
     rw [div_le_iff₀ hL]
     linarith
   unfold Row.headTilt
-  have hsc : 0 < Nine.sinhc (C * r.upper) := by
+  have hsc : 0 < AnalyticTools.sinhc (C * r.upper) := by
     rcases lt_trichotomy (C * (r.upper : ℝ)) 0 with hy | hy | hy
-    · rw [Nine.sinhc, ite_eq_right hy.ne]
+    · rw [AnalyticTools.sinhc, ite_eq_right hy.ne]
       exact div_pos_of_neg_of_neg (Real.sinh_neg_iff.mpr hy) hy
-    · simp [Nine.sinhc, hy]
+    · simp [AnalyticTools.sinhc, hy]
     · exact sinhc_pos hy
   exact add_nonneg
     (mul_nonneg hr.left_pos.le (add_nonneg (by positivity [C_pos]) (mul_nonneg hs.2.1 hgap)))
@@ -81,12 +83,12 @@ theorem weighted_transport {P : ℤ[X]} {r : Row} {g : ℝ⟦X⟧} (hg : IsSchur
       (if j = m P then (m P : ℝ) * (Real.exp (v (u P)) * mismatch P) else 0) -
         (m P : ℝ) * Nine.h P (rho P) (m P) j)
     (hs : Spectral r.width r.tilt) (hr : HeadCertificate r) :
-    (∑ j ∈ Ico 1 (m P), r.transport (NineWeighted.x (m P) j) / NineWeighted.x (m P) j *
+    (∑ j ∈ Ico 1 (m P), r.transport (AnalyticTools.Weighted.x (m P) j) / AnalyticTools.Weighted.x (m P) j *
       (coeff j g) ^ 2) ≤
-    ∑ j ∈ Ico 1 (m P), r.transport (NineWeighted.x (m P) j) / (NineWeighted.x (m P) j) ^ 3 *
+    ∑ j ∈ Ico 1 (m P), r.transport (AnalyticTools.Weighted.x (m P) j) / (AnalyticTools.Weighted.x (m P) j) ^ 3 *
       (Nine.h P (rho P) (m P) j) ^ 2 := by
-  apply NineWeighted.weighted_contraction
-  · apply NineWeighted.prefix_contraction_of_logDeriv hg
+  apply AnalyticTools.Weighted.weighted_contraction
+  · apply AnalyticTools.Weighted.prefix_contraction_of_logDeriv hg
     · rw [← coeff_zero_eq_constantCoeff_apply, hg0]
       exact (Real.exp_pos _).ne'
     · intro j hj
@@ -147,13 +149,13 @@ private theorem headMultiplier_bound {r : Row} (hr : HeadCertificate r)
 
 private theorem weighted_young {r : Row} (hr : HeadCertificate r) (ha : 0 ≤ r.headTilt)
     {m : ℕ} {b H : ℕ → ℝ}
-    (ht : (∑ j ∈ Ico 1 m, r.transport (NineWeighted.x m j) / NineWeighted.x m j * b j ^ 2) ≤
-      ∑ j ∈ Ico 1 m, r.transport (NineWeighted.x m j) / (NineWeighted.x m j) ^ 3 * H j ^ 2) :
+    (ht : (∑ j ∈ Ico 1 m, r.transport (AnalyticTools.Weighted.x m j) / AnalyticTools.Weighted.x m j * b j ^ 2) ≤
+      ∑ j ∈ Ico 1 m, r.transport (AnalyticTools.Weighted.x m j) / (AnalyticTools.Weighted.x m j) ^ 3 * H j ^ 2) :
     (∑ i ∈ Ico 1 m, |H i * b (m - i)|) -
-      (∑ j ∈ Ico 1 m, r.penalty (NineWeighted.x m j) * b j ^ 2) / 2 ≤
+      (∑ j ∈ Ico 1 m, r.penalty (AnalyticTools.Weighted.x m j) * b j ^ 2) / 2 ≤
       (r.head : ℝ) / 2 * ∑ i ∈ Ico 1 m,
-        Real.exp (r.headTilt * (1 - NineWeighted.x m i)) * (H i ^ 2 / (NineWeighted.x m i) ^ 3) := by
-  let x := NineWeighted.x m
+        Real.exp (r.headTilt * (1 - AnalyticTools.Weighted.x m i)) * (H i ^ 2 / (AnalyticTools.Weighted.x m i) ^ 3) := by
+  let x := AnalyticTools.Weighted.x m
   let A (j : ℕ) := r.penalty (x j) + r.transport (x j) / x j
   have hx (j : ℕ) (hj : j ∈ Ico 1 m) : 0 < x j ∧ x j < 1 := by
     have h := mem_Ico.mp hj
@@ -165,7 +167,7 @@ private theorem weighted_young {r : Row} (hr : HeadCertificate r) (ha : 0 ≤ r.
       (transport_nonneg r (hx j hj).1.le) (hx j hj).1.le)
   have hcomp (i : ℕ) (hi : i ∈ Ico 1 m) : x (m - i) = 1 - x i := by
     have hm : (m : ℝ) ≠ 0 := by exact_mod_cast (show m ≠ 0 by have := mem_Ico.mp hi; omega)
-    dsimp [x, NineWeighted.x]
+    dsimp [x, AnalyticTools.Weighted.x]
     rw [Nat.cast_sub (mem_Ico.mp hi).2.le, sub_div, div_self hm]
   have hY := sum_le_sum (s := Ico 1 m) fun i hi =>
     show 2 * |H i * b (m - i)| ≤ A (m - i) * b (m - i) ^ 2 + H i ^ 2 / A (m - i) by
@@ -194,7 +196,7 @@ private theorem weighted_young {r : Row} (hr : HeadCertificate r) (ha : 0 ≤ r.
   exact by linarith only [hY, ht, hW]
 
 private theorem sinhc_gap {y z : ℝ} (hy : 0 < y) (hyz : y ≤ z) :
-    (z ^ 2 - y ^ 2) / 6 ≤ Nine.sinhc z - Nine.sinhc y := by
+    (z ^ 2 - y ^ 2) / 6 ≤ AnalyticTools.sinhc z - AnalyticTools.sinhc y := by
   have hb (x : ℝ) (hx : 0 ≤ x) := cube_le_mul_cosh_sub_sinh hx
   have hmono : MonotoneOn (fun x : ℝ => Real.sinh x / x - x ^ 2 / 6) (Set.Ioi 0) := by
     have hd (x : ℝ) (hx : 0 < x) :
@@ -211,19 +213,19 @@ private theorem sinhc_gap {y z : ℝ} (hy : 0 < y) (hyz : y ≤ z) :
     apply (le_div_iff₀ (pow_pos hx' 2)).mpr
     nlinarith only [hb x hx'.le]
   have h := hmono (show y ∈ Set.Ioi 0 from hy) (show z ∈ Set.Ioi 0 from hy.trans_le hyz) hyz
-  rw [Nine.sinhc, Nine.sinhc, ite_eq_right hy.ne', ite_eq_right (hy.trans_le hyz).ne']
+  rw [AnalyticTools.sinhc, AnalyticTools.sinhc, ite_eq_right hy.ne', ite_eq_right (hy.trans_le hyz).ne']
   linarith only [h]
 
 private theorem K_eq_sinhc {w : ℝ} (hw : 0 < w) :
-    K w = 2 * C * Nine.sinhc (C * w) := by
-  rw [K, v, Nine.sinhc, ite_eq_right (mul_pos C_pos hw).ne']
+    K w = 2 * C * AnalyticTools.sinhc (C * w) := by
+  rw [K, v, AnalyticTools.sinhc, ite_eq_right (mul_pos C_pos hw).ne']
   field_simp [C_pos.ne', hw.ne']
 
 private theorem tilt_conversion {r : Row} (hr : HeadCertificate r)
     (hs : Spectral r.width r.tilt) {w x : ℝ} (hw : r.InClosed w)
     (hx : 0 < x) (hx' : x ≤ 1) :
     Real.exp (r.headTilt * (1 - x)) *
-        (w * Real.exp (4 * C * (w * x)) * (2 * C * Nine.sinhc (C * (w * x))) ^ 2 / r.W (w * x)) ≤
+        (w * Real.exp (4 * C * (w * x)) * (2 * C * AnalyticTools.sinhc (C * (w * x))) ^ 2 / r.W (w * x)) ≤
       w * Real.exp (4 * v w) * K w ^ 2 / r.W w := by
   let l : ℝ := r.left
   let U : ℝ := r.upper
@@ -233,7 +235,7 @@ private theorem tilt_conversion {r : Row} (hr : HeadCertificate r)
   let y := C * t
   let z := C * w
   let B := l * h * (1 - 2 * U / L)
-  let G := (C * l) ^ 2 / (3 * Nine.sinhc (C * U))
+  let G := (C * l) ^ 2 / (3 * AnalyticTools.sinhc (C * U))
   have hl : 0 < l := hr.left_pos
   have hw0 : 0 < w := hl.trans_le hw.1
   have hU : 0 < U := hw0.trans_le hw.2
@@ -277,25 +279,25 @@ private theorem tilt_conversion {r : Row} (hr : HeadCertificate r)
   have hz : 0 < z := hy.trans_le hyz
   have hscz := sinhc_pos hz
   have hscU := sinhc_pos (mul_pos C_pos hU)
-  have hsc_le := Nine.sinhc_mono_of_pos hz (mul_le_mul_of_nonneg_left hw.2 C_pos.le)
+  have hsc_le := AnalyticTools.sinhc_mono_of_pos hz (mul_le_mul_of_nonneg_left hw.2 C_pos.le)
   have hG0 : 0 ≤ G := by dsimp [G]; positivity
 
-  have hsgap : (C * l) ^ 2 * (1 - x) / 6 ≤ Nine.sinhc z - Nine.sinhc y := by
+  have hsgap : (C * l) ^ 2 * (1 - x) / 6 ≤ AnalyticTools.sinhc z - AnalyticTools.sinhc y := by
     have hsq := pow_le_pow_left₀ (mul_nonneg C_pos.le hl.le)
       (mul_le_mul_of_nonneg_left hw.1 C_pos.le) 2
     have hsq' := mul_le_mul_of_nonneg_right hsq hδ
     have hg := sinhc_gap hy hyz
     have hpos : 0 ≤ z ^ 2 * (x * (1 - x)) :=
       mul_nonneg (sq_nonneg _) (mul_nonneg hx.le hδ)
-    change (C * l) ^ 2 * (1 - x) / 6 ≤ Nine.sinhc z - Nine.sinhc y
+    change (C * l) ^ 2 * (1 - x) / 6 ≤ AnalyticTools.sinhc z - AnalyticTools.sinhc y
     rw [show y = z * x by dsimp [y, z, t]; ring] at hg ⊢
     change (C * l) ^ 2 * (1 - x) ≤ z ^ 2 * (1 - x) at hsq'
     nlinarith only [hg, hpos, hsq']
-  have hSratio : Nine.sinhc y / Nine.sinhc z ≤ Real.exp (-G * (1 - x) / 2) := by
+  have hSratio : AnalyticTools.sinhc y / AnalyticTools.sinhc z ≤ Real.exp (-G * (1 - x) / 2) := by
     apply le_trans _ (Real.add_one_le_exp _)
     apply (div_le_iff₀ hscz).mpr
     have h := mul_le_mul_of_nonneg_left hsc_le (mul_nonneg hG0 hδ)
-    have he : G * (1 - x) * Nine.sinhc (C * U) / 2 = (C * l) ^ 2 * (1 - x) / 6 := by
+    have he : G * (1 - x) * AnalyticTools.sinhc (C * U) / 2 = (C * l) ^ 2 * (1 - x) / 6 := by
       dsimp [G]
       field_simp [hscU.ne']
       ring
@@ -320,13 +322,13 @@ private theorem tilt_conversion {r : Row} (hr : HeadCertificate r)
   rw [K_eq_sinhc hw0, v]
   have h1 := mul_le_mul_of_nonneg_left hall (Real.exp_pos (r.headTilt * (1 - x))).le
   rw [← Real.exp_add, add_neg_cancel, Real.exp_zero] at h1
-  have hbase : 0 < w * Real.exp (4 * z) * (2 * C * Nine.sinhc z) ^ 2 / r.W w :=
+  have hbase : 0 < w * Real.exp (4 * z) * (2 * C * AnalyticTools.sinhc z) ^ 2 / r.W w :=
     div_pos (mul_pos (mul_pos hw0 (Real.exp_pos _))
       (pow_pos (mul_pos (by positivity [C_pos]) hscz) _)) hWw
   have h2 := mul_le_mul_of_nonneg_right h1 hbase.le
   change Real.exp (r.headTilt * (1 - x)) *
-    (w * Real.exp (4 * C * t) * (2 * C * Nine.sinhc y) ^ 2 / r.W t) ≤
-      w * Real.exp (4 * z) * (2 * C * Nine.sinhc z) ^ 2 / r.W w
+    (w * Real.exp (4 * C * t) * (2 * C * AnalyticTools.sinhc y) ^ 2 / r.W t) ≤
+      w * Real.exp (4 * z) * (2 * C * AnalyticTools.sinhc z) ^ 2 / r.W w
   convert h2 using 1 <;>
     field_simp [hWw.ne', hWt.ne', hscz.ne', (Real.exp_pos (4 * z)).ne']
 
@@ -405,18 +407,18 @@ private theorem energy_mode {P : ℤ[X]} {r : Row}
 private theorem energy_head {P : ℤ[X]} {r : Row}
     (hP : NonReciprocalUnit P) (hs : Spectral r.width r.tilt) (hr : HeadCertificate r)
     (hw : r.InClosed (u P)) {i : ℕ} (hi : i ∈ Ico 1 (m P)) :
-    Real.exp (r.headTilt * (1 - NineWeighted.x (m P) i)) *
-        (Nine.h P (rho P) (m P) i ^ 2 / NineWeighted.x (m P) i ^ 3) ≤
+    Real.exp (r.headTilt * (1 - AnalyticTools.Weighted.x (m P) i)) *
+        (Nine.h P (rho P) (m P) i ^ 2 / AnalyticTools.Weighted.x (m P) i ^ 3) ≤
       (u P * Real.exp (4 * v (u P)) * K (u P) ^ 2 / r.W (u P)) *
         weightedTerm P r.width r.tilt i := by
-  let x := NineWeighted.x (m P) i
+  let x := AnalyticTools.Weighted.x (m P) i
   let t := (i : ℝ) / d P
   have hd := d_pos hP
   have hm : 0 < (m P : ℝ) := by exact_mod_cast hP.one_le_firstIndex
   have hiR : 0 < (i : ℝ) := by exact_mod_cast (show 0 < i by have := (mem_Ico.mp hi).1; omega)
   have hx : 0 < x := div_pos hiR hm
   have hx' : x ≤ 1 := (div_le_one hm).mpr (by exact_mod_cast (mem_Ico.mp hi).2.le)
-  have htx : t = u P * x := by dsimp [t, u, x, NineWeighted.x]; field_simp
+  have htx : t = u P * x := by dsimp [t, u, x, AnalyticTools.Weighted.x]; field_simp
   have ht : 0 < t := div_pos hiR hd
   have hWt : 0 < r.W t := spectralWeight_pos hs
   have hconv := tilt_conversion hr hs hw hx hx'
@@ -429,14 +431,14 @@ private theorem energy_head {P : ℤ[X]} {r : Row}
     dsimp [t]
     ring
   have hh : Nine.h P (rho P) (m P) i =
-      2 * C * Nine.sinhc (C * t) * x * (Nine.trace P i / d P) := by
-    rw [Nine.h, hρ, ← Real.exp_neg, Nine.sinhc, ite_eq_right (mul_pos C_pos ht).ne']
+      2 * C * AnalyticTools.sinhc (C * t) * x * (Nine.trace P i / d P) := by
+    rw [Nine.h, hρ, ← Real.exp_neg, AnalyticTools.sinhc, ite_eq_right (mul_pos C_pos ht).ne']
     rw [show Real.exp (C * t) - Real.exp (-(C * t)) = 2 * Real.sinh (C * t) by
       rw [Real.sinh_eq]; ring]
-    dsimp [x, NineWeighted.x, t]
+    dsimp [x, AnalyticTools.Weighted.x, t]
     field_simp [hiR.ne', hd.ne', hm.ne', C_pos.ne']
   have hval : Nine.h P (rho P) (m P) i ^ 2 / x ^ 3 =
-      (u P * Real.exp (4 * C * t) * (2 * C * Nine.sinhc (C * t)) ^ 2 / r.W t) *
+      (u P * Real.exp (4 * C * t) * (2 * C * AnalyticTools.sinhc (C * t)) ^ 2 / r.W t) *
         weightedTerm P r.width r.tilt i := by
     rw [hh]
     change _ = _ * (r.W t * (Real.exp (-4 * C * t) * (Nine.trace P i / d P) ^ 2 / t))

@@ -1,5 +1,7 @@
 import Boyd.Wedge.Interfaces
 
+open AnalyticTools CertCheck
+
 namespace BoydClean.Below
 
 open scoped Polynomial

@@ -1,7 +1,9 @@
 import Mathlib.RingTheory.Polynomial.GaussLemma
-import Boyd.Nine.TraceExclusion
+import AnalyticTools.MahlerMeasure.TraceExclusion
 import Boyd.Nine.Row
-import Boyd.Nine.Schur
+import AnalyticTools.CertifiedArithmetic.SchurCohnTest
+
+open AnalyticTools CertCheck AnalyticTools.Trace
 
 namespace BoydClean.NineTrace
 
@@ -56,7 +58,7 @@ theorem exceptions_of_factors (factors : FactorCertificates) : ExceptionCertific
           have : (9 : ℝ) * firstIndex P ≤ P.natDegree := by exact_mod_cast hd
           nlinarith [C_pos]
       _ ≤ _ := by norm_num [BoydNine.C] at h ⊢; linarith
-  simpa only [NineTrace.evalAux, eval_map, ← aeval_def] using
+  simpa only [AnalyticTools.Trace.evalAux, eval_map, ← aeval_def] using
     NineTrace.signed_eval_ne_zero_of_nine_factor_certificate hP.admissible.monic
       ((hP.admissible.monic.irreducible_iff_irreducible_map_fraction_map (K := ℚ)).mp
         hP.admissible.irred) hP.toCircleFreeUnit.noCircle hη hP.one_le_firstIndex hd hr

@@ -1,8 +1,11 @@
-import Boyd.Check.MeanValue
+import Boyd.Check.InwardGroup
+import AnalyticTools.CertifiedArithmetic.MeanValue
+
+open AnalyticTools CertCheck CertCheck.CircleGrid
 
 namespace BoydClean.BelowCert.Wide
 
-open BoydClean.Below Nine.CircleGrid InwardCheck InwardGroup Formula
+open CertCheck.Wide BoydClean.Below Bisect InwardGroup Formula AnalyticTools CertCheck.CircleGrid
 
 def stripGapWF (r : Row) (a b : ℚ × ℚ) (wUpper : Option ℚ) (strongGamma : Bool) : Formula :=
   let D := match wUpper with
@@ -24,11 +27,11 @@ def leafOKW (r : Row) (a b : ℚ × ℚ) (uL uR yL yR : ℚ) : Bool :=
 def checkStripW (r : Row) (a b : ℚ × ℚ) (uL uR yL yR : ℚ) : Tree → Bool
   | .leaf => leafOKW r a b uL uR yL yR
   | .splitU left right =>
-    checkStripW r a b uL (InwardGroup.midpoint uL uR) yL yR left &&
-    checkStripW r a b (InwardGroup.midpoint uL uR) uR yL yR right
+    checkStripW r a b uL (Bisect.midpoint uL uR) yL yR left &&
+    checkStripW r a b (Bisect.midpoint uL uR) uR yL yR right
   | .splitY left right =>
-    checkStripW r a b uL uR yL (InwardGroup.midpoint yL yR) left &&
-    checkStripW r a b uL uR (InwardGroup.midpoint yL yR) yR right
+    checkStripW r a b uL uR yL (Bisect.midpoint yL yR) left &&
+    checkStripW r a b uL uR (Bisect.midpoint yL yR) yR right
 
 def groupOKW (r : Row) (a b : ℚ × ℚ) (uL uR yL yR : ℚ) (data : String) : Bool :=
   match decode data with

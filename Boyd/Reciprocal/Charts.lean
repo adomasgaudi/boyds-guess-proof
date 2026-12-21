@@ -1,117 +1,23 @@
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Cotangent
 import Boyd.Reciprocal.Arcs
-import Boyd.Reciprocal.Landing
+import AnalyticTools.SlitDisc.Landing
 
-namespace BoydClean.Reciprocal.AngularLabels
+open AnalyticTools BoydClean.Reciprocal
+
+namespace AnalyticTools.AngularLabels
 open Polynomial Set Real
 open scoped ComplexConjugate
 noncomputable section
-
-def angle (w : ℂ) : ℝ := Int.fract (Complex.arg w / (2 * π))
-
-theorem angle_mem (w : ℂ) : angle w ∈ Ico (0 : ℝ) 1 :=
-  ⟨Int.fract_nonneg _, Int.fract_lt_one _⟩
-
-theorem rayPoint_eq {s t : ℝ} : rayPoint s = rayPoint t ↔ ∃ k : ℤ, s = t + k := by
-  rw [rayPoint, rayPoint, Complex.exp_eq_exp_iff_exists_int]
-  apply exists_congr
-  intro k
-  constructor
-  · intro h
-    apply mul_left_cancel₀ (show (2 * π : ℝ) ≠ 0 by positivity)
-    apply Complex.ofReal_injective
-    apply mul_right_cancel₀ Complex.I_ne_zero
-    rw [h]
-    push_cast
-    ring
-  · intro h
-    rw [h]
-    push_cast
-    ring
-
-theorem rayPoint_fract (t : ℝ) : rayPoint (Int.fract t) = rayPoint t :=
-  rayPoint_eq.mpr ⟨-⌊t⌋, by rw [Int.cast_neg, ← sub_eq_add_neg]; rfl⟩
-
-theorem rayPoint_inv (t : ℝ) : rayPoint (-t) = (rayPoint t)⁻¹ := by
-  simp [rayPoint, Complex.exp_neg]
-
-theorem rayPoint_reflect (t : ℝ) : rayPoint (1-t) = conj (rayPoint t) := by
-  rw [sub_eq_neg_add, rayPoint_shift, rayPoint_neg]
-
-theorem rayPoint_inj {s t : ℝ} (hs : s ∈ Ico (0 : ℝ) 1) (ht : t ∈ Ico (0 : ℝ) 1)
-    (he : rayPoint s = rayPoint t) : s = t := by
-  obtain ⟨k, hk⟩ := rayPoint_eq.mp he
-  have h1 : (-1 : ℤ) < k := by exact_mod_cast (show (-1 : ℝ) < k by linarith [hs.1, ht.2])
-  have h2 : k < 1 := by exact_mod_cast (show (k : ℝ) < 1 by linarith [hs.2, ht.1])
-  rw [show k = 0 by omega, Int.cast_zero, add_zero] at hk
-  exact hk
-
-theorem ray_angle (w : ℂ) : OnRay w (angle w) := by
-  change w = (‖w‖ : ℂ) * rayPoint (Int.fract _)
-  rw [rayPoint_fract, rayPoint, mul_div_cancel₀ _ (show (2 * π : ℝ) ≠ 0 by positivity),
-    Complex.norm_mul_exp_arg_mul_I]
-
-theorem angle_of_ray {w : ℂ} {t : ℝ} (hw : w ≠ 0) (ht : t ∈ Ico (0 : ℝ) 1)
-    (h : OnRay w t) : angle w = t := by
-  apply rayPoint_inj (angle_mem _) ht
-  apply mul_left_cancel₀ (show (‖w‖ : ℂ) ≠ 0 by exact_mod_cast norm_ne_zero_iff.mpr hw)
-  exact (ray_angle w).symm.trans h
-
-theorem rayPoint_angle {w : ℂ} (hw : ‖w‖ = 1) : rayPoint (angle w) = w := by
-  have h : w = (‖w‖ : ℂ) * rayPoint (angle w) := ray_angle w
-  simpa only [hw, Complex.ofReal_one, one_mul] using h.symm
-
-theorem angle_reflect {w : ℂ} (hw : w ≠ 0) (ha : 0 < angle w) :
-    angle (conj w) = 1 - angle w := by
-  apply angle_of_ray (by simpa using hw)
-    ⟨sub_nonneg.mpr (angle_mem w).2.le, by linarith⟩
-  change conj w = (‖conj w‖ : ℂ) * rayPoint (1 - angle w)
-  rw [rayPoint_reflect, Complex.norm_conj]
-  simpa using congrArg (starRingEnd ℂ) (show w = (‖w‖ : ℂ) * rayPoint (angle w) from ray_angle w)
 
 theorem angle_pos {w : ℂ} (hw : ArcPair.Valid w) : 0 < angle w := by
   refine lt_of_le_of_ne (angle_mem w).1 (fun h => hw.2 ?_)
   rw [← rayPoint_angle hw.1, ← h]
   simp [rayPoint]
 
-variable {P : ℤ[X]} (A : AngularLabels P)
-
-theorem right_reflect (t : ℝ) : A.right (1-t) = 1 - A.left t := by
-  rw [show 1-t = -t+1 by ring, A.shiftR]
-  have h := A.reflect (-t)
-  rw [neg_neg] at h
-  linarith
-
-theorem left_reflect (t : ℝ) : A.left (1-t) = 1 - A.right t := by
-  rw [show 1-t = -t+1 by ring, A.shiftL, A.reflect]; ring
-
-theorem bounds (t : ℝ) (ht : t ∈ Ico (0 : ℝ) 1) :
-    A.left 0 ≤ A.left t ∧ 0 ≤ A.right t ∧ A.right t ≤ A.left 0 + 1 := by
-  have hz := A.reflect 0
-  rw [neg_zero] at hz
-  have hu := A.mono (show t < 0 + 1 by simpa using ht.2)
-  rw [A.shiftL] at hu
-  rcases ht.1.eq_or_lt with h | h
-  · subst t; exact ⟨le_rfl, by linarith [A.ordered 0], hu⟩
-  exact ⟨(A.ordered 0).trans (A.mono h),
-    by linarith [A.ordered 0, A.mono h, A.ordered t], hu⟩
-
-theorem translate (f : ℝ → ℝ) (hs : ∀ t, f (t+1) = f t + 1) (t : ℝ) (n : ℤ) :
-    f (t+n) = f t + n := by
-  induction n using Int.induction_on with
-  | zero => simp
-  | succ n ih =>
-    push_cast at ih ⊢
-    rw [← add_assoc, hs, ih, add_assoc]
-  | pred n ih =>
-    push_cast
-    have h := hs (t + ((-↑n : ℝ) - 1))
-    rw [show t + ((-↑n : ℝ) - 1) + 1 = t + -↑n by ring] at h
-    push_cast at ih
-    linarith
+variable {P : ℤ[X]} (A : AngularLabels (slitTips P))
 
 end
-end BoydClean.Reciprocal.AngularLabels
+end AnalyticTools.AngularLabels
 
 namespace BoydClean.Reciprocal
 open Polynomial Set
@@ -220,12 +126,12 @@ end GapEvent
 end
 end BoydClean.Reciprocal
 
-namespace BoydClean.Reciprocal.AngularLabels
+namespace AnalyticTools.AngularLabels
 open Polynomial Set Real
 open scoped ComplexConjugate
 noncomputable section
 
-variable {P : ℤ[X]} (A : AngularLabels P)
+variable {P : ℤ[X]} (A : AngularLabels (slitTips P))
 
 def allTips (P : ℤ[X]) := circleTips P + needleTips P
 
@@ -344,14 +250,14 @@ theorem layout (hP : Admissible P) (hr : Reciprocal P) (hm : A.SlitBound) :
   simp only [← hmem]
 
 end
-end BoydClean.Reciprocal.AngularLabels
+end AnalyticTools.AngularLabels
 
-namespace BoydClean.Reciprocal.AngularLabels
+namespace AnalyticTools.AngularLabels
 open Polynomial Set Real
 open scoped ComplexConjugate
 noncomputable section
 
-variable {P : ℤ[X]} (A : AngularLabels P)
+variable {P : ℤ[X]} (A : AngularLabels (slitTips P))
 
 theorem circle_valid (hP : Admissible P) {w : ℂ} (hw : w ∈ circleTips P) :
     ArcPair.Valid w :=
@@ -479,9 +385,9 @@ theorem missing_iff {b : BoundaryPartition P}
       exact (A.count_high ha).symm.trans hc
 
 end
-end BoydClean.Reciprocal.AngularLabels
+end AnalyticTools.AngularLabels
 
-namespace BoydClean.Reciprocal.AngularLabels
+namespace AnalyticTools.AngularLabels
 open Polynomial Set Real
 open scoped ComplexConjugate
 noncomputable section
@@ -634,14 +540,14 @@ theorem above_source (hP : Admissible P) (hz : ArcPair.Valid z)
     omega
 
 end
-end BoydClean.Reciprocal.AngularLabels
+end AnalyticTools.AngularLabels
 
-namespace BoydClean.Reciprocal.AngularLabels
+namespace AnalyticTools.AngularLabels
 open Polynomial Set Real
 open scoped ComplexConjugate
 noncomputable section
 
-variable {P : ℤ[X]} (A : AngularLabels P)
+variable {P : ℤ[X]} (A : AngularLabels (slitTips P))
 
 theorem missing_label (hP : Admissible P) {s v : ℝ} (hs : s ∈ Ico (0 : ℝ) 1)
     (hv : v ∈ Icc (A.left s) (A.right s)) {c : Bool} (h : A.Missing c (rayPoint v)) :
@@ -709,7 +615,7 @@ theorem missing_ray (hP : Admissible P) {w : ℂ} (hw : w ≠ 0) {t v : ℝ}
   exact h
 
 end
-end BoydClean.Reciprocal.AngularLabels
+end AnalyticTools.AngularLabels
 
 namespace BoydClean.Reciprocal
 open Polynomial Real
@@ -718,106 +624,11 @@ noncomputable section
 namespace Placed
 variable {x y u : ℝ} {gs : List ℝ}
 
-theorem hole_chart (p : Placed x (x + 1) (prune gs)) (hne : 1 ≤ gs.length)
-    (hn : ∀ t ∈ gs, 0 ≤ t) (a : ℝ) :
-    (∃ i : Fin (prune gs).length, (p.chart hne hn).start i.castSucc < a ∧
-      a < (p.chart hne hn).start i.castSucc + (prune gs).get i) ↔ p.Hole a := by
-  simp only [chart, Fin.snoc_castSucc, Hole]
-
 end Placed
 
 namespace GapChart
 
 variable {gs : List ℝ} (g : GapChart gs)
-
-private theorem prune_nonneg (hn : ∀ t ∈ gs, 0 ≤ t) : ∀ x ∈ prune gs, 0 ≤ x := by
-  unfold prune
-  dsimp only
-  split
-  · simp
-  · exact fun x hx => hn x (List.mem_filter.mp hx).1
-
-private theorem start_mono : Monotone g.start :=
-  Fin.monotone_iff_le_succ.mpr fun i =>
-    (le_add_of_nonneg_right (prune_nonneg g.nonneg _ (List.get_mem _ i))).trans (g.sep i)
-
-private theorem lift_turn {z : ℂ} (hz : ‖z‖ = 1) (a : ℝ) :
-    ∃ u : ℝ, a < u ∧ u ≤ a + 1 ∧ z = Complex.exp (((2 * π * u : ℝ) : ℂ) * Complex.I) := by
-  have hp := mul_pos two_pos pi_pos
-  obtain ⟨k, hk, _⟩ := existsUnique_sub_zsmul_mem_Ioc hp z.arg (2 * π * a)
-  rw [zsmul_eq_mul] at hk
-  let v := z.arg - k * (2 * π)
-  refine ⟨v / (2 * π), (lt_div_iff₀ hp).mpr (by rw [mul_comm]; exact hk.1),
-    (div_le_iff₀ hp).mpr (by rw [mul_comm, mul_add, mul_one]; exact hk.2), ?_⟩
-  rw [mul_div_cancel₀ _ hp.ne']
-  have he : z = Complex.exp (z.arg * Complex.I) := by
-    simpa [hz] using (Complex.norm_mul_exp_arg_mul_I z).symm
-  calc
-    _ = _ := he
-    _ = _ := by
-      apply Complex.exp_eq_exp_iff_exists_int.mpr
-      exact ⟨k, by unfold v; push_cast; ring⟩
-
-private theorem covers {u : ℝ} (hu : g.start 0 < u) (hv : u ≤ g.start 0 + 1) :
-    ∃ i : Fin g.J, g.start i.castSucc < u ∧ u ≤ g.start i.succ := by
-  rw [← g.span] at hv
-  suffices hh : ∀ j, u ≤ g.start j → ∃ i : Fin g.J, g.start i.castSucc < u ∧ u ≤ g.start i.succ
-    from hh _ hv
-  intro j
-  induction j using Fin.induction with
-  | zero => exact fun h => (hu.not_ge h).elim
-  | succ i ih =>
-    intro h
-    rcases lt_or_ge (g.start i.castSucc) u with he | he
-    · exact ⟨i, he, h⟩
-    · exact ih he
-
-theorem notMem_iff {z : ℂ} (hz : ‖z‖ = 1) :
-    z ∉ g.image ↔ ∃ u : ℝ, z = rayPoint u ∧
-      ∃ i : Fin (prune gs).length, g.start i.castSucc < u ∧ u < g.start i.castSucc + (prune gs).get i := by
-  have hp := mul_pos two_pos pi_pos
-  constructor
-  · intro hn
-    obtain ⟨u, hu, hv, he⟩ := lift_turn hz (g.start 0)
-    obtain ⟨i, hi, hi'⟩ := g.covers hu hv
-    refine ⟨u, he, i, hi, ?_⟩
-    by_contra! h
-    apply hn
-    apply Set.mem_iUnion.mpr
-    refine ⟨i, 2 * π * u, ⟨mul_le_mul_of_nonneg_left h hp.le, ?_⟩, he⟩
-    rw [g.arc_end]
-    exact mul_le_mul_of_nonneg_left hi' hp.le
-  · rintro ⟨u, rfl, i, hl, hr⟩ hmem
-    obtain ⟨j, v, ⟨hv, hv'⟩, he⟩ := Set.mem_iUnion.mp hmem
-    rw [g.arc_end] at hv'
-    have hm := g.start_mono
-    have hu0 := (hm (Fin.zero_le i.castSucc)).trans_lt hl
-    have hu1 := (hr.trans_le (g.sep i)).trans_le (hm (Fin.le_last i.succ))
-    rw [g.span] at hu1
-    have hv1 := hv'.trans (mul_le_mul_of_nonneg_left (hm (Fin.le_last j.succ)) hp.le)
-    rw [g.span] at hv1
-    have hw := prune_nonneg g.nonneg _ (List.get_mem _ j)
-    unfold t at hv
-    have hv0 := (mul_le_mul_of_nonneg_left
-      ((hm (Fin.zero_le j.castSucc)).trans (le_add_of_nonneg_right hw)) hp.le).trans hv
-    have heq : Circle.exp (2 * π * u) = Circle.exp v := Subtype.ext he
-    have h0 := mul_lt_mul_of_pos_left hu0 hp
-    have h1 := mul_lt_mul_of_pos_left hu1 hp
-    have eq : 2 * π * u = v := by
-      rcases le_total (2 * π * u) v with h | h
-      · exact Circle.exp_injOn_Icc (a := 2 * π * u) (b := v) (by linarith)
-          ⟨le_rfl, h⟩ ⟨h, le_rfl⟩ heq
-      · exact Circle.exp_injOn_Icc (a := v) (b := 2 * π * u) (by linarith)
-          ⟨h, le_rfl⟩ ⟨le_rfl, h⟩ heq
-    rw [← eq] at hv hv'
-    have hv2 := (mul_le_mul_iff_right₀ hp).mp hv
-    have hv3 := (mul_le_mul_iff_right₀ hp).mp hv'
-    rcases lt_trichotomy j i with h | h | h
-    · exact hl.not_ge (hv3.trans (hm (show j.succ ≤ i.castSucc from h)))
-    · subst j
-      exact hr.not_ge hv2
-    · exact hr.not_ge (((g.sep i).trans (hm (show i.succ ≤ j.castSucc from h))).trans
-        ((le_add_of_nonneg_right hw).trans hv2))
 
 end GapChart
 
@@ -854,7 +665,7 @@ end BoundaryPartition
 end
 end BoydClean.Reciprocal
 
-namespace BoydClean.Reciprocal.AngularLabels
+namespace AnalyticTools.AngularLabels
 open Polynomial Set Real
 noncomputable section
 
@@ -890,7 +701,7 @@ theorem outer_parity (hP : Admissible P) (hz : z ∈ ArcPair.locus (ArcPair.oute
     rw [above_succ (hl.trans_le ((List.pairwise_cons.mp hs).1 _ hv))]
     omega
 
-theorem radial_angle (hz : z ∈ radialCuts P) :
+theorem radial_angle (hz : z ∈ radialCuts (slitTips P)) :
     ∃ w ∈ needleTips P, angle w = angle z := by
   obtain ⟨w, hw, t, ht, rfl⟩ := Set.mem_iUnion₂.mp hz
   have hp := one_pos.trans (norm_needleTip hw)
@@ -902,14 +713,14 @@ theorem radial_angle (hz : z ∈ radialCuts P) :
     mul_assoc]
   exact congrArg ((t : ℂ) * ·) (ray_angle w)
 
-variable (A : AngularLabels P)
+variable (A : AngularLabels (slitTips P))
 
 theorem chart_spec (hP : Admissible P) {gs : List ℝ} (g : GapChart gs) (c : Bool)
     (E : Set ℂ) (h0 : 0 ∉ E)
     (hp : ∀ z ∈ E, z ∉ circleTips P → sourceCount P (angle z) % 2 ≠ c.toNat)
     (hmiss : ∀ z : ℂ, ‖z‖ = 1 → (z ∉ g.image ↔ A.Missing c z)) :
     (∀ z ∈ g.image, z⁻¹ ∈ g.image) ∧
-    ∀ t, ∀ z ∈ radialCuts P ∪ E, OnRay z t → ∀ u ∈ Icc (A.left t) (A.right t),
+    ∀ t, ∀ z ∈ radialCuts (slitTips P) ∪ E, OnRay z t → ∀ u ∈ Icc (A.left t) (A.right t),
       rayPoint u ∈ g.image := by
   constructor
   · intro z hz
@@ -922,7 +733,7 @@ theorem chart_spec (hP : Admissible P) {gs : List ℝ} (g : GapChart gs) (c : Bo
   by_contra hn
   have hnz : z ≠ 0 := by
     rintro rfl
-    exact hz.elim (radialCuts_zero P) h0
+    exact hz.elim (radialCuts_zero (slitTips P)) h0
   obtain ⟨ha, he⟩ := A.missing_ray hP hnz ht hu ((hmiss _ (rayPoint_norm _)).mp hn)
   rcases hz with hr | hs
   · obtain ⟨w, hw, h⟩ := radial_angle hr
@@ -949,4 +760,4 @@ theorem charts (hP : Admissible P) (hr : Reciprocal P) (hm : A.SlitBound) :
     fun z hz => (b.notMem_secondChart hP hr hs hz).trans (A.missing_iff he hy hf true z)
 
 end
-end BoydClean.Reciprocal.AngularLabels
+end AnalyticTools.AngularLabels

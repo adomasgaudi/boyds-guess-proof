@@ -1,39 +1,14 @@
-import Boyd.Elab.Gen
+import AnalyticTools.CertifiedArithmetic.CapPlan
 import Boyd.Check.Kernel.ScalarCheck
 import Boyd.Check.WCheck
-import Boyd.Check.InwardSplitU
 import Boyd.Cert.Rows
+
+open AnalyticTools CertCheck CertCheck.CircleGrid
 
 namespace BoydClean.BC29k
 
 open Lean Elab Command Term Meta
-open BoydClean.Below BoydClean.BelowCert Nine.CircleGrid BoydClean.BelowCert.InwardCheck
-
-def checkY (f : Formula) (lo hi : ℚ) : Tree → Bool
-  | .leaf => f.positive (qbox 0) (qspan lo hi)
-  | .splitY l r => checkY f lo (InwardGroup.midpoint lo hi) l && checkY f (InwardGroup.midpoint lo hi) hi r
-  | .splitU .. => false
-
-theorem checkY_sound (f : Formula) (lo hi : ℚ) (t : Tree) (h : checkY f lo hi t = true) :
-    PositiveY f lo hi := by
-  induction t generalizing lo hi with
-  | leaf => exact positiveY_leaf (by simpa only [checkY] using h)
-  | splitY l r ihL ihR =>
-    simp only [checkY, Bool.and_eq_true] at h
-    exact positiveY_split (ihL _ _ h.1) (ihR _ _ h.2)
-  | splitU => simp [checkY] at h
-
-def yGroupOK (f : Formula) (lo hi : ℚ) (data : String) : Bool :=
-  match decode data with
-  | some t => checkY f lo hi t
-  | none => false
-
-theorem yGroup_sound (f : Formula) (lo hi : ℚ) (data : String) (h : yGroupOK f lo hi data = true) :
-    PositiveY f lo hi := by
-  unfold yGroupOK at h
-  cases hd : decode data with
-  | none => rw [hd] at h; cases h
-  | some t => rw [hd] at h; exact checkY_sound f lo hi t h
+open BoydClean.Below BoydClean.BelowCert CertCheck.Bisect AnalyticTools CertCheck CertCheck.CircleGrid
 
 def scalarRest (r : Row) (ws : Weights) : Bool :=
   BelowCert29c.spectralOK r && decide (r.upper < (r.width : ℚ) / 2) && decide (1/8 < r.head) &&
@@ -62,19 +37,11 @@ theorem scalar_of_parts (r : Row) (ws : Weights) (hw : r.auxiliary = auxData ws)
     have := hws p hp
     exact div_pos (by exact_mod_cast this) (by norm_num)
 
-def opens : String := "open BoydClean BoydClean.Below BoydClean.BelowCert BoydClean.Nine BoydClean.Nine.CircleGrid in\n"
+def opens : String := "open BoydClean BoydClean.Below BoydClean.BelowCert BoydClean.Nine AnalyticTools CertCheck CertCheck.CircleGrid in\n"
 
 def rowName (n : Nat) : String := s!"BoydClean.BelowCert.row29_{twoDigits n}"
 def numericRow (n : Nat) : String := s!"(numeric% {rowName n})"
 def prefixOf (n : Nat) : String := s!"BoydClean.BC29k.r{twoDigits n}"
-
-unsafe def evalRatsUnsafe (s : String) : TermElabM (List ℚ) := do
-  evalTerm (List ℚ) (mkApp (Lean.mkConst ``List [0]) (Lean.mkConst ``Rat)) (← parseTerm s)
-
-instance : Inhabited (TermElabM (List ℚ)) := ⟨throwError "unreachable"⟩
-
-@[implemented_by evalRatsUnsafe]
-opaque evalRats (s : String) : TermElabM (List ℚ)
 
 def positiveTree (name f fn : String) (kind : Char) (lo hi : End) (depth limit : Nat) :
     CommandElabM Nat := do
@@ -87,8 +54,8 @@ def positiveTree (name f fn : String) (kind : Char) (lo hi : End) (depth limit :
   let box : Box4 := if kind == 'u' then ⟨lo, hi, lit 0, lit 0⟩ else ⟨lit 0, lit 0, lo, hi⟩
   let (term, groups) := (cut limit "positiveU_split" "positiveY_split" (fun k => s!"{name}_g{k}")
     shape box).run #[]
-  let (stmt, lem) := if kind == 'u' then ("PositiveU", "InwardGroup.uGroup_sound")
-    else ("PositiveY", "BoydClean.BC29k.yGroup_sound")
+  let (stmt, lem) := if kind == 'u' then ("PositiveU", "Bisect.uGroup_sound")
+    else ("PositiveY", "Bisect.yGroup_sound")
   let mut cmds := #[]
   for h : k in [0:groups.size] do
     let (b, code) := groups[k]

@@ -1,6 +1,8 @@
 import Boyd.Nine.Seven
-import Boyd.Nine.TraceBound
+import AnalyticTools.MahlerMeasure.AuxiliaryTrace
 import Boyd.Nine.Data
+
+open AnalyticTools
 
 namespace BoydClean.Nine
 
@@ -37,7 +39,7 @@ theorem row_nine_index_of_certificates {P : ℤ[X]} (hP : NonReciprocalUnit P)
     have hs : 0 ≤ 2 * C * sinhc (C * (m / P.natDegree)) :=
       mul_nonneg (by norm_num [C]) (sinhc_nonneg hv.le)
     rw [abs_error_eq hdp hm, BoydNine.traceCap]
-    exact mul_le_mul_of_nonneg_left (NineTrace.normalized_trace_bound (by norm_num) hC hrow.1
+    exact mul_le_mul_of_nonneg_left (AnalyticTools.Trace.normalized_trace_bound (by norm_num) hC hrow.1
       hrow.2.1 (circles r) hP.admissible.monic hP.toCircleFreeUnit.noCircle hm (index_bound hP).1
       (hru.trans hrow.2.2) hr (exceptions hP hd hr r)) hs
   exact BoydNine.scalarContradiction (by positivity) hu (abs_nonneg _)

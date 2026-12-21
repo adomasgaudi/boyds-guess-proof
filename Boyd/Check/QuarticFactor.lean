@@ -1,5 +1,7 @@
-import Boyd.Check.FiniteFactors
+import AnalyticTools.CertifiedArithmetic.FiniteFactors
 import Boyd.Cert.Shared.AuxData
+
+open AnalyticTools CertCheck
 
 namespace BoydClean.BelowCert
 

@@ -1,5 +1,7 @@
 import Boyd.Elab.Factor
 
+open AnalyticTools CertCheck
+
 namespace BoydClean.BC29k
 
 open Lean Elab Command

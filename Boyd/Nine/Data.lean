@@ -1,6 +1,8 @@
-import Boyd.Reduction.IndexBound
-import Boyd.Nine.TraceBound
+import AnalyticTools.MahlerMeasure.IndexBound
+import AnalyticTools.MahlerMeasure.AuxiliaryTrace
 import Boyd.Nine.Scalar
+
+open AnalyticTools
 
 namespace BoydClean.Nine
 open scoped Polynomial
@@ -69,14 +71,14 @@ theorem weight_pos (r : ScalarRow) (j : ℕ) (hj : j ∈ active r) : 0 < weight 
   cases r <;> interval_cases j <;> decide
 
 def CircleCertificates : Prop :=
-  ∀ r : ScalarRow, NineTrace.CircleCaps (active r) auxiliary (weight r) 1000000
+  ∀ r : ScalarRow, AnalyticTools.Trace.CircleCaps (active r) auxiliary (weight r) 1000000
     (BoydNine.C * r.radius) r.discBound r.circleBound
 
 def LogCircleCap (r : ScalarRow) (radius bound : ℝ) : Prop :=
   ∀ z : ℂ, ‖z‖ = radius →
-    (∀ j ∈ active r, NineTrace.evalAux (auxiliary j) z ≠ 0) →
+    (∀ j ∈ active r, AnalyticTools.Trace.evalAux (auxiliary j) z ≠ 0) →
     (1000000 : ℝ) * z.re + ∑ j ∈ active r,
-      (weight r j : ℝ) * Real.log ‖NineTrace.evalAux (auxiliary j) z‖ ≤
+      (weight r j : ℝ) * Real.log ‖AnalyticTools.Trace.evalAux (auxiliary j) z‖ ≤
       (1000000 : ℝ) * bound
 
 def LogCircleCertificates : Prop :=
@@ -85,15 +87,15 @@ def LogCircleCertificates : Prop :=
 
 theorem circles_of_log_caps (logs : LogCircleCertificates) : CircleCertificates := by
   intro r
-  exact ⟨fun z hz => NineTrace.norm_cap_of_log_cap (weight_pos r) ((logs r).1 z hz),
-    fun z hz => NineTrace.norm_cap_of_log_cap (weight_pos r) ((logs r).2 z hz)⟩
+  exact ⟨fun z hz => AnalyticTools.Trace.norm_cap_of_log_cap (weight_pos r) ((logs r).1 z hz),
+    fun z hz => AnalyticTools.Trace.norm_cap_of_log_cap (weight_pos r) ((logs r).2 z hz)⟩
 
 def ExceptionCertificates : Prop :=
   ∀ {P : ℤ[X]}, NonReciprocalUnit P → 9 * firstIndex P ≤ P.natDegree →
     (∀ a ∈ rts P, ‖a‖ ≤ Real.exp (BoydNine.C / P.natDegree)) →
     ∀ (r : ScalarRow) (η : ℤ), (η = 1 ∨ η = -1) →
       ∀ j ∈ active r, ∀ a ∈ rts P,
-        NineTrace.evalAux (auxiliary j) ((η : ℂ) * a ^ firstIndex P) ≠ 0
+        AnalyticTools.Trace.evalAux (auxiliary j) ((η : ℂ) * a ^ firstIndex P) ≠ 0
 
 def FactorCertificate (j : ℕ) : Prop :=
   ∀ b : ℂ, Polynomial.aeval b (auxiliary j) = 0 →

@@ -1,8 +1,10 @@
 import Boyd.Check.Scalar
 
+open AnalyticTools CertCheck CertCheck.CircleGrid
+
 namespace BoydClean.BelowCert
 
-open BoydClean.Below Nine.CircleGrid Formula
+open BoydClean.Below Formula AnalyticTools CertCheck.CircleGrid
 
 private theorem fixedC_pos : 0 < C := by norm_num [BoydNine.C]
 

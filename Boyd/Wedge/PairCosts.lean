@@ -1,8 +1,10 @@
-import Boyd.Wedge.Fejer
+import AnalyticTools.RealAnalysis.Fejer
 import Boyd.Wedge.Gamma
 import Boyd.Wedge.Interfaces
-import Boyd.Wedge.Poisson
+import AnalyticTools.RealAnalysis.Poisson
 import Boyd.Wedge.Resultant
+
+open AnalyticTools CertCheck
 
 open Polynomial Set Finset
 open scoped ComplexConjugate
@@ -14,8 +16,8 @@ noncomputable section
 private theorem sinh_log_ratio_lower {x y : ℝ} (hy : 0 < y) (hyx : y ≤ x) :
     Real.log (x / y) ≤ Real.log (Real.sinh x / Real.sinh y) := by
   have hx := hy.trans_le hyx
-  have h := Nine.sinhc_mono_of_pos hy hyx
-  rw [Nine.sinhc, if_neg hy.ne', Nine.sinhc, if_neg hx.ne'] at h
+  have h := AnalyticTools.sinhc_mono_of_pos hy hyx
+  rw [AnalyticTools.sinhc, if_neg hy.ne', AnalyticTools.sinhc, if_neg hx.ne'] at h
   refine Real.log_le_log (div_pos hx hy) ?_
   apply (div_le_div_iff₀ hy (Real.sinh_pos_iff.mpr hy)).mpr
   have hh := (div_le_div_iff₀ hy hx).mp h

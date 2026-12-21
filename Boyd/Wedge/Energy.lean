@@ -2,6 +2,8 @@ import Boyd.Wedge.Interfaces
 import Boyd.Wedge.PairCosts
 import Boyd.Wedge.Proximity
 
+open AnalyticTools CertCheck
+
 namespace BoydClean.Below
 
 open Finset Polynomial

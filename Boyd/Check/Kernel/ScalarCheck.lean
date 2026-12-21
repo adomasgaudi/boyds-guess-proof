@@ -2,9 +2,11 @@ import Lean
 import Boyd.Check.Inward
 import Boyd.Check.Bridge
 
+open AnalyticTools CertCheck CertCheck.CircleGrid
+
 namespace BoydClean.BelowCert29c
 
-open BoydClean.Below BoydClean.BelowCert Nine.CircleGrid Lean Elab Term Meta
+open BoydClean.Below BoydClean.BelowCert Lean Elab Term Meta AnalyticTools CertCheck CertCheck.CircleGrid
 
 elab "numeric% " id:ident : term => do
   let c ← realizeGlobalConstNoOverloadWithInfo id

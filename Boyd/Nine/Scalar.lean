@@ -1,4 +1,6 @@
-import Boyd.Nine.Constant
+import Boyd.Wedge.Constant
+
+open AnalyticTools
 
 namespace BoydClean.Nine
 
@@ -12,7 +14,7 @@ end BoydClean.Nine
 
 namespace BoydNine
 
-open BoydClean.Nine (sinhc energySq)
+open BoydClean.Nine (energySq)
 
 noncomputable section
 

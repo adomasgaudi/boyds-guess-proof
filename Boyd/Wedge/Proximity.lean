@@ -1,9 +1,11 @@
 import Boyd.Wedge.Interfaces
-import Boyd.Wedge.SchurJet
+import AnalyticTools.SchurFunctions.SchurJet
+
+open AnalyticTools CertCheck
 
 namespace BoydClean.Below
 
-open Complex Filter Metric Set Polynomial Disc
+open Complex Filter Metric Set Polynomial AnalyticTools.Disc
 open scoped Topology ComplexConjugate PowerSeries
 
 noncomputable section

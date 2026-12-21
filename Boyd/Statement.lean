@@ -6,6 +6,8 @@ import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.LinearCombination
 
+/-! The definitions used in the statement of `boyd_guess` (Boyd/Main.lean). -/
+
 namespace BoydClean
 
 open Polynomial
@@ -23,30 +25,6 @@ def plastic : ℝ := exists_plastic.choose
 abbrev rts (P : ℤ[X]) : Multiset ℂ := P.aroots ℂ
 
 def house (P : ℤ[X]) : ℝ := sSup ((fun β : ℂ => ‖β‖) '' {β | β ∈ rts P})
-
-def BoydIneq (θ : ℝ) (P : ℤ[X]) : Prop :=
-  ∃ β ∈ rts P, θ ^ ((3 : ℝ) / 2) ≤ ‖β‖ ^ P.natDegree
-
-structure Admissible (P : ℤ[X]) : Prop where
-  monic : P.Monic
-  irred : Irreducible P
-  coeff0 : P.coeff 0 ≠ 0
-  noncyc : ∀ n : ℕ, P ≠ cyclotomic n ℤ
-
-def Reciprocal (P : ℤ[X]) : Prop := P.reverse = P ∨ P.reverse = -P
-
-abbrev insideRoots (P : ℤ[X]) : Multiset ℂ := (rts P).filter (fun β => ‖β‖ < 1)
-
-abbrev outsideRoots (P : ℤ[X]) : Multiset ℂ := (rts P).filter (fun β => 1 < ‖β‖)
-
-def kIn (P : ℤ[X]) : ℕ := Multiset.card (insideRoots P)
-
-def logMahler (P : ℤ[X]) : ℝ := ((outsideRoots P).map (fun β => Real.log ‖β‖)).sum
-
-structure NonReciprocalUnit (P : ℤ[X]) : Prop where
-  admissible : Admissible P
-  unit : IsUnit (P.coeff 0)
-  notReciprocal : ¬ Reciprocal P
 
 end
 

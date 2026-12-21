@@ -1,9 +1,13 @@
 import Mathlib.Analysis.SpecialFunctions.Complex.Circle
 import Mathlib.Order.CompletePartialOrder
-import Boyd.Reciprocal.Haliste
-import Boyd.Reciprocal.Robinson
+import AnalyticTools.Capacity.Haliste
+import AnalyticTools.Rationality.Robinson
 import Boyd.Reciprocal.Roots
+import AnalyticTools.SlitDisc.CircleArcs
+import AnalyticTools.SlitDisc.GapChart
 import Std.Tactic.BVDecide.Normalize.Bool
+
+open AnalyticTools
 
 namespace BoydClean.Reciprocal
 open Polynomial
@@ -11,13 +15,6 @@ open scoped ComplexConjugate
 noncomputable section
 
 variable {P : ℤ[X]} {a b u z : ℂ}
-
-private theorem unit_conj (h : ‖z‖ = 1) : conj z = z⁻¹ := by
-  rw [Complex.inv_def, Complex.normSq_eq_norm_sq, h]
-  simp
-
-private theorem unit_ne_zero (h : ‖z‖ = 1) : z ≠ 0 :=
-  norm_pos_iff.mp (by rw [h]; exact one_pos)
 
 theorem circleTip_pow_ne_one (hP : Admissible P) (hz : z ∈ circleTips P)
     {k : ℕ} (hk : 0 < k) : z ^ k ≠ 1 := by
@@ -33,105 +30,9 @@ theorem circleTip_im_ne_zero (hP : Admissible P) (hz : z ∈ circleTips P) : z.i
   exact (congrArg (fun x => z * x) ((Complex.conj_eq_iff_im.mpr he).symm.trans
     (unit_conj hc))).trans (mul_inv_cancel₀ (unit_ne_zero hc))
 
-theorem pairCut_circle (hb : ‖b‖ = 1) (hu : u ∈ Complex.slitPlane)
-    (hphase : conj u * b = u * a) : pairCut a b u ⊆ {z | ‖z‖ = 1} := by
-  intro z hz
-  change ‖z‖ = 1
-  by_cases h : z = b
-  · exact h ▸ hb
-  let q := u * (z - a) / (z - b)
-  have hq : q ∉ Complex.slitPlane := hz.resolve_left h
-  have hn : u - q ≠ 0 := sub_ne_zero.mpr fun he => hq (he ▸ hu)
-  have hi : q.im = 0 := by
-    by_contra h'
-    exact hq (Complex.mem_slitPlane_iff.mpr (.inr h'))
-  have he : q * (z - b) = u * (z - a) := div_mul_cancel₀ _ (sub_ne_zero.mpr h)
-  have he' : (u - q) * z = conj (u - q) * b := by
-    rw [map_sub, Complex.conj_eq_iff_im.mpr hi, sub_mul (conj u), hphase]
-    linear_combination -he
-  have hd := congrArg norm he'
-  rw [norm_mul, norm_mul, Complex.norm_conj, hb] at hd
-  exact mul_left_cancel₀ (norm_ne_zero_iff.mpr hn) hd
-
-def arcPhase (a b : ℂ) : ℂ := (1 - b) / (1 - a)
-
-theorem arcPhase_relation (ha : ‖a‖ = 1) (hb : ‖b‖ = 1) (ha1 : a ≠ 1) :
-    conj (arcPhase a b) * b = arcPhase a b * a := by
-  have ha0 := unit_ne_zero ha
-  have hb0 := unit_ne_zero hb
-  have h1 := sub_ne_zero.mpr (Ne.symm ha1)
-  rw [arcPhase, map_div₀, map_sub, map_sub, map_one, unit_conj ha, unit_conj hb]
-  rw [show 1 - a⁻¹ = -(1 - a) / a by field_simp; ring,
-    show 1 - b⁻¹ = -(1 - b) / b by field_simp; ring]
-  field_simp
-
-theorem phase_mem_slitPlane (h : a ≠ b) (hu : u ≠ 0) (hp : conj u * b = u * a) :
-    u ∈ Complex.slitPlane := by
-  refine Complex.mem_slitPlane_iff.mpr (.inr ?_)
-  intro hi
-  rw [Complex.conj_eq_iff_im.mpr hi] at hp
-  exact h (mul_left_cancel₀ hu hp.symm)
-
 open scoped ComplexConjugate
 
-def cayley (z : ℂ) : ℝ := ((z + 1) / (z - 1) * Complex.I).re
-
 variable {a b z : ℂ}
-
-theorem cayley_val (hz : ‖z‖ = 1) (hz1 : z ≠ 1) :
-    (cayley z : ℂ) = (z + 1) / (z - 1) * Complex.I := by
-  apply Complex.conj_eq_iff_re.mp
-  have hn : z ≠ 0 := norm_ne_zero_iff.mp (hz.trans_ne one_ne_zero)
-  have hc : conj z = z⁻¹ := by rw [Complex.inv_def, Complex.normSq_eq_norm_sq, hz]; simp
-  have h := sub_ne_zero.mpr hz1
-  rw [map_mul, map_div₀, map_add, map_sub, map_one, hc, Complex.conj_I,
-    show z⁻¹ - 1 = -(z - 1) / z by field_simp; ring]
-  field_simp
-  ring
-
-theorem cayley_conj (z : ℂ) : cayley (conj z) = -cayley z := by
-  unfold cayley
-  rw [show (conj z + 1) / (conj z - 1) = conj ((z + 1) / (z - 1)) by simp]
-  simp only [Complex.mul_re, Complex.I_re, Complex.I_im, Complex.conj_im, mul_zero, mul_one,
-    zero_sub]
-
-private theorem cayley_sub (hz : ‖z‖ = 1) (hz1 : z ≠ 1) (ha : ‖a‖ = 1) (ha1 : a ≠ 1) :
-    ((cayley z - cayley a : ℝ) : ℂ) =
-      (2 * Complex.I / (z - 1)) * ((z - a) / (1 - a)) := by
-  have h := sub_ne_zero.mpr hz1
-  have h' := sub_ne_zero.mpr ha1
-  have h'' := sub_ne_zero.mpr ha1.symm
-  rw [Complex.ofReal_sub, cayley_val hz hz1, cayley_val ha ha1]
-  field_simp
-  ring
-
-theorem cayley_ratio (hz : ‖z‖ = 1) (hz1 : z ≠ 1)
-    (ha : ‖a‖ = 1) (ha1 : a ≠ 1) (hb : ‖b‖ = 1) (hb1 : b ≠ 1) :
-    arcPhase a b * (z - a) / (z - b) =
-      (((cayley z - cayley a) / (cayley z - cayley b) : ℝ) : ℂ) := by
-  have hn : 2 * Complex.I / (z - 1) ≠ 0 :=
-    div_ne_zero (mul_ne_zero (by norm_num) Complex.I_ne_zero) (sub_ne_zero.mpr hz1)
-  rw [Complex.ofReal_div, cayley_sub hz hz1 ha ha1, cayley_sub hz hz1 hb hb1,
-    mul_div_mul_left _ _ hn, arcPhase]
-  simp only [div_eq_mul_inv, mul_inv, inv_inv]
-  ring
-
-theorem mem_arc_iff (hz : ‖z‖ = 1) (hz1 : z ≠ 1)
-    (ha : ‖a‖ = 1) (ha1 : a ≠ 1) (hb : ‖b‖ = 1) (hb1 : b ≠ 1)
-    (hab : cayley a ≤ cayley b) :
-    z ∈ pairCut a b (arcPhase a b) ↔ cayley a ≤ cayley z ∧ cayley z ≤ cayley b := by
-  change z = b ∨ arcPhase a b * (z - a) / (z - b) ∉ Complex.slitPlane ↔ _
-  rw [cayley_ratio hz hz1 ha ha1 hb hb1, Complex.ofReal_mem_slitPlane, not_lt, div_nonpos_iff]
-  grind
-
-theorem mem_wrapping_arc_iff (hz : ‖z‖ = 1) (hz1 : z ≠ 1)
-    (ha : ‖a‖ = 1) (ha1 : a ≠ 1) (hb : ‖b‖ = 1) (hb1 : b ≠ 1)
-    (hab : cayley a ≤ cayley b) :
-    z ∈ pairCut a b (-arcPhase a b) ↔ cayley z ≤ cayley a ∨ cayley b ≤ cayley z := by
-  change z = b ∨ -arcPhase a b * (z - a) / (z - b) ∉ Complex.slitPlane ↔ _
-  rw [neg_mul, neg_div, cayley_ratio hz hz1 ha ha1 hb hb1, ← Complex.ofReal_neg,
-    Complex.ofReal_mem_slitPlane, not_lt, neg_nonpos, div_nonneg_iff]
-  grind
 
 open Polynomial
 
@@ -411,18 +312,6 @@ open Polynomial Set Metric
 open scoped Topology
 noncomputable section
 
-theorem pairCut_closed (a b u : ℂ) : IsClosed (pairCut a b u) := by
-  rw [← isOpen_compl_iff, isOpen_iff_mem_nhds]
-  intro z hz
-  have hn : z ≠ b := fun he => hz (.inl he)
-  have he : u * (z - a) / (z - b) ∈ Complex.slitPlane :=
-    Classical.byContradiction fun h => hz (.inr h)
-  have hc : ContinuousAt (fun w : ℂ => u * (w - a) / (w - b)) z := by
-    fun_prop (disch := exact sub_ne_zero.mpr hn)
-  have hu := hc.preimage_mem_nhds (Complex.isOpen_slitPlane.mem_nhds he)
-  filter_upwards [hu, isOpen_compl_singleton.mem_nhds (show z ∈ ({b} : Set ℂ)ᶜ from hn)] with w hw hne
-  exact fun h => h.elim hne (fun hf => hf hw)
-
 namespace ArcPair
 
 variable {P : ℤ[X]} {z : ℂ}
@@ -452,24 +341,6 @@ end ArcPair
 
 open Polynomial Real
 
-def prune (gs : List ℝ) : List ℝ :=
-  let xs := gs.filter (· != 0)
-  if xs = [] then [0] else xs
-
-theorem prune_sum (gs : List ℝ) : (prune gs).sum = gs.sum := by
-  have he : (gs.filter (· != 0)).sum = gs.sum := by
-    induction gs with
-    | nil => rfl
-    | cons x xs ih =>
-      by_cases h : x = 0 <;> simp [h, ih]
-  unfold prune
-  dsimp only
-  split
-  · rename_i h
-    rw [h] at he
-    simpa using he
-  · exact he
-
 theorem GapEvent.Ordered.gaps_nonneg {x y : ℝ} {es : List GapEvent} (h : GapEvent.Ordered x es y) :
     (∀ t ∈ (GapEvent.gaps x es).1, 0 ≤ t) ∧ (∀ t ∈ (GapEvent.gaps x es).2, 0 ≤ t) := by
   induction es generalizing x with
@@ -482,94 +353,9 @@ theorem GapEvent.Ordered.gaps_nonneg {x y : ℝ} {es : List GapEvent} (h : GapEv
     · exact ⟨hb, ha⟩
     · exact ⟨ha, hb⟩
 
-structure GapChart (gs : List ℝ) where
-  nonempty : 1 ≤ gs.length
-  nonneg : ∀ t ∈ gs, 0 ≤ t
-  start : Fin ((prune gs).length + 1) → ℝ
-  span : start (Fin.last _) = start 0 + 1
-  sep : ∀ i : Fin (prune gs).length, start i.castSucc + (prune gs).get i ≤ start i.succ
-
 namespace GapChart
 
 variable {gs : List ℝ} (g : GapChart gs)
-
-abbrev J (_g : GapChart gs) := (prune gs).length
-
-theorem pos : 1 ≤ g.J := by
-  unfold J prune
-  dsimp only
-  split
-  · simp
-  · rename_i h
-    exact List.length_pos_iff.mpr h
-
-theorem count : g.J ≤ gs.length := by
-  unfold J prune
-  dsimp only
-  split
-  · exact g.nonempty
-  · exact List.length_filter_le _ _
-
-theorem width_pos (hn : 1 < g.J) (i : Fin g.J) : 0 < (prune gs).get i := by
-  have hm := List.get_mem (prune gs) i
-  have hw : ∀ x ∈ prune gs, 0 < x := by
-    unfold J at hn
-    unfold prune at hn ⊢
-    dsimp only at hn ⊢
-    split
-    · rename_i he
-      simp [he] at hn
-    intro x hx
-    obtain ⟨hx, hne⟩ := List.mem_filter.mp hx
-    exact lt_of_le_of_ne (g.nonneg x hx) (Ne.symm (by simpa using hne))
-  exact hw _ hm
-
-def t (i : Fin g.J) : ℝ := 2 * π * (g.start i.castSucc + (prune gs).get i)
-def len (i : Fin g.J) : ℝ := 2 * π * (g.start i.succ - g.start i.castSucc - (prune gs).get i)
-
-theorem len_nonneg (i : Fin g.J) : 0 ≤ g.len i :=
-  mul_nonneg (by positivity) (by have h := g.sep i; unfold J at *; linarith)
-
-theorem total : ∑ i, g.len i = 2 * π * (1 - gs.sum) := by
-  have he : (∑ i : Fin g.J, g.start i.succ) - (∑ i : Fin g.J, g.start i.castSucc) = 1 := by
-    have h := (Fin.sum_univ_succ g.start).symm.trans (Fin.sum_univ_castSucc g.start)
-    unfold J
-    linarith [g.span]
-  have hw : ∑ i : Fin g.J, (prune gs).get i = gs.sum := by
-    rw [← List.sum_ofFn, List.ofFn_get, prune_sum]
-  unfold len
-  rw [← Finset.mul_sum, Finset.sum_sub_distrib, Finset.sum_sub_distrib, he, hw]
-
-theorem arc_end (i : Fin g.J) : g.t i + g.len i = 2 * π * g.start i.succ := by
-  unfold t len
-  ring
-
-private theorem disjoint_of_lt {i j : Fin g.J} (h : i < j) :
-    Disjoint (arc (g.t i) (g.len i)) (arc (g.t j) (g.len j)) := by
-  have hn : 1 < g.J := by omega
-  have hm : Monotone g.start := Fin.monotone_iff_le_succ.mpr fun k =>
-    (le_add_of_nonneg_right (g.width_pos hn k).le).trans (g.sep k)
-  have hp := mul_pos two_pos pi_pos
-  have ht (k : Fin g.J) : 2 * π * g.start k.castSucc < g.t k :=
-    mul_lt_mul_of_pos_left (lt_add_of_pos_right _ (g.width_pos hn k)) hp
-  apply Set.disjoint_left.mpr
-  rintro z ⟨u, ⟨hu, hu'⟩, rfl⟩ ⟨v, ⟨hv, hv'⟩, he⟩
-  rw [g.arc_end] at hu' hv'
-  have huv : u < v := lt_of_le_of_lt (hu'.trans (mul_le_mul_of_nonneg_left
-    (hm (show i.succ ≤ j.castSucc from h)) hp.le)) ((ht j).trans_le hv)
-  have h0 := (mul_le_mul_of_nonneg_left (hm (Fin.zero_le i.castSucc)) hp.le).trans_lt
-    ((ht i).trans_le hu)
-  have h1 := hv'.trans (mul_le_mul_of_nonneg_left (hm (Fin.le_last j.succ)) hp.le)
-  rw [g.span] at h1
-  have heq : Circle.exp u = Circle.exp v := Subtype.ext he
-  exact huv.ne (Circle.exp_injOn_Icc (a := u) (b := v) (by linarith)
-    ⟨le_rfl, huv.le⟩ ⟨huv.le, le_rfl⟩ heq)
-
-theorem disjoint : Pairwise (fun i j => Disjoint (arc (g.t i) (g.len i)) (arc (g.t j) (g.len j))) := by
-  intro i j h
-  rcases lt_or_gt_of_ne h with h | h
-  · exact g.disjoint_of_lt h
-  · exact (g.disjoint_of_lt h).symm
 
 end GapChart
 end
@@ -588,130 +374,8 @@ namespace BoydClean.Reciprocal
 open Polynomial
 noncomputable section
 
-structure Placed (x y : ℝ) (gs : List ℝ) where
-  starts : Fin gs.length → ℝ
-  lower : ∀ i, x ≤ starts i
-  upper : ∀ i, starts i + gs.get i ≤ y
-  sep : ∀ i j, i < j → starts i + gs.get i ≤ starts j
-
 namespace Placed
 variable {x y u : ℝ} {gs : List ℝ}
-
-def nil (x y : ℝ) : Placed x y [] :=
-  ⟨Fin.elim0, fun i => i.elim0, fun i => i.elim0, fun i => i.elim0⟩
-
-def extend (p : Placed u y gs) (h : x ≤ u) : Placed x y gs :=
-  ⟨p.starts, fun i => h.trans (p.lower i), p.upper, p.sep⟩
-
-def cons (p : Placed u y gs) (h : x ≤ u) (hu : u ≤ y) {d : ℝ} (hd : x + d ≤ u) :
-    Placed x y (d :: gs) where
-  starts := Fin.cons x p.starts
-  lower i := by
-    cases i using Fin.cases with
-    | zero => exact le_rfl
-    | succ i => exact h.trans (p.lower i)
-  upper i := by
-    cases i using Fin.cases with
-    | zero => exact hd.trans hu
-    | succ i => exact p.upper i
-  sep i j hij := by
-    cases j using Fin.cases with
-    | zero => exact False.elim (Nat.not_lt_zero i.val hij)
-    | succ j =>
-      cases i using Fin.cases with
-      | zero => exact hd.trans (p.lower j)
-      | succ i => exact p.sep i j (Fin.succ_lt_succ_iff.mp hij)
-
-def Hole (p : Placed x y gs) (a : ℝ) : Prop :=
-  ∃ i, p.starts i < a ∧ a < p.starts i + gs.get i
-
-@[simp] theorem hole_extend (p : Placed u y gs) (h : x ≤ u) (a : ℝ) :
-    (p.extend h).Hole a ↔ p.Hole a := Iff.rfl
-
-@[simp] theorem hole_cons (p : Placed u y gs) (h : x ≤ u) (hu : u ≤ y) {d : ℝ}
-    (hd : x + d ≤ u) (a : ℝ) : (p.cons h hu hd).Hole a ↔ (x < a ∧ a < x + d) ∨ p.Hole a := by
-  constructor
-  · rintro ⟨i, hi⟩
-    cases i using Fin.cases with
-    | zero => exact Or.inl hi
-    | succ i => exact Or.inr ⟨i, hi⟩
-  · rintro (ha | ⟨i, hi⟩)
-    · exact ⟨0, ha⟩
-    · exact ⟨i.succ, hi⟩
-
-@[simp] theorem hole_nil (p : Placed x y []) (a : ℝ) : ¬p.Hole a := by
-  rintro ⟨i, _⟩
-  exact i.elim0
-
-def prependWithHole (p : Placed u y (gs.filter (· != 0))) (h : x ≤ u) (hu : u ≤ y)
-    {d : ℝ} (hd : x + d ≤ u) :
-    {q : Placed x y ((d :: gs).filter (· != 0)) //
-      ∀ a, q.Hole a ↔ (x < a ∧ a < x + d) ∨ p.Hole a} := by
-  rw [List.filter_cons]
-  by_cases he : (d != 0) = true
-  · rw [if_pos he]
-    exact ⟨p.cons h hu hd, fun _ => hole_cons _ _ _ _ _⟩
-  · rw [if_neg he]
-    have hz : d = 0 := by simpa using he
-    refine ⟨p.extend h, fun a => ?_⟩
-    rw [hole_extend, hz, add_zero, or_iff_right (fun ha => ha.1.not_ge ha.2.le)]
-
-def prepend (p : Placed u y (gs.filter (· != 0))) (h : x ≤ u) (hu : u ≤ y)
-    {d : ℝ} (hd : x + d ≤ u) : Placed x y ((d :: gs).filter (· != 0)) :=
-  (p.prependWithHole h hu hd).1
-
-@[simp] theorem hole_prepend (p : Placed u y (gs.filter (· != 0))) (h : x ≤ u) (hu : u ≤ y)
-    {d : ℝ} (hd : x + d ≤ u) (a : ℝ) :
-    (p.prepend h hu hd).Hole a ↔ (x < a ∧ a < x + d) ∨ p.Hole a :=
-  (p.prependWithHole h hu hd).2 a
-
-def retainWithHole (p : Placed x (x + 1) (gs.filter (· != 0))) :
-    {q : Placed x (x + 1) (prune gs) // ∀ a, q.Hole a ↔ p.Hole a} := by
-  unfold prune
-  dsimp only
-  by_cases h : gs.filter (· != 0) = []
-  · rw [if_pos h]
-    refine ⟨(nil x (x + 1)).cons le_rfl (by linarith) (by linarith), fun a => ?_⟩
-    have hne : ¬p.Hole a := by
-      rintro ⟨i, _⟩
-      have := i.isLt
-      simp [h] at this
-    rw [hole_cons]
-    simp [hne]
-    <;> exact le_of_lt
-  · rw [if_neg h]
-    exact ⟨p, fun _ => Iff.rfl⟩
-
-def retain (p : Placed x (x + 1) (gs.filter (· != 0))) : Placed x (x + 1) (prune gs) :=
-  p.retainWithHole.1
-
-@[simp] theorem hole_retain (p : Placed x (x + 1) (gs.filter (· != 0))) (a : ℝ) :
-    p.retain.Hole a ↔ p.Hole a := p.retainWithHole.2 a
-
-def chart (p : Placed x (x + 1) (prune gs)) (hne : 1 ≤ gs.length)
-    (hn : ∀ t ∈ gs, 0 ≤ t) : GapChart gs := by
-  have hp : 0 < (prune gs).length := by
-    unfold prune
-    dsimp only
-    split
-    · simp
-    · rename_i h
-      exact List.length_pos_iff.mpr h
-  letI : NeZero (prune gs).length := ⟨hp.ne'⟩
-  refine ⟨hne, hn, Fin.snoc p.starts (p.starts 0 + 1), ?_, ?_⟩
-  · rw [Fin.snoc_last, Fin.snoc_apply_zero]
-  intro i
-  rw [Fin.snoc_castSucc]
-  cases he : i.succ using Fin.lastCases with
-  | last =>
-    rw [Fin.snoc_last]
-    exact (p.upper i).trans (add_le_add_left (p.lower 0) 1)
-  | cast j =>
-    rw [Fin.snoc_castSucc]
-    exact p.sep i j (by
-      have hv := congrArg Fin.val he
-      simp only [Fin.val_succ, Fin.val_castSucc] at hv
-      exact Nat.lt_of_succ_le hv.le)
 
 end Placed
 
@@ -776,12 +440,6 @@ noncomputable section
 
 variable {gs : List ℝ} (g : GapChart gs)
 
-def image : Set ℂ := ⋃ i, arc (g.t i) (g.len i)
-
-theorem norm_eq_one {z : ℂ} (hz : z ∈ g.image) : ‖z‖ = 1 := by
-  obtain ⟨i, hi⟩ := Set.mem_iUnion.mp hz
-  exact arc_norm hi
-
 end
 end BoydClean.Reciprocal.GapChart
 
@@ -793,17 +451,17 @@ noncomputable section
 variable {P : ℤ[X]}
 
 private theorem lower_of_pairs (hP : Admissible P) (hr : Reciprocal P)
-    (hne : P.comp (-X) ≠ P) {E : Set ℂ} (hc : IsCompact (radialCuts P ∪ E))
-    (h0 : (0 : ℂ) ∉ radialCuts P ∪ E) (pairs : CirclePairs P E) {r : ℝ}
-    (hcap : CapacityLE ((fun z : ℂ => z + z⁻¹) '' (radialCuts P ∪ E)) r) : 1 ≤ r := by
+    (hne : P.comp (-X) ≠ P) {E : Set ℂ} (hc : IsCompact (radialCuts (slitTips P) ∪ E))
+    (h0 : (0 : ℂ) ∉ radialCuts (slitTips P) ∪ E) (pairs : CirclePairs P E) {r : ℝ}
+    (hcap : CapacityLE ((fun z : ℂ => z + z⁻¹) '' (radialCuts (slitTips P) ∪ E)) r) : 1 ≤ r := by
   by_contra! h
   obtain ⟨p, hp, hn, hsmall⟩ := hcap 1 h
   obtain ⟨Q, R, hQ, hR, mq, mr, dq, dr, rq, rr, tq, tr, g, hg, hg2⟩ :=
     exists_integral_graeffe hP hr
-  let c : CirclePairs P (radialCuts P ∪ E) :=
+  let c : CirclePairs P (radialCuts (slitTips P) ∪ E) :=
     ⟨pairs.n, pairs.a, pairs.b, pairs.u, pairs.phase,
       fun i _ hx => Or.inr (pairs.cuts i hx), pairs.endpoints⟩
-  have ht : ∀ w ∈ needleTips P, pairCut w (conj w)⁻¹ 1 ⊆ radialCuts P ∪ E := by
+  have ht : ∀ w ∈ needleTips P, pairCut w (conj w)⁻¹ 1 ⊆ radialCuts (slitTips P) ∪ E := by
     intro w hw
     rw [pairCut_radial (norm_needleTip hw)]
     exact fun _ h => Or.inl (mem_iUnion₂.mpr ⟨w, hw, h⟩)
@@ -819,7 +477,7 @@ private theorem lower_of_pairs (hP : Admissible P) (hr : Reciprocal P)
     square_of_contour_data hg2 hp hn ha he ht' hC hρ hlt hK hz' hb hL⟩
 
 private theorem radial_meets_disk (hP : Admissible P) (hr : Reciprocal P) :
-    (radialCuts P ∩ ball 0 1).Nonempty := by
+    (radialCuts (slitTips P) ∩ ball 0 1).Nonempty := by
   have ht : 0 < (needleTips P).card := by
     have h := mul_pos (offCircleShare_pos hP) (show (0 : ℝ) < P.natDegree by
       exact_mod_cast hP.natDegree_pos)
@@ -828,7 +486,7 @@ private theorem radial_meets_disk (hP : Admissible P) (hr : Reciprocal P) :
     exact_mod_cast h
   obtain ⟨w, hw⟩ := Multiset.card_pos_iff_exists_mem.mp ht
   have hn := norm_needleTip hw
-  have hw' : w ∈ radialCuts P := mem_iUnion₂.mpr ⟨w, hw, 1, ⟨by
+  have hw' : w ∈ radialCuts (slitTips P) := mem_iUnion₂.mpr ⟨w, hw, 1, ⟨by
     exact inv_le_one_of_one_le₀ (one_le_pow₀ hn.le), le_rfl⟩, by simp⟩
   exact ⟨w⁻¹, radialCuts_inv hw', by simpa [mem_ball] using inv_lt_one_of_one_lt₀ hn⟩
 
@@ -854,15 +512,15 @@ def sidePairs (hP : Admissible P) : ∀ c, CirclePairs P (locus (side c (sortedT
 end ArcPair
 
 def cutSet (P : ℤ[X]) (c : Bool) : Set ℂ :=
-  radialCuts P ∪ ArcPair.locus (ArcPair.side c (sortedTips P))
+  radialCuts (slitTips P) ∪ ArcPair.locus (ArcPair.side c (sortedTips P))
 
 variable {c : Bool}
 
 theorem cutSet_zero (hP : Admissible P) : (0 : ℂ) ∉ cutSet P c :=
-  fun h => h.elim (radialCuts_zero P) fun h => by simpa using ArcPair.side_norm hP h
+  fun h => h.elim (radialCuts_zero (slitTips P)) fun h => by simpa using ArcPair.side_norm hP h
 
 theorem cutSet_compact (hP : Admissible P) : IsCompact (cutSet P c) :=
-  (radialCuts_compact P).union <| (isCompact_sphere (0 : ℂ) 1).of_isClosed_subset
+  (radialCuts_compact (slitTips P)).union <| (isCompact_sphere (0 : ℂ) 1).of_isClosed_subset
     (ArcPair.locus_closed _) fun _ h => by simpa using ArcPair.side_norm hP h
 
 theorem cutSet_inv (hP : Admissible P) {z : ℂ} (hz : z ∈ cutSet P c) : z⁻¹ ∈ cutSet P c := by
@@ -872,7 +530,7 @@ theorem cutSet_inv (hP : Admissible P) {z : ℂ} (hz : z ∈ cutSet P c) : z⁻�
     exact Or.inr (ArcPair.side_symmetric hP h)
 
 theorem cutSet_inter_ball (hP : Admissible P) :
-    cutSet P c ∩ ball 0 1 = radialCuts P ∩ ball 0 1 := by
+    cutSet P c ∩ ball 0 1 = radialCuts (slitTips P) ∩ ball 0 1 := by
   ext z
   refine ⟨fun h => ⟨?_, h.2⟩, fun h => ⟨Or.inl h.1, h.2⟩⟩
   exact h.1.resolve_right fun he => (show ‖z‖ < 1 by simpa [mem_ball] using h.2).ne

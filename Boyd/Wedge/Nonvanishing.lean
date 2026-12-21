@@ -1,6 +1,8 @@
 import Boyd.Wedge.Basics
-import Boyd.Wedge.Conjugates
+import AnalyticTools.MahlerMeasure.Conjugates
 import Boyd.Wedge.Interfaces
+
+open AnalyticTools CertCheck
 
 namespace BoydClean.Below
 
@@ -43,7 +45,7 @@ theorem signed_factor_coeff_zero {P : ℤ[X]} (hp : P.Monic)
   have hfa' : aeval ((algebraMap ℚ ℂ (η : ℚ)) * a ^ m) f = 0 := by
     simpa [map_intCast] using hfa
   have hnonzero (b : ℂ) (hb : b ∈ f.aroots ℂ) : ‖b‖ ≠ 0 := by
-    obtain ⟨a', ha'P, ha'b⟩ := NineTrace.signed_conjugate_lifts
+    obtain ⟨a', ha'P, ha'b⟩ := AnalyticTools.Trace.signed_conjugate_lifts
       (hp.map (algebraMap ℤ ℚ)) hf hfi (η : ℚ) m haP hfa' (mem_aroots.mp hb).2
     rw [aeval_map_algebraMap] at ha'P
     have ha' := root_ne_zero hunit.ne_zero (mem_aroots.mpr ⟨hp.ne_zero, ha'P⟩)
@@ -99,8 +101,8 @@ theorem row_nonvanishing {P : ℤ[X]} {r : Row} (hP : NonReciprocalUnit P) (hR :
   have hpi := (hp.irreducible_iff_irreducible_map_fraction_map (K := ℚ)).mp hP.admissible.irred
   have hm := hP.one_le_firstIndex
   have hd : (0 : ℝ) < d P := by exact_mod_cast hP.admissible.natDegree_pos
-  have heval {b : ℂ} (hb : NineTrace.evalAux f b = 0) : aeval b f = 0 := by
-    simpa [NineTrace.evalAux, aeval_def, eval_map] using hb
+  have heval {b : ℂ} (hb : AnalyticTools.Trace.evalAux f b = 0) : aeval b f = 0 := by
+    simpa [AnalyticTools.Trace.evalAux, aeval_def, eval_map] using hb
   have hf : f.Monic := monic_of_primitive_integral_root hprim hlead hfirr
     ((isIntegral_intCast (sign P)).mul ((show IsIntegral ℤ a from ⟨P, hp, (mem_aroots.mp ha).2⟩).pow _))
     (heval hfz)
@@ -109,7 +111,7 @@ theorem row_nonvanishing {P : ℤ[X]} {r : Row} (hP : NonReciprocalUnit P) (hR :
   have hdeg0 : 0 < f.natDegree := hf.natDegree_map (algebraMap ℤ ℚ) ▸ hfirr.natDegree_pos
   have nine (h : f.natDegree * m P < P.natDegree ∨
       ∃ b : ℂ, aeval b f = 0 ∧ (Real.exp (BoydClean.Below.C * r.upper) < ‖b‖ ∨ ‖b‖ = 1)) : False := by
-    refine NineTrace.signed_eval_ne_zero_of_factor_cases hp hpi hP.toCircleFreeUnit.noCircle
+    refine AnalyticTools.Trace.signed_eval_ne_zero_of_factor_cases hp hpi hP.toCircleFreeUnit.noCircle
       (sign_cases P) hm (R := Real.exp (BoydClean.Below.C * r.upper)) (fun b hb => ?_) (fun β hβ => ⟨f.map (algebraMap ℤ ℚ), hf.map _, hfirr,
         by rwa [aeval_map_algebraMap], ?_⟩) a ha (heval hfz)
     · calc ‖b‖ ^ m P ≤ rho P ^ m P := pow_le_pow_left₀ (norm_nonneg _) (hR b hb) _

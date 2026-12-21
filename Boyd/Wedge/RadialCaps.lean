@@ -2,6 +2,8 @@ import Mathlib.Algebra.Order.Star.Real
 import Boyd.Wedge.Gamma
 import Boyd.Wedge.Interfaces
 
+open AnalyticTools CertCheck
+
 namespace BoydClean.Below
 
 open Polynomial
@@ -16,7 +18,7 @@ private def weightExp (r : Row) (j : Fin r.auxiliary.length) : ℕ :=
 
 private def clearedProduct (r : Row) (z : ℂ) : ℂ :=
   Complex.exp (weightDen r * (z + ∑ j ∈ Finset.Icc 2 r.N, (r.gamma j : ℂ) * z ^ j)) *
-    ∏ j, NineTrace.evalAux r.auxiliary[j.1].polynomial z ^ weightExp r j
+    ∏ j, AnalyticTools.Trace.evalAux r.auxiliary[j.1].polynomial z ^ weightExp r j
 
 private theorem one_sub_exp_div_anti {t T : ℝ} (ht : 0 < t) (htT : t ≤ T) :
     (1 - Real.exp (-T)) / T ≤ (1 - Real.exp (-t)) / t := by
@@ -112,7 +114,7 @@ private theorem log_clearedProduct {r : Row} (hp : ∀ q ∈ r.auxiliary, 0 < q.
   simp only [norm_pow, Real.log_pow, expo_eq hp, Row.V, ← Complex.ofReal_natCast,
     Complex.re_ofReal_mul]
   rw [← Fin.sum_univ_fun_getElem r.auxiliary
-    (fun q => (q.weight : ℝ) * Real.log ‖NineTrace.evalAux q.polynomial z‖), mul_add, mul_sum]
+    (fun q => (q.weight : ℝ) * Real.log ‖AnalyticTools.Trace.evalAux q.polynomial z‖), mul_add, mul_sum]
   exact congrArg _ (sum_congr rfl fun j _ => by ring)
 
 private theorem clearedProduct_le {r : Row} (hp : ∀ q ∈ r.auxiliary, 0 < q.weight) {z : ℂ} {M : ℝ}
@@ -149,7 +151,7 @@ theorem row_circle_interp {r : Row} {l U A B : ℝ} (hp : ∀ q ∈ r.auxiliary,
   have hw₁ : ‖w‖ ≤ Real.exp (U - l) := by
     rw [← hw, hs, ← mul_le_mul_iff_right₀ (Real.exp_pos (-l))] at hzU
     simpa [← Real.exp_add, ← mul_assoc, neg_add_eq_sub] using hzU
-  have cap := NineTrace.norm_le_of_circle_caps ((differentiable_clearedProduct r).comp
+  have cap := AnalyticTools.Trace.norm_le_of_circle_caps ((differentiable_clearedProduct r).comp
     (differentiable_id.const_mul _)) (sub_pos.mpr hLU)
     (fun v hv => by
       simp only [Function.comp_apply, id]
@@ -358,22 +360,22 @@ theorem row_log_average {P : ℤ[X]} {r : Row} (hP : NonReciprocalUnit P)
     rw [Fin.sum_univ_fun_getElem l (fun a => f (beta P a))]
     simp [l]
   have haux : 0 ≤ ∑ j : Fin r.auxiliary.length, ∑ i : Fin l.length,
-      (r.auxiliary[j.1].weight : ℝ) * Real.log ‖NineTrace.evalAux r.auxiliary[j.1].polynomial (z i)‖ := by
+      (r.auxiliary[j.1].weight : ℝ) * Real.log ‖AnalyticTools.Trace.evalAux r.auxiliary[j.1].polynomial (z i)‖ := by
     apply Finset.sum_nonneg
     intro j _
-    rw [← Finset.mul_sum, hsum (fun b => Real.log ‖NineTrace.evalAux r.auxiliary[j.1].polynomial b‖)]
+    rw [← Finset.mul_sum, hsum (fun b => Real.log ‖AnalyticTools.Trace.evalAux r.auxiliary[j.1].polynomial b‖)]
     exact mul_nonneg (by exact_mod_cast (hw _ (List.getElem_mem j.isLt)).le)
-      (NineTrace.sum_log_signed_eval_nonneg hP.admissible.monic (sign P) (m P)
+      (AnalyticTools.Trace.sum_log_signed_eval_nonneg hP.admissible.monic (sign P) (m P)
         (fun a ha => hne a ha _ (List.getElem_mem j.isLt)))
   have hd := d_pos hP
   have hv := hsum r.V
   have hpoint (b : ℂ) : r.V b = b.re +
       (∑ j ∈ Icc 2 r.N, r.gamma j * (b ^ j).re) +
       ∑ j : Fin r.auxiliary.length,
-        (r.auxiliary[j.1].weight : ℝ) * Real.log ‖NineTrace.evalAux r.auxiliary[j.1].polynomial b‖ := by
+        (r.auxiliary[j.1].weight : ℝ) * Real.log ‖AnalyticTools.Trace.evalAux r.auxiliary[j.1].polynomial b‖ := by
     unfold Row.V
     rw [Fin.sum_univ_fun_getElem r.auxiliary
-      (fun q => (q.weight : ℝ) * Real.log ‖NineTrace.evalAux q.polynomial b‖)]
+      (fun q => (q.weight : ℝ) * Real.log ‖AnalyticTools.Trace.evalAux q.polynomial b‖)]
     simp [Complex.add_re, Complex.re_sum, Complex.mul_re]
   conv_lhs at hv =>
     simp only [hpoint, sum_add_distrib]

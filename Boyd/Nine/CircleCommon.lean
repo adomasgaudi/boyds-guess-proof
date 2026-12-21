@@ -1,5 +1,7 @@
-import Boyd.Nine.CircleGrid
+import AnalyticTools.CertifiedArithmetic.Interval
 import Boyd.Nine.Data
+
+open AnalyticTools CertCheck CertCheck.CircleGrid
 
 namespace BoydClean.Nine.CircleGrid
 
@@ -24,22 +26,22 @@ private theorem horner_eval (z : ℂ) (ks : List ℤ) (ab : ℝ × ℝ) :
       _ = _ := by rw [← Complex.ofReal_pow, ← z_quadratic]; ring
 
 private theorem eval_fold (z : ℂ) (ks : List ℤ) (p : Polynomial ℤ) :
-    NineTrace.evalAux (ks.foldl (fun q k => q * Polynomial.X + Polynomial.C k) p) z =
-      ks.foldl (fun (w : ℂ) (k : ℤ) => w * z + (k : ℂ)) (NineTrace.evalAux p z) := by
+    AnalyticTools.Trace.evalAux (ks.foldl (fun q k => q * Polynomial.X + Polynomial.C k) p) z =
+      ks.foldl (fun (w : ℂ) (k : ℤ) => w * z + (k : ℂ)) (AnalyticTools.Trace.evalAux p z) := by
   induction ks generalizing p with
   | nil => rfl
   | cons k ks ih =>
     simp only [List.foldl_cons, ih]
     congr 1
-    simp [NineTrace.evalAux]
+    simp [AnalyticTools.Trace.evalAux]
 
 theorem sqEval_eq (j : ℕ) (z : ℂ) :
     sqEval realOps (‖z‖ ^ 2) z.re (auxiliaryCoeffs j) =
-      ‖NineTrace.evalAux (auxiliary j) z‖ ^ 2 := by
+      ‖AnalyticTools.Trace.evalAux (auxiliary j) z‖ ^ 2 := by
   let p := horner realOps (‖z‖ ^ 2) (2 * z.re) (auxiliaryCoeffs j)
-  have he : NineTrace.evalAux (auxiliary j) z = (p.1 : ℂ) + (p.2 : ℂ) * z := by
+  have he : AnalyticTools.Trace.evalAux (auxiliary j) z = (p.1 : ℂ) + (p.2 : ℂ) * z := by
     rw [auxiliary, eval_fold]
-    simpa [p, horner, realOps, NineTrace.evalAux] using (horner_eval z (auxiliaryCoeffs j) (0, 0)).symm
+    simpa [p, horner, realOps, AnalyticTools.Trace.evalAux] using (horner_eval z (auxiliaryCoeffs j) (0, 0)).symm
   rw [he, Complex.sq_norm ((p.1 : ℂ) + (p.2 : ℂ) * z), Complex.normSq_apply]
   simp only [Complex.add_re, Complex.add_im, Complex.mul_re, Complex.mul_im,
     Complex.ofReal_re, Complex.ofReal_im, zero_mul, sub_zero, add_zero, zero_add]
@@ -57,12 +59,12 @@ def estimate (S X : Box) (centered : Bool) (weights : List (ℕ × ℕ)) : Aff :
     ((logAff centered (sqEval jetOps Js Jx (auxiliaryCoeffs j))).weight w).add a) Aff.zero
 
 noncomputable def logTerms (weights : List (ℕ × ℕ)) (z : ℂ) : ℝ :=
-  (weights.map (fun (j, w) => (w : ℝ) * Real.log (‖NineTrace.evalAux (auxiliary j) z‖ ^ 2))).sum
+  (weights.map (fun (j, w) => (w : ℝ) * Real.log (‖AnalyticTools.Trace.evalAux (auxiliary j) z‖ ^ 2))).sum
 
 theorem fold_logAff_sound (J : ℕ → Jet) (centered : Bool) {d : ℝ} {z : ℂ}
     (weights : List (ℕ × ℕ))
-    (hJ : ∀ p ∈ weights, ∃ v, (J p.1).Holds d (v, ‖NineTrace.evalAux (auxiliary p.1) z‖ ^ 2))
-    (hz : ∀ p ∈ weights, NineTrace.evalAux (auxiliary p.1) z ≠ 0) :
+    (hJ : ∀ p ∈ weights, ∃ v, (J p.1).Holds d (v, ‖AnalyticTools.Trace.evalAux (auxiliary p.1) z‖ ^ 2))
+    (hz : ∀ p ∈ weights, AnalyticTools.Trace.evalAux (auxiliary p.1) z ≠ 0) :
     (weights.foldr (fun (j, w) a => ((logAff centered (J j)).weight w).add a) Aff.zero).Holds d
       (logTerms weights z) := by
   induction weights with
@@ -81,7 +83,7 @@ theorem cell_jets {S X : Box} {z : ℂ} (hs : S.Holds (‖z‖ ^ 2)) (hx : X.Hol
 
 theorem estimate_sound (S X : Box) (centered : Bool) (weights : List (ℕ × ℕ))
     (z : ℂ) (hs : S.Holds (‖z‖ ^ 2)) (hx : X.Holds z.re)
-    (hz : ∀ p ∈ weights, NineTrace.evalAux (auxiliary p.1) z ≠ 0) :
+    (hz : ∀ p ∈ weights, AnalyticTools.Trace.evalAux (auxiliary p.1) z ≠ 0) :
     (estimate S X centered weights).Holds (z.re - point (midpoint X)) (logTerms weights z) :=
   fold_logAff_sound (fun j => sqEval jetOps ⟨S, S, Box.ofInt 0⟩
       ⟨Box.at (midpoint X), X, Box.ofInt 1⟩ (auxiliaryCoeffs j)) centered weights
@@ -96,12 +98,12 @@ def cellBound (r : ScalarRow) (S X : Box) (centered : Bool) : ℤ :=
 
 def CellCap (r : ScalarRow) (S X : Box) (b : ℤ) : Prop :=
   ∀ z : ℂ, S.Holds (‖z‖ ^ 2) → X.Holds z.re →
-    (∀ p ∈ rowWeights r, NineTrace.evalAux (auxiliary p.1) z ≠ 0) →
+    (∀ p ∈ rowWeights r, AnalyticTools.Trace.evalAux (auxiliary p.1) z ≠ 0) →
     (2000000 : ℝ) * z.re + logTerms (rowWeights r) z ≤ point b
 
 theorem cap_of_estimate {r : ScalarRow} {S X : Box} {b : ℤ} (E : Aff)
     (hE : ∀ z : ℂ, S.Holds (‖z‖ ^ 2) → X.Holds z.re →
-      (∀ p ∈ rowWeights r, NineTrace.evalAux (auxiliary p.1) z ≠ 0) →
+      (∀ p ∈ rowWeights r, AnalyticTools.Trace.evalAux (auxiliary p.1) z ≠ 0) →
         E.Holds (z.re - point (midpoint X)) (logTerms (rowWeights r) z))
     (h : (((⟨midpoint X, Box.ofInt 1⟩ : Aff).weight 2000000).add E).finish
       (X.sub (Box.at (midpoint X))) ≤ b) : CellCap r S X b := fun z hs hx hz =>
@@ -125,8 +127,8 @@ theorem logTerms_eq (r : ScalarRow) (z : ℂ)
     (hd : ((rowWeights r).map Prod.fst).Nodup)
     (hw : ∀ p ∈ rowWeights r, p.2 = weight r p.1) :
     logTerms (rowWeights r) z =
-      2 * ∑ j ∈ active r, (weight r j : ℝ) * Real.log ‖NineTrace.evalAux (auxiliary j) z‖ := by
-  let f (j : ℕ) : ℝ := (weight r j : ℝ) * Real.log (‖NineTrace.evalAux (auxiliary j) z‖ ^ 2)
+      2 * ∑ j ∈ active r, (weight r j : ℝ) * Real.log ‖AnalyticTools.Trace.evalAux (auxiliary j) z‖ := by
+  let f (j : ℕ) : ℝ := (weight r j : ℝ) * Real.log (‖AnalyticTools.Trace.evalAux (auxiliary j) z‖ ^ 2)
   calc _ = ((rowWeights r).map (f ∘ Prod.fst)).sum := congrArg List.sum
           (List.map_congr_left fun p hp => by simp [f, hw p hp])
     _ = ∑ j ∈ active r, f j := by rw [← List.map_map]; exact (List.sum_toFinset f hd).symm
@@ -146,3 +148,13 @@ theorem rowCap {r : ScalarRow} {S : Box} {b u : ℤ} {R B : ℝ}
   linarith
 
 end BoydClean.Nine.CircleGrid
+
+/-! Names under which the certificate files refer to the interval arithmetic. -/
+
+namespace BoydClean.Nine.CircleGrid
+export CertCheck.CircleGrid (scale point scale_pos point_mono le_of_point_le point_add point_neg point_int point_zero Box Box.Holds Box.at Box.ofInt Box.add Box.neg Box.sub ceilDiv Box.mul invPoint floor_le le_ceilDiv at_holds int_holds add_holds neg_holds sub_holds mul_holds inv_holds Ops hornerStep horner sqEval sqEval_rel realOps realPairOps pairSq Jet jetOps Jet.Holds jetSq mantissaLog mantissaLog_sound ratLog upLog upLog_sound Aff Aff.Holds Aff.zero Aff.add Aff.weight Aff.finish aff_zero aff_add aff_weight aff_finish logAff log_aff_bound midpoint)
+end BoydClean.Nine.CircleGrid
+
+namespace BoydClean.NineTrace
+export AnalyticTools.Trace (evalAux)
+end BoydClean.NineTrace

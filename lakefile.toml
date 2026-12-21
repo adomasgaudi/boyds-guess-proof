@@ -2,6 +2,11 @@ name = "Boyd"
 defaultTargets = ["Boyd"]
 
 [[require]]
+name = "AnalyticTools"
+git = "https://github.com/adomasgaudi/lean-analytic-number-theory-tools"
+rev = "4d6bb2b6c958ea45a2981f6bc43b872617f3bd52"
+
+[[require]]
 name = "mathlib"
 scope = "leanprover-community"
 git = "https://github.com/leanprover-community/mathlib4"

@@ -1,6 +1,8 @@
 import Boyd.Wedge.Basics
 import Boyd.Wedge.Interfaces
 
+open AnalyticTools CertCheck
+
 namespace BoydClean.Below
 
 open Finset Polynomial

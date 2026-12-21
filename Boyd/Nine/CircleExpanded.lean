@@ -1,5 +1,7 @@
 import Boyd.Nine.CircleCommon
 
+open AnalyticTools CertCheck CertCheck.CircleGrid
+
 namespace BoydClean.Nine.CircleGrid
 
 def boxOps : Ops Box := ⟨Box.ofInt, Box.add, Box.neg, Box.mul⟩
@@ -58,9 +60,9 @@ def estimateExpanded (coefficients : ℕ → List (List ℤ)) (S X : Box)
 theorem estimate_expanded_sound (coefficients : ℕ → List (List ℤ))
     (S X : Box) (centered : Bool) (weights : List (ℕ × ℕ))
     (z : ℂ) (hs : S.Holds (‖z‖ ^ 2)) (hx : X.Holds z.re)
-    (hz : ∀ p ∈ weights, NineTrace.evalAux (auxiliary p.1) z ≠ 0)
+    (hz : ∀ p ∈ weights, AnalyticTools.Trace.evalAux (auxiliary p.1) z ≠ 0)
     (hc : ∀ p ∈ weights, expandedReal (‖z‖ ^ 2) z.re (coefficients p.1) =
-      ‖NineTrace.evalAux (auxiliary p.1) z‖ ^ 2) :
+      ‖AnalyticTools.Trace.evalAux (auxiliary p.1) z‖ ^ 2) :
     (estimateExpanded coefficients S X centered weights).Holds
       (z.re - point (midpoint X)) (logTerms weights z) :=
   fold_logAff_sound (fun j => expandedJet S ⟨Box.at (midpoint X), X, Box.ofInt 1⟩ (coefficients j))
@@ -77,7 +79,7 @@ def cellBoundExpanded (coefficients : ℕ → List (List ℤ)) (r : ScalarRow)
 theorem certifyExpanded (coefficients : ℕ → List (List ℤ)) (r : ScalarRow) (S X : Box)
     (b : ℤ) (centered : Bool)
     (hc : ∀ (z : ℂ) (p : ℕ × ℕ), p ∈ rowWeights r →
-      expandedReal (‖z‖ ^ 2) z.re (coefficients p.1) = ‖NineTrace.evalAux (auxiliary p.1) z‖ ^ 2)
+      expandedReal (‖z‖ ^ 2) z.re (coefficients p.1) = ‖AnalyticTools.Trace.evalAux (auxiliary p.1) z‖ ^ 2)
     (h : cellBoundExpanded coefficients r S X centered ≤ b) : CellCap r S X b :=
   cap_of_estimate _ (fun z hs hx hz => estimate_expanded_sound coefficients S X centered _ z hs hx hz
     (hc z)) h

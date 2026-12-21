@@ -1,8 +1,10 @@
 import Boyd.Cert.Rows
 
+open AnalyticTools CertCheck
+
 namespace BoydClean.BC29k
 
-open BoydClean.Below BoydClean.BelowCert
+open BoydClean.Below BoydClean.BelowCert AnalyticTools CertCheck
 
 noncomputable def rowN (i : ℕ) : Row := if h : i < 29 then rows29 ⟨i, h⟩ else rows29 0
 

@@ -1,9 +1,11 @@
 import Boyd.Wedge.ProofChain
 import Boyd.Elab.Cover
 
+open AnalyticTools CertCheck
+
 namespace BoydClean.BC29k
 
-open BoydClean.Below
+open BoydClean.Below AnalyticTools
 open scoped Polynomial
 
 structure FrozenRows : Prop where

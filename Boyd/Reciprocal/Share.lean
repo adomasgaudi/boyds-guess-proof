@@ -1,7 +1,9 @@
-import Boyd.Reciprocal.Prelim.Kronecker
-import Boyd.Statement
+import AnalyticTools.Rationality.Kronecker
+import AnalyticTools.MahlerMeasure.Defs
 
-namespace BoydClean
+open AnalyticTools
+
+namespace BoydClean.Reciprocal
 
 open scoped Polynomial
 open Real
@@ -27,4 +29,4 @@ theorem offCircleShare_le_one {P : ℤ[X]} (hP : Admissible P) : offCircleShare 
 
 end
 
-end BoydClean
+end BoydClean.Reciprocal

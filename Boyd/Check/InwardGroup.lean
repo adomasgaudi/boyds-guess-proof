@@ -1,34 +1,20 @@
-import Boyd.Check.InwardTree
+import Boyd.Check.Inward
+import AnalyticTools.CertifiedArithmetic.Bisect
+
+open AnalyticTools CertCheck CertCheck.CircleGrid
 
 namespace BoydClean.BelowCert.InwardGroup
 
-open BoydClean.Below Nine.CircleGrid Formula InwardCheck
-
-def midpoint (lo hi : ℚ) : ℚ := (lo + hi) / 2
+open BoydClean.Below Formula Bisect AnalyticTools CertCheck.CircleGrid
 
 def c : ℚ := 421807 / 1000000
 
 theorem c_cast : (c : ℝ) = C := by norm_num [c, BoydNine.C]
 
-def checkU (f : Formula) (lo hi : ℚ) : Tree → Bool
-  | .leaf => f.positive (qspan lo hi) (qbox 0)
-  | .splitU left right =>
-    checkU f lo (midpoint lo hi) left && checkU f (midpoint lo hi) hi right
-  | .splitY .. => false
-
 def AllStrips (r : Row) (caps : List (ℚ × ℚ)) : Prop :=
   ∀ i : ℕ, i + 1 < caps.length →
     StripChecked r (caps[i]?.getD (0, r.F)) (caps[i + 1]?.getD (0, r.F)) r.left r.upper
       (caps[i]?.getD (0, r.F)).1 (caps[i + 1]?.getD (0, r.F)).1
-
-theorem checkU_sound (f : Formula) (lo hi : ℚ) (tree : Tree)
-    (h : checkU f lo hi tree = true) : PositiveU f lo hi := by
-  induction tree generalizing lo hi with
-  | leaf => exact positiveU_leaf (by simpa only [checkU] using h)
-  | splitU left right ihL ihR =>
-    simp only [checkU, Bool.and_eq_true] at h
-    exact positiveU_split (ihL _ _ h.1) (ihR _ _ h.2)
-  | splitY => simp [checkU] at h
 
 theorem strip_of_shape {r : Row} {a b : ℚ × ℚ} {uL uR yL yR : ℚ}
     (hs : Spectral r.width r.tilt) (hk : PositiveU (kappaF r) r.left r.upper)

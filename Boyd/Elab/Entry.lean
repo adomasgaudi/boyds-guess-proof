@@ -1,8 +1,10 @@
 import Boyd.Cert.Irr
 
+open AnalyticTools CertCheck
+
 namespace BoydClean.BC29k
 
-open BoydClean.Below BoydClean.BelowCert BoydClean.Nine Polynomial
+open BoydClean.Below BoydClean.BelowCert BoydClean.Nine Polynomial AnalyticTools CertCheck
 
 theorem factor_entry {r : Row} {p : List ℤ} (w : ℕ) (hi : IrrFacts p)
     (h : (decide (0 < leadAt p) && BelowCert29c.excludeOK r p) = true) : FactorEntry r (p, w) := by

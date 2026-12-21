@@ -1,7 +1,7 @@
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
-namespace BoydClean
+namespace BoydClean.Reciprocal
 
 open Real
 
@@ -208,4 +208,4 @@ theorem CutSystem.inequality {c d : ℝ} {Q : Prop} (hd : 0 < d) (D : CutSystem 
 
 end
 
-end BoydClean
+end BoydClean.Reciprocal

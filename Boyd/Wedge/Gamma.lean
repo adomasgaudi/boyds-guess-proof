@@ -1,6 +1,8 @@
 import Boyd.Wedge.Basics
-import Boyd.Wedge.Calculus
+import AnalyticTools.RealAnalysis.Calculus
 import Boyd.Wedge.Interfaces
+
+open AnalyticTools CertCheck
 
 open Set
 

@@ -1,7 +1,10 @@
+import Boyd.Ineq
 import Boyd.Wedge.Interfaces
 import Boyd.Nine.Unconditional
-import Boyd.Smyth.Theorem
+import AnalyticTools.Smyth.Theorem
 import Boyd.Wedge.Wedge
+
+open AnalyticTools CertCheck
 
 namespace BoydClean
 
@@ -9,7 +12,7 @@ open scoped Polynomial
 
 theorem Below.house_of_smyth {P : ℤ[X]} (hP : NonReciprocalUnit P) (hk : P.natDegree ≤ 3 * kIn P) :
     plastic ^ ((3 : ℝ) / 2) ≤ house P ^ P.natDegree := by
-  have hθ := Real.log_le_log plastic_pos (BelowSmyth.smythMahler hP.admissible hP.notReciprocal)
+  have hθ := Real.log_le_log plastic_pos (AnalyticTools.Smyth.smythMahler hP.admissible hP.notReciprocal)
   have hx := logMahler_le_mul_log_house hP.admissible
   have hR := Real.log_nonneg (one_le_house hP.admissible)
   have hk' : (P.natDegree : ℝ) ≤ 3 * kIn P := by exact_mod_cast hk

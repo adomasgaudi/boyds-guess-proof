@@ -1,10 +1,12 @@
 import Boyd.Check.Kernel.ScalarCheck
-import Boyd.Check.Kernel.IrreducibleCheck
+import AnalyticTools.CertifiedArithmetic.IrreducibleCheck
 import Boyd.Check.Exclusions
+
+open AnalyticTools CertCheck CertCheck.CircleGrid
 
 namespace BoydClean.BelowCert29c
 
-open BoydClean.Below BoydClean.BelowCert BoydClean.Nine Nine.CircleGrid Polynomial
+open BoydClean.Below BoydClean.BelowCert BoydClean.Nine Polynomial AnalyticTools CertCheck CertCheck.CircleGrid
 
 def radius (U : ℚ) : ℚ :=
   match Box.exp (qbox (c * U)) with
@@ -28,15 +30,6 @@ theorem radius_sound {U : ℚ} (h : 0 < radius U) : Real.exp (Below.C * U) ≤ (
       field_simp
     unfold point
     exact_mod_cast hq
-
-def autoSteps : ℕ → List ℤ → List TransformRow
-  | 0, _ => []
-  | n + 1, p =>
-    if leadAt p != 0 && decide (|coeffAt p 0| < |leadAt p|) then
-      let t := transformCoeffs p
-      let g : ℤ := (t.foldl (fun g x => Nat.gcd g x.natAbs) 0 : ℕ)
-      if g = 0 then [] else ⟨g, t.map (· / g)⟩ :: autoSteps n (t.map (· / g))
-    else []
 
 def houseOK (U : ℚ) (p : List ℤ) : Bool :=
   decide (0 < radius U) &&
